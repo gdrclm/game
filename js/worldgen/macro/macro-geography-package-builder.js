@@ -819,6 +819,7 @@
             marineRouteGeometry,
             ...(marineRouteSurvey && { marineGeometryVersion: 1, marineRouteSurvey }),
             plateContactProvenance,
+            continentalCrust: macro.publishContinentalCrust(input.continentalCrust, surface),
             isolatedZones,
             strategicRegions,
             environmentalCoverage,

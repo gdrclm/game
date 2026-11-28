@@ -27,6 +27,16 @@ function inspectRegionalArchipelago(result, macro) {
     const inheritedRaster = macro.decodeRegionalElevation(regional);
     assert.equal(inheritedRaster.length, bed.length);
     assert(inheritedRaster.every((elevation, cell) => elevation === bed[cell]), 'Canonical elevation differs from the measured surface');
+    const islandById = new Map(regional.islandRecords.map(row => [row.islandId, row]));
+    for (const evidence of regional.continuityEvidence) {
+        const path = islandById.get(evidence.islandId).physicalOrigin.restoredSeparationPath;
+        assert.deepEqual(Array.from(evidence.inheritedElevations), path.map(cell => payload.inheritedElevation[cell]));
+        assert(evidence.elevationsWithoutCuttingProcess.every(height => height > 0));
+    }
+    const worldSeed = result.phase0.outputs.phase0Bundle.worldSeedProfile.worldSeed;
+    if ([2220939230, 2546155002, 792866484].includes(worldSeed)) {
+        assert(regional.continuityEvidence.length > 0, 'Measured fragment lost its physical continuity witness');
+    }
     const expectedParents = new Map(topology.islands.map(row => [row.islandId, 0]));
     const vents = new Map(payload.vents.map(row => [row.ventId, row]));
     const availableUplift = uplift.values.reduce((sum, value) => sum + value, 0);

@@ -179,4 +179,32 @@ function inspectMarineRouteGeometry(result, macro, land) {
     }) };
 }
 
-module.exports = { verifyPlateContacts, verifyContactDeformation, verifyMarineRouteSurvey, inspectMarineRouteGeometry };
+function verifyContinentalCrust(macro) {
+    const width = 64, height = 32;
+    const point = (plateId, plateClass, x) => ({ plateId, plateClass, seedPoint: { x, y: 15 } });
+    const plates = [point('left', 'continental', 7), point('middle', 'mixed', 32), point('right', 'oceanic', 56)];
+    const values = Array.from({ length: width * height }, (_, cell) => {
+        const x = cell % width, y = Math.floor(cell / width);
+        return y >= 10 && y < 22 && (x >= 3 && x < 13 || x >= 51 && x < 61) ? 1 : -1;
+    });
+    const surface = { width, height, values };
+    const evaluate = (plates, surface = { width, height, values }) => macro.publishContinentalCrust(
+        macro.buildContinentalCrust(plates, surface), surface);
+    const mixed = evaluate(plates);
+    assert.deepEqual([...mixed.bodies.map(row => row.landCells)], [120, 120]);
+    assert.deepEqual([...mixed.bodies.map(row => row.continentalCells)], [120, 0]);
+    assert(!macro.evaluateContinentalCrust(mixed, 0.5).hasTwoContinentalBodies);
+    const support = macro.sampleContinentalCrust(mixed);
+    assert(support[15 * width + 29] > 0.5 && support[15 * width + 35] < 0.5);
+    const both = [plates[0], plates[1], point('right', 'continental', 56), point('offshore', 'oceanic', 63)];
+    const supported = evaluate(both);
+    assert.equal(JSON.stringify(supported.landRuns), JSON.stringify(mixed.landRuns));
+    assert(macro.evaluateContinentalCrust(supported, 0.5).hasTwoContinentalBodies);
+    const bridged = values.map((value, cell) => Math.floor(cell / width) === 15 ? 1 : value);
+    assert(!macro.evaluateContinentalCrust(evaluate(both, { ...surface, values: bridged }), 0.5).hasTwoContinentalBodies);
+    return { fixedLandBodies: 2, oceanicBodyExcluded: true, mixedPlateResolvedSpatially: true,
+        sameLandWithTwoContinentalSupportsAccepted: true, joinedLandCountsOnce: true };
+}
+
+module.exports = { verifyPlateContacts, verifyContactDeformation, verifyMarineRouteSurvey, inspectMarineRouteGeometry,
+    verifyContinentalCrust };

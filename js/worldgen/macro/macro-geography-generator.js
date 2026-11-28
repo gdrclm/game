@@ -284,6 +284,10 @@
             }
             stageBundles[stageDescriptor.key] = stageBundle;
             stageContext[stageDescriptor.key] = stageBundle;
+            if (stageDescriptor.key === 'tectonicSkeleton') {
+                const plateSeeds = stageBundle.outputs?.intermediateOutputs?.plateSeedDistribution?.plateSeeds;
+                if (plateSeeds?.length) stageContext.continentalCrust = macro.buildContinentalCrust(plateSeeds, worldBounds);
+            }
 
             if (stageDescriptor.key === 'strategicRegionSynthesis') {
                 stageContext.strategicRegionSynthesizer = stageBundle;

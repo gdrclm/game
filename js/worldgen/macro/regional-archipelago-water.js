@@ -133,7 +133,8 @@
 
     // Physical candidates may be connected through smaller stepping stones.
     // This is not a sailing vessel capability or an expedition selection.
-    function measureRegionalCarrierCapacity(islands, waterNetwork, thresholds = [0.125, 0.25, 0.5, 1]) {
+    function measureRegionalCarrierCapacity(islands, waterNetwork, thresholds = [0.125, 0.25, 0.5, 1],
+        eligibleShape = () => true) {
         const landfalls = new Set(waterNetwork.landfalls.map(row => row.islandId));
         const byId = new Map(islands.map(row => [row.islandId, row]));
         const neighbors = new Map([...landfalls].filter(id => byId.has(id)).map(id => [id, []]));
@@ -152,16 +153,42 @@
             }
             components.push(queue.map(key => byId.get(key)));
         }
-        return thresholds.map(minAreaMacroCellUnits => ({
-            minAreaMacroCellUnits,
-            islandCount: islands.filter(row => row.areaMacroCellUnits >= minAreaMacroCellUnits).length,
-            openWaterLandfallCount: islands.filter(row => row.areaMacroCellUnits >= minAreaMacroCellUnits && landfalls.has(row.islandId)).length,
-            largestConnectedEligibleCount: Math.max(0, ...components.map(rows =>
-                rows.filter(row => row.areaMacroCellUnits >= minAreaMacroCellUnits).length))
-        }));
+        const shaped = new Set(islands.filter(eligibleShape).map(row => row.islandId));
+        return thresholds.map(minAreaMacroCellUnits => {
+            const eligible = row => shaped.has(row.islandId) && row.areaMacroCellUnits >= minAreaMacroCellUnits;
+            return {
+                minAreaMacroCellUnits,
+                islandCount: islands.filter(eligible).length,
+                openWaterLandfallCount: islands.filter(row => eligible(row) && landfalls.has(row.islandId)).length,
+                largestConnectedEligibleCount: Math.max(0, ...components.map(rows => rows.filter(eligible).length))
+            };
+        });
+    }
+
+    function measureRegionalIslandEligibility({ grid, islandRecords, waterNetwork }, thresholds) {
+        const { width } = grid;
+        return measureRegionalCarrierCapacity(islandRecords, waterNetwork, thresholds, island => {
+            const land = new Set();
+            for (const [start, count] of island.landRuns) {
+                for (let offset = 0; offset < count; offset += 1) land.add(start + offset);
+            }
+            let interior = false;
+            let square = false;
+            for (const cell of land) {
+                const x = cell % width;
+                if (x === width - 1) continue;
+                const east = land.has(cell + 1);
+                const south = land.has(cell + width);
+                square ||= east && south && land.has(cell + width + 1);
+                interior ||= x > 0 && east && south && land.has(cell - 1) && land.has(cell - width);
+                if (interior && square) return true;
+            }
+            return false;
+        });
     }
 
     macro.indexRegionalOpenWater = indexOpenWater;
     macro.measureRegionalCarrierCapacity = measureRegionalCarrierCapacity;
+    macro.measureRegionalIslandEligibility = measureRegionalIslandEligibility;
     macro.buildRegionalArchipelagoWaterNetwork = buildRegionalArchipelagoWaterNetwork;
 })();

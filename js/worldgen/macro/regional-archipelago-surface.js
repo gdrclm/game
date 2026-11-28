@@ -254,6 +254,7 @@
         const signed = new Float32Array(size);
         const inherited = new Float32Array(size);
         const mechanisms = new Uint8Array(size);
+        const bedWithoutCuttingProcess = new Map();
         const sampleBed = createRegionalBedSampler(bed, grid);
         const coastalBoundary = seafloor ? new Uint8Array(size) : null;
         const trace = chain.trailVector;
@@ -337,10 +338,14 @@
                 if (mechanisms[fine] === 0 && (signed[fine] > 0) !== (base > 0)) {
                     mechanisms[fine] = Math.abs(volcanic) > Math.max(Math.abs(fault), wave) ? 1
                         : Math.abs(fault) > wave ? 2 : 3;
+                    if (signed[fine] <= 0 && mechanisms[fine] !== 1) {
+                        const restored = Math.fround(mechanisms[fine] === 2 ? proposed - fault : proposed + wave);
+                        if (restored > 0) bedWithoutCuttingProcess.set(fine, restored);
+                    }
                 }
             }
         }
-        return { grid, signed, inherited, mechanisms, vents, ventByCell, coastalBoundary };
+        return { grid, signed, inherited, mechanisms, vents, ventByCell, coastalBoundary, bedWithoutCuttingProcess };
     }
 
     macro.buildRegionalArchipelagoSurface = buildRegionalArchipelagoSurface;

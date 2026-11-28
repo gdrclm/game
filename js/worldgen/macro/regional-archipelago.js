@@ -1,6 +1,43 @@
 (() => {
     const macro = window.Game.systems.worldgenMacro;
     const SEED_NAMESPACE = 'macro.regionalArchipelago.surface';
+    const CUT_MECHANISMS = { fault_fragment: 2, erosional_fragment: 3 };
+
+    function connectedLandAnchor(signed, width, start) {
+        if (!(signed[start] > 0)) return null;
+        const reached = new Set([start]);
+        let anchor = start;
+        for (const cell of reached) {
+            anchor = Math.min(anchor, cell);
+            macro.forEachCardinalNeighbor(cell, width, signed.length, neighbor => {
+                if (signed[neighbor] > 0) reached.add(neighbor);
+            });
+        }
+        return anchor;
+    }
+
+    function buildIslandContinuity(islands, surface) {
+        const byCell = new Map();
+        for (const island of islands) {
+            for (const [start, count] of island.landRuns) {
+                for (let offset = 0; offset < count; offset += 1) byCell.set(start + offset, island.islandId);
+            }
+        }
+        return islands.flatMap(({ islandId, physicalOrigin }) => {
+            const { restoredSeparationPath: path, mechanism } = physicalOrigin;
+            if (!path) return [];
+            const otherEnd = path.at(-1);
+            const otherIslandId = byCell.get(otherEnd);
+            if (otherIslandId === islandId || path.some(cell => surface.inherited[cell] <= 0)) return [];
+            const interior = path.slice(1, -1);
+            if (interior.some(cell => surface.mechanisms[cell] !== CUT_MECHANISMS[mechanism]
+                || !surface.bedWithoutCuttingProcess.has(cell))) return [];
+            return [{ islandId, otherLandAnchorCell: connectedLandAnchor(surface.signed, surface.grid.width, otherEnd),
+                ...(otherIslandId && { otherIslandId }), mechanism,
+                inheritedElevations: path.map(cell => surface.inherited[cell]),
+                elevationsWithoutCuttingProcess: interior.map(cell => surface.bedWithoutCuttingProcess.get(cell)) }];
+        });
+    }
 
     function buildRegionalArchipelago(input = {}) {
         const marine = input.marineCarving?.outputs?.fields;
@@ -75,6 +112,7 @@
             minimumApproximatedAreaCells,
             processAttempts,
             islandRecords,
+            continuityEvidence: buildIslandContinuity(islandRecords, surface),
             islandEnvironment: macro.buildRegionalIslandEnvironment(islandRecords, surface, input.climateEnvelope.outputs, bed, network),
             waterNetwork: network,
             summary: {
@@ -218,6 +256,25 @@
                 errors.push(...macro.validateRegionalIslandSurface(row, land, grid, signed));
             }
             islandLand.set(row.islandId, land);
+        }
+        if (value.continuityEvidence !== undefined) {
+            const records = new Map(value.islandRecords.map(row => [row.islandId, row]));
+            const seen = new Set();
+            const positive = sample => Number.isFinite(sample) && sample > 0;
+            if (!signed || !Array.isArray(value.continuityEvidence) || value.continuityEvidence.some(row => {
+                const origin = records.get(row?.islandId)?.physicalOrigin;
+                const path = origin?.restoredSeparationPath;
+                const invalid = !row || seen.has(row.islandId) || !CUT_MECHANISMS[row.mechanism]
+                    || origin?.mechanism !== row.mechanism || !Array.isArray(path) || path.length < 3
+                    || islandLand.get(row.islandId)?.has(path.at(-1))
+                    || (row.otherIslandId !== undefined && !islandLand.get(row.otherIslandId)?.has(path.at(-1)))
+                    || row.otherLandAnchorCell !== connectedLandAnchor(signed, grid.width, path.at(-1))
+                    || !Array.isArray(row.inheritedElevations) || row.inheritedElevations.length !== path.length
+                    || !Array.isArray(row.elevationsWithoutCuttingProcess) || row.elevationsWithoutCuttingProcess.length !== path.length - 2
+                    || !row.inheritedElevations.every(positive) || !row.elevationsWithoutCuttingProcess.every(positive);
+                if (!invalid) seen.add(row.islandId);
+                return invalid;
+            })) errors.push('Regional continuity evidence must resolve to a measured cut between two source-backed islands.');
         }
         if (Array.isArray(value.sourceMacroIslandIds)) {
             const separateIds = new Set(value.islandRecords.flatMap(row => row?.physicalOrigin?.macroIslandIds?.length === 1

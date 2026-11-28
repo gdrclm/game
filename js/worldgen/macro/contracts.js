@@ -63,6 +63,7 @@
         'marineGeometryVersion',
         'marineRouteSurvey',
         'plateContactProvenance',
+        'continentalCrust',
         'debugArtifacts'
     ]);
     const ROOT_ARRAY_KEYS = Object.freeze([
@@ -353,6 +354,7 @@
             ...(normalizedInput.marineGeometryVersion !== undefined && { marineGeometryVersion: normalizedInput.marineGeometryVersion }),
             ...(normalizedInput.marineRouteSurvey !== undefined && { marineRouteSurvey: cloneValue(normalizedInput.marineRouteSurvey) }),
             ...(normalizedInput.plateContactProvenance !== undefined && { plateContactProvenance: cloneValue(normalizedInput.plateContactProvenance) }),
+            ...(normalizedInput.continentalCrust !== undefined && { continentalCrust: cloneValue(normalizedInput.continentalCrust) }),
             debugArtifacts: isPlainObject(normalizedInput.debugArtifacts)
                 ? cloneValue(normalizedInput.debugArtifacts)
                 : {},
@@ -758,6 +760,7 @@
         for (const error of macro.validateEnvironmentalCoverage?.(candidate) || []) pushError(errors, error);
         for (const error of macro.validateRegionalArchipelago?.(candidate.regionalArchipelago, candidate) || []) pushError(errors, error);
         for (const error of macro.validateMarineRouteGeometry?.(candidate) || []) pushError(errors, error);
+        for (const error of macro.validateContinentalCrust?.(candidate) || []) pushError(errors, error);
         const contact = candidate.plateContactProvenance;
         if (contact !== undefined && (!isPlainObject(contact) || contact.selectionPolicy !== 'bounded_relief_support_v1'
             || !['nearestSeedGraphV1', 'sharedPlateRasterFacesV1'].includes(contact.model)

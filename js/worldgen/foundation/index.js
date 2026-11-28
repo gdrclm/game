@@ -46,6 +46,7 @@
                 throw new Error('New Phase 1 export lacks verified marine route geometry.');
             }
             if (!macroGeographyPackage.plateContactProvenance) throw new Error('New Phase 1 export lacks plate contact provenance.');
+            if (!macroGeographyPackage.continentalCrust) throw new Error('New Phase 1 export lacks spatial crust evidence.');
             if (macroGeographyPackage.macroSeed !== macroGeographySeed
                 || macroGeographyPackage.validationReport.isValid !== true
                 || macroGeographyHandoffPackage.validationSummary.isUsableDownstream !== true) {
