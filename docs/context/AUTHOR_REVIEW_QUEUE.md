@@ -16,6 +16,10 @@ The author approved conditional physical models and gameplay-facing scope priori
 8. **Worlds without mountain systems.** Seed `650853426` fails the minimum-one semantic rule in both 05-B and 05-C. Its signed geography contains no classified mountain cells or mountain belt candidates. Decide whether coastline, plains, hills and passages can support an admissible world in this case. [Rejected map and evidence](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
 9. **Worlds without a fully observed archipelago.** Seed `4267626835` has two continents and four smaller land bodies cut by the map edge. All six coastal access points open to one ocean component. No narrow wet transect up to 16.64 cells intersects the one sampled cross-continent route. Decide whether the map-window geography can support an admissible world when both the archipelago list and measured passage list are empty. [Rejected map and bounded survey](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
 
+## Proposed decision grouping after 05-C (not approval)
+
+Separate physical validity from expedition admission; evaluate optional mountain systems and truly empty measured chokepoints by actual consumer compatibility, while an unobserved archipelago cannot be presumed sufficient for 30 playable roles. Map-window absence is not global absence. Retain the hybrid as a bounded V1 approximation only with explicit author agreement; keep playable scale and crust rule as independent decisions. No fabricated physical records or hidden seed retries. [Decision sequence](NEXT_ENGINEERING_MILESTONE.md).
+
 ## Later gates (not current engineering)
 Culture, irony, everyday life, contradictions, rare historical narratives, detective evidence and material traces: Phase 3 onward. Exact production blocks 3–5 and final disease objective remain to reconcile; final local art needs approved reference materials. No generated history or gameplay claim before corresponding phases.
 

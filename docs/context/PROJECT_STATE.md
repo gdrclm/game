@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-C gameplay-facing sufficiency (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `9e1585c0751bc3de32e68cb4beedcef4cc529317`. [05-C sufficiency review](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46113026911).
+Current checkpoint: 05-C completed; author policy gate (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `9e1585c0751bc3de32e68cb4beedcef4cc529317`. [05-C sufficiency review](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46113026911).
 
 ## Current status
 
@@ -13,7 +13,7 @@ Current checkpoint: 05-C gameplay-facing sufficiency (28 November 2026), branch 
 
 ## Latest pinned verification
 
-On `9e1585c` and Node 22.23.5: 189/189 known exports, 49/49 mandatory and 34/34 checks. Both stress groups, edges, additional controls and restored cohorts pass. Fresh independent verification: 14/16. Deterministic repeats, Phase 0 audit, browser 5/5 and runtime 270/270, game boot and CI pass. Relative to 05-B, physical summaries and source measurements agree on all known worlds. Route references update dependent Phase 2 results, with phase hashes changed for 132 Phase 1 and 132 Phase 2 worlds. [Machine evidence](review/f8t/closure/prompt-05c-gameplay-sufficiency-verification.json). Two unchanged 05-B Phase 1 rejections require world admission policy: `650853426` has no mountain system; `4267626835` has neither an observed archipelago nor a measured narrow passage on its sampled route.
+On `9e1585c` and Node 22.23.5: 189/189 known exports, 49/49 mandatory and 34/34 checks. Both stress groups, edges, additional controls and restored cohorts pass. Fresh independent verification: 14/16; total 203/205 unique seeds. Deterministic repeats, Phase 0 audit, browser 5/5 and runtime 270/270, game boot and CI pass. Relative to 05-B, physical summaries and source measurements agree on all known worlds. Route references update dependent Phase 2 results, with phase hashes changed for 132 Phase 1 and 132 Phase 2 worlds. [Machine evidence](review/f8t/closure/prompt-05c-gameplay-sufficiency-verification.json). Two unchanged 05-B Phase 1 rejections require world admission policy: `650853426` has no mountain system; `4267626835` has neither an observed archipelago nor a measured narrow passage on its sampled route.
 
 ## Verified causal work
 
@@ -44,7 +44,7 @@ In the 189 known worlds, at least 30 connected physical bodies are available in 
 
 Wind-field discontinuities (137 and 180816365), rectilinear contacts/coasts, origin skew, geometric shelter vs attenuation and potential storage vs duration remain documented V1 approximations or future improvements; material downstream bias must not be dismissed merely because CI passes. Ship abilities, settlement budgets, actual migrations, alliances, individual outcomes and synchronized historical state belong to later phases. [Author direction](SETTLEMENT_MIGRATION_AND_TERRITORIAL_CONTINUITY.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md).
 
-F8/F9 still open. No Phase 3, historical generation, merge, deployment or author acceptance.
+05-C is complete; next action is explicit author policy, not repeating the completed physical review. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). F8/F9 still open. No Phase 3, historical generation, merge, deployment or author acceptance.
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 

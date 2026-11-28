@@ -53,7 +53,7 @@ Current engineering work only. Past iterations and measurements are preserved in
 
 - [x] F8-C / 05 G2, R1, R2: authoritative marine raster/graph validation and current-format survey integrity; measured path-local weather; canonical numerical axes distinct from readability calibration. 31/31 checks and all 173 prior exports preserved. [05 evidence](FOUNDATION_FINAL_CAUSAL_AUDIT.md)
 
-## Active technical work (do not restart completed milestones)
+## Completed 05-B / 05-C and remaining author gate (do not restart)
 
 The 05-B checkpoint follows two source fixes and a bounded deformation experiment. [05-B closure](FOUNDATION_RESIDUAL_GEOGRAPHY_CLOSURE.md)
 
@@ -66,7 +66,7 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] 05-C transport handoff: restore measured inlet crossings in route order; keep unrelated routes and weather controls stable. Verify positive, negative and fixed-input ablation checks.
 - [x] 05-C functional assessment: compare eight pairs of real maps, all four capacity diagnostics, independent water and climate measures, and Phase 2 axes. Test relief shelter at the wind-band boundary. [05-C sufficiency review](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md)
 - [x] 05-C pinned verification on `9e1585c`: 189/189 known, 49/49 mandatory, 34/34 checks, fresh 14/16, deterministic repeat, Chromium/runtime and CI. [Pinned evidence](review/f8t/closure/prompt-05c-gameplay-sufficiency-verification.json).
-- [ ] Resolve the fresh world admissibility evidence before final acceptance. [Independent cases](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
+- [ ] Resolve author policy for physical validity versus expedition admissibility, mountain-free maps, unobserved archipelago, and genuinely open networks. Retain 205 unique cases (203 exports) as known evidence before final acceptance. [Independent cases](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
 - [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust composition, minimum playable island scale and diversity of origin remain under author review. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
 
 - [ ] F8: author approval of physical coherence, scale of playable islands and explicit design decisions. [Queue](AUTHOR_REVIEW_QUEUE.md)
