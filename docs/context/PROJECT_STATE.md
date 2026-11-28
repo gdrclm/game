@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-D mandatory geography and macro island scale (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `1de9612ca9a0e84defab32368d6b4bad58cb19e6`. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46162761028).
+Current checkpoint: 05-D complete; numerical scale and admission policy gate (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `1de9612ca9a0e84defab32368d6b4bad58cb19e6`. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46162761028).
 
 ## Current status
 
@@ -13,7 +13,7 @@ Current checkpoint: 05-D mandatory geography and macro island scale (28 November
 
 ## Latest pinned verification
 
-On `1de9612` and Node 22.23.5, 203/205 known seeds with all 203 earlier phase hashes intact, 49/49 mandatory worlds and 34/34 required checks. The two known rejections recur deterministically with updated geography reasons. Independent 05-D holdout: 14/16 exports. Seeds 443909069 and 3341740965 repeat the prior one-continent rejection. Additional regressions, Phase 0 audit, browser 5/5 and runtime 270/270, game boot and CI pass. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
+On `1de9612` and Node 22.23.5, 203/205 known seeds with all 203 earlier phase hashes intact, 49/49 mandatory worlds and 34/34 required checks. The two known rejections recur deterministically with updated geography reasons. Independent 05-D holdout: 14/16 exports, total 217/221 unique tested seeds. Seeds 443909069 and 3341740965 repeat the prior one-continent rejection. Additional regressions, Phase 0 audit, browser 5/5 and runtime 270/270, game boot and CI pass. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
 ## Verified causal work
 
@@ -42,7 +42,7 @@ The isolated water and coastal inlet records carry physical evidence for future 
 
 - `4267626835` has two measured harbor inlets on unsampled port lanes, each disconnecting five already measured water links on the fixed raster. The sampled route is unchanged. This seed remains ineligible because there is no fully observed archipelago. `650853426` remains ineligible with zero mountains and six measured marine passages.
 - The strict foundation path requires a published maritime chokepoint backed by measured water geometry. The diagnostic reports missing geography by cause. Seed identity and attempt semantics are unchanged.
-- At 0.25 macro-cell area, real landfall and a dry interior leave 30 candidates in one measured network in 203/203 known exports. The proposed compact, typical and large ranges and the sensitivity to smaller stepping stones are documented for author review. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
+- At 0.25 macro-cell area, real landfall and a dry interior leave 30 candidates in one measured network in 217/217 accepted exports (203 prior +14 fresh). The proposed compact, typical and large ranges and the sensitivity to smaller stepping stones are documented for author review. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
 ## Explicit limitations / author gates
 
@@ -50,7 +50,7 @@ Macro island scale proposed in [05-D admission and scale](FOUNDATION_GEOGRAPHY_A
 
 Wind-field discontinuities (137 and 180816365), rectilinear contacts/coasts, origin skew, geometric shelter vs attenuation and potential storage vs duration remain documented V1 approximations or future improvements; material downstream bias must not be dismissed merely because CI passes. Ship abilities, settlement budgets, actual migrations, alliances, individual outcomes and synchronized historical state belong to later phases. [Author direction](SETTLEMENT_MIGRATION_AND_TERRITORIAL_CONTINUITY.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md).
 
-05-D technical work and the measured proposal are recorded. Numerical scale and seed selection policy remain open to explicit author decision. F8/F9 are open. Phase 3 and gameplay projection are outside this checkpoint. [Approved geography principles](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
+05-D technical work and the measured proposal are recorded. Static review: geographyAdmission.missingRequirements omits continent-count failure (both new rejects have empty list; semantic validation correctly rejects). Complete structured admission diagnostics before a selection consumer relies on them. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Numerical scale and seed selection policy remain open to explicit author decision. F8/F9 are open. Phase 3 and gameplay projection are outside this checkpoint. [Approved geography principles](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 
