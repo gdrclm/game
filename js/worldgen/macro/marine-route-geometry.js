@@ -176,11 +176,23 @@
         return alternative ? (alternative.waterTravelCells - edge.waterTravelCells) / edge.waterTravelCells : Infinity;
     }
 
-    function findCoastalInletPassages(topology, continentBodies, hybridGraph, routes, mask) {
+    function findCoastalInletPassages(topology, continentBodies, hybridGraph, routes, mask,
+        { allowUnsampledLanes = false } = {}) {
         if (!topology || !mask) return [];
         const { routesByEdge, activeLanes } = indexRouteLanes(hybridGraph, routes);
-        if (!activeLanes.length) return [];
-        const activePathCells = new Set(activeLanes.flatMap(edge => edge.waterPathCellIndices));
+        const active = surveyCoastalInlets(topology, continentBodies, mask, activeLanes, routesByEdge);
+        if (active.length || !allowUnsampledLanes) return active;
+
+        // The representative macro routes are a sample. A real inlet can
+        // separate other already measured water lanes between the same ports.
+        const unsampled = hybridGraph.edges.filter(edge => edge.waterPathCellIndices && !routesByEdge.has(edge.edgeId));
+        return surveyCoastalInlets(topology, continentBodies, mask, unsampled, routesByEdge)
+            .map(passage => ({ ...passage, surveyMode: 'port_network' }));
+    }
+
+    function surveyCoastalInlets(topology, continentBodies, mask, lanes, routesByEdge) {
+        if (!lanes.length) return [];
+        const activePathCells = new Set(lanes.flatMap(edge => edge.waterPathCellIndices));
         const ports = new Map(topology.ports.map(port => [port.waterCellIndex, port]));
         const terminals = [...ports.keys()];
         const sections = macro.buildCoastalInletSections(continentBodies, mask, activePathCells);
@@ -189,8 +201,8 @@
         for (const section of sections) {
             const blocked = new Set(section.restrictedCellIndices);
             if (terminals.some(cell => !macro.isOpenWaterTerminal(mask, cell, blocked))) continue;
-            const changes = measureChangedLanes(mask, activeLanes, blocked);
-            const disconnected = activeLanes.filter(edge => changes.has(edge.edgeId) && !changes.get(edge.edgeId).alternative);
+            const changes = measureChangedLanes(mask, lanes, blocked);
+            const disconnected = lanes.filter(edge => changes.has(edge.edgeId) && !changes.get(edge.edgeId).alternative);
             const lane = disconnected.find(({ waterPathCellIndices: path }) => [path[0], path.at(-1)]
                 .some(cell => ports.get(cell)?.continentId === section.continentId));
             if (!lane) continue;
@@ -214,7 +226,7 @@
                 seaEdgeId: lane.sourceGraphEdgeId,
                 hybridEdgeId: lane.edgeId,
                 affectedHybridEdgeIds: disconnected.map(edge => edge.edgeId),
-                routeIds: [...new Set(disconnected.flatMap(edge => routesByEdge.get(edge.edgeId)))].sort()
+                routeIds: [...new Set(disconnected.flatMap(edge => routesByEdge.get(edge.edgeId) || []))].sort()
             });
         }
         return passages;

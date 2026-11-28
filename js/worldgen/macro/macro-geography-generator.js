@@ -704,6 +704,27 @@
         );
     }
 
+    function describeGeographyAdmission(stageContext, geography) {
+        const topology = stageContext.connectivityGraph?.outputs?.intermediateOutputs?.coastalAccessTopology;
+        const passages = new Set([...(topology?.islandPassages || []), ...(topology?.coastalInletPassages || [])]
+            .map(passage => passage.passageId));
+        const recordLinks = stageContext.chokepoints?.outputs?.intermediateOutputs?.chokepointRecords?.recordLinks || [];
+        const measuredRecords = new Set(recordLinks.filter(link => passages.has(link.sourceReferenceId))
+            .map(link => link.chokepointId));
+        const measuredMaritimeChokepointIds = geography.chokepoints.filter(record => measuredRecords.has(record.chokepointId))
+            .map(record => record.chokepointId);
+        return {
+            mountainSystemCount: geography.mountainSystems.length,
+            archipelagoCount: geography.archipelagoRegions.length,
+            measuredMaritimeChokepointIds,
+            missingRequirements: [
+                ...(!geography.mountainSystems.length ? ['mountain_system'] : []),
+                ...(!geography.archipelagoRegions.length ? ['archipelago'] : []),
+                ...(!measuredMaritimeChokepointIds.length ? ['measured_maritime_chokepoint'] : [])
+            ]
+        };
+    }
+
     // Developer-only intervention; all upstream outputs and RNG are held fixed.
     function diagnoseMaritimeCounterfactual(stageContext) {
         function generate(value) {
@@ -836,6 +857,7 @@
             macroGeographyPackage: finalMacroGeographyPackage,
             macroGeographyHandoffPackage,
             endToEndDebugExport,
+            geographyAdmission: describeGeographyAdmission(stageContext, finalMacroGeographyPackage),
             downstreamIntegrationHook,
             stageOutputIndex: buildStageOutputIndex(stageBundles),
             ...(input.includeCausalDiagnostics === true

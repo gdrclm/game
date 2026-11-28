@@ -30,13 +30,18 @@
                 attachDebugToPackage: false,
                 includeCausalDiagnostics
             });
-            const { macroGeographyPackage, macroGeographyHandoffPackage, causalDiagnostics, endToEndDebugExport } = geography;
+            const { macroGeographyPackage, macroGeographyHandoffPackage, geographyAdmission,
+                causalDiagnostics, endToEndDebugExport } = geography;
             evidence = Object.freeze({
                 phase1Report: macroGeographyPackage.validationReport,
+                geographyAdmission,
                 ...(includeDebugArtifacts && { physicalWorldDebugBundle: endToEndDebugExport }),
                 ...(includeCausalDiagnostics && { maritime: causalDiagnostics })
             });
             phase1.assertMacroGeographyPackage(macroGeographyPackage, { requireSemanticCompleteness: true });
+            if (!geographyAdmission?.measuredMaritimeChokepointIds?.length) {
+                throw new Error('No measured maritime chokepoint supported by an existing water lane.');
+            }
             if (macroGeographyPackage.marineGeometryVersion !== 1 || !Array.isArray(macroGeographyPackage.marineRouteSurvey?.weatherByRoute)) {
                 throw new Error('New Phase 1 export lacks verified marine route geometry.');
             }

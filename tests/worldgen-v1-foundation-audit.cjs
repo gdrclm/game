@@ -239,8 +239,12 @@ function inspectGeometry(result) {
             const previous = section[index];
             return Math.max(Math.abs(cell % width - previous % width), Math.abs(Math.floor(cell / width) - Math.floor(previous / width))) === 1;
         }), passage.passageId);
-        assert(passage.corridorIds.length > 0 && passage.corridorIds.every(id =>
-            corridors.macroCorridors.find(corridor => corridor.corridorId === id)?.sourcePassageId === passage.passageId), passage.passageId);
+        if (passage.surveyMode === 'port_network') {
+            assert.equal(passage.routeIds.length + passage.corridorIds.length, 0, passage.passageId);
+        } else {
+            assert(passage.corridorIds.length > 0 && passage.corridorIds.every(id =>
+                corridors.macroCorridors.find(corridor => corridor.corridorId === id)?.sourcePassageId === passage.passageId), passage.passageId);
+        }
         if (coastalInlets.has(passage)) {
             const body = geometry(debug, 'continentBodies').continentBodies.find(row => row.recordDraft.continentId === passage.shoreContinentId);
             assert(body?.cellIndices.includes(shoreA) && body.cellIndices.includes(shoreB), passage.passageId);
@@ -253,7 +257,8 @@ function inspectGeometry(result) {
                     && body.shoreCellIndices.includes(shoreB)), passage.passageId);
         }
     }
-    assert(verifiedPassages.length >= 2, `Need two route-backed constrictions with measured detours, found ${verifiedPassages.length}`);
+    const routeBackedPassages = verifiedPassages.filter(passage => passage.routeIds.length > 0);
+    assert(routeBackedPassages.length >= 2, `Need two route-backed constrictions with measured detours, found ${routeBackedPassages.length}`);
     assert(corridorSummary.brittleCorridorCount >= 1 && corridorSummary.redundantCorridorCount >= 1, 'Need brittle and redundant corridors');
     assert.equal(result.diagnostics.maritime.status, 'pass', 'Maritime diagnostics lack supported cases');
 
@@ -411,6 +416,14 @@ function testHandoffs(result) {
         assert.throws(() => worldgenFoundation.runWorldGenFoundation(phase0Bundle.worldSeedProfile.worldSeed),
             error => error.name === 'FoundationGenerationError' && error.phase === 'phase1');
         assert(!phase2Called);
+        const geographyAdmission = { ...result.diagnostics.geographyAdmission,
+            measuredMaritimeChokepointIds: [], missingRequirements: ['measured_maritime_chokepoint'] };
+        macro.generateMacroGeographyEndToEnd = () => ({ ...result.phase1, geographyAdmission });
+        assert(geography.chokepoints.length > 0);
+        assert.throws(() => worldgenFoundation.runWorldGenFoundation(phase0Bundle.worldSeedProfile.worldSeed),
+            error => error.phase === 'phase1' && error.evidence.geographyAdmission === geographyAdmission
+                && /No measured maritime chokepoint/.test(error.message));
+        assert(!phase2Called);
     } finally {
         macro.generateMacroGeographyEndToEnd = generate;
         phase2.createPhase2Engine = phase2Engine;
@@ -439,7 +452,8 @@ function testHandoffs(result) {
     }
     return { invalidRootRejected: true, invalidCoverageRejected: true, unresolvedReferenceRejected: true,
         legacyIslandBoundsAccepted: true, tamperedIslandOverlapBlocked: true, invalidExportBlocked: true,
-        noPhase2AfterFailedPhase1: true, rejectedCandidateDiagnosticOnly: true };
+        noPhase2AfterFailedPhase1: true, unmeasuredChokepointsCannotAdmitWorld: true,
+        rejectedCandidateDiagnosticOnly: true };
 }
 
 let controlsRun = false;
@@ -505,8 +519,8 @@ for (const seed of seeds) {
                 repeatedFailureMatches = false;
             } catch (repeatError) {
                 repeatedFailureMatches = repeatError.phase === error.phase && repeatError.message === error.message
-                    && hash([repeatError.evidence?.phase1Report, repeatError.evidence?.phase2Report])
-                    === hash([evidence?.phase1Report, evidence?.phase2Report]);
+                    && hash([repeatError.evidence?.phase1Report, repeatError.evidence?.phase2Report, repeatError.evidence?.geographyAdmission])
+                    === hash([evidence?.phase1Report, evidence?.phase2Report, evidence?.geographyAdmission]);
             }
         }
         report.seeds.push({
@@ -514,6 +528,7 @@ for (const seed of seeds) {
             phase: error.phase || 'audit', message: error.message, issues: error.cause?.issues,
             repeatedFailureMatches,
             phase1Report: evidence?.phase1Report, phase2Failures: failedChecks(evidence?.phase2Report),
+            geographyAdmission: evidence?.geographyAdmission,
             maritime: evidence?.maritime
         });
         if (snapshots && evidence?.physicalWorldDebugBundle && !first) {

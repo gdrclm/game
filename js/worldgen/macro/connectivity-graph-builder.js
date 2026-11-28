@@ -2796,7 +2796,8 @@
             accessTopology, hybridConnectivityGraph, macroRoutes, mask
         );
         const coastalInletPassages = macro.findCoastalInletPassages(
-            accessTopology, continentBodies, hybridConnectivityGraph, macroRoutes, mask
+            accessTopology, continentBodies, hybridConnectivityGraph, macroRoutes, mask,
+            { allowUnsampledLanes: islandPassages.length === 0 }
         );
         const passages = [...islandPassages, ...coastalInletPassages];
         const macroCorridors = buildMacroCorridors(macroRoutes, hybridConnectivityGraph, routeCostSurface, passages,

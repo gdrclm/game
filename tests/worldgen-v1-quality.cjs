@@ -149,7 +149,7 @@ function verifyCoastalInletFixture(macro) {
     const width = 64;
     const height = 48;
     const cell = (x, y) => y * width + x;
-    const survey = open => {
+    const survey = (open, sampled = true, allowUnsampledLanes = false) => {
         const values = new Array(width * height).fill(0);
         const land = [];
         for (let y = 15; y <= 22; y += 1) {
@@ -165,16 +165,25 @@ function verifyCoastalInletFixture(macro) {
             { nodeId: 'outside', waterCellIndex: cell(22, 26), seaRegionId: 'sea' }];
         const edges = macro.buildMarineAccessEdges(ports, mask, () => 'marine');
         const [edge] = edges;
-        const routes = { candidateRoutes: [{ routeId: 'route', edgePathIds: [edge.edgeId] }] };
+        const routes = { candidateRoutes: sampled ? [{ routeId: 'route', edgePathIds: [edge.edgeId] }] : [] };
         const bodies = [{ recordDraft: { continentId: 'cont' }, cellIndices: land }];
-        return macro.findCoastalInletPassages({ ports }, bodies, { edges }, routes, mask);
+        return macro.findCoastalInletPassages({ ports }, bodies, { edges }, routes, mask, { allowUnsampledLanes });
     };
     const [inlet] = survey(false);
     assert(inlet);
     assert.equal(inlet.bypassTravelCells, null);
     assert.deepEqual(Array.from(inlet.routeIds), ['route']);
     assert.equal(survey(true).length, 0, 'Redundant open coast cannot be classified as a separating inlet');
-    return { inletSeparatesReachableTerminals: true, redundantOpenCoastHasNoInlet: true };
+    assert.equal(survey(false, false).length, 0);
+    const [portInlet] = survey(false, false, true);
+    assert.equal(portInlet.surveyMode, 'port_network');
+    assert.equal(portInlet.seaEdgeId, inlet.seaEdgeId);
+    assert.deepEqual(portInlet.restrictedCellIndices, inlet.restrictedCellIndices);
+    assert.equal(portInlet.bypassTravelCells, null);
+    assert.equal(portInlet.routeIds.length, 0);
+    assert.equal(survey(true, false, true).length, 0, 'An unsampled open coast must remain open');
+    return { inletSeparatesReachableTerminals: true, redundantOpenCoastHasNoInlet: true,
+        unsampledLaneUsesTheSamePhysicalClosureWithNoRouteBinding: true };
 }
 
 function verifyCoastalAccessFixture(macro) {
