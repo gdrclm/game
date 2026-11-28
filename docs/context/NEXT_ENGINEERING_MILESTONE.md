@@ -2,6 +2,10 @@
 
 Branch worldgen/v1-foundation-closure. Verify HEAD. Baseline tested program 9e1585c0751bc3de32e68cb4beedcef4cc529317, CI 46113026911, 203/205 unique exports (189/189 previous +14/16 fresh), 49/49 mandatory and 34/34 checks. Recommended High / Standard. Phase 0–2 only. Read AGENTS.md, PLANS.md, PROJECT_STATE, AUTHOR_REVIEW_QUEUE, WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE, WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY, WORLDGEN_NUMERICAL_CAUSAL_FOUNDATION, Phase 1 contracts, GDD and craft rules. [05-C evidence](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md).
 
+## Verified 05-D checkpoint
+
+Program `1de9612` preserves all 203 earlier exports. Seed `650853426` remains ineligible for lack of mountains. On `4267626835` a coverage correction measures two port-network inlets and the remaining reason is the absence of a supported archipelago. Fresh 14/16. The measured macro scale proposal and optional bounded seed selection require explicit author decisions before a new threshold or selection mode. The charter below records 05-D scope. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
+
 ## Author decisions (approved, 2026-11-28)
 Mountains mandatory; maritime chokepoints mandatory; retain current canonical tectonic hybrid with extensibility; determine playable island scale now at macro level. G1 policy accepted as V1 approximation, no replacement experiment. Exact scale, seed admission/retry algorithm and continental substrate/count changes not approved.
 

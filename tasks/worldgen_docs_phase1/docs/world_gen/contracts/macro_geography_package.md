@@ -122,6 +122,8 @@ New foundation exports use `marineGeometryVersion: 1`. `marineRouteGeometry` ret
 
 `macroRoutes[].through` inserts a measured island passage or coastal inlet by its first crossing along the sampled route when that crossing is on the water path and the corresponding corridor closure raises total route cost or blocks that route. A water leg can be physically disconnected while the full route still has an alternative through another port. The waypoint sequence states the measured dependence. It supplies no calendar or navigation rule for a particular vessel.
 
+Current foundation admission also requires a published chokepoint linked to an island passage or coastal inlet actually measured on the water network. When sampled routes provide no such location, the inlet survey can examine existing unsampled port-to-port lanes. It uses the same signed shores, width bound and closure test, with all port cells open and the affected water terminals disconnected. A passage observed only on these lanes has no sampled-route or corridor reference. The end-to-end generator reports the measured chokepoint IDs and missing geography requirements in `geographyAdmission`, outside the package and handoff. Rejected candidates keep the original seed.
+
 `plateContactProvenance` records the selected contact model and the bounded relief-support selection policy. It identifies the source of the resulting surface for comparison and replay. Its values do not assign crust composition or represent historical stages.
 
 ### Regional archipelago

@@ -53,7 +53,7 @@ Current engineering work only. Past iterations and measurements are preserved in
 
 - [x] F8-C / 05 G2, R1, R2: authoritative marine raster/graph validation and current-format survey integrity; measured path-local weather; canonical numerical axes distinct from readability calibration. 31/31 checks and all 173 prior exports preserved. [05 evidence](FOUNDATION_FINAL_CAUSAL_AUDIT.md)
 
-## Completed 05-B / 05-C and next 05-D (do not restart)
+## Completed 05-B, 05-C and 05-D
 
 The 05-B checkpoint follows two source fixes and a bounded deformation experiment. [05-B closure](FOUNDATION_RESIDUAL_GEOGRAPHY_CLOSURE.md)
 
@@ -67,8 +67,10 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] 05-C functional assessment: compare eight pairs of real maps, all four capacity diagnostics, independent water and climate measures, and Phase 2 axes. Test relief shelter at the wind-band boundary. [05-C sufficiency review](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md)
 - [x] 05-C pinned verification on `9e1585c`: 189/189 known, 49/49 mandatory, 34/34 checks, fresh 14/16, deterministic repeat, Chromium/runtime and CI. [Pinned evidence](review/f8t/closure/prompt-05c-gameplay-sufficiency-verification.json).
 - [x] Author policy: mountain systems and maritime chokepoints mandatory; macro island scale determined before closure. [Decision](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
-- [ ] 05-D A: classify and resolve coverage defects or explicitly record admission failures at 650853426 and 4267626835. Retain all 205 cases; no hidden retries.
-- [ ] 05-D B: measure and propose numerical macro scale using actual connected island capacity, shape and access; obtain numerical approval before enforcing a new threshold. [Independent cases](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
+- [x] 05-D A: measure two previously missed bay entrances on existing port lanes on 4267626835. The sample, routes and signed raster remain constant. Record the remaining archipelago rejection and the genuine mountain-free rejection on 650853426. Preserve the negative controls.
+- [x] 05-D B: measure 203 known exports and the new holdout for scale, footprint shape, true access and connected candidate diversity. Record a numerical proposal. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
+- [x] 05-D verification on `1de9612`: 203/205 with all 203 exports byte-identical by phase hash, 49/49 mandatory and 34/34 checks. Independent 14/16, repeat stability on the designated cohorts, Phase 0, Chromium and CI.
+- [ ] Author decision: approve or amend the numerical macro island proposal and decide whether to permit an explicit bounded seed-selection mode. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 - [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust composition, minimum playable island scale and diversity of origin remain under author review. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
 
 - [ ] F8: author approval of physical coherence, scale of playable islands and explicit design decisions. [Queue](AUTHOR_REVIEW_QUEUE.md)
