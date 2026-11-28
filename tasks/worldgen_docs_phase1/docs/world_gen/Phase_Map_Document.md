@@ -217,6 +217,8 @@ It must already encode the future possibility of empire, trade, isolation, coali
 
 ---
 
+Author direction (2026-11-28): admitted V1 worlds require physical mountain systems and measured maritime chokepoints; retain the current extensible tectonic hybrid. Determine playable island macro scale before Phase 0–2 closure, using measured connected geography. Exact numeric threshold remains to be approved. [Direction](../../../../docs/context/WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
+
 ## PHASE 2 — PRESSURE & ENVIRONMENTAL RHYTHM GENERATOR
 
 ### Purpose

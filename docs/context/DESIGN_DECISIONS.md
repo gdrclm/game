@@ -14,6 +14,7 @@ Labels: AUTHOR = explicit author direction in available discussion; CONTRACT = r
 | AUTHOR | Earlier physical landscape states and tectonic changes can leave causal material, historical and cultural traces across generations | Static-only conceptual world, fabricated prehistoric witnesses, legends treated as canonical physical truth |
 | AUTHOR | Turn-based detective strategy; high-precision independently meaningful physical inputs enable future gameplay systems | Reduce physical detail to decorative map/lore or replace useful source measurements with coarse labels solely because consumers are not yet implemented |
 | AUTHOR | Gameplay-facing physical sufficiency: coherent conditional numerical models, deep strategic/historical consequences, limited erosion detail | Scientific realism as an independent goal; deep realistic excavation/geological investigation as a current pillar; loss of useful causal data |
+| AUTHOR | V1 admitted worlds require physical mountain systems and measured maritime chokepoints; retain current tectonic hybrid; settle playable island macro scale before foundation closure | Empty mandatory geography, fabricated records, premature tectonic replacement, defer scale to local realization |
 | CONTRACT | Full causal sequence 0–26 with bridge 17.5; reduce density in V1 | Skip religion, mentality, memory or history to get playable islands faster |
 | CONTRACT | Phase 17.5 translates established history into gameplay-facing biases | Late runtime invents why island/merchant/ruin exists |
 | CONTRACT | Social states via existing/scoped narrative channels, debug separately | Automatic liar/trust icons, hover overlays, new UX without approval |
@@ -55,3 +56,7 @@ The author emphasizes turn-based detective strategy and the value of highly prec
 ## Author clarification — gameplay-facing physical sufficiency (2026-11-28)
 
 The author accepts conditional physical quantities in a 2D game, rejects deep realistic excavation/geological investigation as the intended gameplay direction, and requested recording the gameplay-based Phase 1–2 prioritization. [Scope and working criteria](WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY.md). Preserve numerical causality and existing data; defer unsupported simulation depth. Does not approve the existing hybrid, change continent or island scale contracts, or grant F8/F9 acceptance.
+
+## Author decision — mandatory geography and macro island scale (2026-11-28)
+
+Author explicitly selected mandatory mountains, mandatory maritime chokepoints, retaining the current extensible tectonic model, and determining playable island size at macro level now. [Approved principles and implementation boundary](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). G1 policy accepted; not a universal physical correctness claim. Numerical scale and admission/retry behavior remain to be designed and reviewed, no F8/F9 approval inferred. 05-D is next.

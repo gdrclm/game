@@ -49,3 +49,6 @@ Produce actual generated diagnostic exports and an accessible read-only atlas or
 
 ## Report
 In Russian: accomplished scope, before/after metrics, exact tested counts and failures, phase field/feature coverage matrix, links to real maps and causal cases, remaining technical blockers and author decisions. Include next safe action. If blocked by execution budget, commit/preserve a safe checkpoint and report what was not run. 
+
+## Author decision after 05-C (2026-11-28)
+Mandatory mountain systems and measured maritime chokepoints; retain canonical extensible V1 tectonic hybrid; determine playable island macro scale before F8/F9. [Direction](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md) · [05-D](NEXT_ENGINEERING_MILESTONE.md). No relaxation of required records, fake geography, hidden retries or automatic acceptance. Exact numerical scale is not approved yet.

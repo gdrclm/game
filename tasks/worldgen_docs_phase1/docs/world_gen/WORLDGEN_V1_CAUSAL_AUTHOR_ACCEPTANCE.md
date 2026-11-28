@@ -80,3 +80,7 @@ Apply [author direction](../../../../docs/context/WORLDGEN_NUMERICAL_CAUSAL_FOUN
 ## Gameplay-facing physical sufficiency (author direction, 2026-11-28)
 
 Apply [scope and criteria](../../../../docs/context/WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY.md). Assess meaningful route, resource, physical, strategic and history-facing differences rather than scientific realism alone. Conditional coherent values are allowed; preserve independent data and contract invariants. Deep excavation/geological investigation is not a current pillar. Deferring additional physics does not waive demonstrated critical defects or author gates. Reopen causal owners when future consumers require them.
+
+## Author-confirmed mandatory geography and macro scale
+
+Mountains and measured maritime bottlenecks are required in admitted V1 worlds. Retain documented hybrid as accepted bounded V1 policy, not proof of universal physical accuracy. Determine macro island size now using connected capacity, footprint and access evidence before closing Phase 0–2. Exact thresholds and admission/retry semantics need explicit decision; no fabricated structures, no hidden seed retries or counting rejected worlds as successful exports. [Direction](../../../../docs/context/WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).

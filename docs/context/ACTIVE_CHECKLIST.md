@@ -53,24 +53,26 @@ Current engineering work only. Past iterations and measurements are preserved in
 
 - [x] F8-C / 05 G2, R1, R2: authoritative marine raster/graph validation and current-format survey integrity; measured path-local weather; canonical numerical axes distinct from readability calibration. 31/31 checks and all 173 prior exports preserved. [05 evidence](FOUNDATION_FINAL_CAUSAL_AUDIT.md)
 
-## Completed 05-B / 05-C and remaining author gate (do not restart)
+## Completed 05-B / 05-C and next 05-D (do not restart)
 
 The 05-B checkpoint follows two source fixes and a bounded deformation experiment. [05-B closure](FOUNDATION_RESIDUAL_GEOGRAPHY_CLOSURE.md)
 
 - [x] 05-B A: preserve the signed isolated inland water at `813476365`, its local climate samples, catchments and ordinary/low-season source budgets. Closed-shore and boundary-water counterfactuals pass.
 - [x] 05-B B: measure the previously missed island transect and two continental inlets at `3224355349`. Original routes remain measured on the same surface. Require independent rerouting or disconnection evidence and open terminal access. Open-coast negative control passes.
 - [x] 05-B C experiment: implement and test a common clipped contact carrier, normal motion, shear and ridge orientation under fixed kinematics. Retain the diagnostic entry.
-- [ ] G1 canonical policy: preserve the verified hybrid and the existing ablation controls. The 05-B candidate fails the current replacement review on functional evidence. Author judgment remains open.
+- [x] G1 canonical policy: author accepted retaining current extensible hybrid on 2026-11-28. Preserve its limitations, provenance, experimental candidate and ablation controls; not a physical defect resolution claim.
 - [x] 05-B pinned verification: 189/189 known exports, 187/187 prior exports, 49/49 mandatory worlds with 34/34 checks, deterministic repeats, Phase 0 audit, Chromium/runtime and CI. [Pinned evidence](review/f8t/closure/prompt-05b-residual-geography-verification.json)
 
 - [x] 05-C transport handoff: restore measured inlet crossings in route order; keep unrelated routes and weather controls stable. Verify positive, negative and fixed-input ablation checks.
 - [x] 05-C functional assessment: compare eight pairs of real maps, all four capacity diagnostics, independent water and climate measures, and Phase 2 axes. Test relief shelter at the wind-band boundary. [05-C sufficiency review](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md)
 - [x] 05-C pinned verification on `9e1585c`: 189/189 known, 49/49 mandatory, 34/34 checks, fresh 14/16, deterministic repeat, Chromium/runtime and CI. [Pinned evidence](review/f8t/closure/prompt-05c-gameplay-sufficiency-verification.json).
-- [ ] Resolve author policy for physical validity versus expedition admissibility, mountain-free maps, unobserved archipelago, and genuinely open networks. Retain 205 unique cases (203 exports) as known evidence before final acceptance. [Independent cases](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
+- [x] Author policy: mountain systems and maritime chokepoints mandatory; macro island scale determined before closure. [Decision](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
+- [ ] 05-D A: classify and resolve coverage defects or explicitly record admission failures at 650853426 and 4267626835. Retain all 205 cases; no hidden retries.
+- [ ] 05-D B: measure and propose numerical macro scale using actual connected island capacity, shape and access; obtain numerical approval before enforcing a new threshold. [Independent cases](FOUNDATION_GAMEPLAY_SUFFICIENCY_REVIEW.md#закреплённая-проверка)
 - [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust composition, minimum playable island scale and diversity of origin remain under author review. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
 
 - [ ] F8: author approval of physical coherence, scale of playable islands and explicit design decisions. [Queue](AUTHOR_REVIEW_QUEUE.md)
 - [ ] F9: final reconciliation of contracts, code, evidence and phase readiness. Explicit approval before Phase 3 or merge.
 
 ## Boundaries
-No Phase 3, new history or player runtime integration before their respective gates. Do not change main. One archipelago and 30 V1 playable roles are existing scope; the physical candidate threshold is advisory. [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md) · [Current state](PROJECT_STATE.md).
+No Phase 3, new history or player runtime integration before their respective gates. Do not change main. One archipelago and 30 V1 playable roles are existing scope; the existing diagnostic thresholds remain advisory until the author approves the measured macro scale. [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md) · [Current state](PROJECT_STATE.md).
