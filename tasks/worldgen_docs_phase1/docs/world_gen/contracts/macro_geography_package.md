@@ -168,3 +168,7 @@ A volcanic satellite records the `primaryRegionalVentId` attributed to the most 
 ### Author-confirmed V1 geography policy (2026-11-28)
 
 The mandatory minimum-one mountain system and measured maritime chokepoint requirements remain in force; no fictitious records or lowering existing minima to admit unsuitable geography. Preserve actual archipelago and remaining structural requirements. Retain canonical hybrid contact model with its recorded limitations. Macro island scale must be established before foundation acceptance; the existing diagnostic area thresholds are not yet approved playable minima. See [author direction](../../../../../docs/context/WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). No executable contract/cardinality change in this documentation update.
+
+### Author direction after 05-D (pending executable contract extension)
+
+Admitted V1 worlds must have >=2 distinct continent-sized bodies AND independently supported modeled continental crust; existing area-only validation is insufficient for this new requirement. Keep current minimum area and contact hybrid; design spatial crust support at source, not post-hoc plate relabeling. Island sizes follow physical formation and plausible ancestry rather than composition quotas; macro eligibility is a separate measured rule, numeric threshold pending. Selection until success belongs to the foundation orchestration layer, strict replay remains. [Direction](../../../../../docs/context/WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). No schema implementation claimed by this update.

@@ -52,3 +52,6 @@ In Russian: accomplished scope, before/after metrics, exact tested counts and fa
 
 ## Author decision after 05-C (2026-11-28)
 Mandatory mountain systems and measured maritime chokepoints; retain canonical extensible V1 tectonic hybrid; determine playable island macro scale before F8/F9. [Direction](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md) · [05-D](NEXT_ENGINEERING_MILESTONE.md). No relaxation of required records, fake geography, hidden retries or automatic acceptance. Exact numerical scale is not approved yet.
+
+## Latest author scope after 05-D
+Causal island sizes (tectonics, latitude-mediated processes as working interpretation, plausible physical ancestry), at least two continent-sized bodies with independent modeled continental crust support, selection until success without arbitrary attempt cap. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) · [05-E](NEXT_ENGINEERING_MILESTONE.md). Keep strict replay, existing mandatory geography and current contact hybrid. No numeric calibration approval implied.

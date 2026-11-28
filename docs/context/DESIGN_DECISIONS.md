@@ -15,6 +15,7 @@ Labels: AUTHOR = explicit author direction in available discussion; CONTRACT = r
 | AUTHOR | Turn-based detective strategy; high-precision independently meaningful physical inputs enable future gameplay systems | Reduce physical detail to decorative map/lore or replace useful source measurements with coarse labels solely because consumers are not yet implemented |
 | AUTHOR | Gameplay-facing physical sufficiency: coherent conditional numerical models, deep strategic/historical consequences, limited erosion detail | Scientific realism as an independent goal; deep realistic excavation/geological investigation as a current pillar; loss of useful causal data |
 | AUTHOR | V1 admitted worlds require physical mountain systems and measured maritime chokepoints; retain current tectonic hybrid; settle playable island macro scale before foundation closure | Empty mandatory geography, fabricated records, premature tectonic replacement, defer scale to local realization |
+| AUTHOR | Island sizes arise from tectonics, latitude-related processes (working interpretation) and plausible physical history; minimum two continental-crust-supported continents; select seeds until success | Size quotas or post-hoc resizing, area-only oceanic continents, arbitrary retry cap or hidden substitution |
 | CONTRACT | Full causal sequence 0–26 with bridge 17.5; reduce density in V1 | Skip religion, mentality, memory or history to get playable islands faster |
 | CONTRACT | Phase 17.5 translates established history into gameplay-facing biases | Late runtime invents why island/merchant/ruin exists |
 | CONTRACT | Social states via existing/scoped narrative channels, debug separately | Automatic liar/trust icons, hover overlays, new UX without approval |
@@ -60,3 +61,7 @@ The author accepts conditional physical quantities in a 2D game, rejects deep re
 ## Author decision — mandatory geography and macro island scale (2026-11-28)
 
 Author explicitly selected mandatory mountains, mandatory maritime chokepoints, retaining the current extensible tectonic model, and determining playable island size at macro level now. [Approved principles and implementation boundary](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). G1 policy accepted; not a universal physical correctness claim. Numerical scale and admission/retry behavior remain to be designed and reviewed, no F8/F9 approval inferred. 05-D is next.
+
+## Author decision — causal scale, continental crust and selection until success (2026-11-28)
+
+Author explicitly requires causal island sizes linked to tectonics, «эваторности» (working interpretation: latitude/equatorial conditions), plausible historical separation, seed attempts until success and at least two continents with a separate continental crust requirement. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). Supersedes 05-D size-composition targets, area-only admission and four-attempt proposal. Exact numerical size/crust calibration remains open; strict diagnostic replay retained as engineering approach. No F8/F9 approval.

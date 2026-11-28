@@ -32,6 +32,8 @@ Read AGENTS.md, PLANS.md, [PROJECT_STATE.md](PROJECT_STATE.md), [ACTIVE_CHECKLIS
 
 [Mandatory V1 geography and island macro scale](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md) — latest author decisions and 05-D boundary; mandatory mountains and maritime chokepoints, accepted extensible hybrid, macro scale now (numeric approval pending).
 
+[Causal island scale, crust and admission](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) — latest author requirement superseding 05-D composition targets, area-only continental acceptance and fixed retry cap; 05-E work.
+
 ## Conflict resolution
 Latest explicit author decision takes precedence for design, subject to documenting contract consequences; official contracts for interface semantics; executable tests and observed outputs for actual state. The older runtime roadmap has a separate phase numbering from WorldGen. Do not conflate them. Old prompt packs and completed checklists are not proof of runtime readiness. If a contradiction changes game design or historical causality, flag it instead of silently choosing. Existing GDD/craft docs may predate the diagnosis and worldgen expansion; keep relevant mechanics, don't assume all old final-goal language is current.
 

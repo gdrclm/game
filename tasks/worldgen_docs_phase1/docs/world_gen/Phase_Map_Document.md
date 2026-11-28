@@ -219,6 +219,8 @@ It must already encode the future possibility of empire, trade, isolation, coali
 
 Author direction (2026-11-28): admitted V1 worlds require physical mountain systems and measured maritime chokepoints; retain the current extensible tectonic hybrid. Determine playable island macro scale before Phase 0–2 closure, using measured connected geography. Exact numeric threshold remains to be approved. [Direction](../../../../docs/context/WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
 
+Latest author clarification after 05-D: minimum two continent-sized bodies with independent continental-crust support; island size is caused by tectonics, latitude-related processes (working interpretation) and plausible physical ancestry, not size quotas. Determine macro eligibility separately; new-world selection until success belongs to foundation orchestration, strict replay retained. [Direction](../../../../docs/context/WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md).
+
 ## PHASE 2 — PRESSURE & ENVIRONMENTAL RHYTHM GENERATOR
 
 ### Purpose

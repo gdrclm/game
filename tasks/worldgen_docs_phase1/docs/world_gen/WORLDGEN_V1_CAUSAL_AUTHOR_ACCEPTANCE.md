@@ -84,3 +84,7 @@ Apply [scope and criteria](../../../../docs/context/WORLDGEN_GAMEPLAY_PHYSICAL_S
 ## Author-confirmed mandatory geography and macro scale
 
 Mountains and measured maritime bottlenecks are required in admitted V1 worlds. Retain documented hybrid as accepted bounded V1 policy, not proof of universal physical accuracy. Determine macro island size now using connected capacity, footprint and access evidence before closing Phase 0–2. Exact thresholds and admission/retry semantics need explicit decision; no fabricated structures, no hidden seed retries or counting rejected worlds as successful exports. [Direction](../../../../docs/context/WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
+
+## Causal island size and crust admission (05-E)
+
+Verify size/shape changes with controlled physical causes and supported ancestry/transition evidence, no forced composition profiles. Reject purely oceanic continent-sized bodies under independent modeled crust criterion, verify two distinct supported continents. Test deterministic selection through more than four expected rejects to a valid world, strict replay, no duplicate seeds, interruption/resume and fail-fast on integrity defects. Report strict acceptance separately from successful selection. Exact numerical calibration remains subject to review. [Direction](../../../../docs/context/WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md).

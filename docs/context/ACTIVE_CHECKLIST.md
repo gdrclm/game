@@ -70,9 +70,11 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] 05-D A: measure two previously missed bay entrances on existing port lanes on 4267626835. The sample, routes and signed raster remain constant. Record the remaining archipelago rejection and the genuine mountain-free rejection on 650853426. Preserve the negative controls.
 - [x] 05-D B: measure 203 known exports and the new holdout for scale, footprint shape, true access and connected candidate diversity. Record a numerical proposal. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 - [x] 05-D verification on `1de9612`: 203/205 with all 203 exports byte-identical by phase hash, 49/49 mandatory and 34/34 checks. Independent 14/16, repeat stability on the designated cohorts, Phase 0, Chromium and CI.
-- [ ] Author decision: approve or amend the numerical macro island proposal, continent area/count policy, and whether to permit an explicit bounded seed-selection mode. Total evidence 217/221.
+- [x] Author policy after 05-D: causal island sizes, at least two continents with independent continental crust requirement, seed selection until success. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md).
+- [ ] 05-E1: measure and establish causal scale/physical ancestry and continental-crust carrier; numerical calibration, source support and regression evidence.
+- [ ] 05-E2: implement selection until success with deterministic distinct seeds, explicit attempt history/cancellation/resume, complete structured admission and non-retryable errors. Retain strict replay and report strict vs selection metrics.
 - [ ] Complete structured admission reasons for continent-count failure before any selection consumer uses them; preserve correct semantic rejection. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
-- [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust composition, minimum playable island scale and diversity of origin remain under author review. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
+- [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust support now mandatory; exact numeric criterion, causal scale and functional diversity remain to verify. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
 
 - [ ] F8: author approval of physical coherence, scale of playable islands and explicit design decisions. [Queue](AUTHOR_REVIEW_QUEUE.md)
 - [ ] F9: final reconciliation of contracts, code, evidence and phase readiness. Explicit approval before Phase 3 or merge.

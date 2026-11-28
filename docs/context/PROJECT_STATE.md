@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-D complete; numerical scale and admission policy gate (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `1de9612ca9a0e84defab32368d6b4bad58cb19e6`. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46162761028).
+Current checkpoint: 05-D complete; 05-E causal scale, crust and selection approved in principle (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `1de9612ca9a0e84defab32368d6b4bad58cb19e6`. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46162761028).
 
 ## Current status
 
@@ -41,16 +41,16 @@ The isolated water and coastal inlet records carry physical evidence for future 
 ## 05-D outcome
 
 - `4267626835` has two measured harbor inlets on unsampled port lanes, each disconnecting five already measured water links on the fixed raster. The sampled route is unchanged. This seed remains ineligible because there is no fully observed archipelago. `650853426` remains ineligible with zero mountains and six measured marine passages.
-- The strict foundation path requires a published maritime chokepoint backed by measured water geometry. The diagnostic reports missing geography by cause. Seed identity and attempt semantics are unchanged.
+- The strict foundation path requires a published maritime chokepoint backed by measured water geometry. The diagnostic reports missing geography by cause. Seed identity and attempt semantics were unchanged in 05-D; new selection-until-success policy not implemented yet.
 - At 0.25 macro-cell area, real landfall and a dry interior leave 30 candidates in one measured network in 217/217 accepted exports (203 prior +14 fresh). The proposed compact, typical and large ranges and the sensitivity to smaller stepping stones are documented for author review. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
 ## Explicit limitations / author gates
 
-Macro island scale proposed in [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md). Two second large land bodies lie on oceanic-labelled plates under the current area rule. A crust or continent-count change remains a separate decision.
+Macro island scale proposed in [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md). Two second large land bodies lie on oceanic-labelled plates under the current area rule. Author now requires at least two continent-sized bodies with independent continental-crust support; current area-only implementation is insufficient for the new direction.
 
 Wind-field discontinuities (137 and 180816365), rectilinear contacts/coasts, origin skew, geometric shelter vs attenuation and potential storage vs duration remain documented V1 approximations or future improvements; material downstream bias must not be dismissed merely because CI passes. Ship abilities, settlement budgets, actual migrations, alliances, individual outcomes and synchronized historical state belong to later phases. [Author direction](SETTLEMENT_MIGRATION_AND_TERRITORIAL_CONTINUITY.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md).
 
-05-D technical work and the measured proposal are recorded. Static review: geographyAdmission.missingRequirements omits continent-count failure (both new rejects have empty list; semantic validation correctly rejects). Complete structured admission diagnostics before a selection consumer relies on them. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Numerical scale and seed selection policy remain open to explicit author decision. F8/F9 are open. Phase 3 and gameplay projection are outside this checkpoint. [Approved geography principles](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
+05-D technical work and the measured proposal are recorded. Static review: geographyAdmission.missingRequirements omits continent-count failure (both new rejects have empty list; semantic validation correctly rejects). Complete structured admission diagnostics before a selection consumer relies on them. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Author now requires causal sizes (not quotas), continental-crust support and selection until success. Numerical crust/size criteria and concrete implementation remain open. [Latest direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). F8/F9 are open. Phase 3 and gameplay projection are outside this checkpoint. [Approved geography principles](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 
