@@ -55,6 +55,7 @@
 - `isolatedInlandWater`
 - `marineRouteGeometry`, `marineGeometryVersion` and `marineRouteSurvey`
 - `plateContactProvenance`
+- `continentalCrust`
 - `debugArtifacts`
 
 ## Physical outputs
@@ -126,6 +127,12 @@ Current foundation admission also requires a published chokepoint linked to an i
 
 `plateContactProvenance` records the selected contact model and the bounded relief-support selection policy. It identifies the source of the resulting surface for comparison and replay. Its values do not assign crust composition or represent historical stages.
 
+### Continental material carrier
+
+`continentalCrust` version 1 is an additive Phase 1 source. New foundation generation requires the carrier. Packages predating it can omit the field. `inherited_crust_endmembers_v1` retains the typed continental and oceanic plate-seed IDs and coordinates before relief. Mixed plate seeds contribute no pure endmember. At each cell, let `dC` and `dO` be Euclidean distances to the nearest respective endmembers. Continental affinity is `dO / (dC + dO)`, with equal distances transitional and a single available endmember fully supporting its material. Absent endmembers of both kinds give neutral affinity. Values above one half have continental support. The affinity is a dimensionless spatial proxy and does not specify thickness, composition measurements, uplift, or a geological date.
+
+`landRuns` encodes the final signed surface's positive cells as ordered, nonoverlapping [start, length] pairs within rows. `bodies` measures each cardinal component meeting the existing continent-area minimum. `anchorCell` is its lowest index. `landCells`, `continentalCells`, `largestContinentalPatchCells` and `meanContinentalAffinity` retain independent measurements. Assembly takes the mask from the final signed raster. Validation reconstructs the material field and body evidence from the declared sources and mask. Two continental candidates must correspond to two distinct components. The 05-E1 evaluator returns results for an explicit proposed fraction; the numeric eligibility policy remains pending author approval and does not shape the raster or change strict seed admission.
+
 ### Regional archipelago
 
 `regionalArchipelago` version `1` is a prehistorical refinement of an existing `ArchipelagoRegionRecord`. It includes the parent ID, source hotspot, macro-island identities, namespace-derived regional seed, crop origin in macro cells and grid subdivision. Height and depth use the same normalized sea-level datum as `finalRelativeElevationField`. Footprint area and shoreline length use macro-cell units.
@@ -149,6 +156,8 @@ For reachable land, `meanSourceFlow` and `meanSourceLowFlow` describe the actual
 `physicalSetting` gives per-island ranges of temperature, cold load, wetness, storm pressure and seasonality. The thermal estimate applies a provisional linear response to the signed height change from the inherited regional surface, using the elevation and cold-load weights of the macro temperature envelope. The wetness, storm and seasonality ranges sample the inherited macro fields. Terrain shelter is the maximum rising slope in the local upwind direction within one macro cell, aggregated over the island. The transport fields identify the real open-water landfall, count measured marine links and measure the inland path and ascent back to the landfall. A missing landfall gives null route statistics. These quantities describe physical prerequisites in independent units.
 
 A volcanic satellite records the `primaryRegionalVentId` attributed to the most newly raised cells. `parentPeakCell` resolves to that vent's parent. An inherited island keeps the peak of its macro island. Older geographic records can lack a primary vent reference.
+
+Optional `continuityEvidence` rows extend a measured `restoredSeparationPath` for fault and erosion fragments. Both current land ends must have positive inherited elevation. The interior becomes dry when the same cutting process is removed cell by cell, with other inputs held fixed. The record keeps inherited elevations, restored interior elevations, and the distinct present-day target component's `otherLandAnchorCell`. `otherIslandId` resolves when the target is also published as a regional island. An edge-truncated land body can retain a spatial anchor. These are structural traces of formation and local ablations. A physical timeline would also require a dated or ordered transition contract. Independently emerged bodies require no bridge witness.
 
 `archipelagoRegions[]` may blend physical morphology summary with strategic-significance references. They may point to shaping `seaRegions[]` / `climateBands[]` and to already-derived route/chokepoint/strategic-region context, but they must not encode downstream island histories directly inside the root package.
 

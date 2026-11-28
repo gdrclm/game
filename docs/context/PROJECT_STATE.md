@@ -1,19 +1,19 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-D complete; 05-E causal scale, crust and selection approved in principle (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `1de9612ca9a0e84defab32368d6b4bad58cb19e6`. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/46162761028).
+Current checkpoint: 05-E1 physical carriers (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `d2675eb117fa3609778647a6abc69c1a9d361cb8`. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md) · [CI](https://github.com/gdrclm/game/actions/runs/46183719977).
 
 ## Current status
 
 | System | Confirmed | Open |
 |---|---|---|
 | Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
-| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance | Accepted bounded V1 hybrid; future unified deformation, wind-band and coastal morphology; measured maritime admission uses real sampled lanes and fallback port-network coverage |
+| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance | Accepted bounded V1 hybrid; future unified deformation, wind-band and coastal morphology; measured maritime admission; additive spatial crust carrier and regional split witnesses; numerical eligibility gate pending |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; no known Phase 2 rejection in tested valid-geography worlds |
 | V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author numerical approval open |
 
 ## Latest pinned verification
 
-On `1de9612` and Node 22.23.5, 203/205 known seeds with all 203 earlier phase hashes intact, 49/49 mandatory worlds and 34/34 required checks. The two known rejections recur deterministically with updated geography reasons. Independent 05-D holdout: 14/16 exports, total 217/221 unique tested seeds. Seeds 443909069 and 3341740965 repeat the prior one-continent rejection. Additional regressions, Phase 0 audit, browser 5/5 and runtime 270/270, game boot and CI pass. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
+On `d2675eb`, 217/221 known strict exports and 16/16 new strict exports. The 217 earlier Phase 0 and Phase 2 hashes match exactly. Removing only the two additive Phase 1 carriers reproduces the old Phase 1 hashes. 49/49 mandatory worlds and 34/34 checks, all supplemental controls, deterministic repeats, browser and CI pass. [Pinned evidence](review/f8t/closure/prompt-05e1-causal-scale-and-crust-verification.json).
 
 ## Verified causal work
 
@@ -44,13 +44,15 @@ The isolated water and coastal inlet records carry physical evidence for future 
 - The strict foundation path requires a published maritime chokepoint backed by measured water geometry. The diagnostic reports missing geography by cause. Seed identity and attempt semantics were unchanged in 05-D; new selection-until-success policy not implemented yet.
 - At 0.25 macro-cell area, real landfall and a dry interior leave 30 candidates in one measured network in 217/217 accepted exports (203 prior +14 fresh). The proposed compact, typical and large ranges and the sensitivity to smaller stepping stones are documented for author review. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
+## 05-E1 outcome
+
+- Spatial continental support is fixed from typed tectonic sites before relief. The final signed raster supplies distinct continent-sized land bodies. Two old area-valid worlds have an oceanic second body; the previous two one-continent worlds still have only one large body.
+- The candidate with one supported connected continental patch covering at least half of each of two major bodies passes 57/217 prior strict exports. This comparison leaves current strict seed semantics intact. The material-to-relief trial changed terrain and dependent exports, including Phase 2 rejection, and remains isolated from canonical geometry.
+- Regional split witnesses preserve measured inherited and restored elevations at fault and erosion cuts. The other land component is identifiable even at the crop boundary. These records carry physical source evidence without an assigned historical era. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
+
 ## Explicit limitations / author gates
 
-Macro island scale proposed in [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md). Two second large land bodies lie on oceanic-labelled plates under the current area rule. Author now requires at least two continent-sized bodies with independent continental-crust support; current area-only implementation is insufficient for the new direction.
-
-Wind-field discontinuities (137 and 180816365), rectilinear contacts/coasts, origin skew, geometric shelter vs attenuation and potential storage vs duration remain documented V1 approximations or future improvements; material downstream bias must not be dismissed merely because CI passes. Ship abilities, settlement budgets, actual migrations, alliances, individual outcomes and synchronized historical state belong to later phases. [Author direction](SETTLEMENT_MIGRATION_AND_TERRITORIAL_CONTINUITY.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md).
-
-05-D technical work and the measured proposal are recorded. Static review: geographyAdmission.missingRequirements omits continent-count failure (both new rejects have empty list; semantic validation correctly rejects). Complete structured admission diagnostics before a selection consumer relies on them. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Author now requires causal sizes (not quotas), continental-crust support and selection until success. Numerical crust/size criteria and concrete implementation remain open. [Latest direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). F8/F9 are open. Phase 3 and gameplay projection are outside this checkpoint. [Approved geography principles](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md).
+The geographic scale proposal is 0.25 macro-cell area with measured landfall, dry 2×2 and dry interior. Reachability counts 30 distinct bodies in one measured network and keeps small transit bodies. Size distributions follow the physical processes. Numeric crust support and minimum island suitability await author decision. The accepted contact hybrid stays canonical. Future lift/erosion chronology, water duration, and detailed crust properties retain separate owners. The existing continent-count reason is still expressed by the semantic validator. Its structured representation and selection remain in the subsequent milestone. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 

@@ -2,6 +2,10 @@
 
 Branch worldgen/v1-foundation-closure. Verify HEAD. Baseline 1de9612ca9a0e84defab32368d6b4bad58cb19e6, CI 46162761028, 217/221 strict exports, 49 mandatory/34 checks. [05-D evidence](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md). Latest author direction [WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) supersedes 05-D size-composition recommendations, area-only continent admission and bounded four-attempt selection proposal. High / Standard. Split into 05-E1 physical carriers and 05-E2 admission/selection/verification; avoid broad speculative physics work. No Phase 3.
 
+## Verified 05-E1 checkpoint
+
+Program `d2675eb` exports reproducible continental material sources and regional continuity measurements and compares the proposed eligibility criteria. 217/221 known strict exports, independent 16/16, required 49/34 checks. The geometry coupling trial is noncanonical. Await numerical policy before integrating a new admission gate. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
+
 ## 05-E1 — physical carriers and causal scale
 
 Read AGENTS.md, PLANS.md, approved geography and landscape memory, numerical foundation, evolution protocol, actual plate/relief/marine/regional island code and contracts. Audit plateClass and land-body measurement; choose minimal physically meaningful conditional crust carrier before final geography, preserve current contact hybrid. Distinguish plate class from local crust type/support; independent underlying data, provenance, source-verified association with each land body. Minimum two disconnected continent-sized bodies AND real modeled continental-crust support; preserve existing area minimum. Compare candidate criteria for continental fraction and connected support, reject large purely oceanic bodies. No post-hoc relabel, no scientific units without contract. Test 1122193213,3418526133,443909069,3341740965 plus controls. Quantify stricter admission changes rather than preserve all old passes artificially.
