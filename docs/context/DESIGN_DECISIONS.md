@@ -69,3 +69,7 @@ Author explicitly requires causal island sizes linked to tectonics, «эвато
 ## Author decision — approved numerical geography and causal coupling (2026-11-29)
 
 Each of at least two separate continent-sized bodies must have >=50% connected continental support. Minimum island 0.25 macro-cell area with actual landfall, dry 2×2 and nonempty cardinal interior; 30 distinct qualifying bodies in one marine network, smaller connectors retained. Continue causal integration of crust into relief now, not just post-generation classification. [Approved calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). Prior contact hybrid remains; exact new physical formula not approved. 05-E1-B next, then 05-E2. No F8/F9 approval.
+
+## Author clarification — coherent island size structure (2026-11-29)
+
+Author welcomes logical gradual size variation, clarifying that this is not an island-by-island increasing sequence but a structure of similarity/continuity. Preserve causally related geomorphological scale families, meaningful transitions and justified contrasts; no ordering by role, monotonic constraint, quota, post-hoc resizing or new numeric admission gate. [Approved calibration §4](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). E1-B assesses actual geography and source-driven effects; no new formula approved.
