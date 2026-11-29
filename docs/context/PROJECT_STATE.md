@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1 physical carriers (28 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `d2675eb117fa3609778647a6abc69c1a9d361cb8`. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md) · [CI](https://github.com/gdrclm/game/actions/runs/46183719977).
+Current checkpoint: 05-E1 reviewed; calibration gate (29 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `d2675eb117fa3609778647a6abc69c1a9d361cb8`. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md) · [CI](https://github.com/gdrclm/game/actions/runs/46183719977).
 
 ## Current status
 
@@ -13,7 +13,7 @@ Current checkpoint: 05-E1 physical carriers (28 November 2026), branch `worldgen
 
 ## Latest pinned verification
 
-On `d2675eb`, 217/221 known strict exports and 16/16 new strict exports. The 217 earlier Phase 0 and Phase 2 hashes match exactly. Removing only the two additive Phase 1 carriers reproduces the old Phase 1 hashes. 49/49 mandatory worlds and 34/34 checks, all supplemental controls, deterministic repeats, browser and CI pass. [Pinned evidence](review/f8t/closure/prompt-05e1-causal-scale-and-crust-verification.json).
+On `d2675eb`, 217/221 known strict exports and 16/16 new strict exports, total 233/237 under old admission. The 217 earlier Phase 0 and Phase 2 hashes match exactly. Removing only the two additive Phase 1 carriers reproduces the old Phase 1 hashes. 49/49 mandatory worlds and 34/34 checks, all supplemental controls, deterministic repeats, browser and CI pass. [Pinned evidence](review/f8t/closure/prompt-05e1-causal-scale-and-crust-verification.json).
 
 ## Verified causal work
 
@@ -47,12 +47,12 @@ The isolated water and coastal inlet records carry physical evidence for future 
 ## 05-E1 outcome
 
 - Spatial continental support is fixed from typed tectonic sites before relief. The final signed raster supplies distinct continent-sized land bodies. Two old area-valid worlds have an oceanic second body; the previous two one-continent worlds still have only one large body.
-- The candidate with one supported connected continental patch covering at least half of each of two major bodies passes 57/217 prior strict exports. This comparison leaves current strict seed semantics intact. The material-to-relief trial changed terrain and dependent exports, including Phase 2 rejection, and remains isolated from canonical geometry.
+- The candidate with one supported connected continental patch covering at least half of each of two major bodies passes 57/217 prior strict exports and 3/16 fresh, 60/237 attempted under combined candidate criteria (diagnostic only). This comparison leaves current strict seed semantics intact. The material-to-relief trial changed terrain and dependent exports, including Phase 2 rejection, and remains isolated from canonical geometry.
 - Regional split witnesses preserve measured inherited and restored elevations at fault and erosion cuts. The other land component is identifiable even at the crop boundary. These records carry physical source evidence without an assigned historical era. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
 
 ## Explicit limitations / author gates
 
-The geographic scale proposal is 0.25 macro-cell area with measured landfall, dry 2×2 and dry interior. Reachability counts 30 distinct bodies in one measured network and keeps small transit bodies. Size distributions follow the physical processes. Numeric crust support and minimum island suitability await author decision. The accepted contact hybrid stays canonical. Future lift/erosion chronology, water duration, and detailed crust properties retain separate owners. The existing continent-count reason is still expressed by the semantic validator. Its structured representation and selection remain in the subsequent milestone. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
+The geographic scale proposal is 0.25 macro-cell area with measured landfall, dry 2×2 and dry interior. Reachability counts 30 distinct bodies in one measured network and keeps small transit bodies. Size distributions follow the physical processes. Numeric crust support and minimum island suitability await author decision. The accepted contact hybrid stays canonical. New crust support is distance to typed plate sites, not a separate dynamic composition model, and does not drive canonical relief. Author must decide whether this approximation is sufficient now. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Future lift/erosion chronology, water duration, and detailed crust properties retain separate owners. The existing continent-count reason is still expressed by the semantic validator. Its structured representation and selection remain in the subsequent milestone. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 
