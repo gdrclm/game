@@ -116,6 +116,9 @@
         if (!crust || crust.version !== 1 || crust.model !== MODEL || crust.width !== width || crust.height !== height
             || !Number.isSafeInteger(width) || !Number.isSafeInteger(height) || width < 1 || height < 1
             || !Array.isArray(geography.plates) || !Array.isArray(crust.sources)) return ['Invalid continental-crust carrier.'];
+        if (crust.reliefResponse !== undefined && !macro.validateCrustReliefResponse(crust.reliefResponse, geography.macroSeed)) {
+            return ['Invalid crust-relief response provenance.'];
+        }
         const expected = buildContinentalCrust(geography.plates, { width, height }).sources;
         const matches = (actual, computed, keys) => Array.isArray(actual) && actual.length === computed.length
             && computed.every((row, index) => keys.every(key => actual[index]?.[key] === row[key]));

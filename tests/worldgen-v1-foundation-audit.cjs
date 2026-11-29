@@ -19,7 +19,7 @@ const { inspectRegionalArchipelago, verifyRegionalNetworkFixture, verifyRegional
 const { verifyLocalWaterFixture, verifyWaterDeliveryFixture, inspectLocalWater, verifyIslandExposureFixture,
     verifyIslandOverlapFixture } = require('./worldgen-v1-local-water.cjs');
 const { verifyPlateContacts, verifyContactDeformation, verifyMarineRouteSurvey,
-    inspectMarineRouteGeometry, verifyContinentalCrust } = require('./worldgen-v1-geography.cjs');
+    inspectMarineRouteGeometry, verifyContinentalCrust, verifyCrustReliefResponse } = require('./worldgen-v1-geography.cjs');
 
 const canonical = [42, 137, 2026];
 const holdout = [4194307, 271828183, 698377633, 1258291229, 1908874353, 2576980379, 3405691582, 4286578687];
@@ -149,7 +149,8 @@ check('Boundary-only water stays physical without becoming a macro sea', () => v
 check('Isolated inland water retains measured climate and drainage without a marine edge', () => verifyIsolatedInlandWaterFixture(macro));
 check('Inland bottlenecks bind measured relief while retaining segment provenance', () => verifyInlandChokepointFixture(macro));
 check('High sea reaches measured continental saddles with supported offshore islands', () => ({
-    ...verifyContinentalShorelineFixture(macro), crust: verifyContinentalCrust(macro)
+    ...verifyContinentalShorelineFixture(macro), crust: verifyContinentalCrust(macro),
+    reliefResponse: verifyCrustReliefResponse(macro)
 }));
 check('Only shared plate faces transfer direct compression or divergence', () => verifyPlateContacts(macro));
 check('Contact-local deformation preserves distinct normal and shear mechanisms', () => verifyContactDeformation(macro));
@@ -179,7 +180,9 @@ function inspectGeometry(result) {
     const { width, values, threshold } = mask;
     const isLand = cell => values[cell] >= threshold;
     const { continentalCrust, plates, worldBounds } = result.phase1.macroGeographyPackage;
-    assert.deepEqual(continentalCrust, macro.publishContinentalCrust(macro.buildContinentalCrust(plates, worldBounds),
+    const { reliefResponse, ...crust } = continentalCrust;
+    assert(macro.validateCrustReliefResponse(reliefResponse, result.phase1.macroGeographyPackage.macroSeed));
+    assert.deepEqual(crust, macro.publishContinentalCrust(macro.buildContinentalCrust(plates, worldBounds),
         field(debug, 'finalRelativeElevationField')));
     const adjacent = (a, b) => Math.abs(a % width - b % width) + Math.abs(Math.floor(a / width) - Math.floor(b / width)) === 1;
     const topology = geometry(debug, 'coastalAccessTopology');

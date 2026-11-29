@@ -691,6 +691,7 @@
 
     function buildReliefSourceInputs(input = {}) {
         return {
+            continentalCrust: input.continentalCrust,
             baseContinentalMassField: resolveFieldFromInput(input, 'baseContinentalMassField'),
             macroElevationField: resolveFieldFromInput(input, 'macroElevationField'),
             domainWarpedMacroElevationField: resolveFieldFromInput(input, 'domainWarpedMacroElevationField'),
@@ -2848,10 +2849,15 @@
         };
     }
 
+    function sampleInitialSubmarineBed(seed, x, y, worldBounds) {
+        return readCoarseSeedBias(seed, x, y, worldBounds) - 1;
+    }
+
     function materializeMacroElevationField(field, worldBounds, sourceInputs, seed) {
         const width = normalizeInteger(worldBounds.width, DEFAULT_WORLD_BOUNDS.width);
         const height = normalizeInteger(worldBounds.height, DEFAULT_WORLD_BOUNDS.height);
         const rawValues = new Array(width * height).fill(0);
+        const initialSubmarineElevationValues = new Array(rawValues.length);
         const componentWeights = {
             baseContinentalMass: 0.42,
             platePressure: 0.17,
@@ -2875,7 +2881,12 @@
                 const fracture = readSerializedScalarFieldValue(sourceInputs.fractureMaskField, x, y, 0);
                 const ridge = readSerializedDirectionalFieldMagnitude(sourceInputs.ridgeDirectionField, x, y, 0);
                 const plainLowland = readSerializedScalarFieldValue(sourceInputs.plainLowlandSmoothingField, x, y, 0);
-                const coarseBias = readCoarseSeedBias(seed, x, y, worldBounds) - 0.5;
+                const cell = y * width + x;
+                // Sample the inherited bed below its reference water plane
+                // before adding the existing deformation and relief terms.
+                const initialBed = sampleInitialSubmarineBed(seed, x, y, worldBounds);
+                initialSubmarineElevationValues[cell] = initialBed;
+                const coarseBias = initialBed + 0.5;
                 const support = (
                     componentWeights.baseline
                     + (baseMass * componentWeights.baseContinentalMass)
@@ -2909,6 +2920,7 @@
         });
 
         return {
+            initialSubmarineElevationValues,
             modelId: 'reliefMacroElevationCompositeV1',
             smoothingKernel: 'weighted5x5',
             smoothingPasses: DEFAULT_MACRO_ELEVATION_SMOOTHING_PASSES,
@@ -3367,11 +3379,15 @@
             height,
             DEFAULT_SEA_LEVEL_APPLIED_ELEVATION_SMOOTHING_PASSES
         );
-        const blendedValues = smoothedValues.map((value, index) => clampUnitInterval(
+        const inheritedBlend = smoothedValues.map((value, index) => clampUnitInterval(
             (value * componentWeights.smoothedBlend)
             + (readUnitGridValue(rawValues, width, height, index % width, Math.floor(index / width)) * componentWeights.rawBlend),
             0
         ));
+        const crust = sourceInputs.continentalCrust;
+        const blendedValues = crust
+            ? macro.applyCrustReliefResponse(inheritedBlend, rawValues, crust, componentWeights.rawBlend)
+            : inheritedBlend;
         const percentileBias = 0.5 + ((hashUnit(seed ^ 0x27d4eb2d, width, height) - 0.5) * 0.12);
         const hotspotSeeds = sourceInputs.hotspotVolcanicSeedHelper?.hotspotSeeds;
         const raiseChain = (slice, refine = false) => macro.raiseOffshoreHotspotChain(
@@ -3412,6 +3428,7 @@
         });
 
         return {
+            ...(crust && { crustReliefTrace: { inheritedBlend, deformed: rawValues, responded: blendedValues } }),
             modelId: 'reliefSeaLevelAppliedElevationFieldV1',
             smoothingKernel: 'weighted5x5',
             smoothingPasses: DEFAULT_SEA_LEVEL_APPLIED_ELEVATION_SMOOTHING_PASSES,
@@ -4613,7 +4630,7 @@
         const field = createScalarFieldStorage('macroElevationField', worldBounds, {
             range: DEFAULT_MACRO_ELEVATION_FIELD_RANGE
         });
-        const compositionModel = materializeMacroElevationField(field, worldBounds, resolvedSourceInputs, seed);
+        const { initialSubmarineElevationValues, ...compositionModel } = materializeMacroElevationField(field, worldBounds, resolvedSourceInputs, seed);
 
         return serializeScalarField(field, {
             stageId: MACRO_ELEVATION_STAGE_ID,
@@ -4634,6 +4651,7 @@
             sourceFieldIds: buildMacroElevationSourceFieldIds(resolvedSourceInputs),
             worldBounds,
             compositionModel,
+            initialSubmarineElevationValues,
             compatibility: buildMacroElevationCompatibility(resolvedSourceInputs, worldBounds),
             intentionallyAbsent: [
                 'finalElevation',
@@ -5143,7 +5161,7 @@
         const field = createScalarFieldStorage('seaLevelAppliedElevationField', worldBounds, {
             range: DEFAULT_SEA_LEVEL_APPLIED_ELEVATION_FIELD_RANGE
         });
-        const { relativeElevationValues, hotspotUpliftValues, ...seaLevelModel } = materializeSeaLevelAppliedElevationField(
+        const { relativeElevationValues, hotspotUpliftValues, crustReliefTrace, ...seaLevelModel } = materializeSeaLevelAppliedElevationField(
             field, worldBounds, resolvedSourceInputs, seed
         );
 
@@ -5164,6 +5182,7 @@
             sourceFieldIds: buildSeaLevelAppliedElevationSourceFieldIds(resolvedSourceInputs),
             worldBounds,
             seaLevelModel,
+            ...(crustReliefTrace && { crustReliefTrace }),
             relativeElevationValues,
             hotspotUpliftValues,
             compatibility: buildSeaLevelAppliedElevationCompatibility(resolvedSourceInputs, worldBounds),
@@ -6474,6 +6493,7 @@
         getReliefElevationSeedHooks,
         generateBaseContinentalMassField,
         generateMacroElevationField,
+        sampleInitialSubmarineBed,
         generateDomainWarpedMacroElevationField,
         generateMountainAmplificationField,
         generateBasinDepressionField,

@@ -206,5 +206,32 @@ function verifyContinentalCrust(macro) {
         sameLandWithTwoContinentalSupportsAccepted: true, joinedLandCountsOnce: true };
 }
 
+function verifyCrustReliefResponse(macro) {
+    const width = 7, height = 7;
+    const crust = material => ({ width, height, sources: material ? [{ x: 3, y: 3, material }] : [] });
+    const deformed = Array(width * height).fill(0.25);
+    const at = 3 * width + 3;
+    deformed[at] = 0.5;
+    const inherited = deformed.map((value, i) => i === at ? 0.42 : value + 0.01);
+    const run = (carrier, surface = deformed, base = inherited) =>
+        macro.applyCrustReliefResponse(base, surface, carrier, 0.26);
+    const continental = run(crust('continental'));
+    const oceanic = run(crust('oceanic'));
+    assert(continental[at] > inherited[at] && oceanic[at] < inherited[at]);
+    assert.deepEqual(run(crust()), inherited);
+    const flat = deformed.map(() => 0.25);
+    assert.deepEqual(run(crust('oceanic'), flat, flat), flat);
+    const total = array => array.reduce((sum, value) => sum + value, 0);
+    assert(Math.abs(total(continental) - total(inherited)) < 1e-12);
+    assert(Math.abs(total(oceanic) - total(inherited)) < 1e-12);
+    const mixed = crust();
+    mixed.sources.push({ x: 0, y: 3, material: 'continental' }, { x: 6, y: 3, material: 'oceanic' });
+    const response = run(mixed);
+    assert(Math.abs(total(response) - total(inherited)) < 1e-12);
+    assert(response.some((value, index) => value !== inherited[index]));
+    return { flatBedUnchanged: true, tectonicPrecursorFixed: true, netColumnDisplacementZero: true,
+        mixedMaterialUsesSharedFlux: true };
+}
+
 module.exports = { verifyPlateContacts, verifyContactDeformation, verifyMarineRouteSurvey, inspectMarineRouteGeometry,
-    verifyContinentalCrust };
+    verifyContinentalCrust, verifyCrustReliefResponse };

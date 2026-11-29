@@ -787,6 +787,11 @@
             seaClusters: seaClusters?.seaRegionClusters || []
         });
         const contactModel = input.tectonicSkeleton?.outputs?.intermediateOutputs?.plateBoundaryClassification?.adjacencyModel;
+        const continentalCrust = macro.publishContinentalCrust(input.continentalCrust, surface);
+        const reliefResponse = macro.describeCrustReliefResponse(input.continentalCrust,
+            input.reliefElevation?.outputs?.fields, input.marineCarving?.outputs?.fields?.preMarineRelativeElevationField,
+            normalizedSeed);
+        if (continentalCrust && reliefResponse) continentalCrust.reliefResponse = reliefResponse;
         const plateContactProvenance = contactModel && {
             model: contactModel,
             selectionPolicy: 'bounded_relief_support_v1',
@@ -819,7 +824,7 @@
             marineRouteGeometry,
             ...(marineRouteSurvey && { marineGeometryVersion: 1, marineRouteSurvey }),
             plateContactProvenance,
-            continentalCrust: macro.publishContinentalCrust(input.continentalCrust, surface),
+            continentalCrust,
             isolatedZones,
             strategicRegions,
             environmentalCoverage,
