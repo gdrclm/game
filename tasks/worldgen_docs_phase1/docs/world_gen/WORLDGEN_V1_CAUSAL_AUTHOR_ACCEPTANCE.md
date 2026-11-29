@@ -88,3 +88,7 @@ Mountains and measured maritime bottlenecks are required in admitted V1 worlds. 
 ## Causal island size and crust admission (05-E)
 
 Verify size/shape changes with controlled physical causes and supported ancestry/transition evidence, no forced composition profiles. Reject purely oceanic continent-sized bodies under independent modeled crust criterion, verify two distinct supported continents. Test deterministic selection through more than four expected rejects to a valid world, strict replay, no duplicate seeds, interruption/resume and fail-fast on integrity defects. Report strict acceptance separately from successful selection. Exact numerical calibration remains subject to review. [Direction](../../../../docs/context/WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md).
+
+## Approved E1 calibration and coupling gate (2026-11-29)
+
+Use connected half criterion for each of two area-qualified land bodies and 0.25 with dry 2×2, interior and measured landfall for >=30 distinct candidates in one network. Require controlled material-only intervention on canonical height/depth and downstream physical effects; classification alone insufficient. Explain E1 fault fragment and Phase 2 regressions; preserve causal controls, not necessarily identical intended changed topography. No quota or retry masking physical defects. [Approved calibration](../../../../docs/context/WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md).

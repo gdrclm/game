@@ -1239,3 +1239,5 @@ It is a **causal machine** whose outputs must remain readable from:
 - to final playable space.
 
 That is the required official structure for `gdrclm/game`.
+
+Author numerical clarification (2026-11-29): minimum two separated continent-sized bodies with >=50% connected continental support each; eligible island >=0.25 macro-cell with dry 2×2, cardinal interior and measured landfall; 30 distinct candidates in one water network. Material must causally contribute to canonical relief now. See [approved calibration](../../../../docs/context/WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md); implementation pending E1-B/E2.

@@ -1,15 +1,15 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1 reviewed; calibration gate (29 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `d2675eb117fa3609778647a6abc69c1a9d361cb8`. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md) · [CI](https://github.com/gdrclm/game/actions/runs/46183719977).
+Current checkpoint: 05-E1 verified; author calibration approved; next 05-E1-B (29 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `d2675eb117fa3609778647a6abc69c1a9d361cb8`. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md) · [CI](https://github.com/gdrclm/game/actions/runs/46183719977).
 
 ## Current status
 
 | System | Confirmed | Open |
 |---|---|---|
 | Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
-| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance | Accepted bounded V1 hybrid; future unified deformation, wind-band and coastal morphology; measured maritime admission; additive spatial crust carrier and regional split witnesses; numerical eligibility gate pending |
+| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance | Accepted bounded V1 hybrid; future unified deformation, wind-band and coastal morphology; measured maritime admission; additive spatial crust carrier and regional split witnesses; approved numerical eligibility gate pending implementation; canonical crust coupling required |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; no known Phase 2 rejection in tested valid-geography worlds |
-| V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author numerical approval open |
+| V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author approved numeric minimum; enforcement pending |
 
 ## Latest pinned verification
 
@@ -52,7 +52,7 @@ The isolated water and coastal inlet records carry physical evidence for future 
 
 ## Explicit limitations / author gates
 
-The geographic scale proposal is 0.25 macro-cell area with measured landfall, dry 2×2 and dry interior. Reachability counts 30 distinct bodies in one measured network and keeps small transit bodies. Size distributions follow the physical processes. Numeric crust support and minimum island suitability await author decision. The accepted contact hybrid stays canonical. New crust support is distance to typed plate sites, not a separate dynamic composition model, and does not drive canonical relief. Author must decide whether this approximation is sufficient now. [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Future lift/erosion chronology, water duration, and detailed crust properties retain separate owners. The existing continent-count reason is still expressed by the semantic validator. Its structured representation and selection remain in the subsequent milestone. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
+The author-approved geographic minimum is 0.25 macro-cell area with measured landfall, dry 2×2 and dry interior. Reachability counts 30 distinct bodies in one measured network and keeps small transit bodies. Size distributions follow the physical processes. Numeric criteria approved: >=50% connected continental support for each of two major land bodies, and >=0.25 with form/landfall for islands. Enforcement pending. The accepted contact hybrid stays canonical. New crust support is distance to typed plate sites, not a separate dynamic composition model, and does not drive canonical relief. Author requires causal crust-to-relief integration now; E1 approximation is not sufficient as final solution. Next 05-E1-B before selector. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Future lift/erosion chronology, water duration, and detailed crust properties retain separate owners. The existing continent-count reason is still expressed by the semantic validator. Its structured representation and selection remain in the subsequent milestone. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 

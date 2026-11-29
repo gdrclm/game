@@ -55,3 +55,6 @@ Mandatory mountain systems and measured maritime chokepoints; retain canonical e
 
 ## Latest author scope after 05-D
 Causal island sizes (tectonics, latitude-mediated processes as working interpretation, plausible physical ancestry), at least two continent-sized bodies with independent modeled continental crust support, selection until success without arbitrary attempt cap. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) · [05-E](NEXT_ENGINEERING_MILESTONE.md). Keep strict replay, existing mandatory geography and current contact hybrid. No numeric calibration approval implied.
+
+## Approved calibration after 05-E1 (2026-11-29)
+>=50% connected continental support per each of two major bodies, >=0.25 macro-cell with shape and measured landfall, 30 distinct qualifying island bodies in one marine network. Causal integration into canonical relief now mandatory, not deferred. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). Next 05-E1-B then 05-E2; no premature phase closure.

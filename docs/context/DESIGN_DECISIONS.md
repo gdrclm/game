@@ -65,3 +65,7 @@ Author explicitly selected mandatory mountains, mandatory maritime chokepoints, 
 ## Author decision — causal scale, continental crust and selection until success (2026-11-28)
 
 Author explicitly requires causal island sizes linked to tectonics, «эваторности» (working interpretation: latitude/equatorial conditions), plausible historical separation, seed attempts until success and at least two continents with a separate continental crust requirement. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). Supersedes 05-D size-composition targets, area-only admission and four-attempt proposal. Exact numerical size/crust calibration remains open; strict diagnostic replay retained as engineering approach. No F8/F9 approval.
+
+## Author decision — approved numerical geography and causal coupling (2026-11-29)
+
+Each of at least two separate continent-sized bodies must have >=50% connected continental support. Minimum island 0.25 macro-cell area with actual landfall, dry 2×2 and nonempty cardinal interior; 30 distinct qualifying bodies in one marine network, smaller connectors retained. Continue causal integration of crust into relief now, not just post-generation classification. [Approved calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). Prior contact hybrid remains; exact new physical formula not approved. 05-E1-B next, then 05-E2. No F8/F9 approval.
