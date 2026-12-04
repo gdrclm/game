@@ -34,3 +34,7 @@ The approved thresholds were evaluated as independent diagnostics. Joint eligibi
 ## Author clarification and next engineering evidence (4 December 2026)
 
 The author clarified that the primary origin is submarine geology and the gradual causal emergence of continents/islands; water and land are mutually coherent results of one physical landscape. This is now explicit in causal scale §§7–8 and calibration §5. No approval of exact formula, full history or sediment simulation is inferred. E1-B evidence remains technically verified. The 2026 route-dependent regional contour issue, common physical-state inheritance and water/relief feedback must be reconciled in the bounded 05-E1-C follow-up before 05-E2. Bring actual maps, fixed-source counterfactuals and concrete remaining scope decisions for author review; do not infer F8/F9 approval. [Next stage](NEXT_ENGINEERING_MILESTONE.md).
+
+## 05-E1-C open causal choices
+
+Two points remain before 05-E2. The current shoreline level is selected partly for two large emergent bodies. A physical replacement needs an independent water state while preserving the required geography. Building the regional surface before routing fixes the reverse dependency on 2026 in the trial, but the physically recalculated graph fails Phase 2 on previously verified worlds. An open-water restoration trial moves the failure to seed 42. The separate, verified marine abrasion source correction is retained. [Report and atlas](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md).

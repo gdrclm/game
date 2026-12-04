@@ -40,6 +40,8 @@ Latest explicit author decision takes precedence for design, subject to document
 ## Current autonomous goal
 [WORLDGEN_PHASE0_2_GLOBAL_GOAL.md](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md) — active Phase 0–2 engineering objective, including F8-R and terrain/bathymetry/causality/diversity/scale/visual review. Use it with AGENTS.md and the current state; it does not supersede author approval gates or phase contracts.
 
+[Submarine-first physical coherence](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md) — verified marine abrasion, rejected cross-scale routing trial and open sea-level gate.
+
 [Crust and common submarine relief](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) — E1-B implementation, controlled causal interventions, real maps and pinned verification.
 
 [Approved geography calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) — 29 November author decisions, supersedes E1 numeric proposals; canonical crust-to-relief coupling required now, 05-E1-B before selection.

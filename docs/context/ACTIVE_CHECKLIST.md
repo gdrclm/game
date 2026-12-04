@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-04 for the 05-E1-B checkpoint.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-04 for the partial 05-E1-C implementation.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -74,7 +74,8 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] 05-E1: spatial crust sources before relief, source-verified land components, causal island form tests and regional continuity witnesses. Test all known strict seeds and the new holdout. 217/221 +16/16 =233/237 old-contract exports; coupling remains experimental. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
 - [x] 05-E1-B: canonical material response before shoreline, shared submarine bed, prior Phase 2 and fault regressions verified. 233/237 known and 16/16 independent strict exports, all 49 mandatory worlds and 34 checks. [Report](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/47256226844).
 - [x] E1-B functional geography: measured family area, compactness, spatial transitions and cut witnesses. Fixed-bed interventions distinguish shared volcanic parents from independent ones. Criteria stay independent of terrain generation. [Atlas and source controls](FOUNDATION_CRUST_RELIEF_INTEGRATION.md).
-- [ ] 05-E1-C (working follow-up): reconcile submarine-first ordered physical states, common land/water causality and the measured route-to-geometry dependency on 2026; bounded repairs, aligned maps and causal/regression evidence, without full geophysics. [Plan](NEXT_ENGINEERING_MILESTONE.md) · [Author clarification](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md).
+- [x] 05-E1-C marine abrasion: inherited ocean exposure required, fixed closed-water control exercised, 249/253 known / 15/16 fresh exports and mandatory CI preserved. [Report](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md).
+- [ ] 05-E1-C physical-order gate: reconcile submarine-first ordered physical states, common land/water causality and the measured route-to-geometry dependency on 2026; bounded repairs, aligned maps and causal/regression evidence, without full geophysics. [Plan](NEXT_ENGINEERING_MILESTONE.md) · [Author clarification](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md).
 - [ ] 05-E2 (after E1-C): implement approved eligibility and selection until success with deterministic distinct seeds, explicit attempt history/cancellation/resume, complete structured admission and non-retryable errors. Retain strict replay and report strict vs selection metrics.
 - [ ] Complete structured admission reasons for continent-count failure before any selection consumer uses them; preserve correct semantic rejection. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 - [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust support and causal coupling verified in E1-B. Enforcement and author visual review remain open. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)

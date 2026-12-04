@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1-B verified (4 December 2026), branch `worldgen/v1-foundation-closure`. Tested program `8601c422831e1f277797087a71080d4b72b6e863`. 05-E1-C is the next bounded physical-coherence follow-up (working identifier); 05-E2 remains queued after it. [05-E1-B report](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) · [CI](https://github.com/gdrclm/game/actions/runs/47256226844).
+Current checkpoint: 05-E1-C partially implemented on `87a7d69016ac3aeebd7f5506e94dc75025903463` (4 December 2026), branch `worldgen/v1-foundation-closure`. Canonical marine abrasion uses the inherited ocean source. Independent regional routing and physical sea-level selection remain open before 05-E2. [Report](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md) · [CI](https://github.com/gdrclm/game/actions/runs/47262858166).
 
 ## Current status
 
@@ -13,7 +13,7 @@ Current checkpoint: 05-E1-B verified (4 December 2026), branch `worldgen/v1-foun
 
 ## Latest pinned verification
 
-On `8601c42`, 233/237 known strict exports with all 233 prior exports retained and the same four geographic rejections. Independent holdout 16/16. The approved crust and island diagnostics jointly qualify 60/237 known attempts and 3/16 fresh attempts. 49/49 mandatory worlds, 34/34 checks, all supplemental cohorts, deterministic repeats, Phase 0 audit and Chromium pass. [Pinned evidence](review/f8t/closure/prompt-05e1b-crust-relief-verification.json).
+On `87a7d69`, 249/253 known strict exports and 15/16 fresh strict exports. The four prior geographic rejections retain their causes. Phase 0 audit, every mandatory 49-world regression, all 34 checks and supplementary cohorts pass. Macro tectonics, drainage and marine route geometry match the 05-E1-B baseline on all known worlds. [Pinned evidence](review/f8t/closure/prompt-05e1c-submarine-coherence-verification.json).
 
 ## Verified causal work
 
@@ -64,3 +64,8 @@ Permanent author direction (2026-11-28): earlier phases remain open to future im
 ## Next checkpoint — 05-E1-C (working engineering follow-up, 4 December 2026)
 
 The author clarified gradual emergence from submarine geology/tectonics/relief in a casual model, with land and water sharing a causally evolved landscape. E1-B technical results remain pinned, not rejected. Known limit: in seed 2026 swapping derived macro route paths at fixed regional physical inputs changes island topology (75→66 bodies, 68→59 qualifying). E1-B also documents sea-level selection conditions and bounded coastal-only water feedback. These are the concrete focus of the follow-up; no new runtime or historical/ecological systems. The exact depth of sequential modeling and sediment transport is not an approved formula. Preserve independent admission requirements and evidence; 05-E2 is queued until the bounded causal gate is reconciled. [Author direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) · [Next engineering milestone](NEXT_ENGINEERING_MILESTONE.md).
+
+## 05-E1-C implementation and open causal gate
+
+Marine abrasion now requires a wet ocean source in the inherited macro patch. Debug rasters distinguish the bed after volcanic/fault input, wave lowering and the final result. The full ordering experiment gives a route-independent raster on 2026 and produces measured water detours from the refined geometry. Its Phase 2 regressions remain visible, with no changes to validators. The actual working branch retains the tested 05-E1-B route behavior with the separate physical wave fix.
+The legacy sea-level search still uses two large land bodies as an input condition. A fixed-bed comparison showed its effect on emergence. Route integration and the independent water-level decision remain prerequisites for 05-E2. [Report and atlas](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md).
