@@ -13,7 +13,7 @@ Current checkpoint: 05-E1-C partially implemented on `ea52847e32f64e937ba44a1a8b
 
 ## Latest pinned verification
 
-On `87a7d69`, 249/253 known strict exports and 15/16 fresh strict exports. The four prior geographic rejections retain their causes. Phase 0 audit, every mandatory 49-world regression, all 34 checks and supplementary cohorts pass. Macro tectonics, drainage and marine route geometry match the 05-E1-B baseline on all known worlds. [Pinned evidence](review/f8t/closure/prompt-05e1c-submarine-coherence-verification.json).
+On `ea52847`, 265/269 known strict exports and 16/16 fresh strict exports. All 264 prior exports retain Phase 0–2 hashes; the four previous geographic rejections retain their causes. 49 mandatory worlds, 34 causal checks, supplemental cohorts, Phase 0 audit and browser/runtime pass. Joint approved geographic diagnostic 67/269 known and 4/16 fresh, not enforcement. [Pinned evidence](review/f8t/closure/prompt-05e1c-causal-closure-verification.json).
 
 ## Verified causal work
 
@@ -77,3 +77,7 @@ The verified `87a7d69` baseline recorded 249/253 known and 15/16 fresh old-contr
 ## 05-E1-C continuation checkpoint
 
 On `ea52847`, seed 2165272924 exports with the measured 71-cell climate source for `sea_04`. The pinned program exports 265/269 known and 16/16 new seeds, with identical packages for all 264 prior exports, 49 mandatory worlds and 34 causal checks. The two independent terrain trials remain out of the canonical pipeline. C2 preserves the raster under route ablation and finds a real missing terminal connection on 3073967311, but weighted physical routing still fails the existing mandatory Phase 2 distribution rule on 1715244351 and 4085637119. C3 balances a source-seeded normalized inventory without geographical feedback. Both trial inventories yield one continent on 42 and three strict exports in the same eight controls. [Report and atlas](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md).
+
+## Next executable work — C2/C3 reconciliation
+
+C1 and C4 are complete. C2a must represent actual stitched macro/regional water paths without rounding them into dry cells; 3073967311 exposes seven omitted terminal pairs. C2b rank-gap semantics and C3 treatment of formerly positive mandatory seed replays are explicit author decisions pending, not approved changes. Physical inventory calibration is engineering work independent of eligibility; 1/32 and 1/16 are trial values. Proceed with source-correct route representation and physical calibration experiments; no canonical replacement, validator relaxation or 05-E2 until gates reconciled. [Plan](NEXT_ENGINEERING_MILESTONE.md) · [Current evidence](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md).
