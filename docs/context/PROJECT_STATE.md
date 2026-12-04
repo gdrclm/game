@@ -1,13 +1,13 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1-B verified (4 December 2026), branch `worldgen/v1-foundation-closure`. Tested program `8601c422831e1f277797087a71080d4b72b6e863`. 05-E2 remains queued. [05-E1-B report](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) · [CI](https://github.com/gdrclm/game/actions/runs/47256226844).
+Current checkpoint: 05-E1-B verified (4 December 2026), branch `worldgen/v1-foundation-closure`. Tested program `8601c422831e1f277797087a71080d4b72b6e863`. 05-E1-C is the next bounded physical-coherence follow-up (working identifier); 05-E2 remains queued after it. [05-E1-B report](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) · [CI](https://github.com/gdrclm/game/actions/runs/47256226844).
 
 ## Current status
 
 | System | Confirmed | Open |
 |---|---|---|
 | Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
-| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Approved geographic admission and selection; richer sediment transport and dated physical state transitions |
+| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Submarine-first ordered physical coherence and route-to-geometry dependency audit; approved geographic admission and selection; richer sediment transport and dated physical state transitions |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; no known Phase 2 rejection in tested valid-geography worlds |
 | V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author approved numeric minimum; enforcement pending |
 
@@ -60,3 +60,7 @@ The isolated water and coastal inlet records carry physical evidence for future 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 
 [Checklist](ACTIVE_CHECKLIST.md) · [High queue](HIGH_REASONING_REVIEW_QUEUE.md) · [Physical coverage](FOUNDATION_PHYSICAL_COVERAGE.md) · [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md). Historical checkpoints remain in reports and git.
+
+## Next checkpoint — 05-E1-C (working engineering follow-up, 4 December 2026)
+
+The author clarified gradual emergence from submarine geology/tectonics/relief in a casual model, with land and water sharing a causally evolved landscape. E1-B technical results remain pinned, not rejected. Known limit: in seed 2026 swapping derived macro route paths at fixed regional physical inputs changes island topology (75→66 bodies, 68→59 qualifying). E1-B also documents sea-level selection conditions and bounded coastal-only water feedback. These are the concrete focus of the follow-up; no new runtime or historical/ecological systems. The exact depth of sequential modeling and sediment transport is not an approved formula. Preserve independent admission requirements and evidence; 05-E2 is queued until the bounded causal gate is reconciled. [Author direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) · [Next engineering milestone](NEXT_ENGINEERING_MILESTONE.md).
