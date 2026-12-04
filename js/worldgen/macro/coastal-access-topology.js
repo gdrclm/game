@@ -19,13 +19,14 @@
 
     function selectPorts(component, context, limit, favoredCell = -1) {
         const { width, height, accessibleWater, seaByCell, opportunity, landContinentByCell, reliefByCell, profileByCluster,
-            selectedWaterCells } = context;
+            selectedWaterCells, stitchedWater } = context;
         const scale = Math.min(width, height);
         const candidatesByWaterCell = new Map();
         for (const landCellIndex of component.cells) {
             forEachCardinalNeighbor(landCellIndex, width, accessibleWater.length, waterCellIndex => {
                 const sea = seaByCell[waterCellIndex];
                 if (!accessibleWater[waterCellIndex] || !sea?.touchesWorldEdge || candidatesByWaterCell.has(waterCellIndex)) return;
+                if (stitchedWater && !stitchedWater.shoreEdge(landCellIndex, waterCellIndex)) return;
                 const score = opportunity?.[waterCellIndex] || 0;
                 // Physical landfall and open-water access also support a modest landing.
                 // The local opportunity field ranks candidates on the same coast.
@@ -111,9 +112,13 @@
         const accessibleWater = new Uint8Array(values.length);
         for (let cell = 0; cell < values.length; cell += 1) {
             if (values[cell]) continue;
-            forEachCardinalNeighbor(cell, width, values.length, neighbor => {
-                if (!values[neighbor]) accessibleWater[cell] = 1;
-            });
+            if (mask.stitchedWater) {
+                accessibleWater[cell] = Number(mask.stitchedWater.isOcean(cell) && mask.stitchedWater.isTerminal(cell));
+            } else {
+                forEachCardinalNeighbor(cell, width, values.length, neighbor => {
+                    if (!values[neighbor]) accessibleWater[cell] = 1;
+                });
+            }
         }
         const bodies = macro.collectLandWaterComponents(values, width, height, 1);
         const landByCell = [];
@@ -135,7 +140,7 @@
         }
         const context = {
             width, height, values, accessibleWater, seaByCell, landContinentByCell, reliefByCell,
-            opportunity: coastalOpportunity?.values,
+            opportunity: coastalOpportunity?.values, stitchedWater: mask.stitchedWater,
             selectedWaterCells: new Set(),
             profileByCluster: new Map(clusterProfiles.map(profile => [profile.seaRegionClusterId, profile]))
         };

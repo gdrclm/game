@@ -1187,8 +1187,9 @@
                         if (id && !regionPathPositions.has(id)) regionPathPositions.set(id, index);
                     }
                     const leg = routeEdges[index];
-                    if (!leg?.waterPathCellIndices) continue;
-                    const path = leg.fromNodeId === node.nodeId ? leg.waterPathCellIndices : leg.waterPathCellIndices.slice().reverse();
+                    const footprint = leg?.waterMacroFootprint || leg?.waterPathCellIndices;
+                    if (!footprint) continue;
+                    const path = leg.fromNodeId === node.nodeId ? footprint : footprint.slice().reverse();
                     path.forEach((cell, cellIndex) => {
                         const id = seaRegionByCell[cell];
                         if (id && !regionPathPositions.has(id)) regionPathPositions.set(id, index + (cellIndex + 1) / (path.length + 1));
@@ -2750,22 +2751,33 @@
         });
     }
 
-    function buildConnectivityGraph(input = {}) {
-        const dependencyAvailability = describeConnectivityGraphDependencyAvailability(input);
-        const connectivityGraphBuildPlan = buildConnectivityGraphPlan(input, dependencyAvailability);
-        const mask = findInputField(input, 'coastJaggednessControlledLandWaterMaskField');
-        const seaClusters = getSeaClusterList(findInputIntermediateOutput(input, 'seaRegionClusters') || {},
-            findInputIntermediateOutput(input, 'seaNavigabilityTagging') || {});
-        const continentBodies = findInputIntermediateOutput(input, 'continentBodies')?.continentBodies || [];
-        const accessTopology = macro.buildCoastalAccessTopology({
+    function resolvePhysicalCoastalTopology(input, mask = findInputField(input, 'coastJaggednessControlledLandWaterMaskField')) {
+        return macro.buildCoastalAccessTopology({
             mask,
-            continentBodies,
-            seaClusters,
+            continentBodies: findInputIntermediateOutput(input, 'continentBodies')?.continentBodies || [],
+            seaClusters: getSeaClusterList(findInputIntermediateOutput(input, 'seaRegionClusters') || {},
+                findInputIntermediateOutput(input, 'seaNavigabilityTagging') || {}),
             coastalOpportunity: findInputField(input, 'coastalOpportunityMap'),
             clusterProfiles: findInputIntermediateOutput(input, 'coastalOpportunityProfile')?.clusterProfiles || [],
             reliefRegionBodies: findInputIntermediateOutput(input, 'reliefRegionExtraction')?.reliefRegionBodies || [],
             hotspotChain: findInputField(input, 'seaLevelAppliedElevationField')?.seaLevelModel?.hotspotChain
         });
+    }
+
+    function buildConnectivityGraph(input = {}) {
+        const dependencyAvailability = describeConnectivityGraphDependencyAvailability(input);
+        const connectivityGraphBuildPlan = buildConnectivityGraphPlan(input, dependencyAvailability);
+        const inheritedMask = findInputField(input, 'coastJaggednessControlledLandWaterMaskField');
+        const regional = input.regionalArchipelago;
+        const mask = regional && inheritedMask
+            ? { ...inheritedMask, stitchedWater: macro.createStitchedWaterGrid(inheritedMask, regional.surface) }
+            : inheritedMask;
+        const accessTopology = mask?.stitchedWater
+            ? resolvePhysicalCoastalTopology(input, mask)
+            : input.physicalCoastalTopology ?? resolvePhysicalCoastalTopology(input);
+        const continentBodies = findInputIntermediateOutput(input, 'continentBodies')?.continentBodies || [];
+        const seaClusters = getSeaClusterList(findInputIntermediateOutput(input, 'seaRegionClusters') || {},
+            findInputIntermediateOutput(input, 'seaNavigabilityTagging') || {});
         const landConnectivityGraph = buildLandConnectivityGraph(input, dependencyAvailability, accessTopology);
         const seaConnectivityGraph = buildSeaConnectivityGraph(input, dependencyAvailability, accessTopology, mask);
         const hybridConnectivityGraphBase = buildHybridConnectivityGraph(
@@ -2864,6 +2876,7 @@
         getConnectivityGraphInputContract,
         getConnectivityGraphOutputContract,
         describeConnectivityGraphDependencyAvailability,
+        resolvePhysicalCoastalTopology,
         buildConnectivityGraph
     });
 })();

@@ -42,7 +42,7 @@
             if (!geographyAdmission?.measuredMaritimeChokepointIds?.length) {
                 throw new Error('No measured maritime chokepoint supported by an existing water lane.');
             }
-            if (macroGeographyPackage.marineGeometryVersion !== 1 || !Array.isArray(macroGeographyPackage.marineRouteSurvey?.weatherByRoute)) {
+            if (![1, 2].includes(macroGeographyPackage.marineGeometryVersion) || !Array.isArray(macroGeographyPackage.marineRouteSurvey?.weatherByRoute)) {
                 throw new Error('New Phase 1 export lacks verified marine route geometry.');
             }
             if (!macroGeographyPackage.plateContactProvenance) throw new Error('New Phase 1 export lacks plate contact provenance.');
@@ -55,7 +55,8 @@
             }
             phase1.assertFoundationRecordReferences(macroGeographyPackage);
             const regional = macroGeographyPackage.regionalArchipelago;
-            if (!regional?.elevationRaster || !Array.isArray(regional.sourcePeaks) || !regional.sourcePeaks.length
+            if (regional?.waterContinuityModel !== 'stitched_cardinal_water_v2'
+                || !regional.elevationRaster || !Array.isArray(regional.sourcePeaks) || !regional.sourcePeaks.length
                 || !Array.isArray(regional.sourceVents) || !regional.islandEnvironment
                 || !regional.summary?.areaSensitivity?.length
                 || regional.summary.areaSensitivity.some(row => !Number.isSafeInteger(row.largestConnectedEligibleCount))) {

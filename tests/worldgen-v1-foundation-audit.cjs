@@ -209,7 +209,20 @@ function inspectGeometry(result) {
     for (const port of topology.ports) {
         assert(isLand(port.landCellIndex) && !isLand(port.waterCellIndex) && adjacent(port.landCellIndex, port.waterCellIndex), port.coastalNodeId);
     }
+    const regional = result.phase1.macroGeographyPackage.regionalArchipelago;
+    const stitched = result.phase1.macroGeographyPackage.marineGeometryVersion === 2
+        ? macro.createStitchedWaterGrid(mask, { grid: regional.grid, signed: macro.decodeRegionalElevation(regional) }) : null;
+    if (stitched) for (const port of topology.ports) assert(stitched.shoreEdge(port.landCellIndex, port.waterCellIndex));
     for (const edge of sea.edges) {
+        if (stitched) {
+            const { fromWaterCellIndex, toWaterCellIndex, vertices } = edge.measuredWaterPath;
+            assert(vertices.length && vertices[0] === stitched.anchors[fromWaterCellIndex]
+                && vertices.at(-1) === stitched.anchors[toWaterCellIndex], edge.edgeId);
+            assert(vertices.every((cell, index) => stitched.wet[cell]
+                && (!index || stitched.validEdge(vertices[index - 1], cell))), edge.edgeId);
+            assert.equal(edge.waterTravelCells, stitched.travel(vertices), edge.edgeId);
+            continue;
+        }
         assert(edge.waterPathCellIndices.length > 1, edge.edgeId);
         edge.waterPathCellIndices.forEach((cell, index, path) => {
             assert(cell >= 0 && cell < values.length && !isLand(cell), edge.edgeId);
@@ -219,7 +232,7 @@ function inspectGeometry(result) {
     const routeIds = new Set(result.phase1.macroGeographyPackage.macroRoutes.map(route => route.routeId));
     const corridors = geometry(debug, 'macroCorridors');
     const corridorSummary = corridors.summary;
-    const checkedPassages = inspectPassageEndpoints(topology, sea, mask);
+    const checkedPassages = inspectPassageEndpoints(topology, sea, mask, stitched);
     assert(checkedPassages.every(check => check.recordedBypassMatches
         && ['disconnected_after_closure', 'measured_detour'].includes(check.status)), 'Unproven passage dependence');
     const sampledCosts = new Map(geometry(debug, 'macroRoutes').candidateRoutes.map(route => [route.routeId, route.totalRouteCost]));
@@ -236,7 +249,7 @@ function inspectGeometry(result) {
     if (coastalInlets.size) {
         const { macroRoutes, marineRouteGeometry } = result.phase1.macroGeographyPackage;
         const physicalRoutes = new Map(marineRouteGeometry.map(({ routeId, legs }) => [routeId,
-            legs.flatMap(leg => leg.waterPathCellIndices)]));
+            legs.flatMap(leg => stitched ? leg.vertices.map(cell => stitched.footprint[cell]) : leg.waterPathCellIndices)]));
         for (const route of macroRoutes) {
             const path = physicalRoutes.get(route.routeId) || [];
             const expected = new Map([...coastalInlets].flatMap(passage => {
@@ -444,9 +457,16 @@ function testHandoffs(result) {
     const unresolvedVent = structuredClone(geography.regionalArchipelago);
     unresolvedVent.islandRecords[0].physicalOrigin.regionalVentIds.push('missing_vent');
     assert(!macro.validateMacroGeographyPackage({ ...geography, regionalArchipelago: unresolvedVent }).isValid);
-    const { elevationRaster, continuityEvidence, ...legacyRegion } = geography.regionalArchipelago;
+    const { elevationRaster, continuityEvidence, waterContinuityModel, ...legacyRegion } = geography.regionalArchipelago;
     assert(Array.isArray(continuityEvidence));
-    assert(macro.validateMacroGeographyPackage({ ...geography, continentalCrust: undefined }).isValid);
+    const { marineGeometryVersion, marineRouteGeometry, marineRouteSurvey, ...earlierGeography } = geography;
+    const legacyGeography = marineGeometryVersion === 2 ? earlierGeography : geography;
+    assert(macro.validateMacroGeographyPackage({ ...legacyGeography, continentalCrust: undefined }).isValid);
+    if (marineGeometryVersion === 2) {
+        assert.equal(waterContinuityModel, 'stitched_cardinal_water_v2');
+        assert(!macro.validateMacroGeographyPackage({ ...geography, continentalCrust: undefined }).isValid);
+        assert(!macro.validateMacroGeographyPackage({ ...geography, regionalArchipelago: legacyRegion }).isValid);
+    }
     const tamperedCrust = structuredClone(geography.continentalCrust);
     tamperedCrust.bodies[0].largestContinentalPatchCells += 1;
     assert(!macro.validateMacroGeographyPackage({ ...geography, continentalCrust: tamperedCrust }).isValid);
@@ -457,7 +477,7 @@ function testHandoffs(result) {
     assert(!macro.validateMacroGeographyPackage({ ...geography, regionalArchipelago: withInventedAncestry }).isValid);
     // A package with a new, raster-indexed separation witness must keep the raster.
     if (!legacyRegion.islandRecords.some(row => row.physicalOrigin.restoredSeparationPath)) {
-        assert(macro.validateMacroGeographyPackage({ ...geography, regionalArchipelago: legacyRegion }).isValid);
+        assert(macro.validateMacroGeographyPackage({ ...legacyGeography, regionalArchipelago: legacyRegion }).isValid);
     }
     const truncatedRegion = { ...legacyRegion, elevationRaster: { ...elevationRaster, samplesBase64: 'AAAA' } };
     assert(!macro.validateMacroGeographyPackage({ ...geography, regionalArchipelago: truncatedRegion }).isValid);

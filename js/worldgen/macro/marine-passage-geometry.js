@@ -35,6 +35,7 @@
     }
 
     function isOpenWaterTerminal(mask, cell, blockedCells) {
+        if (mask.stitchedWater) return mask.stitchedWater.isTerminal(cell, blockedCells);
         return mask.values[cell] < mask.threshold && !blockedCells.has(cell)
             && hasOpenWaterNeighbor(mask, cell, blockedCells);
     }

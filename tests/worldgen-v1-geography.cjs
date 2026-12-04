@@ -124,13 +124,20 @@ function inspectMarineRouteGeometry(result, macro, land) {
     const graph = bundle.graphSnapshots.find(row => row.sourceLayerId === 'hybridConnectivityGraph').payload;
     const routes = bundle.intermediateOutputs.find(row => row.artifactId === 'foundation_geometry_macroRoutes').payload;
     const geometry = geography.marineRouteGeometry;
-    assert(geometry?.length > 0 && Object.isFrozen(geometry[0].legs[0].waterPathCellIndices));
+    const regional = geography.regionalArchipelago;
+    const width = geography.worldBounds.width;
+    const height = geography.worldBounds.height;
+    const mask = { width, height, threshold: 1, values: Array.from({ length: width * height }, (_, cell) => Number(land(cell))) };
+    const stitched = geography.marineGeometryVersion === 2
+        ? macro.createStitchedWaterGrid(mask, { grid: regional.grid, signed: macro.decodeRegionalElevation(regional) }) : null;
+    assert(geometry?.length > 0 && Object.isFrozen(geometry[0].legs[0].vertices || geometry[0].legs[0].waterPathCellIndices));
     assert.deepEqual(macro.validateMarineRouteGeometry(geography), []);
     const { marineRouteGeometry, marineRouteSurvey, marineGeometryVersion, ...legacy } = geography;
     assert.deepEqual(macro.validateMarineRouteGeometry(legacy), []);
     const malformed = structuredClone(marineRouteGeometry);
-    malformed[0].legs[0].fromLandCellIndex = malformed[0].legs[0].waterPathCellIndices[0];
-    assert(!macro.validateMacroGeographyPackage({ ...legacy, marineRouteGeometry: malformed }).isValid);
+    const bad = malformed[0].legs[0];
+    bad.fromLandCellIndex = bad.fromWaterCellIndex ?? bad.waterPathCellIndices[0];
+    assert(!macro.validateMacroGeographyPackage({ ...geography, marineRouteGeometry: malformed }).isValid);
 
     const nodes = new Map(graph.nodes.map(node => [node.nodeId, node]));
     const edges = new Map(graph.edges.map(edge => [edge.edgeId, edge]));
@@ -141,18 +148,51 @@ function inspectMarineRouteGeometry(result, macro, land) {
     const waterCellsByRoute = new Map();
     for (const { routeId, edgePathIds, nodePathIds } of routes.candidateRoutes) {
         const seaLegs = edgePathIds.map((edgeId, index) => ({ edge: edges.get(edgeId), index }))
-            .filter(({ edge }) => edge.waterPathCellIndices?.length);
+            .filter(({ edge }) => edge.measuredWaterPath || edge.waterPathCellIndices?.length);
         assert.equal(published.get(routeId)?.length ?? 0, seaLegs.length, routeId);
         if (!seaLegs.length) continue;
         const water = new Set();
-        let weatherTotal = 0, visits = 0;
+        let weatherTotal = 0, visits = 0, totalLength = 0;
+        const hasTravel = published.get(routeId).some(leg => leg.vertices?.length > 1);
         for (const [legIndex, { edge, index }] of seaLegs.entries()) {
-            const { fromLandCellIndex, toLandCellIndex, waterPathCellIndices } = published.get(routeId)[legIndex];
+            const leg = published.get(routeId)[legIndex];
+            const { fromLandCellIndex, toLandCellIndex, waterPathCellIndices, vertices } = leg;
             assert.equal(fromLandCellIndex, nodes.get(nodePathIds[index]).anchorCellIndex);
             assert.equal(toLandCellIndex, nodes.get(nodePathIds[index + 1]).anchorCellIndex);
             assert(land(fromLandCellIndex) && land(toLandCellIndex));
-            const oriented = edge.fromNodeId === nodePathIds[index] ? edge.waterPathCellIndices
-                : edge.waterPathCellIndices.slice().reverse();
+            const source = edge.measuredWaterPath?.vertices || edge.waterPathCellIndices;
+            const oriented = edge.fromNodeId === nodePathIds[index] ? source : source.slice().reverse();
+            if (stitched) {
+                assert.deepEqual(vertices, oriented);
+                assert.equal(leg.travelMacroCells, stitched.travel(vertices));
+                for (const cell of vertices) water.add(cell);
+                const sample = (x, y) => {
+                    const u = Math.floor(x), v = Math.floor(y);
+                    let value = 0;
+                    for (const [cx, wx] of [[u, 1 - (x - u)], [u + 1, x - u]]) {
+                        for (const [cy, wy] of [[v, 1 - (y - v)], [v + 1, y - v]]) {
+                            if (wx && wy) value += storm[cy * width + cx] * wx * wy;
+                        }
+                    }
+                    return value;
+                };
+                if (vertices.length === 1) {
+                    visits += 1;
+                    if (!hasTravel) {
+                        weatherTotal += sample(...stitched.point(vertices[0]));
+                        totalLength += 1;
+                    }
+                }
+                for (let i = 1; i < vertices.length; i += 1) {
+                    const [x, y] = stitched.point(vertices[i - 1]);
+                    const [u, v] = stitched.point(vertices[i]);
+                    const step = Math.abs(x - u) + Math.abs(y - v);
+                    weatherTotal += sample((x + u) / 2, (y + v) / 2) * step;
+                    totalLength += step;
+                    visits += 1;
+                }
+                continue;
+            }
             assert.deepEqual(waterPathCellIndices, oriented);
             for (const cell of waterPathCellIndices) {
                 assert(!land(cell));
@@ -163,7 +203,7 @@ function inspectMarineRouteGeometry(result, macro, land) {
         }
         const weather = surveyed.get(routeId);
         assert.equal(weather.cellVisits, visits);
-        assert.equal(weather.stormMean, Math.round((weatherTotal / visits) * 1e6) / 1e6);
+        assert.equal(weather.stormMean, Math.round((weatherTotal / (stitched ? totalLength : visits)) * 1e6) / 1e6);
         assert.equal(phase2Timing.find(row => row.recordId === routeId).pathTiming.stormMean, weather.stormMean);
         waterCellsByRoute.set(routeId, water);
     }

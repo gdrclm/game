@@ -46,13 +46,20 @@
 
     function buildMarineAccessEdges(terminals, mask, classifyConnectionStrength) {
         const edges = [];
-        const { width, height } = mask;
+        const { width, height, stitchedWater } = mask;
         for (const [index, left] of terminals.entries()) {
-            const distances = traceWaterPaths(mask, left.waterCellIndex);
-            for (const right of terminals.slice(index + 1)) {
-                const distance = distances[right.waterCellIndex];
-                if (distance < 1) continue;
-                const waterPathCellIndices = reconstructPath(distances, left.waterCellIndex, right.waterCellIndex, width);
+            const targets = terminals.slice(index + 1);
+            if (!targets.length) break;
+            const search = stitchedWater
+                ? stitchedWater.trace(left.waterCellIndex, targets.map(row => row.waterCellIndex))
+                : traceWaterPaths(mask, left.waterCellIndex);
+            for (const right of targets) {
+                const from = left.waterCellIndex;
+                const to = right.waterCellIndex;
+                const path = stitchedWater ? stitchedWater.readPath(search, from, to)
+                    : search[to] > 0 ? reconstructPath(search, from, to, width) : undefined;
+                if (!path) continue;
+                const distance = stitchedWater ? stitchedWater.travel(path) : search[to];
                 const distanceRatio = distance / Math.hypot(width, height);
                 const coarseConnectivityStrength = Math.max(0, 1 - distanceRatio);
                 edges.push({
@@ -64,7 +71,10 @@
                     toSeaRegionClusterId: right.seaRegionClusterId,
                     coarseConnectivityStrength,
                     connectionClass: classifyConnectionStrength(coarseConnectivityStrength),
-                    waterPathCellIndices,
+                    ...(stitchedWater ? {
+                        measuredWaterPath: { fromWaterCellIndex: from, toWaterCellIndex: to, vertices: path },
+                        waterMacroFootprint: path.map(cell => stitchedWater.footprint[cell]).filter((cell, i, row) => !i || row[i - 1] !== cell)
+                    } : { waterPathCellIndices: path }),
                     waterTravelCells: distance,
                     distanceRatio,
                     routeCostComputed: false,
@@ -78,6 +88,33 @@
     function measureChangedLanes(mask, edges, blockedCells, { includePaths = false } = {}) {
         const traces = new Map();
         const changed = new Map();
+        if (mask.stitchedWater) {
+            const grid = mask.stitchedWater;
+            const groups = new Map();
+            for (const edge of edges) {
+                if (!edge.measuredWaterPath || !edge.waterMacroFootprint.some(cell => blockedCells.has(cell))) continue;
+                const { fromWaterCellIndex: from } = edge.measuredWaterPath;
+                if (!groups.has(from)) groups.set(from, []);
+                groups.get(from).push(edge);
+            }
+            for (const [from, group] of groups) {
+                const trace = grid.trace(from, group.map(edge => edge.measuredWaterPath.toWaterCellIndex), blockedCells);
+                for (const edge of group) {
+                    const to = edge.measuredWaterPath.toWaterCellIndex;
+                    const units = trace.distance[grid.anchors[to]];
+                    changed.set(edge.edgeId, {
+                        endpointsAccessible: grid.isTerminal(from, blockedCells) && grid.isTerminal(to, blockedCells),
+                        alternative: units < 0 ? null : {
+                            waterTravelCells: units / grid.grid.subdivision,
+                            distanceRatio: units / grid.grid.subdivision / Math.hypot(mask.width, mask.height),
+                            ...(includePaths && { measuredWaterPath: { fromWaterCellIndex: from, toWaterCellIndex: to,
+                                vertices: grid.readPath(trace, from, to) } })
+                        }
+                    });
+                }
+            }
+            return changed;
+        }
         for (const edge of edges) {
             const path = edge.waterPathCellIndices;
             if (!path?.some(cell => blockedCells.has(cell))) continue;
@@ -98,6 +135,11 @@
         return changed;
     }
 
+    const laneFootprint = edge => edge.waterMacroFootprint || edge.waterPathCellIndices;
+    const laneTerminals = ({ measuredWaterPath, waterPathCellIndices }) => measuredWaterPath
+        ? [measuredWaterPath.fromWaterCellIndex, measuredWaterPath.toWaterCellIndex]
+        : waterPathCellIndices && [waterPathCellIndices[0], waterPathCellIndices.at(-1)];
+
     function indexRouteLanes(hybridGraph, routes) {
         const routesByEdge = new Map();
         for (const route of routes.candidateRoutes) {
@@ -106,7 +148,7 @@
                 routesByEdge.get(edgeId).push(route.routeId);
             }
         }
-        const activeLanes = hybridGraph.edges.filter(edge => edge.waterPathCellIndices && routesByEdge.has(edge.edgeId));
+        const activeLanes = hybridGraph.edges.filter(edge => laneFootprint(edge) && routesByEdge.has(edge.edgeId));
         return { routesByEdge, activeLanes };
     }
 
@@ -140,7 +182,7 @@
                 measuredSections.add(sectionKey);
                 measuredApertures.add(passageId);
                 const lane = detours[0];
-                const passagePath = lane.waterPathCellIndices;
+                const passagePath = laneFootprint(lane);
                 const alternative = changes.get(lane.edgeId).alternative;
                 passages.push({
                     passageId,
@@ -154,7 +196,7 @@
                     restrictedCellIndices: section.restrictedCellIndices,
                     travelCells: lane.waterTravelCells,
                     bypassTravelCells: alternative?.waterTravelCells ?? null,
-                    terminalCellIndices: [passagePath[0], passagePath.at(-1)],
+                    terminalCellIndices: laneTerminals(lane),
                     seaRegionIds: [...new Set([from.seaRegionId,
                         to.seaRegionId || to.seaRegionByShoreCell[section.shoreCellIndices[1]]])],
                     seaEdgeId: lane.sourceGraphEdgeId,
@@ -166,7 +208,7 @@
             }
         }
         apertures.forEach(aperture => measure(aperture));
-        const activePathCells = new Set(activeLanes.flatMap(edge => edge.waterPathCellIndices));
+        const activePathCells = new Set(activeLanes.flatMap(laneFootprint));
         for (const aperture of macro.buildIslandPassageSections(topology, mask, activePathCells)) measure(aperture, true);
         return passages;
     }
@@ -185,14 +227,14 @@
 
         // The representative macro routes are a sample. A real inlet can
         // separate other already measured water lanes between the same ports.
-        const unsampled = hybridGraph.edges.filter(edge => edge.waterPathCellIndices && !routesByEdge.has(edge.edgeId));
+        const unsampled = hybridGraph.edges.filter(edge => laneFootprint(edge) && !routesByEdge.has(edge.edgeId));
         return surveyCoastalInlets(topology, continentBodies, mask, unsampled, routesByEdge)
             .map(passage => ({ ...passage, surveyMode: 'port_network' }));
     }
 
     function surveyCoastalInlets(topology, continentBodies, mask, lanes, routesByEdge) {
         if (!lanes.length) return [];
-        const activePathCells = new Set(lanes.flatMap(edge => edge.waterPathCellIndices));
+        const activePathCells = new Set(lanes.flatMap(laneFootprint));
         const ports = new Map(topology.ports.map(port => [port.waterCellIndex, port]));
         const terminals = [...ports.keys()];
         const sections = macro.buildCoastalInletSections(continentBodies, mask, activePathCells);
@@ -203,15 +245,15 @@
             if (terminals.some(cell => !macro.isOpenWaterTerminal(mask, cell, blocked))) continue;
             const changes = measureChangedLanes(mask, lanes, blocked);
             const disconnected = lanes.filter(edge => changes.has(edge.edgeId) && !changes.get(edge.edgeId).alternative);
-            const lane = disconnected.find(({ waterPathCellIndices: path }) => [path[0], path.at(-1)]
+            const lane = disconnected.find(edge => laneTerminals(edge)
                 .some(cell => ports.get(cell)?.continentId === section.continentId));
             if (!lane) continue;
             // Successive cuts across the same mouth can separate the same terminal pairs.
             const lossKey = disconnected.map(edge => edge.edgeId).sort().join(',');
             if (measuredLosses.has(lossKey)) continue;
             measuredLosses.add(lossKey);
-            const path = lane.waterPathCellIndices;
-            const terminalCellIndices = [path[0], path.at(-1)];
+            const path = laneFootprint(lane);
+            const terminalCellIndices = laneTerminals(lane);
             passages.push({
                 passageId: `coastal_inlet_${section.shoreCellIndices.join('_')}`,
                 shoreContinentId: section.continentId,
@@ -234,9 +276,10 @@
 
     function collectCorridorOutage(edges, corridorEdgeIds, mask) {
         const terminalNeighborhoods = new Set();
-        for (const { waterPathCellIndices: path } of edges) {
-            if (!path?.length) continue;
-            for (const cell of [path[0], path.at(-1)]) {
+        for (const edge of edges) {
+            const terminals = laneTerminals(edge);
+            if (!terminals) continue;
+            for (const cell of terminals) {
                 if (terminalNeighborhoods.has(cell)) continue;
                 terminalNeighborhoods.add(cell);
             }
@@ -249,11 +292,11 @@
         const blockedEdgeIds = new Set();
         for (const edge of edges) {
             if (!corridorEdgeIds.has(edge.edgeId)) continue;
-            if (!edge.waterPathCellIndices?.length) {
+            if (!laneFootprint(edge)?.length) {
                 blockedEdgeIds.add(edge.edgeId);
                 continue;
             }
-            for (const cell of edge.waterPathCellIndices) {
+            for (const cell of laneFootprint(edge)) {
                 if (!terminalNeighborhoods.has(cell)) restrictedCells.add(cell);
             }
         }
@@ -272,23 +315,28 @@
             const legs = [];
             for (const [index, edgeId] of route.edgePathIds.entries()) {
                 const edge = edges.get(edgeId);
-                if (!edge || (edge.edgeType === 'navigable_sea_lane' && !edge.waterPathCellIndices?.length)) {
+                if (!edge || (edge.edgeType === 'navigable_sea_lane' && !laneFootprint(edge)?.length)) {
                     throw new Error(`[worldgen/macro] Missing source edge or water path for ${route.routeId}/${edgeId}.`);
                 }
-                if (!edge.waterPathCellIndices?.length) continue;
+                if (!laneFootprint(edge)?.length) continue;
                 const forward = edge.fromNodeId === route.nodePathIds[index];
                 const from = nodes.get(forward ? edge.fromNodeId : edge.toNodeId);
                 const to = nodes.get(forward ? edge.toNodeId : edge.fromNodeId);
-                const water = edge.waterPathCellIndices;
+                const terminals = laneTerminals(edge);
                 if (from?.nodeId !== route.nodePathIds[index] || to?.nodeId !== route.nodePathIds[index + 1]
-                    || from?.waterCellIndex !== (forward ? water[0] : water.at(-1))
-                    || to?.waterCellIndex !== (forward ? water.at(-1) : water[0])) {
+                    || from?.waterCellIndex !== terminals[forward ? 0 : 1]
+                    || to?.waterCellIndex !== terminals[forward ? 1 : 0]) {
                     throw new Error(`[worldgen/macro] Source water path has inconsistent terminals for ${route.routeId}/${edgeId}.`);
                 }
                 legs.push({
                     fromLandCellIndex: from.anchorCellIndex,
                     toLandCellIndex: to.anchorCellIndex,
-                    waterPathCellIndices: forward ? water.slice() : water.slice().reverse()
+                    ...(edge.measuredWaterPath ? {
+                        fromWaterCellIndex: from.waterCellIndex,
+                        toWaterCellIndex: to.waterCellIndex,
+                        vertices: forward ? edge.measuredWaterPath.vertices.slice() : edge.measuredWaterPath.vertices.slice().reverse(),
+                        travelMacroCells: edge.waterTravelCells
+                    } : { waterPathCellIndices: forward ? edge.waterPathCellIndices.slice() : edge.waterPathCellIndices.slice().reverse() })
                 });
             }
             if (legs.length) result.push({ routeId: route.routeId, legs });
@@ -377,6 +425,7 @@
     }
 
     function validateMarineRouteGeometry(geography) {
+        if (geography.marineGeometryVersion === 2) return macro.validateStitchedMarineGeometry(geography);
         const { marineRouteGeometry, marineRouteSurvey, marineGeometryVersion, macroRoutes, worldBounds } = geography;
         if (marineGeometryVersion !== undefined && (marineGeometryVersion !== 1 || marineRouteSurvey === undefined)) {
             return ['A current marine geometry format requires its matching survey.'];

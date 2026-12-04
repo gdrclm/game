@@ -515,9 +515,9 @@
         for (const { chokeId, restrictedCells } of crossings) {
             for (const [index, edgeId] of route.edgePathIds.entries()) {
                 const edge = edgesById.get(edgeId);
-                if (!edge?.waterPathCellIndices) continue;
-                const path = edge.fromNodeId === route.nodePathIds[index]
-                    ? edge.waterPathCellIndices : edge.waterPathCellIndices.slice().reverse();
+                const footprint = edge?.waterMacroFootprint || edge?.waterPathCellIndices;
+                if (!footprint) continue;
+                const path = edge.fromNodeId === route.nodePathIds[index] ? footprint : footprint.slice().reverse();
                 const firstCrossing = path.findIndex(cell => restrictedCells.has(cell));
                 if (firstCrossing < 0) continue;
                 positions.push([chokeId, index + (firstCrossing + 1) / (path.length + 1)]);
@@ -790,14 +790,18 @@
         const marineRouteGeometry = macro.buildMarineRouteGeometry(sampledRoutes, hybridGraph, macroRoutes);
         const isolatedInlandWater = macro.describeIsolatedInlandWater(
             seaClusters?.isolatedInlandWater, surface, weather, input.finalDrainage);
-        const marineRouteSurvey = marineRouteGeometry && macro.surveyMarineRouteGeometry({
-            macroSeed: normalizedSeed, worldBounds, macroRoutes, marineRouteGeometry
-        }, surface, sampledRoutes, hybridGraph, weather && {
+        const continentalCrust = macro.publishContinentalCrust(input.continentalCrust, surface);
+        const regionalArchipelago = input.regionalArchipelago?.regionalGeography;
+        const routeGeography = { macroSeed: normalizedSeed, worldBounds, macroRoutes, marineRouteGeometry,
+            continentalCrust, regionalArchipelago };
+        const routeWeather = weather && {
             storm: weather.stormCorridorField?.values, seasonality: weather.seasonalityField?.values,
             seaClusters: seaClusters?.seaRegionClusters || []
-        });
+        };
+        const marineRouteSurvey = marineRouteGeometry && (regionalArchipelago
+            ? macro.surveyStitchedMarineGeometry(routeGeography, surface, routeWeather)
+            : macro.surveyMarineRouteGeometry(routeGeography, surface, sampledRoutes, hybridGraph, routeWeather));
         const contactModel = input.tectonicSkeleton?.outputs?.intermediateOutputs?.plateBoundaryClassification?.adjacencyModel;
-        const continentalCrust = macro.publishContinentalCrust(input.continentalCrust, surface);
         const reliefResponse = macro.describeCrustReliefResponse(input.continentalCrust,
             input.reliefElevation?.outputs?.fields, input.marineCarving?.outputs?.fields?.preMarineRelativeElevationField,
             normalizedSeed);
@@ -832,7 +836,7 @@
             chokepoints,
             macroRoutes,
             marineRouteGeometry,
-            ...(marineRouteSurvey && { marineGeometryVersion: 1, marineRouteSurvey }),
+            ...(marineRouteSurvey && { marineGeometryVersion: marineRouteSurvey.version, marineRouteSurvey }),
             plateContactProvenance,
             continentalCrust,
             isolatedZones,

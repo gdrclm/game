@@ -50,16 +50,27 @@ function waterDistance(mask, start, target, blocked) {
     return null;
 }
 
-function inspectPassageEndpoints(topology, seaGraph, mask) {
+function inspectPassageEndpoints(topology, seaGraph, mask, stitched) {
     const byId=new Map((seaGraph.edges||[]).map(edge=>[edge.edgeId,edge]));
     return [...(topology.islandPassages || []), ...(topology.coastalInletPassages || [])].map(passage=>{
-        const path=byId.get(passage.seaEdgeId)?.waterPathCellIndices;
-        const blocked=new Set(passage.restrictedCellIndices||[]);
-        const terminals = path?.length > 1 ? [path[0], path.at(-1)] : [];
+        const lane = byId.get(passage.seaEdgeId);
+        const path = lane?.waterPathCellIndices;
+        const blocked = new Set(passage.restrictedCellIndices || []);
+        const terminals = lane?.measuredWaterPath
+            ? [lane.measuredWaterPath.fromWaterCellIndex, lane.measuredWaterPath.toWaterCellIndex]
+            : path?.length > 1 ? [path[0], path.at(-1)] : [];
         const endpointInsideClosure = terminals.length ? terminals.some(cell => blocked.has(cell)) : null;
-        const lostAccess = mask && terminals.some(cell => !waterNeighbors(mask, cell).some(neighbor => !blocked.has(neighbor)));
-        const bypass = mask && terminals.length && !endpointInsideClosure && !lostAccess
-            ? waterDistance(mask, ...terminals, blocked) : passage.bypassTravelCells;
+        const lostAccess = mask && terminals.some(cell => stitched
+            ? !stitched.isTerminal(cell, blocked) : !waterNeighbors(mask, cell).some(neighbor => !blocked.has(neighbor)));
+        let bypass = passage.bypassTravelCells;
+        if (mask && terminals.length && !endpointInsideClosure && !lostAccess) {
+            if (stitched) {
+                const [start, end] = terminals;
+                const search = stitched.trace(start, [end], blocked);
+                const detour = stitched.readPath(search, start, end);
+                bypass = detour ? stitched.travel(detour) : null;
+            } else bypass = waterDistance(mask, ...terminals, blocked);
+        }
         return {
             passageId:passage.passageId,
             endpointInsideClosure,
