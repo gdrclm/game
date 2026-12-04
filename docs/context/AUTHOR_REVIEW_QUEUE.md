@@ -38,3 +38,7 @@ The author clarified that the primary origin is submarine geology and the gradua
 ## 05-E1-C open causal choices
 
 Two points remain before 05-E2. The current shoreline level is selected partly for two large emergent bodies. A physical replacement needs an independent water state while preserving the required geography. Building the regional surface before routing fixes the reverse dependency on 2026 in the trial, but the physically recalculated graph fails Phase 2 on previously verified worlds. An open-water restoration trial moves the failure to seed 42. The separate, verified marine abrasion source correction is retained. [Report and atlas](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md).
+
+## 05-E1-C continuation evidence queue (4 December 2026)
+
+The verified marine abrasion fix is not a substitute for independent routing or a physical sea datum. Current task labels C2/C3/C4 are engineering subdivisions, not new author decisions. Review actual geometry/route/Phase 2 evidence and physical datum alternatives; if a correct physical result conflicts with a mandatory diversity validator, bring the concrete contract conflict for explicit review, do not infer permission to relax it. The new independent seed 2165272924 exposes pre-existing missing marine climate provenance; reconcile the source contract without invented relief association. Preserve all approved numerical thresholds and selection-after-physical-generation policy. [Next executable pass](NEXT_ENGINEERING_MILESTONE.md).
