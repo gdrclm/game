@@ -44,15 +44,20 @@
         const relief = input.reliefElevation?.outputs?.fields;
         const tectonic = input.tectonicSkeleton?.outputs;
         const climate = input.climateEnvelope?.outputs?.fields;
-        const topology = input.physicalCoastalTopology ?? macro.resolvePhysicalCoastalTopology(input);
+        const connectivity = input.connectivityGraph?.outputs?.intermediateOutputs;
+        const topology = connectivity?.coastalAccessTopology;
+        const zone = input.archipelagoSignificance?.outputs?.intermediateOutputs?.archipelagoMacroZones?.macroZones?.[0];
+        const archipelagoId = zone?.recordDraftHints?.archipelagoId || zone?.archipelagoId;
         const chain = relief?.seaLevelAppliedElevationField?.seaLevelModel?.hotspotChain;
         const bed = marine?.finalRelativeElevationField;
         const hotspotUplift = marine?.offshoreHotspotUpliftField?.values;
         const fracture = tectonic?.fields?.fractureMaskField?.values;
         const storm = climate?.stormCorridorField?.values;
         const seafloor = marine?.macroSeafloorFormField;
-        if (!topology?.islands.length || !bed || !hotspotUplift || !fracture || !storm || !seafloor) return null;
+        if (!archipelagoId || !bed || !hotspotUplift || !fracture || !storm || !seafloor) return null;
         const regionalSeed = macro.deriveMacroSubSeed(input.macroSeed, SEED_NAMESPACE);
+        const waterPaths = (connectivity?.seaConnectivityGraph?.edges || []).map(edge => edge.waterPathCellIndices)
+            .filter(path => path?.length > 1);
         const plateSeeds = tectonic.intermediateOutputs?.plateSeedDistribution?.plateSeeds || [];
         const inheritedIds = topology?.islands?.map(row => row.islandId) || [];
         let surface;
@@ -72,7 +77,7 @@
             }
             const processScale = attenuation === null ? 0 : 1;
             surface = macro.buildRegionalArchipelagoSurface({
-                bed, hotspotUplift, fracture, storm, seafloor, topology, chain, regionalSeed, processScale, scaleByPeak
+                bed, hotspotUplift, fracture, storm, seafloor, topology, chain, regionalSeed, waterPaths, processScale, scaleByPeak
             });
             if (!surface) return null;
             extracted = macro.extractRegionalArchipelagoIslands(surface, topology, chain, bed.width, plateSeeds);
@@ -92,6 +97,7 @@
         const network = macro.buildRegionalArchipelagoWaterNetwork(islandRecords, surface);
         const regionalGeography = {
             version: 1,
+            archipelagoId,
             regionalSeed,
             seedNamespace: SEED_NAMESPACE,
             sourceHotspotSeedId: chain.hotspotSeedId,
@@ -99,8 +105,7 @@
             sourcePeaks: chain.peaks.map(({ cellIndex, x, y, radius }) => ({ cellIndex, x, y, radius })),
             sourceVents: surface.vents.map(vent => ({ ...vent })),
             sourceFieldIds: [bed.fieldId, 'offshoreHotspotUpliftField', 'fractureMaskField', 'stormCorridorField', seafloor.fieldId],
-            sourceGraphIds: [],
-            waterContinuityModel: 'refined_cardinal_water_v1',
+            sourceGraphIds: waterPaths.length ? ['seaConnectivityGraph'] : [],
             elevationUnits: 'normalized_macro_elevation_offset_from_sea_level',
             grid: surface.grid,
             elevationRaster: macro.encodeRegionalElevation(surface.signed),
@@ -118,16 +123,6 @@
             }
         };
         return { regionalGeography, surface };
-    }
-
-    function bindRegionalArchipelago(regional, significance, topology) {
-        if (!regional) return null;
-        const zones = significance?.outputs?.intermediateOutputs?.archipelagoMacroZones?.macroZones || [];
-        const groupId = topology?.islandGroupId;
-        const source = groupId ? zones.find(zone => zone.sourceIslandGroupIds?.includes(groupId)) : zones[0];
-        const archipelagoId = source?.recordDraftHints?.archipelagoId || source?.archipelagoId;
-        if (!archipelagoId) return null;
-        return { ...regional, regionalGeography: { ...regional.regionalGeography, archipelagoId } };
     }
 
     function validateRegionalArchipelago(value, geography) {
@@ -181,24 +176,6 @@
         }
         const signed = macro.decodeRegionalElevation(value);
         if (value.elevationRaster !== undefined && !signed) return ['Invalid regional elevation raster.'];
-        if (value.waterContinuityModel !== undefined) {
-            if (value.waterContinuityModel !== 'refined_cardinal_water_v1' || !signed
-                || (grid.width - 1) % grid.subdivision || (grid.height - 1) % grid.subdivision
-                || !Array.isArray(value.sourceGraphIds) || value.sourceGraphIds.length) {
-                return ['Invalid physical regional water projection.'];
-            }
-            const projection = macro.measureRegionalWaterProjection({ grid, signed }, geography.worldBounds.width);
-            const geometry = Array.isArray(geography.marineRouteGeometry) ? geography.marineRouteGeometry : [];
-            for (const row of geometry) {
-                if (Array.isArray(row?.legs) && row.legs.some(leg => {
-                    const path = leg?.waterPathCellIndices;
-                    return Array.isArray(path) && path.some((cell, index) =>
-                        index && !macro.allowsRegionalWaterStep(projection, path[index - 1], cell));
-                })) {
-                    errors.push(`Marine route "${row.routeId}" crosses a blocked regional water edge.`);
-                }
-            }
-        }
         const isLand = cell => signed && signed[cell] > 0;
         const plates = new Set(geography.plates.map(row => row?.plateId).filter(Boolean));
         const ids = new Set();
@@ -364,6 +341,5 @@
     }
 
     macro.buildRegionalArchipelago = buildRegionalArchipelago;
-    macro.bindRegionalArchipelago = bindRegionalArchipelago;
     macro.validateRegionalArchipelago = validateRegionalArchipelago;
 })();

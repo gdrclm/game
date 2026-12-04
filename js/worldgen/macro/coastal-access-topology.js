@@ -110,9 +110,9 @@
         const values = mask.values.map(value => Number(value >= mask.threshold));
         const accessibleWater = new Uint8Array(values.length);
         for (let cell = 0; cell < values.length; cell += 1) {
-            if (values[cell] || mask.waterProjection?.closedLandfalls?.has(cell)) continue;
+            if (values[cell]) continue;
             forEachCardinalNeighbor(cell, width, values.length, neighbor => {
-                if (!values[neighbor] && macro.allowsRegionalWaterStep(mask.waterProjection, cell, neighbor)) accessibleWater[cell] = 1;
+                if (!values[neighbor]) accessibleWater[cell] = 1;
             });
         }
         const bodies = macro.collectLandWaterComponents(values, width, height, 1);

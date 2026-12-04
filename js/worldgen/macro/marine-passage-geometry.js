@@ -29,8 +29,7 @@
     function hasOpenWaterNeighbor(mask, cell, blockedCells) {
         let accessible = false;
         macro.forEachCardinalNeighbor(cell, mask.width, mask.values.length, neighbor => {
-            if (mask.values[neighbor] < mask.threshold && !blockedCells?.has(neighbor)
-                && macro.allowsRegionalWaterStep(mask.waterProjection, cell, neighbor)) accessible = true;
+            if (mask.values[neighbor] < mask.threshold && !blockedCells?.has(neighbor)) accessible = true;
         });
         return accessible;
     }

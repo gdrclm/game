@@ -43,13 +43,23 @@ function inspectRegionalArchipelago(result, macro) {
     const regionalUplift = payload.vents.reduce((sum, row) => sum + Math.PI * row.rise * row.radius ** 2 / 2, 0);
     assert(regionalUplift <= availableUplift + 1e-9);
     const macroGraph = debug.graphSnapshots.find(row => row.sourceLayerId === 'seaConnectivityGraph').payload;
-    const projection = macro.measureRegionalWaterProjection({ grid, signed: bed }, macroElevation.width);
-    assert.equal(regional.waterContinuityModel, 'refined_cardinal_water_v1');
-    assert.deepEqual(regional.sourceGraphIds, []);
+    const onRegionalGrid = cell => [
+        (cell % macroElevation.width - originX) * subdivision,
+        (Math.floor(cell / macroElevation.width) - originY) * subdivision
+    ];
     for (const edge of macroGraph.edges) {
         const path = edge.waterPathCellIndices || [];
-        assert(path.every((cell, index) => !index || macro.allowsRegionalWaterStep(projection, path[index - 1], cell)),
-            `Regional shore blocks macro lane ${edge.edgeId}`);
+        for (let i = 1; i < path.length; i += 1) {
+            const [x, y] = onRegionalGrid(path[i - 1]);
+            const [east, south] = onRegionalGrid(path[i]);
+            for (let contact = 0; contact <= subdivision; contact += 1) {
+                const column = x + Math.sign(east - x) * contact;
+                const row = y + Math.sign(south - y) * contact;
+                if (column >= 0 && column < width && row >= 0 && row < height) {
+                    assert(bed[row * width + column] <= 0, `Regional shore blocks macro lane ${edge.edgeId}`);
+                }
+            }
+        }
     }
     for (let y = 0; y < height; y += subdivision) {
         for (let x = 0; x < width; x += subdivision) {
@@ -187,21 +197,15 @@ function verifyRegionalProcessFixture(macro) {
     assert(volcanic.signed.every((value, cell) => value >= control.signed[cell]), 'Volcanic lift cannot excavate the shelf');
     const fractured = macro.buildRegionalArchipelagoSurface({ ...source, fracture: new Array(cells).fill(1) });
     assert(fractured.mechanisms.some((value, index) => value === 2 && fractured.signed[index] > 0));
-    const coastalBed = new Array(cells).fill(0.002).map((height, cell) => cell % width < 6 ? -height : height);
-    const wetSource = { ...source, bed: { ...source.bed, values: coastalBed }, storm: new Array(cells).fill(1) };
+    const coast = new Array(cells).fill(0.002).map((height, cell) => cell % width < 6 ? -height : height);
+    const storm = new Array(cells).fill(1);
+    const wetSource = { ...source, bed: { ...source.bed, values: coast }, storm };
     const eroded = macro.buildRegionalArchipelagoSurface(wetSource);
     assert(eroded.mechanisms.some((value, index) => value === 3 && eroded.signed[index] <= 0));
-    const lake = macro.buildRegionalArchipelagoSurface({ ...wetSource,
+    const enclosed = macro.buildRegionalArchipelagoSurface({ ...wetSource,
         seafloor: { values: new Array(cells).fill(0), valueEncoding: ['inland_water'] } });
-    assert.deepEqual(lake.inherited, eroded.inherited);
-    assert(lake.waveLowering.every(value => value === 0) && eroded.waveLowering.some(value => value > 0));
-    const strip = { originX: 0, originY: 0, width: 5, height: 5, subdivision: 4 };
-    const water = new Float32Array(25).fill(-1);
-    water[2] = 1;
-    const detached = surface => macro.measureRegionalWaterProjection({ grid: strip, signed: surface }, 2);
-    assert(macro.allowsRegionalWaterStep(detached(water), 0, 1));
-    for (let y = 0; y < 5; y += 1) water[y * 5 + 2] = 1;
-    assert(!macro.allowsRegionalWaterStep(detached(water), 0, 1));
+    assert.deepEqual(enclosed.inherited, eroded.inherited);
+    assert(enclosed.waveLowering.every(value => value === 0) && eroded.waveLowering.some(value => value > 0));
 
     const grid = { originX: 0, originY: 0, width: 7, height: 5, subdivision: 1 };
     const inherited = new Array(35).fill(-0.02);
@@ -231,7 +235,7 @@ function verifyRegionalProcessFixture(macro) {
     assert.equal(macro.traceRestoredLandConnection(cut, [15, 16], [[16, 17]], 3), null,
         'Erosion near a shoreline cannot count as fragmentation without a separate destination');
     return { noUnsupportedEmergence: true, sharedParentSamplesAndLocalRange: true, symmetricReconstruction: true,
-        inheritedSlopeJump: { linear: oldJump, reconstructed: newJump }, faultUpliftExercised: true, erosionExercised: true,
+        inheritedSlopeJump: { linear: oldJump, reconstructed: newJump }, faultUpliftExercised: true, erosionExercised: true, marineExposureRequired: true,
         inheritedSaddlePreservesIndependentUplift: true, independentlyRestoredSeparation: true };
 }
 

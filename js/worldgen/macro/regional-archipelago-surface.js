@@ -229,10 +229,17 @@
     }
 
     function buildRegionalArchipelagoSurface({ bed, hotspotUplift, fracture, storm, seafloor, topology, chain,
-        regionalSeed, processScale = 1, scaleByPeak = new Map() }) {
+        regionalSeed, waterPaths = [], processScale = 1, scaleByPeak = new Map() }) {
         if (!bed?.values?.length || !topology?.islands?.length || !chain?.peaks?.length) return null;
         const { width, height, values } = bed;
         const bounds = regionalBounds(topology.islands, chain.peaks, width, height);
+        const edgeKey = (left, right) => Math.min(left, right) * values.length + Math.max(left, right);
+        const waterEdges = new Set();
+        for (const path of waterPaths) {
+            for (let index = 1; index < path.length; index += 1) {
+                waterEdges.add(edgeKey(path[index - 1], path[index]));
+            }
+        }
         const grid = {
             originX: bounds.x, originY: bounds.y, subdivision: SUBDIVISION,
             width: (bounds.east - bounds.x) * SUBDIVISION + 1,
@@ -323,10 +330,12 @@
                 beforeWave[fine] = base + volcanic + fault;
                 waveLowering[fine] = wave;
                 const proposed = base + volcanic + fault - wave;
-                // Keep the dry support between positive parent anchors. Water
-                // passability is surveyed on the finished fine surface.
-                const protectedVertical = !dx && northwest > 0 && southwest > 0;
-                const protectedHorizontal = !dy && northwest > 0 && northeast > 0;
+                const protectedVertical = !dx && ((northwest > 0 && southwest > 0)
+                    || waterEdges.has(edgeKey(parent, parent + width)));
+                const protectedHorizontal = !dy && ((northwest > 0 && northeast > 0)
+                    || waterEdges.has(edgeKey(parent, parent + 1)));
+                // Preserve measured macro passages and land connectivity. Other
+                // water edges can evolve with their regional coastal geometry.
                 if (protectedVertical || protectedHorizontal) {
                     signed[fine] = (base > 0) === (proposed > 0) ? proposed : base;
                 } else if (dx === dy && northwest <= 0 && southeast <= 0 && northeast > 0 && southwest > 0) {

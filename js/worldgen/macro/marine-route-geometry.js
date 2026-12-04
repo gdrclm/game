@@ -11,8 +11,7 @@
         for (let cursor = 0; cursor < queue.length; cursor += 1) {
             const index = queue[cursor];
             forEachCardinalNeighbor(index, width, values.length, neighbor => {
-                if (distance[neighbor] >= 0 || values[neighbor] >= threshold || blockedCells?.has(neighbor)
-                    || !macro.allowsRegionalWaterStep(mask.waterProjection, index, neighbor)) return;
+                if (distance[neighbor] >= 0 || values[neighbor] >= threshold || blockedCells?.has(neighbor)) return;
                 distance[neighbor] = distance[index] + 1;
                 queue.push(neighbor);
             });
@@ -20,7 +19,7 @@
         return distance;
     }
 
-    function reconstructPath(distance, source, target, { width, waterProjection }) {
+    function reconstructPath(distance, source, target, width) {
         const start = cellPoint(source, width);
         const end = cellPoint(target, width);
         const dx = end.x - start.x;
@@ -30,7 +29,7 @@
             let next = -1;
             let bestDeviation = Infinity;
             forEachCardinalNeighbor(cell, width, distance.length, neighbor => {
-                if (distance[neighbor] !== distance[cell] - 1 || !macro.allowsRegionalWaterStep(waterProjection, cell, neighbor)) return;
+                if (distance[neighbor] !== distance[cell] - 1) return;
                 const point = cellPoint(neighbor, width);
                 // Keep distance optimal, then prefer the heading to port over the BFS scan order.
                 const deviation = Math.abs(dx * (point.y - start.y) - dy * (point.x - start.x));
@@ -53,7 +52,7 @@
             for (const right of terminals.slice(index + 1)) {
                 const distance = distances[right.waterCellIndex];
                 if (distance < 1) continue;
-                const waterPathCellIndices = reconstructPath(distances, left.waterCellIndex, right.waterCellIndex, mask);
+                const waterPathCellIndices = reconstructPath(distances, left.waterCellIndex, right.waterCellIndex, width);
                 const distanceRatio = distance / Math.hypot(width, height);
                 const coarseConnectivityStrength = Math.max(0, 1 - distanceRatio);
                 edges.push({
@@ -92,7 +91,7 @@
             const alternative = distance < 0 ? null : {
                 waterTravelCells: distance,
                 distanceRatio: distance / Math.hypot(mask.width, mask.height),
-                ...(includePaths && { waterPathCellIndices: reconstructPath(distances, start, end, mask) })
+                ...(includePaths && { waterPathCellIndices: reconstructPath(distances, start, end, mask.width) })
             };
             changed.set(edge.edgeId, { endpointsAccessible, alternative });
         }

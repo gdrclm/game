@@ -115,7 +115,7 @@
             categories.intermediateOutputs.push(makeEntry({
                 artifactId: 'foundation_geometry_regionalArchipelagoSurface',
                 artifactKind: 'intermediateOutput',
-                stageId: 'regionalPhysicalRefinement',
+                stageId: 'archipelagoSignificance',
                 sourceLayerId: 'regionalArchipelagoSurface',
                 payload: {
                     ...regionalGeography,

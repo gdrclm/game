@@ -55,8 +55,7 @@
             }
             phase1.assertFoundationRecordReferences(macroGeographyPackage);
             const regional = macroGeographyPackage.regionalArchipelago;
-            if (regional?.waterContinuityModel !== 'refined_cardinal_water_v1'
-                || !regional.elevationRaster || !Array.isArray(regional.sourcePeaks) || !regional.sourcePeaks.length
+            if (!regional?.elevationRaster || !Array.isArray(regional.sourcePeaks) || !regional.sourcePeaks.length
                 || !Array.isArray(regional.sourceVents) || !regional.islandEnvironment
                 || !regional.summary?.areaSensitivity?.length
                 || regional.summary.areaSensitivity.some(row => !Number.isSafeInteger(row.largestConnectedEligibleCount))) {
