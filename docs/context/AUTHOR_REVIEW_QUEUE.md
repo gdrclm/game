@@ -18,9 +18,15 @@ The author has now approved mandatory mountains and maritime chokepoints, retent
 
 ## Remaining work and decisions after 2026-11-29
 
-All three calibration choices approved. 05-E1-B must causally integrate crust into canonical relief; 05-E2 implements approved admission and selection. Exact physical formula remains engineering work. Interpretation of «эваторности» remains working latitude/equatorial reading; regional split witnesses are not dated history. Functional diversity, physical appearance, Phase 2 limits and F8/F9 remain to assess. The author additionally requires structural size continuity/similarity rather than successive growth by island index. E1-B must present causal family/transition evidence; exact metrics remain diagnostic, not new approved thresholds. [Approved criteria](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) · [Next stage](NEXT_ENGINEERING_MILESTONE.md).
+All three calibration choices approved. 05-E1-B verified causal integration of crust into canonical relief. Approved admission and selection are queued for 05-E2. Exact physical formula remains engineering work. Interpretation of «эваторности» remains working latitude/equatorial reading; regional split witnesses are not dated history. Functional diversity, physical appearance, Phase 2 limits and F8/F9 remain to assess. The author additionally requires structural size continuity/similarity rather than successive growth by island index. E1-B supplies causal family and transition evidence. Exact comparison metrics remain diagnostic. [Approved criteria](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) · [Next stage](NEXT_ENGINEERING_MILESTONE.md).
 
 ## Later gates (not current engineering)
 Culture, irony, everyday life, contradictions, rare historical narratives, detective evidence and material traces: Phase 3 onward. Exact production blocks 3–5 and final disease objective remain to reconcile; final local art needs approved reference materials. No generated history or gameplay claim before corresponding phases.
 
 F8/F9 and Phase 3 require explicit author approval.
+
+## 05-E1-B evidence for later author review
+
+Author direction on the common initial submarine bed is recorded in the causal island scale document. Current V1 supplies the inherited bed, independent material/tectonics, emergence, and physical witnesses for selected growth and cut processes. These are computational states. A dated record and sediment transport remain separate extensions. Seed 2026 also shows that preserving measured macro passages can change regional grouping when alternative routes are selected. The map, fixed-input replay, and proposed geometric successor for that constraint are recorded in the report. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md#7-авторское-уточнение-о-первичной-геологической-поверхности).
+
+The approved thresholds were evaluated as independent diagnostics. Joint eligibility is 60/237 on known attempts and 3/16 on the closed holdout. Source interventions and paired maps cover structural family likeness and justified variation without a fixed size trajectory. Review of physical appearance and functional diversity remains in F8. [05-E1-B report and atlas](FOUNDATION_CRUST_RELIEF_INTEGRATION.md).

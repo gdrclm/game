@@ -1,19 +1,19 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1 verified; author calibration approved; next 05-E1-B (29 November 2026), branch `worldgen/v1-foundation-closure`. Tested program `d2675eb117fa3609778647a6abc69c1a9d361cb8`. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md) · [CI](https://github.com/gdrclm/game/actions/runs/46183719977).
+Current checkpoint: 05-E1-B verified (4 December 2026), branch `worldgen/v1-foundation-closure`. Tested program `8601c422831e1f277797087a71080d4b72b6e863`. 05-E2 remains queued. [05-E1-B report](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) · [CI](https://github.com/gdrclm/game/actions/runs/47256226844).
 
 ## Current status
 
 | System | Confirmed | Open |
 |---|---|---|
 | Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
-| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance | Accepted bounded V1 hybrid; future unified deformation, wind-band and coastal morphology; measured maritime admission; additive spatial crust carrier and regional split witnesses; approved numerical eligibility gate pending implementation; canonical crust coupling required |
+| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Approved geographic admission and selection; richer sediment transport and dated physical state transitions |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; no known Phase 2 rejection in tested valid-geography worlds |
 | V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author approved numeric minimum; enforcement pending |
 
 ## Latest pinned verification
 
-On `d2675eb`, 217/221 known strict exports and 16/16 new strict exports, total 233/237 under old admission. The 217 earlier Phase 0 and Phase 2 hashes match exactly. Removing only the two additive Phase 1 carriers reproduces the old Phase 1 hashes. 49/49 mandatory worlds and 34/34 checks, all supplemental controls, deterministic repeats, browser and CI pass. [Pinned evidence](review/f8t/closure/prompt-05e1-causal-scale-and-crust-verification.json).
+On `8601c42`, 233/237 known strict exports with all 233 prior exports retained and the same four geographic rejections. Independent holdout 16/16. The approved crust and island diagnostics jointly qualify 60/237 known attempts and 3/16 fresh attempts. 49/49 mandatory worlds, 34/34 checks, all supplemental cohorts, deterministic repeats, Phase 0 audit and Chromium pass. [Pinned evidence](review/f8t/closure/prompt-05e1b-crust-relief-verification.json).
 
 ## Verified causal work
 
@@ -50,9 +50,12 @@ The isolated water and coastal inlet records carry physical evidence for future 
 - The candidate with one supported connected continental patch covering at least half of each of two major bodies passes 57/217 prior strict exports and 3/16 fresh, 60/237 attempted under combined candidate criteria (diagnostic only). This comparison leaves current strict seed semantics intact. The material-to-relief trial changed terrain and dependent exports, including Phase 2 rejection, and remains isolated from canonical geometry.
 - Regional split witnesses preserve measured inherited and restored elevations at fault and erosion cuts. The other land component is identifiable even at the crop boundary. These records carry physical source evidence without an assigned historical era. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
 
-## Explicit limitations / author gates
+## 05-E1-B outcome and open gates
 
-The author-approved geographic minimum is 0.25 macro-cell area with measured landfall, dry 2×2 and dry interior. Reachability counts 30 distinct bodies in one measured network and keeps small transit bodies. Size distributions must follow physical processes with coherent related scale families and justified size transitions/contrasts (author clarification 2026-11-29); no island-index monotonic growth or quotas. [Structural continuity](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). Verification pending in E1-B. Numeric criteria approved: >=50% connected continental support for each of two major land bodies, and >=0.25 with form/landfall for islands. Enforcement pending. The accepted contact hybrid stays canonical. New crust support is distance to typed plate sites, not a separate dynamic composition model, and does not drive canonical relief. Author requires causal crust-to-relief integration now; E1 approximation is not sufficient as final solution. Next 05-E1-B before selector. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). [Next milestone](NEXT_ENGINEERING_MILESTONE.md). Future lift/erosion chronology, water duration, and detailed crust properties retain separate owners. The existing continent-count reason is still expressed by the semantic validator. Its structured representation and selection remain in the subsequent milestone. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
+- The shared submarine bed precedes coastline emergence. Independently sourced crust affinity modifies the local response of the already deformed bed, in conserved pairs. The approved contact hybrid remains in use, and the active model is identical on all 237 known seeds.
+- Material ablation reproduces previous packages on the three targeted seeds. The fault fragment on `2546155002` and the Phase 2 export of `16908799` survive. Source interventions on real worlds verify inherited beds, common volcanic parents and a separate erosion cut. [Report and atlas](FOUNDATION_CRUST_RELIEF_INTEGRATION.md).
+- Approved geographic thresholds remain independently measured. Enforcement, structured rejection reasons and deterministic selection belong to 05-E2. The existing Phase 1 semantic check still rejects a world with fewer than two continents.
+- The author requires a shared physical substrate and continuity from initial submarine terrain to emergence, separation or submergence. Computed stages supply source evidence and have no assigned dates. Sediment transport, dated physical transitions, water duration, and detailed crust properties retain separate owners. [Common surface direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md#7-авторское-уточнение-о-первичной-геологической-поверхности) · [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) · [Queued work](NEXT_ENGINEERING_MILESTONE.md).
 
 Permanent author direction (2026-11-28): earlier phases remain open to future improvements driven by later features. Phase acceptance is a versioned baseline, not a permanent source-code freeze. Follow [phase evolution protocol](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md). The 05-C milestone applied this principle at the originating physical and package boundaries.
 

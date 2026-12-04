@@ -67,6 +67,7 @@ macro.buildMacroGeographyPackage = input => {
     if (maps) map = { width: bed.width, height: bed.height, bed: bed.values,
         initialSubmarine: input.reliefElevation.outputs.fields.macroElevationField.initialSubmarineElevationValues,
         preWater: sea.crustReliefTrace?.responded, unrelaxedBed: sea.crustReliefTrace?.inheritedBlend,
+        preMarine: fields.preMarineRelativeElevationField.values, offshoreRise: sea.hotspotUpliftValues,
         regionGrid: region?.grid, regionalElevation: region && [...input.regionalArchipelago.surface.signed],
         familyData, footprints: region?.islandRecords.map(row => ({ id: row.islandId, runs: row.landRuns,
             witness: row.physicalOrigin.restoredSeparationPath })),

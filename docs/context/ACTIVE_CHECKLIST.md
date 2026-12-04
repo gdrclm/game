@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-11-28 for the 05-B checkpoint and 05-C scope clarification.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-04 for the 05-E1-B checkpoint.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -72,14 +72,14 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] 05-D verification on `1de9612`: 203/205 with all 203 exports byte-identical by phase hash, 49/49 mandatory and 34/34 checks. Independent 14/16, repeat stability on the designated cohorts, Phase 0, Chromium and CI.
 - [x] Author policy after 05-D: causal island sizes, at least two continents with independent continental crust requirement, seed selection until success. [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md).
 - [x] 05-E1: spatial crust sources before relief, source-verified land components, causal island form tests and regional continuity witnesses. Test all known strict seeds and the new holdout. 217/221 +16/16 =233/237 old-contract exports; coupling remains experimental. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
-- [ ] 05-E1-B: integrate material carrier into canonical relief with new bounded causal hypothesis; explain E1 loss/rejection, reverify downstream geography and Phase 2.
-- [ ] E1-B functional geography: evaluate causal size families, spatial transitions and justified contrasts using source refs, actual maps and controlled common/independent-source changes. No monotonic progression, quotas or new admission thresholds. [Author clarification](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md).
+- [x] 05-E1-B: canonical material response before shoreline, shared submarine bed, prior Phase 2 and fault regressions verified. 233/237 known and 16/16 independent strict exports, all 49 mandatory worlds and 34 checks. [Report](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) · [GitHub Actions](https://github.com/gdrclm/game/actions/runs/47256226844).
+- [x] E1-B functional geography: measured family area, compactness, spatial transitions and cut witnesses. Fixed-bed interventions distinguish shared volcanic parents from independent ones. Criteria stay independent of terrain generation. [Atlas and source controls](FOUNDATION_CRUST_RELIEF_INTEGRATION.md).
 - [ ] 05-E2: implement approved eligibility and selection until success with deterministic distinct seeds, explicit attempt history/cancellation/resume, complete structured admission and non-retryable errors. Retain strict replay and report strict vs selection metrics.
 - [ ] Complete structured admission reasons for continent-count failure before any selection consumer uses them; preserve correct semantic rejection. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
-- [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust support and numeric criterion now approved; actual causal coupling, enforcement and functional diversity remain to verify. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
+- [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust support and causal coupling verified in E1-B. Enforcement and author visual review remain open. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
 
 - [x] Author calibration (2026-11-29): >=50% connected continental support, >=0.25 with shape/landfall, causal crust-to-relief integration now. [Approved criteria](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). E1 old-policy 233/237; half+shape baseline 60/237.
-- [ ] Verify actual implementation of approved numeric criteria after E1-B; no automatic acceptance. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)
+- [x] The approved thresholds are measured on the new surface. Combined old baseline 60/237, E1-B 60/237, holdout 3/16. [Pin and cases](review/f8t/closure/prompt-05e1b-crust-relief-verification.json).
 
 - [ ] F8: author approval of physical coherence, scale of playable islands and explicit design decisions. [Queue](AUTHOR_REVIEW_QUEUE.md)
 - [ ] F9: final reconciliation of contracts, code, evidence and phase readiness. Explicit approval before Phase 3 or merge.
