@@ -137,6 +137,9 @@
         if (!mask?.values?.length || !reliefBodies?.length || !watersheds?.length || !climateZones?.length) return undefined;
         const relief = indexLandCoverage(reliefRegions, 'reliefRegionId', reliefBodies, mask, body => body.reliefRegionId);
         const climate = indexLandCoverage(climateBands, 'climateBandId', climateZones, mask, zone => zone.climateBandId);
+        for (const band of climateBands) {
+            if (band.marineSource) climate.byId.set(band.climateBandId, { landCellCount: 0 });
+        }
         const basins = indexLandCoverage(riverBasins, 'riverBasinId', watersheds, mask, basin => basin.recordDraft.riverBasinId);
         const size = mask.values.length;
         countIntersections(size, relief, climate, 'climateBandCells');
@@ -167,6 +170,7 @@
         for (const [collection, idField] of Object.entries(collections)) {
             const records = Array.isArray(geography[collection]) ? geography[collection] : [];
             const ids = new Set(records.map(record => record?.[idField]));
+            const marineIds = new Set(records.filter(row => row?.marineSource).map(row => row[idField]));
             for (const id of ids) {
                 if (!Object.hasOwn(coverage[collection], id)) {
                     errors.push(`Missing land coverage at environmentalCoverage.${collection}.${id}.`);
@@ -175,7 +179,8 @@
             let total = 0;
             for (const [id, row] of Object.entries(coverage[collection])) {
                 const path = `environmentalCoverage.${collection}.${id}`;
-                if (!ids.has(id) || !Number.isSafeInteger(row?.landCellCount) || row.landCellCount < 0) {
+                if (!ids.has(id) || !Number.isSafeInteger(row?.landCellCount) || row.landCellCount < 0
+                    || (collection === 'climateBands' && marineIds.has(id) && row.landCellCount !== 0)) {
                     errors.push(`Invalid land coverage at ${path}.`);
                     continue;
                 }

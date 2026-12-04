@@ -501,7 +501,8 @@
             primaryReliefRegionId: normalizeString(normalizedInput.primaryReliefRegionId, ''),
             temperatureBias: clampUnitInterval(normalizedInput.temperatureBias),
             humidityBias: clampUnitInterval(normalizedInput.humidityBias),
-            seasonalityBias: clampUnitInterval(normalizedInput.seasonalityBias)
+            seasonalityBias: clampUnitInterval(normalizedInput.seasonalityBias),
+            ...(normalizedInput.marineSource !== undefined && { marineSource: cloneValue(normalizedInput.marineSource) })
         };
     }
 
@@ -900,6 +901,10 @@
             'humidityBias',
             'seasonalityBias'
         ],
+        sourceVariants: {
+            terrestrial: 'One or more measured relief references, with a primary relief reference.',
+            marine: 'Measured wet cluster provenance with reciprocal sea reference and zero land coverage.'
+        },
         fields: {
             climateBandId: {
                 type: 'string',
@@ -1703,15 +1708,21 @@
             };
         }
 
-        validateRequiredStringFields(candidate, CLIMATE_BAND_STRING_FIELDS, CLIMATE_BAND_RECORD_CONTRACT_ID, errors);
-        CLIMATE_BAND_REQUIRED_STRING_ARRAY_FIELDS.forEach((fieldName) => {
-            validateStringArrayField(candidate, fieldName, CLIMATE_BAND_RECORD_CONTRACT_ID, errors, 1);
-        });
-        CLIMATE_BAND_OPTIONAL_STRING_ARRAY_FIELDS.forEach((fieldName) => {
-            validateStringArrayField(candidate, fieldName, CLIMATE_BAND_RECORD_CONTRACT_ID, errors, 0);
-        });
+        if (candidate.marineSource !== undefined) {
+            if (!macro.validMarineClimateRecord(candidate)) {
+                pushError(CLIMATE_BAND_RECORD_CONTRACT_ID, errors, 'Invalid measured marine climate provenance.');
+            }
+        } else {
+            validateRequiredStringFields(candidate, CLIMATE_BAND_STRING_FIELDS, CLIMATE_BAND_RECORD_CONTRACT_ID, errors);
+            CLIMATE_BAND_REQUIRED_STRING_ARRAY_FIELDS.forEach((fieldName) => {
+                validateStringArrayField(candidate, fieldName, CLIMATE_BAND_RECORD_CONTRACT_ID, errors, 1);
+            });
+            CLIMATE_BAND_OPTIONAL_STRING_ARRAY_FIELDS.forEach((fieldName) => {
+                validateStringArrayField(candidate, fieldName, CLIMATE_BAND_RECORD_CONTRACT_ID, errors, 0);
+            });
+            validateReferenceMembershipField(candidate, 'primaryReliefRegionId', 'reliefRegionIds', CLIMATE_BAND_RECORD_CONTRACT_ID, errors);
+        }
         validateUnitIntervalFields(candidate, CLIMATE_BAND_UNIT_INTERVAL_FIELDS, CLIMATE_BAND_RECORD_CONTRACT_ID, errors);
-        validateReferenceMembershipField(candidate, 'primaryReliefRegionId', 'reliefRegionIds', CLIMATE_BAND_RECORD_CONTRACT_ID, errors);
 
         return {
             contractId: CLIMATE_BAND_RECORD_CONTRACT_ID,

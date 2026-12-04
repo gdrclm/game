@@ -148,9 +148,28 @@ check('Signed final terrain and carved-bed controls', () => verifyFinalTerrainFi
 check('Boundary-only water stays physical without becoming a macro sea', () => verifySeaBoundaryFixture(macro));
 check('Isolated inland water retains measured climate and drainage without a marine edge', () => verifyIsolatedInlandWaterFixture(macro));
 check('Inland bottlenecks bind measured relief while retaining segment provenance', () => verifyInlandChokepointFixture(macro));
+function verifyMarineClimateSource() {
+    const sea = { seaRegionId: 'sea_fixture', climateBandIds: [] };
+    const surface = { width: 3, values: [-1, -0.25, 0.5, 0.2, -0.4, -0.8] };
+    const climate = Object.fromEntries(['temperatureColdLoadField', 'wetnessField', 'seasonalityField', 'stormCorridorField']
+        .map(id => [id, { values: [0.2, 0.4, 0.9, 0, 0.5, 0.6] }]));
+    const band = macro.measureMarineClimate(sea, { cellIndices: [0, 1, 2, 4] }, surface, climate);
+    assert.deepEqual(band.marineSource.cellRuns, [[0, 2], [4, 1]]);
+    assert.equal(band.temperatureBias, 0.366667);
+    assert(macro.validateClimateBandRecord(band).isValid);
+    assert(!macro.validateClimateBandRecord({ ...band, primaryReliefRegionId: 'invented' }).isValid);
+    const geography = { worldBounds: { width: 3, height: 2 }, continentalCrust: { landRuns: [[2, 1], [3, 1]] },
+        seaRegions: [{ ...sea, primaryClimateBandId: band.climateBandId, climateBandIds: [band.climateBandId] }],
+        climateBands: [band] };
+    assert.deepEqual(macro.validateMarineClimateSources(geography), []);
+    const fabricated = { ...band, marineSource: { ...band.marineSource, cellRuns: [[1, 2], [4, 1]] } };
+    assert(macro.validateMarineClimateSources({ ...geography, climateBands: [fabricated] }).length);
+    assert(macro.validateMarineClimateSources({ ...geography, seaRegions: [sea] }).length);
+    return { wetSourceOnly: true, landIdentityRejected: true, reciprocalSeaBindingRequired: true };
+}
 check('High sea reaches measured continental saddles with supported offshore islands', () => ({
     ...verifyContinentalShorelineFixture(macro), crust: verifyContinentalCrust(macro),
-    reliefResponse: verifyCrustReliefResponse(macro)
+    reliefResponse: verifyCrustReliefResponse(macro), marineClimateSource: verifyMarineClimateSource()
 }));
 check('Only shared plate faces transfer direct compression or divergence', () => verifyPlateContacts(macro));
 check('Contact-local deformation preserves distinct normal and shear mechanisms', () => verifyContactDeformation(macro));

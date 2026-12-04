@@ -66,6 +66,7 @@ macro.buildMacroGeographyPackage = input => {
             attemptedLevels: seaLevelModel.shorelineAttempts.length, initialBodies: seaLevelModel.shorelineAttempts[0]?.majorSizes,
             continentCount: geography.continents.length, marineChanged, hydro,
             isolatedInlandWater: geography.isolatedInlandWater,
+            marineClimate: geography.climateBands.filter(row => row.marineSource),
             routes: geography.marineRouteGeometry?.length ?? 0, routeGeometryHash: hash(geography.marineRouteGeometry ?? []),
             chokepoints: geography.chokepoints.length,
             twoSupportedBodies: macro.evaluateContinentalCrust(geography.continentalCrust, 0.5).hasTwoContinentalBodies }

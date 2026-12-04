@@ -761,6 +761,7 @@
         for (const error of macro.validateRegionalArchipelago?.(candidate.regionalArchipelago, candidate) || []) pushError(errors, error);
         for (const error of macro.validateMarineRouteGeometry?.(candidate) || []) pushError(errors, error);
         for (const error of macro.validateContinentalCrust?.(candidate) || []) pushError(errors, error);
+        for (const error of macro.validateMarineClimateSources?.(candidate) || []) pushError(errors, error);
         const contact = candidate.plateContactProvenance;
         if (contact !== undefined && (!isPlainObject(contact) || contact.selectionPolicy !== 'bounded_relief_support_v1'
             || !['nearestSeedGraphV1', 'sharedPlateRasterFacesV1'].includes(contact.model)

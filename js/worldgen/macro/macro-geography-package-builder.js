@@ -754,6 +754,20 @@
         const reliefRegions = buildReliefRegionRecords(input, worldBounds);
         const climateBands = findInputRecordArray(input, 'climateBands').map((record) => createRecord('createClimateBandRecordSkeleton', record));
         const riverBasins = findInputRecordArray(input, 'riverBasins').map((record) => createRecord('createRiverBasinRecordSkeleton', record));
+        const surface = getNestedValue(input, 'marineCarving.outputs.fields.finalRelativeElevationField');
+        const weather = input.climateEnvelope?.outputs?.fields;
+        const seaClusters = findInputIntermediateOutput(input, 'seaRegionClusters');
+        const seaRegions = buildSeaRegionRecords(input);
+        const publishedBands = new Set(climateBands.map(row => row.climateBandId));
+        for (const sea of seaRegions) {
+            if (sea.climateBandIds.some(id => publishedBands.has(id)) || !surface || !weather) continue;
+            const cluster = seaClusters?.seaRegionClusters.find(row => row.recordDraft?.seaRegionId === sea.seaRegionId);
+            if (!cluster) continue;
+            const band = macro.measureMarineClimate(sea, cluster, surface, weather);
+            climateBands.push(band);
+            sea.primaryClimateBandId = band.climateBandId;
+            sea.climateBandIds = [band.climateBandId];
+        }
         const environmentalCoverage = macro.buildEnvironmentalCoverage({
             mask: getNestedValue(input, 'marineCarving.outputs.fields.coastJaggednessControlledLandWaterMaskField'),
             reliefRegions,
@@ -768,16 +782,12 @@
         const chokepoints = findInputRecordArray(input, 'chokepoints').map((record) => createRecord('createChokepointRecordSkeleton', record));
         const continents = buildContinentRecords(input, reliefRegions, climateBands);
         const archipelagoRegions = buildArchipelagoRegionRecords(input);
-        const seaRegions = buildSeaRegionRecords(input);
         const mountainSystems = buildMountainSystemRecords(input, reliefRegions);
         const volcanicZones = buildVolcanicZoneRecords(input, mountainSystems);
         const macroRoutes = buildMacroRouteRecords(input);
         const sampledRoutes = findInputIntermediateOutput(input, 'macroRoutes')?.candidateRoutes;
         const hybridGraph = findInputIntermediateOutput(input, 'hybridConnectivityGraph');
         const marineRouteGeometry = macro.buildMarineRouteGeometry(sampledRoutes, hybridGraph, macroRoutes);
-        const weather = input.climateEnvelope?.outputs?.fields;
-        const surface = getNestedValue(input, 'marineCarving.outputs.fields.finalRelativeElevationField');
-        const seaClusters = findInputIntermediateOutput(input, 'seaRegionClusters');
         const isolatedInlandWater = macro.describeIsolatedInlandWater(
             seaClusters?.isolatedInlandWater, surface, weather, input.finalDrainage);
         const marineRouteSurvey = marineRouteGeometry && macro.surveyMarineRouteGeometry({
