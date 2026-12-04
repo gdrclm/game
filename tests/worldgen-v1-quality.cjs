@@ -31,7 +31,8 @@ function waterNeighbors(mask, cell) {
     const neighbors = [cell - width, cell + width];
     if (cell % width > 0) neighbors.push(cell - 1);
     if (cell % width < width - 1) neighbors.push(cell + 1);
-    return neighbors.filter(index => index >= 0 && index < values.length && values[index] < threshold);
+    return neighbors.filter(index => index >= 0 && index < values.length && values[index] < threshold
+        && !mask.waterProjection?.blocked.has(Math.min(cell, index) * 2 + Number(Math.abs(cell - index) === width)));
 }
 
 function waterDistance(mask, start, target, blocked) {
@@ -89,7 +90,11 @@ function inspectLive(systems, seed) {
     const sea=debug.graphSnapshots.find(entry=>entry.sourceLayerId==='seaConnectivityGraph')?.payload;
     const mask = debug.fieldSnapshots.find(entry => entry.payload.fieldId === 'coastJaggednessControlledLandWaterMaskField')?.payload;
     if(!topology||!sea)throw Error('Missing topology or sea graph for '+seed);
-    return { seed, ...(failure && { error: failure }), passages: inspectPassageEndpoints(topology, sea, mask) };
+    const regional = debug.intermediateOutputs.find(row => row.artifactId === 'foundation_geometry_regionalArchipelagoSurface')?.payload;
+    const projected = mask && regional?.waterContinuityModel ? { ...mask, waterProjection: systems.worldgenMacro.measureRegionalWaterProjection({
+        grid: regional.grid, signed: regional.signedRelativeElevation
+    }, mask.width) } : mask;
+    return { seed, ...(failure && { error: failure }), passages: inspectPassageEndpoints(topology, sea, projected) };
 }
 
 function verifyPassageFixture(worldgenMacro) {

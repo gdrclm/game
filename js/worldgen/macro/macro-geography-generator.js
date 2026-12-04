@@ -277,6 +277,10 @@
 
         STAGE_SEQUENCE.forEach((stageDescriptor) => {
             const providedBundle = resolveProvidedStageBundle(stageContext, stageDescriptor);
+            if (stageDescriptor.key === 'connectivityGraph') {
+                stageContext.physicalCoastalTopology = macro.resolvePhysicalCoastalTopology(stageContext);
+                stageContext.regionalArchipelago = macro.buildRegionalArchipelago(stageContext);
+            }
             let stageBundle = providedBundle || invokeStageGenerator(stageDescriptor, stageContext);
             if (stageDescriptor.key === 'reliefElevation' && !providedBundle && !input.tectonicSkeleton) {
                 stageBundle = resolvePlateContactRelief(stageContext, stageBundle);
@@ -790,7 +794,8 @@
         const stageMaterialization = materializeStageBundles(input, normalizedSeed, worldBounds);
         const stageContext = stageMaterialization.stageContext;
         const stageBundles = stageMaterialization.stageBundles;
-        stageContext.regionalArchipelago = macro.buildRegionalArchipelago(stageContext);
+        stageContext.regionalArchipelago = macro.bindRegionalArchipelago(stageContext.regionalArchipelago,
+            stageContext.archipelagoSignificance, stageContext.physicalCoastalTopology);
         const marine = stageContext.marineCarving?.outputs?.fields;
         const climate = stageContext.climateEnvelope?.outputs?.fields;
         const surface = marine?.finalRelativeElevationField;

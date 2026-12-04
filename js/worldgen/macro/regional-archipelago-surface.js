@@ -229,17 +229,10 @@
     }
 
     function buildRegionalArchipelagoSurface({ bed, hotspotUplift, fracture, storm, seafloor, topology, chain,
-        regionalSeed, waterPaths = [], processScale = 1, scaleByPeak = new Map() }) {
+        regionalSeed, processScale = 1, scaleByPeak = new Map() }) {
         if (!bed?.values?.length || !topology?.islands?.length || !chain?.peaks?.length) return null;
         const { width, height, values } = bed;
         const bounds = regionalBounds(topology.islands, chain.peaks, width, height);
-        const edgeKey = (left, right) => Math.min(left, right) * values.length + Math.max(left, right);
-        const waterEdges = new Set();
-        for (const path of waterPaths) {
-            for (let index = 1; index < path.length; index += 1) {
-                waterEdges.add(edgeKey(path[index - 1], path[index]));
-            }
-        }
         const grid = {
             originX: bounds.x, originY: bounds.y, subdivision: SUBDIVISION,
             width: (bounds.east - bounds.x) * SUBDIVISION + 1,
@@ -252,11 +245,15 @@
         const constrainedPeaks = chain.peaks.filter(peak => scaleByPeak.has(peak.cellIndex));
         const { raster: ventRaster, ventByCell } = buildVentRaster(vents, grid);
         const signed = new Float32Array(size);
+        const beforeWave = new Float32Array(size);
+        const waveLowering = new Float32Array(size);
         const inherited = new Float32Array(size);
         const mechanisms = new Uint8Array(size);
         const bedWithoutCuttingProcess = new Map();
         const sampleBed = createRegionalBedSampler(bed, grid);
         const coastalBoundary = seafloor ? new Uint8Array(size) : null;
+        const ocean = values.map((elevation, cell) => elevation <= 0
+            && (!seafloor || seafloor.valueEncoding[seafloor.values[cell]] !== 'inland_water'));
         const trace = chain.trailVector;
         const faultNoise = (x, y) => texture(regionalSeed ^ 0x5e42ff, (x * trace.x + y * trace.y) * 2.4,
             (trace.y * x - trace.x * y) * 4.1);
@@ -282,7 +279,7 @@
                     coastalBoundary[fine] = Number(form !== 'land' && form !== 'inland_water');
                 }
                 if (row % SUBDIVISION === 0 && column % SUBDIVISION === 0) {
-                    signed[fine] = base;
+                    beforeWave[fine] = signed[fine] = base;
                     continue;
                 }
                 const left = column - column % SUBDIVISION;
@@ -308,22 +305,28 @@
                 const taper = Math.min(1, distanceToAnchor / 0.3);
                 const volcanic = ventRaster[fine] * taper * taper * (3 - 2 * taper);
                 const fault = localScale * coast * sample(fracture, width, height, x, y) * 0.036 * residual(faultNoise);
-                const wave = localScale * coast * (0.15 + sample(storm, width, height, x, y))
-                    * 0.022 * Math.max(0, residual(waveNoise));
-                const proposed = base + volcanic + fault - wave;
                 const macroX = Math.floor(x);
                 const macroY = Math.floor(y);
-                const northwest = values[macroY * width + macroX];
-                const northeast = values[macroY * width + Math.min(width - 1, macroX + 1)];
-                const southwest = values[Math.min(height - 1, macroY + 1) * width + macroX];
-                const southeast = values[Math.min(height - 1, macroY + 1) * width + Math.min(width - 1, macroX + 1)];
-                const parentIndex = macroY * width + macroX;
-                const protectedVertical = !dx && ((northwest > 0 && southwest > 0)
-                    || waterEdges.has(edgeKey(parentIndex, parentIndex + width)));
-                const protectedHorizontal = !dy && ((northwest > 0 && northeast > 0)
-                    || waterEdges.has(edgeKey(parentIndex, parentIndex + 1)));
-                // Preserve measured macro passages and land connectivity. Other
-                // water edges can evolve with their regional coastal geometry.
+                const parent = macroY * width + macroX;
+                const east = macroY * width + Math.min(width - 1, macroX + 1);
+                const south = Math.min(height - 1, macroY + 1) * width + macroX;
+                const southeastCell = south + (east - parent);
+                const northwest = values[parent];
+                const northeast = values[east];
+                const southwest = values[south];
+                const southeast = values[southeastCell];
+                // Marine abrasion needs a resolved ocean source in this patch.
+                // Inland freshwater and dry lowlands have separate processes.
+                const marineExposure = ocean[parent] || ocean[east] || ocean[south] || ocean[southeastCell];
+                const wave = marineExposure ? localScale * coast * (0.15 + sample(storm, width, height, x, y))
+                    * 0.022 * Math.max(0, residual(waveNoise)) : 0;
+                beforeWave[fine] = base + volcanic + fault;
+                waveLowering[fine] = wave;
+                const proposed = base + volcanic + fault - wave;
+                // Keep the dry support between positive parent anchors. Water
+                // passability is surveyed on the finished fine surface.
+                const protectedVertical = !dx && northwest > 0 && southwest > 0;
+                const protectedHorizontal = !dy && northwest > 0 && northeast > 0;
                 if (protectedVertical || protectedHorizontal) {
                     signed[fine] = (base > 0) === (proposed > 0) ? proposed : base;
                 } else if (dx === dy && northwest <= 0 && southeast <= 0 && northeast > 0 && southwest > 0) {
@@ -345,7 +348,7 @@
                 }
             }
         }
-        return { grid, signed, inherited, mechanisms, vents, ventByCell, coastalBoundary, bedWithoutCuttingProcess };
+        return { grid, signed, inherited, beforeWave, waveLowering, mechanisms, vents, ventByCell, coastalBoundary, bedWithoutCuttingProcess };
     }
 
     macro.buildRegionalArchipelagoSurface = buildRegionalArchipelagoSurface;

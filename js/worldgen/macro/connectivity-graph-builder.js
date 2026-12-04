@@ -2750,22 +2750,33 @@
         });
     }
 
-    function buildConnectivityGraph(input = {}) {
-        const dependencyAvailability = describeConnectivityGraphDependencyAvailability(input);
-        const connectivityGraphBuildPlan = buildConnectivityGraphPlan(input, dependencyAvailability);
-        const mask = findInputField(input, 'coastJaggednessControlledLandWaterMaskField');
-        const seaClusters = getSeaClusterList(findInputIntermediateOutput(input, 'seaRegionClusters') || {},
-            findInputIntermediateOutput(input, 'seaNavigabilityTagging') || {});
-        const continentBodies = findInputIntermediateOutput(input, 'continentBodies')?.continentBodies || [];
-        const accessTopology = macro.buildCoastalAccessTopology({
+    function resolvePhysicalCoastalTopology(input, mask = findInputField(input, 'coastJaggednessControlledLandWaterMaskField')) {
+        return macro.buildCoastalAccessTopology({
             mask,
-            continentBodies,
-            seaClusters,
+            continentBodies: findInputIntermediateOutput(input, 'continentBodies')?.continentBodies || [],
+            seaClusters: getSeaClusterList(findInputIntermediateOutput(input, 'seaRegionClusters') || {},
+                findInputIntermediateOutput(input, 'seaNavigabilityTagging') || {}),
             coastalOpportunity: findInputField(input, 'coastalOpportunityMap'),
             clusterProfiles: findInputIntermediateOutput(input, 'coastalOpportunityProfile')?.clusterProfiles || [],
             reliefRegionBodies: findInputIntermediateOutput(input, 'reliefRegionExtraction')?.reliefRegionBodies || [],
             hotspotChain: findInputField(input, 'seaLevelAppliedElevationField')?.seaLevelModel?.hotspotChain
         });
+    }
+
+    function buildConnectivityGraph(input = {}) {
+        const dependencyAvailability = describeConnectivityGraphDependencyAvailability(input);
+        const connectivityGraphBuildPlan = buildConnectivityGraphPlan(input, dependencyAvailability);
+        const inheritedMask = findInputField(input, 'coastJaggednessControlledLandWaterMaskField');
+        const regional = input.regionalArchipelago;
+        const mask = regional && inheritedMask
+            ? { ...inheritedMask, waterProjection: macro.measureRegionalWaterProjection(regional.surface, inheritedMask.width) }
+            : inheritedMask;
+        const accessTopology = mask?.waterProjection
+            ? resolvePhysicalCoastalTopology(input, mask)
+            : input.physicalCoastalTopology ?? resolvePhysicalCoastalTopology(input);
+        const continentBodies = findInputIntermediateOutput(input, 'continentBodies')?.continentBodies || [];
+        const seaClusters = getSeaClusterList(findInputIntermediateOutput(input, 'seaRegionClusters') || {},
+            findInputIntermediateOutput(input, 'seaNavigabilityTagging') || {});
         const landConnectivityGraph = buildLandConnectivityGraph(input, dependencyAvailability, accessTopology);
         const seaConnectivityGraph = buildSeaConnectivityGraph(input, dependencyAvailability, accessTopology, mask);
         const hybridConnectivityGraphBase = buildHybridConnectivityGraph(
@@ -2864,6 +2875,7 @@
         getConnectivityGraphInputContract,
         getConnectivityGraphOutputContract,
         describeConnectivityGraphDependencyAvailability,
+        resolvePhysicalCoastalTopology,
         buildConnectivityGraph
     });
 })();

@@ -200,7 +200,11 @@ function inspectGeometry(result) {
     const routeIds = new Set(result.phase1.macroGeographyPackage.macroRoutes.map(route => route.routeId));
     const corridors = geometry(debug, 'macroCorridors');
     const corridorSummary = corridors.summary;
-    const checkedPassages = inspectPassageEndpoints(topology, sea, mask);
+    const regionalSurface = geometry(debug, 'regionalArchipelagoSurface');
+    const waterProjection = regionalSurface && macro.measureRegionalWaterProjection({
+        grid: regionalSurface.grid, signed: regionalSurface.signedRelativeElevation
+    }, mask.width);
+    const checkedPassages = inspectPassageEndpoints(topology, sea, { ...mask, waterProjection });
     assert(checkedPassages.every(check => check.recordedBypassMatches
         && ['disconnected_after_closure', 'measured_detour'].includes(check.status)), 'Unproven passage dependence');
     const sampledCosts = new Map(geometry(debug, 'macroRoutes').candidateRoutes.map(route => [route.routeId, route.totalRouteCost]));
@@ -396,7 +400,7 @@ function testHandoffs(result) {
     const unresolvedVent = structuredClone(geography.regionalArchipelago);
     unresolvedVent.islandRecords[0].physicalOrigin.regionalVentIds.push('missing_vent');
     assert(!macro.validateMacroGeographyPackage({ ...geography, regionalArchipelago: unresolvedVent }).isValid);
-    const { elevationRaster, continuityEvidence, ...legacyRegion } = geography.regionalArchipelago;
+    const { elevationRaster, continuityEvidence, waterContinuityModel, ...legacyRegion } = geography.regionalArchipelago;
     assert(Array.isArray(continuityEvidence));
     assert(macro.validateMacroGeographyPackage({ ...geography, continentalCrust: undefined }).isValid);
     const tamperedCrust = structuredClone(geography.continentalCrust);

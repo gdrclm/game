@@ -115,12 +115,14 @@
             categories.intermediateOutputs.push(makeEntry({
                 artifactId: 'foundation_geometry_regionalArchipelagoSurface',
                 artifactKind: 'intermediateOutput',
-                stageId: 'archipelagoSignificance',
+                stageId: 'regionalPhysicalRefinement',
                 sourceLayerId: 'regionalArchipelagoSurface',
                 payload: {
                     ...regionalGeography,
                     signedRelativeElevation: Array.from(regional.surface.signed),
                     inheritedElevation: Array.from(regional.surface.inherited),
+                    beforeWaveElevation: Array.from(regional.surface.beforeWave),
+                    proposedWaveLowering: Array.from(regional.surface.waveLowering),
                     verticalChangeMechanism: Array.from(regional.surface.mechanisms),
                     verticalChangeEncoding: ['unchanged', 'volcanic', 'fault', 'erosion', 'inherited_water_separation'],
                     vents: regional.surface.vents
