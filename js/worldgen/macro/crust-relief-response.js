@@ -3,9 +3,9 @@
     const MODEL = 'material_dependent_bed_relaxation_v1';
     const STENCIL_WIDTHS = [3, 2, 1];
     const KERNEL_WEIGHT = 81;
-    // One axial neighbor's share of the existing 5×5 pass bounds the
+    // Use the outer axial tap of the existing 5×5 pass to bound the
     // material-sensitive correction to the retained raw surface.
-    const AXIAL_SHARE = 6 / KERNEL_WEIGHT;
+    const OUTER_AXIAL_SHARE = 3 / KERNEL_WEIGHT;
 
     function applyCrustReliefResponse(inheritedBlend, deformed, crust, retainedRawShare) {
         const { width, height } = crust;
@@ -24,7 +24,7 @@
                         const b = (y + dy) * width + x + dx;
                         const weight = STENCIL_WIDTHS[Math.abs(dx)] * STENCIL_WIDTHS[dy] / KERNEL_WEIGHT;
                         const contrast = (1 - affinity[a] - affinity[b]) / 2;
-                        const delta = AXIAL_SHARE * retainedRawShare * weight * contrast * (deformed[b] - deformed[a]);
+                        const delta = OUTER_AXIAL_SHARE * retainedRawShare * weight * contrast * (deformed[b] - deformed[a]);
                         result[a] += delta;
                         result[b] -= delta;
                     }
@@ -89,7 +89,8 @@
         return response?.version === 1 && response.model === MODEL
             && response.inheritedBedSeed === macro.deriveMacroSubSeed(macroSeed, 'macro.reliefElevation.macroElevationComposite')
             && ['initialBedFingerprint', 'deformedBedFingerprint', 'preWaterBedFingerprint'].every(key => uint32(response[key]))
-            && Number.isFinite(response.maxDisplacement) && response.maxDisplacement >= 0 && response.maxDisplacement <= AXIAL_SHARE / 2;
+            && Number.isFinite(response.maxDisplacement) && response.maxDisplacement >= 0
+            && response.maxDisplacement <= OUTER_AXIAL_SHARE / 2;
     }
 
     Object.assign(macro, { applyCrustReliefResponse, describeCrustReliefResponse, validateCrustReliefResponse });
