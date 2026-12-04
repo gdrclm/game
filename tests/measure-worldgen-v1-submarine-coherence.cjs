@@ -14,6 +14,7 @@ function option(name) {
 }
 const baseline = option('--baseline');
 const maps = option('--maps');
+const inventory = option('--water-inventory');
 const switches = new Set(args.filter(value => value.startsWith('--')));
 const seeds = args.filter(value => !switches.has(value)).map(value => {
     assert(/^\d+$/.test(value) && Number(value) <= 0xffffffff);
@@ -24,6 +25,7 @@ if (maps) mkdirSync(maps, { recursive: true });
 
 const loader = baseline ? resolve(baseline, 'js/worldgen/foundation/node.cjs') : '../js/worldgen/foundation/node.cjs';
 const { worldgenMacro: macro, worldgenFoundation } = require(loader).loadWorldGen();
+if (inventory) require('./submarine-water-inventory.cjs').installInventoryIntervention(macro, Number(inventory));
 const hash = data => createHash('sha256').update(JSON.stringify(data)).digest('hex');
 if (switches.has('--first-datum')) {
     macro.selectContinentalShoreline = (values, bounds, percentile) => {
@@ -63,6 +65,7 @@ macro.buildMacroGeographyPackage = input => {
             precursor: hash(marine.preMarineRelativeElevationField.values), final: hash(signed), climate: hash(climate.wetnessField),
             drainage: hash(drainage) },
         macro: { datum: seaLevelModel.seaLevelThreshold, initialDatum: seaLevelModel.shorelineAttempts[0]?.cutoff,
+            equivalentDepth: seaLevelModel.shorelineAttempts[0]?.physicalEquivalentDepth,
             attemptedLevels: seaLevelModel.shorelineAttempts.length, initialBodies: seaLevelModel.shorelineAttempts[0]?.majorSizes,
             continentCount: geography.continents.length, marineChanged, hydro,
             isolatedInlandWater: geography.isolatedInlandWater,
@@ -99,7 +102,8 @@ macro.buildMacroGeographyPackage = input => {
         rasters = { width, height, signed, preMarine: marine.preMarineRelativeElevationField.values,
             initial: relief.macroElevationField.initialSubmarineElevationValues, deformed: crustReliefTrace?.deformed,
             respondsToMaterial: crustReliefTrace?.responded, marineOrigins: margin?.values,
-            fault: tectonics.fractureMaskField.values, flow: drainage.contributingCells, receivers: drainage.outlets,
+            fault: tectonics.fractureMaskField.values, temperature: climate.temperatureColdLoadField.values,
+            wetness: climate.wetnessField.values, flow: drainage.contributingCells, receivers: drainage.outlets,
             paths: graph.seaConnectivityGraph.edges.map(edge => edge.waterPathCellIndices).filter(Boolean),
             grid: surface?.grid, inherited: surface && Array.from(surface.inherited), regional: surface && Array.from(surface.signed),
             beforeWave: surface?.beforeWave && Array.from(surface.beforeWave),
@@ -114,7 +118,7 @@ function run(seed) {
         const result = worldgenFoundation.runWorldGenFoundation(seed);
         return { seed, exported: true, observation, hashes: ['phase0', 'phase1', 'phase2'].map(key => hash(result[key])) };
     } catch (error) {
-        if (!error.phase || !observation) throw error;
+        if (!error.phase || (!observation && !inventory)) throw error;
         return { seed, exported: false, phase: error.phase, reason: error.message, observation,
             checks: Object.values(error.evidence?.phase2Report || {}).flatMap(row => row?.checks || [])
                 .filter(row => row.status !== 'pass').map(row => [row.checkId, row.details]) };
