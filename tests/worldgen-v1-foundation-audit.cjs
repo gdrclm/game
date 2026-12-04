@@ -326,6 +326,35 @@ function inspectGeometry(result) {
     };
 }
 
+function verifyPressureRhythmSourceReplay(result, input) {
+    const phase2InputBundle = phase2.createPhase2InputBundle(input);
+    const phase2RecordBindingLayer = phase2.createPhase2RecordBindingLayer(phase2InputBundle);
+    const { pressureFieldPackage, environmentalRhythmPackage, validationReport } = result.phase2;
+    const causal = phase2.createPhase2ValidationOrchestrationStages().find(stage => stage.familyId === 'causal');
+    const check = (rhythm = environmentalRhythmPackage, binding = phase2RecordBindingLayer) =>
+        causal.run(validationReport, { ...input, phase2InputBundle, phase2RecordBindingLayer: binding,
+            pressureFieldPackage, environmentalRhythmPackage: rhythm }).report.causalChecks.checks
+            .find(row => row.checkId === 'phase2.causal.pressure_rhythm_source_replay');
+    assert.equal(check().status, 'pass');
+
+    const copied = structuredClone(environmentalRhythmPackage);
+    copied.synthesized.stormRhythm.summary.mean = pressureFieldPackage.synthesized.survivabilityPressure.summary.mean;
+    assert.equal(check(copied).status, 'fail');
+    const cosmeticallySeparated = structuredClone(copied);
+    cosmeticallySeparated.synthesized.stormRhythm.readabilityValue =
+        (copied.synthesized.stormRhythm.readabilityValue + 1) / 2;
+    assert.equal(check(cosmeticallySeparated).status, 'fail');
+    const misbound = structuredClone(environmentalRhythmPackage);
+    const byRoute = misbound.domains.navigation.blockedIntervalFrequency.perRouteScores;
+    [byRoute[0].recordId, byRoute[1].recordId] = [byRoute[1].recordId, byRoute[0].recordId];
+    assert.equal(check(misbound).status, 'fail');
+    const missing = structuredClone(environmentalRhythmPackage);
+    delete missing.synthesized.recoveryProfile;
+    assert.equal(check(missing).status, 'fail');
+    return { independentSourceReplay: true, copiedAxisRejected: true, cosmeticSeparationRejected: true,
+        swappedRouteBindingsRejected: true, missingAxisRejected: true };
+}
+
 function testHandoffs(result) {
     const { macroGeographyPackage: geography, macroGeographyHandoffPackage: handoff } = result.phase1;
     const { phase0Bundle } = result.phase0.outputs;
@@ -487,7 +516,8 @@ function testHandoffs(result) {
     } finally {
         phase2.createPhase2Engine = phase2Engine;
     }
-    return { invalidRootRejected: true, invalidCoverageRejected: true, unresolvedReferenceRejected: true,
+    return { ...verifyPressureRhythmSourceReplay(result, { ...args, macroGeographyPackage: geography }),
+        invalidRootRejected: true, invalidCoverageRejected: true, unresolvedReferenceRejected: true,
         legacyIslandBoundsAccepted: true, tamperedIslandOverlapBlocked: true, invalidExportBlocked: true,
         noPhase2AfterFailedPhase1: true, unmeasuredChokepointsCannotAdmitWorld: true,
         rejectedCandidateDiagnosticOnly: true };

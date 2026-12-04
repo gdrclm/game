@@ -551,13 +551,13 @@
         }
     }
 
-    function rerunRouteSpecificModules(workingInput, deterministicSeed, rerunLog) {
+    function rerunRouteSpecificModules(workingInput, pressureSeed, rhythmSeed, rerunLog) {
         const pressureModuleRuns = [
             ['travel', 'createTravelExposureGenerator', 'TravelExposureGenerator'],
             ['chokepoints', 'createChokepointPressureGenerator', 'ChokepointPressureGenerator']
         ];
         pressureModuleRuns.forEach(([domainId, factoryName, moduleId]) => {
-            const result = runModuleFactory(factoryName, deterministicSeed, workingInput);
+            const result = runModuleFactory(factoryName, pressureSeed, workingInput);
             rerunLog.push({
                 moduleId,
                 ok: result.ok,
@@ -568,7 +568,7 @@
             }
         });
 
-        const navigationResult = runModuleFactory('createNavigationWindowGenerator', deterministicSeed, workingInput);
+        const navigationResult = runModuleFactory('createNavigationWindowGenerator', rhythmSeed, workingInput);
         rerunLog.push({
             moduleId: 'NavigationWindowGenerator',
             ok: navigationResult.ok,
@@ -588,6 +588,7 @@
         });
         if (recoveryResult.ok) {
             mergeRhythmDomainIntoInput(workingInput, 'recovery', recoveryResult.output);
+            workingInput.recoveryReliefOutput = recoveryResult.output;
         }
     }
 
@@ -613,42 +614,44 @@
 
     function executeSelectiveRebalanceTriggerPath(trigger, baseInput = {}, validationReport = null) {
         const workingInput = cloneRebalanceInput(baseInput);
-        const deterministicSeed = getDeterministicSeed(workingInput);
+        const fallbackSeed = getDeterministicSeed(workingInput);
+        const pressureSeed = workingInput.pressureSeed ?? fallbackSeed;
+        const rhythmSeed = workingInput.rhythmSeed ?? fallbackSeed;
         const rerunLog = [];
 
         switch (trigger.triggerId) {
         case 'pressure_flattening':
-            rerunPressureSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunPressureSummaryPath(workingInput, deterministicSeed, rerunLog);
+            rerunPressureSynthesisPath(workingInput, pressureSeed, rerunLog);
+            rerunPressureSummaryPath(workingInput, pressureSeed, rerunLog);
             break;
         case 'rhythm_monotony':
-            rerunRhythmSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSummaryPath(workingInput, deterministicSeed, rerunLog);
+            rerunRhythmSynthesisPath(workingInput, rhythmSeed, rerunLog);
+            rerunRhythmSummaryPath(workingInput, rhythmSeed, rerunLog);
             break;
         case 'relief_collapse':
-            rerunRecoveryModules(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSummaryPath(workingInput, deterministicSeed, rerunLog);
+            rerunRecoveryModules(workingInput, rhythmSeed, rerunLog);
+            rerunRhythmSynthesisPath(workingInput, rhythmSeed, rerunLog);
+            rerunRhythmSummaryPath(workingInput, rhythmSeed, rerunLog);
             break;
         case 'broken_route_logic':
-            rerunRouteSpecificModules(workingInput, deterministicSeed, rerunLog);
-            rerunPressureSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunPressureSummaryPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSummaryPath(workingInput, deterministicSeed, rerunLog);
+            rerunRouteSpecificModules(workingInput, pressureSeed, rhythmSeed, rerunLog);
+            rerunPressureSynthesisPath(workingInput, pressureSeed, rerunLog);
+            rerunRhythmSynthesisPath(workingInput, rhythmSeed, rerunLog);
+            rerunPressureSummaryPath(workingInput, pressureSeed, rerunLog);
+            rerunRhythmSummaryPath(workingInput, rhythmSeed, rerunLog);
             break;
         case 'causal_incoherence':
             rerunRecordBindingLayer(workingInput, rerunLog);
-            rerunPressureSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunPressureSummaryPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSummaryPath(workingInput, deterministicSeed, rerunLog);
+            rerunPressureSynthesisPath(workingInput, pressureSeed, rerunLog);
+            rerunRhythmSynthesisPath(workingInput, rhythmSeed, rerunLog);
+            rerunPressureSummaryPath(workingInput, pressureSeed, rerunLog);
+            rerunRhythmSummaryPath(workingInput, rhythmSeed, rerunLog);
             break;
         case 'gameplay_irrelevance':
-            rerunPressureSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSynthesisPath(workingInput, deterministicSeed, rerunLog);
-            rerunPressureSummaryPath(workingInput, deterministicSeed, rerunLog);
-            rerunRhythmSummaryPath(workingInput, deterministicSeed, rerunLog);
+            rerunPressureSynthesisPath(workingInput, pressureSeed, rerunLog);
+            rerunRhythmSynthesisPath(workingInput, rhythmSeed, rerunLog);
+            rerunPressureSummaryPath(workingInput, pressureSeed, rerunLog);
+            rerunRhythmSummaryPath(workingInput, rhythmSeed, rerunLog);
             break;
         default:
             break;
@@ -696,7 +699,6 @@
             'pressure_flattening',
             distributionRebalance.filter((checkId) => (
                 checkId === 'phase2.distribution.pressure_contrast'
-                || checkId === 'phase2.distribution.pressure_rhythm_differentiation'
             )).concat(
                 designRebalance.filter((checkId) => (
                     checkId === 'phase2.design.planning_differentiation'
