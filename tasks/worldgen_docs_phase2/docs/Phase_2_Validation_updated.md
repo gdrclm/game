@@ -257,11 +257,14 @@ Must verify:
 If relief is globally absent, Phase 2 automatically fails design validation.
 
 ## 7.4 Pressure / rhythm differentiation check
+**AUTHOR decision 2026-12-04 — normative policy; implementation reconciliation pending in 05-E1-C.** [Decision](../../../docs/context/WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md#6-авторские-решения-по-причинной-валидации-и-контрольным-seed-4-декабря-2026).
+
 Must verify:
-- burden and timing are not collapsed into one scalar
-- high burden can coexist with readable rhythm
-- low burden can coexist with unstable rhythm
-- recovery can be distinct from predictability
+- burden and timing are not collapsed into one scalar; separately derived source bindings and meaningful causal responses are mandatory;
+- high burden can coexist with readable rhythm, low burden with unstable rhythm, and recovery can be distinct from predictability; these are allowed relationships, not forced correlations;
+- legitimate shared physical inputs and coincident numerical outputs are allowed; distinguish them from copied, aliased, unsupported or misbound outputs using source checks and controlled interventions.
+
+Independent sorted-summary rank-gap, spread and mean differences are diagnostic/readability evidence only. Preserve reporting (including former 0.05 rank-gap reference) but do not fail a world solely for low numeric separation. A large gap does not prove causal independence. Never artificially decorrelate or rescale axes to satisfy the diagnostic. Genuine collapse, missing causal/source bindings and independently required contrast, relief, planning and gameplay relevance remain hard requirements as defined elsewhere in this contract. Test independent equal/near-equal outputs and negative copied/misbound or artificially separated outputs. Reconcile the implemented predicate `phase2.distribution.pressure_rhythm_differentiation` with this policy; retain legacy results in pinned evidence.
 
 ---
 
