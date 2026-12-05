@@ -23,6 +23,8 @@ jobs:
         run: node tests/worldgen-v1-seed-audit.cjs > worldgen-seed-report.json
       - name: Verify independent contact and water datum candidate
         run: node tests/worldgen-v1-independent-datum.cjs > worldgen-independent-datum.json
+      - name: Verify local recovery on an eligible independent-datum world
+        run: node tests/worldgen-v1-independent-locality.cjs > worldgen-independent-locality.json
       - name: Run foundation diagnostics
         run: node tests/worldgen-v1-foundation-audit.cjs --cohort regional-regression --causal --snapshots worldgen-observatory-data > worldgen-foundation-report.json
       - name: Verify restored recovery and rhythm regressions
@@ -46,4 +48,5 @@ jobs:
             worldgen-residual-geography.json
             worldgen-seed-report.json
             worldgen-independent-datum.json
+            worldgen-independent-locality.json
             worldgen-observatory-data/
