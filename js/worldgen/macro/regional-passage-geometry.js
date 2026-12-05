@@ -46,6 +46,18 @@
         const limit = Math.min(mask.width, mask.height) * 0.13;
         const existingBanks = new Set(existing.map(row => between([...row.islandIds, row.shoreContinentId].filter(Boolean))));
         const witnessedLanes = new Set(existing.map(row => row.hybridEdgeId));
+        // Cover every measured lane affected by an existing cut, including
+        // lanes that were not chosen as its representative in the record.
+        for (const passage of existing) {
+            const changes = macro.measureChangedLanes(mask, lanes, new Set(passage.restrictedCellIndices));
+            for (const lane of lanes) {
+                const change = changes.get(lane.edgeId);
+                if (change?.endpointsAccessible
+                    && (!change.alternative || change.alternative.waterTravelCells > lane.waterTravelCells)) {
+                    witnessedLanes.add(lane.edgeId);
+                }
+            }
+        }
         const portByCell = new Map(topology.ports.map(row => [row.waterCellIndex, row]));
         const laneVertices = new Set(lanes.filter(lane => !witnessedLanes.has(lane.edgeId))
             .flatMap(lane => lane.measuredWaterPath?.vertices || []));

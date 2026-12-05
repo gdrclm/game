@@ -20,6 +20,29 @@ assert.equal(macro.solveIndependentWaterDatum(basin.map(z => z + 1), 3 / 25), 4)
 assert.throws(() => macro.solveIndependentWaterDatum([0, NaN], 1));
 assert.throws(() => macro.solveIndependentWaterDatum([0, 1], 0));
 
+const cutBounds = { width: 23, height: 20 };
+const cutBed = new Array(cutBounds.width * cutBounds.height).fill(-1);
+const cutCell = (x, y) => y * cutBounds.width + x;
+const mainland = Array.from({ length: 6 }, (_, y) => cutCell(8, y));
+const island = Array.from({ length: 4 }, (_, y) => cutCell(8, y + 7));
+for (const cell of mainland.concat(island)) cutBed[cell] = 1;
+const cutMask = { ...cutBounds, values: cutBed, threshold: 0 };
+cutMask.stitchedWater = macro.createStitchedWaterGrid(cutMask, {
+    grid: { ...cutBounds, originX: 0, originY: 0, subdivision: 1 }, signed: cutBed
+});
+const cutTopology = { islandGroupId: 'islands',
+    islands: [{ islandId: 'island', cellIndices: island }],
+    approachShorelines: [{ continentId: 'mainland', shoreCellIndices: mainland }],
+    ports: [3, 15].map(x => ({ waterCellIndex: cutCell(x, 6), seaRegionId: 'sea' })) };
+const lane = macro.buildMarineAccessEdges(cutTopology.ports, cutMask, () => 'navigable')[0];
+const cutRoutes = new Map([[lane.edgeId, ['route']]]);
+const measure = existing => macro.measureRegionalPassages(cutTopology, cutMask, { islandRecords: [] },
+    [lane], cutRoutes, existing);
+const [independent] = measure([]);
+assert.deepEqual(independent.restrictedVertices, [cutMask.stitchedWater.offset + cutCell(8, 6)]);
+assert.equal(independent.bypassTravelCells, 22);
+assert.deepEqual(measure([{ islandIds: ['other'], restrictedCellIndices: [cutCell(8, 6)] }]), []);
+
 function contactEvidence(seed, width, height) {
     const input = { macroSeed: seed, worldBounds: { width, height } };
     const nearest = macro.generateTectonicSkeleton(input);
@@ -45,7 +68,7 @@ macro.selectContinentalShoreline = () => {
 };
 
 let current;
-let passageEvidence;
+let passageEvidence, passageGrid;
 const build = macro.buildMacroGeographyPackage;
 macro.buildMacroGeographyPackage = input => {
     const result = build(input);
@@ -53,7 +76,10 @@ macro.buildMacroGeographyPackage = input => {
     const relief = input.reliefElevation.outputs.fields.seaLevelAppliedElevationField;
     const finalBed = input.marineCarving.outputs.fields.finalRelativeElevationField;
     const graph = input.connectivityGraph.outputs.intermediateOutputs;
-    passageEvidence = graph.coastalAccessTopology?.islandPassages.filter(row => row.restrictedVertices);
+    passageEvidence = graph.coastalAccessTopology?.islandPassages;
+    if (input.regionalArchipelago && passageEvidence?.length) {
+        passageGrid = macro.createStitchedWaterGrid({ ...finalBed, threshold: Number.MIN_VALUE }, input.regionalArchipelago.surface);
+    }
     current = {
         plate: hash(result.plateContactProvenance), crust: hash(input.continentalCrust),
         deformation: hash(outputs.fields), preWaterBed: hash(relief.crustReliefTrace.responded),
@@ -92,14 +118,21 @@ assert(high.datum.cutoff > low.datum.cutoff);
 assert.notEqual(low.finalTerrain, high.finalTerrain);
 
 macro.referenceBasinWaterInventory = inventorySource;
-const passageWorld = foundation.runWorldGenFoundation(3224355349);
-const { macroGeographyPackage } = passageWorld.phase1;
-const extraPassage = passageEvidence.find(row => row.travelCells === 115.75 && row.bypassTravelCells === 131.25);
-assert(extraPassage?.shoreVertices.length === 2 && extraPassage.restrictedVertices.length);
-assert(extraPassage.islandIds.length && extraPassage.shoreContinentId);
-assert(macroGeographyPackage.chokepoints.some(row => row.chokepointId === `chk_${extraPassage.passageId}`));
-assert(macroGeographyPackage.macroRoutes.some(row => row.through.includes(`chk_${extraPassage.passageId}`)));
-assert(macroGeographyPackage.validationReport.scores.chokeValue >= 0.30);
+assert.throws(() => foundation.runWorldGenFoundation(3224355349), error =>
+    error.phase === 'phase1' && error.evidence?.phase1Report?.scores.chokeValue === 0.2881);
+assert.equal(passageEvidence.length, 1);
+const oldClosure = new Set(passageEvidence[0].restrictedCellIndices);
+const fineClosure = new Set(Array.from({ length: 71 }, (_, i) => 106953 - i * 336));
+assert([...fineClosure].every(vertex => passageGrid.validVertex(vertex) && passageGrid.wet[vertex]));
+function waterDistance(from, to, macroCells, vertices) {
+    assert([from, to].every(terminal => passageGrid.isTerminal(terminal, macroCells, vertices)));
+    return passageGrid.trace(from, [to], macroCells, vertices).distance[passageGrid.anchors[to]]
+        / passageGrid.grid.subdivision;
+}
+const distance = closures => waterDistance(7766, 29288, ...closures);
+const counterfactual = [[undefined, undefined], [oldClosure, undefined],
+    [undefined, fineClosure], [oldClosure, fineClosure]].map(distance);
+assert.deepEqual(counterfactual, [115.75, 141.5, 131.25, 141.5]);
 console.log(JSON.stringify({ seed: 42, syntheticContactCases: 3, low, high,
-    passage: { seed: 3224355349, aperture: extraPassage, score: macroGeographyPackage.validationReport.scores.chokeValue }
+    passage: { seed: 3224355349, travel: counterfactual, score: 0.2881, duplicateRejected: true }
 }, null, 2));
