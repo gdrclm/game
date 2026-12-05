@@ -100,7 +100,19 @@ function inspectLive(systems, seed) {
     const sea=debug.graphSnapshots.find(entry=>entry.sourceLayerId==='seaConnectivityGraph')?.payload;
     const mask = debug.fieldSnapshots.find(entry => entry.payload.fieldId === 'coastJaggednessControlledLandWaterMaskField')?.payload;
     if(!topology||!sea)throw Error('Missing topology or sea graph for '+seed);
-    return { seed, ...(failure && { error: failure }), passages: inspectPassageEndpoints(topology, sea, mask) };
+    let stitched;
+    if (sea.edges.some(edge => edge.measuredWaterPath)) {
+        const regional = debug.intermediateOutputs.find(entry =>
+            entry.artifactId === 'foundation_geometry_regionalArchipelagoSurface')?.payload;
+        if (!mask || !regional?.signedRelativeElevation) {
+            throw new Error(`Missing signed surface for the stitched survey of seed ${seed}.`);
+        }
+        stitched = systems.worldgenMacro.createStitchedWaterGrid(mask, {
+            grid: regional.grid,
+            signed: regional.signedRelativeElevation
+        });
+    }
+    return { seed, ...(failure && { error: failure }), passages: inspectPassageEndpoints(topology, sea, mask, stitched) };
 }
 
 function verifyPassageFixture(worldgenMacro) {
