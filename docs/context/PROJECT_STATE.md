@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1-C partially implemented on `ea52847e32f64e937ba44a1a8bc187cc06bb1d59` (4 December 2026), branch `worldgen/v1-foundation-closure`. Canonical marine abrasion uses inherited ocean water. C4 adds measured polar marine climate with zero land coverage. C2 and C3 remain open before 05-E2. [Current report](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md) · [CI](https://github.com/gdrclm/game/actions/runs/47318825571).
+Current checkpoint: 05-E1-C partially complete (5 December 2026), branch `worldgen/v1-foundation-closure`. The working program `7d1d473` builds the independent physical surface before computing stitched marine routes. Phase 2 verifies causal source replay and reports rank separation diagnostically. C1 and C4 remain covered. C3 is open pending a physically supported inventory calibration and treatment of its separate contract failures. [Report](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md) · [Latest CI](https://github.com/gdrclm/game/actions/runs/47472611222).
 
 ## Current status
 
@@ -78,7 +78,7 @@ The verified `87a7d69` baseline recorded 249/253 known and 15/16 fresh old-contr
 
 On `ea52847`, seed 2165272924 exports with the measured 71-cell climate source for `sea_04`. The pinned program exports 265/269 known and 16/16 new seeds, with identical packages for all 264 prior exports, 49 mandatory worlds and 34 causal checks. The two independent terrain trials remain out of the canonical pipeline. C2 preserves the raster under route ablation and finds a real missing terminal connection on 3073967311, but weighted physical routing still fails the existing mandatory Phase 2 distribution rule on 1715244351 and 4085637119. C3 balances a source-seeded normalized inventory without geographical feedback. Both trial inventories yield one continent on 42 and three strict exports in the same eight controls. [Report and atlas](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md).
 
-## Next executable work — C2/C3 reconciliation
+## Before the C2/C3 reconciliation
 
 C1 and C4 are complete. C2a must represent actual stitched macro/regional water paths without rounding them into dry cells; 3073967311 exposes seven omitted terminal pairs. C2b rank-gap semantics and C3 treatment of formerly positive mandatory seed replays are approved by the author on 2026-12-04; code/contract implementation and verification remain pending. Physical inventory calibration is engineering work independent of eligibility; 1/32 and 1/16 are trial values. Proceed with source-correct route representation, approved causal validator reconciliation and physical calibration; no unsupported relaxation, canonical replacement or 05-E2 until engineering gates are verified. [Plan](NEXT_ENGINEERING_MILESTONE.md) · [Current evidence](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md).
 
@@ -86,4 +86,11 @@ C1 and C4 are complete. C2a must represent actual stitched macro/regional water 
 
 **AUTHOR, 4 December 2026.** Explicit response: «Различие давления и природных ритмов: Причинная независимость обязательна, числовое различие распределений диагностическое»; «Ранее обязательные контрольные seed: Допустить обоснованный отказ после изменения физики, сохранив причинные проверки и добавив пригодные положительные контроли». Both decisions are approved; implementation and evidence are pending. No F8/F9 approval, change to geographic thresholds, inventory calibration, or waiver of independent relief/gameplay/integrity requirements.
 
-Current program remains `ea52847`: 265/269 known, 16/16 fresh, 49 mandatory and 34 checks under prior implementation; 67/269 and 4/16 joint diagnostics. No new code execution or test results are claimed by this documentation change. Next work: exact mixed-resolution route witnesses, hard causal validation with diagnostic rank-gap, independent physical water inventory and evidenced mandatory-seed dispositions with equivalent positive coverage. [Next milestone](NEXT_ENGINEERING_MILESTONE.md).
+At that checkpoint, the program was `ea52847`: 265/269 known, 16/16 fresh, 49 mandatory and 34 checks under prior implementation; 67/269 and 4/16 joint diagnostics. No new code execution or test results are claimed by this documentation change. Next work: exact mixed-resolution route witnesses, hard causal validation with diagnostic rank-gap, independent physical water inventory and evidenced mandatory-seed dispositions with equivalent positive coverage. [Next milestone](NEXT_ENGINEERING_MILESTONE.md).
+
+
+## Reconciliation evidence (5 December 2026)
+
+C2a and C2b are in the working branch. The V2 stitched routes reconstruct all seven former terminal-pair witnesses on 3073967311 and preserve the fixed regional raster on 2026. Of 285 known seeds, all 281 strict exports and four prior rejections are preserved. All 49 mandatory worlds and all 34 causal checks passed in the pinned program audit. The fresh cohort exports 14/16. Seed 1855525601 has one continent under both versions. Seed 3289041870 fails the unchanged Phase 1 chokepoint-usefulness check after valid landfalls and much shorter bypasses replace the older measurements. C2b requires causal replay of pressure and rhythm and retains the previous rank predicate diagnostically.
+
+C3 is experimental. The joint trial exports 101/285 known and 9/16 fresh seeds. Separate findings include measured continent-count failures, Phase 1 chokepoint usefulness and Phase 2 relief or other gameplay checks. The normalized water inventory lacks an independent vertical scale for V1. Original mandatory replay expectations remain intact. This is the remaining physical-order gate before 05-E2. [Reconciliation report, atlas and cases](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md).

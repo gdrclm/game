@@ -1,0 +1,161 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const { createHash } = require('node:crypto');
+const { mkdirSync, writeFileSync } = require('node:fs');
+const { resolve } = require('node:path');
+const { capacity, compareInventories, installEarthInventory } = require('./submarine-earth-inventory.cjs');
+
+const args = process.argv.slice(2);
+function option(key) {
+    const i = args.indexOf(key);
+    return i < 0 ? undefined : args.splice(i, 2)[1];
+}
+const checkout = option('--checkout') ?? '.';
+const inventory = option('--inventory');
+const contact = option('--contact');
+const maps = option('--maps');
+const detailed = args.includes('--detail');
+const repeat = args.includes('--repeat');
+const seeds = args.filter(arg => !['--detail', '--repeat'].includes(arg)).map(s => {
+    assert(/^\d+$/.test(s) && +s <= 0xffffffff);
+    return Number(s);
+});
+const old = require('../docs/context/review/f8t/closure/prompt-05e1c-causal-closure-verification.json');
+const missing = old.experiments.C2.stitchedWaterGraph.find(row => row.seed === 3073967311).evidence.stitchedReachability.missing;
+const hash = object => createHash('sha256').update(JSON.stringify(object)).digest('hex');
+const { worldgenMacro: macro, worldgenFoundation, worldgenPhase2: phase2 } =
+    require(resolve(checkout, 'js/worldgen/foundation/node.cjs')).loadWorldGen();
+assert(!contact || inventory, 'A fixed contact model is available only for the independent inventory experiment.');
+if (inventory) installEarthInventory(macro, inventory, contact);
+if (maps) mkdirSync(maps, { recursive: true });
+let observation, mapData, phase2Data, seed;
+const build = macro.buildMacroGeographyPackage;
+macro.buildMacroGeographyPackage = input => {
+    const g = build(input);
+    const relief = input.reliefElevation.outputs.fields.seaLevelAppliedElevationField;
+    const { crustReliefTrace, seaLevelModel } = relief;
+    const surface = input.marineCarving.outputs.fields.finalRelativeElevationField;
+    const signed = surface.values;
+    const climate = input.climateEnvelope.outputs.fields;
+    const regional = input.regionalArchipelago;
+    const graph = input.connectivityGraph.outputs.intermediateOutputs;
+    const seaGraph = graph.seaConnectivityGraph;
+    const laneNodes = new Map(seaGraph.nodes.map(row => [row.nodeId, row]));
+    const storm = g.marineRouteSurvey?.weatherByRoute ?? [];
+    const topology = graph.coastalAccessTopology;
+    const passages = [...(topology?.islandPassages || []), ...(topology?.coastalInletPassages || [])];
+    const lanes = seaGraph.edges.filter(row => row.measuredWaterPath);
+    const exactGrid = (detailed || maps) && regional?.surface && macro.createStitchedWaterGrid
+        ? macro.createStitchedWaterGrid({ ...surface, threshold: Number.MIN_VALUE }, regional.surface) : null;
+    const verifiedWaterPairs = [];
+    if (exactGrid) {
+        for (const edge of lanes) {
+            const { vertices, fromWaterCellIndex, toWaterCellIndex } = edge.measuredWaterPath;
+            assert.equal(fromWaterCellIndex, laneNodes.get(edge.fromNodeId)?.waterCellIndex);
+            assert.equal(toWaterCellIndex, laneNodes.get(edge.toNodeId)?.waterCellIndex);
+            assert.equal(vertices[0], exactGrid.anchors[fromWaterCellIndex]);
+            assert.equal(vertices.at(-1), exactGrid.anchors[toWaterCellIndex]);
+            assert(vertices.every((cell, i) => exactGrid.wet[cell] && (!i || exactGrid.validEdge(vertices[i - 1], cell))));
+            assert.equal(exactGrid.travel(vertices), edge.waterTravelCells);
+        }
+        if (seed === 3073967311) {
+            for (const [from, to] of missing) {
+                const path = exactGrid.readPath(exactGrid.trace(from, [to]), from, to);
+                const lane = lanes.find(edge => [edge.measuredWaterPath.fromWaterCellIndex, edge.measuredWaterPath.toWaterCellIndex].includes(from)
+                    && [edge.measuredWaterPath.fromWaterCellIndex, edge.measuredWaterPath.toWaterCellIndex].includes(to));
+                verifiedWaterPairs.push({ from, to, selectedLane: lane?.edgeId, length: path && exactGrid.travel(path),
+                    pointCount: path?.length, fineVertices: path?.filter(index => index >= exactGrid.offset).length,
+                    ...(maps && path && { points: path.map(exactGrid.point) }) });
+            }
+        }
+    }
+    const analysis = compareInventories(macro, g.macroSeed, crustReliefTrace.responded);
+    const drainage = input.finalDrainage;
+    assert.equal(drainage.outlets.reduce((sum, row) => sum + row.contributingCells, 0), drainage.summary.landCellCount);
+    for (const [cell, next] of drainage.downstreamCellIndices.entries()) {
+        if (next >= 0) assert(signed[cell] > Math.max(0, signed[next]));
+    }
+    const targetLevel = seaLevelModel.seaLevelThreshold;
+    observation = {
+        hashes: { tectonics: hash(input.tectonicSkeleton.outputs.fields), preWaterBed: analysis.bedHash,
+            final: hash(signed), regional: regional?.regionalGeography && hash(regional.regionalGeography.elevationRaster),
+            drainage: hash(drainage), routes: hash(g.marineRouteGeometry), weather: hash(storm) },
+        model: { contact: g.plateContactProvenance?.model, path: g.marineGeometryVersion,
+            datum: targetLevel, continents: g.continents.length, islands: regional?.regionalGeography?.islandRecords.length,
+            continentalSupport: macro.evaluateContinentalCrust(g.continentalCrust, 0.5).hasTwoContinentalBodies,
+            islandCapacity: regional && macro.measureRegionalIslandEligibility(regional.regionalGeography, [0.25])[0].largestConnectedEligibleCount,
+            mountains: g.mountainSystems.length, marineClimate: g.climateBands.filter(row => row.marineSource).length },
+        routes: { total: g.macroRoutes.length, seaRoutes: g.marineRouteGeometry.length, seaLanes: seaGraph.edges.length,
+            ports: topology?.ports.map(row => row.waterCellIndex), exact: lanes.length,
+            mixedLanes: lanes.filter(row => row.measuredWaterPath.vertices.some(index => index < signed.length)
+                && row.measuredWaterPath.vertices.some(index => index >= signed.length)).length,
+            travelMacroCells: lanes.reduce((total, row) => total + row.waterTravelCells, 0),
+            chokepoints: g.chokepoints.length, ...(detailed && { verifiedWaterPairs, weather: storm,
+                closure: passages.map(row => ({ id: row.passageId, length: row.travelCells, bypass: row.bypassTravelCells,
+                    terminals: row.terminalCellIndices, crossSection: row.restrictedCellIndices, routes: row.routeIds })) }) },
+        water: { ...analysis, preVolcanicAtSelectedDatum: capacity(crustReliefTrace.responded, targetLevel),
+            afterVolcanism: capacity(relief.relativeElevationValues, 0), afterMarineCarving: capacity(signed, 0) }
+    };
+    if (detailed && seed === 2026 && regional) {
+        const removed = { ...input.connectivityGraph, outputs: { ...input.connectivityGraph.outputs, intermediateOutputs: {
+            ...graph, seaConnectivityGraph: { ...seaGraph, edges: [] }
+        } } };
+        const after = macro.buildRegionalArchipelago({ ...input, connectivityGraph: removed });
+        observation.routeOmissionKeepsRaster = hash(after.regionalGeography.elevationRaster) === observation.hashes.regional;
+        if (exactGrid) assert(observation.routeOmissionKeepsRaster);
+    }
+    if (maps) {
+        mapData = { width: surface.width, height: surface.height, signed, bed: crustReliefTrace.responded,
+            regional: regional?.surface && Array.from(regional.surface.signed), grid: regional?.surface?.grid,
+            paths: lanes.map(row => row.measuredWaterPath.vertices.map(exactGrid.point)), verifiedWaterPairs,
+            storm: climate.stormCorridorField.values, seasonality: climate.seasonalityField.values };
+    }
+    return g;
+};
+const make = phase2.createPhase2Engine;
+phase2.createPhase2Engine = (...args) => {
+    const engine = make(...args);
+    return { ...engine, run: (...input) => {
+        const result = engine.run(...input);
+        const { environmentalRhythmPackage: rhythm, pressureFieldPackage: pressure, validationReport } = result.output;
+        const mean = row => row?.summary?.mean ?? row?.value;
+        const checks = Object.values(validationReport || {}).flatMap(section => section?.checks || []);
+        const select = id => checks.find(row => row.checkId === id);
+        const rank = select('phase2.distribution.pressure_rhythm_differentiation');
+        const causal = select('phase2.causal.pressure_rhythm_source_replay');
+        phase2Data = { rank: rank?.details, previousRankPredicatePassed: rank?.meta?.previousPredicatePassed ?? (rank?.status === 'pass'),
+            causalSourceReplay: causal?.status, causalDetails: causal?.details,
+            relief: select('phase2.gameplay.relief_relevance')?.details,
+            ...(detailed && { recovery: rhythm && Object.fromEntries(Object.entries(rhythm.domains.recovery).map(([id, row]) => [id, mean(row)])),
+                navigationRhythm: mean(rhythm?.synthesized.navigationRhythm),
+                pressure: pressure && Object.fromEntries(Object.entries(pressure.synthesized).map(([id, row]) => [id, mean(row)])),
+                rhythm: rhythm && Object.fromEntries(Object.entries(rhythm.synthesized).map(([id, row]) => [id, mean(row)])) }) };
+        return result;
+    } };
+};
+
+function run() {
+    observation = mapData = phase2Data = undefined;
+    try {
+        const result = worldgenFoundation.runWorldGenFoundation(seed);
+        return { seed, exported: true, observation, phase2Data,
+            packages: ['phase0', 'phase1', 'phase2'].map(key => hash(result[key])) };
+    } catch (error) {
+        if (!error.phase) throw error;
+        const { phase1Report, phase2Report } = error.evidence || {};
+        return { seed, exported: false, phase: error.phase, reason: error.message, observation, phase2Data,
+            checks: Object.values(phase2Report || {}).flatMap(section => section?.checks || [])
+                .filter(row => row.status !== 'pass').map(({ checkId, details }) => [checkId, details]),
+            ...(error.phase === 'phase1' && { phase1Scores: phase1Report?.scores, phase1Reasons: phase1Report?.failReasons }) };
+    }
+}
+for (seed of seeds) {
+    const result = run();
+    if (repeat) {
+        assert.deepEqual(run(), result);
+        result.deterministic = true;
+    }
+    if (maps && mapData) writeFileSync(resolve(maps, `${seed}.json`), JSON.stringify(mapData));
+    console.log(JSON.stringify(result));
+}
