@@ -1,0 +1,50 @@
+name: WorldGen V1 C3 replay evidence
+on:
+  push:
+    branches:
+      - worldgen/v1-foundation-closure
+    paths:
+      - 'tests/measure-worldgen-v1-c3-replays.cjs'
+      - '.github/workflows/worldgen-v1-c3-replays.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {cohort: known, shard: 0, total: 8}
+          - {cohort: known, shard: 1, total: 8}
+          - {cohort: known, shard: 2, total: 8}
+          - {cohort: known, shard: 3, total: 8}
+          - {cohort: known, shard: 4, total: 8}
+          - {cohort: known, shard: 5, total: 8}
+          - {cohort: known, shard: 6, total: 8}
+          - {cohort: known, shard: 7, total: 8}
+          - {cohort: fresh, shard: 0, total: 2}
+          - {cohort: fresh, shard: 1, total: 2}
+          - {cohort: locality, shard: 0, total: 6}
+          - {cohort: locality, shard: 1, total: 6}
+          - {cohort: locality, shard: 2, total: 6}
+          - {cohort: locality, shard: 3, total: 6}
+          - {cohort: locality, shard: 4, total: 6}
+          - {cohort: locality, shard: 5, total: 6}
+    env:
+      COHORT: ${{ matrix.cohort }}
+      SHARD: ${{ matrix.shard }}
+      SHARD_COUNT: ${{ matrix.total }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Measure pinned candidate
+        run: node tests/measure-worldgen-v1-c3-replays.cjs "$COHORT" "$SHARD" "$SHARD_COUNT" > cases.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: c3-${{ matrix.cohort }}-${{ matrix.shard }}
+          path: cases.jsonl
+          if-no-files-found: error
