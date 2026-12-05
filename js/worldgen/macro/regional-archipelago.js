@@ -51,7 +51,7 @@
         const fracture = tectonic?.fields?.fractureMaskField?.values;
         const storm = climate?.stormCorridorField?.values;
         const seafloor = marine?.macroSeafloorFormField;
-        if (!topology?.islands.length || !bed || !hotspotUplift || !fracture || !storm || !seafloor) return null;
+        if (!topology?.islandGroupId || !bed || !hotspotUplift || !fracture || !storm || !seafloor) return null;
         const regionalSeed = macro.deriveMacroSubSeed(input.macroSeed, SEED_NAMESPACE);
         const plateSeeds = tectonic.intermediateOutputs?.plateSeedDistribution?.plateSeeds || [];
         const inheritedIds = topology?.islands?.map(row => row.islandId) || [];

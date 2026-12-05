@@ -163,7 +163,10 @@
         const peaks = hotspotChain?.peaks || [];
         for (const peak of peaks) {
             const land = landByCell[peak.cellIndex];
-            if (!land || land.cellCount < 7 || used.has(land) || land.cells.some(cell => landContinentByCell[cell])) continue;
+            // A coast clipped by the world boundary has no closed island
+            // footprint that the regional raster can inherit.
+            if (!land || land.touchesBorder || land.cellCount < 7 || used.has(land)
+                || land.cells.some(cell => landContinentByCell[cell])) continue;
             const islandId = `offshore_island_${peak.cellIndex}`;
             const islandGroupId = `offshore_chain_${hotspotChain.hotspotSeedId}`;
             const reliefRegionId = reliefByCell[peak.cellIndex];

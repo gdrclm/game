@@ -3334,7 +3334,7 @@
         };
     }
 
-    function materializeSeaLevelAppliedElevationField(field, worldBounds, sourceInputs, seed) {
+    function materializeSeaLevelAppliedElevationField(field, worldBounds, sourceInputs, seed, macroSeed, independentSeaLevel) {
         const width = normalizeInteger(worldBounds.width, DEFAULT_WORLD_BOUNDS.width);
         const height = normalizeInteger(worldBounds.height, DEFAULT_WORLD_BOUNDS.height);
         const rawValues = new Array(width * height).fill(0);
@@ -3393,10 +3393,11 @@
         const raiseChain = (slice, refine = false) => macro.raiseOffshoreHotspotChain(
             blendedValues, slice, worldBounds, hotspotSeeds, collectMaskComponents, refine
         );
-        const shoreline = macro.selectContinentalShoreline(
-            blendedValues, worldBounds, percentileBias, collectMaskComponents,
-            hotspotSeeds?.length && Math.min(width, height) >= 32 ? raiseChain : null
-        );
+        const shoreline = independentSeaLevel
+            ? macro.buildIndependentShoreline(blendedValues, worldBounds, hotspotSeeds,
+                macro.referenceBasinWaterInventory(macroSeed, componentWeights.basinDepressionSuppression), collectMaskComponents)
+            : macro.selectContinentalShoreline(blendedValues, worldBounds, percentileBias, collectMaskComponents,
+                hotspotSeeds?.length && Math.min(width, height) >= 32 ? raiseChain : null);
         const seaLevelThreshold = shoreline.cutoff;
         let offshore = shoreline.offshore || raiseChain(shoreline);
         const selectedAttempt = shoreline.attempts.find(attempt => attempt.cutoff === seaLevelThreshold);
@@ -3437,6 +3438,7 @@
             seaLevelThreshold: roundFieldValue(seaLevelThreshold),
             thresholdPercentile: roundFieldValue(shoreline.percentile),
             shorelineAttempts: shoreline.attempts,
+            ...(shoreline.waterDatum && { waterDatum: shoreline.waterDatum }),
             hotspotChain,
             relativeElevationValues: elevation.map(value => roundFieldValue(value - seaLevelThreshold)),
             hotspotUpliftValues: hotspotChain
@@ -5162,7 +5164,7 @@
             range: DEFAULT_SEA_LEVEL_APPLIED_ELEVATION_FIELD_RANGE
         });
         const { relativeElevationValues, hotspotUpliftValues, crustReliefTrace, ...seaLevelModel } = materializeSeaLevelAppliedElevationField(
-            field, worldBounds, resolvedSourceInputs, seed
+            field, worldBounds, resolvedSourceInputs, seed, normalizedInput.macroSeed, sourceInput.independentSeaLevel
         );
 
         return serializeScalarField(field, {

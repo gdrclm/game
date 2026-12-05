@@ -14,6 +14,7 @@ function option(key) {
 const checkout = option('--checkout') ?? '.';
 const inventory = option('--inventory');
 const contact = option('--contact');
+const candidate = option('--candidate');
 const maps = option('--maps');
 const detailed = args.includes('--detail');
 const repeat = args.includes('--repeat');
@@ -27,7 +28,19 @@ const hash = object => createHash('sha256').update(JSON.stringify(object)).diges
 const { worldgenMacro: macro, worldgenFoundation, worldgenPhase2: phase2 } =
     require(resolve(checkout, 'js/worldgen/foundation/node.cjs')).loadWorldGen();
 assert(!contact || inventory, 'A fixed contact model is available only for the independent inventory experiment.');
+assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared'].includes(candidate)));
 if (inventory) installEarthInventory(macro, inventory, contact);
+if (candidate) {
+    const generate = macro.generateMacroGeographyEndToEnd;
+    macro.generateMacroGeographyEndToEnd = input => {
+        const study = { ...input, useObservedPlateContacts: candidate === 'contacts' || candidate === 'joint',
+            independentSeaLevel: candidate !== 'contacts' };
+        if (candidate === 'water-shared') {
+            study.tectonicSkeleton = macro.generateSharedFaceTectonicSkeleton(input, macro.generateTectonicSkeleton(input));
+        }
+        return generate(study);
+    };
+}
 if (maps) mkdirSync(maps, { recursive: true });
 let observation, mapData, phase2Data, seed;
 const build = macro.buildMacroGeographyPackage;
@@ -70,7 +83,8 @@ macro.buildMacroGeographyPackage = input => {
             }
         }
     }
-    const analysis = compareInventories(macro, g.macroSeed, crustReliefTrace.responded);
+    const analysis = candidate ? { bedHash: hash(crustReliefTrace.responded) }
+        : compareInventories(macro, g.macroSeed, crustReliefTrace.responded);
     const drainage = input.finalDrainage;
     assert.equal(drainage.outlets.reduce((sum, row) => sum + row.contributingCells, 0), drainage.summary.landCellCount);
     for (const [cell, next] of drainage.downstreamCellIndices.entries()) {
@@ -97,6 +111,36 @@ macro.buildMacroGeographyPackage = input => {
         water: { ...analysis, preVolcanicAtSelectedDatum: capacity(crustReliefTrace.responded, targetLevel),
             afterVolcanism: capacity(relief.relativeElevationValues, 0), afterMarineCarving: capacity(signed, 0) }
     };
+    if (candidate) {
+        const { waterDatum, hotspotChain } = seaLevelModel;
+        observation.contactEvidence = g.plateContactProvenance;
+        observation.hashes.crust = hash(input.continentalCrust);
+        observation.hashes.kinematics = hash([
+            input.tectonicSkeleton.outputs.intermediateOutputs.plateSeedDistribution,
+            input.tectonicSkeleton.outputs.intermediateOutputs.plateMotionVectors
+        ]);
+        observation.hashes.volcanic = hash(relief.hotspotUpliftValues);
+        observation.water.inventory = waterDatum;
+        observation.water.roundedAfterVolcanism = macro.measureWaterAccommodation(relief.relativeElevationValues, surface, 0);
+        observation.water.final = macro.measureWaterAccommodation(signed, surface, 0);
+        observation.water.hotspot = hotspotChain && {
+            source: hotspotChain.hotspotSeedId, peaks: hotspotChain.peaks, emerged: hotspotChain.distinctEmergenceCount
+        };
+        const minimum = macro.getContinentMinimumSize(signed.length);
+        observation.model.preMarineContinentAreas =
+            input.reliefElevation.outputs.intermediateOutputs.continentBodies.continentBodies.map(row => row.cellCount);
+        observation.model.finalContinentAreas = macro.collectLandWaterComponents(
+            signed.map(z => Number(z > 0)), surface.width, surface.height, 1
+        ).map(body => body.cellCount).filter(size => size >= minimum).sort((a, b) => b - a);
+        observation.model.minimumContinentArea = minimum;
+        if (detailed) {
+            observation.routes.chokeRecords = g.chokepoints.map(row => ({
+                id: row.chokepointId, type: row.type, control: row.controlValue, trade: row.tradeDependency,
+                bypass: row.bypassDifficulty, collapse: row.collapseSensitivity
+            }));
+        }
+        if (waterDatum) assert(Math.abs(waterDatum.afterVolcanism.equivalentDepth - waterDatum.equivalentDepth) < 1e-12);
+    }
     if (detailed && seed === 2026 && regional) {
         const removed = { ...input.connectivityGraph, outputs: { ...input.connectivityGraph.outputs, intermediateOutputs: {
             ...graph, seaConnectivityGraph: { ...seaGraph, edges: [] }
@@ -107,6 +151,7 @@ macro.buildMacroGeographyPackage = input => {
     }
     if (maps) {
         mapData = { width: surface.width, height: surface.height, signed, bed: crustReliefTrace.responded,
+            ...(candidate && { volcanic: relief.relativeElevationValues, datum: targetLevel }),
             regional: regional?.surface && Array.from(regional.surface.signed), grid: regional?.surface?.grid,
             paths: lanes.map(row => row.measuredWaterPath.vertices.map(exactGrid.point)), verifiedWaterPairs,
             storm: climate.stormCorridorField.values, seasonality: climate.seasonalityField.values };

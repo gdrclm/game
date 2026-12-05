@@ -281,8 +281,14 @@
                 stageContext.physicalCoastalTopology = macro.resolvePhysicalCoastalTopology(stageContext);
                 stageContext.regionalArchipelago = macro.buildRegionalArchipelago(stageContext);
             }
-            let stageBundle = providedBundle || invokeStageGenerator(stageDescriptor, stageContext);
-            if (stageDescriptor.key === 'reliefElevation' && !providedBundle && !input.tectonicSkeleton) {
+            let stageBundle = providedBundle;
+            if (!stageBundle) {
+                stageBundle = stageDescriptor.key === 'tectonicSkeleton' && input.useObservedPlateContacts === true
+                    ? macro.generateObservedContactTectonicSkeleton(stageContext)
+                    : invokeStageGenerator(stageDescriptor, stageContext);
+            }
+            if (stageDescriptor.key === 'reliefElevation' && !providedBundle && !input.tectonicSkeleton
+                && input.useObservedPlateContacts !== true && !input.independentSeaLevel) {
                 stageBundle = resolvePlateContactRelief(stageContext, stageBundle);
                 stageBundles.tectonicSkeleton = stageContext.tectonicSkeleton;
             }

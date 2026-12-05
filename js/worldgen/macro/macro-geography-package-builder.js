@@ -802,14 +802,16 @@
             ? macro.surveyStitchedMarineGeometry(routeGeography, surface, routeWeather)
             : macro.surveyMarineRouteGeometry(routeGeography, surface, sampledRoutes, hybridGraph, routeWeather));
         const contactModel = input.tectonicSkeleton?.outputs?.intermediateOutputs?.plateBoundaryClassification?.adjacencyModel;
+        const contactEvidence = input.tectonicSkeleton?.outputs?.intermediateOutputs?.plateContactEvidence;
         const reliefResponse = macro.describeCrustReliefResponse(input.continentalCrust,
             input.reliefElevation?.outputs?.fields, input.marineCarving?.outputs?.fields?.preMarineRelativeElevationField,
             normalizedSeed);
         if (continentalCrust && reliefResponse) continentalCrust.reliefResponse = reliefResponse;
         const plateContactProvenance = contactModel && {
             model: contactModel,
-            selectionPolicy: 'bounded_relief_support_v1',
-            ...(input.plateContactReliefComparison && { comparison: input.plateContactReliefComparison })
+            selectionPolicy: contactEvidence ? 'observed_plate_faces_v1' : 'bounded_relief_support_v1',
+            ...((contactEvidence || input.plateContactReliefComparison)
+                && { comparison: contactEvidence ?? input.plateContactReliefComparison })
         };
         const strategicRegions = buildStrategicRegionRecords(input);
         const coastalOpportunityMap = buildCoastalOpportunityPackageLayer(input);

@@ -157,5 +157,39 @@
         return first || { elevation, hotspotChain: null };
     }
 
+    function depositInheritedHotspotChain(elevation, { width, height }, hotspotSeeds) {
+        const scale = Math.min(width, height);
+        const hotspot = (hotspotSeeds ?? []).filter(row => row.sourcePlateClass !== 'continental')
+            .sort((a, b) => b.hotspotStrength - a.hotspotStrength || a.hotspotSeedId.localeCompare(b.hotspotSeedId))[0];
+        if (scale < 32 || !hotspot) return { elevation, hotspotChain: null };
+        const { seedPoint, trailVector, hotspotStrength } = hotspot;
+        const radius = scale * (0.031 + hotspotStrength * 0.025);
+        const spacing = scale * (0.079 + hotspot.sourceSignals.motionMagnitude * 0.04);
+        const uplift = 0.11 + hotspotStrength * 0.13;
+        const peaks = [];
+        const raised = elevation.slice();
+        for (let driftStep = -4; driftStep <= 4; driftStep += 1) {
+            const x = Math.round(seedPoint.x + trailVector.x * driftStep * spacing);
+            const y = Math.round(seedPoint.y + trailVector.y * driftStep * spacing);
+            if (x < 0 || x >= width || y < 0 || y >= height) continue;
+            const peakRadius = radius * (1 - Math.abs(driftStep) * 0.07);
+            const extent = Math.ceil(peakRadius);
+            peaks.push({ x, y, cellIndex: y * width + x, radius: peakRadius, driftStep });
+            for (let row = Math.max(0, y - extent); row <= Math.min(height - 1, y + extent); row += 1) {
+                for (let column = Math.max(0, x - extent); column <= Math.min(width - 1, x + extent); column += 1) {
+                    const support = 1 - Math.hypot(column - x, row - y) / peakRadius;
+                    if (support <= 0) continue;
+                    const cell = row * width + column;
+                    raised[cell] = Math.max(raised[cell], Math.min(1, elevation[cell] + uplift * support * (2 - support)));
+                }
+            }
+        }
+        return { elevation: raised, hotspotChain: {
+            hotspotSeedId: hotspot.hotspotSeedId, sourcePlateId: hotspot.sourcePlateId, trailVector,
+            trackSampling: 'inheritedPlateDriftV1', peaks
+        } };
+    }
+
+    macro.depositInheritedHotspotChain = depositInheritedHotspotChain;
     macro.raiseOffshoreHotspotChain = raiseOffshoreHotspotChain;
 })();

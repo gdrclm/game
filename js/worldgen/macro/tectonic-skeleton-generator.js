@@ -5882,18 +5882,22 @@
         });
     }
 
-    function createTectonicSkeletonPipeline(input = {}, inheritedKinematics, useContactCarrier = false) {
+    function createTectonicSkeletonPipeline(input = {}, inheritedKinematics, useContactCarrier = false, observedContacts = false) {
         const normalizedInput = normalizeInput(input);
         const plateSeedDistribution = inheritedKinematics?.plateSeedDistribution || generatePlateSeedDistribution(normalizedInput);
         const plateMotionVectors = inheritedKinematics?.plateMotionVectors || generatePlateMotionVectors({
             ...normalizedInput,
             plateSeedDistribution
         });
-        const plateBoundaryClassification = generatePlateBoundaryClassification({
+        const boundaryInput = {
             ...normalizedInput,
             plateSeedDistribution,
             plateMotionVectors
-        }, { useSharedFaces: Boolean(inheritedKinematics), useContactCarrier });
+        };
+        const originalClassification = generatePlateBoundaryClassification(boundaryInput,
+            { useSharedFaces: Boolean(inheritedKinematics), useContactCarrier });
+        const contactResolution = observedContacts ? resolveObservedPlateContacts(boundaryInput, originalClassification) : null;
+        const plateBoundaryClassification = contactResolution?.classification ?? originalClassification;
         const upliftField = generateUpliftField({
             ...normalizedInput,
             plateSeedDistribution,
@@ -6044,6 +6048,7 @@
                     plateSeedDistribution,
                     plateMotionVectors,
                     plateBoundaryClassification,
+                    ...(contactResolution && { plateContactEvidence: contactResolution.evidence }),
                     basinSeeds,
                     arcFormationHelper,
                     hotspotVolcanicSeedHelper,
@@ -6080,6 +6085,27 @@
     function generateSharedFaceTectonicSkeleton(input, inherited) {
         const kinematics = inherited.outputs.intermediateOutputs;
         return createTectonicSkeletonPipeline(input, kinematics);
+    }
+
+    function resolveObservedPlateContacts(input, proximity) {
+        const shared = generatePlateBoundaryClassification(input, { useSharedFaces: true });
+        const ids = classification => classification.boundaryClassifications.map(row => row.boundaryId);
+        const proximityIds = new Set(ids(proximity));
+        const sharedIds = new Set(ids(shared));
+        const withoutSharedFace = [...proximityIds].filter(id => !sharedIds.has(id));
+        const omittedSharedFaces = [...sharedIds].filter(id => !proximityIds.has(id));
+        const classification = withoutSharedFace.length || omittedSharedFaces.length ? shared : proximity;
+        return { classification, evidence: {
+            selected: classification.adjacencyModel,
+            proximityCount: proximity.boundaryCount,
+            sharedFaceCount: shared.boundaryCount,
+            withoutSharedFace,
+            omittedSharedFaces
+        } };
+    }
+
+    function generateObservedContactTectonicSkeleton(input = {}) {
+        return createTectonicSkeletonPipeline(input, undefined, false, true);
     }
 
     // Explicit counterfactual entry point. Canonical V1 uses the verified
@@ -6174,6 +6200,7 @@
         createTectonicSkeletonPipeline,
         generateTectonicSkeleton,
         generateSharedFaceTectonicSkeleton,
+        generateObservedContactTectonicSkeleton,
         generateContactDeformationTectonicSkeleton
     });
 })();

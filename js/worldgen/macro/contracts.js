@@ -763,10 +763,25 @@
         for (const error of macro.validateContinentalCrust?.(candidate) || []) pushError(errors, error);
         for (const error of macro.validateMarineClimateSources?.(candidate) || []) pushError(errors, error);
         const contact = candidate.plateContactProvenance;
-        if (contact !== undefined && (!isPlainObject(contact) || contact.selectionPolicy !== 'bounded_relief_support_v1'
+        if (contact !== undefined && (!isPlainObject(contact)
+            || !['bounded_relief_support_v1', 'observed_plate_faces_v1'].includes(contact.selectionPolicy)
             || !['nearestSeedGraphV1', 'sharedPlateRasterFacesV1'].includes(contact.model)
             || (contact.comparison !== undefined && contact.comparison?.selected !== contact.model))) {
             pushError(errors, 'Plate contact provenance must match the model selected for the surface.');
+        }
+        if (contact?.selectionPolicy === 'observed_plate_faces_v1') {
+            const { proximityCount, sharedFaceCount, withoutSharedFace, omittedSharedFaces } = contact.comparison ?? {};
+            const ids = list => Array.isArray(list) && new Set(list).size === list.length
+                && list.every(id => typeof id === 'string' && id.length);
+            if (!ids(withoutSharedFace) || !ids(omittedSharedFaces)
+                || !Number.isSafeInteger(proximityCount) || !Number.isSafeInteger(sharedFaceCount)
+                || proximityCount < withoutSharedFace.length || sharedFaceCount < omittedSharedFaces.length
+                || proximityCount - withoutSharedFace.length !== sharedFaceCount - omittedSharedFaces.length
+                || withoutSharedFace.some(id => omittedSharedFaces.includes(id))
+                || contact.model !== (withoutSharedFace.length || omittedSharedFaces.length
+                    ? 'sharedPlateRasterFacesV1' : 'nearestSeedGraphV1')) {
+                pushError(errors, 'Observed plate contact selection requires consistent shared-face evidence.');
+            }
         }
 
         if (hasOwn(candidate, 'debugArtifacts') && !isPlainObject(candidate.debugArtifacts)) {
