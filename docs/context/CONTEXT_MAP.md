@@ -46,6 +46,8 @@ Latest explicit author decision takes precedence for design, subject to document
 
 [Submarine causal reconciliation](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md) — exact stitched route evidence, hard Phase 2 source replay, physical water inventory experiments and explicit replay dispositions.
 
+[Independent geology and water datum](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md) — observed plate contacts, model-native basin capacity, volcanic source independence and C3 replay evidence.
+
 [Crust and common submarine relief](FOUNDATION_CRUST_RELIEF_INTEGRATION.md) — E1-B implementation, controlled causal interventions, real maps and pinned verification.
 
 [Approved geography calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) — 29 November author decisions, supersedes E1 numeric proposals; canonical crust-to-relief coupling required now, 05-E1-B before selection.

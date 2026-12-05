@@ -59,3 +59,7 @@ C2b is implemented on `304c39d` and verified by CI. The remaining C3 question is
 ## C3 remaining review boundary (5 December 2026)
 
 Both prior explicit author decisions remain implemented/approved as applicable; no new author policy is inferred. C3 engineering must justify upstream contact interpretation without eligibility feedback while retaining approved hybrid intent; a consequential change to the hybrid requires evidence and author decision. Independently support water inventory calibration in V1 units; Earth-scale trial values are not approved. Existing separate chokepoint-usefulness and relief/contrast/planning gates remain unchanged, including the fresh 3289041870 rejection; if physical evidence conflicts with a hard gameplay threshold, bring the concrete conflict rather than infer permission to relax. Apply previously approved mandatory-seed disposition policy only with per-seed proof and replacement coverage. [C3 plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## C3 candidate evidence
+
+The tested internal inventory is an engineering convention in V1 units. The equation, scoped seed, explicit stage balance and observed-contact rule are implemented in the C3 study. Candidate-only losses of hard Phase 1/2 coverage remain distinct from measured physical rejection. The original 49 strict exports and 34 causal tests remain mandatory in the working mode. No threshold or author-acceptance outcome has changed. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md).

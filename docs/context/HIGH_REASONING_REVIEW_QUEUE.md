@@ -102,3 +102,7 @@ C4 закрыт. Морской носитель `sea_04` связывает т�
 ### Согласование C2a, C2b и C3
 
 Уточнённый растр C2a допускает семь ранее пропущенных водных связей. Шесть вошли в новый граф выбранных портов 3073967311; исходный берег седьмой пары не имеет непрерывного перехода на уточнённом ребре. Точный путь на 2026 не влияет на растр. Phase 2 проверяет причинные носители жёстко и удерживает прежнее ранговое правило как диагностику. Земные аналоги водной колонки не обосновывают масштаб V1. Независимая проба до уровня моря выявила переменный знак разности между средними высотами материалов. Разобрать остающиеся отдельные отказы релевантности рельефа и передачи Phase 1 при условном независимом уровне. [Отчёт и диспозиции](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md).
+
+## C3 evidence and remaining integration gate
+
+The observed-face and fixed-inventory candidate is available on \`bac77ca\`. Preserve the pinned baseline, original causal controls and per-seed outcomes. Focus on the lost continental locality carrier on 16908799 and separately evidenced Phase 1/2 contract failures. The calculation and the earlier geographic admission rules stay independent. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md).

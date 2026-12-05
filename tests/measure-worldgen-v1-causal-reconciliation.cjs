@@ -18,7 +18,8 @@ const candidate = option('--candidate');
 const maps = option('--maps');
 const detailed = args.includes('--detail');
 const repeat = args.includes('--repeat');
-const seeds = args.filter(arg => !['--detail', '--repeat'].includes(arg)).map(s => {
+const localRecovery = args.includes('--local-recovery');
+const seeds = args.filter(arg => !['--detail', '--repeat', '--local-recovery'].includes(arg)).map(s => {
     assert(/^\d+$/.test(s) && +s <= 0xffffffff);
     return Number(s);
 });
@@ -133,6 +134,8 @@ macro.buildMacroGeographyPackage = input => {
             signed.map(z => Number(z > 0)), surface.width, surface.height, 1
         ).map(body => body.cellCount).filter(size => size >= minimum).sort((a, b) => b - a);
         observation.model.minimumContinentArea = minimum;
+        observation.model.continentalIsolationZones = g.isolatedZones
+            .filter(zone => zone.continentIds?.length && zone.reliefRegionIds?.length).length;
         if (detailed) {
             observation.routes.chokeRecords = g.chokepoints.map(row => ({
                 id: row.chokepointId, type: row.type, control: row.controlValue, trade: row.tradeDependency,
@@ -184,7 +187,17 @@ function run() {
     observation = mapData = phase2Data = undefined;
     try {
         const result = worldgenFoundation.runWorldGenFoundation(seed);
+        let locality;
+        if (localRecovery) {
+            try {
+                const { verifyLocalRecovery } = require('./worldgen-v1-recovery.cjs');
+                locality = { pass: true, detail: verifyLocalRecovery(phase2, result) };
+            } catch (error) {
+                locality = { pass: false, reason: error.message };
+            }
+        }
         return { seed, exported: true, observation, phase2Data,
+            ...(locality && { locality }),
             packages: ['phase0', 'phase1', 'phase2'].map(key => hash(result[key])) };
     } catch (error) {
         if (!error.phase) throw error;

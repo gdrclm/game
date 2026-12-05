@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1-C partially complete (5 December 2026), branch `worldgen/v1-foundation-closure`. The working program `7d1d473` builds the independent physical surface before computing stitched marine routes. Phase 2 verifies causal source replay and reports rank separation diagnostically. C1 and C4 remain covered. C3 is open pending a physically supported inventory calibration and treatment of its separate contract failures. [Report](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md) · [Latest CI](https://github.com/gdrclm/game/actions/runs/47472611222).
+Current checkpoint: 05-E1-C partially complete (5 December 2026), branch `worldgen/v1-foundation-closure`. The working mode retains stitched marine routes, Phase 2 causal replay, regional abrasion and measured polar climate provenance. Revision `bac77ca` implements the independent contacts and model-native datum as a separate C3 candidate. The current evidence includes a verified fix for boundary-clipped islands. C3 remains open pending candidate causal-coverage and contract reconciliation. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md) · [Full CI](https://github.com/gdrclm/game/actions/runs/47486907477).
 
 ## Current status
 
@@ -98,3 +98,7 @@ C3 is experimental. The joint trial exports 101/285 known and 9/16 fresh seeds. 
 ## Next executable work — finish C3 (5 December 2026)
 
 C1/C2a/C2b/C4 verified; no further work on them except regression preservation. Two existing upstream feedback paths are confirmed: selectContinentalShoreline uses continent/offshore body targets, resolvePlateContactRelief uses the resulting geography to select a contact interpretation. Remove both with a source-justified upstream policy and independent water inventory. The experimental 101/285 result fixes nearest contacts and uses an unapproved normalized Earth-analogy column; it is not canonical and not an isolated sea-level effect. C3.1–C3.3 are engineering task labels for contact selection, water-state calibration and separate failure dispositions. Keep approved hybrid intent, independent gameplay validators, prior test coverage and numeric eligibility; no arbitrary conversion or target success rate. [Next plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Independent geology and native datum candidate
+
+The pinned candidate exports 161/301 known and 10/16 fresh cases. Twenty-one mandatory attempts have repeated, measured one-continent dispositions. The original local-recovery intervention succeeds on `3271942068`, which lacks expanded continental support. The supplemental `3224355349` fails Phase 1 chokepoint usefulness with a measured passage on the independent geometry. These coverage and contract issues keep C3 open. The default 49/34 and supplemental package hashes are identical to the prior verified run. [Full dispositions](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#полный-прогон-и-готовность).
