@@ -174,7 +174,17 @@ const distance = closures => waterDistance(7766, 29288, ...closures);
 const counterfactual = [[undefined, undefined], [oldClosure, undefined],
     [undefined, fineClosure], [oldClosure, fineClosure]].map(distance);
 assert.deepEqual(counterfactual, [115.75, 141.5, 131.25, 141.5]);
+
+foundation.runWorldGenFoundation(424999842);
+const preserved = passageEvidence.filter(row => row.restrictedVertices).slice(0, 4)
+    .map(row => [row.passageId, row.travelCells, row.bypassTravelCells]);
+assert.deepEqual(preserved, [
+    ['regional_passage_91022_93764', 84.25, 85.25],
+    ['regional_passage_395484_398226', 55, 56],
+    ['regional_passage_307114_315331', 38, 39.75],
+    ['regional_passage_309832_309870', 87, null]
+]);
 console.log(JSON.stringify({ seed: 42, syntheticContactCases: 3, low, high,
     passage: { seed: 3224355349, travel: counterfactual, score: 0.2881, duplicateRejected: true,
-        serialCounterfactual }
+        serialCounterfactual, preserved }
 }, null, 2));
