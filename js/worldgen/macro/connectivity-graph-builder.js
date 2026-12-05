@@ -1492,8 +1492,9 @@
         };
     }
 
-    function evaluateCorridorClosure({ restrictedCells, blockedEdgeIds }, mask, hybridGraph, nodePressures, straitPressure) {
-        const changes = restrictedCells.size ? macro.measureChangedLanes(mask, hybridGraph.edges, restrictedCells) : new Map();
+    function evaluateCorridorClosure({ restrictedCells, blockedVertices, blockedEdgeIds }, mask, hybridGraph, nodePressures, straitPressure) {
+        const changes = restrictedCells.size || blockedVertices?.size
+            ? macro.measureChangedLanes(mask, hybridGraph.edges, restrictedCells, { blockedVertices }) : new Map();
         const detourCosts = new Map();
         for (const edge of hybridGraph.edges) {
             const change = changes.get(edge.edgeId);
@@ -1699,7 +1700,9 @@
             const passages = passagesByEdgeId.get(corridor.corridorEdgeIds[0]) || [null];
             return passages.map((passage, index) => {
                 const outage = passage
-                    ? { restrictedCells: new Set(passage.restrictedCellIndices), blockedEdgeIds: new Set() }
+                    ? { restrictedCells: new Set(passage.restrictedCellIndices),
+                        ...(passage.restrictedVertices && { blockedVertices: new Set(passage.restrictedVertices) }),
+                        blockedEdgeIds: new Set() }
                     : mask && macro.collectCorridorOutage(hybridConnectivityGraph.edges, new Set(corridor.corridorEdgeIds), mask);
                 const closure = outage && evaluateCorridorClosure(outage, mask, hybridConnectivityGraph, nodePressures, straitPressure);
                 return {
@@ -1707,6 +1710,7 @@
                     ...(index > 0 && { corridorId: `macro_corridor_${String(nextCorridorIndex++).padStart(3, '0')}` }),
                     ...(passage && { sourcePassageId: passage.passageId }),
                     closedWaterCellCount: outage?.restrictedCells.size || 0,
+                    ...(outage?.blockedVertices && { closedRegionalVertexCount: outage.blockedVertices.size }),
                     ...analyzeCorridorDependence(corridor, macroRoutes, hybridConnectivityGraph, routeCostSurface, closure)
                 };
             });
@@ -2805,7 +2809,8 @@
             seaRegionByCell
         );
         const islandPassages = macro.findIslandPassages(
-            accessTopology, hybridConnectivityGraph, macroRoutes, mask
+            accessTopology, hybridConnectivityGraph, macroRoutes, mask,
+            input.independentSeaLevel === true ? regional?.regionalGeography : undefined
         );
         const coastalInletPassages = macro.findCoastalInletPassages(
             accessTopology, continentBodies, hybridConnectivityGraph, macroRoutes, mask,

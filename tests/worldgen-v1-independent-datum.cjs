@@ -45,12 +45,15 @@ macro.selectContinentalShoreline = () => {
 };
 
 let current;
+let passageEvidence;
 const build = macro.buildMacroGeographyPackage;
 macro.buildMacroGeographyPackage = input => {
     const result = build(input);
     const { outputs } = input.tectonicSkeleton;
     const relief = input.reliefElevation.outputs.fields.seaLevelAppliedElevationField;
     const finalBed = input.marineCarving.outputs.fields.finalRelativeElevationField;
+    const graph = input.connectivityGraph.outputs.intermediateOutputs;
+    passageEvidence = graph.coastalAccessTopology?.islandPassages.filter(row => row.restrictedVertices);
     current = {
         plate: hash(result.plateContactProvenance), crust: hash(input.continentalCrust),
         deformation: hash(outputs.fields), preWaterBed: hash(relief.crustReliefTrace.responded),
@@ -87,4 +90,16 @@ for (const key of ['plate', 'crust', 'deformation', 'preWaterBed', 'volcanic']) 
 }
 assert(high.datum.cutoff > low.datum.cutoff);
 assert.notEqual(low.finalTerrain, high.finalTerrain);
-console.log(JSON.stringify({ seed: 42, syntheticContactCases: 3, low, high }, null, 2));
+
+macro.referenceBasinWaterInventory = inventorySource;
+const passageWorld = foundation.runWorldGenFoundation(3224355349);
+const { macroGeographyPackage } = passageWorld.phase1;
+const extraPassage = passageEvidence.find(row => row.travelCells === 115.75 && row.bypassTravelCells === 131.25);
+assert(extraPassage?.shoreVertices.length === 2 && extraPassage.restrictedVertices.length);
+assert(extraPassage.islandIds.length && extraPassage.shoreContinentId);
+assert(macroGeographyPackage.chokepoints.some(row => row.chokepointId === `chk_${extraPassage.passageId}`));
+assert(macroGeographyPackage.macroRoutes.some(row => row.through.includes(`chk_${extraPassage.passageId}`)));
+assert(macroGeographyPackage.validationReport.scores.chokeValue >= 0.30);
+console.log(JSON.stringify({ seed: 42, syntheticContactCases: 3, low, high,
+    passage: { seed: 3224355349, aperture: extraPassage, score: macroGeographyPackage.validationReport.scores.chokeValue }
+}, null, 2));

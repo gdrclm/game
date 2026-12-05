@@ -844,7 +844,8 @@
             const tradeDependency = roundValue(computeMean(linkedCorridors.map(corridor => corridor.routeDependenceScore)));
             const controlValue = roundValue(narrowness * 0.55 + bypassDifficulty * 0.25 + tradeDependency * 0.2);
             const collapseSensitivity = roundValue((bypassDifficulty + tradeDependency) / 2);
-            const stableMeasuredId = type === 'coastal_inlet' || passage.surveyMode === 'active_route_transect';
+            const stableMeasuredId = type === 'coastal_inlet'
+                || ['active_route_transect', 'regional_route_transect'].includes(passage.surveyMode);
             return {
                 candidateId: passage.passageId,
                 ...(type === 'island_chain_lock' && { sourceIslandGroupId: passage.islandGroupId }),

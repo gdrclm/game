@@ -82,12 +82,12 @@
                 for (let n = queue[i] * 4; n < queue[i] * 4 + 4; n += 1) visit(neighbors[n]);
             }
         }
-        function isTerminal(cell, blocked) {
+        function isTerminal(cell, blocked, blockedVertices) {
             const node = anchors[cell];
-            if (!wet[node] || blocked?.has(cell)) return false;
+            if (!wet[node] || blocked?.has(cell) || blockedVertices?.has(node)) return false;
             for (let i = 4 * node; i < 4 * node + 4; i += 1) {
                 const next = neighbors[i];
-                if (wet[next] && !blocked?.has(footprint[next])) return true;
+                if (wet[next] && !blocked?.has(footprint[next]) && !blockedVertices?.has(next)) return true;
             }
             return false;
         }
@@ -105,11 +105,11 @@
             }
             return shore;
         }
-        function trace(from, targets, blocked) {
+        function trace(from, targets, blocked, blockedVertices) {
             const distance = new Int32Array(total).fill(-1);
             const previous = new Int32Array(total).fill(-1);
             const source = anchors[from];
-            if (!wet[source] || blocked?.has(from)) return { distance, previous };
+            if (!wet[source] || blocked?.has(from) || blockedVertices?.has(source)) return { distance, previous };
             const pending = new Set(targets.map(cell => anchors[cell]));
             const buckets = [[source]];
             distance[source] = 0;
@@ -120,7 +120,7 @@
                     if (!pending.size) return { distance, previous };
                     for (let i = cell * 4; i < cell * 4 + 4; i += 1) {
                         const next = neighbors[i];
-                        if (!wet[next] || blocked?.has(footprint[next])) continue;
+                        if (!wet[next] || blocked?.has(footprint[next]) || blockedVertices?.has(next)) continue;
                         const cost = units + stepUnits(cell, next);
                         if (distance[next] >= 0 && distance[next] <= cost) continue;
                         distance[next] = cost;

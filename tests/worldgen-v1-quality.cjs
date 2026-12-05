@@ -56,17 +56,19 @@ function inspectPassageEndpoints(topology, seaGraph, mask, stitched) {
         const lane = byId.get(passage.seaEdgeId);
         const path = lane?.waterPathCellIndices;
         const blocked = new Set(passage.restrictedCellIndices || []);
+        const blockedVertices = passage.restrictedVertices && new Set(passage.restrictedVertices);
         const terminals = lane?.measuredWaterPath
             ? [lane.measuredWaterPath.fromWaterCellIndex, lane.measuredWaterPath.toWaterCellIndex]
             : path?.length > 1 ? [path[0], path.at(-1)] : [];
-        const endpointInsideClosure = terminals.length ? terminals.some(cell => blocked.has(cell)) : null;
+        const endpointInsideClosure = terminals.length ? terminals.some(cell => blocked.has(cell)
+            || (stitched && blockedVertices?.has(stitched.anchors[cell]))) : null;
         const lostAccess = mask && terminals.some(cell => stitched
-            ? !stitched.isTerminal(cell, blocked) : !waterNeighbors(mask, cell).some(neighbor => !blocked.has(neighbor)));
+            ? !stitched.isTerminal(cell, blocked, blockedVertices) : !waterNeighbors(mask, cell).some(neighbor => !blocked.has(neighbor)));
         let bypass = passage.bypassTravelCells;
         if (mask && terminals.length && !endpointInsideClosure && !lostAccess) {
             if (stitched) {
                 const [start, end] = terminals;
-                const search = stitched.trace(start, [end], blocked);
+                const search = stitched.trace(start, [end], blocked, blockedVertices);
                 const detour = stitched.readPath(search, start, end);
                 bypass = detour ? stitched.travel(detour) : null;
             } else bypass = waterDistance(mask, ...terminals, blocked);

@@ -267,11 +267,25 @@ function inspectGeometry(result) {
                 `${route.routeId}: coastal inlets must follow the route order`);
         }
     }
-    const verifiedPassages = [...topology.islandPassages, ...coastalInlets].filter(passage =>
-        passage.routeIds.every(id => routeIds.has(id)) && passage.shoreCellIndices.every(isLand)
-        && !isLand(passage.cellIndex) && (passage.bypassTravelCells === null || passage.bypassTravelCells > passage.travelCells)
-    );
+    const verifiedPassages = [...topology.islandPassages, ...coastalInlets].filter(passage => {
+        const measuredShore = passage.shoreVertices
+            ? stitched && passage.shoreVertices.every(cell => stitched.validVertex(cell) && !stitched.wet[cell])
+            : passage.shoreCellIndices.every(isLand) && !isLand(passage.cellIndex);
+        return passage.routeIds.every(id => routeIds.has(id)) && measuredShore
+            && (passage.bypassTravelCells === null || passage.bypassTravelCells > passage.travelCells);
+    });
     for (const passage of verifiedPassages) {
+        if (passage.restrictedVertices) {
+            const section = [passage.shoreVertices[0], ...passage.restrictedVertices, passage.shoreVertices[1]];
+            assert(section.slice(1, -1).every(vertex => stitched.validVertex(vertex) && stitched.wet[vertex]), passage.passageId);
+            assert(section.slice(1).every((cell, index) => {
+                const a = stitched.point(section[index]), b = stitched.point(cell);
+                return Math.max(Math.abs(a[0] - b[0]), Math.abs(a[1] - b[1])) === 1 / stitched.grid.subdivision;
+            }), passage.passageId);
+            assert(passage.corridorIds.length > 0 && passage.corridorIds.every(id =>
+                corridors.macroCorridors.find(corridor => corridor.corridorId === id)?.sourcePassageId === passage.passageId), passage.passageId);
+            continue;
+        }
         const [shoreA, shoreB] = passage.shoreCellIndices;
         const section = [shoreA, ...passage.restrictedCellIndices, shoreB];
         assert(section.slice(1, -1).every(cell => !isLand(cell)), passage.passageId);

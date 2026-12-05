@@ -108,12 +108,15 @@ macro.buildMacroGeographyPackage = input => {
             travelMacroCells: lanes.reduce((total, row) => total + row.waterTravelCells, 0),
             chokepoints: g.chokepoints.length, ...(detailed && { verifiedWaterPairs, weather: storm,
                 closure: passages.map(row => ({ id: row.passageId, length: row.travelCells, bypass: row.bypassTravelCells,
-                    terminals: row.terminalCellIndices, crossSection: row.restrictedCellIndices, routes: row.routeIds })) }) },
+                    terminals: row.terminalCellIndices, crossSection: row.restrictedCellIndices, routes: row.routeIds,
+                    ...(row.restrictedVertices && { restrictedVertices: row.restrictedVertices, shoreVertices: row.shoreVertices,
+                        bankIds: [...row.islandIds, row.shoreContinentId].filter(Boolean) }) })) }) },
         water: { ...analysis, preVolcanicAtSelectedDatum: capacity(crustReliefTrace.responded, targetLevel),
             afterVolcanism: capacity(relief.relativeElevationValues, 0), afterMarineCarving: capacity(signed, 0) }
     };
     if (candidate) {
         const { waterDatum, hotspotChain } = seaLevelModel;
+        observation.phase1Scores = g.validationReport.scores;
         observation.contactEvidence = g.plateContactProvenance;
         observation.hashes.crust = hash(input.continentalCrust);
         observation.hashes.kinematics = hash([

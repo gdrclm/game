@@ -509,16 +509,17 @@
         });
     }
 
-    function mergeRoutePassages(route, crossings, edgesById) {
+    function mergeRoutePassages(route, crossings, edgesById, stitchedFootprint) {
         if (!crossings?.length || !route.regionPathPositions || route.through) return route.through || route.regionPathIds;
         const positions = route.regionPathPositions.slice();
-        for (const { chokeId, restrictedCells } of crossings) {
+        for (const { chokeId, restricted, exact } of crossings) {
             for (const [index, edgeId] of route.edgePathIds.entries()) {
                 const edge = edgesById.get(edgeId);
-                const footprint = edge?.waterMacroFootprint || edge?.waterPathCellIndices;
+                const vertices = edge?.measuredWaterPath?.vertices;
+                const footprint = vertices && stitchedFootprint ? vertices : edge?.waterMacroFootprint || edge?.waterPathCellIndices;
                 if (!footprint) continue;
                 const path = edge.fromNodeId === route.nodePathIds[index] ? footprint : footprint.slice().reverse();
-                const firstCrossing = path.findIndex(cell => restrictedCells.has(cell));
+                const firstCrossing = path.findIndex(cell => restricted.has(!exact && vertices && stitchedFootprint ? stitchedFootprint[cell] : cell));
                 if (firstCrossing < 0) continue;
                 positions.push([chokeId, index + (firstCrossing + 1) / (path.length + 1)]);
                 break;
@@ -539,7 +540,13 @@
         const chokeByPassage = new Map(chokepointLinks.map(link => [link.sourceReferenceId, link.chokepointId]));
         const topology = findInputIntermediateOutput(input, 'coastalAccessTopology');
         const passages = [...(topology?.islandPassages || []), ...(topology?.coastalInletPassages || [])];
-        const crossings = new Map(passages.map(passage => [passage.passageId, new Set(passage.restrictedCellIndices)]));
+        const crossings = new Map(passages.map(passage => [passage.passageId, {
+            restricted: new Set(passage.restrictedVertices ?? passage.restrictedCellIndices),
+            exact: Boolean(passage.restrictedVertices)
+        }]));
+        const stitchedFootprint = passages.some(passage => passage.restrictedVertices)
+            ? macro.createStitchedWaterGrid(input.marineCarving.outputs.fields.coastJaggednessControlledLandWaterMaskField,
+                input.regionalArchipelago.surface, { routing: false }).footprint : undefined;
         const graphEdges = findInputIntermediateOutput(input, 'hybridConnectivityGraph')?.edges || [];
         const edgesById = new Map(graphEdges.map(edge => [edge.edgeId, edge]));
         const routeRows = getArrayAtPaths(macroRoutes, ['candidateRoutes']);
@@ -559,10 +566,10 @@
                 const impact = sample.blockedWithoutCorridor ? 1 : clampUnitInterval(sample.relativeDetourPenalty, 0);
                 outageByRouteId.set(sample.routeId, Math.max(outageByRouteId.get(sample.routeId) || 0, impact));
                 const chokeId = chokeByPassage.get(corridor.sourcePassageId);
-                const restrictedCells = crossings.get(corridor.sourcePassageId);
-                if (impact > 0 && chokeId && restrictedCells) {
+                const crossing = crossings.get(corridor.sourcePassageId);
+                if (impact > 0 && chokeId && crossing) {
                     const related = crossingsByRoute.get(sample.routeId) || [];
-                    related.push({ chokeId, restrictedCells });
+                    related.push({ chokeId, ...crossing });
                     crossingsByRoute.set(sample.routeId, related);
                 }
             }
@@ -589,7 +596,8 @@
                     || row.fromSeaRegionId || row.fromRegionalSegmentId || row.fromNodeId, ''),
                 toRegion: normalizeString(row.toRegion || toArea || archipelagoByIslandGroup.get(row.toIslandGroupId)
                     || row.toSeaRegionId || row.toRegionalSegmentId || row.toNodeId, ''),
-                through: uniqueStrings(mergeRoutePassages(row, crossingsByRoute.get(routeId), edgesById) || row.nodePathIds || row.edgePathIds),
+                through: uniqueStrings(mergeRoutePassages(row, crossingsByRoute.get(routeId), edgesById, stitchedFootprint)
+                    || row.nodePathIds || row.edgePathIds),
                 baseCost: clampUnitInterval(row.baseCost ?? normalizedCost, 0.5),
                 fragility: clampUnitInterval(
                     row.fragility

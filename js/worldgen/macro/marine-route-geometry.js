@@ -85,25 +85,27 @@
         return edges;
     }
 
-    function measureChangedLanes(mask, edges, blockedCells, { includePaths = false } = {}) {
+    function measureChangedLanes(mask, edges, blockedCells, { includePaths = false, blockedVertices } = {}) {
         const traces = new Map();
         const changed = new Map();
         if (mask.stitchedWater) {
             const grid = mask.stitchedWater;
             const groups = new Map();
             for (const edge of edges) {
-                if (!edge.measuredWaterPath || !edge.waterMacroFootprint.some(cell => blockedCells.has(cell))) continue;
+                if (!edge.measuredWaterPath || !(edge.waterMacroFootprint.some(cell => blockedCells?.has(cell))
+                    || (blockedVertices && edge.measuredWaterPath.vertices.some(cell => blockedVertices.has(cell))))) continue;
                 const { fromWaterCellIndex: from } = edge.measuredWaterPath;
                 if (!groups.has(from)) groups.set(from, []);
                 groups.get(from).push(edge);
             }
             for (const [from, group] of groups) {
-                const trace = grid.trace(from, group.map(edge => edge.measuredWaterPath.toWaterCellIndex), blockedCells);
+                const trace = grid.trace(from, group.map(edge => edge.measuredWaterPath.toWaterCellIndex), blockedCells, blockedVertices);
                 for (const edge of group) {
                     const to = edge.measuredWaterPath.toWaterCellIndex;
                     const units = trace.distance[grid.anchors[to]];
                     changed.set(edge.edgeId, {
-                        endpointsAccessible: grid.isTerminal(from, blockedCells) && grid.isTerminal(to, blockedCells),
+                        endpointsAccessible: grid.isTerminal(from, blockedCells, blockedVertices)
+                            && grid.isTerminal(to, blockedCells, blockedVertices),
                         alternative: units < 0 ? null : {
                             waterTravelCells: units / grid.grid.subdivision,
                             distanceRatio: units / grid.grid.subdivision / Math.hypot(mask.width, mask.height),
@@ -152,7 +154,7 @@
         return { routesByEdge, activeLanes };
     }
 
-    function findIslandPassages(topology, hybridGraph, routes, mask) {
+    function findIslandPassages(topology, hybridGraph, routes, mask, regionalGeography) {
         if (!topology?.islandGroupId || topology.islands.length < 2) return [];
         const terminals = topology.ports.map(port => port.waterCellIndex);
         const { routesByEdge, activeLanes } = indexRouteLanes(hybridGraph, routes);
@@ -210,6 +212,10 @@
         apertures.forEach(aperture => measure(aperture));
         const activePathCells = new Set(activeLanes.flatMap(laneFootprint));
         for (const aperture of macro.buildIslandPassageSections(topology, mask, activePathCells)) measure(aperture, true);
+        if (regionalGeography && mask.stitchedWater) {
+            passages.push(...macro.measureRegionalPassages(topology, mask, regionalGeography, activeLanes,
+                routesByEdge, passages));
+        }
         return passages;
     }
 
