@@ -24,13 +24,26 @@ function stratified(namespace, count) {
 }
 const fresh = stratified('Paths/F8/C3/RegionalTransectsHoldout/v1', 16);
 const locality = stratified('Paths/F8/C3/ContinentalLocalityPositive/v2', 512);
+const serialHoldout = stratified('Paths/F8/C3/SerialPassageHoldout/v1', 16);
+const mainlandStructure = stratified('Paths/F8/C3/MultipleMainlandSegments/v1', 1024);
 assert(fresh.every(seed => !history.has(seed)));
 assert(locality.every(seed => !history.has(seed) && !fresh.includes(seed)));
-const seeds = { known, fresh, locality }[cohort];
-assert(seeds, 'Expected known, fresh or locality cohort.');
+assert(serialHoldout.every(seed => !history.has(seed) && !fresh.includes(seed) && !locality.includes(seed)));
+assert(mainlandStructure.every(seed => !history.has(seed) && !fresh.includes(seed)
+    && !locality.includes(seed) && !serialHoldout.includes(seed)));
+const seeds = { known, fresh, locality, serialHoldout, mainlandStructure }[cohort];
+assert(seeds, 'Unknown C3 replay cohort.');
 const assigned = seeds.filter((_, index) => index % shardCount === shard);
 
-function findLocalRecovery(seeds) {
+function countSegments(rows) {
+    const counts = {};
+    for (const { continentId } of rows) {
+        counts[continentId] = (counts[continentId] || 0) + 1;
+    }
+    return counts;
+}
+
+function findLocalRecovery(seeds, requireMultipleSegments) {
     const { loadWorldGen } = require('../js/worldgen/foundation/node.cjs');
     const { verifyLocalRecovery } = require('./worldgen-v1-recovery.cjs');
     const { worldgenMacro: macro, worldgenFoundation: foundation, worldgenPhase2: phase2 } = loadWorldGen();
@@ -38,6 +51,7 @@ function findLocalRecovery(seeds) {
     macro.generateMacroGeographyEndToEnd = input => generate({ ...input,
         useObservedPlateContacts: true, independentSeaLevel: true });
     const measureRegion = macro.buildRegionalArchipelago;
+    const assembleGeography = macro.buildMacroGeographyPackage;
     const earlyEvidence = new Error('This observation cannot supply joint positive coverage.');
     let row;
     macro.buildRegionalArchipelago = input => {
@@ -46,6 +60,13 @@ function findLocalRecovery(seeds) {
         if (!macro.evaluateContinentalCrust(crust, 0.5).hasTwoContinentalBodies) {
             row.probe = 'insufficient_continental_support';
             throw earlyEvidence;
+        }
+        if (requireMultipleSegments) {
+            const { regionalSegments } = input.continentalCohesion.outputs.intermediateOutputs.regionalSegmentationAnalysis;
+            if (Object.values(countSegments(regionalSegments)).every(count => count < 2)) {
+                row.probe = 'no_continent_with_multiple_inland_segments';
+                throw earlyEvidence;
+            }
         }
         const region = measureRegion(input);
         row.islandCapacity = region && macro.measureRegionalIslandEligibility(region.regionalGeography, [0.25])[0]
@@ -56,8 +77,22 @@ function findLocalRecovery(seeds) {
         }
         return region;
     };
+    macro.buildMacroGeographyPackage = input => {
+        const { nodes } = input.connectivityGraph.outputs.intermediateOutputs.landConnectivityGraph;
+        const { isolationAnalysis, isolatedZones } = input.isolationPeriphery.outputs.intermediateOutputs;
+        const coastal = nodes.filter(node => node.continentId && node.nodeType === 'coastal_terminal');
+        const mainland = nodes.filter(node => node.continentId && node.nodeType === 'inland_region');
+        const core = new Set(isolationAnalysis.coreAnchorNodeIds);
+        row.landCarrier = {
+            segmentsPerContinent: countSegments(mainland),
+            inlandNodesOutsideCores: mainland.filter(node => !core.has(node.nodeId)).length,
+            mainlandLandfallsWithRelief: coastal.filter(node => node.reliefRegionId).length,
+            fallbackUsed: isolatedZones.summary.fallbackUsed
+        };
+        return assembleGeography(input);
+    };
     for (const seed of seeds) {
-        row = { i: locality.indexOf(seed), seed };
+        row = { i: (requireMultipleSegments ? mainlandStructure : locality).indexOf(seed), seed };
         try {
             const world = foundation.runWorldGenFoundation(seed);
             const geography = world.phase1.macroGeographyPackage;
@@ -80,11 +115,11 @@ function findLocalRecovery(seeds) {
     }
 }
 
-if (cohort === 'locality') {
-    findLocalRecovery(assigned);
+if (cohort === 'locality' || cohort === 'mainlandStructure') {
+    findLocalRecovery(assigned, cohort === 'mainlandStructure');
 } else {
     const script = join(__dirname, 'measure-worldgen-v1-causal-reconciliation.cjs');
-    const options = ['--candidate', 'joint', ...(cohort === 'fresh' ? ['--repeat'] : [])];
+    const options = ['--candidate', 'joint', ...(['fresh', 'serialHoldout'].includes(cohort) ? ['--repeat'] : [])];
     for (let i = 0; i < assigned.length; i += 5) {
         const result = spawnSync(process.execPath, [script, ...options, ...assigned.slice(i, i + 5).map(String)], { stdio: 'inherit' });
         if (result.status !== 0) throw result.error || new Error(`Replay batch ${i} exited with status ${result.status}`);

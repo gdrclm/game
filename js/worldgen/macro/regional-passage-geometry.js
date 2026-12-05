@@ -45,22 +45,27 @@
         const { components, owners } = bankLabels(topology, geography, water);
         const limit = Math.min(mask.width, mask.height) * 0.13;
         const existingBanks = new Set(existing.map(row => between([...row.islandIds, row.shoreContinentId].filter(Boolean))));
-        const witnessedLanes = new Set(existing.map(row => row.hybridEdgeId));
-        // Cover every measured lane affected by an existing cut, including
-        // lanes that were not chosen as its representative in the record.
+        const closuresByLane = new Map(lanes.map(lane => [lane.edgeId, []]));
+        function recordClosure(lane, cells, vertices, alternative) {
+            closuresByLane.get(lane.edgeId).push({ cells, vertices, alternative });
+        }
+        // A route can cross several real passages. Keep the closures that
+        // affect each lane so candidates on it can be tested in combination.
         for (const passage of existing) {
-            const changes = macro.measureChangedLanes(mask, lanes, new Set(passage.restrictedCellIndices));
+            const cells = new Set(passage.restrictedCellIndices);
+            const changes = macro.measureChangedLanes(mask, lanes, cells);
             for (const lane of lanes) {
                 const change = changes.get(lane.edgeId);
                 if (change?.endpointsAccessible
                     && (!change.alternative || change.alternative.waterTravelCells > lane.waterTravelCells)) {
-                    witnessedLanes.add(lane.edgeId);
+                    recordClosure(lane, cells, undefined, change.alternative);
                 }
             }
         }
         const portByCell = new Map(topology.ports.map(row => [row.waterCellIndex, row]));
-        const laneVertices = new Set(lanes.filter(lane => !witnessedLanes.has(lane.edgeId))
-            .flatMap(lane => lane.measuredWaterPath?.vertices || []));
+        const portsStayOpen = (cells, vertices) =>
+            [...portByCell.keys()].every(cell => water.isTerminal(cell, cells, vertices));
+        const laneVertices = new Set(lanes.flatMap(lane => lane.measuredWaterPath?.vertices || []));
         const candidates = new Map();
         function firstBank(x, y, dx, dy, steps) {
             for (let stepsAway = 1; stepsAway <= steps; stepsAway += 1) {
@@ -108,13 +113,23 @@
             const toShore = water.offset + b.cell;
             const restrictedVertices = Array.from({ length: count - 1 }, (_, i) => fromShore + (i + 1) * step);
             const blockedVertices = new Set(restrictedVertices);
-            if ([...portByCell.keys()].some(cell => !water.isTerminal(cell, undefined, blockedVertices))) continue;
-            const unsurveyed = lanes.filter(lane => !witnessedLanes.has(lane.edgeId));
-            const changes = macro.measureChangedLanes(mask, unsurveyed, undefined, { blockedVertices });
-            const detours = unsurveyed.filter(lane => {
+            if (!portsStayOpen(undefined, blockedVertices)) continue;
+            const span = count * stepDistance;
+            const changes = macro.measureChangedLanes(mask, lanes, undefined, { blockedVertices });
+            const detours = lanes.filter(lane => {
                 const change = changes.get(lane.edgeId);
-                return change?.endpointsAccessible && (!change.alternative
-                    || change.alternative.waterTravelCells - lane.waterTravelCells > count * stepDistance);
+                if (!change?.endpointsAccessible || (change.alternative
+                    && change.alternative.waterTravelCells - lane.waterTravelCells <= span)) return false;
+                return closuresByLane.get(lane.edgeId).every(previous => {
+                    if (!previous.alternative || !change.alternative) return false;
+                    const jointVertices = new Set([...blockedVertices, ...(previous.vertices || [])]);
+                    if (!portsStayOpen(previous.cells, jointVertices)) return false;
+                    const joint = macro.measureChangedLanes(mask, [lane], previous.cells,
+                        { blockedVertices: jointVertices }).get(lane.edgeId);
+                    const singleDetour = Math.max(previous.alternative.waterTravelCells, change.alternative.waterTravelCells);
+                    return joint?.endpointsAccessible && (!joint.alternative
+                        || joint.alternative.waterTravelCells - singleDetour > span);
+                });
             });
             if (!detours.length) continue;
             const delay = lane => (changes.get(lane.edgeId).alternative?.waterTravelCells ?? Infinity) / lane.waterTravelCells;
@@ -139,7 +154,9 @@
                 routeIds: [...new Set(detours.flatMap(row => routesByEdge.get(row.edgeId)))].sort()
             });
             existingBanks.add(pair);
-            for (const detour of detours) witnessedLanes.add(detour.edgeId);
+            for (const detour of detours) {
+                recordClosure(detour, undefined, blockedVertices, changes.get(detour.edgeId).alternative);
+            }
         }
         return selected;
     }

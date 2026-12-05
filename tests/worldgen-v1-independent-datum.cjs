@@ -43,6 +43,47 @@ assert.deepEqual(independent.restrictedVertices, [cutMask.stitchedWater.offset +
 assert.equal(independent.bypassTravelCells, 22);
 assert.deepEqual(measure([{ islandIds: ['other'], restrictedCellIndices: [cutCell(8, 6)] }]), []);
 
+const seriesBounds = { width: 38, height: 30 };
+const seriesCell = (x, y) => y * seriesBounds.width + x;
+const bank = (islandId, x, minY, maxY) => ({
+    islandId, cellIndices: Array.from({ length: maxY - minY + 1 }, (_, i) => seriesCell(x, minY + i))
+});
+const islandBanks = [
+    bank('near_north', 12, 7, 11), bank('near_south', 12, 13, 27),
+    bank('far_north', 25, 1, 11), bank('far_south', 25, 13, 17)
+];
+const seriesBed = new Array(seriesBounds.width * seriesBounds.height).fill(-1);
+for (const { cellIndices } of islandBanks) {
+    for (const cell of cellIndices) seriesBed[cell] = 1;
+}
+const seriesMask = { ...seriesBounds, values: seriesBed, threshold: 0 };
+const seriesGrid = macro.createStitchedWaterGrid(seriesMask, {
+    grid: { ...seriesBounds, originX: 0, originY: 0, subdivision: 1 }, signed: seriesBed
+});
+seriesMask.stitchedWater = seriesGrid;
+const seriesPorts = [2, 35].map(x => ({ waterCellIndex: seriesCell(x, 12), seaRegionId: 'sea' }));
+const seriesTopology = { islandGroupId: 'islands', islands: islandBanks, approachShorelines: [], ports: seriesPorts };
+const seriesLane = macro.buildMarineAccessEdges(seriesPorts, seriesMask, () => 'navigable')[0];
+const nearCut = new Set([seriesCell(12, 12)]);
+const farCut = new Set([seriesGrid.offset + seriesCell(25, 12)]);
+const seriesStart = seriesPorts[0].waterCellIndex;
+const seriesEnd = seriesPorts[1].waterCellIndex;
+const seriesTravel = (cells, vertices) =>
+    seriesGrid.trace(seriesStart, [seriesEnd], cells, vertices).distance[seriesGrid.anchors[seriesEnd]];
+const serialCounterfactual = [
+    seriesTravel(), seriesTravel(nearCut), seriesTravel(undefined, farCut), seriesTravel(nearCut, farCut)
+];
+assert.deepEqual(serialCounterfactual, [33, 45, 45, 57]);
+const seriesRoutes = new Map([[seriesLane.edgeId, ['route']]]);
+const measureSeries = existing => macro.measureRegionalPassages(seriesTopology, seriesMask, { islandRecords: [] },
+    [seriesLane], seriesRoutes, existing);
+const [farPassage] = measureSeries([{
+    islandIds: ['near_north', 'near_south'], restrictedCellIndices: [...nearCut], hybridEdgeId: seriesLane.edgeId
+}]);
+assert.deepEqual(farPassage.islandIds, ['far_north', 'far_south']);
+assert.deepEqual(farPassage.restrictedVertices, [...farCut]);
+assert.deepEqual(measureSeries([]).map(row => row.bypassTravelCells), [45, 45]);
+
 function contactEvidence(seed, width, height) {
     const input = { macroSeed: seed, worldBounds: { width, height } };
     const nearest = macro.generateTectonicSkeleton(input);
@@ -134,5 +175,6 @@ const counterfactual = [[undefined, undefined], [oldClosure, undefined],
     [undefined, fineClosure], [oldClosure, fineClosure]].map(distance);
 assert.deepEqual(counterfactual, [115.75, 141.5, 131.25, 141.5]);
 console.log(JSON.stringify({ seed: 42, syntheticContactCases: 3, low, high,
-    passage: { seed: 3224355349, travel: counterfactual, score: 0.2881, duplicateRejected: true }
+    passage: { seed: 3224355349, travel: counterfactual, score: 0.2881, duplicateRejected: true,
+        serialCounterfactual }
 }, null, 2));

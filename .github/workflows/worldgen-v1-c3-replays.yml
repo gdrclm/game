@@ -4,6 +4,7 @@ on:
     branches:
       - worldgen/v1-foundation-closure
     paths:
+      - 'js/worldgen/macro/regional-passage-geometry.js'
       - 'tests/measure-worldgen-v1-c3-replays.cjs'
       - '.github/workflows/worldgen-v1-c3-replays.yml'
 permissions:
@@ -26,12 +27,30 @@ jobs:
           - {cohort: known, shard: 7, total: 8}
           - {cohort: fresh, shard: 0, total: 2}
           - {cohort: fresh, shard: 1, total: 2}
+          - {cohort: serialHoldout, shard: 0, total: 2}
+          - {cohort: serialHoldout, shard: 1, total: 2}
           - {cohort: locality, shard: 0, total: 6}
           - {cohort: locality, shard: 1, total: 6}
           - {cohort: locality, shard: 2, total: 6}
           - {cohort: locality, shard: 3, total: 6}
           - {cohort: locality, shard: 4, total: 6}
           - {cohort: locality, shard: 5, total: 6}
+          - {cohort: mainlandStructure, shard: 0, total: 16}
+          - {cohort: mainlandStructure, shard: 1, total: 16}
+          - {cohort: mainlandStructure, shard: 2, total: 16}
+          - {cohort: mainlandStructure, shard: 3, total: 16}
+          - {cohort: mainlandStructure, shard: 4, total: 16}
+          - {cohort: mainlandStructure, shard: 5, total: 16}
+          - {cohort: mainlandStructure, shard: 6, total: 16}
+          - {cohort: mainlandStructure, shard: 7, total: 16}
+          - {cohort: mainlandStructure, shard: 8, total: 16}
+          - {cohort: mainlandStructure, shard: 9, total: 16}
+          - {cohort: mainlandStructure, shard: 10, total: 16}
+          - {cohort: mainlandStructure, shard: 11, total: 16}
+          - {cohort: mainlandStructure, shard: 12, total: 16}
+          - {cohort: mainlandStructure, shard: 13, total: 16}
+          - {cohort: mainlandStructure, shard: 14, total: 16}
+          - {cohort: mainlandStructure, shard: 15, total: 16}
     env:
       COHORT: ${{ matrix.cohort }}
       SHARD: ${{ matrix.shard }}
