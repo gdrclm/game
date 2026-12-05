@@ -63,3 +63,7 @@ Both prior explicit author decisions remain implemented/approved as applicable; 
 ## C3 candidate evidence
 
 The tested internal inventory is an engineering convention in V1 units. The equation, scoped seed, explicit stage balance and observed-contact rule are implemented in the C3 study. Candidate-only losses of hard Phase 1/2 coverage remain distinct from measured physical rejection. The original 49 strict exports and 34 causal tests remain mandatory in the working mode. No threshold or author-acceptance outcome has changed. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md).
+
+## C3 exact-closure follow-up
+
+The independent candidate retains a genuine Phase 1 gameplay rejection on supplemental replay 3224355349. Its second apparent passage shared the measured effect of the original closure. The fixed-surface control preserves usefulness 0.2881 and the existing 0.30 threshold. A separate search of 512 new inputs found 60 strictly exported geography-qualified worlds, all without a continental carrier for the unchanged local-recovery intervention. C3 adoption remains open. [Replays and fixed-surface evidence](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#дополнительная-проверка-c3--региональные-сечения-и-локальное-восстановление).

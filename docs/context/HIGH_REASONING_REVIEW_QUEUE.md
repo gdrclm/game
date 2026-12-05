@@ -106,3 +106,5 @@ C4 закрыт. Морской носитель `sea_04` связывает т�
 ## C3 evidence and remaining integration gate
 
 The observed-face and fixed-inventory candidate is available on \`bac77ca\`. Preserve the pinned baseline, original causal controls and per-seed outcomes. Focus on the lost continental locality carrier on 16908799 and separately evidenced Phase 1/2 contract failures. The calculation and the earlier geographic admission rules stay independent. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md).
+
+The fixed-surface follow-up on 2362759 distinguishes an overlapping exact cross-section from an independent strategic passage. All 301 earlier worlds reproduce the physical surfaces and original routes. The new survey improves five strict exports and retains the separate 3224355349 contract rejection. Combined mainland isolation and approved geography remains unexercised after the 512-seed control search. [Follow-up](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#дополнительная-проверка-c3--региональные-сечения-и-локальное-восстановление).

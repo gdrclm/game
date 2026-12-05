@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint: 05-E1-C partially complete (5 December 2026), branch `worldgen/v1-foundation-closure`. The working mode retains stitched marine routes, Phase 2 causal replay, regional abrasion and measured polar climate provenance. Revision `bac77ca` implements the independent contacts and model-native datum as a separate C3 candidate. The current evidence includes a verified fix for boundary-clipped islands. C3 remains open pending candidate causal-coverage and contract reconciliation. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md) · [Full CI](https://github.com/gdrclm/game/actions/runs/47486907477).
+Current checkpoint: 05-E1-C partially complete (5 December 2026), branch `worldgen/v1-foundation-closure`. The working mode retains stitched marine routes, Phase 2 causal replay, regional abrasion and measured polar climate provenance. The independent C3 candidate now verifies exact regional closure without duplicating macro effects, with strict exports on 166/301 known cases. The `3224355349` gameplay disposition and positive continental local-recovery coverage still block candidate adoption. [C3 report](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md) · [Foundation CI](https://github.com/gdrclm/game/actions/runs/47537806103) · [Candidate replays](https://github.com/gdrclm/game/actions/runs/47538231977).
 
 ## Current status
 
