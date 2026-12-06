@@ -12,7 +12,10 @@ const shardCount = Number(shardCountArg);
 assert(Number.isSafeInteger(shard) && Number.isSafeInteger(shardCount) && shard >= 0 && shard < shardCount);
 const known = Object.keys(previous.cases).map(Number);
 assert.equal(known.length, 301);
-const history = new Set([...known, ...Object.keys(previous.freshCases).map(Number)]);
+const initialFresh = previous.freshPlan.seeds.map(Number);
+assert.deepEqual(initialFresh.slice().sort((a, b) => a - b), Object.keys(previous.freshCases).map(Number));
+const history = new Set([...known, ...initialFresh]);
+assert.equal(history.size, 317);
 function stratified(namespace, count) {
     const range = 2 ** 32 / count;
     const seeds = Array.from({ length: count }, (_, i) => {
@@ -31,7 +34,12 @@ assert(locality.every(seed => !history.has(seed) && !fresh.includes(seed)));
 assert(serialHoldout.every(seed => !history.has(seed) && !fresh.includes(seed) && !locality.includes(seed)));
 assert(mainlandStructure.every(seed => !history.has(seed) && !fresh.includes(seed)
     && !locality.includes(seed) && !serialHoldout.includes(seed)));
-const seeds = { known, fresh, locality, serialHoldout, mainlandStructure }[cohort];
+const strategicHoldout = stratified('Paths/F8/C3/MeasuredPortRolesHoldout/v1', 16);
+const previouslyAttempted = new Set([...history, ...fresh, ...serialHoldout, ...locality, ...mainlandStructure]);
+assert(strategicHoldout.every(seed => !previouslyAttempted.has(seed)));
+const transportControls = [3224355349, 1007421140, 3289041870, 424999842, 4267626835];
+const seeds = { known, initialFresh, fresh, serialHoldout, strategicHoldout, transportControls,
+    locality, mainlandStructure }[cohort];
 assert(seeds, 'Unknown C3 replay cohort.');
 const assigned = seeds.filter((_, index) => index % shardCount === shard);
 
@@ -119,7 +127,8 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
     findLocalRecovery(assigned, cohort === 'mainlandStructure');
 } else {
     const script = join(__dirname, 'measure-worldgen-v1-causal-reconciliation.cjs');
-    const options = ['--candidate', 'joint', ...(['fresh', 'serialHoldout'].includes(cohort) ? ['--repeat'] : [])];
+    const options = ['--candidate', 'joint', ...(cohort === 'known' ? [] : ['--repeat']),
+        ...(cohort === 'transportControls' ? ['--detail'] : [])];
     for (let i = 0; i < assigned.length; i += 5) {
         const result = spawnSync(process.execPath, [script, ...options, ...assigned.slice(i, i + 5).map(String)], { stdio: 'inherit' });
         if (result.status !== 0) throw result.error || new Error(`Replay batch ${i} exited with status ${result.status}`);

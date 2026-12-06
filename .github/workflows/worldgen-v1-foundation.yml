@@ -25,6 +25,8 @@ jobs:
         run: node tests/worldgen-v1-independent-datum.cjs > worldgen-independent-datum.json
       - name: Verify local recovery on an eligible independent-datum world
         run: node tests/worldgen-v1-independent-locality.cjs > worldgen-independent-locality.json
+      - name: Verify strategic roles consume measured corridor ports
+        run: node tests/worldgen-v1-measured-port-roles.cjs > worldgen-measured-port-roles.json
       - name: Run foundation diagnostics
         run: node tests/worldgen-v1-foundation-audit.cjs --cohort regional-regression --causal --snapshots worldgen-observatory-data > worldgen-foundation-report.json
       - name: Verify restored recovery and rhythm regressions
@@ -49,4 +51,5 @@ jobs:
             worldgen-seed-report.json
             worldgen-independent-datum.json
             worldgen-independent-locality.json
+            worldgen-measured-port-roles.json
             worldgen-observatory-data/

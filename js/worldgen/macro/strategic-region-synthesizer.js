@@ -66,6 +66,12 @@
         ]),
         connectivityContext: Object.freeze([
             {
+                dependencyId: 'coastalAccessTopology',
+                sourceGroup: 'connectivityGraph.outputs.intermediateOutputs',
+                required: false,
+                role: 'measured port records referenced by corridor coastal source IDs'
+            },
+            {
                 dependencyId: 'macroRoutes',
                 sourceGroup: 'connectivityGraph.outputs.intermediateOutputs',
                 required: false,
@@ -440,7 +446,7 @@
         };
     }
 
-    function buildCoastalLookups(coastalOpportunityProfile = {}, exceptionalCoastalNodes = {}) {
+    function buildCoastalLookups(coastalOpportunityProfile = {}, exceptionalCoastalNodes = {}, coastalAccessTopology = {}) {
         const clusterProfiles = Array.isArray(coastalOpportunityProfile && coastalOpportunityProfile.clusterProfiles)
             ? coastalOpportunityProfile.clusterProfiles.slice()
             : [];
@@ -449,7 +455,8 @@
             : [];
         const profilesByContinentId = new Map();
         const nodesByContinentId = new Map();
-        const nodeById = buildLookupById(coastalNodes, 'coastalNodeId');
+        const measuredPorts = Array.isArray(coastalAccessTopology.ports) ? coastalAccessTopology.ports : [];
+        const nodeById = buildLookupById([...coastalNodes, ...measuredPorts], 'coastalNodeId');
 
         clusterProfiles.forEach((profile) => {
             const continentId = normalizeString(profile.continentId, '');
@@ -1174,6 +1181,7 @@
         const fracturedPeripheryAnalysis = findInputIntermediateOutput(input, 'fracturedPeripheryAnalysis') || {};
         const coastalOpportunityProfile = findInputIntermediateOutput(input, 'coastalOpportunityProfile') || {};
         const exceptionalCoastalNodes = findInputIntermediateOutput(input, 'exceptionalCoastalNodes') || {};
+        const coastalAccessTopology = findInputIntermediateOutput(input, 'coastalAccessTopology') || {};
         const macroRoutes = findInputIntermediateOutput(input, 'macroRoutes') || {};
         const macroCorridors = findInputIntermediateOutput(input, 'macroCorridors') || {};
         const chokepointRecords = findInputIntermediateOutput(input, 'chokepointRecords') || {};
@@ -1189,7 +1197,8 @@
         );
         const coastalLookups = buildCoastalLookups(
             coastalOpportunityProfile,
-            exceptionalCoastalNodes
+            exceptionalCoastalNodes,
+            coastalAccessTopology
         );
         const chokepointLookups = buildChokepointLookups(chokepointRecords);
         const isolationLookups = buildIsolationLookups(
@@ -1227,6 +1236,7 @@
                 normalizeString(fracturedPeripheryAnalysis.outputId, ''),
                 normalizeString(coastalOpportunityProfile.outputId, ''),
                 normalizeString(exceptionalCoastalNodes.outputId, ''),
+                normalizeString(coastalAccessTopology.outputId, ''),
                 normalizeString(macroRoutes.outputId, ''),
                 normalizeString(macroCorridors.outputId, ''),
                 normalizeString(chokepointRecords.chokepointRecordOutputId, ''),
