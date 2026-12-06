@@ -83,7 +83,8 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [ ] C3.3: distinguish measured geography rejection, chokepoint-usefulness/relief contract failures and implementation errors; preserve all 301 replays, 49/34 test intents and positive coverage.
 - [x] C3 candidate evidence: observed plate-face policy, independent reference-basin inventory, bounded inherited volcanic uplift, explicit balance stages and deterministic source checks. Boundary-clipped coarse bodies no longer supply closed island records. The working mode retains the original 49/34 and supplemental results with identical exported package hashes. [Evidence](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md).
 - [x] C3 replay evidence: all 301 previously attempted seeds and 16 independent repeats on the pinned candidate. All 30 changed mandatory outcomes repeated, with 21 separate measured continent-count dispositions. [Per-seed evidence](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#полный-прогон-и-готовность).
-- [ ] C3 candidate adoption: preserve the author-confirmed mandatory strict export on `3224355349` with the current threshold. Keep the measured closure counterfactual and the normal locality replay results distinct.
+- [x] AUTHOR permits evidenced rejection of 3224355349 under independent C3, retains 0.30 and equivalent positive coverage.
+- [ ] C3 adoption: encode version-specific negative replay, prove eligible equivalent positive coverage, reconcile original 49/34 and other dispositions, verify versioned default switch on full cohorts and CI.
 - [x] C3 follow-up: verify exact regional closure and prevent overlapping route evidence from inflating usefulness. Recheck the unchanged physical surfaces on 301 known worlds, 16 new deterministic worlds and a separate 512-seed locality search. [C3 follow-up](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#дополнительная-проверка-c3--региональные-сечения-и-локальное-восстановление).
 - [x] C3 diagnostic coverage: verify two physically distinct closures on one marine lane and exercise unchanged local recovery on eligible `2638811423` under controlled, reversible closure of a measured mainland link. [Controls and maps](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#последовательные-горловины-и-географический-источник-восстановления).
 - [x] C3 revised passage survey on `2476569`: all 301 previous dispositions preserved, 13/16 new strict exports with 16/16 reproducible results, working 49/49 and 34/34. `3224355349` remains a separate mandatory positive control for adoption. [Pinned replay comparison](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#повтор-на-закреплённой-версии).
@@ -103,3 +104,9 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 
 ## Boundaries
 No Phase 3, new history or player runtime integration before their respective gates. Do not change main. One archipelago and 30 V1 playable roles are existing scope; the approved 0.25 shape/landfall and half-connected continental criteria await implementation; other sensitivity thresholds remain diagnostic. [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md) · [Current state](PROJECT_STATE.md).
+
+## Latest adoption gate
+
+AUTHOR, 2026-12-06: «Допустить обоснованный отказ 3224355349, сохранить порог 0,30, независимую физику, исходный seed и равноценное положительное покрытие».
+
+- [ ] Complete final adoption pass in NEXT_ENGINEERING_MILESTONE.md; earlier mandatory strict export of this seed is superseded. Preserve all other hard gates and legacy replay. No 05-E2 before verified adoption.

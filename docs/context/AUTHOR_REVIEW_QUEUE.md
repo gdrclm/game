@@ -73,3 +73,9 @@ Decision recorded for `3224355349`: the author retained mandatory strict export 
 ## Current author review boundary — 6 December 2026
 
 The audit completed on the frozen surface. Correcting the measured port lookup restores supported trade-belt roles. The separate chokepoint usefulness remains 0.2881, with one active passage and no extra strategic dependency from the 20109 → 13065 port line. Mandatory strict export and the 0.30 gate together keep C3 unadopted. The disposition follows the current author rule. The recorded alternatives remain an explicit change to the seed-specific obligation with equivalent coverage, or a separately justified revision of the gameplay requirement. [Measured conflict](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#граница-внедрения-c3--измеренный-стратегический-транспорт).
+
+## Resolved author review — 6 December 2026
+
+AUTHOR, 2026-12-06: «Допустить обоснованный отказ 3224355349, сохранить порог 0,30, независимую физику, исходный seed и равноценное положительное покрытие».
+
+This explicitly supersedes the earlier seed-specific mandatory strict-export obligation for the independent C3 version only. Preserve legacy successful replay, original seed and measured causal assertions; expect the evidenced Phase 1 gameplay-suitability rejection (0.28812853676745054 < 0.30), not physical ineligibility or technical failure. Add equivalent eligible positive coverage of measured strategic passages, distinct closure effects and strict export. No threshold, geography, other gameplay or integrity gate changes; no blanket permission to reclassify other failures or retry them. Technical adoption remains pending. No further decision needed on this seed. Prior review boundary is superseded. Remaining review is technical coverage and versioned adoption; bring only new evidenced conflicts. [Plan](NEXT_ENGINEERING_MILESTONE.md).
