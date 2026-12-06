@@ -329,12 +329,25 @@
             worldBounds
         };
         const stageBundles = {};
+        const inheritedStages = new Map();
 
         STAGE_SEQUENCE.forEach((stageDescriptor) => {
             const providedBundle = resolveProvidedStageBundle(stageContext, stageDescriptor);
             if (stageDescriptor.key === 'connectivityGraph') {
                 stageContext.physicalCoastalTopology = macro.resolvePhysicalCoastalTopology(stageContext);
                 stageContext.regionalArchipelago = macro.buildRegionalArchipelago(stageContext);
+
+                if (stageContext.independentSeaLevel === true) projectContinentalTopology(stageContext);
+                if (stageContext.continentalTopologyTransition) {
+                    // Resolve the regional surface from inherited physical
+                    // carriers before projecting published mainland identities.
+                    // Only downstream consumers of those identities run again.
+                    for (const [descriptor, provided] of inheritedStages) {
+                        const bundle = provided || invokeStageGenerator(descriptor, stageContext);
+                        stageBundles[descriptor.key] = bundle;
+                        stageContext[descriptor.key] = bundle;
+                    }
+                }
             }
             let stageBundle = providedBundle;
             if (!stageBundle) {
@@ -353,8 +366,9 @@
                 const plateSeeds = stageBundle.outputs?.intermediateOutputs?.plateSeedDistribution?.plateSeeds;
                 if (plateSeeds?.length) stageContext.continentalCrust = macro.buildContinentalCrust(plateSeeds, worldBounds);
             }
-            if (stageDescriptor.key === 'marineCarving' && stageContext.independentSeaLevel === true) {
-                projectContinentalTopology(stageContext);
+            if (stageContext.independentSeaLevel === true
+                && ['riverSystem', 'climateEnvelope', 'continentalCohesion', 'coastalOpportunity'].includes(stageDescriptor.key)) {
+                inheritedStages.set(stageDescriptor, providedBundle);
             }
 
             if (stageDescriptor.key === 'strategicRegionSynthesis') {

@@ -10,6 +10,19 @@ const mandatory = new Set(evidence.mandatorySeeds.map(Number).concat([
 ]));
 
 function assertC3MandatoryOutcome(row) {
+    if (row.seed === 358850513) {
+        const { model, hashes } = row.observation;
+        assert(row.deterministic);
+        assert.equal(row.exported, false);
+        assert.equal(row.phase, 'phase1');
+        assert.match(row.reason, /"continents" must contain at least 2 item/);
+        assert.deepEqual(model.preMarineContinentAreas, [7732, 826]);
+        assert.deepEqual(model.continentalTopologyTransition.projectedAreas, [7728]);
+        assert.deepEqual(model.finalContinentAreas, [7728]);
+        assert.equal(hashes.final, '33fd1a2678ff5f5de6b0b271a9d4b28684dec4592bdba2ca74955ec572e8f0fd');
+        assert.equal(hashes.regional, 'a942f8f3e39b5b105371a6320a41b5094e2e0fa7b1dadede88dee9959f43d65b');
+        return;
+    }
     if (!mandatory.has(row.seed)) return;
     const earlier = prior.knownCases[row.seed];
     const model = row.observation.model;
