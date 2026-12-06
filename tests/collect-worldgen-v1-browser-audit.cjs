@@ -4,6 +4,7 @@
 const assert = require('node:assert/strict');
 const { execFileSync } = require('node:child_process');
 const { chromium } = require('playwright');
+const { foundationBrowserScripts } = require('../js/worldgen/foundation/node.cjs');
 
 const [baseUrl, executablePath] = process.argv.slice(2);
 assert(baseUrl, 'Usage: node tests/collect-worldgen-v1-browser-audit.cjs BASE_URL [CHROMIUM_PATH]');
@@ -38,6 +39,57 @@ async function run() {
         assert(await page.evaluate(() => typeof window.Game?.systems?.worldgenPhase0?.createPhase0OrchestrationAdapter === 'function'));
         assert.deepEqual(pageErrors, []);
         output.gameBoot = { status: response.status(), canvases, pageErrors };
+        for (const file of foundationBrowserScripts) {
+            await page.addScriptTag({ url: new URL(file, baseUrl).href });
+        }
+        const foundation = await page.evaluate(() => {
+            const { runWorldGenFoundation, generationVersions, defaultGenerationVersion } = window.Game.systems.worldgenFoundation;
+            const storage = () => JSON.stringify([localStorage, sessionStorage]);
+            const initialStorage = storage();
+            const legacy = { generationVersion: generationVersions.legacy };
+            const measure = ({ generationVersion, phase1 }) => ({
+                generationVersion, continents: phase1.macroGeographyPackage.continents.length
+            });
+            const historical = measure(runWorldGenFoundation(3224355349, legacy));
+            const positive = measure(runWorldGenFoundation(1168653571));
+            const projected = measure(runWorldGenFoundation(2269445513));
+            const polar = runWorldGenFoundation(2165272924, legacy).phase1.macroGeographyPackage;
+            const band = polar.climateBands.find(row => row.climateBandId === 'climate_marine_sea_04');
+            const polarSource = [band.marineSource.cellCount, polar.environmentalCoverage.climateBands[band.climateBandId].landCellCount];
+            const stitched = runWorldGenFoundation(3073967311, legacy).phase1.macroGeographyPackage;
+            const macroCells = stitched.worldBounds.width * stitched.worldBounds.height;
+            const stitchedPaths = { version: stitched.marineGeometryVersion, routes: stitched.marineRouteGeometry.length,
+                crossesResolutions: stitched.marineRouteGeometry.some(route => route.legs.some(leg =>
+                    leg.vertices.some(cell => cell < macroCells) && leg.vertices.some(cell => cell >= macroCells))) };
+            let negative;
+            let invalidVersionRejected;
+            try {
+                runWorldGenFoundation(3224355349);
+            } catch (error) {
+                const report = error.evidence.phase1Report;
+                negative = { phase: error.phase, generationVersion: error.generationVersion,
+                    score: report.scores.chokeValue, reasons: report.failReasons,
+                    passages: error.evidence.geographyAdmission.measuredMaritimeChokepointIds.length };
+            }
+            try {
+                runWorldGenFoundation(3224355349, { generationVersion: 'unregistered' });
+            } catch (error) {
+                invalidVersionRejected = error instanceof RangeError;
+            }
+            return { defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths,
+                negative, invalidVersionRejected, storageUnchanged: initialStorage === storage() };
+        });
+        assert.equal(foundation.defaultGenerationVersion, 'worldgen-v1-c3');
+        assert.deepEqual(foundation.historical, { generationVersion: 'worldgen-v1-legacy', continents: 2 });
+        assert.deepEqual(foundation.positive, { generationVersion: 'worldgen-v1-c3', continents: 2 });
+        assert.deepEqual(foundation.projected, foundation.positive);
+        assert.deepEqual(foundation.polarSource, [71, 0]);
+        assert.deepEqual(foundation.stitchedPaths, { version: 2, routes: 6, crossesResolutions: true });
+        assert.deepEqual(foundation.negative, { phase: 'phase1', generationVersion: 'worldgen-v1-c3', score: 0.2881,
+            reasons: ['choke usefulness score 0.29 is below the minimum threshold.'], passages: 1 });
+        assert(foundation.invalidVersionRejected && foundation.storageUnchanged);
+        assert.deepEqual(pageErrors, []);
+        output.foundation = foundation;
         console.log(JSON.stringify(output, null, 2));
     } finally {
         await browser.close();

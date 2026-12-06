@@ -11,6 +11,8 @@ const phase2Scripts = [
     'rhythm/index.js', 'summaries/index.js', 'validation/index.js', 'rebalance/index.js',
     'debug/index.js', 'export/index.js', 'orchestration/index.js'
 ].map(file => `js/worldgen/phase2/${file}`);
+const foundationBrowserScripts = Object.freeze([...phase2Scripts,
+    'js/worldgen/foundation/record-references.js', 'js/worldgen/foundation/index.js']);
 
 function loadWorldGen({ includeFixtureHarness = false } = {}) {
     const html = readFileSync(resolve(repo, 'index.html'), 'utf8');
@@ -18,8 +20,7 @@ function loadWorldGen({ includeFixtureHarness = false } = {}) {
         .map(match => match[1])
         .filter(file => /^js\/worldgen\/(phase0|macro)\//.test(file));
     const window = { Game: { systems: {} } };
-    const scripts = [...macroScripts, ...phase2Scripts,
-        'js/worldgen/foundation/record-references.js', 'js/worldgen/foundation/index.js'];
+    const scripts = [...macroScripts, ...foundationBrowserScripts];
     if (includeFixtureHarness) scripts.push('js/worldgen/phase2/tests/index.js');
     for (const file of scripts) {
         compileFunction(readFileSync(resolve(repo, file), 'utf8'), ['window'], { filename: file })(window);
@@ -27,4 +28,4 @@ function loadWorldGen({ includeFixtureHarness = false } = {}) {
     return window.Game.systems;
 }
 
-module.exports = { loadWorldGen };
+module.exports = { loadWorldGen, foundationBrowserScripts };

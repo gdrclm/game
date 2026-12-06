@@ -5,6 +5,7 @@ on:
       - worldgen/v1-foundation-closure
     paths:
       - 'js/worldgen/foundation/index.js'
+      - 'js/worldgen/foundation/node.cjs'
       - 'js/worldgen/macro/macro-geography-generator.js'
       - 'js/worldgen/macro/regional-passage-geometry.js'
       - 'js/worldgen/macro/strategic-region-synthesizer.js'
@@ -45,7 +46,7 @@ jobs:
           - {cohort: adoptionHoldout, shard: 1, total: 2}
           - {cohort: transportControls, shard: 0, total: 1}
     env:
-      C3_REPLAY_MODE: versioned
+      C3_REPLAY_MODE: default
       COHORT: ${{ matrix.cohort }}
       SHARD: ${{ matrix.shard }}
       SHARD_COUNT: ${{ matrix.total }}
@@ -54,7 +55,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Measure pinned candidate
+      - name: Measure the default generator and repeat each outcome
         run: node tests/measure-worldgen-v1-c3-replays.cjs "$COHORT" "$SHARD" "$SHARD_COUNT" > cases.jsonl
       - uses: actions/upload-artifact@v4
         if: always()

@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '22'
       - name: Verify the original candidate causal audit and document missing natural locality
-        run: node tests/worldgen-v1-c3-causal-coverage.cjs > worldgen-c3-causal-coverage.json
+        run: node tests/worldgen-v1-c3-causal-coverage.cjs --default > worldgen-c3-causal-coverage.json
       - uses: actions/upload-artifact@v4
         with:
           name: worldgen-c3-causal-coverage

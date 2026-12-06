@@ -5,7 +5,7 @@
         legacy: 'worldgen-v1-legacy',
         independent: 'worldgen-v1-c3'
     });
-    const defaultGenerationVersion = generationVersions.legacy;
+    const defaultGenerationVersion = generationVersions.independent;
 
     class FoundationGenerationError extends Error {
         constructor(phase, message, { cause, evidence, generationVersion } = {}) {

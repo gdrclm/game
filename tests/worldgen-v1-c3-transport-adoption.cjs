@@ -61,6 +61,7 @@ function distances(replay, cuts, pairs) {
     });
 }
 
+assert.equal(foundation.defaultGenerationVersion, independent);
 assert.throws(() => foundation.runWorldGenFoundation(3224355349, { generationVersion: 'unknown' }), RangeError);
 const old = capture(legacy, 3224355349);
 assert.deepEqual(['phase0', 'phase1', 'phase2'].map(id => hash(old.world[id])), [
