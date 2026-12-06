@@ -1,17 +1,30 @@
 (() => {
     const systems = window.Game.systems;
     const { worldgenPhase0: phase0, worldgenMacro: phase1, worldgenPhase2: phase2 } = systems;
+    const generationVersions = Object.freeze({
+        legacy: 'worldgen-v1-legacy',
+        independent: 'worldgen-v1-c3'
+    });
+    const defaultGenerationVersion = generationVersions.legacy;
 
     class FoundationGenerationError extends Error {
-        constructor(phase, message, { cause, evidence } = {}) {
+        constructor(phase, message, { cause, evidence, generationVersion } = {}) {
             super(`[worldgen/foundation] ${phase}: ${message}`, { cause });
             this.name = 'FoundationGenerationError';
             this.phase = phase;
             this.evidence = evidence;
+            this.generationVersion = generationVersion;
         }
     }
 
-    function runWorldGenFoundation(input, { includeDebugArtifacts = false, includeCausalDiagnostics = false } = {}) {
+    function runWorldGenFoundation(input, {
+        generationVersion = defaultGenerationVersion,
+        includeDebugArtifacts = false,
+        includeCausalDiagnostics = false
+    } = {}) {
+        if (!Object.values(generationVersions).includes(generationVersion)) {
+            throw new RangeError('Unsupported WorldGen foundation generation version.');
+        }
         let currentPhase = 'phase0';
         let evidence;
         try {
@@ -26,6 +39,9 @@
                 macroSeed: macroGeographySeed,
                 macroSeedProfile,
                 phase1Constraints: phase1.normalizePhase1SeedConstraints(macroSeedProfile),
+                ...(generationVersion === generationVersions.independent && {
+                    useObservedPlateContacts: true, independentSeaLevel: true
+                }),
                 includeDebugArtifacts,
                 attachDebugToPackage: false,
                 includeCausalDiagnostics
@@ -102,6 +118,7 @@
             }
 
             return Object.freeze({
+                generationVersion,
                 phase0: frozen,
                 phase1: Object.freeze({ macroGeographyPackage, macroGeographyHandoffPackage }),
                 phase2: result.output.exportResult.bundle,
@@ -114,9 +131,9 @@
                 } : {})
             });
         } catch (error) {
-            throw new FoundationGenerationError(currentPhase, error.message, { cause: error, evidence });
+            throw new FoundationGenerationError(currentPhase, error.message, { cause: error, evidence, generationVersion });
         }
     }
 
-    systems.worldgenFoundation = Object.freeze({ runWorldGenFoundation });
+    systems.worldgenFoundation = Object.freeze({ runWorldGenFoundation, generationVersions, defaultGenerationVersion });
 })();

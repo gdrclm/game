@@ -29,9 +29,13 @@ const hash = object => createHash('sha256').update(JSON.stringify(object)).diges
 const { worldgenMacro: macro, worldgenFoundation, worldgenPhase2: phase2 } =
     require(resolve(checkout, 'js/worldgen/foundation/node.cjs')).loadWorldGen();
 assert(!contact || inventory, 'A fixed contact model is available only for the independent inventory experiment.');
-assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared'].includes(candidate)));
+assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared', 'versioned', 'default'].includes(candidate)));
+const generationVersion = candidate === 'versioned' ? worldgenFoundation.generationVersions.independent
+    : candidate === 'default' ? undefined : worldgenFoundation.generationVersions?.legacy;
+if (candidate === 'default') assert.equal(worldgenFoundation.defaultGenerationVersion,
+    worldgenFoundation.generationVersions.independent);
 if (inventory) installEarthInventory(macro, inventory, contact);
-if (candidate) {
+if (candidate && !['versioned', 'default'].includes(candidate)) {
     const generate = macro.generateMacroGeographyEndToEnd;
     macro.generateMacroGeographyEndToEnd = input => {
         const study = { ...input, useObservedPlateContacts: candidate === 'contacts' || candidate === 'joint',
@@ -131,12 +135,15 @@ macro.buildMacroGeographyPackage = input => {
             source: hotspotChain.hotspotSeedId, peaks: hotspotChain.peaks, emerged: hotspotChain.distinctEmergenceCount
         };
         const minimum = macro.getContinentMinimumSize(signed.length);
-        observation.model.preMarineContinentAreas =
-            input.reliefElevation.outputs.intermediateOutputs.continentBodies.continentBodies.map(row => row.cellCount);
+        observation.model.preMarineContinentAreas = input.continentalTopologyTransition?.inheritedAreas
+            ?? input.reliefElevation.outputs.intermediateOutputs.continentBodies.continentBodies.map(row => row.cellCount);
         observation.model.finalContinentAreas = macro.collectLandWaterComponents(
             signed.map(z => Number(z > 0)), surface.width, surface.height, 1
         ).map(body => body.cellCount).filter(size => size >= minimum).sort((a, b) => b - a);
         observation.model.minimumContinentArea = minimum;
+        observation.model.physicalIslandParents = input.physicalCoastalTopology?.islands.length ?? 0;
+        observation.model.archipelagoRecords = g.archipelagoRegions.length;
+        if (input.continentalTopologyTransition) observation.model.continentalTopologyTransition = input.continentalTopologyTransition;
         observation.model.continentalIsolationZones = g.isolatedZones
             .filter(zone => zone.continentIds?.length && zone.reliefRegionIds?.length).length;
         if (detailed) {
@@ -189,7 +196,7 @@ phase2.createPhase2Engine = (...args) => {
 function run() {
     observation = mapData = phase2Data = undefined;
     try {
-        const result = worldgenFoundation.runWorldGenFoundation(seed);
+        const result = worldgenFoundation.runWorldGenFoundation(seed, { generationVersion });
         let locality;
         if (localRecovery) {
             try {
@@ -199,16 +206,18 @@ function run() {
                 locality = { pass: false, reason: error.message };
             }
         }
-        return { seed, exported: true, observation, phase2Data,
+        return { seed, exported: true, generationVersion: result.generationVersion, observation, phase2Data,
             ...(locality && { locality }),
             packages: ['phase0', 'phase1', 'phase2'].map(key => hash(result[key])) };
     } catch (error) {
         if (!error.phase) throw error;
-        const { phase1Report, phase2Report } = error.evidence || {};
-        return { seed, exported: false, phase: error.phase, reason: error.message, observation, phase2Data,
+        const { phase1Report, phase2Report, geographyAdmission } = error.evidence || {};
+        return { seed, exported: false, generationVersion: error.generationVersion, phase: error.phase, reason: error.message, observation, phase2Data,
             checks: Object.values(phase2Report || {}).flatMap(section => section?.checks || [])
                 .filter(row => row.status !== 'pass').map(({ checkId, details }) => [checkId, details]),
-            ...(error.phase === 'phase1' && { phase1Scores: phase1Report?.scores, phase1Reasons: phase1Report?.failReasons }) };
+            ...(error.phase === 'phase1' && {
+                phase1Scores: phase1Report?.scores, phase1Reasons: phase1Report?.failReasons, geographyAdmission
+            }) };
     }
 }
 for (seed of seeds) {

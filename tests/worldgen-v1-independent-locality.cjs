@@ -6,14 +6,12 @@ const { loadWorldGen } = require('../js/worldgen/foundation/node.cjs');
 const { verifyLocalRecovery } = require('./worldgen-v1-recovery.cjs');
 
 const { worldgenMacro: macro, worldgenFoundation: foundation, worldgenPhase2: phase2 } = loadWorldGen();
-const { analyzeIsolationPeriphery, buildMacroGeographyPackage, generateMacroGeographyEndToEnd } = macro;
+const { analyzeIsolationPeriphery, buildMacroGeographyPackage } = macro;
 const seed = 2638811423;
 const targetNodeId = 'land_node_regseg_002';
 let closed, observation;
 
-macro.generateMacroGeographyEndToEnd = input => generateMacroGeographyEndToEnd({
-    ...input, useObservedPlateContacts: true, independentSeaLevel: true
-});
+const independent = { generationVersion: foundation.generationVersions.independent };
 
 macro.analyzeIsolationPeriphery = input => {
     const bundle = input.connectivityGraph;
@@ -69,7 +67,7 @@ macro.buildMacroGeographyPackage = input => {
 function replay(connectionClosed) {
     closed = connectionClosed;
     observation = {};
-    const world = foundation.runWorldGenFoundation(seed);
+    const world = foundation.runWorldGenFoundation(seed, independent);
     const { isolatedZones } = world.phase1.macroGeographyPackage;
     const zones = isolatedZones.filter(row => row.continentIds.length && row.reliefRegionIds.length);
     assert(observation.continentalSupport && observation.islandCapacity >= 30);

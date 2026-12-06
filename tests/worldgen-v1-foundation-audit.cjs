@@ -73,10 +73,12 @@ const seeds = [];
 let cohort = 'canonical';
 let snapshots;
 let runCausal = false;
+let generationVersion;
 for (let index = 0; index < args.length; index += 1) {
     const token = args[index];
     if (token === '--cohort') cohort = args[++index];
     else if (token === '--snapshots') snapshots = args[++index];
+    else if (token === '--generation-version') generationVersion = args[++index];
     else if (token === '--causal') runCausal = true;
     else {
         assert(/^\d+$/.test(token) && Number(token) <= 0xffffffff, `Expected uint32 seed, got ${token}`);
@@ -89,6 +91,8 @@ if (snapshots) mkdirSync(snapshots, { recursive: true });
 
 const systems = loadWorldGen({ includeFixtureHarness: true });
 const { worldgenFoundation, worldgenMacro: macro, worldgenPhase0: phase0, worldgenPhase2: phase2 } = systems;
+assert(generationVersion === undefined || Object.values(worldgenFoundation.generationVersions || {}).includes(generationVersion));
+const replayFoundation = (seed, options) => worldgenFoundation.runWorldGenFoundation(seed, { generationVersion, ...options });
 const revision = process.env.GITHUB_SHA || execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 const report = { schema: 'worldgen-foundation-audit-v2', revision, node: process.version, checks: [], seeds: [] };
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -513,14 +517,14 @@ function testHandoffs(result) {
             ...result.phase1, macroGeographyPackage: { ...geography, continents: [] }
         });
         phase2.createPhase2Engine = () => { phase2Called = true; throw new Error('must not reach Phase 2'); };
-        assert.throws(() => worldgenFoundation.runWorldGenFoundation(phase0Bundle.worldSeedProfile.worldSeed),
+        assert.throws(() => replayFoundation(phase0Bundle.worldSeedProfile.worldSeed),
             error => error.name === 'FoundationGenerationError' && error.phase === 'phase1');
         assert(!phase2Called);
         const geographyAdmission = { ...result.diagnostics.geographyAdmission,
             measuredMaritimeChokepointIds: [], missingRequirements: ['measured_maritime_chokepoint'] };
         macro.generateMacroGeographyEndToEnd = () => ({ ...result.phase1, geographyAdmission });
         assert(geography.chokepoints.length > 0);
-        assert.throws(() => worldgenFoundation.runWorldGenFoundation(phase0Bundle.worldSeedProfile.worldSeed),
+        assert.throws(() => replayFoundation(phase0Bundle.worldSeedProfile.worldSeed),
             error => error.phase === 'phase1' && error.evidence.geographyAdmission === geographyAdmission
                 && /No measured maritime chokepoint/.test(error.message));
         assert(!phase2Called);
@@ -540,12 +544,12 @@ function testHandoffs(result) {
             } })
         });
         const seed = phase0Bundle.worldSeedProfile.worldSeed;
-        assert.throws(() => worldgenFoundation.runWorldGenFoundation(seed, { includeDebugArtifacts: true }),
+        assert.throws(() => replayFoundation(seed, { includeDebugArtifacts: true }),
             error => error.phase === 'phase2'
                 && error.evidence.rejectedPhase2Candidate.diagnosticOnly === true
                 && error.evidence.rejectedPhase2Candidate.exported === false
                 && error.evidence.rejectedPhase2Candidate.environmentalRhythmPackage.marker === 'rejected-rhythm');
-        assert.throws(() => worldgenFoundation.runWorldGenFoundation(seed),
+        assert.throws(() => replayFoundation(seed),
             error => error.phase === 'phase2' && !error.evidence.rejectedPhase2Candidate);
     } finally {
         phase2.createPhase2Engine = phase2Engine;
@@ -563,10 +567,10 @@ for (const seed of seeds) {
     const start = performance.now();
     let first;
     try {
-        first = worldgenFoundation.runWorldGenFoundation(seed, { includeDebugArtifacts: true, includeCausalDiagnostics: true });
+        first = replayFoundation(seed, { includeDebugArtifacts: true, includeCausalDiagnostics: true });
         const firstMs = Math.round(performance.now() - start);
         const rerunStart = performance.now();
-        const repeat = worldgenFoundation.runWorldGenFoundation(seed);
+        const repeat = replayFoundation(seed);
         const repeatMs = Math.round(performance.now() - rerunStart);
         const hashes = Object.fromEntries(['phase0', 'phase1', 'phase2'].map(id => [id, hash(first[id])]));
         const determinism = Object.fromEntries(Object.entries(hashes).map(([id, digest]) => [id, digest === hash(repeat[id])]));
@@ -616,7 +620,7 @@ for (const seed of seeds) {
         let repeatedFailureMatches;
         if (!first && error.phase) {
             try {
-                worldgenFoundation.runWorldGenFoundation(seed);
+                replayFoundation(seed);
                 repeatedFailureMatches = false;
             } catch (repeatError) {
                 repeatedFailureMatches = repeatError.phase === error.phase && repeatError.message === error.message

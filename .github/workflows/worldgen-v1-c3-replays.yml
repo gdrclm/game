@@ -4,9 +4,12 @@ on:
     branches:
       - worldgen/v1-foundation-closure
     paths:
+      - 'js/worldgen/foundation/index.js'
+      - 'js/worldgen/macro/macro-geography-generator.js'
       - 'js/worldgen/macro/regional-passage-geometry.js'
       - 'js/worldgen/macro/strategic-region-synthesizer.js'
       - 'tests/measure-worldgen-v1-c3-replays.cjs'
+      - 'tests/worldgen-v1-c3-dispositions.cjs'
       - '.github/workflows/worldgen-v1-c3-replays.yml'
 permissions:
   contents: read
@@ -18,14 +21,18 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {cohort: known, shard: 0, total: 8}
-          - {cohort: known, shard: 1, total: 8}
-          - {cohort: known, shard: 2, total: 8}
-          - {cohort: known, shard: 3, total: 8}
-          - {cohort: known, shard: 4, total: 8}
-          - {cohort: known, shard: 5, total: 8}
-          - {cohort: known, shard: 6, total: 8}
-          - {cohort: known, shard: 7, total: 8}
+          - {cohort: known, shard: 0, total: 12}
+          - {cohort: known, shard: 1, total: 12}
+          - {cohort: known, shard: 2, total: 12}
+          - {cohort: known, shard: 3, total: 12}
+          - {cohort: known, shard: 4, total: 12}
+          - {cohort: known, shard: 5, total: 12}
+          - {cohort: known, shard: 6, total: 12}
+          - {cohort: known, shard: 7, total: 12}
+          - {cohort: known, shard: 8, total: 12}
+          - {cohort: known, shard: 9, total: 12}
+          - {cohort: known, shard: 10, total: 12}
+          - {cohort: known, shard: 11, total: 12}
           - {cohort: fresh, shard: 0, total: 2}
           - {cohort: fresh, shard: 1, total: 2}
           - {cohort: serialHoldout, shard: 0, total: 2}
@@ -34,8 +41,11 @@ jobs:
           - {cohort: initialFresh, shard: 1, total: 2}
           - {cohort: strategicHoldout, shard: 0, total: 2}
           - {cohort: strategicHoldout, shard: 1, total: 2}
+          - {cohort: adoptionHoldout, shard: 0, total: 2}
+          - {cohort: adoptionHoldout, shard: 1, total: 2}
           - {cohort: transportControls, shard: 0, total: 1}
     env:
+      C3_REPLAY_MODE: versioned
       COHORT: ${{ matrix.cohort }}
       SHARD: ${{ matrix.shard }}
       SHARD_COUNT: ${{ matrix.total }}
@@ -47,6 +57,7 @@ jobs:
       - name: Measure pinned candidate
         run: node tests/measure-worldgen-v1-c3-replays.cjs "$COHORT" "$SHARD" "$SHARD_COUNT" > cases.jsonl
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: c3-${{ matrix.cohort }}-${{ matrix.shard }}
           path: cases.jsonl

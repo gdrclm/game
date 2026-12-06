@@ -4,13 +4,11 @@ const assert = require('node:assert/strict');
 const { loadWorldGen } = require('../js/worldgen/foundation/node.cjs');
 
 const { worldgenMacro: macro, worldgenFoundation: foundation } = loadWorldGen();
-const { generateMacroGeographyEndToEnd, synthesizeStrategicRegions, buildMacroGeographyPackage } = macro;
+const { synthesizeStrategicRegions, buildMacroGeographyPackage } = macro;
 const evidence = new Map();
 let seed;
 
-macro.generateMacroGeographyEndToEnd = input => generateMacroGeographyEndToEnd({
-    ...input, useObservedPlateContacts: true, independentSeaLevel: true
-});
+const independent = { generationVersion: foundation.generationVersions.independent };
 
 macro.synthesizeStrategicRegions = input => {
     const assembled = synthesizeStrategicRegions(input);
@@ -51,12 +49,12 @@ macro.buildMacroGeographyPackage = input => {
 };
 
 seed = 3224355349;
-assert.throws(() => foundation.runWorldGenFoundation(seed), error =>
+assert.throws(() => foundation.runWorldGenFoundation(seed, independent), error =>
     error.phase === 'phase1' && error.evidence?.phase1Report?.scores.chokeValue === 0.2881);
 assert.deepEqual(evidence.get(seed).tradeBelts, [0, 4]);
 assert.equal(evidence.get(seed).existingRouteCount, 6);
 seed = 424999842;
-foundation.runWorldGenFoundation(seed);
+foundation.runWorldGenFoundation(seed, independent);
 assert.deepEqual(evidence.get(seed).tradeBelts, [0, 7]);
 
 console.log(JSON.stringify(Object.fromEntries(evidence), null, 2));

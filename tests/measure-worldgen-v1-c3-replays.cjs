@@ -5,6 +5,7 @@ const { spawnSync } = require('node:child_process');
 const { createHash } = require('node:crypto');
 const { join } = require('node:path');
 const previous = require('../docs/context/review/f8t/closure/independent-datum/independent-geology-water-verification.json');
+const { assertC3MandatoryOutcome } = require('./worldgen-v1-c3-dispositions.cjs');
 
 const [cohort, shardArg, shardCountArg] = process.argv.slice(2);
 const shard = Number(shardArg);
@@ -37,8 +38,12 @@ assert(mainlandStructure.every(seed => !history.has(seed) && !fresh.includes(see
 const strategicHoldout = stratified('Paths/F8/C3/MeasuredPortRolesHoldout/v1', 16);
 const previouslyAttempted = new Set([...history, ...fresh, ...serialHoldout, ...locality, ...mainlandStructure]);
 assert(strategicHoldout.every(seed => !previouslyAttempted.has(seed)));
+const adoptionHoldout = stratified('Paths/F8/C3/VersionedAdoptionHoldout/v1', 16);
+const replayHistory = new Set([...history, ...fresh, ...serialHoldout, ...strategicHoldout]);
+assert.equal(replayHistory.size, 365);
+assert(adoptionHoldout.every(seed => !replayHistory.has(seed) && !previouslyAttempted.has(seed)));
 const transportControls = [3224355349, 1007421140, 3289041870, 424999842, 4267626835];
-const seeds = { known, initialFresh, fresh, serialHoldout, strategicHoldout, transportControls,
+const seeds = { known, initialFresh, fresh, serialHoldout, strategicHoldout, adoptionHoldout, transportControls,
     locality, mainlandStructure }[cohort];
 assert(seeds, 'Unknown C3 replay cohort.');
 const assigned = seeds.filter((_, index) => index % shardCount === shard);
@@ -127,10 +132,19 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
     findLocalRecovery(assigned, cohort === 'mainlandStructure');
 } else {
     const script = join(__dirname, 'measure-worldgen-v1-causal-reconciliation.cjs');
-    const options = ['--candidate', 'joint', ...(cohort === 'known' ? [] : ['--repeat']),
-        ...(cohort === 'transportControls' ? ['--detail'] : [])];
+    const mode = process.env.C3_REPLAY_MODE || 'versioned';
+    assert(['versioned', 'default'].includes(mode));
+    const options = ['--candidate', mode, '--repeat', ...(cohort === 'transportControls' ? ['--detail'] : [])];
     for (let i = 0; i < assigned.length; i += 5) {
-        const result = spawnSync(process.execPath, [script, ...options, ...assigned.slice(i, i + 5).map(String)], { stdio: 'inherit' });
+        const result = spawnSync(process.execPath, [script, ...options, ...assigned.slice(i, i + 5).map(String)], {
+            stdio: ['ignore', 'pipe', 'inherit'], encoding: 'utf8', maxBuffer: 8 * 1024 * 1024
+        });
+        if (result.stdout) process.stdout.write(result.stdout);
         if (result.status !== 0) throw result.error || new Error(`Replay batch ${i} exited with status ${result.status}`);
+        for (const line of result.stdout.trim().split('\n')) {
+            const row = JSON.parse(line);
+            assert.equal(row.generationVersion, 'worldgen-v1-c3');
+            assertC3MandatoryOutcome(row);
+        }
     }
 }

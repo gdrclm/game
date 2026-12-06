@@ -111,6 +111,8 @@ function runCausalChecks(systems, canonical, saveStormPair) {
     const { phase0Bundle, phase1SafeSummaryBundle } = canonical.phase0.outputs;
     const { macroGeographySeed, pressureSeed, rhythmSeed } = phase0Bundle.worldSubSeedMap;
     const profile = macro.intakeMasterConstraints(phase1SafeSummaryBundle);
+    const independentVersion = systems.worldgenFoundation.generationVersions?.independent;
+    const independent = independentVersion && canonical.generationVersion === independentVersion;
     assert.equal(profile.routeFragilityBias, phase0Bundle.worldSeedProfile.routeFragilityBias);
 
     function intervene(channel, value, debug = false) {
@@ -118,6 +120,7 @@ function runCausalChecks(systems, canonical, saveStormPair) {
         return macro.generateMacroGeographyEndToEnd({
             macroSeed: macroGeographySeed,
             macroSeedProfile: intervened,
+            ...(independent && { useObservedPlateContacts: true, independentSeaLevel: true }),
             phase1Constraints: macro.normalizePhase1SeedConstraints(intervened),
             includeDebugArtifacts: debug,
             attachDebugToPackage: false

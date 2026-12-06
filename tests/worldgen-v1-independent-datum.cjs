@@ -100,10 +100,7 @@ assert.equal(contactEvidence(0, 12, 12).selected, 'nearestSeedGraphV1');
 assert.deepEqual(contactEvidence(2, 12, 12).omittedSharedFaces, ['boundary_plate_03_plate_04']);
 assert.deepEqual(contactEvidence(1, 32, 16).withoutSharedFace, ['boundary_plate_01_plate_03']);
 
-const generate = macro.generateMacroGeographyEndToEnd;
-macro.generateMacroGeographyEndToEnd = input => generate({
-    ...input, useObservedPlateContacts: true, independentSeaLevel: true
-});
+const independentOptions = { generationVersion: foundation.generationVersions.independent };
 macro.selectContinentalShoreline = () => {
     throw new Error('Physical candidate must never call eligibility-based shoreline search.');
 };
@@ -139,7 +136,7 @@ function replay(seed, curvature) {
     current = undefined;
     let rejection;
     try {
-        foundation.runWorldGenFoundation(seed);
+        foundation.runWorldGenFoundation(seed, independentOptions);
     } catch (error) {
         if (!current || !['phase1', 'phase2'].includes(error.phase) || !error.evidence?.phase1Report) throw error;
         rejection = error.message;
@@ -159,7 +156,7 @@ assert(high.datum.cutoff > low.datum.cutoff);
 assert.notEqual(low.finalTerrain, high.finalTerrain);
 
 macro.referenceBasinWaterInventory = inventorySource;
-assert.throws(() => foundation.runWorldGenFoundation(3224355349), error =>
+assert.throws(() => foundation.runWorldGenFoundation(3224355349, independentOptions), error =>
     error.phase === 'phase1' && error.evidence?.phase1Report?.scores.chokeValue === 0.2881);
 assert.equal(passageEvidence.length, 1);
 const oldClosure = new Set(passageEvidence[0].restrictedCellIndices);
@@ -175,7 +172,7 @@ const counterfactual = [[undefined, undefined], [oldClosure, undefined],
     [undefined, fineClosure], [oldClosure, fineClosure]].map(distance);
 assert.deepEqual(counterfactual, [115.75, 141.5, 131.25, 141.5]);
 
-foundation.runWorldGenFoundation(424999842);
+foundation.runWorldGenFoundation(424999842, independentOptions);
 const preserved = passageEvidence.filter(row => row.restrictedVertices).slice(0, 4)
     .map(row => [row.passageId, row.travelCells, row.bypassTravelCells]);
 assert.deepEqual(preserved, [

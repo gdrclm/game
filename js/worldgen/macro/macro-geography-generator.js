@@ -267,6 +267,61 @@
         return faceRelief;
     }
 
+    function projectContinentalTopology(stageContext) {
+        const relief = stageContext.reliefElevation;
+        const inherited = relief?.outputs?.intermediateOutputs?.continentBodies;
+        const surface = stageContext.marineCarving?.outputs?.fields?.finalRelativeElevationField;
+        if (!inherited || !surface) return;
+
+        const land = surface.values.map(height => Number(height > 0));
+        const { width, height } = surface;
+        const minimum = macro.getContinentMinimumSize(land.length);
+        const components = macro.collectLandWaterComponents(land, width, height, 1);
+        const finalBodies = components.filter(body => body.cellCount >= minimum);
+        if (!finalBodies.length && inherited.continentBodies.length <= 1) return;
+        const finalBodyByCell = new Int32Array(land.length);
+        finalBodies.forEach((body, index) => {
+            for (const cell of body.cells) finalBodyByCell[cell] = index + 1;
+        });
+        const successors = inherited.continentBodies.map(body =>
+            new Set(body.cellIndices.map(cell => finalBodyByCell[cell]).filter(Boolean)));
+        const distinctSuccessors = new Set(successors.flatMap(ids => [...ids]));
+        if (finalBodies.length === inherited.continentBodies.length && distinctSuccessors.size === finalBodies.length
+            && successors.every(ids => ids.size === 1)) return;
+
+        // Carving is already complete. Project identities from the signed bed
+        // for downstream consumers, keeping the inherited relief stage intact.
+        const sourceFields = relief.outputs.fields;
+        const topologyInput = {
+            macroSeed: stageContext.macroSeed,
+            worldBounds: stageContext.worldBounds,
+            fields: {
+                ...stageContext.tectonicSkeleton?.outputs?.fields,
+                ...sourceFields,
+                landmassCleanupMaskField: { ...sourceFields.landmassCleanupMaskField, values: land }
+            },
+            intermediateOutputs: stageContext.tectonicSkeleton?.outputs?.intermediateOutputs
+        };
+        const continentBodies = macro.generateContinentBodies(topologyInput);
+        const reliefRegionExtraction = macro.generateReliefRegions({
+            ...topologyInput,
+            intermediateOutputs: { ...topologyInput.intermediateOutputs, continentBodies }
+        });
+        stageContext.reliefElevation = {
+            ...relief,
+            outputs: {
+                ...relief.outputs,
+                intermediateOutputs: { ...relief.outputs.intermediateOutputs, continentBodies, reliefRegionExtraction },
+                records: { ...relief.outputs.records, reliefRegions: reliefRegionExtraction.reliefRegions }
+            }
+        };
+        stageContext.continentalTopologyTransition = {
+            sourceFieldId: surface.fieldId,
+            inheritedAreas: inherited.continentBodies.map(body => body.cellCount),
+            projectedAreas: continentBodies.continentBodies.map(body => body.cellCount)
+        };
+    }
+
     function materializeStageBundles(input = {}, normalizedSeed = 0, worldBounds = DEFAULT_WORLD_BOUNDS) {
         const stageContext = {
             ...input,
@@ -297,6 +352,9 @@
             if (stageDescriptor.key === 'tectonicSkeleton') {
                 const plateSeeds = stageBundle.outputs?.intermediateOutputs?.plateSeedDistribution?.plateSeeds;
                 if (plateSeeds?.length) stageContext.continentalCrust = macro.buildContinentalCrust(plateSeeds, worldBounds);
+            }
+            if (stageDescriptor.key === 'marineCarving' && stageContext.independentSeaLevel === true) {
+                projectContinentalTopology(stageContext);
             }
 
             if (stageDescriptor.key === 'strategicRegionSynthesis') {
@@ -730,6 +788,9 @@
         return {
             mountainSystemCount: geography.mountainSystems.length,
             archipelagoCount: geography.archipelagoRegions.length,
+            ...(stageContext.continentalTopologyTransition && {
+                continentalTopologyTransition: stageContext.continentalTopologyTransition
+            }),
             measuredMaritimeChokepointIds,
             missingRequirements: [
                 ...(!geography.mountainSystems.length ? ['mountain_system'] : []),

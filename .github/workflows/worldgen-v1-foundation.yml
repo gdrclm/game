@@ -11,6 +11,20 @@ on:
 permissions:
   contents: read
 jobs:
+  c3-causal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the original candidate causal audit and document missing natural locality
+        run: node tests/worldgen-v1-c3-causal-coverage.cjs > worldgen-c3-causal-coverage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: worldgen-c3-causal-coverage
+          path: worldgen-c3-causal-coverage.json
   baseline:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -25,18 +39,20 @@ jobs:
         run: node tests/worldgen-v1-independent-datum.cjs > worldgen-independent-datum.json
       - name: Verify local recovery on an eligible independent-datum world
         run: node tests/worldgen-v1-independent-locality.cjs > worldgen-independent-locality.json
+      - name: Verify the version-specific transport replays and eligible controls
+        run: node tests/worldgen-v1-c3-transport-adoption.cjs > worldgen-c3-transport-adoption.json
       - name: Verify strategic roles consume measured corridor ports
         run: node tests/worldgen-v1-measured-port-roles.cjs > worldgen-measured-port-roles.json
       - name: Run foundation diagnostics
-        run: node tests/worldgen-v1-foundation-audit.cjs --cohort regional-regression --causal --snapshots worldgen-observatory-data > worldgen-foundation-report.json
+        run: node tests/worldgen-v1-foundation-audit.cjs --generation-version worldgen-v1-legacy --cohort regional-regression --causal --snapshots worldgen-observatory-data > worldgen-foundation-report.json
       - name: Verify restored recovery and rhythm regressions
-        run: node tests/worldgen-v1-foundation-audit.cjs --cohort critical-implementation-regression > worldgen-critical-regression.json
+        run: node tests/worldgen-v1-foundation-audit.cjs --generation-version worldgen-v1-legacy --cohort critical-implementation-regression > worldgen-critical-regression.json
       - name: Verify absolute replenishment and residual recovery regressions
-        run: node tests/worldgen-v1-foundation-audit.cjs --cohort residual-recovery-regression > worldgen-residual-recovery.json
+        run: node tests/worldgen-v1-foundation-audit.cjs --generation-version worldgen-v1-legacy --cohort residual-recovery-regression > worldgen-residual-recovery.json
       - name: Verify continental support and marine geometry
-        run: node tests/worldgen-v1-foundation-audit.cjs --cohort plate-contact-regression > worldgen-plate-contact.json
+        run: node tests/worldgen-v1-foundation-audit.cjs --generation-version worldgen-v1-legacy --cohort plate-contact-regression > worldgen-plate-contact.json
       - name: Verify residual Phase 1 geography regressions
-        run: node tests/worldgen-v1-foundation-audit.cjs --cohort residual-geography-regression > worldgen-residual-geography.json
+        run: node tests/worldgen-v1-foundation-audit.cjs --generation-version worldgen-v1-legacy --cohort residual-geography-regression > worldgen-residual-geography.json
       - name: Upload diagnostic report
         if: always()
         uses: actions/upload-artifact@v4
@@ -52,4 +68,5 @@ jobs:
             worldgen-independent-datum.json
             worldgen-independent-locality.json
             worldgen-measured-port-roles.json
+            worldgen-c3-transport-adoption.json
             worldgen-observatory-data/
