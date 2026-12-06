@@ -45,7 +45,11 @@
 
 `require('./js/worldgen/foundation/node.cjs').loadWorldGen().worldgenFoundation.runWorldGenFoundation(seed)` возвращает замороженные Phase 0, Phase 1 и прошедший экспорт Phase 2. Флаг `includeDebugArtifacts` добавляет геометрию и поля отдельно от канонических пакетов. Ошибка указывает фазу и, при наличии, её диагностику. Валидаторы и пороги сохранены, включая структурную полноту каждой фазы и раздельные проверки восстановления.
 
+Для воспроизведения исходной ветви строгого генератора передавайте `{ generationVersion: 'worldgen-v1-legacy' }`. Независимая физика закреплена как `worldgen-v1-c3`. Версия указывается в оболочке результата и в ошибке фазы. Один вызов выполняет один исходный seed. Пакеты Phase 0–2 сохраняют собственные версии схем. [Воспроизведение C3](FOUNDATION_C3_ADOPTION.md#воспроизведение-по-версии).
+
 `node tests/worldgen-v1-foundation-audit.cjs --cohort all --causal --snapshots ../observatory-data` запускает каноническую и обе новые когорты, по два прогона каждого мира. По умолчанию запускаются канонические seed. `--cohort holdout` и `--cohort expanded` запускают новые когорты отдельно. Числовые аргументы выбирают конкретные seed.
+
+Команда исходной обязательной проверки: `node tests/worldgen-v1-foundation-audit.cjs --generation-version worldgen-v1-legacy --cohort regional-regression --causal`. Матрица C3 ведёт собственные ожидаемые исходы на тех же seed.
 
 `python3 tests/render-worldgen-foundation-atlas.py ../atlas ../observatory-data/seed-42.json ../observatory-data/counterfactual-42.json` строит карты из проверенных экспортов. Требуются NumPy и Matplotlib.
 

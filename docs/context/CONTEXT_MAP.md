@@ -8,7 +8,7 @@ Read AGENTS.md, PLANS.md, [PROJECT_STATE.md](PROJECT_STATE.md), [ACTIVE_CHECKLIS
 ## Reading order
 1. [Authorial vision](PATHS_AUTHORIAL_VISION.md) and [design decisions](DESIGN_DECISIONS.md): distilled author direction and uncertainty. [Settlement migration and territorial continuity](SETTLEMENT_MIGRATION_AND_TERRITORIAL_CONTINUITY.md): author direction for historical migration, abandonment, reoccupation and causal material traces; required when designing Phase 3–17 and later materialization.
 2. [Project state](PROJECT_STATE.md), [active checklist](ACTIVE_CHECKLIST.md), [author review queue](AUTHOR_REVIEW_QUEUE.md): current handoff.
-   [Foundation execution plan](FOUNDATION_EXECUTION_PLAN.md) and [author review packet](review/README.md) contain the current tests and actual maps.
+   [Foundation execution plan](FOUNDATION_EXECUTION_PLAN.md) and [author review packet](review/README.md) contain the current tests and actual maps. [C3 adoption](FOUNDATION_C3_ADOPTION.md) contains versioned replay, final cohort evidence and the comparative atlas.
    [Physical work plan](FOUNDATION_PHYSICAL_PLAN.md) and [coverage matrix](FOUNDATION_PHYSICAL_COVERAGE.md) describe the F8-T/C/D/S/V checkpoints.
    [Regional archipelago plan](FOUNDATION_ARCHIPELAGO_PLAN.md) traces physical island geography from Phase 1 to the input boundary of Phase 16.
 3. [Architecture](../../ARCHITECTURE.md), [runtime roadmap](../../ROADMAP.md), [GDD](../../tasks/GDD.md), [craft design](../../tasks/craft_design.md), [craft rules](../../tasks/craft_rules.md).
