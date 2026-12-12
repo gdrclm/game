@@ -1,0 +1,5022 @@
+{
+ "version": "bounded-inheritance-lab-v1",
+ "shapes": {
+  "approved": [
+   56,
+   42,
+   1.1220251636290295
+  ],
+  "center": [
+   16,
+   12,
+   1.1220251636290295
+  ],
+  "wide": [
+   64,
+   48,
+   1
+  ],
+  "coarse": [
+   28,
+   21,
+   2.244050327258059
+  ],
+  "fine": [
+   112,
+   84,
+   0.5610125818145147
+  ]
+ },
+ "rows": [
+  {
+   "seed": 2027808484,
+   "key": 282838178,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2160048715,
+    "curvature": 1.5029255327542606,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08580973353279074
+   },
+   "removed": "body-v1/10dbc4a2/21",
+   "invalid": 13,
+   "resolution": 2.6290081223123707e-13,
+   "layerZeros": [
+    172,
+    1389,
+    1928,
+    0,
+    0,
+    0
+   ],
+   "emptySediment": 172,
+   "priorZeros": 7,
+   "parts": 2127,
+   "states": {
+    "approved": {
+     "area": [
+      632.9228807919106,
+      66.92326619669419,
+      2261.181833316389
+     ],
+     "projection": 2.4258830602240765e-15,
+     "errors": {
+      "area": 4.092726157978177e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 6.661338147750939e-16
+     },
+     "fragments": 8,
+     "hidden": 1,
+     "edges": 424,
+     "rmsT": 12.496946413701037,
+     "meanT": 15.75753353716458,
+     "meanMass": 44.6311294518191,
+     "meanRho": 2.863690809064044,
+     "zeroSed": 9,
+     "layerHash": "5d0e01ccc0bea73c80158580c8f7b5c1eea9959afa441cf4422f711f3e8f4267",
+     "weights": "91b670ed7af23d67414a45cb2292d8af8faf1f5e22af066919d02465bd6daaba"
+    },
+    "center": {
+     "area": [
+      155.90812828016607,
+      6.996249682246075,
+      78.8121918584039
+     ],
+     "projection": 1.4560970634885209e-15,
+     "errors": {
+      "area": 9.947598300641403e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 3,
+     "hidden": 0,
+     "edges": 51,
+     "rmsT": 13.607472708895347,
+     "meanT": 29.803978192075544,
+     "meanMass": 83.66855652462432,
+     "meanRho": 2.825590125673839,
+     "zeroSed": 1,
+     "layerHash": "ca6b7a27ea9bb948ad9329ffacee691d75104a3c55d16653f871efb1cf8886e6",
+     "weights": "8c90f339dbf869ace9d39a70e12f9a14f51ea023eb8a5fb32bf906f9ab992e04"
+    },
+    "wide": {
+     "area": [
+      646.6714400866593,
+      66.94657625254133,
+      2358.3819836608004
+     ],
+     "projection": 3.716745819511966e-15,
+     "errors": {
+      "area": 1.4779288903810084e-12,
+      "profiles": 1.7053025658242404e-12,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 0.0
+     },
+     "fragments": 7,
+     "hidden": 0,
+     "edges": 521,
+     "rmsT": 12.535081040114232,
+     "meanT": 15.64395589488163,
+     "meanMass": 44.31705804577674,
+     "meanRho": 2.8643954003227585,
+     "zeroSed": 16,
+     "layerHash": "52f21067c85da28c52b932dfc864424fe74676c945623fa773ef643a094a9ceb",
+     "weights": "74836e9617aac67e2f486397d97e1e927a7adfb128436368b6b69e031416232f"
+    },
+    "coarse": {
+     "area": [
+      632.9228807919109,
+      66.92326619669423,
+      2261.1818333163906
+     ],
+     "projection": 1.500142876256511e-15,
+     "errors": {
+      "area": 2.7284841053187847e-12,
+      "profiles": 2.8421709430404007e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 4,
+     "hidden": 2,
+     "edges": 144,
+     "rmsT": 11.638352446165198,
+     "meanT": 15.75753353716458,
+     "meanMass": 44.631129451819106,
+     "meanRho": 2.8584835224151597,
+     "zeroSed": 0,
+     "layerHash": "bb5549047c43b4dea83b823baa5996cdfee55756137a0af357114862199f8566",
+     "weights": "7323341b563bfa856231f3fe069492fcc7afc62c1553c1424d26bf37d9be93a7"
+    },
+    "fine": {
+     "area": [
+      632.9228807919117,
+      66.92326619669447,
+      2261.181833316394
+     ],
+     "projection": 3.767508761231193e-14,
+     "errors": {
+      "area": 1.5347723092418164e-12,
+      "profiles": 1.9326762412674725e-12,
+      "thickness": 1.9984014443252818e-15,
+      "mass": 1.9984014443252818e-15
+     },
+     "fragments": 7,
+     "hidden": 0,
+     "edges": 1284,
+     "rmsT": 13.103693686100266,
+     "meanT": 15.757533537164617,
+     "meanMass": 44.63112945181921,
+     "meanRho": 2.867108184217379,
+     "zeroSed": 148,
+     "layerHash": "68acb2c404814f1535420a3b99546ce5efcff4c2216e589471a101921f0b610a",
+     "weights": "a0716d0fa8ca45f6459140ffff95b5a562c1c192b031f3fbe2b55662058470a5"
+    },
+    "cores": {
+     "area": [
+      632.9228807919106,
+      0.0,
+      2328.1050995130836
+     ],
+     "projection": 3.117948675451558e-15,
+     "errors": {
+      "area": 5.002220859751105e-12,
+      "profiles": 1.0231815394945443e-12,
+      "thickness": 6.661338147750939e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 7,
+     "hidden": 1,
+     "edges": 350,
+     "rmsT": 12.425860465820925,
+     "meanT": 15.140661601196408,
+     "meanMass": 42.937107403954904,
+     "meanRho": 2.868175967100199,
+     "zeroSed": 9,
+     "layerHash": "708a879ae6af3853ae24b25c5c061f3ddb757b916b50d34bbcab7048b467f45b",
+     "weights": "a8d7ce9c6be7873768657c4e364b68998af903532846053335003701c2a65484"
+    },
+    "removed": {
+     "area": [
+      452.53450426214056,
+      61.45635636827432,
+      2447.037119674579
+     ],
+     "projection": 2.6947433484614896e-15,
+     "errors": {
+      "area": 4.092726157978177e-12,
+      "profiles": 7.958078640513122e-13,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 6,
+     "hidden": 1,
+     "edges": 366,
+     "rmsT": 11.080650907306557,
+     "meanT": 13.718708266761208,
+     "meanMass": 39.07922801775065,
+     "meanRho": 2.8745087077320473,
+     "zeroSed": 14,
+     "layerHash": "23521357b3a23437c730be95dc602ed861f288e4fcabc04de9e014f6d73eb4b5",
+     "weights": "a68dc6c297d517ac9d06bd19e2a63edc3e5e7709d00266eec0d34f567defd5d4"
+    },
+    "restore": {
+     "area": [
+      632.9228807919106,
+      66.92326619669419,
+      2261.181833316389
+     ],
+     "projection": 2.4258830602240765e-15,
+     "errors": {
+      "area": 4.092726157978177e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 6.661338147750939e-16
+     },
+     "fragments": 8,
+     "hidden": 1,
+     "edges": 424,
+     "rmsT": 12.496946413701037,
+     "meanT": 15.75753353716458,
+     "meanMass": 44.6311294518191,
+     "meanRho": 2.863690809064044,
+     "zeroSed": 9,
+     "layerHash": "5d0e01ccc0bea73c80158580c8f7b5c1eea9959afa441cf4422f711f3e8f4267",
+     "weights": "91b670ed7af23d67414a45cb2292d8af8faf1f5e22af066919d02465bd6daaba"
+    }
+   },
+   "hash": "71b51e9219a051fa4151101d18defd611d43696b544fa1fdbc2fd1f09f1c23db",
+   "origins": [
+    {
+     "key": "body-v1/10dbc4a2/45",
+     "sample": 651,
+     "priority": "17343438648907811312",
+     "cells": 5,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 4.542095534266477,
+     "crop": 4.542095534266477,
+     "shape": "551bfaf56f5aaff39751aac125fe8c0e1aae384ed41306aa13480c48f9a95e83",
+     "perimeter": 10.363257723282247,
+     "visible": 4.542095534266478
+    },
+    {
+     "key": "body-v1/10dbc4a2/2",
+     "sample": 135,
+     "priority": "14148402477048742108",
+     "cells": 29,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 10.008282328117211,
+     "crop": 10.008282328117211,
+     "shape": "7d5c70b08a715d8c57a02cf609b62f454b46ae0aa055eaa268393d4a9a924743",
+     "perimeter": 27.532678311571594,
+     "visible": 10.008282328117208
+    },
+    {
+     "key": "body-v1/10dbc4a2/22",
+     "sample": 1148,
+     "priority": "14106776655579406083",
+     "cells": 169,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 14,
+     "observedMulti": 6,
+     "area": 160.0365110541399,
+     "crop": 26.98046326574689,
+     "shape": "cae258f3cfa5cdf8b31320dd5fb9f98c68d4a1dc97795d98d52a871903b0a088",
+     "perimeter": 124.8941212141563,
+     "visible": 26.9804632657469
+    },
+    {
+     "key": "body-v1/10dbc4a2/32",
+     "sample": 677,
+     "priority": "13045926481842941711",
+     "cells": 10,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 9.332486838620794,
+     "crop": 1.0235508336133625,
+     "shape": "3435563fcad7adfc3c56addd02e27d40f38ffae55ac84907893f60bb1b87e606",
+     "perimeter": 25.16929115672982,
+     "visible": 1.0235508336133625
+    },
+    {
+     "key": "body-v1/10dbc4a2/5",
+     "sample": 1289,
+     "priority": "12860021418090878555",
+     "cells": 15,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 13.103639149549476,
+     "crop": 13.037757983359592,
+     "shape": "c17efa5c07603fced02150f77c845f05f21b9edac5467b5167d109cadceda917",
+     "perimeter": 31.683658307418572,
+     "visible": 13.0377579833596
+    },
+    {
+     "key": "body-v1/10dbc4a2/43",
+     "sample": 148,
+     "priority": "12518158932173955103",
+     "cells": 104,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 9,
+     "observedMulti": 1,
+     "area": 42.59050368170825,
+     "crop": 41.55261789672985,
+     "shape": "947e07c254a565d9019b4556b6800e3da30662021e00dbe2926ed5b3994e22fb",
+     "perimeter": 54.78394222945966,
+     "visible": 41.55261789672983
+    },
+    {
+     "key": "body-v1/10dbc4a2/21",
+     "sample": 125,
+     "priority": "11406906154748624795",
+     "cells": 404,
+     "holes": 2,
+     "observedHoles": 2,
+     "multi": 33,
+     "observedMulti": 37,
+     "area": 211.94700081939197,
+     "crop": 211.94700081939203,
+     "shape": "5497d0fae5eb78fa57f1dc1bd12db1c315b1df58b3ea07cffbf71ed6007c84b4",
+     "perimeter": 188.23104078772226,
+     "visible": 211.94700081939195
+    },
+    {
+     "key": "body-v1/10dbc4a2/16",
+     "sample": 221,
+     "priority": "9792765185589848966",
+     "cells": 24,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 11.479723370219347,
+     "crop": 11.47972337021935,
+     "shape": "b3d1cec247939f919258057380ab8cb8abf31f68898b4104d9d5f670cf198bde",
+     "perimeter": 18.146491172891434,
+     "visible": 11.479723370219348
+    },
+    {
+     "key": "body-v1/10dbc4a2/4",
+     "sample": 669,
+     "priority": "8512760223429048772",
+     "cells": 187,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 13,
+     "observedMulti": 13,
+     "area": 178.94582571378933,
+     "crop": 157.37132680942042,
+     "shape": "f57ef5cc9b319335fbe3a8a542cc3401369c706061b4007ad957a3cb12139a9f",
+     "perimeter": 107.60236286139735,
+     "visible": 157.3713268094204
+    },
+    {
+     "key": "body-v1/10dbc4a2/17",
+     "sample": 1148,
+     "priority": "6759672181534801573",
+     "cells": 169,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 10,
+     "observedMulti": 6,
+     "area": 160.03651105413994,
+     "crop": 160.03651105413994,
+     "shape": "a3967bfcea436845e65c02bb3abb6e115f33f7cc84d2ee888cca5aeb8542bfb4",
+     "perimeter": 102.60184126264498,
+     "visible": 128.47788676451822
+    },
+    {
+     "key": "body-v1/10dbc4a2/10",
+     "sample": 148,
+     "priority": "5379513652158977715",
+     "cells": 104,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 13,
+     "observedMulti": 1,
+     "area": 42.59050368170827,
+     "crop": 42.59050368170827,
+     "shape": "b131ef6d8dc10aab2d0cfd394071bea5f6e2890eeaf82beb1ecad66b9dc56a56",
+     "perimeter": 56.18577649120114,
+     "visible": 40.25073448127501
+    }
+   ],
+   "paths": [
+    {
+     "key": "body-v1/10dbc4a2/2/7238",
+     "profiles": [
+      7238,
+      6878,
+      6518
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7237",
+     "profiles": [
+      7237,
+      6877,
+      6517
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7234",
+     "profiles": [
+      7234,
+      6874,
+      6514
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7231",
+     "profiles": [
+      7231,
+      6871,
+      6511
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/6864",
+     "profiles": [
+      6864,
+      6504,
+      6144
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7232",
+     "profiles": [
+      7232,
+      6872,
+      6512
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/6866",
+     "profiles": [
+      6866,
+      6506,
+      6146
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/6868",
+     "profiles": [
+      6868,
+      6508,
+      6148
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7236",
+     "profiles": [
+      7236,
+      6876,
+      6516
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/6867",
+     "profiles": [
+      6867,
+      6507,
+      6147
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7233",
+     "profiles": [
+      7233,
+      6873,
+      6513
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/6865",
+     "profiles": [
+      6865,
+      6505,
+      6145
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7229",
+     "profiles": [
+      7229,
+      6869,
+      6509
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/2/7235",
+     "profiles": [
+      7235,
+      6875,
+      6515
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/22/38822",
+     "profiles": [
+      38822,
+      38462,
+      38102,
+      37742,
+      37382,
+      37022,
+      36662
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/43/8138",
+     "profiles": [
+      8138,
+      7778,
+      7418,
+      7058,
+      6698,
+      6338,
+      5978,
+      5618,
+      5258,
+      4898,
+      4538,
+      4178,
+      3818,
+      3458,
+      3098,
+      2738
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/43/7774",
+     "profiles": [
+      7774,
+      7414,
+      7054,
+      6694,
+      6334,
+      5974,
+      5614,
+      5254,
+      4894,
+      4534,
+      4174,
+      3814,
+      3454,
+      3094,
+      2734
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/43/7776",
+     "profiles": [
+      7776,
+      7416,
+      7056,
+      6696,
+      6336,
+      5976,
+      5616,
+      5256,
+      4896,
+      4536,
+      4176,
+      3816,
+      3456,
+      3096,
+      2736
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/43/7412",
+     "profiles": [
+      7412,
+      7052,
+      6692,
+      6332,
+      5972,
+      5612,
+      5252,
+      4892,
+      4532,
+      4172,
+      3812,
+      3452,
+      3092,
+      2732
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/43/7046",
+     "profiles": [
+      7046,
+      6686,
+      6326,
+      5966,
+      5606,
+      5246,
+      4886,
+      4526,
+      4166,
+      3806,
+      3446,
+      3086
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/43/7050",
+     "profiles": [
+      7050,
+      6690,
+      6330,
+      5970,
+      5610,
+      5250,
+      4890,
+      4530,
+      4170,
+      3810,
+      3450,
+      3090
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/21/6372",
+     "profiles": [
+      6372,
+      6012,
+      5652,
+      5292,
+      4932,
+      4572,
+      4212,
+      3852,
+      3492,
+      3132,
+      2772
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/21/6739",
+     "profiles": [
+      6739,
+      6379,
+      6019,
+      5659,
+      5299,
+      4939,
+      4579,
+      4219,
+      3859,
+      3499,
+      3139,
+      2779
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/21/6736",
+     "profiles": [
+      6736,
+      6376,
+      6016,
+      5656,
+      5296,
+      4936,
+      4576,
+      4216,
+      3856,
+      3496,
+      3136,
+      2776
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/16/11123",
+     "profiles": [
+      11123,
+      11483,
+      11843,
+      12203,
+      12563,
+      12923
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/16/11125",
+     "profiles": [
+      11125,
+      11485,
+      11845,
+      12205,
+      12565,
+      12925
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/4/30415",
+     "profiles": [
+      30415,
+      30775
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/4/30417",
+     "profiles": [
+      30417,
+      30777,
+      31137
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/17/36682",
+     "profiles": [
+      36682,
+      36683,
+      36684
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/17/38822",
+     "profiles": [
+      38822,
+      38462,
+      38102,
+      37742,
+      37382,
+      37022,
+      36662
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/17/37042",
+     "profiles": [
+      37042,
+      37043,
+      37044
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/7773",
+     "profiles": [
+      7773,
+      7413,
+      7053,
+      6693,
+      6333,
+      5973,
+      5613,
+      5253,
+      4893,
+      4533,
+      4173,
+      3813,
+      3453,
+      3093,
+      2733
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/7774",
+     "profiles": [
+      7774,
+      7414,
+      7054,
+      6694,
+      6334,
+      5974,
+      5614,
+      5254,
+      4894,
+      4534,
+      4174,
+      3814,
+      3454,
+      3094,
+      2734
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/8138",
+     "profiles": [
+      8138,
+      7778,
+      7418,
+      7058,
+      6698,
+      6338,
+      5978,
+      5618,
+      5258,
+      4898,
+      4538,
+      4178,
+      3818,
+      3458,
+      3098,
+      2738
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/7412",
+     "profiles": [
+      7412,
+      7052,
+      6692,
+      6332,
+      5972,
+      5612,
+      5252,
+      4892,
+      4532,
+      4172,
+      3812,
+      3452,
+      3092,
+      2732
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/7046",
+     "profiles": [
+      7046,
+      6686,
+      6326,
+      5966,
+      5606,
+      5246,
+      4886,
+      4526,
+      4166,
+      3806,
+      3446,
+      3086
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/7777",
+     "profiles": [
+      7777,
+      7417,
+      7057,
+      6697,
+      6337,
+      5977,
+      5617,
+      5257,
+      4897,
+      4537,
+      4177,
+      3817,
+      3457,
+      3097,
+      2737
+     ]
+    },
+    {
+     "key": "body-v1/10dbc4a2/10/7050",
+     "profiles": [
+      7050,
+      6690,
+      6330,
+      5970,
+      5610,
+      5250,
+      4890,
+      4530,
+      4170,
+      3810,
+      3450,
+      3090
+     ]
+    }
+   ],
+   "excluded": {
+    "sharedRecord": 10,
+    "clip": 10,
+    "occupied": 30
+   },
+   "water": {
+    "approved": {
+     "h": 0.0848981908764168,
+     "load": 1.7763568394002505e-15,
+     "water": -2.0816681711721685e-16,
+     "field": "4d078bbb79decdb1ecdc4c84d061f39678076aa510cc03441470a588890b7cff",
+     "lowH": 0.06725661537228234,
+     "highH": 0.0977154674135409,
+     "input": "a93473ca16badbcaf05a6677ff9347f3bd213b31144c6af28f0b73269a614d96"
+    },
+    "center": {
+     "h": 0.17451357341565002,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "f4c3620db04ec90c5d6ed4111111d5de28acf753d368dda38778e58d64c16fca",
+     "lowH": 0.14906040172161247,
+     "highH": 0.18757514880762816,
+     "input": "f73667ac5866e90ab56d50df3d50efc0a1d38afbf57bb53911cb11d9c0a3d352"
+    },
+    "wide": {
+     "h": 0.08422925196140534,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "b3c2a3e35ad46e717163056f4971e9f436ff98c01dd108d77bdbd038f71c0891",
+     "lowH": 0.06663534198597836,
+     "highH": 0.09694026902082735,
+     "input": "aea41d26af95e1974bcbb549c8d84be224c6ec7eff1f5b3ef2bb8755c8c0e959"
+    },
+    "coarse": {
+     "h": 0.08784933893526523,
+     "load": 1.7763568394002505e-15,
+     "water": 2.7755575615628914e-17,
+     "field": "c70d4663241466c8f6245cbb6ec23d301958a0a9e2b015ffbe42b1379c41ca70",
+     "lowH": 0.07041005225132727,
+     "highH": 0.10038969736932243,
+     "input": "87a70bcff78bb505b7a6abc1b6840356b77dfd51b6bf920b6726b048c73462bb"
+    },
+    "fine": {
+     "h": 0.08262502464143273,
+     "load": 1.7763568394002505e-15,
+     "water": -6.938893903907228e-17,
+     "field": "092a41cddfb4ea70ff1eae8a4bbe06784fd9d8de362c618ce4c2e1c1ae37a604",
+     "lowH": 0.0649462631175969,
+     "highH": 0.09551580796261054,
+     "input": "97d8bc87f6025fc87486c5a7fd577dee0e016bcc08cd176cb083fa2dcfea7959"
+    },
+    "cores": {
+     "h": 0.08121807832203234,
+     "load": 1.7763568394002505e-15,
+     "water": 1.942890293094024e-16,
+     "field": "44b669b02210f2b482cf7de36afcca60a4ea90079bc7d439b6185e1d23852bd3",
+     "lowH": 0.06398589357732627,
+     "highH": 0.09384064691554084,
+     "input": "c9e97262b6ee3035f05a238b2be842c234408b8fceed1e7820efbe08b2f9e023"
+    },
+    "grouped": {
+     "h": 0.08031831139473772,
+     "load": 1.7763568394002505e-15,
+     "water": 2.498001805406602e-16,
+     "field": "be13ef98db07bddddd6f989b7835bd908d10b82989acaa454833fb7ac291c195",
+     "lowH": 0.06316056904254093,
+     "highH": 0.09290098320023715,
+     "input": "e9ffb8ca5721c9bbac6671e8053eab54ae82be5d77bd567a800332fda46e4912"
+    },
+    "removed": {
+     "h": 0.07750675219853749,
+     "load": 1.7763568394002505e-15,
+     "water": -4.163336342344337e-17,
+     "field": "0c071811a530e30af15e46994a0a3beb11aacd886a09ee7a71a01c2157f5286f",
+     "lowH": 0.061134744211585906,
+     "highH": 0.08941715997617311,
+     "input": "407ec087759ad1105712843769c8e8fc2ce707f3049684fe07a8c2bc559765ac"
+    },
+    "restore": {
+     "h": 0.0848981908764168,
+     "load": 1.7763568394002505e-15,
+     "water": -2.0816681711721685e-16,
+     "field": "4d078bbb79decdb1ecdc4c84d061f39678076aa510cc03441470a588890b7cff",
+     "lowH": 0.06725661537228234,
+     "highH": 0.0977154674135409,
+     "input": "a93473ca16badbcaf05a6677ff9347f3bd213b31144c6af28f0b73269a614d96"
+    }
+   }
+  },
+  {
+   "seed": 1168653571,
+   "key": 2760148923,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2093288746,
+    "curvature": 1.487381766198059,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08530077094596968
+   },
+   "removed": "body-v1/a48487bb/4",
+   "invalid": 13,
+   "resolution": 2.6290081223123707e-13,
+   "layerZeros": [
+    139,
+    1118,
+    1645,
+    0,
+    0,
+    0
+   ],
+   "emptySediment": 139,
+   "priorZeros": 0,
+   "parts": 1849,
+   "states": {
+    "approved": {
+     "area": [
+      544.8597813566276,
+      12.012069123321805,
+      2404.156129825047
+     ],
+     "projection": 3.667454721035125e-15,
+     "errors": {
+      "area": 1.3073986337985843e-12,
+      "profiles": 7.958078640513122e-13,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 5,
+     "hidden": 5,
+     "edges": 340,
+     "rmsT": 11.930534782417991,
+     "meanT": 14.077504289916563,
+     "meanMass": 40.02386828288663,
+     "meanRho": 2.8744507834006274,
+     "zeroSed": 13,
+     "layerHash": "6b7fa1d15ad38ecdc9fb0550eb96dbcc9292055275eebedef5336ed88d2237b8",
+     "weights": "c6d14dd880bea941ab2bfe1a06abafe2586a007081cf2d8cee140bc42e31265c"
+    },
+    "center": {
+     "area": [
+      0.7489462147852348,
+      0.0,
+      240.96762360603083
+     ],
+     "projection": 9.539769389469002e-16,
+     "errors": {
+      "area": 8.526512829121202e-14,
+      "profiles": 2.1316282072803006e-14,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 0,
+     "hidden": 1,
+     "edges": 0,
+     "rmsT": 1.6577703629632774,
+     "meanT": 7.7016492706403765,
+     "meanMass": 22.307177033170053,
+     "meanRho": 2.902746691880028,
+     "zeroSed": 3,
+     "layerHash": "ca3069da31255b0d613ca1103b6eaa83757dc213f37132a17edfc30bcdc601ea",
+     "weights": "8ccc2a04519e405575824dc4557c0388db7097da517e0bfb7f0a60becf61e566"
+    },
+    "wide": {
+     "area": [
+      556.0345556913924,
+      12.01206912332181,
+      2503.953375185285
+     ],
+     "projection": 4.072970034243576e-15,
+     "errors": {
+      "area": 1.8189894035458565e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "fragments": 6,
+     "hidden": 3,
+     "edges": 422,
+     "rmsT": 11.939201245318426,
+     "meanT": 13.96431130055438,
+     "meanMass": 39.70488481115373,
+     "meanRho": 2.875002269556358,
+     "zeroSed": 36,
+     "layerHash": "36ba75e6bd27f569c58593b715063eddbbbb77cf6ed539e6f7c9653e3ccaf36b",
+     "weights": "bd012badecaf3a446c6062408256f8d2ef27ddf6c5677263fcda8131b6f3172e"
+    },
+    "coarse": {
+     "area": [
+      544.8597813566273,
+      12.012069123321808,
+      2404.1561298250476
+     ],
+     "projection": 1.3633300367353826e-15,
+     "errors": {
+      "area": 1.4495071809506044e-12,
+      "profiles": 5.684341886080801e-13,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 4,
+     "hidden": 7,
+     "edges": 117,
+     "rmsT": 11.203133049350118,
+     "meanT": 14.077504289916563,
+     "meanMass": 40.02386828288663,
+     "meanRho": 2.870355535935232,
+     "zeroSed": 0,
+     "layerHash": "123c883dd6751061a042373ddb557a2c2e9e03471c3279273789aa5f1ef08573",
+     "weights": "faeca021786c0688391f1955316c85c7a2507d39f0e0944f66bba5a58e008bb4"
+    },
+    "fine": {
+     "area": [
+      544.8597813566276,
+      12.01206912332186,
+      2404.1561298250494
+     ],
+     "projection": 1.5811179966248413e-14,
+     "errors": {
+      "area": 1.6768808563938364e-12,
+      "profiles": 1.3642420526593924e-12,
+      "thickness": 2.4424906541753444e-15,
+      "mass": 2.6645352591003757e-15
+     },
+     "fragments": 6,
+     "hidden": 0,
+     "edges": 913,
+     "rmsT": 12.451028109029304,
+     "meanT": 14.077504289916602,
+     "meanMass": 40.023868282886745,
+     "meanRho": 2.8772049817779752,
+     "zeroSed": 257,
+     "layerHash": "900b63a543b0dd0b68e0402084e41fb5d122363cc7e338dafd9b153ae5753feb",
+     "weights": "f3b0753e76649457e290a26f8d0dbe02233c0989b4690473350ef515727ce32d"
+    },
+    "cores": {
+     "area": [
+      544.8597813566276,
+      0.0,
+      2416.168198948369
+     ],
+     "projection": 3.219371357168045e-15,
+     "errors": {
+      "area": 1.5916157281026244e-12,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 5.551115123125783e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 4,
+     "hidden": 5,
+     "edges": 322,
+     "rmsT": 11.893270100489143,
+     "meanT": 13.971232371196425,
+     "meanMass": 39.72888926176248,
+     "meanRho": 2.87502088547604,
+     "zeroSed": 14,
+     "layerHash": "f4a347fe6d1a6fc58eb66c03b71ada0f1f5d4d4ecd39ab193d2d2f0448b0df82",
+     "weights": "f726b6c6a8678f3ce56bb7c5fd58d759aa585dae533fc2aa84086c3f6aca1cbe"
+    },
+    "removed": {
+     "area": [
+      313.886694229212,
+      5.787961169048948,
+      2641.3533249067345
+     ],
+     "projection": 2.7821086703702053e-15,
+     "errors": {
+      "area": 2.7284841053187847e-12,
+      "profiles": 1.0231815394945443e-12,
+      "thickness": 0.0,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 5,
+     "hidden": 4,
+     "edges": 256,
+     "rmsT": 9.202173377066238,
+     "meanT": 11.36882950086201,
+     "meanMass": 32.533318065057706,
+     "meanRho": 2.8847506580489397,
+     "zeroSed": 16,
+     "layerHash": "7bb75f82f2592b1df6a683ac083b3158e30493d08927b1dbdc6b2634f48964b2",
+     "weights": "bc38406ab55a81d337d8360c245a73285158d67550348e4d3491045beb3b0068"
+    },
+    "restore": {
+     "area": [
+      544.8597813566276,
+      12.012069123321805,
+      2404.156129825047
+     ],
+     "projection": 3.667454721035125e-15,
+     "errors": {
+      "area": 1.3073986337985843e-12,
+      "profiles": 7.958078640513122e-13,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 5,
+     "hidden": 5,
+     "edges": 340,
+     "rmsT": 11.930534782417991,
+     "meanT": 14.077504289916563,
+     "meanMass": 40.02386828288663,
+     "meanRho": 2.8744507834006274,
+     "zeroSed": 13,
+     "layerHash": "6b7fa1d15ad38ecdc9fb0550eb96dbcc9292055275eebedef5336ed88d2237b8",
+     "weights": "c6d14dd880bea941ab2bfe1a06abafe2586a007081cf2d8cee140bc42e31265c"
+    }
+   },
+   "hash": "e17b3f39f18496cc76ea7ca600fb0bb7750c833ac0e93d9c4639bd3d46e7bff7",
+   "origins": [
+    {
+     "key": "body-v1/a48487bb/3",
+     "sample": 154,
+     "priority": "17166790960271241361",
+     "cells": 111,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 5,
+     "observedMulti": 2,
+     "area": 50.39088408984923,
+     "crop": 50.39088408984922,
+     "shape": "6fd2c6a0500445a36d010f9b41f0acd3a42a82b6c16d5b15fede545e1f50a308",
+     "perimeter": 46.503738398228755,
+     "visible": 50.39088408984922
+    },
+    {
+     "key": "body-v1/a48487bb/45",
+     "sample": 1192,
+     "priority": "16340351052594130436",
+     "cells": 119,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 14,
+     "observedMulti": 2,
+     "area": 108.94499224610043,
+     "crop": 108.94499224610036,
+     "shape": "d32aa50744aaf834b11063431d6066e69d16f41f39de967d8319df35b962078d",
+     "perimeter": 96.84608824988642,
+     "visible": 108.94499224610038
+    },
+    {
+     "key": "body-v1/a48487bb/7",
+     "sample": 1232,
+     "priority": "15584423496791572577",
+     "cells": 41,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 0,
+     "area": 37.3716641553965,
+     "crop": 18.33872128754859,
+     "shape": "6715c8da9125ff79302ea19df38a622bec7da5f922ebb6dbda364a8aa3141dc6",
+     "perimeter": 37.68446790125033,
+     "visible": 18.33872128754859
+    },
+    {
+     "key": "body-v1/a48487bb/43",
+     "sample": 1121,
+     "priority": "15357245366834363087",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.9862730832609328,
+     "crop": 0.9862730832609328,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 3.9725458183861346,
+     "visible": 0.9592217506770695
+    },
+    {
+     "key": "body-v1/a48487bb/41",
+     "sample": 1231,
+     "priority": "13064593457057014572",
+     "cells": 20,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 18.662416463133503,
+     "crop": 11.127203311601374,
+     "shape": "3b6f13d7ff2ce29060242630c5bd19a6e149568bc91a1d872ba3f57de441f9c6",
+     "perimeter": 21.422661218481814,
+     "visible": 5.379572939484553
+    },
+    {
+     "key": "body-v1/a48487bb/22",
+     "sample": 638,
+     "priority": "11809544938282482606",
+     "cells": 65,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 7,
+     "observedMulti": 2,
+     "area": 59.722610174997854,
+     "crop": 57.55035073236422,
+     "shape": "e71644739a39cc718a07f0baee84010ed693de545f682d2e3f2293f68cac34b1",
+     "perimeter": 56.278347064440354,
+     "visible": 52.90668944075918
+    },
+    {
+     "key": "body-v1/a48487bb/4",
+     "sample": 120,
+     "priority": "11632235834718501733",
+     "cells": 569,
+     "holes": 2,
+     "observedHoles": 2,
+     "multi": 33,
+     "observedMulti": 30,
+     "area": 234.4219318543094,
+     "crop": 234.42193185430926,
+     "shape": "64fe25b61b10582d87fedf0a081fa25b7af11a1be5613c76d85d7e8bb175f8fd",
+     "perimeter": 138.819975199811,
+     "visible": 234.42193185430935
+    },
+    {
+     "key": "body-v1/a48487bb/48",
+     "sample": 650,
+     "priority": "10661144877295864226",
+     "cells": 11,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 10.050926172459134,
+     "crop": 10.050926172459132,
+     "shape": "ee0af58816eb55c2d887cfeede2aa03a53476a86885cbf81b128e33837cb3d51",
+     "perimeter": 17.20225379368963,
+     "visible": 9.150045889043657
+    },
+    {
+     "key": "body-v1/a48487bb/44",
+     "sample": 468,
+     "priority": "10603672943375679239",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.7489462147852355,
+     "crop": 0.7489462147852355,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 3.49788605688969,
+     "visible": 0.7489462147852354
+    },
+    {
+     "key": "body-v1/a48487bb/16",
+     "sample": 1016,
+     "priority": "10232363126812995899",
+     "cells": 26,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 0,
+     "area": 25.880627934525165,
+     "crop": 25.880627934525165,
+     "shape": "4744f1fec6a79ba974a74cd7a9cde1c33bc532beafb11584041b0560c9e732fe",
+     "perimeter": 41.76699121238119,
+     "visible": 25.88062793452516
+    },
+    {
+     "key": "body-v1/a48487bb/37",
+     "sample": 698,
+     "priority": "9634882679989063104",
+     "cells": 7,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 6.5310352108475405,
+     "crop": 6.5310352108475405,
+     "shape": "15ae010ad27690f1117f8d210933f755cc04a42391072db3fb4bb5e48acaae73",
+     "perimeter": 13.964100451968465,
+     "visible": 6.531035210847541
+    },
+    {
+     "key": "body-v1/a48487bb/40",
+     "sample": 1152,
+     "priority": "9524549527818665997",
+     "cells": 3,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 2.9167765466940634,
+     "crop": 2.9167765466940625,
+     "shape": "736b1498d473d9f6862da1f2667bce8b8ce6ba47cf696fe08995beb57ba92e49",
+     "perimeter": 9.172949182389585,
+     "visible": 0.4555057754747085
+    },
+    {
+     "key": "body-v1/a48487bb/10",
+     "sample": 222,
+     "priority": "6487539684064874197",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.4461921498136032,
+     "crop": 0.4461921498136032,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 2.892370241531304,
+     "visible": 0.4461921498136032
+    },
+    {
+     "key": "body-v1/a48487bb/51",
+     "sample": 815,
+     "priority": "6482278052750713204",
+     "cells": 34,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 3,
+     "observedMulti": 0,
+     "area": 33.465558719767564,
+     "crop": 17.633963301420263,
+     "shape": "9599289a65f4d4e61992d83c9a593d03def831b5565b2cea6ef160105f96a2a5",
+     "perimeter": 47.04118042745992,
+     "visible": 17.633963301420263
+    },
+    {
+     "key": "body-v1/a48487bb/34",
+     "sample": 193,
+     "priority": "6175597066365094111",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.3987440078648256,
+     "crop": 0.39874400786482567,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 2.797472753162151,
+     "visible": 0.39874400786482567
+    },
+    {
+     "key": "body-v1/a48487bb/29",
+     "sample": 188,
+     "priority": "5211205859559504467",
+     "cells": 45,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 6,
+     "observedMulti": 0,
+     "area": 20.887935128217414,
+     "crop": 18.084975931820733,
+     "shape": "e0f0aa89a5f4d483c3ed8378b608a6c2a1977c21cff58036b8ca4ded75ec7c11",
+     "perimeter": 48.9130676318453,
+     "visible": 18.084975931820743
+    },
+    {
+     "key": "body-v1/a48487bb/54",
+     "sample": 1276,
+     "priority": "2016442019121093398",
+     "cells": 118,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 6,
+     "observedMulti": 1,
+     "area": 104.98673300401067,
+     "crop": 2.9775815181064216,
+     "shape": "d0e4338d56cdf5c56aaa9ea77a76491cff66b746aa54fe3c3be59c803a305774",
+     "perimeter": 71.69341761587359,
+     "visible": 2.9775815181064207
+    },
+    {
+     "key": "body-v1/a48487bb/46",
+     "sample": 619,
+     "priority": "1490308298729807836",
+     "cells": 5,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 4.4186106416198,
+     "crop": 4.418610641619801,
+     "shape": "551bfaf56f5aaff39751aac125fe8c0e1aae384ed41306aa13480c48f9a95e83",
+     "perimeter": 9.87691519048612,
+     "visible": 2.384924148961728
+    }
+   ],
+   "paths": [
+    {
+     "key": "body-v1/a48487bb/41/39541",
+     "profiles": [
+      39541,
+      39181,
+      38821,
+      38461,
+      38101,
+      37741,
+      37381
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/4/6054",
+     "profiles": [
+      6054,
+      5694,
+      5334,
+      4974,
+      4614,
+      4254
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/4/6427",
+     "profiles": [
+      6427,
+      6067,
+      5707,
+      5347,
+      4987,
+      4627,
+      4267
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/4/6065",
+     "profiles": [
+      6065,
+      5705,
+      5345,
+      4985,
+      4625
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/4/6064",
+     "profiles": [
+      6064,
+      5704,
+      5344,
+      4984,
+      4624
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/4/6419",
+     "profiles": [
+      6419,
+      6059,
+      5699,
+      5339,
+      4979,
+      4619,
+      4259
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/4/6428",
+     "profiles": [
+      6428,
+      6068,
+      5708,
+      5348,
+      4988,
+      4628,
+      4268
+     ]
+    },
+    {
+     "key": "body-v1/a48487bb/51/30060",
+     "profiles": [
+      30060,
+      30420,
+      30780
+     ]
+    }
+   ],
+   "excluded": {
+    "sharedRecord": 1,
+    "clip": 5,
+    "occupied": 10
+   },
+   "water": {
+    "approved": {
+     "h": 0.07642594452028875,
+     "load": 1.7763568394002505e-15,
+     "water": -5.551115123125783e-17,
+     "field": "86490648f8faef966f22cc8474aef32111759d6070cc8a2a80051e2195de8754",
+     "lowH": 0.06012911956637659,
+     "highH": 0.08902687836916108,
+     "input": "df4de88123f80474d26509f8986665144786bea7dd0f014c17d32bc6308e7c2c"
+    },
+    "center": {
+     "h": 0.057254910527870045,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "6535a4e44970dda51646eec43336e222fab57b51f63f6fd157fec9450b6e53dc",
+     "lowH": 0.044300106900513635,
+     "highH": 0.06746515346360368,
+     "input": "f38dae710f7569f22d7c1d3894dac4467c913fa390f0546eff71550cd4a19e2f"
+    },
+    "wide": {
+     "h": 0.07583967500353186,
+     "load": 1.7763568394002505e-15,
+     "water": -1.249000902703301e-16,
+     "field": "558a63ab0e35ea40d62b58debe9670b3fe6ee6f24d872bb3b62feea5ee323b41",
+     "lowH": 0.0596299381908462,
+     "highH": 0.08840716448822479,
+     "input": "72c440bffa318361eb9730623e3ceb475aec0a358c510540bc535c52238fffdd"
+    },
+    "coarse": {
+     "h": 0.07871839757081338,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "3740998164395c2bffa63021964cd7577c693811884915f9a2f6b7fd7cd9c908",
+     "lowH": 0.06236957815307629,
+     "highH": 0.09119315355054915,
+     "input": "350b0bd570576ad9b5ab2b7b9d8ae2014ce3bbfcf8fc67ce7b26e5de9f42c0a3"
+    },
+    "fine": {
+     "h": 0.0747351926694968,
+     "load": 1.7763568394002505e-15,
+     "water": 9.71445146547012e-17,
+     "field": "06bebfa2e1c00e3963b9e77e06cfa0bdb7c4af7432cc7ecd29746dd0246dcc4b",
+     "lowH": 0.05847680985398024,
+     "highH": 0.08736695014139043,
+     "input": "a161969c026bc6e50830928c6ced936fb937a4f8fc3319bce9ffef403c1d4465"
+    },
+    "cores": {
+     "h": 0.07590863371269567,
+     "load": 1.7763568394002505e-15,
+     "water": 8.326672684688674e-17,
+     "field": "783e7458047a3ffaeb2dab3786b27cf0f14e09c0cdb7ef91b788b2650641402b",
+     "lowH": 0.05968655126753994,
+     "highH": 0.0884828893332917,
+     "input": "993a1db9cd9e4a77b06f0769f68cc03405054cce59447f6b7d2d9c7c2cba9b22"
+    },
+    "grouped": {
+     "h": 0.07608577926255003,
+     "load": 1.7763568394002505e-15,
+     "water": -4.163336342344337e-17,
+     "field": "1e9c2782e768996e53712523bcfb25243403aa6c3433ade6261962a3b366ec61",
+     "lowH": 0.05997779347161813,
+     "highH": 0.08862228688118373,
+     "input": "4396fe17eef650272fb5c132e137aca44ecff7cabc1d62679ababd5464b0da0a"
+    },
+    "removed": {
+     "h": 0.06842268224157103,
+     "load": 1.7763568394002505e-15,
+     "water": -5.551115123125783e-17,
+     "field": "2f88cda004204d127e5190c7d970801e448b43860f2ac4225483475011dfd7f1",
+     "lowH": 0.053611942649755655,
+     "highH": 0.07995602598575505,
+     "input": "9626f71dbf6d020d7bd0cc95bc689e90b01c382e5b56f23b2f456e1750f64f37"
+    },
+    "restore": {
+     "h": 0.07642594452028875,
+     "load": 1.7763568394002505e-15,
+     "water": -5.551115123125783e-17,
+     "field": "86490648f8faef966f22cc8474aef32111759d6070cc8a2a80051e2195de8754",
+     "lowH": 0.06012911956637659,
+     "highH": 0.08902687836916108,
+     "input": "df4de88123f80474d26509f8986665144786bea7dd0f014c17d32bc6308e7c2c"
+    }
+   }
+  },
+  {
+   "seed": 1541067307,
+   "key": 1681792215,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1832698824,
+    "curvature": 1.4267084469149607,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08326990574289536
+   },
+   "removed": "body-v1/643e1cd7/9",
+   "invalid": 13,
+   "resolution": 2.7711166694643907e-13,
+   "layerZeros": [
+    230,
+    1699,
+    2616,
+    0,
+    0,
+    0
+   ],
+   "emptySediment": 230,
+   "priorZeros": 1,
+   "parts": 2802,
+   "states": {
+    "approved": {
+     "area": [
+      1099.258555821573,
+      21.73323290692668,
+      1840.0361915764981
+     ],
+     "projection": 4.082462901393722e-15,
+     "errors": {
+      "area": 1.5916157281026244e-12,
+      "profiles": 1.1937117960769683e-12,
+      "thickness": 7.771561172376096e-16,
+      "mass": 5.551115123125783e-16
+     },
+     "fragments": 7,
+     "hidden": 1,
+     "edges": 431,
+     "rmsT": 14.192584425350327,
+     "meanT": 19.881585833547117,
+     "meanMass": 56.20986570359567,
+     "meanRho": 2.8537901315654324,
+     "zeroSed": 3,
+     "layerHash": "f4244796b73f2c4bfd187ea6df9d18a799c1fecabe48e8106362ecf9bef7137a",
+     "weights": "868f1f9b4640282f5235cd2f14f1a887103bc103077c1d74e3aa7253a2b6e40c"
+    },
+    "center": {
+     "area": [
+      10.521442669708016,
+      1.3847806384745855,
+      229.81034651263343
+     ],
+     "projection": 1.2144548836381389e-15,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 3.552713678800501e-14,
+      "thickness": 4.440892098500626e-16,
+      "mass": 1.1102230246251565e-16
+     },
+     "fragments": 0,
+     "hidden": 1,
+     "edges": 9,
+     "rmsT": 5.982483625529599,
+     "meanT": 9.493884708784151,
+     "meanMass": 27.32876608035217,
+     "meanRho": 2.8957678877747473,
+     "zeroSed": 3,
+     "layerHash": "857d793330bcebf58294a83ab89883bcdabfb95d7205129fda719cdb852b98c6",
+     "weights": "c0d18739d032a8c339841c524d335e33d0362d4a03f399bdcb9cc9b5a7ed2e1d"
+    },
+    "wide": {
+     "area": [
+      1131.216670685365,
+      21.733232906926695,
+      1919.050096407708
+     ],
+     "projection": 3.6405105390487595e-15,
+     "errors": {
+      "area": 2.1032064978498966e-12,
+      "profiles": 6.252776074688882e-13,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 9,
+     "hidden": 2,
+     "edges": 536,
+     "rmsT": 14.2621350121078,
+     "meanT": 19.78551015984969,
+     "meanMass": 55.94242445565269,
+     "meanRho": 2.854472286199798,
+     "zeroSed": 11,
+     "layerHash": "b01e75cc0f2920749af0908455c2a57797da88cc0ade7278b498096362f4eb80",
+     "weights": "eda55936ebaa06a5b3be6dc35c4dea2931db62903e4c92e3578158a638bee7dc"
+    },
+    "coarse": {
+     "area": [
+      1099.258555821573,
+      21.73323290692669,
+      1840.0361915764975
+     ],
+     "projection": 2.6794546004847425e-15,
+     "errors": {
+      "area": 1.7053025658242404e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 7.771561172376096e-16,
+      "mass": 5.551115123125783e-16
+     },
+     "fragments": 5,
+     "hidden": 2,
+     "edges": 138,
+     "rmsT": 13.447437703703509,
+     "meanT": 19.881585833547117,
+     "meanMass": 56.20986570359567,
+     "meanRho": 2.8499269440429935,
+     "zeroSed": 0,
+     "layerHash": "217d4bccb3b2d57eb006bf63f209bb27058be36f3b557e30829ebf9c124224bf",
+     "weights": "21fc307fa7c35a65ea7af4723d8383b651be99aa8192c244f85f62f783b80efd"
+    },
+    "fine": {
+     "area": [
+      1099.2585558215721,
+      21.733232906926748,
+      1840.0361915764972
+     ],
+     "projection": 3.1410612156567886e-14,
+     "errors": {
+      "area": 2.2737367544323206e-12,
+      "profiles": 9.663381206337363e-13,
+      "thickness": 2.4424906541753444e-15,
+      "mass": 2.4424906541753444e-15
+     },
+     "fragments": 12,
+     "hidden": 0,
+     "edges": 1147,
+     "rmsT": 14.719185262065285,
+     "meanT": 19.881585833547177,
+     "meanMass": 56.209865703595845,
+     "meanRho": 2.8566465895539688,
+     "zeroSed": 90,
+     "layerHash": "273bced922bbcccce3996ee271319a79c1565b83fe38959c53b560af64fad2c6",
+     "weights": "c3b425968e3055175978c415b22b9ad24122fa76a8fd90ac5ffa2e810ff6c992"
+    },
+    "cores": {
+     "area": [
+      1099.258555821573,
+      0.0,
+      1861.769424483425
+     ],
+     "projection": 3.4557417789310873e-15,
+     "errors": {
+      "area": 1.5916157281026244e-12,
+      "profiles": 9.663381206337363e-13,
+      "thickness": 6.661338147750939e-16,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 7,
+     "hidden": 1,
+     "edges": 412,
+     "rmsT": 14.200820671745436,
+     "meanT": 19.677529528147428,
+     "meanMass": 55.65469690140395,
+     "meanRho": 2.8551877954469687,
+     "zeroSed": 3,
+     "layerHash": "25508806966359e4e0bb7b36f37fc52a75439df47858a9228b4cd0175e2551e2",
+     "weights": "f5181963f3c3499f961bb9d11d07c4533b4073ad6e65ca3535519cc2fac5e4d8"
+    },
+    "removed": {
+     "area": [
+      731.4970445694495,
+      24.682323072641445,
+      2204.8486126629073
+     ],
+     "projection": 3.7738762233940216e-15,
+     "errors": {
+      "area": 7.958078640513122e-13,
+      "profiles": 1.2505552149377763e-12,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 7,
+     "hidden": 1,
+     "edges": 409,
+     "rmsT": 12.704725250930576,
+     "meanT": 16.11516326846023,
+     "meanMass": 45.59756885459742,
+     "meanRho": 2.8593895775542375,
+     "zeroSed": 4,
+     "layerHash": "9f88824232b8141ffc300dc027db04890530c1fec9c1512235d9f66b0589b954",
+     "weights": "edf335c00214e41ab861d8cd069acfb42a2374c69f78f8d1c98d90b14ee4d8d0"
+    },
+    "restore": {
+     "area": [
+      1099.258555821573,
+      21.73323290692668,
+      1840.0361915764981
+     ],
+     "projection": 4.082462901393722e-15,
+     "errors": {
+      "area": 1.5916157281026244e-12,
+      "profiles": 1.1937117960769683e-12,
+      "thickness": 7.771561172376096e-16,
+      "mass": 5.551115123125783e-16
+     },
+     "fragments": 7,
+     "hidden": 1,
+     "edges": 431,
+     "rmsT": 14.192584425350327,
+     "meanT": 19.881585833547117,
+     "meanMass": 56.20986570359567,
+     "meanRho": 2.8537901315654324,
+     "zeroSed": 3,
+     "layerHash": "f4244796b73f2c4bfd187ea6df9d18a799c1fecabe48e8106362ecf9bef7137a",
+     "weights": "868f1f9b4640282f5235cd2f14f1a887103bc103077c1d74e3aa7253a2b6e40c"
+    }
+   },
+   "hash": "53bf546b834889afe6520128e8537d77756f234c2492b524759fd9c1d1b0889c",
+   "origins": [
+    {
+     "key": "body-v1/643e1cd7/33",
+     "sample": 113,
+     "priority": "17045744369279219374",
+     "cells": 56,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 1,
+     "area": 17.499522967088357,
+     "crop": 17.499522967088346,
+     "shape": "1ec339de32a18b340599aaed44025b3f33aa2cd9c81ea62c9ba4265ed9bf7852",
+     "perimeter": 24.507626748602526,
+     "visible": 17.49952296708835
+    },
+    {
+     "key": "body-v1/643e1cd7/27",
+     "sample": 131,
+     "priority": "17030764105502130593",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.3173006290651855,
+     "crop": 0.3173006290651855,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 2.6345839281218417,
+     "visible": 0.3173006290651855
+    },
+    {
+     "key": "body-v1/643e1cd7/10",
+     "sample": 98,
+     "priority": "15254536341196213008",
+     "cells": 123,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 12,
+     "observedMulti": 0,
+     "area": 44.168242428772956,
+     "crop": 44.16824242877296,
+     "shape": "2a4c3971b18cb4937f7869f8c844e77944b5b5030928986bbfadedcabfe84cb4",
+     "perimeter": 65.65713765785404,
+     "visible": 44.168242428772935
+    },
+    {
+     "key": "body-v1/643e1cd7/43",
+     "sample": 984,
+     "priority": "14864124748145518699",
+     "cells": 14,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 13.994416378733542,
+     "crop": 13.994416378733538,
+     "shape": "529ed54c24488ef2ab7d7ee5f549a4a2750bde0ab545c409107d59be0e7c4614",
+     "perimeter": 22.251555665451203,
+     "visible": 13.994416378733543
+    },
+    {
+     "key": "body-v1/643e1cd7/1",
+     "sample": 148,
+     "priority": "14382173331545180950",
+     "cells": 104,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 8,
+     "observedMulti": 1,
+     "area": 42.59050368170828,
+     "crop": 42.59050368170826,
+     "shape": "ef247028449a91715fca6b8aba80d1a76ecfd131249f635a287e7590fa60c85a",
+     "perimeter": 50.41557492062997,
+     "visible": 28.59062359158926
+    },
+    {
+     "key": "body-v1/643e1cd7/2",
+     "sample": 865,
+     "priority": "13604746979437528118",
+     "cells": 20,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 1,
+     "area": 19.76340422797117,
+     "crop": 8.788163808773248,
+     "shape": "e239d619289fb449ef1e1eaa90f01c2724510b5bad255b1fbdf02cbfb35fef9d",
+     "perimeter": 36.0674939057208,
+     "visible": 8.788163808773248
+    },
+    {
+     "key": "body-v1/643e1cd7/15",
+     "sample": 959,
+     "priority": "13190876560833184667",
+     "cells": 42,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 4,
+     "observedMulti": 2,
+     "area": 41.877661876443085,
+     "crop": 41.8776618764431,
+     "shape": "22fb53ed41da23631d3dfcf9e0cc595d3474509fbb6d8cbc629a86fb7d572a16",
+     "perimeter": 57.89248198510528,
+     "visible": 29.891183439113444
+    },
+    {
+     "key": "body-v1/643e1cd7/22",
+     "sample": 669,
+     "priority": "11564668855821884842",
+     "cells": 187,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 15,
+     "observedMulti": 13,
+     "area": 178.94582571378947,
+     "crop": 154.00194360410023,
+     "shape": "234c64e1c0d1f58c1f2e860afa092b7e76f8161b81425872de7e77b265cffc40",
+     "perimeter": 121.17282071460183,
+     "visible": 130.55896410017462
+    },
+    {
+     "key": "body-v1/643e1cd7/18",
+     "sample": 581,
+     "priority": "11155011291492557718",
+     "cells": 13,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 11.164034297605083,
+     "crop": 11.164034297605083,
+     "shape": "53e8cc3ef24e93e63796066b48773baed1a2e8500a008e81812ccc786f4d3de1",
+     "perimeter": 18.203342906572356,
+     "visible": 11.164034297605083
+    },
+    {
+     "key": "body-v1/643e1cd7/21",
+     "sample": 189,
+     "priority": "10172346464616761473",
+     "cells": 34,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 14.175064349481557,
+     "crop": 14.175064349481556,
+     "shape": "00709b14b4584ff4922909e352219d0c9a8fdff7c4d5c28ddf9ef13a3335a619",
+     "perimeter": 23.359288697867342,
+     "visible": 12.113679664830089
+    },
+    {
+     "key": "body-v1/643e1cd7/29",
+     "sample": 1195,
+     "priority": "9811433706720195130",
+     "cells": 22,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 20.637958939429875,
+     "crop": 20.63795893942988,
+     "shape": "a49540d8cb8d034a5bc0a223bea2b02ec74f72bb8a186d9caef651c9115fed98",
+     "perimeter": 32.55649946098179,
+     "visible": 20.637958939429875
+    },
+    {
+     "key": "body-v1/643e1cd7/39",
+     "sample": 86,
+     "priority": "8947530861202719275",
+     "cells": 1203,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 77,
+     "observedMulti": 93,
+     "area": 631.9869967294304,
+     "crop": 157.53639175335746,
+     "shape": "7af7eae34f7d4241daaa54eb03a968a17ff8b83b57b9236e37d0b96ecca4f19e",
+     "perimeter": 329.72756624382623,
+     "visible": 155.90213231678382
+    },
+    {
+     "key": "body-v1/643e1cd7/7",
+     "sample": 1305,
+     "priority": "8752120756217679000",
+     "cells": 23,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 20.173611042249895,
+     "crop": 20.173611042249895,
+     "shape": "bc11507209820926133d347ef72657026eaad1ba34f3dc3d6816435fc3def11f",
+     "perimeter": 24.698095828455397,
+     "visible": 16.94748452170114
+    },
+    {
+     "key": "body-v1/643e1cd7/37",
+     "sample": 387,
+     "priority": "7085084530656438625",
+     "cells": 7,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 1,
+     "area": 4.7928924598873275,
+     "crop": 4.602802135924239,
+     "shape": "3afd905b77d24afb03bdd4e790432416abeb4d181ea01e6a820bc9c4dc195c85",
+     "perimeter": 10.482467179568037,
+     "visible": 4.602802135924238
+    },
+    {
+     "key": "body-v1/643e1cd7/38",
+     "sample": 125,
+     "priority": "5915707928166000877",
+     "cells": 404,
+     "holes": 2,
+     "observedHoles": 2,
+     "multi": 26,
+     "observedMulti": 37,
+     "area": 211.9470008193919,
+     "crop": 211.947000819392,
+     "shape": "fdd37068db624206ec322533bdf380dbc2f96a29e0bb366105065783694424e6",
+     "perimeter": 158.39818477236287,
+     "visible": 182.22169995013843
+    },
+    {
+     "key": "body-v1/643e1cd7/5",
+     "sample": 620,
+     "priority": "4715155157088352259",
+     "cells": 26,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 3,
+     "observedMulti": 0,
+     "area": 23.10790838337317,
+     "crop": 23.107908383373164,
+     "shape": "0b4e44e5befaacfc84b063acda1f766090e3cd757bba8fec6f472331ea3bc2a8",
+     "perimeter": 36.97326136307705,
+     "visible": 23.10790838337317
+    },
+    {
+     "key": "body-v1/643e1cd7/36",
+     "sample": 1171,
+     "priority": "4482466115900441478",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.968135352315057,
+     "crop": 0.968135352315057,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 3.936269896067892,
+     "visible": 0.968135352315057
+    },
+    {
+     "key": "body-v1/643e1cd7/26",
+     "sample": 98,
+     "priority": "4143021519644425765",
+     "cells": 123,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 7,
+     "observedMulti": 0,
+     "area": 44.16824242877295,
+     "crop": 44.11466462625334,
+     "shape": "f76e54587cb3a0f50214e736b5557847996956161abf60620bf06a8300426ed9",
+     "perimeter": 58.889579841226656,
+     "visible": 43.95155922070167
+    },
+    {
+     "key": "body-v1/643e1cd7/31",
+     "sample": 120,
+     "priority": "3624242917561162680",
+     "cells": 569,
+     "holes": 2,
+     "observedHoles": 2,
+     "multi": 31,
+     "observedMulti": 30,
+     "area": 234.42193185430924,
+     "crop": 9.186133677085007,
+     "shape": "eab4d96ebc882ee1a268ba7c16faeefe1f12a0a6b3b678f061ae98fc0d78961a",
+     "perimeter": 141.40021758590527,
+     "visible": 8.639643916448078
+    },
+    {
+     "key": "body-v1/643e1cd7/9",
+     "sample": 551,
+     "priority": "1135924945530834055",
+     "cells": 776,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 48,
+     "observedMulti": 43,
+     "area": 730.7167113117663,
+     "crop": 477.9582711073311,
+     "shape": "3ae1a85cc67233df5065f993809b88941ad40cd76ce8761def91d6d21fb55796",
+     "perimeter": 319.8694122488455,
+     "visible": 377.1512146428037
+    }
+   ],
+   "paths": [
+    {
+     "key": "body-v1/643e1cd7/1/8139",
+     "profiles": [
+      8139,
+      7779,
+      7419,
+      7059,
+      6699,
+      6339,
+      5979,
+      5619,
+      5259,
+      4899,
+      4539,
+      4179,
+      3819,
+      3459,
+      3099,
+      2739
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/1/7775",
+     "profiles": [
+      7775,
+      7415,
+      7055,
+      6695,
+      6335,
+      5975,
+      5615,
+      5255,
+      4895,
+      4535,
+      4175,
+      3815,
+      3455,
+      3095,
+      2735
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/22/30417",
+     "profiles": [
+      30417,
+      30777,
+      31137
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/39/7604",
+     "profiles": [
+      7604,
+      7244,
+      6884,
+      6524
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/39/7605",
+     "profiles": [
+      7605,
+      7245,
+      6885,
+      6525
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/39/7311",
+     "profiles": [
+      7311,
+      6951,
+      6591
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/38/6736",
+     "profiles": [
+      6736,
+      6376,
+      6016,
+      5656,
+      5296,
+      4936,
+      4576,
+      4216,
+      3856,
+      3496,
+      3136,
+      2776
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/38/6371",
+     "profiles": [
+      6371,
+      6011,
+      5651,
+      5291,
+      4931,
+      4571,
+      4211,
+      3851,
+      3491,
+      3131,
+      2771
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/38/6377",
+     "profiles": [
+      6377,
+      6017,
+      5657,
+      5297,
+      4937,
+      4577,
+      4217,
+      3857,
+      3497,
+      3137,
+      2777
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/38/6739",
+     "profiles": [
+      6739,
+      6379,
+      6019,
+      5659,
+      5299,
+      4939,
+      4579,
+      4219,
+      3859,
+      3499,
+      3139,
+      2779
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/38/6375",
+     "profiles": [
+      6375,
+      6015,
+      5655,
+      5295,
+      4935,
+      4575,
+      4215,
+      3855,
+      3495,
+      3135,
+      2775
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/9/24284",
+     "profiles": [
+      24284,
+      24283,
+      24282
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/9/23924",
+     "profiles": [
+      23924,
+      23923,
+      23922
+     ]
+    },
+    {
+     "key": "body-v1/643e1cd7/9/30785",
+     "profiles": [
+      30785,
+      31145
+     ]
+    }
+   ],
+   "excluded": {
+    "sharedRecord": 36,
+    "occupied": 45,
+    "clip": 40
+   },
+   "water": {
+    "approved": {
+     "h": 0.10043049185765984,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-16,
+     "field": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+     "lowH": 0.08189785541891631,
+     "highH": 0.11843183805152727,
+     "input": "10757ae21ba8c640edffdd8b0bbda511b92897e290314ba2b4037dfa1cc61fb0"
+    },
+    "center": {
+     "h": 0.06160756815253437,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "a56b50ab01faa487d98ddde078242c45ad5c0c7e74cd6ee05e782087407ad8b3",
+     "lowH": 0.04934832908280458,
+     "highH": 0.07386698314543541,
+     "input": "c7d4b0b87524aa179939aca777a24207e0eeeba9907971f7f9f8dc890cfb6cd0"
+    },
+    "wide": {
+     "h": 0.0995137515350429,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "576819339cfe57a3a5221e3d7214f4ecb7913d7d01403820410d83957f8edbd6",
+     "lowH": 0.08113600603408509,
+     "highH": 0.1174759155718957,
+     "input": "e836c13f8ff218a1b5e2c4587ac4712b22abdc5779d56a730c02293b2f736264"
+    },
+    "coarse": {
+     "h": 0.10399553347978274,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "b6ab676d975d29cdcd5b74bbb5c1793247c6815ce54b15a98fb6a7990c8b8505",
+     "lowH": 0.08578285374849015,
+     "highH": 0.12148804402472928,
+     "input": "6715c3cd48b74e8f9d701e77e293f3dd65f9921e9f60e4f7aa52663870a770d8"
+    },
+    "fine": {
+     "h": 0.0977158391826998,
+     "load": 1.7763568394002505e-15,
+     "water": 3.469446951953614e-16,
+     "field": "ab81da348cd52d3120600a891cf540f1e409f04284c5fcd40cb6ee4cc6d896d3",
+     "lowH": 0.07917182588510009,
+     "highH": 0.11601600536977187,
+     "input": "9625d5334f1722dd868935949460fd4214242584042d88a0c7457117e02e5c70"
+    },
+    "cores": {
+     "h": 0.09895597823342674,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-16,
+     "field": "f2dede1b353a90b90c6dfb914b95e3ca62c21622e212951352ca6c0687a71f53",
+     "lowH": 0.08060874678070797,
+     "highH": 0.11683827968684384,
+     "input": "00035aa553b61ceed5669859aec5b210dad190acdf54182f03712123097b9c20"
+    },
+    "grouped": {
+     "h": 0.09830786839728631,
+     "load": 1.7763568394002505e-15,
+     "water": 2.3592239273284576e-16,
+     "field": "65364cf96dfb3e17890cf8650af5382c684bfcaee79e11eee8e373b68e683a7f",
+     "lowH": 0.08000787616313601,
+     "highH": 0.11622019319455053,
+     "input": "e5170053635a407f0897e90879b9a30d5f31f341ea7cd0cd99c86cb22693d5f0"
+    },
+    "removed": {
+     "h": 0.08424932055992002,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-16,
+     "field": "8631137d864d8e35fc1d6e81869d3e53703b24272c1405a0751bf8b17f0e41f1",
+     "lowH": 0.06844388117669577,
+     "highH": 0.09979089288339991,
+     "input": "871e12bce4cda2432ae483faaf30cf84f80a763883338ec607e29f6ea95eaba0"
+    },
+    "restore": {
+     "h": 0.10043049185765984,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-16,
+     "field": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+     "lowH": 0.08189785541891631,
+     "highH": 0.11843183805152727,
+     "input": "10757ae21ba8c640edffdd8b0bbda511b92897e290314ba2b4037dfa1cc61fb0"
+    }
+   }
+  },
+  {
+   "seed": 2027109451,
+   "key": 2356501386,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1907087194,
+    "curvature": 1.4440283389864557,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08385693710124462
+   },
+   "removed": "body-v1/8c755b8a/39",
+   "invalid": 13,
+   "resolution": 2.6290081223123707e-13,
+   "layerZeros": [
+    168,
+    1314,
+    1651,
+    0,
+    0,
+    0
+   ],
+   "emptySediment": 168,
+   "priorZeros": 3,
+   "parts": 1698,
+   "states": {
+    "approved": {
+     "area": [
+      443.14613626548396,
+      26.088864981448374,
+      2491.7929790580647
+     ],
+     "projection": 2.4582202462526037e-15,
+     "errors": {
+      "area": 2.6147972675971687e-12,
+      "profiles": 1.0231815394945443e-12,
+      "thickness": 7.771561172376096e-16,
+      "mass": 6.661338147750939e-16
+     },
+     "fragments": 5,
+     "hidden": 0,
+     "edges": 275,
+     "rmsT": 10.607489013557416,
+     "meanT": 12.957709498193804,
+     "meanMass": 36.95340179558139,
+     "meanRho": 2.8781769584656383,
+     "zeroSed": 6,
+     "layerHash": "5b43d7a1c9918adf24a97e262430b2abe09e72c485fee38fc13a90b375e80d1a",
+     "weights": "b436417c03969f4a4a25a587bc7ace45790a18e3084b9fb5d03913f9c0257635"
+    },
+    "center": {
+     "area": [
+      9.332486838620804,
+      0.13706528588634292,
+      232.2470176963089
+     ],
+     "projection": 7.126509868627361e-16,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 4.263256414560601e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 0,
+     "hidden": 1,
+     "edges": 16,
+     "rmsT": 5.453317642746101,
+     "meanT": 9.105084638577337,
+     "meanMass": 26.282690994456555,
+     "meanRho": 2.901551788103402,
+     "zeroSed": 0,
+     "layerHash": "106a04cff8684f8eac785786863e3df4d0038f26dc28c0d28a5d9f579859102b",
+     "weights": "27a9be53cd23ba58e4166742af838e47c5946fbfccddd2f4aa495776245d7186"
+    },
+    "wide": {
+     "area": [
+      463.78512446109596,
+      26.088864981448356,
+      2582.126010557454
+     ],
+     "projection": 3.3720705181013367e-15,
+     "errors": {
+      "area": 3.240074875066057e-12,
+      "profiles": 1.8189894035458565e-12,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 5.551115123125783e-16
+     },
+     "fragments": 5,
+     "hidden": 0,
+     "edges": 344,
+     "rmsT": 10.742346737621995,
+     "meanT": 12.990953781978135,
+     "meanMass": 37.04643004706501,
+     "meanRho": 2.8785928958562934,
+     "zeroSed": 13,
+     "layerHash": "96def9301419a4dbfb0b82698ac4351219ceb831397cd6bde2f2868cd56f6cf7",
+     "weights": "d37c7548548d5fedcc6a448f71bf8c58fed2593a6ad125c1fa37e6f49c278798"
+    },
+    "coarse": {
+     "area": [
+      443.14613626548396,
+      26.08886498144837,
+      2491.7929790580633
+     ],
+     "projection": 1.8276852732147237e-15,
+     "errors": {
+      "area": 2.6147972675971687e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 5.551115123125783e-16,
+      "mass": 6.661338147750939e-16
+     },
+     "fragments": 3,
+     "hidden": 4,
+     "edges": 65,
+     "rmsT": 9.98591109852911,
+     "meanT": 12.9577094981938,
+     "meanMass": 36.9534017955814,
+     "meanRho": 2.874142220182816,
+     "zeroSed": 0,
+     "layerHash": "0fc95a049453413f45798b27cd40b0d93d061fc06abf381ea26adf2fb3d311c4",
+     "weights": "33c364f3ff7b76bc86694972ac690adcfe8ee2a4bd4bccfcff294304e0b4a61a"
+    },
+    "fine": {
+     "area": [
+      443.1461362654852,
+      26.088864981448406,
+      2491.7929790580633
+     ],
+     "projection": 1.5233277961420797e-14,
+     "errors": {
+      "area": 3.069544618483633e-12,
+      "profiles": 1.2505552149377763e-12,
+      "thickness": 2.4424906541753444e-15,
+      "mass": 2.4424906541753444e-15
+     },
+     "fragments": 4,
+     "hidden": 0,
+     "edges": 699,
+     "rmsT": 11.028808139600157,
+     "meanT": 12.957709498193841,
+     "meanMass": 36.953401795581506,
+     "meanRho": 2.880684714542737,
+     "zeroSed": 130,
+     "layerHash": "69936d14e7b9bc6a20ed4fba6716c86d135d08a33771aa01fbfa709966be6da2",
+     "weights": "5bcc71923e84556a4e34b255bc59b97a76c7037943dcb162dbeb563b3010c5df"
+    },
+    "cores": {
+     "area": [
+      443.14613626548396,
+      0.0,
+      2517.881844039514
+     ],
+     "projection": 1.9721361733688794e-15,
+     "errors": {
+      "area": 2.7853275241795927e-12,
+      "profiles": 1.0231815394945443e-12,
+      "thickness": 5.551115123125783e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 3,
+     "hidden": 0,
+     "edges": 232,
+     "rmsT": 10.520952812391624,
+     "meanT": 12.714806560326965,
+     "meanMass": 36.278297269594745,
+     "meanRho": 2.8798062735817793,
+     "zeroSed": 6,
+     "layerHash": "96d778ad3072e573e160344a66fca9bcbe7f246e0eb193cf1b84285c6ef4fdfe",
+     "weights": "c9aa2e66035bc202dff3867d6569a908afcb84ae18a26fcc6171c52b70d15476"
+    },
+    "removed": {
+     "area": [
+      113.98435274297128,
+      17.166458232692246,
+      2829.877169329334
+     ],
+     "projection": 1.93307799940381e-15,
+     "errors": {
+      "area": 4.547473508864641e-13,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 2.220446049250313e-16,
+      "mass": 5.551115123125783e-16
+     },
+     "fragments": 4,
+     "hidden": 0,
+     "edges": 185,
+     "rmsT": 5.414741062076773,
+     "meanT": 9.37642203024045,
+     "meanMass": 26.897847028285135,
+     "meanRho": 2.8858113063159645,
+     "zeroSed": 14,
+     "layerHash": "5c0561483b29432d0b13df102b59c8f5dfe346aa6fa356734078a4d9ad1de018",
+     "weights": "616109017d3b4598bb981eec45870ab04e377a72d949986c3480d2033ab5ee59"
+    },
+    "restore": {
+     "area": [
+      443.14613626548396,
+      26.088864981448374,
+      2491.7929790580647
+     ],
+     "projection": 2.4582202462526037e-15,
+     "errors": {
+      "area": 2.6147972675971687e-12,
+      "profiles": 1.0231815394945443e-12,
+      "thickness": 7.771561172376096e-16,
+      "mass": 6.661338147750939e-16
+     },
+     "fragments": 5,
+     "hidden": 0,
+     "edges": 275,
+     "rmsT": 10.607489013557416,
+     "meanT": 12.957709498193804,
+     "meanMass": 36.95340179558139,
+     "meanRho": 2.8781769584656383,
+     "zeroSed": 6,
+     "layerHash": "5b43d7a1c9918adf24a97e262430b2abe09e72c485fee38fc13a90b375e80d1a",
+     "weights": "b436417c03969f4a4a25a587bc7ace45790a18e3084b9fb5d03913f9c0257635"
+    }
+   },
+   "hash": "6c22ab306f1cef32524dbbf986a15554b4311fca1209ff9a613f8b5afa58bcaf",
+   "origins": [
+    {
+     "key": "body-v1/8c755b8a/2",
+     "sample": 779,
+     "priority": "16939349310043180812",
+     "cells": 8,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 1,
+     "area": 7.669290807922088,
+     "crop": 7.669290807922086,
+     "shape": "ba0b2d8ad5e4bcc9da1aacff2433f0196a27234f97de659f77292860c2b4a8b2",
+     "perimeter": 11.773096325387215,
+     "visible": 7.669290807922086
+    },
+    {
+     "key": "body-v1/8c755b8a/17",
+     "sample": 677,
+     "priority": "16753998148401412558",
+     "cells": 10,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 9.332486838620804,
+     "crop": 9.332486838620804,
+     "shape": "fd266185fd2eca09121699585c3d82165c7ce3f6e773dbbd9588c419b82e64d5",
+     "perimeter": 23.361537348910183,
+     "visible": 9.332486838620806
+    },
+    {
+     "key": "body-v1/8c755b8a/42",
+     "sample": 1095,
+     "priority": "14623974490409031758",
+     "cells": 3,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 2.969438898478816,
+     "crop": 2.9694388984788156,
+     "shape": "d853538f153a617961282178a679e6120e2d489b748ecf59dd9d4ad9b4489581",
+     "perimeter": 8.1044316352617,
+     "visible": 2.969438898478816
+    },
+    {
+     "key": "body-v1/8c755b8a/43",
+     "sample": 489,
+     "priority": "13021710642418938410",
+     "cells": 17,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 13.49225490000818,
+     "crop": 13.492254900008183,
+     "shape": "b6de8830d660c807f5b4f9dbac09cee817733ad87e4afb150c21ec7a52fcb1d1",
+     "perimeter": 24.245135053062477,
+     "visible": 13.49225490000818
+    },
+    {
+     "key": "body-v1/8c755b8a/39",
+     "sample": 86,
+     "priority": "11614603470919077191",
+     "cells": 1203,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 71,
+     "observedMulti": 93,
+     "area": 631.9869967294302,
+     "crop": 352.8879719584103,
+     "shape": "d3b468fae870281ae0241f24266e557a9e628404b24698ca5fb6b21c89aa4bf7",
+     "perimeter": 358.24696011435896,
+     "visible": 352.8879719584102
+    },
+    {
+     "key": "body-v1/8c755b8a/21",
+     "sample": 221,
+     "priority": "10764554214692565654",
+     "cells": 24,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 4,
+     "observedMulti": 0,
+     "area": 11.479723370219345,
+     "crop": 7.993714248492207,
+     "shape": "0344d614b8aded55efbee96d90cd6403b8b7ab1fcb3c741150692328c156103f",
+     "perimeter": 23.83002615685609,
+     "visible": 7.993714248492206
+    },
+    {
+     "key": "body-v1/8c755b8a/7",
+     "sample": 561,
+     "priority": "10652130340751148333",
+     "cells": 50,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 4,
+     "observedMulti": 1,
+     "area": 42.50135863222354,
+     "crop": 42.50135863222355,
+     "shape": "c1c6c64d3ffae50e972bb95763cc5e6dee8e0bb3e30e239c36895ea03e521396",
+     "perimeter": 59.037817638015575,
+     "visible": 35.44502770594735
+    },
+    {
+     "key": "body-v1/8c755b8a/32",
+     "sample": 1333,
+     "priority": "8995491509387704567",
+     "cells": 20,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 1,
+     "area": 16.973689043475993,
+     "crop": 16.973689043475993,
+     "shape": "16ddff41779198d122ddeeb24cc8fdef928903a98e4261750365b51828158918",
+     "perimeter": 30.238288929606224,
+     "visible": 16.973689043475993
+    },
+    {
+     "key": "body-v1/8c755b8a/34",
+     "sample": 1260,
+     "priority": "7812529745569982885",
+     "cells": 84,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 4,
+     "observedMulti": 5,
+     "area": 74.36999450337277,
+     "crop": 1.4153246125092545,
+     "shape": "fa63610636151e757f9467c3ffdea239c95036c3ecf1cf6793d8ba768219d635",
+     "perimeter": 65.42301600441812,
+     "visible": 1.4153246125092545
+    },
+    {
+     "key": "body-v1/8c755b8a/26",
+     "sample": 649,
+     "priority": "6947532931422327286",
+     "cells": 17,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 15.46720284385678,
+     "crop": 11.18731480561134,
+     "shape": "8c26bfe005d9af26f5b7510473c4ef0cfefde6ee22b473af58153afdc5f54daf",
+     "perimeter": 21.948344718974884,
+     "visible": 11.187314805611344
+    },
+    {
+     "key": "body-v1/8c755b8a/12",
+     "sample": 619,
+     "priority": "4940779248207416890",
+     "cells": 5,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 4.418610641619809,
+     "crop": 4.418610641619808,
+     "shape": "9ee6e2dc155725e4e77f837d2ee333957dd55b95d604f066bf7950165c2ababc",
+     "perimeter": 11.454651932585168,
+     "visible": 4.418610641619808
+    }
+   ],
+   "paths": [
+    {
+     "key": "body-v1/8c755b8a/2/26181",
+     "profiles": [
+      26181,
+      26182,
+      26183,
+      26184
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/2/27259",
+     "profiles": [
+      27259,
+      27260
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/2/26541",
+     "profiles": [
+      26541,
+      26901
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/42/35113",
+     "profiles": [
+      35113,
+      35112,
+      35111
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/42/35473",
+     "profiles": [
+      35473,
+      35472,
+      35471
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/39/10550",
+     "profiles": [
+      10550,
+      10551,
+      10552,
+      10553,
+      10554,
+      10555,
+      10556,
+      10557,
+      10558,
+      10559
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/39/8033",
+     "profiles": [
+      8033,
+      7673,
+      7313,
+      6953,
+      6593
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/39/9475",
+     "profiles": [
+      9475,
+      9476,
+      9477,
+      9478,
+      9479,
+      9480,
+      9481
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/39/8034",
+     "profiles": [
+      8034,
+      7674,
+      7314,
+      6954
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/39/7246",
+     "profiles": [
+      7246,
+      6886,
+      6526
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/39/7248",
+     "profiles": [
+      7248,
+      6888,
+      6528,
+      6168
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/32/43872",
+     "profiles": [
+      43872,
+      44232,
+      44592,
+      44952,
+      45312
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/32/44955",
+     "profiles": [
+      44955,
+      45315,
+      45675
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/32/44596",
+     "profiles": [
+      44596,
+      44956,
+      45316,
+      45676
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/32/44234",
+     "profiles": [
+      44234,
+      44594,
+      44954,
+      45314
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/32/44957",
+     "profiles": [
+      44957,
+      45317,
+      45677,
+      46037
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/32/43873",
+     "profiles": [
+      43873,
+      44233,
+      44593,
+      44953,
+      45313
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/34/43871",
+     "profiles": [
+      43871,
+      44231,
+      44591,
+      44951
+     ]
+    },
+    {
+     "key": "body-v1/8c755b8a/12/22129",
+     "profiles": [
+      22129,
+      21769,
+      21409
+     ]
+    }
+   ],
+   "excluded": {
+    "sharedRecord": 29,
+    "clip": 36,
+    "occupied": 13
+   },
+   "water": {
+    "approved": {
+     "h": 0.07250997241878751,
+     "load": 1.7763568394002505e-15,
+     "water": -8.326672684688674e-17,
+     "field": "ca06494790c5065a30dcb5aafa466fee5a8c85dcb43ad5bf364ab626fc00e1ce",
+     "lowH": 0.058058314457465204,
+     "highH": 0.08585874586129565,
+     "input": "5109d2ba79128dadccdfd9389cd24730fc17987d2c6c9a8abe94a013505b9cf0"
+    },
+    "center": {
+     "h": 0.06048782499608731,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "b858a075e99c562f2f1d876132f3cebd2360e85ce5a187ce440f396dea5f806e",
+     "lowH": 0.04773195026784544,
+     "highH": 0.07233459482527073,
+     "input": "220a06153b0b2cebc660a0a57f593d42243a66e762b221abf20fd5d2799b6c69"
+    },
+    "wide": {
+     "h": 0.07226023116707186,
+     "load": 1.7763568394002505e-15,
+     "water": -6.938893903907228e-17,
+     "field": "c449fb335c89f8d3da91d115e9c082892ef430c1b9521572491c3a31e356206f",
+     "lowH": 0.05784617975025109,
+     "highH": 0.08561436930603375,
+     "input": "8082192cfb1eae528aa8da0d334c0b0ad0809031dcb0fec4d8f3c793ae0f156b"
+    },
+    "coarse": {
+     "h": 0.07418576084282509,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "886b4a57cc1c770d8fd378f1ea880b7110b72f852c3b4ab82326fc28428ed60f",
+     "lowH": 0.0599404841626087,
+     "highH": 0.08730360163800228,
+     "input": "c73e4e638c8950352ad617e62f942d934d8babdadcce40078316f5663d81a107"
+    },
+    "fine": {
+     "h": 0.07127834241586864,
+     "load": 1.7763568394002505e-15,
+     "water": -4.85722573273506e-16,
+     "field": "ece03e8793e6643dbc6dff4199d9edcc931e286cecfe5513578ddfb6035a31e1",
+     "lowH": 0.056830615527283336,
+     "highH": 0.08466905502070485,
+     "input": "9097f1134104af486e58ab48db2a7a559106c54f846c9c1248deebf243c63294"
+    },
+    "cores": {
+     "h": 0.07129693109255042,
+     "load": 1.7763568394002505e-15,
+     "water": -8.326672684688674e-17,
+     "field": "321ac824f519e1c5098ee10466c5c06ce6b0a16d1127f6d0a45f2010aacf97c6",
+     "lowH": 0.05697789411668843,
+     "highH": 0.08454044476392084,
+     "input": "33c38c9a949ba894cd85f3ad0d7128b45f92f3156d3684f8aefb7a23d3452f1c"
+    },
+    "grouped": {
+     "h": 0.07120997608117406,
+     "load": 1.7763568394002505e-15,
+     "water": 6.938893903907228e-17,
+     "field": "7317fb8a6931e4a43c70c0fafabe69b4b5311641169ce2176ca6a9c65e480ae2",
+     "lowH": 0.05700083031984852,
+     "highH": 0.08444690061682128,
+     "input": "ebd4afb86bb46e6635ffde2ae8b389a0d9162543825883f81405d54f4a9f9ad8"
+    },
+    "removed": {
+     "h": 0.06317254323816365,
+     "load": 1.7763568394002505e-15,
+     "water": -2.0816681711721685e-16,
+     "field": "ad6ed1151c1f2b7033af59e087cfaeebd1e2603bc0a8e128d93555b5fab11cbd",
+     "lowH": 0.050408369078432325,
+     "highH": 0.07497616335794198,
+     "input": "8f33cb147f85158bd895bf6c95b8ecabcf3d6ba4bf332831e15d2e864a8869ed"
+    },
+    "restore": {
+     "h": 0.07250997241878751,
+     "load": 1.7763568394002505e-15,
+     "water": -8.326672684688674e-17,
+     "field": "ca06494790c5065a30dcb5aafa466fee5a8c85dcb43ad5bf364ab626fc00e1ce",
+     "lowH": 0.058058314457465204,
+     "highH": 0.08585874586129565,
+     "input": "5109d2ba79128dadccdfd9389cd24730fc17987d2c6c9a8abe94a013505b9cf0"
+    }
+   }
+  },
+  {
+   "seed": 64847321,
+   "key": 275435869,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3537226417,
+    "curvature": 1.8235747036113343,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09538585459773984
+   },
+   "removed": "body-v1/106ad15d/11",
+   "invalid": 13,
+   "resolution": 2.7000623958883807e-13,
+   "layerZeros": [
+    186,
+    1223,
+    1763,
+    0,
+    0,
+    0
+   ],
+   "emptySediment": 186,
+   "priorZeros": 6,
+   "parts": 1815,
+   "states": {
+    "approved": {
+     "area": [
+      715.1686352581431,
+      11.35820377675433,
+      2234.501141270098
+     ],
+     "projection": 1.3775825198196026e-15,
+     "errors": {
+      "area": 2.8421709430404007e-12,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 3,
+     "hidden": 2,
+     "edges": 320,
+     "rmsT": 12.572049142314784,
+     "meanT": 15.605775595989664,
+     "meanMass": 44.43729893041002,
+     "meanRho": 2.874920379003129,
+     "zeroSed": 28,
+     "layerHash": "b2be153c418b87e5cf80d60fb6b109816407805b47c43b41076c5a3610022b08",
+     "weights": "f51e0db05a9ff87777842fb67a1370e984c50ae670aaf05ee2952e89ff1569ad"
+    },
+    "center": {
+     "area": [
+      5.763973295303218,
+      0.0,
+      235.9525965255128
+     ],
+     "projection": 1.463601265862095e-15,
+     "errors": {
+      "area": 1.1368683772161603e-13,
+      "profiles": 2.1316282072803006e-14,
+      "thickness": 4.440892098500626e-16,
+      "mass": 3.3306690738754696e-16
+     },
+     "fragments": 0,
+     "hidden": 1,
+     "edges": 6,
+     "rmsT": 4.457347973596453,
+     "meanT": 8.918199060354384,
+     "meanMass": 25.572088542978623,
+     "meanRho": 2.888861416936791,
+     "zeroSed": 6,
+     "layerHash": "ab6f20c80ee733ee3ebf063ce7898fadbecd21fbef78eae8fe3495409be29a87",
+     "weights": "5732329cf0294c5c85d687bd0640d3aafefe0d9145b984bd9f073b5666026011"
+    },
+    "wide": {
+     "area": [
+      756.5405926815781,
+      11.358203776754335,
+      2304.1012035416697
+     ],
+     "projection": 2.973122763169691e-15,
+     "errors": {
+      "area": 3.183231456205249e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 3.3306690738754696e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 5,
+     "hidden": 3,
+     "edges": 413,
+     "rmsT": 12.781821578424655,
+     "meanT": 15.73662743166325,
+     "meanMass": 44.805694607100556,
+     "meanRho": 2.875438506903512,
+     "zeroSed": 35,
+     "layerHash": "232331e85bc801b80978ded8126beca820bd653e926bdd8da162337418fb56b5",
+     "weights": "acc101dc2d7708757f9be2752c1062bb18193dd5434096c99bf04e7d69549993"
+    },
+    "coarse": {
+     "area": [
+      715.1686352581432,
+      11.35820377675433,
+      2234.501141270099
+     ],
+     "projection": 7.171093237642512e-16,
+     "errors": {
+      "area": 2.7284841053187847e-12,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 1,
+     "hidden": 3,
+     "edges": 101,
+     "rmsT": 11.980928263227536,
+     "meanT": 15.605775595989666,
+     "meanMass": 44.43729893041003,
+     "meanRho": 2.871439348827776,
+     "zeroSed": 0,
+     "layerHash": "8ab4faae4564ee4db3d9c2521b80065c688fd0c974f7fbcc51b22ecffbb4b164",
+     "weights": "61db80119182e80c266f1a6ab92daec4a0fb8eb947ff0482e9d89037fe8afea9"
+    },
+    "fine": {
+     "area": [
+      715.1686352581444,
+      11.358203776754362,
+      2234.5011412700974
+     ],
+     "projection": 7.889790795330451e-15,
+     "errors": {
+      "area": 2.8421709430404007e-12,
+      "profiles": 1.3642420526593924e-12,
+      "thickness": 2.4424906541753444e-15,
+      "mass": 2.6645352591003757e-15
+     },
+     "fragments": 6,
+     "hidden": 0,
+     "edges": 867,
+     "rmsT": 13.049664019898012,
+     "meanT": 15.605775595989712,
+     "meanMass": 44.437298930410165,
+     "meanRho": 2.8774243127829857,
+     "zeroSed": 294,
+     "layerHash": "a58a0e2b3b5b351c2899e002686d706fef9b7119af2b0eee6829b7324ffdbd26",
+     "weights": "735a742703c119e10901fa9c0a0b171ed5e08b056e0de175602b71f59581cf78"
+    },
+    "cores": {
+     "area": [
+      715.1686352581431,
+      0.0,
+      2245.859345046852
+     ],
+     "projection": 1.7998000050004995e-15,
+     "errors": {
+      "area": 2.8421709430404007e-12,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 6.661338147750939e-16,
+      "mass": 5.551115123125783e-16
+     },
+     "fragments": 3,
+     "hidden": 2,
+     "edges": 320,
+     "rmsT": 12.53842278314057,
+     "meanT": 15.497233903812106,
+     "meanMass": 44.139197022574514,
+     "meanRho": 2.8755756203558867,
+     "zeroSed": 28,
+     "layerHash": "1d7b7dbf033a426d0b67c9cecc783aaf396a9ba888dacff09cc9e30fe3c7fb5b",
+     "weights": "77a99f8a67f173db7dc49243089c87ffa4449cf538870da82af734b06cab877d"
+    },
+    "removed": {
+     "area": [
+      309.91842108762944,
+      11.35820377675433,
+      2639.7513554406123
+     ],
+     "projection": 2.7689938451548685e-15,
+     "errors": {
+      "area": 4.547473508864641e-13,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 0.0
+     },
+     "fragments": 3,
+     "hidden": 2,
+     "edges": 186,
+     "rmsT": 9.233112547770302,
+     "meanT": 11.407773180103634,
+     "meanMass": 32.630161877517224,
+     "meanRho": 2.8850761942880334,
+     "zeroSed": 36,
+     "layerHash": "1674a1ea4b062cd879817ee7e717f12ac6afa146c7f354f52a3111bc64a63d16",
+     "weights": "a9ad528403370dcd33a1510445268f5c7fb7d0676d69f80820c9505455477bd3"
+    },
+    "restore": {
+     "area": [
+      715.1686352581431,
+      11.35820377675433,
+      2234.501141270098
+     ],
+     "projection": 1.3775825198196026e-15,
+     "errors": {
+      "area": 2.8421709430404007e-12,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 4.440892098500626e-16,
+      "mass": 4.440892098500626e-16
+     },
+     "fragments": 3,
+     "hidden": 2,
+     "edges": 320,
+     "rmsT": 12.572049142314784,
+     "meanT": 15.605775595989664,
+     "meanMass": 44.43729893041002,
+     "meanRho": 2.874920379003129,
+     "zeroSed": 28,
+     "layerHash": "b2be153c418b87e5cf80d60fb6b109816407805b47c43b41076c5a3610022b08",
+     "weights": "f51e0db05a9ff87777842fb67a1370e984c50ae670aaf05ee2952e89ff1569ad"
+    }
+   },
+   "hash": "f4b94e2715ea6c1e9fa0ad9a781d5db0a8ffdd49b386a40a9c1e27df836edfb5",
+   "origins": [
+    {
+     "key": "body-v1/106ad15d/34",
+     "sample": 189,
+     "priority": "16847555144564002454",
+     "cells": 34,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 0,
+     "area": 14.175064349481556,
+     "crop": 14.175064349481552,
+     "shape": "f9da272f89b272c322e720ccbb0e7b35d368287c8a65f4ff36277ebde97027b3",
+     "perimeter": 22.782525888589685,
+     "visible": 14.175064349481557
+    },
+    {
+     "key": "body-v1/106ad15d/19",
+     "sample": 1152,
+     "priority": "16561109565001186258",
+     "cells": 3,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 2.916776546694063,
+     "crop": 2.916776546694063,
+     "shape": "b0ac2a5994c6f74e3830b11737f7b87074f2df5441d3e2bb01e2ceb47b8ff5f8",
+     "perimeter": 9.172949182389583,
+     "visible": 2.916776546694064
+    },
+    {
+     "key": "body-v1/106ad15d/11",
+     "sample": 551,
+     "priority": "15756982019006944295",
+     "cells": 776,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 56,
+     "observedMulti": 43,
+     "area": 730.7167113117663,
+     "crop": 422.15061768782203,
+     "shape": "1841780c18be9604ac786f40b1848ab1fc76665a9c913e2925ed66f2eef19394",
+     "perimeter": 379.8844231743081,
+     "visible": 422.15061768782203
+    },
+    {
+     "key": "body-v1/106ad15d/38",
+     "sample": 407,
+     "priority": "15593975240257341873",
+     "cells": 32,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 3,
+     "area": 23.298457776473434,
+     "crop": 0.014608353594382603,
+     "shape": "303dc60303fd26be8ee34e77cbe350245317476d2fb913769a098b05a5a75d34",
+     "perimeter": 29.27151015126659,
+     "visible": 0.014608353594382603
+    },
+    {
+     "key": "body-v1/106ad15d/28",
+     "sample": 487,
+     "priority": "15434043088397003590",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.7716147896629426,
+     "crop": 0.7716147896629426,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 3.5432237820871126,
+     "visible": 0.7716147896629426
+    },
+    {
+     "key": "body-v1/106ad15d/39",
+     "sample": 910,
+     "priority": "13755227754459878439",
+     "cells": 29,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 4,
+     "observedMulti": 0,
+     "area": 28.872229618807985,
+     "crop": 23.2322438404776,
+     "shape": "e4791fd92745e726fb9acd095ccb840c203fbbd88bb5a85572e79e43ab0a5430",
+     "perimeter": 38.707091307032634,
+     "visible": 23.2322438404776
+    },
+    {
+     "key": "body-v1/106ad15d/23",
+     "sample": 994,
+     "priority": "12471343387155274616",
+     "cells": 25,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 24.915047126383314,
+     "crop": 12.784949915012755,
+     "shape": "b5fbfee081713bc7c023f7889198a357a92ec1bca439d44b69cbc6f364236c49",
+     "perimeter": 25.889721876053727,
+     "visible": 12.784949915012753
+    },
+    {
+     "key": "body-v1/106ad15d/16",
+     "sample": 372,
+     "priority": "11829280556222384300",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.6494398053120306,
+     "crop": 0.6494398053120306,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 3.298870711972019,
+     "visible": 0.6494398053120306
+    },
+    {
+     "key": "body-v1/106ad15d/25",
+     "sample": 322,
+     "priority": "10699172990506531274",
+     "cells": 19,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 1,
+     "observedMulti": 0,
+     "area": 11.76904677449991,
+     "crop": 11.76904677449991,
+     "shape": "2ae4df8e54eb3c5af41e307295aac9b261529fbb82723d8efdbff8dd2163df3f",
+     "perimeter": 19.97003476253684,
+     "visible": 11.769046774499909
+    },
+    {
+     "key": "body-v1/106ad15d/10",
+     "sample": 900,
+     "priority": "7771812434719284663",
+     "cells": 5,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 4.958986355502314,
+     "crop": 4.958986355502315,
+     "shape": "737ee068723f733dbff3aa387a474aab8b8f67a5186002a5bc7ca717b6d1b1d4",
+     "perimeter": 12.248741628303733,
+     "visible": 4.958986355502317
+    },
+    {
+     "key": "body-v1/106ad15d/1",
+     "sample": 756,
+     "priority": "4489334075757795848",
+     "cells": 33,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 1,
+     "area": 31.919087699937343,
+     "crop": 22.580831509214562,
+     "shape": "8119f34b4eb3ca029ba405b3345289968c987a10c33f32ed606f01a8991e28ac",
+     "perimeter": 38.89052643230812,
+     "visible": 9.896693545424972
+    },
+    {
+     "key": "body-v1/106ad15d/41",
+     "sample": 322,
+     "priority": "3520365058602005583",
+     "cells": 19,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 0,
+     "area": 11.769046774499904,
+     "crop": 11.7690467744999,
+     "shape": "bff812b9b395132e78c0e2109fe5f77f351013596988b7ff70ab23d889aca2d9",
+     "perimeter": 21.96824929374979,
+     "visible": 11.769046774499904
+    },
+    {
+     "key": "body-v1/106ad15d/14",
+     "sample": 86,
+     "priority": "2160100714890769247",
+     "cells": 1203,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 69,
+     "observedMulti": 93,
+     "area": 631.9869967294309,
+     "crop": 238.28968238708288,
+     "shape": "87c19a35fcc0f0a9859bd1cbd773e346dbafc19fcc9ede25d8d31dec607b443f",
+     "perimeter": 321.30375543677,
+     "visible": 227.240709691427
+    },
+    {
+     "key": "body-v1/106ad15d/45",
+     "sample": 992,
+     "priority": "697420343190288096",
+     "cells": 43,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 4,
+     "observedMulti": 0,
+     "area": 42.54265675891673,
+     "crop": 14.377389591665766,
+     "shape": "8d0615ec3d5f28308669469c04eb12ece76d3ec2fe4f42cd38b2a10d551af271",
+     "perimeter": 50.507338497519235,
+     "visible": 14.210794252166462
+    }
+   ],
+   "paths": [
+    {
+     "key": "body-v1/106ad15d/11/30062",
+     "profiles": [
+      30062,
+      30422
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/10/29781",
+     "profiles": [
+      29781,
+      29782
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/10/29780",
+     "profiles": [
+      29780,
+      29779,
+      29778
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/10/30141",
+     "profiles": [
+      30141,
+      30501
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/7253",
+     "profiles": [
+      7253,
+      6893,
+      6533,
+      6173,
+      5813,
+      5453,
+      5093,
+      4733,
+      4373
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/5820",
+     "profiles": [
+      5820,
+      5460,
+      5100,
+      4740,
+      4380,
+      4020,
+      3660
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/7311",
+     "profiles": [
+      7311,
+      6951,
+      6591
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/7604",
+     "profiles": [
+      7604,
+      7244,
+      6884,
+      6524
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/6175",
+     "profiles": [
+      6175,
+      5815,
+      5455,
+      5095,
+      4735,
+      4375,
+      4015
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/14520",
+     "profiles": [
+      14520,
+      14880,
+      15240,
+      15600,
+      15960,
+      16320,
+      16680
+     ]
+    },
+    {
+     "key": "body-v1/106ad15d/14/7250",
+     "profiles": [
+      7250,
+      6890,
+      6530,
+      6170,
+      5810,
+      5450,
+      5090
+     ]
+    }
+   ],
+   "excluded": {
+    "sharedRecord": 24,
+    "clip": 38,
+    "occupied": 21
+   },
+   "water": {
+    "approved": {
+     "h": 0.09182718586958165,
+     "load": 1.7763568394002505e-15,
+     "water": -6.938893903907228e-17,
+     "field": "e9c2b41213a9242885cf83a364406dfad6404f1f6c8b6d5c39a6b56c54d4953e",
+     "lowH": 0.0651220402765635,
+     "highH": 0.09603423665930556,
+     "input": "32b664d6115ea464d79366329a7085b77de03dc5dbb81f6874ee2872535802b7"
+    },
+    "center": {
+     "h": 0.07053575273322944,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "c0566eb0fa73f3fc97fbcfb519450bca2795338c61112e100cb1f3c3cc37c986",
+     "lowH": 0.049351382897666225,
+     "highH": 0.07388013721640889,
+     "input": "d7a9be07f3e3411d503d87b0682cb126a8087476ae39293ff5f25c26d17530d2"
+    },
+    "wide": {
+     "h": 0.09184839896483675,
+     "load": 1.7763568394002505e-15,
+     "water": -9.71445146547012e-17,
+     "field": "510957141cbfdbd31ff7cbe93113cf7525e78eabc966fd9047de9736967fbd4d",
+     "lowH": 0.06491890556636896,
+     "highH": 0.09608640665592438,
+     "input": "a976627260e9fc6a40e66f7538404212af75ccac77fbf40e8e454ae9314f5f45"
+    },
+    "coarse": {
+     "h": 0.09382084918101334,
+     "load": 1.7763568394002505e-15,
+     "water": 9.71445146547012e-17,
+     "field": "57c001a27f5f2d4db69862b0e04480a54775cdade2a76486f1ef6f441b99213a",
+     "lowH": 0.06731499242858047,
+     "highH": 0.09798774297742291,
+     "input": "b9c688c515cd00c40aaf53fe77d20bb582339b5abb13d02612db8147cb34281a"
+    },
+    "fine": {
+     "h": 0.09007071423097006,
+     "load": 1.7763568394002505e-15,
+     "water": -2.636779683484747e-16,
+     "field": "52fc06df4ebe60d90078017c116ab4d2baad9f8bc8b8971bf1774763a3ada268",
+     "lowH": 0.06322717430075235,
+     "highH": 0.09432286182814624,
+     "input": "bda8e1724b30e580bee4e5939470f089e3365e00fb8843ef88a589a109fcae94"
+    },
+    "cores": {
+     "h": 0.09124497251324147,
+     "load": 1.7763568394002505e-15,
+     "water": 5.551115123125783e-17,
+     "field": "d1adf9a6f4dec81d031acff70aaf2b9507e95d58106924c334dcc69cc742ff9d",
+     "lowH": 0.06464357511706413,
+     "highH": 0.09543564981312784,
+     "input": "97bd9275780abf97c5c61434ce94bf1ee7d54faca41eb8be7694cc1c9b9080ee"
+    },
+    "grouped": {
+     "h": 0.09060441662244052,
+     "load": 1.7763568394002505e-15,
+     "water": 2.7755575615628914e-17,
+     "field": "807a4fc9d46370ff52dd557be57b9f6ac6a3c43ac5c6d030242c8be22e7858d3",
+     "lowH": 0.06425401284792889,
+     "highH": 0.09476979032345414,
+     "input": "83c897b352a4f423cb1e17aedceb58e8ac272279c6c882252f946fcde6da1a4e"
+    },
+    "removed": {
+     "h": 0.0763840009315231,
+     "load": 1.7763568394002505e-15,
+     "water": -6.938893903907228e-17,
+     "field": "70e9bb478283cfe34bb9157b7620fb62b39ef9358623f127d50fffff7e1b65c5",
+     "lowH": 0.05348934784843337,
+     "highH": 0.08001717297741025,
+     "input": "4fd6e58031bb6ae4f1e28217d3307367e7fc575de2f5c67e703947fc599df58d"
+    },
+    "restore": {
+     "h": 0.09182718586958165,
+     "load": 1.7763568394002505e-15,
+     "water": -6.938893903907228e-17,
+     "field": "e9c2b41213a9242885cf83a364406dfad6404f1f6c8b6d5c39a6b56c54d4953e",
+     "lowH": 0.0651220402765635,
+     "highH": 0.09603423665930556,
+     "input": "32b664d6115ea464d79366329a7085b77de03dc5dbb81f6874ee2872535802b7"
+    }
+   }
+  },
+  {
+   "seed": 158928527,
+   "key": 1872696939,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3000040699,
+    "curvature": 1.6985014070986075,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.0918480876518603
+   },
+   "removed": "body-v1/6f9f166b/41",
+   "invalid": 13,
+   "resolution": 2.984279490192421e-13,
+   "layerZeros": [
+    526,
+    2318,
+    3231,
+    0,
+    0,
+    0
+   ],
+   "emptySediment": 526,
+   "priorZeros": 22,
+   "parts": 3412,
+   "states": {
+    "approved": {
+     "area": [
+      1038.7945529472147,
+      80.47774994662447,
+      1841.7556774111556
+     ],
+     "projection": 2.297361030429413e-15,
+     "errors": {
+      "area": 8.810729923425242e-13,
+      "profiles": 7.958078640513122e-13,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 8,
+     "hidden": 2,
+     "edges": 494,
+     "rmsT": 14.205770057863734,
+     "meanT": 19.74001673661173,
+     "meanMass": 55.93776935152305,
+     "meanRho": 2.858480478304246,
+     "zeroSed": 16,
+     "layerHash": "fe8141f12131da727baa0e3f6f4628fc07ef159c6b06095f5730b9b8ed93d585",
+     "weights": "214cf2bce2a8e3945f6f8caea4fc277b3cff1125907eb030aa5875ecd526b665"
+    },
+    "center": {
+     "area": [
+      10.62329575508159,
+      4.223671302965905,
+      226.86960276276852
+     ],
+     "projection": 1.3307042389876973e-15,
+     "errors": {
+      "area": 1.1368683772161603e-13,
+      "profiles": 3.552713678800501e-14,
+      "thickness": 5.551115123125783e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 1,
+     "hidden": 0,
+     "edges": 12,
+     "rmsT": 5.994782577362781,
+     "meanT": 9.689949783273862,
+     "meanMass": 27.689670494439184,
+     "meanRho": 2.8723884248542055,
+     "zeroSed": 1,
+     "layerHash": "a4943c66c376db8026010314b0d0538624be91a0f88b27c8034c8ac822e6cfe4",
+     "weights": "3415460809da55638f6a4029ef79ac1acc5ee7451cc80d8c29b8e604d07e7e71"
+    },
+    "wide": {
+     "area": [
+      1095.6033690752759,
+      80.59211680901241,
+      1895.8045141157104
+     ],
+     "projection": 4.4012229904742115e-15,
+     "errors": {
+      "area": 1.6484591469634324e-12,
+      "profiles": 3.410605131648481e-13,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 10,
+     "hidden": 1,
+     "edges": 614,
+     "rmsT": 14.391699758135063,
+     "meanT": 19.9227958582011,
+     "meanMass": 56.44753912824192,
+     "meanRho": 2.858537614497852,
+     "zeroSed": 22,
+     "layerHash": "6e0f807f93b1eae9fe19e7cf8db885358f0f76f43b7650e3480c2716cebb9d7f",
+     "weights": "83469a3099639db793006374d314f7f18ced68c64419e4e990f46146574e4d93"
+    },
+    "coarse": {
+     "area": [
+      1038.7945529472147,
+      80.47774994662444,
+      1841.7556774111579
+     ],
+     "projection": 2.0101909016257365e-15,
+     "errors": {
+      "area": 2.0463630789890885e-12,
+      "profiles": 5.115907697472721e-13,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 3,
+     "hidden": 3,
+     "edges": 148,
+     "rmsT": 13.437490813678359,
+     "meanT": 19.74001673661173,
+     "meanMass": 55.93776935152304,
+     "meanRho": 2.854799030669772,
+     "zeroSed": 0,
+     "layerHash": "f868ef10d83a0c98df20b966ffe516c16ce11e029bc5955613c005fe2932feb5",
+     "weights": "8ce8bb7f61f1d7a26d4528d514a2e1a22826f3dadc890c37612a0d469d2333a0"
+    },
+    "fine": {
+     "area": [
+      1038.7945529472147,
+      80.47774994662475,
+      1841.7556774111579
+     ],
+     "projection": 1.794813305022979e-14,
+     "errors": {
+      "area": 2.0463630789890885e-12,
+      "profiles": 1.1084466677857563e-12,
+      "thickness": 3.1086244689504383e-15,
+      "mass": 3.1086244689504383e-15
+     },
+     "fragments": 12,
+     "hidden": 1,
+     "edges": 1446,
+     "rmsT": 14.781637498863793,
+     "meanT": 19.740016736611793,
+     "meanMass": 55.93776935152324,
+     "meanRho": 2.861192289513456,
+     "zeroSed": 193,
+     "layerHash": "6d956c42fdcec011ea07c32e69bd4f9093cbf2d01a9efea39ae4d818f3162cc3",
+     "weights": "7c9cff718d1ffc132789fda024cef741457354a4f99618a02c1811d6dda51a7d"
+    },
+    "cores": {
+     "area": [
+      1038.7945529472147,
+      0.0,
+      1922.2334273577812
+     ],
+     "projection": 3.407145677603456e-15,
+     "errors": {
+      "area": 1.1937117960769683e-12,
+      "profiles": 4.547473508864641e-13,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 7,
+     "hidden": 2,
+     "edges": 450,
+     "rmsT": 14.281413498118857,
+     "meanT": 19.06683370293629,
+     "meanMass": 54.08030863796756,
+     "meanRho": 2.8626876994597152,
+     "zeroSed": 17,
+     "layerHash": "d2ea8678e01879cb9fcd930d77627cd7decabb9284e0612f9e27a46c9faf306d",
+     "weights": "6ca85119683ac92770ccdcaf51d55a27151cd7f16e9502e934778aef2d475932"
+    },
+    "removed": {
+     "area": [
+      744.7790634708276,
+      63.4576884034077,
+      2152.7912284307595
+     ],
+     "projection": 3.7864524142734364e-15,
+     "errors": {
+      "area": 9.379164112033322e-13,
+      "profiles": 6.821210263296962e-13,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "fragments": 7,
+     "hidden": 2,
+     "edges": 414,
+     "rmsT": 13.141543355781033,
+     "meanT": 16.483110166053393,
+     "meanMass": 46.83306343455424,
+     "meanRho": 2.8677761937540827,
+     "zeroSed": 20,
+     "layerHash": "6c4e56af15001cbdc69b53dd0aa5b1b800e77647e99441834b9dce4415bdf8eb",
+     "weights": "0e3e467a20640fa6f954e511ef568f5f17455bc700ad11ab4e7381603240638f"
+    },
+    "restore": {
+     "area": [
+      1038.7945529472147,
+      80.47774994662447,
+      1841.7556774111556
+     ],
+     "projection": 2.297361030429413e-15,
+     "errors": {
+      "area": 8.810729923425242e-13,
+      "profiles": 7.958078640513122e-13,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "fragments": 8,
+     "hidden": 2,
+     "edges": 494,
+     "rmsT": 14.205770057863734,
+     "meanT": 19.74001673661173,
+     "meanMass": 55.93776935152305,
+     "meanRho": 2.858480478304246,
+     "zeroSed": 16,
+     "layerHash": "fe8141f12131da727baa0e3f6f4628fc07ef159c6b06095f5730b9b8ed93d585",
+     "weights": "214cf2bce2a8e3945f6f8caea4fc277b3cff1125907eb030aa5875ecd526b665"
+    }
+   },
+   "hash": "381fedb09c7789356e49c7ad0ee6112206b3da33b7febf954fa4a76b8d5ecc69",
+   "origins": [
+    {
+     "key": "body-v1/6f9f166b/40",
+     "sample": 1096,
+     "priority": "17397283713567922706",
+     "cells": 136,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 13,
+     "observedMulti": 2,
+     "area": 128.53939907432115,
+     "crop": 128.53939907432112,
+     "shape": "d6969fd058c860cf19fd7585963fa94a9efd176bae1eeafc444c3715f50cbfed",
+     "perimeter": 105.63207229249554,
+     "visible": 128.53939907432115
+    },
+    {
+     "key": "body-v1/6f9f166b/3",
+     "sample": 174,
+     "priority": "17353770582878433847",
+     "cells": 118,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 14,
+     "observedMulti": 3,
+     "area": 50.629479220467374,
+     "crop": 49.65767828028203,
+     "shape": "1e1810be3d54a8eac2ed78ce5ea38e59e932d02062f38ad965d247026e323bb3",
+     "perimeter": 66.61033409028498,
+     "visible": 49.65767828028203
+    },
+    {
+     "key": "body-v1/6f9f166b/7",
+     "sample": 1164,
+     "priority": "16767953334465174114",
+     "cells": 16,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 0,
+     "area": 15.232643694141226,
+     "crop": 13.881549178532824,
+     "shape": "2f48e0b0c41f0add7481f9ddfc775594cc07cbdc7a2029dba03f5ecca53c3396",
+     "perimeter": 28.155033033031497,
+     "visible": 13.88154917853282
+    },
+    {
+     "key": "body-v1/6f9f166b/24",
+     "sample": 15,
+     "priority": "15930217841391551700",
+     "cells": 528,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 48,
+     "observedMulti": 3,
+     "area": 125.83189586330494,
+     "crop": 125.8318958633049,
+     "shape": "48a651661ed8eca3073fd46734e4120e39cd4489cc1bbda66298a45ea1ea3cfb",
+     "perimeter": 138.58790013600063,
+     "visible": 125.8318958633049
+    },
+    {
+     "key": "body-v1/6f9f166b/45",
+     "sample": 160,
+     "priority": "15748780512662975025",
+     "cells": 586,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 36,
+     "observedMulti": 43,
+     "area": 311.25133362429284,
+     "crop": 139.2403762339344,
+     "shape": "214cb69fde4c76225fe065b974953f39a100846db03d4519da321bc7757bd7a7",
+     "perimeter": 182.75124437543496,
+     "visible": 105.75837937322929
+    },
+    {
+     "key": "body-v1/6f9f166b/42",
+     "sample": 620,
+     "priority": "13651911704393158110",
+     "cells": 26,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 2,
+     "observedMulti": 0,
+     "area": 23.10790838337318,
+     "crop": 4.379440362487696,
+     "shape": "13b152ef5f3068db70da61afc4c56de26e89d66da8c9d6e0ff6a01567e36c10a",
+     "perimeter": 34.80383339036519,
+     "visible": 4.379440362487696
+    },
+    {
+     "key": "body-v1/6f9f166b/25",
+     "sample": 756,
+     "priority": "13455991326541907765",
+     "cells": 33,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 1,
+     "area": 31.919087699937336,
+     "crop": 31.91908769993732,
+     "shape": "9b02d6055ae102a0f472f317892f868d6c942116a4d56dd3484e5e51983dfa37",
+     "perimeter": 37.20836328278631,
+     "visible": 31.91908769993733
+    },
+    {
+     "key": "body-v1/6f9f166b/44",
+     "sample": 677,
+     "priority": "8959355244061628453",
+     "cells": 10,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 9.33248683862081,
+     "crop": 4.998391477128378,
+     "shape": "beb4cc30a6561f82cd202ec97de72cb3e6a94901790e10e53d2de4cafb24056f",
+     "perimeter": 29.29927248416596,
+     "visible": 0.00019871561460980464
+    },
+    {
+     "key": "body-v1/6f9f166b/26",
+     "sample": 160,
+     "priority": "7762035011650153108",
+     "cells": 586,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 46,
+     "observedMulti": 43,
+     "area": 311.2513336242926,
+     "crop": 176.31104741222217,
+     "shape": "c138723f281dcb1b136897816f2cd7278435f6978e459b0fe636a0e57e24e4f5",
+     "perimeter": 191.28454293229356,
+     "visible": 162.37761923707242
+    },
+    {
+     "key": "body-v1/6f9f166b/29",
+     "sample": 15,
+     "priority": "6696929995971355395",
+     "cells": 528,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 38,
+     "observedMulti": 3,
+     "area": 125.83189586330498,
+     "crop": 45.1949534293728,
+     "shape": "bf85f8cd8d28d8d1df31186b3b326f0963b1cbe5bf94d6c0ddfdffda461d0fef",
+     "perimeter": 122.4034431088253,
+     "visible": 45.19495342937281
+    },
+    {
+     "key": "body-v1/6f9f166b/38",
+     "sample": 387,
+     "priority": "6177259799886718959",
+     "cells": 7,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 1,
+     "area": 4.792892459887325,
+     "crop": 1.620384924899795,
+     "shape": "9f6604bccc6daa9e328cd03b816c3e7a6db1b91af9f6a8a8933f1e3ab9c92077",
+     "perimeter": 12.789442684308243,
+     "visible": 1.620384924899795
+    },
+    {
+     "key": "body-v1/6f9f166b/47",
+     "sample": 488,
+     "priority": "4425604800373879490",
+     "cells": 1,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 0.7716147896629417,
+     "crop": 0.7716147896629417,
+     "shape": "54702df08034f226a491326f9db7df30b2ebd13cd1521bfb0633c1e73fa32123",
+     "perimeter": 3.5432237820871104,
+     "visible": 0.0
+    },
+    {
+     "key": "body-v1/6f9f166b/19",
+     "sample": 985,
+     "priority": "4056130177164695811",
+     "cells": 3,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 2.998933910942235,
+     "crop": 2.9989339109422355,
+     "shape": "814b51e8debadfedc2ce6cc8074f76d31c1b24ab2b42bd714f6869157ad1f7cc",
+     "perimeter": 11.543429544618961,
+     "visible": 2.998933910942235
+    },
+    {
+     "key": "body-v1/6f9f166b/41",
+     "sample": 86,
+     "priority": "3503389458797591522",
+     "cells": 1203,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 60,
+     "observedMulti": 93,
+     "area": 631.9869967294302,
+     "crop": 311.73824273714655,
+     "shape": "a3c3a78b75a8583c141a2e4e9ac7f2ec472cc88904588821c94027b14f39baa3",
+     "perimeter": 312.21990785919877,
+     "visible": 311.4676970135384
+    },
+    {
+     "key": "body-v1/6f9f166b/18",
+     "sample": 893,
+     "priority": "2278836585373233468",
+     "cells": 271,
+     "holes": 1,
+     "observedHoles": 1,
+     "multi": 22,
+     "observedMulti": 28,
+     "area": 268.28013821535137,
+     "crop": 132.17508165832436,
+     "shape": "61c8ac8172cead5e5b0584e36cb34546e4084b87f675f13d51323df1e460d028",
+     "perimeter": 145.16729026220455,
+     "visible": 87.96547566719613
+    },
+    {
+     "key": "body-v1/6f9f166b/9",
+     "sample": 650,
+     "priority": "601519625694903272",
+     "cells": 11,
+     "holes": 0,
+     "observedHoles": 0,
+     "multi": 0,
+     "observedMulti": 0,
+     "area": 10.05092617245913,
+     "crop": 6.766082083439646,
+     "shape": "d614ff83bfb644aaac8efe75a99540f059334f4d74f0240f657aeea67e56a03a",
+     "perimeter": 21.205951611728572,
+     "visible": 6.766082083439648
+    },
+    {
+     "key": "body-v1/6f9f166b/23",
+     "sample": 125,
+     "priority": "296277374915089442",
+     "cells": 404,
+     "holes": 2,
+     "observedHoles": 2,
+     "multi": 35,
+     "observedMulti": 37,
+     "area": 211.94700081939183,
+     "crop": 20.890412146665533,
+     "shape": "3edcb2efaa5de805300d6cccac80a12225a549cd1d61632dc73be047f09250b7",
+     "perimeter": 183.8466733809927,
+     "visible": 17.244594261104936
+    }
+   ],
+   "paths": [
+    {
+     "key": "body-v1/6f9f166b/40/43037",
+     "profiles": [
+      43037,
+      43036,
+      43035,
+      43034,
+      43033
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/40/42677",
+     "profiles": [
+      42677,
+      42676,
+      42675,
+      42674,
+      42673
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/40/41235",
+     "profiles": [
+      41235,
+      41234,
+      41233,
+      41232
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/3/8147",
+     "profiles": [
+      8147,
+      7787,
+      7427,
+      7067,
+      6707,
+      6347,
+      5987,
+      5627,
+      5267,
+      4907,
+      4547,
+      4187,
+      3827,
+      3467,
+      3107,
+      2747,
+      2387
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2673",
+     "profiles": [
+      2673,
+      2313,
+      1953
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2307",
+     "profiles": [
+      2307,
+      1947,
+      1587
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2309",
+     "profiles": [
+      2309,
+      1949,
+      1589
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/4799",
+     "profiles": [
+      4799,
+      5159,
+      5519,
+      5879,
+      6239,
+      6599,
+      6959,
+      7319
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2302",
+     "profiles": [
+      2302,
+      1942
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2675",
+     "profiles": [
+      2675,
+      2315,
+      1955
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/8779",
+     "profiles": [
+      8779,
+      9139,
+      9499,
+      9859,
+      10219
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2653",
+     "profiles": [
+      2653,
+      2293,
+      1933
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/3007",
+     "profiles": [
+      3007,
+      2647,
+      2287,
+      1927
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2656",
+     "profiles": [
+      2656,
+      2296,
+      1936
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2998",
+     "profiles": [
+      2998,
+      2638,
+      2278,
+      1918
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/4794",
+     "profiles": [
+      4794,
+      5154,
+      5514
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2306",
+     "profiles": [
+      2306,
+      1946,
+      1586
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2305",
+     "profiles": [
+      2305,
+      1945,
+      1585
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2303",
+     "profiles": [
+      2303,
+      1943
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2308",
+     "profiles": [
+      2308,
+      1948,
+      1588
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/4798",
+     "profiles": [
+      4798,
+      5158,
+      5518,
+      5878,
+      6238
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2312",
+     "profiles": [
+      2312,
+      1952
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2659",
+     "profiles": [
+      2659,
+      2299,
+      1939
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2310",
+     "profiles": [
+      2310,
+      1950,
+      1590
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/8421",
+     "profiles": [
+      8421,
+      8781,
+      9141,
+      9501,
+      9861
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/8420",
+     "profiles": [
+      8420,
+      8780,
+      9140,
+      9500,
+      9860
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/8066",
+     "profiles": [
+      8066,
+      8426,
+      8786,
+      9146
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2999",
+     "profiles": [
+      2999,
+      2639,
+      2279,
+      1919
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2301",
+     "profiles": [
+      2301,
+      1941
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2660",
+     "profiles": [
+      2660,
+      2300,
+      1940
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/3005",
+     "profiles": [
+      3005,
+      2645,
+      2285,
+      1925
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/8424",
+     "profiles": [
+      8424,
+      8784,
+      9144,
+      9504
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2674",
+     "profiles": [
+      2674,
+      2314,
+      1954
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2655",
+     "profiles": [
+      2655,
+      2295,
+      1935
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/5162",
+     "profiles": [
+      5162,
+      5522,
+      5882,
+      6242,
+      6602,
+      6962,
+      7322,
+      7682,
+      8042,
+      8402,
+      8762,
+      9122,
+      9482
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2304",
+     "profiles": [
+      2304,
+      1944
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2657",
+     "profiles": [
+      2657,
+      2297,
+      1937
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/7325",
+     "profiles": [
+      7325,
+      7685,
+      8045,
+      8405,
+      8765,
+      9125,
+      9485
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/4796",
+     "profiles": [
+      4796,
+      5156,
+      5516,
+      5876,
+      6236
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/3012",
+     "profiles": [
+      3012,
+      2652,
+      2292,
+      1932
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2654",
+     "profiles": [
+      2654,
+      2294,
+      1934
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/24/2311",
+     "profiles": [
+      2311,
+      1951,
+      1591
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/45/8863",
+     "profiles": [
+      8863,
+      8503,
+      8143,
+      7783,
+      7423,
+      7063,
+      6703,
+      6343,
+      5983,
+      5623,
+      5263,
+      4903,
+      4543,
+      4183,
+      3823,
+      3463,
+      3103,
+      2743
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/25/28008",
+     "profiles": [
+      28008,
+      28009,
+      28010
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/25/28368",
+     "profiles": [
+      28368,
+      28369,
+      28370
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/25/26566",
+     "profiles": [
+      26566,
+      26567,
+      26568,
+      26569,
+      26570,
+      26571,
+      26572,
+      26573
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/25/28726",
+     "profiles": [
+      28726,
+      28727,
+      28728,
+      28729,
+      28730
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/25/27288",
+     "profiles": [
+      27288,
+      27289,
+      27290
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/25/29085",
+     "profiles": [
+      29085,
+      29086,
+      29087,
+      29088,
+      29089
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/6175",
+     "profiles": [
+      6175,
+      5815,
+      5455,
+      5095,
+      4735,
+      4375,
+      4015
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/7604",
+     "profiles": [
+      7604,
+      7244,
+      6884,
+      6524
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/7247",
+     "profiles": [
+      7247,
+      6887,
+      6527,
+      6167
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/5821",
+     "profiles": [
+      5821,
+      5461,
+      5101,
+      4741,
+      4381,
+      4021,
+      3661
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/5107",
+     "profiles": [
+      5107,
+      4747,
+      4387,
+      4027,
+      3667,
+      3307
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/7254",
+     "profiles": [
+      7254,
+      6894,
+      6534,
+      6174,
+      5814,
+      5454,
+      5094,
+      4734,
+      4374
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/5825",
+     "profiles": [
+      5825,
+      5465,
+      5105,
+      4745,
+      4385,
+      4025,
+      3665,
+      3305
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/5819",
+     "profiles": [
+      5819,
+      5459,
+      5099,
+      4739,
+      4379,
+      4019,
+      3659
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/7251",
+     "profiles": [
+      7251,
+      6891,
+      6531,
+      6171,
+      5811,
+      5451,
+      5091,
+      4731
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/5820",
+     "profiles": [
+      5820,
+      5460,
+      5100,
+      4740,
+      4380,
+      4020,
+      3660
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/7250",
+     "profiles": [
+      7250,
+      6890,
+      6530,
+      6170,
+      5810,
+      5450,
+      5090
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/4760",
+     "profiles": [
+      4760,
+      4400,
+      4040,
+      3680,
+      3320,
+      2960,
+      2600
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/5824",
+     "profiles": [
+      5824,
+      5464,
+      5104,
+      4744,
+      4384,
+      4024,
+      3664,
+      3304
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/7312",
+     "profiles": [
+      7312,
+      7313,
+      7314,
+      7315
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/41/14519",
+     "profiles": [
+      14519,
+      14879,
+      15239,
+      15599,
+      15959,
+      16319,
+      16679,
+      17039
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/18/33256",
+     "profiles": [
+      33256,
+      33257,
+      33258,
+      33259,
+      33260,
+      33261
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/18/29279",
+     "profiles": [
+      29279,
+      29280,
+      29281,
+      29282
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/23/6372",
+     "profiles": [
+      6372,
+      6012,
+      5652,
+      5292,
+      4932,
+      4572,
+      4212,
+      3852,
+      3492,
+      3132,
+      2772
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/23/6736",
+     "profiles": [
+      6736,
+      6376,
+      6016,
+      5656,
+      5296,
+      4936,
+      4576,
+      4216,
+      3856,
+      3496,
+      3136,
+      2776
+     ]
+    },
+    {
+     "key": "body-v1/6f9f166b/23/6369",
+     "profiles": [
+      6369,
+      6009,
+      5649,
+      5289,
+      4929,
+      4569,
+      4209,
+      3849,
+      3489,
+      3129,
+      2769
+     ]
+    }
+   ],
+   "excluded": {
+    "sharedRecord": 69,
+    "occupied": 70,
+    "clip": 88
+   },
+   "water": {
+    "approved": {
+     "h": 0.10837770575645456,
+     "load": 1.7763568394002505e-15,
+     "water": 4.163336342344337e-17,
+     "field": "5ece81fbf8199834e7422f93ab4529c1b6d41d4a798cc862dd4d6c9e843d935a",
+     "lowH": 0.08131195482289508,
+     "highH": 0.11683926134168923,
+     "input": "870cc4f4f1588c37cd528292b093e03fcb70edbedd65f65994161f044d6f3aff"
+    },
+    "center": {
+     "h": 0.07115668597403083,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "090e421193621c3e631ed7e24f72ba79af99330fb22fb5d5ac0935c1ffa411b3",
+     "lowH": 0.05239709932358737,
+     "highH": 0.0771847260263323,
+     "input": "47ba59ce0cacb33ccc746571fdfff1487c6c0869c232ca50a378dd90859367ac"
+    },
+    "wide": {
+     "h": 0.10879135701992912,
+     "load": 1.7763568394002505e-15,
+     "water": 1.1102230246251565e-16,
+     "field": "c9f25d7abc78f81d6061177d6c4b4253797cf29b47856a1827fdf1ad41f32bc0",
+     "lowH": 0.0814486756652122,
+     "highH": 0.11732512676878691,
+     "input": "133af5c7824692b9806eee07acf647f132a78628c49c604d8601cbae40a0dc37"
+    },
+    "coarse": {
+     "h": 0.11176021137103648,
+     "load": 1.7763568394002505e-15,
+     "water": -5.551115123125783e-17,
+     "field": "2e9b8268276c6823631bf2c43eaa5846dfb7e113c22d1da6b44b7b6fc90cd762",
+     "lowH": 0.08504886470770555,
+     "highH": 0.11989072504700701,
+     "input": "9418710a6f6862e6ef1d9ef8e9e58f415b487ff15fc6231551e4c7ae64e32d45"
+    },
+    "fine": {
+     "h": 0.1058936879173231,
+     "load": 1.7763568394002505e-15,
+     "water": -1.6653345369377348e-16,
+     "field": "094f39ea0ab30c85b791cf1fb2142a55cf504dc75bf607a4d7085e023b4b89b3",
+     "lowH": 0.07832250626002013,
+     "highH": 0.1145952695701349,
+     "input": "b8f9098115a6a234b061070cbdacbb99fcf3f31ab94bee87fe563d32119c5c26"
+    },
+    "cores": {
+     "h": 0.10352393284567864,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "0ea893d54f5eccdf273439ddfb15afe18891ff491b6a5a51167a4928360df3ce",
+     "lowH": 0.07691931255480983,
+     "highH": 0.1118683909927279,
+     "input": "645673808aef89e196c292de8eacff16965e0c93555e16e03d462d166877065b"
+    },
+    "grouped": {
+     "h": 0.10415771763991312,
+     "load": 1.7763568394002505e-15,
+     "water": -1.5265566588595902e-16,
+     "field": "f2feef6c2d504f2d2102865eafe6281b94f6034be2a4c57cff65b5685bc64f8a",
+     "lowH": 0.07761884180208993,
+     "highH": 0.11248635110833996,
+     "input": "1f59a8f26848a6d00f187b608e1431d8dcd08f410bf004f53e4fdea95e748071"
+    },
+    "removed": {
+     "h": 0.09234828097343017,
+     "load": 1.7763568394002505e-15,
+     "water": -8.326672684688674e-17,
+     "field": "204f47a64440b69d576798500ad366640326b51a6be98636e261f71f6d63b83f",
+     "lowH": 0.06847621056573187,
+     "highH": 0.09988580757427812,
+     "input": "ef0b72462e94c49ec7e38ef8bbfcc5ae6e49a02906a96dc1f238c43880d875c1"
+    },
+    "restore": {
+     "h": 0.10837770575645456,
+     "load": 1.7763568394002505e-15,
+     "water": 4.163336342344337e-17,
+     "field": "5ece81fbf8199834e7422f93ab4529c1b6d41d4a798cc862dd4d6c9e843d935a",
+     "lowH": 0.08131195482289508,
+     "highH": 0.11683926134168923,
+     "input": "870cc4f4f1588c37cd528292b093e03fcb70edbedd65f65994161f044d6f3aff"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2713 @@
+[
+ {
+  "seed": 2027808484,
+  "kinematics": "c1d24f580ffbcfce8b3975d59e13a541b26ccc6af200ac134843c0092fcd7039",
+  "types": {
+   "existing": [
+    "continental",
+    "oceanic",
+    "mixed",
+    "oceanic"
+   ],
+   "point": [
+    "oceanic",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ],
+   "area": [
+    "oceanic",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ]
+  },
+  "local": [
+   0,
+   0,
+   0.3369916367280217,
+   0
+  ],
+  "average": [
+   0.26185214227167525,
+   0.25148046347935443,
+   0.2403811500542783,
+   0.14652123109837153
+  ],
+  "supportDisagreement": 711,
+  "byPoint": {
+   "current": 1299,
+   "currentMax": 0.017304740158024773,
+   "rise": 143,
+   "changed": 1400,
+   "max": 0.2017127215820171,
+   "rms": 0.02949425801674869,
+   "basinChanged": false,
+   "hotspotChanged": true
+  },
+  "byArea": {
+   "current": 1299,
+   "currentMax": 0.017304740158024773,
+   "rise": 143,
+   "changed": 1400,
+   "max": 0.2017127215820171,
+   "rms": 0.02949425801674869,
+   "basinChanged": false,
+   "hotspotChanged": true
+  },
+  "alternatives": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "foundation": {
+   "current": 2332,
+   "currentMax": 0.024185645229629696,
+   "rise": 0,
+   "changed": 2352,
+   "max": 0.024288298453446558,
+   "rms": 0.0030057923371635924,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "mapHash": "d39119110748e27fe9f2368f5a71f013618179efcd79fe8c75b24978abe304d5",
+  "siteTest": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "branches": [
+   {
+    "states": {
+     "only": {
+      "level": 0.0848981908764168,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16,
+      "responseHash": "4d078bbb79decdb1ecdc4c84d061f39678076aa510cc03441470a588890b7cff",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07802889414947643,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "ad3d3990f78968824855ffe251d63cea28c1f5cfc58587213da5a116217179ca",
+      "max": 0.1904779743135803
+     },
+     "exchange": {
+      "level": 0.08490316619466738,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "c5ee550b7477b034bdfc6beb98c86dac557e2b1e4d1d77a596eaf70c48ab7c62",
+      "max": 0.00034234595438409343
+     },
+     "volcanic": {
+      "level": 0.08686079196666684,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "b7415d3ad8b18cf50df0c726fd92a23d812696b762804624dd2063ed517c7e77",
+      "max": 0.19979022000000002
+     },
+     "combined": {
+      "level": 0.08039164036422954,
+      "load": 1.7763568394002505e-15,
+      "water": 1.1102230246251565e-16,
+      "responseHash": "c93dd276cdfdf2cd7df1f1711f5de9cc62247378740e10f5e766c59c15154200",
+      "max": 0.1998157197823845
+     },
+     "noExchange": {
+      "level": 0.0803853474690126,
+      "load": 1.7763568394002505e-15,
+      "water": 8.326672684688674e-17,
+      "responseHash": "04d12c5a9b030e6a93380be44eabfd43921266da62cd7b0a4b83a28be7772bca",
+      "max": 0.19978689940246913
+     },
+     "noVolcano": {
+      "level": 0.07803497903205407,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-16,
+      "responseHash": "7064b8464e6760f8f7e549dd6b67bd3d543b8dd00b49fd99062e7b4877e55d57",
+      "max": 0.19030134655891326
+     },
+     "restore": {
+      "level": 0.08039164036422954,
+      "load": 1.7763568394002505e-15,
+      "water": 1.1102230246251565e-16,
+      "responseHash": "c93dd276cdfdf2cd7df1f1711f5de9cc62247378740e10f5e766c59c15154200",
+      "max": 0.1998157197823845
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      218,
+      0
+     ],
+     [
+      496,
+      0.06018243549399753
+     ],
+     [
+      719,
+      0
+     ],
+     [
+      942,
+      0.1143430840355096
+     ],
+     [
+      1220,
+      0.9021307119262597
+     ],
+     [
+      1443,
+      0.8463129862454069
+     ],
+     [
+      1665,
+      0
+     ]
+    ],
+    "exchangeOld": 0.000378815918770814
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.0848981908764168,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16,
+      "responseHash": "4d078bbb79decdb1ecdc4c84d061f39678076aa510cc03441470a588890b7cff",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07833790932474859,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "19a280c4da3c1ce252f2e5e8c623f00311c79ab3349f13bd9debc5b1f2a4dd2e",
+      "max": 0.19274710901975303
+     },
+     "exchange": {
+      "level": 0.08490316619466738,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "c5ee550b7477b034bdfc6beb98c86dac557e2b1e4d1d77a596eaf70c48ab7c62",
+      "max": 0.00034234595438409343
+     },
+     "volcanic": {
+      "level": 0.08742542689223061,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17,
+      "responseHash": "6a3301bf1395c80ac298dca4344723103dbc864b2911a8e210ac7289306fb8f7",
+      "max": 0.20171266000000004
+     },
+     "combined": {
+      "level": 0.08074616579917929,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a78b1100f7dfc5b2b69057dd1f273cb73f0bfc7ef281e5849285f586ff6fe495",
+      "max": 0.27252513808705975
+     },
+     "noExchange": {
+      "level": 0.08074035029823773,
+      "load": 1.7763568394002505e-15,
+      "water": 1.5265566588595902e-16,
+      "responseHash": "caccd18762fe6d3ca42d03b3d24c37cd73cfebf95481df5fb3caf4b5717b30b5",
+      "max": 0.27255430525432095
+     },
+     "noVolcano": {
+      "level": 0.07834387502575112,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "eb7ca061d3d5ce5348b08c0cc235de72d4bff9a22597637f165f3534776280f1",
+      "max": 0.19257125250148213
+     },
+     "restore": {
+      "level": 0.08074616579917929,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a78b1100f7dfc5b2b69057dd1f273cb73f0bfc7ef281e5849285f586ff6fe495",
+      "max": 0.27252513808705975
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      2202,
+      0
+     ],
+     [
+      2038,
+      0
+     ],
+     [
+      1873,
+      0.49998928353148353
+     ],
+     [
+      1709,
+      0
+     ],
+     [
+      1545,
+      0.035207215770024766
+     ],
+     [
+      1380,
+      0
+     ],
+     [
+      1216,
+      0
+     ],
+     [
+      1051,
+      0
+     ]
+    ],
+    "exchangeOld": 0.000378815918770814
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.0848981908764168,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16,
+      "responseHash": "4d078bbb79decdb1ecdc4c84d061f39678076aa510cc03441470a588890b7cff",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07833790932474859,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "19a280c4da3c1ce252f2e5e8c623f00311c79ab3349f13bd9debc5b1f2a4dd2e",
+      "max": 0.19274710901975303
+     },
+     "exchange": {
+      "level": 0.08490316619466738,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "c5ee550b7477b034bdfc6beb98c86dac557e2b1e4d1d77a596eaf70c48ab7c62",
+      "max": 0.00034234595438409343
+     },
+     "volcanic": {
+      "level": 0.08742542689223061,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17,
+      "responseHash": "6a3301bf1395c80ac298dca4344723103dbc864b2911a8e210ac7289306fb8f7",
+      "max": 0.20171266000000004
+     },
+     "combined": {
+      "level": 0.08074616579917929,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a78b1100f7dfc5b2b69057dd1f273cb73f0bfc7ef281e5849285f586ff6fe495",
+      "max": 0.27252513808705975
+     },
+     "noExchange": {
+      "level": 0.08074035029823773,
+      "load": 1.7763568394002505e-15,
+      "water": 1.5265566588595902e-16,
+      "responseHash": "caccd18762fe6d3ca42d03b3d24c37cd73cfebf95481df5fb3caf4b5717b30b5",
+      "max": 0.27255430525432095
+     },
+     "noVolcano": {
+      "level": 0.07834387502575112,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "eb7ca061d3d5ce5348b08c0cc235de72d4bff9a22597637f165f3534776280f1",
+      "max": 0.19257125250148213
+     },
+     "restore": {
+      "level": 0.08074616579917929,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a78b1100f7dfc5b2b69057dd1f273cb73f0bfc7ef281e5849285f586ff6fe495",
+      "max": 0.27252513808705975
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      2202,
+      0
+     ],
+     [
+      2038,
+      0
+     ],
+     [
+      1873,
+      0.49998928353148353
+     ],
+     [
+      1709,
+      0
+     ],
+     [
+      1545,
+      0.035207215770024766
+     ],
+     [
+      1380,
+      0
+     ],
+     [
+      1216,
+      0
+     ],
+     [
+      1051,
+      0
+     ]
+    ],
+    "exchangeOld": 0.000378815918770814
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.0848981908764168,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16,
+      "responseHash": "4d078bbb79decdb1ecdc4c84d061f39678076aa510cc03441470a588890b7cff",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07833790932474859,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "19a280c4da3c1ce252f2e5e8c623f00311c79ab3349f13bd9debc5b1f2a4dd2e",
+      "max": 0.19274710901975303
+     },
+     "exchange": {
+      "level": 0.08490316619466738,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "c5ee550b7477b034bdfc6beb98c86dac557e2b1e4d1d77a596eaf70c48ab7c62",
+      "max": 0.00034234595438409343
+     },
+     "volcanic": {
+      "level": 0.08742542689223061,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17,
+      "responseHash": "6a3301bf1395c80ac298dca4344723103dbc864b2911a8e210ac7289306fb8f7",
+      "max": 0.20171266000000004
+     },
+     "combined": {
+      "level": 0.08074616579917929,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a78b1100f7dfc5b2b69057dd1f273cb73f0bfc7ef281e5849285f586ff6fe495",
+      "max": 0.27252513808705975
+     },
+     "noExchange": {
+      "level": 0.08074035029823773,
+      "load": 1.7763568394002505e-15,
+      "water": 1.5265566588595902e-16,
+      "responseHash": "caccd18762fe6d3ca42d03b3d24c37cd73cfebf95481df5fb3caf4b5717b30b5",
+      "max": 0.27255430525432095
+     },
+     "noVolcano": {
+      "level": 0.07834387502575112,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "eb7ca061d3d5ce5348b08c0cc235de72d4bff9a22597637f165f3534776280f1",
+      "max": 0.19257125250148213
+     },
+     "restore": {
+      "level": 0.08074616579917929,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a78b1100f7dfc5b2b69057dd1f273cb73f0bfc7ef281e5849285f586ff6fe495",
+      "max": 0.27252513808705975
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      2202,
+      0
+     ],
+     [
+      2038,
+      0
+     ],
+     [
+      1873,
+      0.49998928353148353
+     ],
+     [
+      1709,
+      0
+     ],
+     [
+      1545,
+      0.035207215770024766
+     ],
+     [
+      1380,
+      0
+     ],
+     [
+      1216,
+      0
+     ],
+     [
+      1051,
+      0
+     ]
+    ],
+    "exchangeOld": 0.000378815918770814
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "kinematics": "4fa7c01f80db1177e7fff0c67d3b46f349ecc7d3b6b1a0fbf89d18ae35d37c96",
+  "types": {
+   "existing": [
+    "continental",
+    "oceanic",
+    "mixed",
+    "continental"
+   ],
+   "point": [
+    "continental",
+    "oceanic",
+    "continental",
+    "oceanic"
+   ],
+   "area": [
+    "continental",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ]
+  },
+  "local": [
+   0.9999999999999997,
+   0,
+   0.7822637515860844,
+   0.417546411535382
+  ],
+  "average": [
+   0.5356320075728898,
+   0.11058096854397831,
+   0.009685792574534642,
+   0.22041234956759082
+  ],
+  "supportDisagreement": 1133,
+  "byPoint": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 115,
+   "changed": 115,
+   "max": 0.19921107000000002,
+   "rms": 0.025893121749276722,
+   "basinChanged": true,
+   "hotspotChanged": true
+  },
+  "byArea": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 115,
+   "changed": 115,
+   "max": 0.19921107000000002,
+   "rms": 0.025893121749276722,
+   "basinChanged": true,
+   "hotspotChanged": true
+  },
+  "alternatives": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "foundation": {
+   "current": 2192,
+   "currentMax": 0.0004000512148148727,
+   "rise": 0,
+   "changed": 2352,
+   "max": 0.00046400988593541664,
+   "rms": 0.00006290336192069833,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "mapHash": "ab8b3e8db134c98d2b917fd0edeaeaa9d820f5fa74a81a486a189987514797cb",
+  "siteTest": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 140,
+   "changed": 140,
+   "max": 0.19921107000000002,
+   "rms": 0.028445552645754876,
+   "basinChanged": false,
+   "hotspotChanged": true
+  },
+  "branches": [
+   {
+    "states": {
+     "only": {
+      "level": 0.07642594452028875,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "86490648f8faef966f22cc8474aef32111759d6070cc8a2a80051e2195de8754",
+      "max": 0
+     },
+     "current": {
+      "level": 0.06369524708604042,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "4f32e3ed10f67fb31bd38ae4a1426a9885f7045f46707476fefb738e691b4c58",
+      "max": 0.08626336839012352
+     },
+     "exchange": {
+      "level": 0.07642849478045434,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "5212bce614099825bbc32671b0364ebb6956b28d77f7076fb4de56802ad708c8",
+      "max": 0.00032063247250485594
+     },
+     "volcanic": {
+      "level": 0.07767497293681196,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a428438a26316635b76d57266d68b7918b2c66dfdbd7621084590054104f64be",
+      "max": 0.19323094000000005
+     },
+     "combined": {
+      "level": 0.06477304670055535,
+      "load": 1.7763568394002505e-15,
+      "water": 1.8041124150158794e-16,
+      "responseHash": "47563a0c4f7d021cd20434696a5c6e843474f6eed7aae7994ba4ec5d80cb2fdc",
+      "max": 0.19324540488393374
+     },
+     "noExchange": {
+      "level": 0.06476980626650605,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "030a96b7c79e839ac3ae076c4a61e173a7951070048a9ec511418da08a087552",
+      "max": 0.19322719699259258
+     },
+     "noVolcano": {
+      "level": 0.06369847962556698,
+      "load": 1.7763568394002505e-15,
+      "water": -1.249000902703301e-16,
+      "responseHash": "64bf986ea05b0ccf92ebc4da71ad991e14d7a651670c6bf50b6cbf3bca40f0fe",
+      "max": 0.08620671646621172
+     },
+     "restore": {
+      "level": 0.06477304670055535,
+      "load": 1.7763568394002505e-15,
+      "water": 1.8041124150158794e-16,
+      "responseHash": "47563a0c4f7d021cd20434696a5c6e843474f6eed7aae7994ba4ec5d80cb2fdc",
+      "max": 0.19324540488393374
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      2343,
+      0.408997615536578
+     ],
+     [
+      2119,
+      0
+     ],
+     [
+      1895,
+      0
+     ],
+     [
+      1726,
+      0.9999999999999997
+     ],
+     [
+      1502,
+      0
+     ],
+     [
+      1277,
+      0
+     ]
+    ],
+    "exchangeOld": 0.00043140621577575367
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.07642594452028875,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "86490648f8faef966f22cc8474aef32111759d6070cc8a2a80051e2195de8754",
+      "max": 0
+     },
+     "current": {
+      "level": 0.06369524708604042,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "4f32e3ed10f67fb31bd38ae4a1426a9885f7045f46707476fefb738e691b4c58",
+      "max": 0.08626336839012352
+     },
+     "exchange": {
+      "level": 0.07642849478045434,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "5212bce614099825bbc32671b0364ebb6956b28d77f7076fb4de56802ad708c8",
+      "max": 0.00032063247250485594
+     },
+     "volcanic": {
+      "level": 0.07730069751081055,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "9df6402df8edab5a4e24c91fd72f864b042a74a473a63609bc8bf1a29c495b15",
+      "max": 0.19921107
+     },
+     "combined": {
+      "level": 0.06457393916214944,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "2f73ab99bf6636126f60ce16c9a1d63846697e8667f4a571f59a9a288fd5ed8a",
+      "max": 0.1992740297833943
+     },
+     "noExchange": {
+      "level": 0.06457044780966295,
+      "load": 1.7763568394002505e-15,
+      "water": -2.0816681711721685e-16,
+      "responseHash": "15eab69b0b1c2bb48fc866435ae01406b8a6f4f5ca56fa79abffb3116c4e6d17",
+      "max": 0.19921107
+     },
+     "noVolcano": {
+      "level": 0.06369847962556698,
+      "load": 1.7763568394002505e-15,
+      "water": -1.249000902703301e-16,
+      "responseHash": "64bf986ea05b0ccf92ebc4da71ad991e14d7a651670c6bf50b6cbf3bca40f0fe",
+      "max": 0.08620671646621172
+     },
+     "restore": {
+      "level": 0.06457393916214944,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "2f73ab99bf6636126f60ce16c9a1d63846697e8667f4a571f59a9a288fd5ed8a",
+      "max": 0.1992740297833943
+     }
+    },
+    "hotspot": "plate_04",
+    "peaks": [
+     [
+      10,
+      0
+     ],
+     [
+      234,
+      0
+     ],
+     [
+      458,
+      0.9710536392597127
+     ],
+     [
+      682,
+      0.8267698748015939
+     ],
+     [
+      906,
+      0.9999999999999997
+     ],
+     [
+      1130,
+      0
+     ],
+     [
+      1409,
+      0.44777368929680933
+     ]
+    ],
+    "exchangeOld": 0.00043140621577575367
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.07642594452028875,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "86490648f8faef966f22cc8474aef32111759d6070cc8a2a80051e2195de8754",
+      "max": 0
+     },
+     "current": {
+      "level": 0.06369524708604042,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "4f32e3ed10f67fb31bd38ae4a1426a9885f7045f46707476fefb738e691b4c58",
+      "max": 0.08626336839012352
+     },
+     "exchange": {
+      "level": 0.07642849478045434,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "5212bce614099825bbc32671b0364ebb6956b28d77f7076fb4de56802ad708c8",
+      "max": 0.00032063247250485594
+     },
+     "volcanic": {
+      "level": 0.07730069751081055,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "9df6402df8edab5a4e24c91fd72f864b042a74a473a63609bc8bf1a29c495b15",
+      "max": 0.19921107
+     },
+     "combined": {
+      "level": 0.06457393916214944,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "2f73ab99bf6636126f60ce16c9a1d63846697e8667f4a571f59a9a288fd5ed8a",
+      "max": 0.1992740297833943
+     },
+     "noExchange": {
+      "level": 0.06457044780966295,
+      "load": 1.7763568394002505e-15,
+      "water": -2.0816681711721685e-16,
+      "responseHash": "15eab69b0b1c2bb48fc866435ae01406b8a6f4f5ca56fa79abffb3116c4e6d17",
+      "max": 0.19921107
+     },
+     "noVolcano": {
+      "level": 0.06369847962556698,
+      "load": 1.7763568394002505e-15,
+      "water": -1.249000902703301e-16,
+      "responseHash": "64bf986ea05b0ccf92ebc4da71ad991e14d7a651670c6bf50b6cbf3bca40f0fe",
+      "max": 0.08620671646621172
+     },
+     "restore": {
+      "level": 0.06457393916214944,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "2f73ab99bf6636126f60ce16c9a1d63846697e8667f4a571f59a9a288fd5ed8a",
+      "max": 0.1992740297833943
+     }
+    },
+    "hotspot": "plate_04",
+    "peaks": [
+     [
+      10,
+      0
+     ],
+     [
+      234,
+      0
+     ],
+     [
+      458,
+      0.9710536392597127
+     ],
+     [
+      682,
+      0.8267698748015939
+     ],
+     [
+      906,
+      0.9999999999999997
+     ],
+     [
+      1130,
+      0
+     ],
+     [
+      1409,
+      0.44777368929680933
+     ]
+    ],
+    "exchangeOld": 0.00043140621577575367
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.07642594452028875,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "86490648f8faef966f22cc8474aef32111759d6070cc8a2a80051e2195de8754",
+      "max": 0
+     },
+     "current": {
+      "level": 0.06369524708604042,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "4f32e3ed10f67fb31bd38ae4a1426a9885f7045f46707476fefb738e691b4c58",
+      "max": 0.08626336839012352
+     },
+     "exchange": {
+      "level": 0.07642849478045434,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "5212bce614099825bbc32671b0364ebb6956b28d77f7076fb4de56802ad708c8",
+      "max": 0.00032063247250485594
+     },
+     "volcanic": {
+      "level": 0.07896641769241763,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "748e39d05bc813c4bcef77b459edf5c9fafe213fbc49524fa84b8b57451fc308",
+      "max": 0.19803028
+     },
+     "combined": {
+      "level": 0.06605844964638977,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "0d5d0da8904d6a47b20f5a692f271e1cc462f25b86745dd589a1c9f23dac4979",
+      "max": 0.1980332709731024
+     },
+     "noExchange": {
+      "level": 0.0660552890311091,
+      "load": 1.7763568394002505e-15,
+      "water": -1.6653345369377348e-16,
+      "responseHash": "30314aaa3074ac6b4566bbdc3baf9bd034f505505d6a83e26c7aacc287aba080",
+      "max": 0.19802014876543206
+     },
+     "noVolcano": {
+      "level": 0.06369847962556698,
+      "load": 1.7763568394002505e-15,
+      "water": -1.249000902703301e-16,
+      "responseHash": "64bf986ea05b0ccf92ebc4da71ad991e14d7a651670c6bf50b6cbf3bca40f0fe",
+      "max": 0.08620671646621172
+     },
+     "restore": {
+      "level": 0.06605844964638977,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "0d5d0da8904d6a47b20f5a692f271e1cc462f25b86745dd589a1c9f23dac4979",
+      "max": 0.1980332709731024
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      698,
+      0
+     ],
+     [
+      923,
+      0
+     ],
+     [
+      1148,
+      0
+     ],
+     [
+      1373,
+      0
+     ],
+     [
+      1598,
+      0.010953716136441909
+     ],
+     [
+      1823,
+      0
+     ],
+     [
+      2048,
+      0
+     ],
+     [
+      2273,
+      0
+     ]
+    ],
+    "exchangeOld": 0.00043140621577575367
+   }
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "kinematics": "dd180bff383dc202f999e6a05825b11e91569f8fed82267df5f70ab2ab3c7ee6",
+  "types": {
+   "existing": [
+    "continental",
+    "oceanic",
+    "mixed",
+    "mixed"
+   ],
+   "point": [
+    "continental",
+    "continental",
+    "continental",
+    "continental"
+   ],
+   "area": [
+    "continental",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ]
+  },
+  "local": [
+   0.9999999999999997,
+   0.9999999999999998,
+   0.9710174593906216,
+   0.8893050269911789
+  ],
+  "average": [
+   0.5241068150936827,
+   0.3915745564569127,
+   0.22035896473327982,
+   0.41720190946363617
+  ],
+  "supportDisagreement": 1402,
+  "byPoint": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 58,
+   "changed": 58,
+   "max": 0.19949343,
+   "rms": 0.018421001433199812,
+   "basinChanged": true,
+   "hotspotChanged": true
+  },
+  "byArea": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 58,
+   "changed": 58,
+   "max": 0.013664532193892381,
+   "rms": 0.0017669580985572638,
+   "basinChanged": true,
+   "hotspotChanged": false
+  },
+  "alternatives": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 58,
+   "changed": 58,
+   "max": 0.20822943000000002,
+   "rms": 0.019892032841801428,
+   "basinChanged": true,
+   "hotspotChanged": true
+  },
+  "foundation": {
+   "current": 2272,
+   "currentMax": 0.016812351303703774,
+   "rise": 0,
+   "changed": 2352,
+   "max": 0.016894226754376115,
+   "rms": 0.0014852853129828088,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "mapHash": "bc4eb900fe29f9ade4459e6fba8e977b7aea416002315fa0c9ca29e45299976f",
+  "siteTest": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 49,
+   "changed": 49,
+   "max": 0.20327799000000002,
+   "rms": 0.0171462467314004,
+   "basinChanged": false,
+   "hotspotChanged": true
+  },
+  "branches": [
+   {
+    "states": {
+     "only": {
+      "level": 0.10043049185765984,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07702462678256339,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "44a92ac2040e8854b933327d0b0bbfe6a69931cbc050ee1189ae4d1dbaca3a3f",
+      "max": 0.13278443562962966
+     },
+     "exchange": {
+      "level": 0.1004282384252542,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "689358a4d4f193fe52287a683af6d6031ea71ad1526d22e1fbe4aaadad60026f",
+      "max": 0.0003133020258037633
+     },
+     "volcanic": {
+      "level": 0.10089206648015885,
+      "load": 1.7763568394002505e-15,
+      "water": 8.326672684688674e-17,
+      "responseHash": "1fd668acbdf8d6e2025a80d27b819f28c1cc3b17ef709b0df15946e38dfbc811",
+      "max": 0.19949343000000003
+     },
+     "combined": {
+      "level": 0.07737091174569918,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "726cfbf8cd15ac9bd88b227a3d69f494e1790c06f0255f62fcc7dd5ded9abb9c",
+      "max": 0.19950540875355982
+     },
+     "noExchange": {
+      "level": 0.07737145172194257,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "7775e8b444e8f755e51fc7e2f4c69abdb159ce94bde1176b37e017ca2aa1fc4f",
+      "max": 0.19954721768888883
+     },
+     "noVolcano": {
+      "level": 0.07702360538849913,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "855e8ba614554efe3f3320e37b2d397ae29d71516fa75efffd5edc939bdeb372",
+      "max": 0.13287952076433385
+     },
+     "restore": {
+      "level": 0.07737091174569918,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "726cfbf8cd15ac9bd88b227a3d69f494e1790c06f0255f62fcc7dd5ded9abb9c",
+      "max": 0.19950540875355982
+     }
+    },
+    "hotspot": "plate_04",
+    "peaks": [
+     [
+      2252,
+      0.2657932398986344
+     ],
+     [
+      1971,
+      0.9148261308500258
+     ],
+     [
+      1690,
+      0.16177132312944756
+     ],
+     [
+      1466,
+      0.9999999999999996
+     ],
+     [
+      1185,
+      0.9999999999999998
+     ],
+     [
+      905,
+      0.9999999999999999
+     ]
+    ],
+    "exchangeOld": 0.0004216640624344903
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.10043049185765984,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07702462678256339,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "44a92ac2040e8854b933327d0b0bbfe6a69931cbc050ee1189ae4d1dbaca3a3f",
+      "max": 0.13278443562962966
+     },
+     "exchange": {
+      "level": 0.1004282384252542,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "689358a4d4f193fe52287a683af6d6031ea71ad1526d22e1fbe4aaadad60026f",
+      "max": 0.0003133020258037633
+     },
+     "volcanic": {
+      "level": 0.10043049185765984,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+      "max": 0
+     },
+     "combined": {
+      "level": 0.07702360538849913,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "855e8ba614554efe3f3320e37b2d397ae29d71516fa75efffd5edc939bdeb372",
+      "max": 0.13287952076433385
+     },
+     "noExchange": {
+      "level": 0.07702462678256339,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "44a92ac2040e8854b933327d0b0bbfe6a69931cbc050ee1189ae4d1dbaca3a3f",
+      "max": 0.13278443562962966
+     },
+     "noVolcano": {
+      "level": 0.07702360538849913,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "855e8ba614554efe3f3320e37b2d397ae29d71516fa75efffd5edc939bdeb372",
+      "max": 0.13287952076433385
+     },
+     "restore": {
+      "level": 0.07702360538849913,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "855e8ba614554efe3f3320e37b2d397ae29d71516fa75efffd5edc939bdeb372",
+      "max": 0.13287952076433385
+     }
+    },
+    "hotspot": null,
+    "peaks": [],
+    "exchangeOld": 0.0004216640624344903
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.10043049185765984,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07702462678256339,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "44a92ac2040e8854b933327d0b0bbfe6a69931cbc050ee1189ae4d1dbaca3a3f",
+      "max": 0.13278443562962966
+     },
+     "exchange": {
+      "level": 0.1004282384252542,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "689358a4d4f193fe52287a683af6d6031ea71ad1526d22e1fbe4aaadad60026f",
+      "max": 0.0003133020258037633
+     },
+     "volcanic": {
+      "level": 0.10091522134606908,
+      "load": 1.7763568394002505e-15,
+      "water": -1.1102230246251565e-16,
+      "responseHash": "26d666e93eb0d03d160e10a6301a5d9dff2a82cd3377c4f7a24362671059ba2c",
+      "max": 0.20822943
+     },
+     "combined": {
+      "level": 0.07737091174569918,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "139a986da7bb0bf132d5a4f1ab7a327a8abc4f182b1a842ec0f5d75b16663168",
+      "max": 0.20824140875355981
+     },
+     "noExchange": {
+      "level": 0.07737145172194257,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "2e1aca1d42765e1582ce4520408f31f44103672f75d732f18ad5683031004c82",
+      "max": 0.20828321768888883
+     },
+     "noVolcano": {
+      "level": 0.07702360538849913,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "855e8ba614554efe3f3320e37b2d397ae29d71516fa75efffd5edc939bdeb372",
+      "max": 0.13287952076433385
+     },
+     "restore": {
+      "level": 0.07737091174569918,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-17,
+      "responseHash": "139a986da7bb0bf132d5a4f1ab7a327a8abc4f182b1a842ec0f5d75b16663168",
+      "max": 0.20824140875355981
+     }
+    },
+    "hotspot": "plate_04",
+    "peaks": [
+     [
+      2252,
+      0.2657932398986344
+     ],
+     [
+      1971,
+      0.9148261308500258
+     ],
+     [
+      1690,
+      0.16177132312944756
+     ],
+     [
+      1466,
+      0.9999999999999996
+     ],
+     [
+      1185,
+      0.9999999999999998
+     ],
+     [
+      905,
+      0.9999999999999999
+     ]
+    ],
+    "exchangeOld": 0.0004216640624344903
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.10043049185765984,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "1165d6affca8fd27181e16a5841a1b1c7008bdb283daeba0f2cfb4c47c21486d",
+      "max": 0
+     },
+     "current": {
+      "level": 0.07702462678256339,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "44a92ac2040e8854b933327d0b0bbfe6a69931cbc050ee1189ae4d1dbaca3a3f",
+      "max": 0.13278443562962966
+     },
+     "exchange": {
+      "level": 0.1004282384252542,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "689358a4d4f193fe52287a683af6d6031ea71ad1526d22e1fbe4aaadad60026f",
+      "max": 0.0003133020258037633
+     },
+     "volcanic": {
+      "level": 0.10110817491447126,
+      "load": 1.7763568394002505e-15,
+      "water": 1.5265566588595902e-16,
+      "responseHash": "297ec3279e36250ad2776b8ccdec55718baaa2a2919487b1b98c78121b8ee5b2",
+      "max": 0.20327799000000002
+     },
+     "combined": {
+      "level": 0.07774346972645121,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "80dbe557ba8987f6cc7bc433f578757327e7726f19b9d9c9f88326c2d509dd58",
+      "max": 0.20332408467720414
+     },
+     "noExchange": {
+      "level": 0.07774414540718211,
+      "load": 1.7763568394002505e-15,
+      "water": -1.1102230246251565e-16,
+      "responseHash": "11a4fbfde93f21c4dfb63281c574e2858479e314262531494b7186468922c6d9",
+      "max": 0.20327349197777783
+     },
+     "noVolcano": {
+      "level": 0.07702360538849913,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "855e8ba614554efe3f3320e37b2d397ae29d71516fa75efffd5edc939bdeb372",
+      "max": 0.13287952076433385
+     },
+     "restore": {
+      "level": 0.07774346972645121,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "80dbe557ba8987f6cc7bc433f578757327e7726f19b9d9c9f88326c2d509dd58",
+      "max": 0.20332408467720414
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      781,
+      0
+     ],
+     [
+      721,
+      0.9771252087098224
+     ],
+     [
+      660,
+      0.9999999999999997
+     ],
+     [
+      600,
+      0.9999999999999996
+     ],
+     [
+      540,
+      1
+     ]
+    ],
+    "exchangeOld": 0.0004216640624344903
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "kinematics": "5eb96621290b71a4bcb8b0e960fcff4821166ee718750ac08c216190ccae9f6d",
+  "types": {
+   "existing": [
+    "continental",
+    "oceanic",
+    "mixed",
+    "mixed"
+   ],
+   "point": [
+    "oceanic",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ],
+   "area": [
+    "oceanic",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ]
+  },
+  "local": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "average": [
+   0.07825367753647719,
+   0.4359060193136008,
+   0.020141390592190236,
+   0.062066877647884634
+  ],
+  "supportDisagreement": 1577,
+  "byPoint": {
+   "current": 1736,
+   "currentMax": 0.010406673125925942,
+   "rise": 0,
+   "changed": 1736,
+   "max": 0.010399533510182996,
+   "rms": 0.0021942949503948503,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "byArea": {
+   "current": 1736,
+   "currentMax": 0.010406673125925942,
+   "rise": 0,
+   "changed": 1736,
+   "max": 0.010399533510182996,
+   "rms": 0.0021942949503948503,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "alternatives": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "foundation": {
+   "current": 2330,
+   "currentMax": 0.0007369343851852117,
+   "rise": 0,
+   "changed": 2352,
+   "max": 0.0008512688247764577,
+   "rms": 0.00009025887824207522,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "mapHash": "c8f4d770a54a287368beb7c571bce86b678409972a276a62b49393f3e25dceec",
+  "siteTest": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "branches": [
+   {
+    "states": {
+     "only": {
+      "level": 0.07250997241878751,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "ca06494790c5065a30dcb5aafa466fee5a8c85dcb43ad5bf364ab626fc00e1ce",
+      "max": 0
+     },
+     "current": {
+      "level": 0.06864424366558468,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "117a72e6c6bcb8e39aedbcbe7be2d5b5f2edb811309e7ea704c62f774ac17df5",
+      "max": 0.0814541364765432
+     },
+     "exchange": {
+      "level": 0.07251374716893313,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "cb110e1e96893477afa841e855f2a203528de49b4b6e71d88a70ac0a0546bf7f",
+      "max": 0.000451358696847981
+     },
+     "volcanic": {
+      "level": 0.07433479315684846,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "8ffc87eac8c05ac4f75f3e68001981bf46c5859aafb0a3aa914c0727b190d2d9",
+      "max": 0.20386741000000003
+     },
+     "combined": {
+      "level": 0.07045482494427946,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16,
+      "responseHash": "ab7261ca48a19c5e31b3f54b9fce750133c235fe165851f1f90772d413e76e4a",
+      "max": 0.2037647437968977
+     },
+     "noExchange": {
+      "level": 0.07045024136065127,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "68e5ddd8379b2fa8430c98a679fdbd25c3303c3d093fcff944802dac511d5126",
+      "max": 0.203759824291358
+     },
+     "noVolcano": {
+      "level": 0.06864903344690691,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "23385d1b8f5dd0ef6eedfb6d10d6f2fc51a27f423b27d3d7c1b8f35ae5b2271d",
+      "max": 0.08142985844197498
+     },
+     "restore": {
+      "level": 0.07045482494427946,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16,
+      "responseHash": "ab7261ca48a19c5e31b3f54b9fce750133c235fe165851f1f90772d413e76e4a",
+      "max": 0.2037647437968977
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      107,
+      0
+     ],
+     [
+      330,
+      0
+     ],
+     [
+      553,
+      0
+     ],
+     [
+      776,
+      0
+     ],
+     [
+      999,
+      0
+     ],
+     [
+      1223,
+      0.2869819990153905
+     ],
+     [
+      1446,
+      0.9913387368691329
+     ]
+    ],
+    "exchangeOld": 0.0005115917741425058
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.07250997241878751,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "ca06494790c5065a30dcb5aafa466fee5a8c85dcb43ad5bf364ab626fc00e1ce",
+      "max": 0
+     },
+     "current": {
+      "level": 0.068734567263487,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "d6568de29ab31c19feeac80de4f753b47a0fce92d0de9e780e071d21233d7826",
+      "max": 0.08280504658024684
+     },
+     "exchange": {
+      "level": 0.07251374716893313,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "cb110e1e96893477afa841e855f2a203528de49b4b6e71d88a70ac0a0546bf7f",
+      "max": 0.000451358696847981
+     },
+     "volcanic": {
+      "level": 0.07433479315684846,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "8ffc87eac8c05ac4f75f3e68001981bf46c5859aafb0a3aa914c0727b190d2d9",
+      "max": 0.20386741000000003
+     },
+     "combined": {
+      "level": 0.07054796690253985,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "9ee7762cd0f3c98aa05dbdc94d9291a918651c17890aea7c0021ec81eabcd6d3",
+      "max": 0.2037647437968977
+     },
+     "noExchange": {
+      "level": 0.0705436140581411,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "4f491960e39bd8ae80fc71858272ece01eb3de62f918be3b90f9900d4babff7a",
+      "max": 0.203759824291358
+     },
+     "noVolcano": {
+      "level": 0.06873916227028609,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "ba0a40551ff6df5119eb7c37f914b4aab68a7e96b92fcb7ab267236a761b874d",
+      "max": 0.08275942443981466
+     },
+     "restore": {
+      "level": 0.07054796690253985,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "9ee7762cd0f3c98aa05dbdc94d9291a918651c17890aea7c0021ec81eabcd6d3",
+      "max": 0.2037647437968977
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      107,
+      0
+     ],
+     [
+      330,
+      0
+     ],
+     [
+      553,
+      0
+     ],
+     [
+      776,
+      0
+     ],
+     [
+      999,
+      0
+     ],
+     [
+      1223,
+      0.2869819990153905
+     ],
+     [
+      1446,
+      0.9913387368691329
+     ]
+    ],
+    "exchangeOld": 0.0005115953137939111
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.07250997241878751,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "ca06494790c5065a30dcb5aafa466fee5a8c85dcb43ad5bf364ab626fc00e1ce",
+      "max": 0
+     },
+     "current": {
+      "level": 0.068734567263487,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "d6568de29ab31c19feeac80de4f753b47a0fce92d0de9e780e071d21233d7826",
+      "max": 0.08280504658024684
+     },
+     "exchange": {
+      "level": 0.07251374716893313,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "cb110e1e96893477afa841e855f2a203528de49b4b6e71d88a70ac0a0546bf7f",
+      "max": 0.000451358696847981
+     },
+     "volcanic": {
+      "level": 0.07433479315684846,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "8ffc87eac8c05ac4f75f3e68001981bf46c5859aafb0a3aa914c0727b190d2d9",
+      "max": 0.20386741000000003
+     },
+     "combined": {
+      "level": 0.07054796690253985,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "9ee7762cd0f3c98aa05dbdc94d9291a918651c17890aea7c0021ec81eabcd6d3",
+      "max": 0.2037647437968977
+     },
+     "noExchange": {
+      "level": 0.0705436140581411,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "4f491960e39bd8ae80fc71858272ece01eb3de62f918be3b90f9900d4babff7a",
+      "max": 0.203759824291358
+     },
+     "noVolcano": {
+      "level": 0.06873916227028609,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "ba0a40551ff6df5119eb7c37f914b4aab68a7e96b92fcb7ab267236a761b874d",
+      "max": 0.08275942443981466
+     },
+     "restore": {
+      "level": 0.07054796690253985,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "9ee7762cd0f3c98aa05dbdc94d9291a918651c17890aea7c0021ec81eabcd6d3",
+      "max": 0.2037647437968977
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      107,
+      0
+     ],
+     [
+      330,
+      0
+     ],
+     [
+      553,
+      0
+     ],
+     [
+      776,
+      0
+     ],
+     [
+      999,
+      0
+     ],
+     [
+      1223,
+      0.2869819990153905
+     ],
+     [
+      1446,
+      0.9913387368691329
+     ]
+    ],
+    "exchangeOld": 0.0005115953137939111
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.07250997241878751,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "ca06494790c5065a30dcb5aafa466fee5a8c85dcb43ad5bf364ab626fc00e1ce",
+      "max": 0
+     },
+     "current": {
+      "level": 0.068734567263487,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "d6568de29ab31c19feeac80de4f753b47a0fce92d0de9e780e071d21233d7826",
+      "max": 0.08280504658024684
+     },
+     "exchange": {
+      "level": 0.07251374716893313,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "cb110e1e96893477afa841e855f2a203528de49b4b6e71d88a70ac0a0546bf7f",
+      "max": 0.000451358696847981
+     },
+     "volcanic": {
+      "level": 0.07433479315684846,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "8ffc87eac8c05ac4f75f3e68001981bf46c5859aafb0a3aa914c0727b190d2d9",
+      "max": 0.20386741000000003
+     },
+     "combined": {
+      "level": 0.07054796690253985,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "9ee7762cd0f3c98aa05dbdc94d9291a918651c17890aea7c0021ec81eabcd6d3",
+      "max": 0.2037647437968977
+     },
+     "noExchange": {
+      "level": 0.0705436140581411,
+      "load": 1.7763568394002505e-15,
+      "water": -8.326672684688674e-17,
+      "responseHash": "4f491960e39bd8ae80fc71858272ece01eb3de62f918be3b90f9900d4babff7a",
+      "max": 0.203759824291358
+     },
+     "noVolcano": {
+      "level": 0.06873916227028609,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "ba0a40551ff6df5119eb7c37f914b4aab68a7e96b92fcb7ab267236a761b874d",
+      "max": 0.08275942443981466
+     },
+     "restore": {
+      "level": 0.07054796690253985,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "9ee7762cd0f3c98aa05dbdc94d9291a918651c17890aea7c0021ec81eabcd6d3",
+      "max": 0.2037647437968977
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      107,
+      0
+     ],
+     [
+      330,
+      0
+     ],
+     [
+      553,
+      0
+     ],
+     [
+      776,
+      0
+     ],
+     [
+      999,
+      0
+     ],
+     [
+      1223,
+      0.2869819990153905
+     ],
+     [
+      1446,
+      0.9913387368691329
+     ]
+    ],
+    "exchangeOld": 0.0005115953137939111
+   }
+  ]
+ },
+ {
+  "seed": 64847321,
+  "kinematics": "6593bc900828e2aa7693b85899c3f2c006000d25cab9b42ec46fe7488ae3356b",
+  "types": {
+   "existing": [
+    "continental",
+    "oceanic",
+    "mixed",
+    "continental"
+   ],
+   "point": [
+    "oceanic",
+    "oceanic",
+    "continental",
+    "oceanic"
+   ],
+   "area": [
+    "oceanic",
+    "oceanic",
+    "continental",
+    "oceanic"
+   ]
+  },
+  "local": [
+   0,
+   0.007849760607251897,
+   0.9999999999999998,
+   0
+  ],
+  "average": [
+   0.04609415442437417,
+   0.028995849635699074,
+   0.5272558209779316,
+   0.3387238056401679
+  ],
+  "supportDisagreement": 1221,
+  "byPoint": {
+   "current": 2263,
+   "currentMax": 0.019294517624691407,
+   "rise": 67,
+   "changed": 2263,
+   "max": 0.019291266444764685,
+   "rms": 0.00436606009262296,
+   "basinChanged": true,
+   "hotspotChanged": false
+  },
+  "byArea": {
+   "current": 2263,
+   "currentMax": 0.019294517624691407,
+   "rise": 67,
+   "changed": 2263,
+   "max": 0.019291266444764685,
+   "rms": 0.00436606009262296,
+   "basinChanged": true,
+   "hotspotChanged": false
+  },
+  "alternatives": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "foundation": {
+   "current": 2319,
+   "currentMax": 0.001363975032098813,
+   "rise": 0,
+   "changed": 2352,
+   "max": 0.0014600271282433075,
+   "rms": 0.00009420404276523053,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "mapHash": "d0e3395e85fdebd2c2986a504febe85b22954e1130d1e1372e262c3c802b8c56",
+  "siteTest": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "branches": [
+   {
+    "states": {
+     "only": {
+      "level": 0.09182718586958165,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "e9c2b41213a9242885cf83a364406dfad6404f1f6c8b6d5c39a6b56c54d4953e",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10763666814308435,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "c91a4a042aa836acf05b70f2390efa45875a84aa173fe8ba554256f502f53197",
+      "max": 0.15650453770123454
+     },
+     "exchange": {
+      "level": 0.09182759134013475,
+      "load": 1.7763568394002505e-15,
+      "water": 1.1102230246251565e-16,
+      "responseHash": "8bc11e70c77caef9351fa5cd029e7d45f65658b0d1416c7a744fddf353fdd96d",
+      "max": 0.00035341974507191454
+     },
+     "volcanic": {
+      "level": 0.0945069206864696,
+      "load": 1.7763568394002505e-15,
+      "water": -1.5265566588595902e-16,
+      "responseHash": "f37780711c043ada8c61c152d4d1236140bb076d7e96e781c7aca0173c63d00a",
+      "max": 0.20325836000000003
+     },
+     "combined": {
+      "level": 0.11041055224498776,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a5f42750fcaf2a960a7410d5968411972b76f32e6d4e25f4740b167791a11721",
+      "max": 0.26150212428288044
+     },
+     "noExchange": {
+      "level": 0.11040977963438692,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "8362d7e42cd922ac7973abb8f0df1e1a87d553ac37fb3e15699abedbd8be6dbe",
+      "max": 0.26145179279259256
+     },
+     "noVolcano": {
+      "level": 0.10763781602758984,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "9c838722ab63fa9c743a4c9c8d85d60ad2c607994e702979f741f07f52dc846c",
+      "max": 0.1563438750776552
+     },
+     "restore": {
+      "level": 0.11041055224498776,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "a5f42750fcaf2a960a7410d5968411972b76f32e6d4e25f4740b167791a11721",
+      "max": 0.26150212428288044
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      1603,
+      0
+     ],
+     [
+      1377,
+      0
+     ],
+     [
+      1152,
+      0
+     ],
+     [
+      870,
+      0
+     ],
+     [
+      645,
+      0
+     ],
+     [
+      420,
+      0.5312796435064262
+     ],
+     [
+      138,
+      0
+     ]
+    ],
+    "exchangeOld": 0.00038550334877007764
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.09182718586958165,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "e9c2b41213a9242885cf83a364406dfad6404f1f6c8b6d5c39a6b56c54d4953e",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10959159198019347,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "3c676a2126e1d4c9559232933bf71718b3ebe2c5802e4a91dae653a77d87617e",
+      "max": 0.1595607885259259
+     },
+     "exchange": {
+      "level": 0.09182759134013475,
+      "load": 1.7763568394002505e-15,
+      "water": 1.1102230246251565e-16,
+      "responseHash": "8bc11e70c77caef9351fa5cd029e7d45f65658b0d1416c7a744fddf353fdd96d",
+      "max": 0.00035341974507191454
+     },
+     "volcanic": {
+      "level": 0.09450279186535883,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "cbba1204828bcb0d78634a4cbf7f8f1b2cd65b6e187089ebe50cc96411ef2b33",
+      "max": 0.20303866000000004
+     },
+     "combined": {
+      "level": 0.11244172786780811,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "a5fed557267c384e3ab242ba4caa073f6b9adf69dc764218e99a456f793b557b",
+      "max": 0.2617718844971255
+     },
+     "noExchange": {
+      "level": 0.1124401662978228,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "c09657916c41f45cb0a276c853afccef8346de27c88282947dc07090a031157e",
+      "max": 0.26172139425432095
+     },
+     "noVolcano": {
+      "level": 0.10959394201901165,
+      "load": 1.7763568394002505e-15,
+      "water": 5.551115123125783e-17,
+      "responseHash": "aa4ccdfa12e08f81e5a780a18207e8a01487607b0e7d8c8d3e5d9cb23cfdbf61",
+      "max": 0.15940842587837437
+     },
+     "restore": {
+      "level": 0.11244172786780811,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "a5fed557267c384e3ab242ba4caa073f6b9adf69dc764218e99a456f793b557b",
+      "max": 0.2617718844971255
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      1603,
+      0
+     ],
+     [
+      1377,
+      0
+     ],
+     [
+      1152,
+      0
+     ],
+     [
+      870,
+      0
+     ],
+     [
+      645,
+      0
+     ],
+     [
+      420,
+      0.5312796435064262
+     ],
+     [
+      138,
+      0
+     ]
+    ],
+    "exchangeOld": 0.00038492879939955316
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.09182718586958165,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "e9c2b41213a9242885cf83a364406dfad6404f1f6c8b6d5c39a6b56c54d4953e",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10959159198019347,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "3c676a2126e1d4c9559232933bf71718b3ebe2c5802e4a91dae653a77d87617e",
+      "max": 0.1595607885259259
+     },
+     "exchange": {
+      "level": 0.09182759134013475,
+      "load": 1.7763568394002505e-15,
+      "water": 1.1102230246251565e-16,
+      "responseHash": "8bc11e70c77caef9351fa5cd029e7d45f65658b0d1416c7a744fddf353fdd96d",
+      "max": 0.00035341974507191454
+     },
+     "volcanic": {
+      "level": 0.09450279186535883,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "cbba1204828bcb0d78634a4cbf7f8f1b2cd65b6e187089ebe50cc96411ef2b33",
+      "max": 0.20303866000000004
+     },
+     "combined": {
+      "level": 0.11244172786780811,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "a5fed557267c384e3ab242ba4caa073f6b9adf69dc764218e99a456f793b557b",
+      "max": 0.2617718844971255
+     },
+     "noExchange": {
+      "level": 0.1124401662978228,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "c09657916c41f45cb0a276c853afccef8346de27c88282947dc07090a031157e",
+      "max": 0.26172139425432095
+     },
+     "noVolcano": {
+      "level": 0.10959394201901165,
+      "load": 1.7763568394002505e-15,
+      "water": 5.551115123125783e-17,
+      "responseHash": "aa4ccdfa12e08f81e5a780a18207e8a01487607b0e7d8c8d3e5d9cb23cfdbf61",
+      "max": 0.15940842587837437
+     },
+     "restore": {
+      "level": 0.11244172786780811,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "a5fed557267c384e3ab242ba4caa073f6b9adf69dc764218e99a456f793b557b",
+      "max": 0.2617718844971255
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      1603,
+      0
+     ],
+     [
+      1377,
+      0
+     ],
+     [
+      1152,
+      0
+     ],
+     [
+      870,
+      0
+     ],
+     [
+      645,
+      0
+     ],
+     [
+      420,
+      0.5312796435064262
+     ],
+     [
+      138,
+      0
+     ]
+    ],
+    "exchangeOld": 0.00038492879939955316
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.09182718586958165,
+      "load": 1.7763568394002505e-15,
+      "water": -6.938893903907228e-17,
+      "responseHash": "e9c2b41213a9242885cf83a364406dfad6404f1f6c8b6d5c39a6b56c54d4953e",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10959159198019347,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16,
+      "responseHash": "3c676a2126e1d4c9559232933bf71718b3ebe2c5802e4a91dae653a77d87617e",
+      "max": 0.1595607885259259
+     },
+     "exchange": {
+      "level": 0.09182759134013475,
+      "load": 1.7763568394002505e-15,
+      "water": 1.1102230246251565e-16,
+      "responseHash": "8bc11e70c77caef9351fa5cd029e7d45f65658b0d1416c7a744fddf353fdd96d",
+      "max": 0.00035341974507191454
+     },
+     "volcanic": {
+      "level": 0.09450279186535883,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17,
+      "responseHash": "cbba1204828bcb0d78634a4cbf7f8f1b2cd65b6e187089ebe50cc96411ef2b33",
+      "max": 0.20303866000000004
+     },
+     "combined": {
+      "level": 0.11244172786780811,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "a5fed557267c384e3ab242ba4caa073f6b9adf69dc764218e99a456f793b557b",
+      "max": 0.2617718844971255
+     },
+     "noExchange": {
+      "level": 0.1124401662978228,
+      "load": 1.7763568394002505e-15,
+      "water": -5.551115123125783e-17,
+      "responseHash": "c09657916c41f45cb0a276c853afccef8346de27c88282947dc07090a031157e",
+      "max": 0.26172139425432095
+     },
+     "noVolcano": {
+      "level": 0.10959394201901165,
+      "load": 1.7763568394002505e-15,
+      "water": 5.551115123125783e-17,
+      "responseHash": "aa4ccdfa12e08f81e5a780a18207e8a01487607b0e7d8c8d3e5d9cb23cfdbf61",
+      "max": 0.15940842587837437
+     },
+     "restore": {
+      "level": 0.11244172786780811,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "a5fed557267c384e3ab242ba4caa073f6b9adf69dc764218e99a456f793b557b",
+      "max": 0.2617718844971255
+     }
+    },
+    "hotspot": "plate_02",
+    "peaks": [
+     [
+      1603,
+      0
+     ],
+     [
+      1377,
+      0
+     ],
+     [
+      1152,
+      0
+     ],
+     [
+      870,
+      0
+     ],
+     [
+      645,
+      0
+     ],
+     [
+      420,
+      0.5312796435064262
+     ],
+     [
+      138,
+      0
+     ]
+    ],
+    "exchangeOld": 0.00038492879939955316
+   }
+  ]
+ },
+ {
+  "seed": 158928527,
+  "kinematics": "653fdb03481a9ad1254676f5379d59756c00cc5adc85ccde80a3b16e91f1a06d",
+  "types": {
+   "existing": [
+    "continental",
+    "oceanic",
+    "mixed",
+    "oceanic"
+   ],
+   "point": [
+    "continental",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ],
+   "area": [
+    "oceanic",
+    "oceanic",
+    "oceanic",
+    "oceanic"
+   ]
+  },
+  "local": [
+   0.9981773043080898,
+   0.43461975064079184,
+   0,
+   0
+  ],
+  "average": [
+   0.48127029161531143,
+   0.48349431702635165,
+   0.2983645016296423,
+   0.20921727273184196
+  ],
+  "supportDisagreement": 984,
+  "byPoint": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 143,
+   "changed": 143,
+   "max": 0.20584991000000002,
+   "rms": 0.029444885328217263,
+   "basinChanged": false,
+   "hotspotChanged": true
+  },
+  "byArea": {
+   "current": 570,
+   "currentMax": 6.340000001103796e-7,
+   "rise": 143,
+   "changed": 671,
+   "max": 0.20585002732835594,
+   "rms": 0.02944488191342168,
+   "basinChanged": true,
+   "hotspotChanged": true
+  },
+  "alternatives": {
+   "current": 570,
+   "currentMax": 6.340000001103796e-7,
+   "rise": 0,
+   "changed": 570,
+   "max": 6.277215254812951e-7,
+   "rms": 6.983383442525793e-8,
+   "basinChanged": true,
+   "hotspotChanged": false
+  },
+  "foundation": {
+   "current": 2272,
+   "currentMax": 0.00009987037530873044,
+   "rise": 0,
+   "changed": 2352,
+   "max": 0.00023958538537877105,
+   "rms": 0.00005565639896757475,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "mapHash": "496426185d2efe79fc0e7a5e4bb995aec4c8d080f024221fa67efba828e035e1",
+  "siteTest": {
+   "current": 0,
+   "currentMax": 0,
+   "rise": 0,
+   "changed": 0,
+   "max": 0,
+   "rms": 0,
+   "basinChanged": false,
+   "hotspotChanged": false
+  },
+  "branches": [
+   {
+    "states": {
+     "only": {
+      "level": 0.10837770575645456,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "5ece81fbf8199834e7422f93ab4529c1b6d41d4a798cc862dd4d6c9e843d935a",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10208714484304363,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "d054ccce36faef286f89c04a9467e86600a7467ec7f3c9b28cc12c3788e00793",
+      "max": 0.03412256135802469
+     },
+     "exchange": {
+      "level": 0.10837343246583735,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "d25664e73768c7838b8ee6f01fdbc5ad67ee3d7d7b3a47f2c991e8c54836a1c2",
+      "max": 0.0002398006765434446
+     },
+     "volcanic": {
+      "level": 0.1128879145669247,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "9ef87871e61028b56f84596868a42759bf55072823ea090f47ef5b2b2e5639a9",
+      "max": 0.20077978000000002
+     },
+     "combined": {
+      "level": 0.1065416115043143,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "67e82873e627eab3034e44ef4084eabd7c041f116fbe7d9051f2cdfcf775719d",
+      "max": 0.20079458073243708
+     },
+     "noExchange": {
+      "level": 0.10654636713607982,
+      "load": 1.7763568394002505e-15,
+      "water": 8.326672684688674e-17,
+      "responseHash": "ed3f1123c16ad588d75125e385f7d4d0a3145e82c0b6bd573ed548612daf7683",
+      "max": 0.2007797778074074
+     },
+     "noVolcano": {
+      "level": 0.10208300239645168,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17,
+      "responseHash": "28c7b975476e66a5d6b340103ac7ef1bbeb18537d52b24d4b0d90e43e9caec89",
+      "max": 0.03408857956848885
+     },
+     "restore": {
+      "level": 0.1065416115043143,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "67e82873e627eab3034e44ef4084eabd7c041f116fbe7d9051f2cdfcf775719d",
+      "max": 0.20079458073243708
+     }
+    },
+    "hotspot": "plate_04",
+    "peaks": [
+     [
+      707,
+      0.19973335051584046
+     ],
+     [
+      873,
+      0
+     ],
+     [
+      1095,
+      0
+     ],
+     [
+      1261,
+      0
+     ],
+     [
+      1483,
+      0
+     ],
+     [
+      1705,
+      0
+     ],
+     [
+      1871,
+      0
+     ],
+     [
+      2093,
+      0
+     ],
+     [
+      2259,
+      0
+     ]
+    ],
+    "exchangeOld": 0.0004017043624545136
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.10837770575645456,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "5ece81fbf8199834e7422f93ab4529c1b6d41d4a798cc862dd4d6c9e843d935a",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10208714484304363,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "d054ccce36faef286f89c04a9467e86600a7467ec7f3c9b28cc12c3788e00793",
+      "max": 0.03412256135802469
+     },
+     "exchange": {
+      "level": 0.10837343246583735,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "d25664e73768c7838b8ee6f01fdbc5ad67ee3d7d7b3a47f2c991e8c54836a1c2",
+      "max": 0.0002398006765434446
+     },
+     "volcanic": {
+      "level": 0.11070123741649701,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "1cbbce65fd4e6791fa1c05e8930c73d829f365cc58a60643a4702f7b84601dcb",
+      "max": 0.20584991000000002
+     },
+     "combined": {
+      "level": 0.10439039249789954,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "48e5f9424187059fa250ceb80eca2569559d12358585ed7ad214184c95eae46e",
+      "max": 0.20582569978470958
+     },
+     "noExchange": {
+      "level": 0.10439451676404157,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "da1bea8c93fec627c30f49f3d0aa44eff475c8835e989c72551a96af5b900a63",
+      "max": 0.20584924047901235
+     },
+     "noVolcano": {
+      "level": 0.10208300239645168,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17,
+      "responseHash": "28c7b975476e66a5d6b340103ac7ef1bbeb18537d52b24d4b0d90e43e9caec89",
+      "max": 0.03408857956848885
+     },
+     "restore": {
+      "level": 0.10439039249789954,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "48e5f9424187059fa250ceb80eca2569559d12358585ed7ad214184c95eae46e",
+      "max": 0.20582569978470958
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      84,
+      0.7652455998725655
+     ],
+     [
+      248,
+      0.263114787224313
+     ],
+     [
+      412,
+      0.08195371931397803
+     ],
+     [
+      520,
+      0.48369608464273933
+     ],
+     [
+      683,
+      0
+     ],
+     [
+      791,
+      0
+     ]
+    ],
+    "exchangeOld": 0.0004017043624545136
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.10837770575645456,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "5ece81fbf8199834e7422f93ab4529c1b6d41d4a798cc862dd4d6c9e843d935a",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10208714501839497,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "3044324b0c9c98bf3f3b5a6cb8b68ab5572ec9f3237afd63f61f668f38443644",
+      "max": 0.03412256135802469
+     },
+     "exchange": {
+      "level": 0.10837343246583735,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "d25664e73768c7838b8ee6f01fdbc5ad67ee3d7d7b3a47f2c991e8c54836a1c2",
+      "max": 0.0002398006765434446
+     },
+     "volcanic": {
+      "level": 0.11070123741649701,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "1cbbce65fd4e6791fa1c05e8930c73d829f365cc58a60643a4702f7b84601dcb",
+      "max": 0.20584991000000002
+     },
+     "combined": {
+      "level": 0.10439039363467675,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "06a0dac3dac5da84ec12a042b8ece4f37679f7594245b5b164e509d22d0d667c",
+      "max": 0.20582559394401445
+     },
+     "noExchange": {
+      "level": 0.10439451790646802,
+      "load": 1.7763568394002505e-15,
+      "water": 1.3877787807814457e-17,
+      "responseHash": "94d569342302d4c416a47ad4d2255d6192104a65c2d76a527ce6a80df742eb65",
+      "max": 0.20584924047901235
+     },
+     "noVolcano": {
+      "level": 0.1020830026578516,
+      "load": 1.7763568394002505e-15,
+      "water": -1.249000902703301e-16,
+      "responseHash": "bfacdb36a03cca8b3f777b763b3f22d28a909a8275e54aee1d7577815c89c71c",
+      "max": 0.03408857956848885
+     },
+     "restore": {
+      "level": 0.10439039363467675,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "06a0dac3dac5da84ec12a042b8ece4f37679f7594245b5b164e509d22d0d667c",
+      "max": 0.20582559394401445
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      84,
+      0.7652455998725655
+     ],
+     [
+      248,
+      0.263114787224313
+     ],
+     [
+      412,
+      0.08195371931397803
+     ],
+     [
+      520,
+      0.48369608464273933
+     ],
+     [
+      683,
+      0
+     ],
+     [
+      791,
+      0
+     ]
+    ],
+    "exchangeOld": 0.0004017043624545136
+   },
+   {
+    "states": {
+     "only": {
+      "level": 0.10837770575645456,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "5ece81fbf8199834e7422f93ab4529c1b6d41d4a798cc862dd4d6c9e843d935a",
+      "max": 0
+     },
+     "current": {
+      "level": 0.10208714484304363,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "d054ccce36faef286f89c04a9467e86600a7467ec7f3c9b28cc12c3788e00793",
+      "max": 0.03412256135802469
+     },
+     "exchange": {
+      "level": 0.10837343246583735,
+      "load": 1.7763568394002505e-15,
+      "water": 4.163336342344337e-17,
+      "responseHash": "d25664e73768c7838b8ee6f01fdbc5ad67ee3d7d7b3a47f2c991e8c54836a1c2",
+      "max": 0.0002398006765434446
+     },
+     "volcanic": {
+      "level": 0.11070123741649701,
+      "load": 1.7763568394002505e-15,
+      "water": 2.7755575615628914e-17,
+      "responseHash": "1cbbce65fd4e6791fa1c05e8930c73d829f365cc58a60643a4702f7b84601dcb",
+      "max": 0.20584991000000002
+     },
+     "combined": {
+      "level": 0.10439039249789954,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "48e5f9424187059fa250ceb80eca2569559d12358585ed7ad214184c95eae46e",
+      "max": 0.20582569978470958
+     },
+     "noExchange": {
+      "level": 0.10439451676404157,
+      "load": 1.7763568394002505e-15,
+      "water": -9.71445146547012e-17,
+      "responseHash": "da1bea8c93fec627c30f49f3d0aa44eff475c8835e989c72551a96af5b900a63",
+      "max": 0.20584924047901235
+     },
+     "noVolcano": {
+      "level": 0.10208300239645168,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17,
+      "responseHash": "28c7b975476e66a5d6b340103ac7ef1bbeb18537d52b24d4b0d90e43e9caec89",
+      "max": 0.03408857956848885
+     },
+     "restore": {
+      "level": 0.10439039249789954,
+      "load": 1.7763568394002505e-15,
+      "water": 0,
+      "responseHash": "48e5f9424187059fa250ceb80eca2569559d12358585ed7ad214184c95eae46e",
+      "max": 0.20582569978470958
+     }
+    },
+    "hotspot": "plate_03",
+    "peaks": [
+     [
+      84,
+      0.7652455998725655
+     ],
+     [
+      248,
+      0.263114787224313
+     ],
+     [
+      412,
+      0.08195371931397803
+     ],
+     [
+      520,
+      0.48369608464273933
+     ],
+     [
+      683,
+      0
+     ],
+     [
+      791,
+      0
+     ]
+    ],
+    "exchangeOld": 0.0004017043624545136
+   }
+  ]
+ }
+]

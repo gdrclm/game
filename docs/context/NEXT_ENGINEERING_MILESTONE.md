@@ -1,4 +1,10 @@
-# 06-A2-F · composite bodies tested, integration on hold
+# 06-A2-G · bounded source tested, mixed-plate decision pending
+
+[06-A2-G bounded inheritance](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) · [Contract](review/bounded/CONTRACT.md) · [Eligibility](review/bounded/OPERATORS.md) · [Stocks](review/bounded/stocks.json) · [Support](review/bounded/native/support.json) · [Atlas](review/bounded/atlas.pdf) · [Reproduction](review/bounded/README.md)
+
+Six matched windows and six 256 × 128 laboratory grids passed layer accounting, projection and coupled balance. Changing only the material classification at the hotspot candidate moves two volcanic chains. Plate-derived and body-derived support disagree in 109,038 cells even under extreme transition weights. [Author decision pending](AUTHOR_REVIEW_QUEUE.md) on the material source for mixed plates. No integrated candidate or world admission results. All four versions remain unchanged from bc2e718. C3 stays canonical. The Active 06-A2-G section below preserves the research scope. Hold integration and 06-A3.
+
+## 06-A2-F · prior composite bodies
 
 [06-A2-F composite bodies](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) · [Contract](review/composite/CONTRACT.md) · [Survey](review/composite/survey.json) · [Process ledger](review/composite/results.json) · [Atlas](review/composite/atlas.pdf) · [Reproduction](review/composite/README.md)
 

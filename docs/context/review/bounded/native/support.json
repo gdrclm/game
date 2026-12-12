@@ -1,0 +1,602 @@
+[
+ {
+  "seed": 2027808484,
+  "level": 0.06589594599872177,
+  "landCells": 6432,
+  "signed": "47d42bb7177e807cdb01c9ed191031ad9720e2849bee334b21fa451c29dbdefa",
+  "stableConflict": 22388,
+  "ambiguous": 289,
+  "ranges": [
+   [
+    0.1480012429823942,
+    0.15720523847699916
+   ],
+   [
+    0.11715756479005796,
+    0.12353118847868345
+   ],
+   [
+    0.08496289667250811,
+    0.09759025082331461
+   ],
+   [
+    0.3067357561796558,
+    0.3149818168641408
+   ],
+   [
+    0.1621947349675824,
+    0.16912893182096353
+   ],
+   [
+    0.112338909929004,
+    0.12458683742599228
+   ],
+   [
+    0.19444862766606755,
+    0.20750111230034524
+   ],
+   [
+    0.14997323290858683,
+    0.15673427296178602
+   ]
+  ],
+  "prior": [
+   {
+    "anchorCell": 66,
+    "landCells": 836,
+    "continentalCells": 836,
+    "largestContinentalPatchCells": 836,
+    "meanContinentalAffinity": 0.849633
+   },
+   {
+    "anchorCell": 15243,
+    "landCells": 1515,
+    "continentalCells": 1515,
+    "largestContinentalPatchCells": 1515,
+    "meanContinentalAffinity": 0.684417
+   }
+  ],
+  "lower": [
+   {
+    "anchorCell": 66,
+    "landCells": 836,
+    "continentalCells": 793,
+    "largestContinentalPatchCells": 793,
+    "meanContinentalAffinity": 0.920968
+   },
+   {
+    "anchorCell": 15243,
+    "landCells": 1515,
+    "continentalCells": 793,
+    "largestContinentalPatchCells": 569,
+    "meanContinentalAffinity": 0.514263
+   }
+  ],
+  "body": [
+   {
+    "anchorCell": 66,
+    "landCells": 836,
+    "continentalCells": 796,
+    "largestContinentalPatchCells": 796,
+    "meanContinentalAffinity": 0.924548
+   },
+   {
+    "anchorCell": 15243,
+    "landCells": 1515,
+    "continentalCells": 802,
+    "largestContinentalPatchCells": 573,
+    "meanContinentalAffinity": 0.521687
+   }
+  ],
+  "upper": [
+   {
+    "anchorCell": 66,
+    "landCells": 836,
+    "continentalCells": 801,
+    "largestContinentalPatchCells": 801,
+    "meanContinentalAffinity": 0.928128
+   },
+   {
+    "anchorCell": 15243,
+    "landCells": 1515,
+    "continentalCells": 818,
+    "largestContinentalPatchCells": 580,
+    "meanContinentalAffinity": 0.529111
+   }
+  ],
+  "counts": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "errors": [
+   "Continental-crust body evidence must agree with the spatial material and land carriers."
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "level": 0.06329706022124458,
+  "landCells": 4592,
+  "signed": "b67e4afead50eca451a82d5efe79d5be2fd65ae1a17bce0b9f214ac0db474a42",
+  "stableConflict": 19073,
+  "ambiguous": 221,
+  "ranges": [
+   [
+    0.07039252548424378,
+    0.08082185716134327
+   ],
+   [
+    0.1889896542914895,
+    0.19730943410447194
+   ],
+   [
+    0.1730232976290499,
+    0.1815671275925843
+   ],
+   [
+    0.11055813934533848,
+    0.11869156899014581
+   ],
+   [
+    0.06283821373201691,
+    0.06668590537790665
+   ],
+   [
+    0.05362492585564511,
+    0.05623451461879379
+   ],
+   [
+    0.08642794937770024,
+    0.09615895645229373
+   ],
+   [
+    0.05681816820804773,
+    0.06261472607385614
+   ]
+  ],
+  "prior": [],
+  "lower": [],
+  "body": [],
+  "upper": [],
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "errors": []
+ },
+ {
+  "seed": 1541067307,
+  "level": 0.08188754948313567,
+  "landCells": 8327,
+  "signed": "65f8bdc8abb2d32727818706a1f6e8358748a91f2082643390d5f8b2ee1be994",
+  "stableConflict": 16695,
+  "ambiguous": 199,
+  "ranges": [
+   [
+    0.2249149709422807,
+    0.23649866814991688
+   ],
+   [
+    0.09430962525751851,
+    0.09593163918519512
+   ],
+   [
+    0.06136341235594682,
+    0.06929670203668555
+   ],
+   [
+    0.278438576082547,
+    0.2827268047734044
+   ],
+   [
+    0.091276420828272,
+    0.09537968963051197
+   ],
+   [
+    0.18979288410869102,
+    0.19746214407011903
+   ],
+   [
+    0.2493154884084891,
+    0.2516397940369917
+   ],
+   [
+    0.2061653800556937,
+    0.213949110409981
+   ]
+  ],
+  "prior": [
+   {
+    "anchorCell": 192,
+    "landCells": 1127,
+    "continentalCells": 428,
+    "largestContinentalPatchCells": 428,
+    "meanContinentalAffinity": 0.46666
+   },
+   {
+    "anchorCell": 4140,
+    "landCells": 2393,
+    "continentalCells": 1453,
+    "largestContinentalPatchCells": 1453,
+    "meanContinentalAffinity": 0.602044
+   },
+   {
+    "anchorCell": 27057,
+    "landCells": 904,
+    "continentalCells": 310,
+    "largestContinentalPatchCells": 310,
+    "meanContinentalAffinity": 0.412629
+   }
+  ],
+  "lower": [
+   {
+    "anchorCell": 192,
+    "landCells": 1127,
+    "continentalCells": 73,
+    "largestContinentalPatchCells": 32,
+    "meanContinentalAffinity": 0.065781
+   },
+   {
+    "anchorCell": 4140,
+    "landCells": 2393,
+    "continentalCells": 1045,
+    "largestContinentalPatchCells": 585,
+    "meanContinentalAffinity": 0.428345
+   },
+   {
+    "anchorCell": 27057,
+    "landCells": 904,
+    "continentalCells": 776,
+    "largestContinentalPatchCells": 722,
+    "meanContinentalAffinity": 0.832615
+   }
+  ],
+  "body": [
+   {
+    "anchorCell": 192,
+    "landCells": 1127,
+    "continentalCells": 76,
+    "largestContinentalPatchCells": 35,
+    "meanContinentalAffinity": 0.077167
+   },
+   {
+    "anchorCell": 4140,
+    "landCells": 2393,
+    "continentalCells": 1051,
+    "largestContinentalPatchCells": 586,
+    "meanContinentalAffinity": 0.431729
+   },
+   {
+    "anchorCell": 27057,
+    "landCells": 904,
+    "continentalCells": 779,
+    "largestContinentalPatchCells": 725,
+    "meanContinentalAffinity": 0.835407
+   }
+  ],
+  "upper": [
+   {
+    "anchorCell": 192,
+    "landCells": 1127,
+    "continentalCells": 97,
+    "largestContinentalPatchCells": 47,
+    "meanContinentalAffinity": 0.088553
+   },
+   {
+    "anchorCell": 4140,
+    "landCells": 2393,
+    "continentalCells": 1060,
+    "largestContinentalPatchCells": 588,
+    "meanContinentalAffinity": 0.435113
+   },
+   {
+    "anchorCell": 27057,
+    "landCells": 904,
+    "continentalCells": 783,
+    "largestContinentalPatchCells": 728,
+    "meanContinentalAffinity": 0.838198
+   }
+  ],
+  "counts": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "errors": [
+   "Continental-crust body evidence must agree with the spatial material and land carriers."
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "level": 0.06416974050833003,
+  "landCells": 6326,
+  "signed": "68d94aa797186639ef08f5413841288197e8790b9429fd5065e04602a96517b0",
+  "stableConflict": 17198,
+  "ambiguous": 275,
+  "ranges": [
+   [
+    0.14454841437501603,
+    0.14557822635119833
+   ],
+   [
+    0.24303936265035203,
+    0.25441896678807263
+   ],
+   [
+    0.17226232614289602,
+    0.1866080069516059
+   ],
+   [
+    0.09087961952219961,
+    0.10137284034986123
+   ],
+   [
+    0.043554256675523345,
+    0.050742130596656256
+   ],
+   [
+    0.12815601058322343,
+    0.14041401862375408
+   ],
+   [
+    0.14219355782911286,
+    0.14914650668997656
+   ],
+   [
+    0.12997690334782674,
+    0.13591581534311342
+   ]
+  ],
+  "prior": [
+   {
+    "anchorCell": 29,
+    "landCells": 917,
+    "continentalCells": 0,
+    "largestContinentalPatchCells": 0,
+    "meanContinentalAffinity": 0.082353
+   },
+   {
+    "anchorCell": 198,
+    "landCells": 1124,
+    "continentalCells": 1124,
+    "largestContinentalPatchCells": 1124,
+    "meanContinentalAffinity": 0.76407
+   }
+  ],
+  "lower": [
+   {
+    "anchorCell": 29,
+    "landCells": 917,
+    "continentalCells": 758,
+    "largestContinentalPatchCells": 757,
+    "meanContinentalAffinity": 0.801844
+   },
+   {
+    "anchorCell": 198,
+    "landCells": 1124,
+    "continentalCells": 24,
+    "largestContinentalPatchCells": 8,
+    "meanContinentalAffinity": 0.023844
+   }
+  ],
+  "body": [
+   {
+    "anchorCell": 29,
+    "landCells": 917,
+    "continentalCells": 763,
+    "largestContinentalPatchCells": 762,
+    "meanContinentalAffinity": 0.810537
+   },
+   {
+    "anchorCell": 198,
+    "landCells": 1124,
+    "continentalCells": 26,
+    "largestContinentalPatchCells": 8,
+    "meanContinentalAffinity": 0.026604
+   }
+  ],
+  "upper": [
+   {
+    "anchorCell": 29,
+    "landCells": 917,
+    "continentalCells": 777,
+    "largestContinentalPatchCells": 776,
+    "meanContinentalAffinity": 0.81923
+   },
+   {
+    "anchorCell": 198,
+    "landCells": 1124,
+    "continentalCells": 30,
+    "largestContinentalPatchCells": 8,
+    "meanContinentalAffinity": 0.029365
+   }
+  ],
+  "counts": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "errors": [
+   "Continental-crust body evidence must agree with the spatial material and land carriers."
+  ]
+ },
+ {
+  "seed": 64847321,
+  "level": 0.07629847677205201,
+  "landCells": 6325,
+  "signed": "2806ac5e20e4204ec0e5c7d85573ce545fe36ae5fadc780d3ffe4a458fba3795",
+  "stableConflict": 23070,
+  "ambiguous": 238,
+  "ranges": [
+   [
+    0.07307420042089793,
+    0.07537527175893019
+   ],
+   [
+    0.22534757030795988,
+    0.2369818181725724
+   ],
+   [
+    0.16017817345732813,
+    0.1685207245101299
+   ],
+   [
+    0.2136049644474465,
+    0.21939130858991346
+   ],
+   [
+    0.1319645273277664,
+    0.14231145091100586
+   ],
+   [
+    0.18850005284619162,
+    0.1972718084353034
+   ],
+   [
+    0.06896006263570797,
+    0.07554925446265168
+   ],
+   [
+    0.20621935137811287,
+    0.21440480059627154
+   ]
+  ],
+  "prior": [
+   {
+    "anchorCell": 8800,
+    "landCells": 1661,
+    "continentalCells": 113,
+    "largestContinentalPatchCells": 90,
+    "meanContinentalAffinity": 0.304558
+   }
+  ],
+  "lower": [
+   {
+    "anchorCell": 8800,
+    "landCells": 1661,
+    "continentalCells": 921,
+    "largestContinentalPatchCells": 625,
+    "meanContinentalAffinity": 0.53213
+   }
+  ],
+  "body": [
+   {
+    "anchorCell": 8800,
+    "landCells": 1661,
+    "continentalCells": 926,
+    "largestContinentalPatchCells": 626,
+    "meanContinentalAffinity": 0.538164
+   }
+  ],
+  "upper": [
+   {
+    "anchorCell": 8800,
+    "landCells": 1661,
+    "continentalCells": 941,
+    "largestContinentalPatchCells": 626,
+    "meanContinentalAffinity": 0.544199
+   }
+  ],
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "errors": [
+   "Continental-crust body evidence must agree with the spatial material and land carriers."
+  ]
+ },
+ {
+  "seed": 158928527,
+  "level": 0.0848264238457242,
+  "landCells": 7441,
+  "signed": "ebfa57ad03ee7216e08528c39ed45871fb898847a739d4782b96dd1516cbf1cf",
+  "stableConflict": 10614,
+  "ambiguous": 314,
+  "ranges": [
+   [
+    0.1231004414892894,
+    0.1396836129415804
+   ],
+   [
+    0.19954671206317798,
+    0.21084992880330292
+   ],
+   [
+    0.22034899720828002,
+    0.22910121251706275
+   ],
+   [
+    0.10022581657045088,
+    0.10388420416491345
+   ],
+   [
+    0.23042963174851558,
+    0.23868897048850826
+   ],
+   [
+    0.13459635122251862,
+    0.14332088826799602
+   ],
+   [
+    0.21766024765320902,
+    0.22999206744112827
+   ],
+   [
+    0.09781817387567386,
+    0.1074755439113091
+   ]
+  ],
+  "prior": [
+   {
+    "anchorCell": 195,
+    "landCells": 2283,
+    "continentalCells": 0,
+    "largestContinentalPatchCells": 0,
+    "meanContinentalAffinity": 0.163535
+   }
+  ],
+  "lower": [
+   {
+    "anchorCell": 195,
+    "landCells": 2283,
+    "continentalCells": 839,
+    "largestContinentalPatchCells": 565,
+    "meanContinentalAffinity": 0.358622
+   }
+  ],
+  "body": [
+   {
+    "anchorCell": 195,
+    "landCells": 2283,
+    "continentalCells": 851,
+    "largestContinentalPatchCells": 570,
+    "meanContinentalAffinity": 0.366823
+   }
+  ],
+  "upper": [
+   {
+    "anchorCell": 195,
+    "landCells": 2283,
+    "continentalCells": 877,
+    "largestContinentalPatchCells": 574,
+    "meanContinentalAffinity": 0.375023
+   }
+  ],
+  "counts": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "errors": [
+   "Continental-crust body evidence must agree with the spatial material and land carriers."
+  ]
+ }
+]

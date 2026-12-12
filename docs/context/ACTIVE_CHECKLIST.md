@@ -191,12 +191,14 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] [Check isolated and joint processes](review/composite/results.json), accounting, zero reservoirs, movement, replay and projection on six inputs. [Inspect maps](review/composite/atlas.pdf).
 - [x] [Record the single-donor deficit](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) and grouped sediment artifact.
 - [x] Author selected bounded joint inheritance/process model.
-- [ ] Establish justified initial-state source and eligibility of essential processes; unsupported optional processes disabled.
+- [x] Record bounded source and assess eligibility in 06-A2-G. Unsupported optional processes remain disabled.
 - [ ] Integration and wider regression remain gated. C3 stays canonical. F8/F9 remain open.
 
 ## 06-A2-G
 
-- [ ] Establish bounded inherited source contract and operator eligibility ledger.
-- [ ] Verify actual local stocks, accounting, projection, independent interventions and coupled balance.
-- [ ] Generate six integrated control worlds only if essential contracts pass; record exact blockers otherwise.
-- [ ] Full regression and adoption remain gated.
+- [x] Document the [bounded inherited source](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) and [operator eligibility](review/bounded/OPERATORS.md).
+- [x] Verify local stocks, accounting, projection, independent interventions, coupled balance and deterministic replay on the six controls. Compare matched E/F/G panels.
+- [x] Test the essential contract on full-size grids and record the conflict before integration.
+- [ ] Resolve the [material source for mixed plates](AUTHOR_REVIEW_QUEUE.md) and verify versioned source replay.
+- [ ] Only after resolution, verify six integrated controls including abrasion, regional replacement, final load and downstream dependencies.
+- [ ] Wider regression, adoption and F8/F9 remain open. C3 stays canonical.
