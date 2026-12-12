@@ -166,13 +166,19 @@ AUTHOR, 2026-12-12:
 - Вертикальная нормализация: Принять средний земной объём воды как исследовательскую конвенцию T₀/H ≈ 1,2954 при независимом запасе каждого seed.
 - Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
 
-Active 06-A2-E. Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs. Horizontal scale and current/inherited attribution remain open. Return for consequential unresolved choices.
+Historical 06-A2-E. Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs. Horizontal scale and current/inherited attribution remain open. Return for consequential unresolved choices.
 
-## 06-A2-E · выбор после проверки проекции
+## 06-A2-E · выбор после проверки проекции · решения приняты
 
-[Измерения и выводы](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Сравнительные карты](review/bodies/atlas.pdf). Вертикальная конвенция утверждена. Два решения остаются открытыми.
+[Измерения и выводы](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Сравнительные карты](review/bodies/atlas.pdf). Вертикальная конвенция утверждена. Два решения были открыты до зафиксированного ниже выбора.
 
 1. Что должна сохранять горизонтальная шкала следующего опыта? Рекомендация для глобального аналога — суммарную площадь при 256 × 128 равновеликих клетках, шаг 1,122025 L. Для сопоставимости с меридиональным шагом наблюдений можно сохранить L, тогда охват составит около 79,4% площади аналога. Это разные физические области при том же числе клеток. Оба варианта проверены на стенде.
 2. Продолжить ли изолированное исследование составных тел с совместным происхождением ядра и переходной области? Это рекомендуемое направление. Пять пробных типов занимают лишь 1,186% измеренной границы A1. До интеграции требуется независимое обоснование унаследованной части мощности и массы перехода. Альтернатива — сохранить ограничение C3 и отложить новый источник.
 
 Выбор соглашения не разрешает перенос готовых современных деформаций, изменение порогов или принятие новой версии.
+
+AUTHOR, 2026-12-12:
+- Горизонтальная нормализация: Принять полную площадь земного аналога при 256 × 128 равновеликих макроклетках как исследовательскую конвенцию.
+- Пространственная геология: Исследовать совместную модель составных геологических тел и причинных процессов формирования их переходных структур.
+
+Active 06-A2-F. Research authorization only. No approval of a particular process law, parameter range, spherical topology, gameplay distances or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting or fabricated epochs. Process attribution and parameters remain open.

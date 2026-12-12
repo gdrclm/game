@@ -179,5 +179,13 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] [Survey spatial evidence](review/bodies/spatial.json) along both axes and test a provisional whole-body source against six archived windows.
 - [x] [Verify isolated projection](review/bodies/results.json), clipping, lineage, mass, movement, inventory, coupled balance and resolution. [Inspect maps](review/bodies/atlas.pdf).
 - [x] [Document the direct-contact failure and scale alternatives](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md).
-- [ ] Resolve horizontal mapping and physical attribution of transition material before integration. [Author queue](AUTHOR_REVIEW_QUEUE.md).
+- [x] Author selected full-area horizontal convention and joint composite/process research.
+- [ ] Resolve physical attribution of transition material before integration.
 - [ ] Integrated experiment, downstream checks and wider regression remain gated. C3 stays canonical. F8/F9 remain open.
+
+## 06-A2-F
+
+- [ ] Freeze exact horizontal convention and preserve vertical/inventory contract.
+- [ ] Establish source-backed transition process attribution and accounting.
+- [ ] Compare isolated and joint operators, projection, shape and causal controls.
+- [ ] Integrate opt-in only if justified; full regression and adoption gated.

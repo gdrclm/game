@@ -96,3 +96,11 @@ AUTHOR, 2026-12-12:
 - Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
 
 Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs.
+
+## 13. Горизонтальная нормализация и причинные составные тела
+
+AUTHOR, 2026-12-12:
+- Горизонтальная нормализация: Принять полную площадь земного аналога при 256 × 128 равновеликих макроклетках как исследовательскую конвенцию.
+- Пространственная геология: Исследовать совместную модель составных геологических тел и причинных процессов формирования их переходных структур.
+
+Research authorization only. No approval of a particular process law, parameter range, spherical topology, gameplay distances or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting or fabricated epochs.
