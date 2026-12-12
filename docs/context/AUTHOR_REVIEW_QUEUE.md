@@ -82,4 +82,8 @@ This explicitly supersedes the earlier seed-specific mandatory strict-export obl
 
 ## Active review boundary — 12 December 2026
 
-C3 adoption verified; no further author decision on 3224355349. 05-E2 may proceed under approved geography and existing hard gates. Prior candidate-only statements are historical. Do not infer permission to retry other gameplay or integrity failures. Bring concrete new policy conflicts if necessary. F8/F9 and Phase 3 remain separate author gates. [Active plan](NEXT_ENGINEERING_MILESTONE.md).
+C3 adoption verified; no further author decision on 3224355349. 05-E2 verified the approved geography and preserved existing hard gates. Prior candidate-only statements are historical. Do not infer permission to retry other gameplay or integrity failures. Bring concrete new policy conflicts if necessary. F8/F9 and Phase 3 remain separate author gates. [Active plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Separate author review pending after 05-E2
+
+[Technical results](FOUNDATION_WORLD_SELECTION.md) · [Four measured worlds](review/selection/atlas.pdf) · [Attempt histories](review/selection/attempts.json). Review the fit of connected cores to visible land, chain shapes and scale, usable approaches and small stepping stones, and repeated geometric patterns. Compare 1541067307 (54.5% support on its second body) with 2027109451 (two fully supported bodies). Review local and transport counterfactuals separately from visual quality. This does not certify F8/F9. No decision is assumed about retrying gameplay failures. Even the authorized 3224355349 negative replay stops selection under the current policy.

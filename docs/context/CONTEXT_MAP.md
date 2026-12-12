@@ -5,6 +5,8 @@ Purpose: shared context between ChatGPT Project and Codex; navigation rather tha
 ## Session startup (bounded tasks)
 Read AGENTS.md, PLANS.md, [PROJECT_STATE.md](PROJECT_STATE.md), [ACTIVE_CHECKLIST.md](ACTIVE_CHECKLIST.md) and [NEXT_ENGINEERING_MILESTONE.md](NEXT_ENGINEERING_MILESTONE.md). Consult [HIGH_REASONING_REVIEW_QUEUE.md](HIGH_REASONING_REVIEW_QUEUE.md) for unresolved causal problems. The full reading order below is a reference map, not a requirement to reread every document per session. Use targeted file ranges and extracted metrics.
 
+[05-E2 technical checkpoint](FOUNDATION_WORLD_SELECTION.md) · [Admission and deterministic selection API](WORLDGEN_ADMISSION_CONTRACT.md) · [Visual review material](review/selection/atlas.pdf)
+
 ## Reading order
 1. [Authorial vision](PATHS_AUTHORIAL_VISION.md) and [design decisions](DESIGN_DECISIONS.md): distilled author direction and uncertainty. [Settlement migration and territorial continuity](SETTLEMENT_MIGRATION_AND_TERRITORIAL_CONTINUITY.md): author direction for historical migration, abandonment, reoccupation and causal material traces; required when designing Phase 3–17 and later materialization.
 2. [Project state](PROJECT_STATE.md), [active checklist](ACTIVE_CHECKLIST.md), [author review queue](AUTHOR_REVIEW_QUEUE.md): current handoff.

@@ -1,0 +1,3905 @@
+{
+ "transportControls": [
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 424999842,
+   "status": "accepted",
+   "cursor": 9,
+   "effectiveSeed": 185649514,
+   "attempts": [
+    {
+     "seed": 424999842,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5098,
+       3547
+      ],
+      [
+       1127,
+       0
+      ],
+      [
+       922,
+       0
+      ]
+     ],
+     "parents": 4,
+     "mountains": 2,
+     "passages": 13,
+     "shaped": 87,
+     "landed": 87,
+     "connected": 87,
+     "transit": 23,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3079435611,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1830,
+       0
+      ]
+     ],
+     "parents": 5,
+     "mountains": 1,
+     "passages": 8,
+     "shaped": 54,
+     "landed": 54,
+     "connected": 54,
+     "transit": 16,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1438904084,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1258,
+       0
+      ],
+      [
+       2954,
+       334
+      ]
+     ],
+     "parents": 4,
+     "mountains": 2,
+     "passages": 9,
+     "shaped": 51,
+     "landed": 51,
+     "connected": 51,
+     "transit": 14,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 4093339853,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3531,
+       1087
+      ],
+      [
+       3258,
+       3258
+      ]
+     ],
+     "parents": 6,
+     "mountains": 3,
+     "passages": 24,
+     "shaped": 63,
+     "landed": 63,
+     "connected": 63,
+     "transit": 19,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2452808326,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5438,
+       1597
+      ],
+      [
+       2333,
+       798
+      ]
+     ],
+     "parents": 4,
+     "mountains": 6,
+     "passages": 12,
+     "shaped": 51,
+     "landed": 51,
+     "connected": 51,
+     "transit": 13,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 812276799,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3580,
+       1057
+      ],
+      [
+       3385,
+       1294
+      ]
+     ],
+     "parents": 7,
+     "mountains": 5,
+     "passages": 15,
+     "shaped": 54,
+     "landed": 54,
+     "connected": 54,
+     "transit": 20,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3466712568,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1041,
+       5
+      ],
+      [
+       1012,
+       436
+      ]
+     ],
+     "parents": 6,
+     "mountains": 1,
+     "passages": 11,
+     "shaped": 53,
+     "landed": 53,
+     "connected": 53,
+     "transit": 9,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1826181041,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2715,
+       0
+      ],
+      [
+       1518,
+       1065
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 11,
+     "shaped": 43,
+     "landed": 43,
+     "connected": 43,
+     "transit": 19,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 185649514,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       3232,
+       3232
+      ],
+      [
+       2891,
+       2037
+      ]
+     ],
+     "parents": 5,
+     "mountains": 4,
+     "passages": 10,
+     "shaped": 47,
+     "landed": 47,
+     "connected": 47,
+     "transit": 9,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 1007421140,
+   "status": "stopped",
+   "cursor": 1,
+   "effectiveSeed": null,
+   "attempts": [
+    {
+     "seed": 1007421140,
+     "strict": false,
+     "eligible": false,
+     "status": "gameplay",
+     "landAndPatch": [
+      [
+       3791,
+       1872
+      ],
+      [
+       1867,
+       483
+      ]
+     ],
+     "parents": 2,
+     "mountains": 2,
+     "passages": 1,
+     "shaped": 24,
+     "landed": 24,
+     "connected": 24,
+     "transit": 6,
+     "reasons": [
+      "connected_continental_support",
+      "island_capacity"
+     ],
+     "phase": "phase1",
+     "phase1Reasons": [
+      "choke usefulness score 0.28 is below the minimum threshold."
+     ],
+     "checks": [],
+     "scores": {
+      "diversity": 0.6052,
+      "routeRichness": 0.8028,
+      "chokeValue": 0.2751,
+      "archipelagoSignificance": 0.6891,
+      "centerPeripheryContrast": 0.5754,
+      "historyPotential": 0.609
+     },
+     "error": "[worldgen/foundation] phase1: Invalid Phase 1 handoff."
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 3224355349,
+   "status": "stopped",
+   "cursor": 1,
+   "effectiveSeed": null,
+   "attempts": [
+    {
+     "seed": 3224355349,
+     "strict": false,
+     "eligible": true,
+     "status": "gameplay",
+     "landAndPatch": [
+      [
+       2811,
+       1969
+      ],
+      [
+       3988,
+       2107
+      ]
+     ],
+     "parents": 2,
+     "mountains": 5,
+     "passages": 1,
+     "shaped": 44,
+     "landed": 44,
+     "connected": 44,
+     "transit": 12,
+     "reasons": [],
+     "phase": "phase1",
+     "phase1Reasons": [
+      "choke usefulness score 0.29 is below the minimum threshold."
+     ],
+     "checks": [],
+     "scores": {
+      "diversity": 0.5579,
+      "routeRichness": 0.8001,
+      "chokeValue": 0.2881,
+      "archipelagoSignificance": 0.686,
+      "centerPeripheryContrast": 0.5725,
+      "historyPotential": 0.5983
+     },
+     "error": "[worldgen/foundation] phase1: Invalid Phase 1 handoff."
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 3289041870,
+   "status": "accepted",
+   "cursor": 4,
+   "effectiveSeed": 2662414585,
+   "attempts": [
+    {
+     "seed": 3289041870,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3395,
+       2027
+      ],
+      [
+       2755,
+       980
+      ],
+      [
+       827,
+       0
+      ]
+     ],
+     "parents": 1,
+     "mountains": 5,
+     "passages": 0,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "connected_continental_support",
+      "measured_maritime_chokepoint",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1648510343,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6333,
+       4663
+      ]
+     ],
+     "parents": 3,
+     "mountains": 4,
+     "passages": 3,
+     "shaped": 45,
+     "landed": 45,
+     "connected": 45,
+     "transit": 13,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 7978816,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1131,
+       526
+      ],
+      [
+       1271,
+       880
+      ],
+      [
+       880,
+       0
+      ],
+      [
+       1601,
+       0
+      ]
+     ],
+     "parents": 3,
+     "mountains": 3,
+     "passages": 8,
+     "shaped": 40,
+     "landed": 40,
+     "connected": 38,
+     "transit": 4,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2662414585,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1477,
+       743
+      ],
+      [
+       2338,
+       2297
+      ]
+     ],
+     "parents": 4,
+     "mountains": 2,
+     "passages": 9,
+     "shaped": 48,
+     "landed": 48,
+     "connected": 48,
+     "transit": 12,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 4267626835,
+   "status": "stopped",
+   "cursor": 1,
+   "effectiveSeed": null,
+   "attempts": [
+    {
+     "seed": 4267626835,
+     "strict": false,
+     "eligible": false,
+     "status": "gameplay",
+     "landAndPatch": [
+      [
+       9603,
+       6839
+      ]
+     ],
+     "parents": 0,
+     "mountains": 5,
+     "passages": 0,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "continent_count",
+      "measured_maritime_chokepoint",
+      "archipelago"
+     ],
+     "phase": "phase1",
+     "phase1Reasons": [
+      "route richness score 0.17 is below the minimum threshold.",
+      "choke usefulness score 0.00 is below the minimum threshold.",
+      "archipelago significance score 0.00 is below the minimum threshold.",
+      "history potential score 0.16 is below the minimum threshold.",
+      "No macro routes or macro corridors are available for validation."
+     ],
+     "checks": [],
+     "scores": {
+      "diversity": 0.4089,
+      "routeRichness": 0.1672,
+      "chokeValue": 0,
+      "archipelagoSignificance": 0,
+      "centerPeripheryContrast": 0.3621,
+      "historyPotential": 0.1629
+     },
+     "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] \"archipelagoRegions\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"chokepoints\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"macroRoutes\" must contain at least 1 item(s) for a semantically complete package."
+    }
+   ]
+  }
+ ],
+ "admissionHoldout": [
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 83650185,
+   "status": "accepted",
+   "cursor": 7,
+   "effectiveSeed": 3125362911,
+   "attempts": [
+    {
+     "seed": 83650185,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5076,
+       1861
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 9,
+     "shaped": 53,
+     "landed": 53,
+     "connected": 53,
+     "transit": 13,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2738085954,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5750,
+       1387
+      ]
+     ],
+     "parents": 7,
+     "mountains": 3,
+     "passages": 19,
+     "shaped": 70,
+     "landed": 70,
+     "connected": 70,
+     "transit": 30,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1097554427,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6581,
+       2008
+      ]
+     ],
+     "parents": 4,
+     "mountains": 2,
+     "passages": 8,
+     "shaped": 87,
+     "landed": 87,
+     "connected": 87,
+     "transit": 10,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3751990196,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3692,
+       933
+      ]
+     ],
+     "parents": 4,
+     "mountains": 2,
+     "passages": 4,
+     "shaped": 63,
+     "landed": 63,
+     "connected": 63,
+     "transit": 8,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2111458669,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5518,
+       1281
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 4,
+     "shaped": 29,
+     "landed": 29,
+     "connected": 29,
+     "transit": 4,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support",
+      "island_capacity"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 470927142,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       10112,
+       6086
+      ]
+     ],
+     "parents": 7,
+     "mountains": 6,
+     "passages": 12,
+     "shaped": 44,
+     "landed": 44,
+     "connected": 44,
+     "transit": 12,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3125362911,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1034,
+       1034
+      ],
+      [
+       3871,
+       3871
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 18,
+     "shaped": 73,
+     "landed": 73,
+     "connected": 73,
+     "transit": 35,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 348882634,
+   "status": "accepted",
+   "cursor": 5,
+   "effectiveSeed": 2376691118,
+   "attempts": [
+    {
+     "seed": 348882634,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7001,
+       1633
+      ]
+     ],
+     "parents": 6,
+     "mountains": 3,
+     "passages": 10,
+     "shaped": 86,
+     "landed": 86,
+     "connected": 86,
+     "transit": 19,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3003318403,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3125,
+       2013
+      ],
+      [
+       1026,
+       436
+      ]
+     ],
+     "parents": 3,
+     "mountains": 3,
+     "passages": 6,
+     "shaped": 39,
+     "landed": 39,
+     "connected": 39,
+     "transit": 14,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1362786876,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7973,
+       1808
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 8,
+     "shaped": 66,
+     "landed": 66,
+     "connected": 66,
+     "transit": 13,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 4017222645,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5487,
+       5487
+      ],
+      [
+       1453,
+       274
+      ]
+     ],
+     "parents": 0,
+     "mountains": 6,
+     "passages": 1,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "connected_continental_support",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2376691118,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       3540,
+       2176
+      ],
+      [
+       2203,
+       1865
+      ],
+      [
+       1420,
+       1420
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 12,
+     "shaped": 52,
+     "landed": 52,
+     "connected": 52,
+     "transit": 18,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 804430818,
+   "status": "accepted",
+   "cursor": 4,
+   "effectiveSeed": 177803533,
+   "attempts": [
+    {
+     "seed": 804430818,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5398,
+       5398
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 10,
+     "shaped": 60,
+     "landed": 60,
+     "connected": 60,
+     "transit": 18,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3458866587,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7649,
+       1289
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 12,
+     "shaped": 62,
+     "landed": 62,
+     "connected": 62,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1818335060,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       10036,
+       3714
+      ]
+     ],
+     "parents": 4,
+     "mountains": 7,
+     "passages": 10,
+     "shaped": 44,
+     "landed": 44,
+     "connected": 44,
+     "transit": 12,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 177803533,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1096,
+       1096
+      ],
+      [
+       4344,
+       2476
+      ]
+     ],
+     "parents": 8,
+     "mountains": 3,
+     "passages": 13,
+     "shaped": 62,
+     "landed": 62,
+     "connected": 62,
+     "transit": 15,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 922463569,
+   "status": "accepted",
+   "cursor": 4,
+   "effectiveSeed": 295836284,
+   "attempts": [
+    {
+     "seed": 922463569,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2167,
+       1052
+      ]
+     ],
+     "parents": 3,
+     "mountains": 1,
+     "passages": 2,
+     "shaped": 55,
+     "landed": 55,
+     "connected": 55,
+     "transit": 10,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3576899338,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1920,
+       903
+      ]
+     ],
+     "parents": 4,
+     "mountains": 1,
+     "passages": 12,
+     "shaped": 50,
+     "landed": 50,
+     "connected": 50,
+     "transit": 20,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1936367811,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3292,
+       1527
+      ],
+      [
+       6482,
+       735
+      ]
+     ],
+     "parents": 1,
+     "mountains": 9,
+     "passages": 1,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "connected_continental_support",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 295836284,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       3127,
+       2142
+      ],
+      [
+       1507,
+       1507
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 10,
+     "shaped": 43,
+     "landed": 43,
+     "connected": 43,
+     "transit": 13,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 1305827723,
+   "status": "accepted",
+   "cursor": 17,
+   "effectiveSeed": 827127067,
+   "attempts": [
+    {
+     "seed": 1305827723,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4337,
+       1867
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 8,
+     "shaped": 81,
+     "landed": 81,
+     "connected": 81,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3960263492,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2252,
+       375
+      ],
+      [
+       941,
+       941
+      ]
+     ],
+     "parents": 6,
+     "mountains": 2,
+     "passages": 11,
+     "shaped": 50,
+     "landed": 50,
+     "connected": 50,
+     "transit": 27,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2319731965,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6191,
+       1016
+      ],
+      [
+       1890,
+       1788
+      ]
+     ],
+     "parents": 5,
+     "mountains": 6,
+     "passages": 13,
+     "shaped": 46,
+     "landed": 46,
+     "connected": 46,
+     "transit": 17,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 679200438,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3849,
+       888
+      ],
+      [
+       1919,
+       1919
+      ]
+     ],
+     "parents": 3,
+     "mountains": 3,
+     "passages": 4,
+     "shaped": 40,
+     "landed": 40,
+     "connected": 40,
+     "transit": 12,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3333636207,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1974,
+       1343
+      ]
+     ],
+     "parents": 5,
+     "mountains": 1,
+     "passages": 9,
+     "shaped": 73,
+     "landed": 73,
+     "connected": 73,
+     "transit": 12,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1693104680,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1954,
+       189
+      ],
+      [
+       837,
+       837
+      ],
+      [
+       2668,
+       2668
+      ]
+     ],
+     "parents": 2,
+     "mountains": 4,
+     "passages": 6,
+     "shaped": 25,
+     "landed": 25,
+     "connected": 25,
+     "transit": 6,
+     "reasons": [
+      "island_capacity"
+     ]
+    },
+    {
+     "seed": 52573153,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1194,
+       0
+      ],
+      [
+       1408,
+       0
+      ]
+     ],
+     "parents": 7,
+     "mountains": 1,
+     "passages": 20,
+     "shaped": 95,
+     "landed": 95,
+     "connected": 95,
+     "transit": 21,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2707008922,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3624,
+       2732
+      ],
+      [
+       4632,
+       1887
+      ]
+     ],
+     "parents": 2,
+     "mountains": 5,
+     "passages": 2,
+     "shaped": 12,
+     "landed": 12,
+     "connected": 12,
+     "transit": 4,
+     "reasons": [
+      "connected_continental_support",
+      "island_capacity"
+     ]
+    },
+    {
+     "seed": 1066477395,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4702,
+       672
+      ],
+      [
+       1356,
+       825
+      ]
+     ],
+     "parents": 3,
+     "mountains": 4,
+     "passages": 5,
+     "shaped": 48,
+     "landed": 48,
+     "connected": 28,
+     "transit": 17,
+     "reasons": [
+      "connected_continental_support",
+      "marine_connectivity"
+     ]
+    },
+    {
+     "seed": 3720913164,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6342,
+       1618
+      ]
+     ],
+     "parents": 5,
+     "mountains": 5,
+     "passages": 7,
+     "shaped": 54,
+     "landed": 54,
+     "connected": 54,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2080381637,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4614,
+       1181
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 8,
+     "shaped": 52,
+     "landed": 52,
+     "connected": 52,
+     "transit": 17,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 439850110,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5230,
+       4537
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 7,
+     "shaped": 80,
+     "landed": 80,
+     "connected": 80,
+     "transit": 17,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3094285879,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5123,
+       2266
+      ],
+      [
+       1613,
+       0
+      ]
+     ],
+     "parents": 0,
+     "mountains": 2,
+     "passages": 1,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "connected_continental_support",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1453754352,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1844,
+       147
+      ]
+     ],
+     "parents": 5,
+     "mountains": 1,
+     "passages": 8,
+     "shaped": 31,
+     "landed": 31,
+     "connected": 31,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 4108190121,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4839,
+       2342
+      ],
+      [
+       1557,
+       0
+      ]
+     ],
+     "parents": 4,
+     "mountains": 3,
+     "passages": 11,
+     "shaped": 41,
+     "landed": 41,
+     "connected": 41,
+     "transit": 17,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2467658594,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       8523,
+       800
+      ]
+     ],
+     "parents": 3,
+     "mountains": 5,
+     "passages": 5,
+     "shaped": 40,
+     "landed": 40,
+     "connected": 40,
+     "transit": 12,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 827127067,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       3618,
+       2188
+      ],
+      [
+       2168,
+       2153
+      ]
+     ],
+     "parents": 3,
+     "mountains": 5,
+     "passages": 5,
+     "shaped": 36,
+     "landed": 36,
+     "connected": 36,
+     "transit": 6,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 1428735181,
+   "status": "stopped",
+   "cursor": 2,
+   "effectiveSeed": null,
+   "attempts": [
+    {
+     "seed": 1428735181,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4819,
+       1125
+      ],
+      [
+       2428,
+       78
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 11,
+     "shaped": 45,
+     "landed": 45,
+     "connected": 45,
+     "transit": 6,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 4083170950,
+     "strict": false,
+     "eligible": false,
+     "status": "gameplay",
+     "landAndPatch": [
+      [
+       8726,
+       2089
+      ]
+     ],
+     "parents": 0,
+     "mountains": 8,
+     "passages": 0,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support",
+      "measured_maritime_chokepoint",
+      "archipelago"
+     ],
+     "phase": "phase1",
+     "phase1Reasons": [
+      "route richness score 0.16 is below the minimum threshold.",
+      "choke usefulness score 0.00 is below the minimum threshold.",
+      "archipelago significance score 0.00 is below the minimum threshold.",
+      "history potential score 0.17 is below the minimum threshold.",
+      "No macro routes or macro corridors are available for validation."
+     ],
+     "checks": [],
+     "scores": {
+      "diversity": 0.4496,
+      "routeRichness": 0.1647,
+      "chokeValue": 0,
+      "archipelagoSignificance": 0,
+      "centerPeripheryContrast": 0.3712,
+      "historyPotential": 0.1705
+     },
+     "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] \"archipelagoRegions\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"chokepoints\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"macroRoutes\" must contain at least 1 item(s) for a semantically complete package."
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 1780777804,
+   "status": "accepted",
+   "cursor": 4,
+   "effectiveSeed": 1154150519,
+   "attempts": [
+    {
+     "seed": 1780777804,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4611,
+       2129
+      ],
+      [
+       1754,
+       0
+      ],
+      [
+       951,
+       0
+      ]
+     ],
+     "parents": 5,
+     "mountains": 5,
+     "passages": 15,
+     "shaped": 44,
+     "landed": 44,
+     "connected": 44,
+     "transit": 17,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 140246277,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5636,
+       1907
+      ]
+     ],
+     "parents": 2,
+     "mountains": 3,
+     "passages": 5,
+     "shaped": 30,
+     "landed": 30,
+     "connected": 30,
+     "transit": 1,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2794682046,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1159,
+       552
+      ],
+      [
+       1181,
+       36
+      ]
+     ],
+     "parents": 3,
+     "mountains": 1,
+     "passages": 7,
+     "shaped": 40,
+     "landed": 40,
+     "connected": 40,
+     "transit": 6,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1154150519,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       5890,
+       5661
+      ],
+      [
+       1275,
+       763
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 12,
+     "shaped": 55,
+     "landed": 55,
+     "connected": 55,
+     "transit": 8,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 2118533150,
+   "status": "accepted",
+   "cursor": 22,
+   "effectiveSeed": 2027109451,
+   "attempts": [
+    {
+     "seed": 2118533150,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6191,
+       2806
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 15,
+     "shaped": 58,
+     "landed": 58,
+     "connected": 58,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 478001623,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1596,
+       1596
+      ],
+      [
+       1549,
+       371
+      ]
+     ],
+     "parents": 6,
+     "mountains": 2,
+     "passages": 13,
+     "shaped": 84,
+     "landed": 84,
+     "connected": 84,
+     "transit": 27,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3132437392,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4609,
+       2693
+      ],
+      [
+       970,
+       447
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 15,
+     "shaped": 51,
+     "landed": 51,
+     "connected": 51,
+     "transit": 13,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1491905865,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1696,
+       0
+      ],
+      [
+       2411,
+       1171
+      ],
+      [
+       1394,
+       1394
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 10,
+     "shaped": 53,
+     "landed": 53,
+     "connected": 53,
+     "transit": 12,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 4146341634,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5943,
+       2065
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 5,
+     "shaped": 39,
+     "landed": 39,
+     "connected": 39,
+     "transit": 14,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2505810107,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3362,
+       0
+      ],
+      [
+       4417,
+       3267
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 10,
+     "shaped": 68,
+     "landed": 68,
+     "connected": 68,
+     "transit": 15,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 865278580,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5316,
+       2229
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 12,
+     "shaped": 79,
+     "landed": 79,
+     "connected": 79,
+     "transit": 17,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3519714349,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3886,
+       866
+      ],
+      [
+       2372,
+       619
+      ]
+     ],
+     "parents": 4,
+     "mountains": 4,
+     "passages": 5,
+     "shaped": 38,
+     "landed": 38,
+     "connected": 38,
+     "transit": 10,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1879182822,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4633,
+       1120
+      ]
+     ],
+     "parents": 6,
+     "mountains": 1,
+     "passages": 10,
+     "shaped": 72,
+     "landed": 72,
+     "connected": 72,
+     "transit": 33,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 238651295,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2325,
+       0
+      ],
+      [
+       1605,
+       2
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 12,
+     "shaped": 40,
+     "landed": 40,
+     "connected": 40,
+     "transit": 11,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2893087064,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7919,
+       2071
+      ]
+     ],
+     "parents": 1,
+     "mountains": 4,
+     "passages": 1,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1252555537,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5898,
+       5898
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 8,
+     "shaped": 58,
+     "landed": 58,
+     "connected": 58,
+     "transit": 12,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3906991306,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4754,
+       829
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 7,
+     "shaped": 51,
+     "landed": 51,
+     "connected": 51,
+     "transit": 22,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2266459779,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6926,
+       1897
+      ]
+     ],
+     "parents": 2,
+     "mountains": 5,
+     "passages": 3,
+     "shaped": 15,
+     "landed": 15,
+     "connected": 15,
+     "transit": 5,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support",
+      "island_capacity"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 625928252,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1442,
+       1442
+      ],
+      [
+       4703,
+       3302
+      ]
+     ],
+     "parents": 3,
+     "mountains": 4,
+     "passages": 4,
+     "shaped": 20,
+     "landed": 20,
+     "connected": 20,
+     "transit": 5,
+     "reasons": [
+      "island_capacity"
+     ]
+    },
+    {
+     "seed": 3280364021,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5266,
+       2710
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 14,
+     "shaped": 41,
+     "landed": 41,
+     "connected": 41,
+     "transit": 14,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1639832494,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6900,
+       2785
+      ],
+      [
+       1228,
+       1228
+      ]
+     ],
+     "parents": 7,
+     "mountains": 5,
+     "passages": 14,
+     "shaped": 52,
+     "landed": 52,
+     "connected": 52,
+     "transit": 23,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 4294268263,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5615,
+       455
+      ]
+     ],
+     "parents": 5,
+     "mountains": 1,
+     "passages": 10,
+     "shaped": 48,
+     "landed": 48,
+     "connected": 48,
+     "transit": 12,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2653736736,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4719,
+       1058
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 8,
+     "shaped": 48,
+     "landed": 48,
+     "connected": 48,
+     "transit": 8,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1013205209,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4034,
+       1073
+      ]
+     ],
+     "parents": 4,
+     "mountains": 3,
+     "passages": 5,
+     "shaped": 39,
+     "landed": 39,
+     "connected": 39,
+     "transit": 9,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3667640978,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7243,
+       3835
+      ]
+     ],
+     "parents": 7,
+     "mountains": 5,
+     "passages": 17,
+     "shaped": 57,
+     "landed": 57,
+     "connected": 57,
+     "transit": 14,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2027109451,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1893,
+       1893
+      ],
+      [
+       1355,
+       1355
+      ]
+     ],
+     "parents": 9,
+     "mountains": 2,
+     "passages": 18,
+     "shaped": 85,
+     "landed": 85,
+     "connected": 85,
+     "transit": 28,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 2271428227,
+   "status": "accepted",
+   "cursor": 4,
+   "effectiveSeed": 1644800942,
+   "attempts": [
+    {
+     "seed": 2271428227,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2223,
+       1324
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 7,
+     "shaped": 30,
+     "landed": 30,
+     "connected": 30,
+     "transit": 13,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 630896700,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5878,
+       4163
+      ]
+     ],
+     "parents": 7,
+     "mountains": 4,
+     "passages": 11,
+     "shaped": 69,
+     "landed": 69,
+     "connected": 69,
+     "transit": 14,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3285332469,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2344,
+       0
+      ]
+     ],
+     "parents": 2,
+     "mountains": 1,
+     "passages": 3,
+     "shaped": 37,
+     "landed": 37,
+     "connected": 37,
+     "transit": 7,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1644800942,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1370,
+       1370
+      ],
+      [
+       1671,
+       1671
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 7,
+     "shaped": 42,
+     "landed": 42,
+     "connected": 42,
+     "transit": 20,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 2669819080,
+   "status": "accepted",
+   "cursor": 19,
+   "effectiveSeed": 3205022666,
+   "attempts": [
+    {
+     "seed": 2669819080,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6532,
+       2782
+      ]
+     ],
+     "parents": 7,
+     "mountains": 3,
+     "passages": 9,
+     "shaped": 59,
+     "landed": 59,
+     "connected": 59,
+     "transit": 24,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1029287553,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3218,
+       1019
+      ],
+      [
+       3668,
+       1547
+      ]
+     ],
+     "parents": 5,
+     "mountains": 4,
+     "passages": 12,
+     "shaped": 43,
+     "landed": 43,
+     "connected": 43,
+     "transit": 10,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3683723322,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6192,
+       1936
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 11,
+     "shaped": 64,
+     "landed": 64,
+     "connected": 64,
+     "transit": 24,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2043191795,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6447,
+       1529
+      ]
+     ],
+     "parents": 1,
+     "mountains": 7,
+     "passages": 0,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support",
+      "measured_maritime_chokepoint",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 402660268,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3829,
+       722
+      ],
+      [
+       1394,
+       0
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 4,
+     "shaped": 44,
+     "landed": 44,
+     "connected": 44,
+     "transit": 9,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3057096037,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7401,
+       1615
+      ],
+      [
+       1349,
+       764
+      ],
+      [
+       824,
+       824
+      ]
+     ],
+     "parents": 1,
+     "mountains": 8,
+     "passages": 1,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1416564510,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1687,
+       1126
+      ],
+      [
+       3617,
+       3617
+      ]
+     ],
+     "parents": 1,
+     "mountains": 4,
+     "passages": 3,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 4071000279,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3292,
+       849
+      ],
+      [
+       1797,
+       828
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 8,
+     "shaped": 67,
+     "landed": 67,
+     "connected": 67,
+     "transit": 13,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2430468752,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4299,
+       2824
+      ],
+      [
+       3208,
+       1689
+      ]
+     ],
+     "parents": 3,
+     "mountains": 7,
+     "passages": 3,
+     "shaped": 26,
+     "landed": 20,
+     "connected": 20,
+     "transit": 7,
+     "reasons": [
+      "island_capacity",
+      "open_water_landfall"
+     ]
+    },
+    {
+     "seed": 789937225,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2653,
+       599
+      ]
+     ],
+     "parents": 8,
+     "mountains": 1,
+     "passages": 18,
+     "shaped": 73,
+     "landed": 73,
+     "connected": 73,
+     "transit": 13,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3444372994,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3294,
+       1374
+      ],
+      [
+       942,
+       0
+      ]
+     ],
+     "parents": 4,
+     "mountains": 3,
+     "passages": 3,
+     "shaped": 36,
+     "landed": 36,
+     "connected": 36,
+     "transit": 10,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1803841467,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4468,
+       1281
+      ],
+      [
+       4719,
+       72
+      ]
+     ],
+     "parents": 3,
+     "mountains": 6,
+     "passages": 6,
+     "shaped": 54,
+     "landed": 54,
+     "connected": 54,
+     "transit": 13,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 163309940,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3530,
+       1171
+      ],
+      [
+       2678,
+       1251
+      ],
+      [
+       1174,
+       0
+      ]
+     ],
+     "parents": 2,
+     "mountains": 5,
+     "passages": 4,
+     "shaped": 35,
+     "landed": 35,
+     "connected": 35,
+     "transit": 16,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2817745709,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4116,
+       1256
+      ],
+      [
+       4083,
+       4083
+      ]
+     ],
+     "parents": 5,
+     "mountains": 4,
+     "passages": 13,
+     "shaped": 57,
+     "landed": 57,
+     "connected": 57,
+     "transit": 12,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1177214182,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1366,
+       281
+      ],
+      [
+       1121,
+       0
+      ]
+     ],
+     "parents": 3,
+     "mountains": 1,
+     "passages": 5,
+     "shaped": 29,
+     "landed": 29,
+     "connected": 29,
+     "transit": 12,
+     "reasons": [
+      "connected_continental_support",
+      "island_capacity"
+     ]
+    },
+    {
+     "seed": 3831649951,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5620,
+       3588
+      ]
+     ],
+     "parents": 6,
+     "mountains": 3,
+     "passages": 6,
+     "shaped": 74,
+     "landed": 74,
+     "connected": 74,
+     "transit": 14,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2191118424,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5381,
+       0
+      ],
+      [
+       1115,
+       639
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 10,
+     "shaped": 53,
+     "landed": 53,
+     "connected": 53,
+     "transit": 13,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 550586897,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2563,
+       2561
+      ],
+      [
+       3145,
+       993
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 14,
+     "shaped": 30,
+     "landed": 30,
+     "connected": 30,
+     "transit": 5,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3205022666,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1558,
+       1558
+      ],
+      [
+       2630,
+       1616
+      ],
+      [
+       2201,
+       1729
+      ]
+     ],
+     "parents": 4,
+     "mountains": 4,
+     "passages": 8,
+     "shaped": 32,
+     "landed": 32,
+     "connected": 32,
+     "transit": 5,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 2866279896,
+   "status": "accepted",
+   "cursor": 3,
+   "effectiveSeed": 3880184138,
+   "attempts": [
+    {
+     "seed": 2866279896,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4811,
+       2981
+      ]
+     ],
+     "parents": 3,
+     "mountains": 3,
+     "passages": 5,
+     "shaped": 28,
+     "landed": 28,
+     "connected": 28,
+     "transit": 7,
+     "reasons": [
+      "continent_count",
+      "island_capacity"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1225748369,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1188,
+       0
+      ],
+      [
+       3601,
+       1280
+      ]
+     ],
+     "parents": 3,
+     "mountains": 3,
+     "passages": 4,
+     "shaped": 24,
+     "landed": 24,
+     "connected": 24,
+     "transit": 9,
+     "reasons": [
+      "connected_continental_support",
+      "island_capacity"
+     ]
+    },
+    {
+     "seed": 3880184138,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1489,
+       1489
+      ],
+      [
+       2527,
+       1925
+      ]
+     ],
+     "parents": 5,
+     "mountains": 3,
+     "passages": 7,
+     "shaped": 54,
+     "landed": 54,
+     "connected": 54,
+     "transit": 21,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 3003675037,
+   "status": "accepted",
+   "cursor": 9,
+   "effectiveSeed": 2764324709,
+   "attempts": [
+    {
+     "seed": 3003675037,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4662,
+       132
+      ],
+      [
+       3184,
+       2503
+      ]
+     ],
+     "parents": 6,
+     "mountains": 5,
+     "passages": 11,
+     "shaped": 58,
+     "landed": 58,
+     "connected": 58,
+     "transit": 18,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1363143510,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3554,
+       652
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 4,
+     "shaped": 64,
+     "landed": 64,
+     "connected": 64,
+     "transit": 17,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 4017579279,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2516,
+       790
+      ],
+      [
+       1874,
+       1874
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 2,
+     "shaped": 42,
+     "landed": 42,
+     "connected": 42,
+     "transit": 9,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2377047752,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4403,
+       4403
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 7,
+     "shaped": 43,
+     "landed": 43,
+     "connected": 43,
+     "transit": 9,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 736516225,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       9407,
+       2434
+      ]
+     ],
+     "parents": 3,
+     "mountains": 6,
+     "passages": 5,
+     "shaped": 33,
+     "landed": 33,
+     "connected": 33,
+     "transit": 11,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3390951994,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1471,
+       546
+      ],
+      [
+       1240,
+       145
+      ],
+      [
+       1368,
+       1368
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 9,
+     "shaped": 60,
+     "landed": 60,
+     "connected": 60,
+     "transit": 9,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1750420467,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4942,
+       402
+      ],
+      [
+       3268,
+       1944
+      ]
+     ],
+     "parents": 4,
+     "mountains": 5,
+     "passages": 6,
+     "shaped": 27,
+     "landed": 27,
+     "connected": 27,
+     "transit": 13,
+     "reasons": [
+      "connected_continental_support",
+      "island_capacity"
+     ]
+    },
+    {
+     "seed": 109888940,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       4020,
+       2579
+      ],
+      [
+       1031,
+       132
+      ]
+     ],
+     "parents": 8,
+     "mountains": 4,
+     "passages": 21,
+     "shaped": 83,
+     "landed": 83,
+     "connected": 83,
+     "transit": 16,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 2764324709,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1568,
+       711
+      ],
+      [
+       2017,
+       2017
+      ],
+      [
+       1739,
+       1619
+      ]
+     ],
+     "parents": 4,
+     "mountains": 2,
+     "passages": 12,
+     "shaped": 47,
+     "landed": 47,
+     "connected": 47,
+     "transit": 14,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 3457396715,
+   "status": "accepted",
+   "cursor": 1,
+   "effectiveSeed": 3457396715,
+   "attempts": [
+    {
+     "seed": 3457396715,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       4379,
+       4008
+      ],
+      [
+       1872,
+       1872
+      ]
+     ],
+     "parents": 7,
+     "mountains": 4,
+     "passages": 16,
+     "shaped": 57,
+     "landed": 57,
+     "connected": 57,
+     "transit": 18,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 3712532238,
+   "status": "accepted",
+   "cursor": 5,
+   "effectiveSeed": 1445373426,
+   "attempts": [
+    {
+     "seed": 3712532238,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6491,
+       2647
+      ]
+     ],
+     "parents": 4,
+     "mountains": 4,
+     "passages": 4,
+     "shaped": 49,
+     "landed": 49,
+     "connected": 49,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2072000711,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       949,
+       0
+      ],
+      [
+       1852,
+       949
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 8,
+     "shaped": 65,
+     "landed": 65,
+     "connected": 65,
+     "transit": 15,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 431469184,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1675,
+       0
+      ],
+      [
+       3621,
+       1555
+      ]
+     ],
+     "parents": 2,
+     "mountains": 5,
+     "passages": 5,
+     "shaped": 32,
+     "landed": 32,
+     "connected": 32,
+     "transit": 11,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3085904953,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       885,
+       316
+      ],
+      [
+       1336,
+       0
+      ]
+     ],
+     "parents": 6,
+     "mountains": 1,
+     "passages": 10,
+     "shaped": 60,
+     "landed": 60,
+     "connected": 60,
+     "transit": 20,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1445373426,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1870,
+       1870
+      ],
+      [
+       3124,
+       3124
+      ]
+     ],
+     "parents": 7,
+     "mountains": 6,
+     "passages": 15,
+     "shaped": 63,
+     "landed": 63,
+     "connected": 63,
+     "transit": 10,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 4012019677,
+   "status": "accepted",
+   "cursor": 5,
+   "effectiveSeed": 1744860865,
+   "attempts": [
+    {
+     "seed": 4012019677,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6510,
+       1733
+      ]
+     ],
+     "parents": 5,
+     "mountains": 6,
+     "passages": 11,
+     "shaped": 54,
+     "landed": 54,
+     "connected": 54,
+     "transit": 17,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2371488150,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       2693,
+       1509
+      ],
+      [
+       2111,
+       0
+      ]
+     ],
+     "parents": 6,
+     "mountains": 3,
+     "passages": 14,
+     "shaped": 39,
+     "landed": 39,
+     "connected": 39,
+     "transit": 12,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 730956623,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       1404,
+       0
+      ],
+      [
+       6034,
+       5951
+      ]
+     ],
+     "parents": 6,
+     "mountains": 4,
+     "passages": 18,
+     "shaped": 102,
+     "landed": 102,
+     "connected": 102,
+     "transit": 15,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 3385392392,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3842,
+       1219
+      ]
+     ],
+     "parents": 3,
+     "mountains": 3,
+     "passages": 3,
+     "shaped": 44,
+     "landed": 44,
+     "connected": 44,
+     "transit": 15,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1744860865,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       3604,
+       2259
+      ],
+      [
+       1132,
+       616
+      ]
+     ],
+     "parents": 5,
+     "mountains": 2,
+     "passages": 9,
+     "shaped": 61,
+     "landed": 61,
+     "connected": 61,
+     "transit": 13,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 4217089097,
+   "status": "accepted",
+   "cursor": 1,
+   "effectiveSeed": 4217089097,
+   "attempts": [
+    {
+     "seed": 4217089097,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       1982,
+       1000
+      ],
+      [
+       1580,
+       1580
+      ],
+      [
+       915,
+       915
+      ]
+     ],
+     "parents": 4,
+     "mountains": 3,
+     "passages": 11,
+     "shaped": 55,
+     "landed": 55,
+     "connected": 55,
+     "transit": 13,
+     "reasons": []
+    }
+   ]
+  }
+ ],
+ "local": [
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 0,
+   "status": "accepted",
+   "cursor": 5,
+   "effectiveSeed": 2027808484,
+   "attempts": [
+    {
+     "seed": 0,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       6635,
+       6192
+      ]
+     ],
+     "parents": 4,
+     "mountains": 3,
+     "passages": 7,
+     "shaped": 51,
+     "landed": 51,
+     "connected": 51,
+     "transit": 14,
+     "reasons": [
+      "continent_count"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2654435769,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       5614,
+       1726
+      ]
+     ],
+     "parents": 5,
+     "mountains": 4,
+     "passages": 9,
+     "shaped": 46,
+     "landed": 46,
+     "connected": 46,
+     "transit": 14,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 1013904242,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7035,
+       4828
+      ]
+     ],
+     "parents": 1,
+     "mountains": 6,
+     "passages": 0,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "continent_count",
+      "measured_maritime_chokepoint",
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 3668340011,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3757,
+       399
+      ]
+     ],
+     "parents": 6,
+     "mountains": 2,
+     "passages": 14,
+     "shaped": 106,
+     "landed": 106,
+     "connected": 106,
+     "transit": 18,
+     "reasons": [
+      "continent_count",
+      "connected_continental_support"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2027808484,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       2186,
+       1684
+      ],
+      [
+       1500,
+       1500
+      ]
+     ],
+     "parents": 3,
+     "mountains": 2,
+     "passages": 11,
+     "shaped": 52,
+     "landed": 52,
+     "connected": 52,
+     "transit": 18,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-c3",
+   "requestedSeed": 42,
+   "status": "stopped",
+   "cursor": 3,
+   "effectiveSeed": null,
+   "attempts": [
+    {
+     "seed": 42,
+     "strict": false,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       3356,
+       3356
+      ],
+      [
+       6442,
+       3381
+      ]
+     ],
+     "parents": 0,
+     "mountains": 4,
+     "passages": 1,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "archipelago"
+     ],
+     "phase": "phase1"
+    },
+    {
+     "seed": 2654435811,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7769,
+       5103
+      ],
+      [
+       1017,
+       0
+      ]
+     ],
+     "parents": 7,
+     "mountains": 5,
+     "passages": 14,
+     "shaped": 63,
+     "landed": 63,
+     "connected": 63,
+     "transit": 16,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    },
+    {
+     "seed": 1013904284,
+     "strict": false,
+     "eligible": false,
+     "status": "gameplay",
+     "landAndPatch": [
+      [
+       6041,
+       4148
+      ],
+      [
+       2906,
+       737
+      ]
+     ],
+     "parents": 0,
+     "mountains": 5,
+     "passages": 0,
+     "shaped": 0,
+     "landed": 0,
+     "connected": 0,
+     "transit": 0,
+     "reasons": [
+      "connected_continental_support",
+      "measured_maritime_chokepoint",
+      "archipelago"
+     ],
+     "phase": "phase1",
+     "phase1Reasons": [
+      "choke usefulness score 0.00 is below the minimum threshold.",
+      "archipelago significance score 0.00 is below the minimum threshold.",
+      "history potential score 0.30 is below the minimum threshold."
+     ],
+     "checks": [],
+     "scores": {
+      "diversity": 0.5104,
+      "routeRichness": 0.3562,
+      "chokeValue": 0,
+      "archipelagoSignificance": 0,
+      "centerPeripheryContrast": 0.368,
+      "historyPotential": 0.2961
+     },
+     "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"archipelagoRegions\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"chokepoints\" must contain at least 1 item(s) for a semantically complete package."
+    }
+   ]
+  }
+ ],
+ "legacyFirstAttempt": [
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-legacy",
+   "requestedSeed": 3224355349,
+   "status": "accepted",
+   "cursor": 1,
+   "effectiveSeed": 3224355349,
+   "attempts": [
+    {
+     "seed": 3224355349,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       7128,
+       5514
+      ],
+      [
+       7345,
+       4001
+      ]
+     ],
+     "parents": 3,
+     "mountains": 6,
+     "passages": 4,
+     "shaped": 47,
+     "landed": 47,
+     "connected": 47,
+     "transit": 7,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-legacy",
+   "requestedSeed": 42,
+   "status": "accepted",
+   "cursor": 1,
+   "effectiveSeed": 42,
+   "attempts": [
+    {
+     "seed": 42,
+     "strict": true,
+     "eligible": true,
+     "status": "accepted",
+     "landAndPatch": [
+      [
+       3912,
+       3912
+      ],
+      [
+       6724,
+       3616
+      ]
+     ],
+     "parents": 3,
+     "mountains": 5,
+     "passages": 3,
+     "shaped": 57,
+     "landed": 57,
+     "connected": 57,
+     "transit": 7,
+     "reasons": []
+    }
+   ]
+  },
+  {
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-legacy",
+   "requestedSeed": 16908799,
+   "status": "cancelled",
+   "cursor": 1,
+   "effectiveSeed": null,
+   "attempts": [
+    {
+     "seed": 16908799,
+     "strict": true,
+     "eligible": false,
+     "status": "geographic",
+     "landAndPatch": [
+      [
+       7561,
+       6018
+      ],
+      [
+       895,
+       9
+      ]
+     ],
+     "parents": 4,
+     "mountains": 10,
+     "passages": 4,
+     "shaped": 53,
+     "landed": 53,
+     "connected": 53,
+     "transit": 12,
+     "reasons": [
+      "connected_continental_support"
+     ]
+    }
+   ]
+  }
+ ]
+}

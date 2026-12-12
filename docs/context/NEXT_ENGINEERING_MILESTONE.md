@@ -1,6 +1,8 @@
-# Next engineering milestone — 05-E2 queued after 05-E1-C
+# 05-E2 technically verified · separate author review pending
 
-05-E1-C is technically closed on `e7f65aa` (6 December 2026). The verified foundation defaults to `worldgen-v1-c3` and retains named legacy replay. [Adoption report, paired maps and outcomes](FOUNDATION_C3_ADOPTION.md). 05-E2 remains a separate queued task. The earlier 05-E1 work below is the recorded implementation plan and history.
+On `dd56b30`, [05-E2](FOUNDATION_WORLD_SELECTION.md) passed both CI workflows. The verified [admission contract](WORLDGEN_ADMISSION_CONTRACT.md) is separate from strict replay. The next boundary is the author's visual and causal assessment of [accepted-world maps](review/selection/atlas.pdf) and controls. No approval inferred. Do not start F8/F9 closure, new simulation or Phase 3 under this task.
+
+05-E1-C is technically closed on `e7f65aa` (6 December 2026). The verified foundation defaults to `worldgen-v1-c3` and retains named legacy replay. [Adoption report, paired maps and outcomes](FOUNDATION_C3_ADOPTION.md). The 05-E2 specification below is preserved as the verified scope. The earlier 05-E1 work below is the recorded implementation plan and history.
 
 Branch worldgen/v1-foundation-closure. Verify HEAD. Baseline tested program d2675eb117fa3609778647a6abc69c1a9d361cb8, CI 46183719977, 233/237 OLD-contract exports (217/221 known +16/16 fresh), 49 mandatory/34 checks. [E1 evidence](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md). Author decisions dated 2026-11-29 in [WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) supersede the numerical decision gate. Approved >=2 separate continent-sized land bodies (>=819 macro cells at current grid), >=50% one connected continental support patch each; island >=0.25 macro-cell area, dry 2x2 and nonempty cardinal interior, measured landfall, >=30 distinct qualifying bodies in one marine component with smaller connectors. Causal crust-to-relief integration now, not optional later. Selection until success remains approved. No size quotas. Recommended High / Standard.
 
@@ -151,7 +153,7 @@ Original implementation brief: pin 80dc3f63d0dba790c1ae9a534645c4ea9ff52c0a and 
 
 The 365 prior worlds and 16 independent new worlds reproduced twice on the actual C3 default. Strict exports were 205/365 and 9/16. Expanded geography passed on 36 and 2 strict exports. Named legacy replay preserves 49 mandatory exports and all 34 original causal tests. The default covers 33 original tests and equivalent controlled local recovery on `2638811423`. The authorized maritime rejection and replacement passages remain independently verifiable. Chromium and both CI workflows passed on the pinned program. The separate 05-E2 selection and structured admission work remains queued. [Evidence and scope](FOUNDATION_C3_ADOPTION.md).
 
-## Active 05-E2 — authoritative admission and deterministic selection (12 December 2026)
+## Verified 05-E2 — authoritative admission and deterministic selection (12 December 2026)
 
 C3 is adopted and 05-E1-C technically closed. Pin e7f65aa and the reconciled evidence at 435b2f2; read FOUNDATION_C3_ADOPTION.md, WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md §1, §6–7, AGENTS.md and PLANS.md. No new author decision or physical calibration is implied. High / Standard.
 
