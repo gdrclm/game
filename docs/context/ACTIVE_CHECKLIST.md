@@ -117,7 +117,8 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 ## 06 author acceptance
 
 - [x] 05-E2 verified on dd56b30; both CI workflows passed.
-- [ ] Prepare aligned actual maps, causal witnesses and author review packet; no inferred acceptance.
+- [x] Prepare aligned maps and [causal review packet](FOUNDATION_AUTHOR_ACCEPTANCE.md).
+- [ ] Author assessment of physical forms, island scale, transport and water constraints. No acceptance inferred.
 - [x] Author approved evidenced gameplay retry. See §8 of calibration.
 
 ## 05-E2-B gameplay retry

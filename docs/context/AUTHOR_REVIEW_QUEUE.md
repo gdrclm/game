@@ -4,6 +4,10 @@ F8 remains open. Latest update 12 December 2026. Earlier design discussions reta
 
 The author has now approved mandatory mountains and maritime chokepoints, retention of the current tectonic hybrid, and determining macro island scale before foundation closure. Latest author decision after 05-D: causal island sizes, minimum two continents with independent continental crust support, selection until success. Numerical calibration approved on 2026-11-29; implementation and F8/F9 remain open. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). [Approved decisions](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). [Scope](WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY.md). 05-D records the measured scale and both disposition cases. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
+## Active 06 · author review requested
+
+[Four questions and evidence](FOUNDATION_AUTHOR_ACCEPTANCE.md) · [Admission atlas](review/selection/atlas.pdf) · [Aligned causal atlas](review/author/atlas.pdf). Review the angular belts and similar landforms, scale across families, independent passage closures, and geographic capacity versus local supply. No assumption of approval. Retry policy is resolved under calibration §8.
+
 ## Decisions affecting the physical foundation
 
 1. **Playable island scale and functional diversity.** Author approved E1 minimum 0.25 macro-cell area with measured landfall, a dry 2×2 and usable interior. The measured 30 candidates use a single water network and can retain small transit bodies. All 233 old-contract exports meet this diagnostic. Size groups are descriptive. This test is independent of morphogenesis and role assignment. [05-E1 crust and scale](FOUNDATION_CAUSAL_SCALE_AND_CRUST.md)

@@ -1,0 +1,6088 @@
+{
+ "2027808484": {
+  "hashes": [
+   "4bba8fa15a29ea5c4e9902c01627a9f97768b9e8237f8f9796329cb603f963b6",
+   "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378"
+  ],
+  "projectionDigest": "0bd1b8b1ec752498350e3dd36f71333daaa9dad97482d6809d0540386d0a84d2",
+  "mountains": [
+   {
+    "id": "mnt_01",
+    "start": {
+     "x": 171,
+     "y": 95
+    },
+    "end": {
+     "x": 96,
+     "y": 86
+    }
+   },
+   {
+    "id": "mnt_02",
+    "start": {
+     "x": 226,
+     "y": 47
+    },
+    "end": {
+     "x": 169,
+     "y": 18
+    }
+   }
+  ],
+  "waterEdges": 10,
+  "connected": 52,
+  "closure": null,
+  "family": [
+   "regional_island_1792_912",
+   "regional_island_1835_863"
+  ],
+  "counts": {
+   "inherited": 3,
+   "volcanic_satellite": 67
+  },
+  "islands": [
+   {
+    "id": "regional_island_1792_912",
+    "cells": 4862,
+    "origin": "inherited",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 4456,
+    "volcanic": 404,
+    "fault": 2,
+    "cold": {
+     "value": 0.575852,
+     "coveredLandCells": 4102
+    },
+    "wetness": 0.110349,
+    "sources": 322,
+    "storm": 0.048812,
+    "supply": 0.025981,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1678_715",
+    "cells": 3361,
+    "origin": "inherited",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 2597,
+    "volcanic": 764,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2219
+    },
+    "wetness": 0.256367,
+    "sources": 255,
+    "storm": 0.083721,
+    "supply": 0.091587,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1729_788",
+    "cells": 3131,
+    "origin": "inherited",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 2961,
+    "volcanic": 164,
+    "fault": 6,
+    "cold": {
+     "value": 0.175056,
+     "coveredLandCells": 2455
+    },
+    "wetness": 0.158362,
+    "sources": 202,
+    "storm": 0.066412,
+    "supply": 0.045259,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1703_723",
+    "cells": 126,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 126,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.510123,
+    "sources": 10,
+    "storm": 0.257178,
+    "supply": 0.128484,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1741_923",
+    "cells": 111,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 111,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.293399,
+    "sources": 7,
+    "storm": 0.163636,
+    "supply": 0.058313,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1715_721",
+    "cells": 98,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 98,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.594479,
+    "sources": 9,
+    "storm": 0.146707,
+    "supply": 0.184426,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1866_959",
+    "cells": 71,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 71,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.379056,
+    "sources": 9,
+    "storm": 0.190822,
+    "supply": 0.084582,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1723_758",
+    "cells": 64,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 64,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.551605,
+    "sources": 6,
+    "storm": 0.244505,
+    "supply": 0.184416,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1735_773",
+    "cells": 63,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 63,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.576801,
+    "sources": 6,
+    "storm": 0.292145,
+    "supply": 0.165314,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1747_781",
+    "cells": 62,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 62,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.467853,
+    "sources": 4,
+    "storm": 0.256918,
+    "supply": 0.110299,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1715_773",
+    "cells": 61,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 61,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.566037,
+    "sources": 3,
+    "storm": 0.275338,
+    "supply": 0.115246,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1771_811",
+    "cells": 59,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 59,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.372312,
+    "sources": 3,
+    "storm": 0.229391,
+    "supply": 0.070103,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1834_893",
+    "cells": 58,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 58,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.443404,
+    "sources": 5,
+    "storm": 0.242256,
+    "supply": 0.129684,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1667_766",
+    "cells": 57,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 57,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 7
+    },
+    "wetness": 0.480797,
+    "sources": 3,
+    "storm": 0.237021,
+    "supply": 0.087382,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1722_737",
+    "cells": 56,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 56,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.564208,
+    "sources": 3,
+    "storm": 0.226469,
+    "supply": 0.101106,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1628_624",
+    "cells": 55,
+    "origin": "volcanic_satellite",
+    "parent": 20678,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 55,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.664096,
+    "sources": 4,
+    "storm": 0.263577,
+    "supply": 0.168348,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1734_759",
+    "cells": 54,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 54,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.547238,
+    "sources": 3,
+    "storm": 0.119629,
+    "supply": 0.092563,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1635_633",
+    "cells": 47,
+    "origin": "volcanic_satellite",
+    "parent": 20678,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 47,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.64233,
+    "sources": 3,
+    "storm": 0.296316,
+    "supply": 0.163909,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1835_879",
+    "cells": 46,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 46,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.434619,
+    "sources": 6,
+    "storm": 0.282992,
+    "supply": 0.151289,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1567_691",
+    "cells": 45,
+    "origin": "volcanic_satellite",
+    "parent": 20678,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 45,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.516927,
+    "sources": 2,
+    "storm": 0.304545,
+    "supply": 0.080111,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1758_797",
+    "cells": 45,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 45,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.318716,
+    "sources": 4,
+    "storm": 0.038192,
+    "supply": 0.086809,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1758_945",
+    "cells": 45,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 45,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.300513,
+    "sources": 3,
+    "storm": 0.20246,
+    "supply": 0.040414,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1835_937",
+    "cells": 44,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 44,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.395406,
+    "sources": 4,
+    "storm": 0.240193,
+    "supply": 0.084467,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1698_767",
+    "cells": 42,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 42,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.51939,
+    "sources": 3,
+    "storm": 0.269361,
+    "supply": 0.122534,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1829_871",
+    "cells": 41,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 41,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.44359,
+    "sources": 4,
+    "storm": 0.179575,
+    "supply": 0.118488,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1759_781",
+    "cells": 40,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 40,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.51644,
+    "sources": 3,
+    "storm": 0.100371,
+    "supply": 0.128577,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1753_842",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.31091,
+    "sources": 3,
+    "storm": 0.216049,
+    "supply": 0.055574,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1786_819",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.46693,
+    "sources": 1,
+    "storm": 0.276883,
+    "supply": 0.035122,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1822_989",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.198294,
+    "sources": 2,
+    "storm": 0.169682,
+    "supply": 0.027688,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1629_655",
+    "cells": 38,
+    "origin": "volcanic_satellite",
+    "parent": 20678,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 38,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.528011,
+    "sources": 4,
+    "storm": 0.340218,
+    "supply": 0.173966,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1716_849",
+    "cells": 38,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 38,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.499442,
+    "sources": 1,
+    "storm": 0.348659,
+    "supply": 0.028845,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1835_863",
+    "cells": 38,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 38,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.415177,
+    "sources": 2,
+    "storm": 0.292042,
+    "supply": 0.063085,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1748_908",
+    "cells": 36,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 36,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.205047,
+    "sources": 2,
+    "storm": 0.099314,
+    "supply": 0.029742,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1902_997",
+    "cells": 36,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 36,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.314845,
+    "sources": 1,
+    "storm": 0.187323,
+    "supply": 0.015034,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1908_989",
+    "cells": 35,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 35,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.343868,
+    "sources": 0,
+    "storm": 0.237119,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1703_750",
+    "cells": 34,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 34,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.464183,
+    "sources": 3,
+    "storm": 0.213557,
+    "supply": 0.10284,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1797_863",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.466868,
+    "sources": 1,
+    "storm": 0.274042,
+    "supply": 0.034265,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1709_759",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.493679,
+    "sources": 2,
+    "storm": 0.333745,
+    "supply": 0.106143,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1729_923",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.393141,
+    "sources": 0,
+    "storm": 0.231926,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1841_907",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.420038,
+    "sources": 1,
+    "storm": 0.203035,
+    "supply": 0.029521,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1786_863",
+    "cells": 29,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 29,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.443909,
+    "sources": 0,
+    "storm": 0.223814,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1902_975",
+    "cells": 28,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 28,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.348241,
+    "sources": 0,
+    "storm": 0.200823,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1691_701",
+    "cells": 27,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 27,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.610427,
+    "sources": 0,
+    "storm": 0.266548,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1747_945",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.38149,
+    "sources": 1,
+    "storm": 0.225598,
+    "supply": 0.032262,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1770_853",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.445956,
+    "sources": 0,
+    "storm": 0.329406,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1823_966",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.308444,
+    "sources": 1,
+    "storm": 0.220715,
+    "supply": 0.008452,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1834_923",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.425627,
+    "sources": 0,
+    "storm": 0.26874,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1615_715",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.577279,
+    "sources": 1,
+    "storm": 0.307878,
+    "supply": 0.076882,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1778_878",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": 0.547617,
+     "coveredLandCells": 3
+    },
+    "wetness": 0.169907,
+    "sources": 2,
+    "storm": 0.049678,
+    "supply": 0.04452,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1815_843",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.45806,
+    "sources": 0,
+    "storm": 0.281447,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1830_975",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.232645,
+    "sources": 0,
+    "storm": 0.082663,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1842_959",
+    "cells": 16,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 16,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.264923,
+    "sources": 0,
+    "storm": 0.183576,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1769_774",
+    "cells": 15,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 15,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.512369,
+    "sources": 0,
+    "storm": 0.297134,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1704_853",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.48469,
+    "sources": 0,
+    "storm": 0.333564,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1754_894",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.250066,
+    "sources": 0,
+    "storm": 0.058446,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1786_951",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.366833,
+    "sources": 0,
+    "storm": 0.133379,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1815_858",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.457285,
+    "sources": 0,
+    "storm": 0.287925,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1878_945",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.361927,
+    "sources": 0,
+    "storm": 0.254737,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1697_834",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.498483,
+    "sources": 0,
+    "storm": 0.298655,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1809_973",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.332419,
+    "sources": 0,
+    "storm": 0.279582,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1723_856",
+    "cells": 10,
+    "origin": "volcanic_satellite",
+    "parent": 26583,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 10,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.480997,
+    "sources": 0,
+    "storm": 0.286685,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1690_721",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.310015,
+    "sources": 0,
+    "storm": 0,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1821_953",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.360064,
+    "sources": 0,
+    "storm": 0.216214,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1828_849",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.44227,
+    "sources": 0,
+    "storm": 0.264301,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1655_685",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 23759,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.598175,
+    "sources": 0,
+    "storm": 0.386075,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1729_899",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.377504,
+    "sources": 0,
+    "storm": 0.309696,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1747_959",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.355901,
+    "sources": 0,
+    "storm": 0.301919,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1804_843",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.460507,
+    "sources": 0,
+    "storm": 0.368277,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1829_961",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 32233,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.303358,
+    "sources": 0,
+    "storm": 0.231399,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1838_871",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 29408,
+    "plate": "plate_08",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.422965,
+    "sources": 0,
+    "storm": 0.224966,
+    "supply": 0,
+    "connectedEligible": false
+   }
+  ]
+ },
+ "1168653571": {
+  "hashes": [
+   "be05ca42ad549e41efac22a4144ce3cb645b7b90765b73a17676600e4dc50d1b",
+   "f6b0a2563c9e361197f152c82f228a9ba29152595b45d3e5dd1c2f9204ded8fc"
+  ],
+  "projectionDigest": "bd66ab4bd819fc35878ba895ccf0100beedd9a047e92fb799d01019f489b9471",
+  "mountains": [
+   {
+    "id": "mnt_01",
+    "start": {
+     "x": 91,
+     "y": 108
+    },
+    "end": {
+     "x": 155,
+     "y": 95
+    }
+   }
+  ],
+  "waterEdges": 15,
+  "connected": 40,
+  "closure": [
+   "coastal_inlet_26972_27478",
+   "island_passage_14914_15950"
+  ],
+  "family": [
+   "regional_island_194_350",
+   "regional_island_248_395"
+  ],
+  "counts": {
+   "inherited": 4,
+   "shelf_remnant": 1,
+   "volcanic_satellite": 52
+  },
+  "islands": [
+   {
+    "id": "regional_island_194_350",
+    "cells": 3733,
+    "origin": "inherited",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 3349,
+    "volcanic": 384,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2562
+    },
+    "wetness": 0.23874,
+    "sources": 286,
+    "storm": 0.066411,
+    "supply": 0.095884,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_130_314",
+    "cells": 3283,
+    "origin": "inherited",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 2777,
+    "volcanic": 506,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2384
+    },
+    "wetness": 0.237601,
+    "sources": 255,
+    "storm": 0.072571,
+    "supply": 0.090294,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_528_464",
+    "cells": 2619,
+    "origin": "inherited",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 2336,
+    "volcanic": 283,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2070
+    },
+    "wetness": 0.314863,
+    "sources": 202,
+    "storm": 0.086284,
+    "supply": 0.120445,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_624_496",
+    "cells": 2355,
+    "origin": "inherited",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 1894,
+    "volcanic": 461,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 1385
+    },
+    "wetness": 0.352979,
+    "sources": 176,
+    "storm": 0.09429,
+    "supply": 0.151493,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_443_416",
+    "cells": 759,
+    "origin": "shelf_remnant",
+    "parent": null,
+    "plate": "plate_06",
+    "inherited": 707,
+    "volcanic": 51,
+    "fault": 1,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.36111,
+    "sources": 79,
+    "storm": 0.078312,
+    "supply": 0.132354,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_125_298",
+    "cells": 80,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 80,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.593797,
+    "sources": 5,
+    "storm": 0.357995,
+    "supply": 0.121703,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_450_438",
+    "cells": 74,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 74,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.690641,
+    "sources": 5,
+    "storm": 0.301123,
+    "supply": 0.187349,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_119_370",
+    "cells": 72,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 72,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.647267,
+    "sources": 5,
+    "storm": 0.260981,
+    "supply": 0.186758,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_188_394",
+    "cells": 70,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 70,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.428561,
+    "sources": 5,
+    "storm": 0.082421,
+    "supply": 0.135482,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_550_439",
+    "cells": 69,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 69,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.667855,
+    "sources": 5,
+    "storm": 0.247145,
+    "supply": 0.16389,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_600_477",
+    "cells": 67,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 67,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.475389,
+    "sources": 6,
+    "storm": 0.189183,
+    "supply": 0.143445,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_211_328",
+    "cells": 61,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 61,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.595809,
+    "sources": 6,
+    "storm": 0.278937,
+    "supply": 0.18066,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_425_402",
+    "cells": 58,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 58,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.68254,
+    "sources": 3,
+    "storm": 0.341689,
+    "supply": 0.129723,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_176_379",
+    "cells": 53,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 53,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2
+    },
+    "wetness": 0.356112,
+    "sources": 3,
+    "storm": 0.10063,
+    "supply": 0.070063,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_150_327",
+    "cells": 50,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 50,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.383476,
+    "sources": 4,
+    "storm": 0.243051,
+    "supply": 0.094054,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_494_469",
+    "cells": 46,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 46,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.38105,
+    "sources": 2,
+    "storm": 0.16061,
+    "supply": 0.068916,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_248_395",
+    "cells": 45,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 45,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.639049,
+    "sources": 5,
+    "storm": 0.30761,
+    "supply": 0.1971,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_525_430",
+    "cells": 42,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 42,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.699661,
+    "sources": 4,
+    "storm": 0.320836,
+    "supply": 0.263032,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_82_356",
+    "cells": 38,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 38,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.605666,
+    "sources": 3,
+    "storm": 0.283777,
+    "supply": 0.15018,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_248_349",
+    "cells": 37,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 37,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.338472,
+    "sources": 0,
+    "storm": 0.124451,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_595_505",
+    "cells": 35,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 35,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 13
+    },
+    "wetness": 0.312425,
+    "sources": 2,
+    "storm": 0.120346,
+    "supply": 0.059101,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_283_401",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 12840,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.574311,
+    "sources": 2,
+    "storm": 0.388763,
+    "supply": 0.098115,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_418_407",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.672052,
+    "sources": 2,
+    "storm": 0.191961,
+    "supply": 0.111007,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_499_433",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.697434,
+    "sources": 3,
+    "storm": 0.39682,
+    "supply": 0.220185,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_181_403",
+    "cells": 30,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 30,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.575779,
+    "sources": 0,
+    "storm": 0.303997,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_454_410",
+    "cells": 28,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 28,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.642319,
+    "sources": 1,
+    "storm": 0.264181,
+    "supply": 0.063502,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_566_469",
+    "cells": 27,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 27,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.71783,
+    "sources": 1,
+    "storm": 0.349603,
+    "supply": 0.073111,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_567_483",
+    "cells": 27,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 27,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.712638,
+    "sources": 1,
+    "storm": 0.316792,
+    "supply": 0.073545,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_437_409",
+    "cells": 25,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 25,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.620069,
+    "sources": 0,
+    "storm": 0.255295,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_170_349",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.613785,
+    "sources": 1,
+    "storm": 0.320991,
+    "supply": 0.064837,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_581_491",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.613663,
+    "sources": 1,
+    "storm": 0.220612,
+    "supply": 0.096788,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_36_326",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 9729,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.528955,
+    "sources": 0,
+    "storm": 0.298704,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_598_529",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.741217,
+    "sources": 0,
+    "storm": 0.312846,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_661_477",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.674526,
+    "sources": 1,
+    "storm": 0.341351,
+    "supply": 0.0891,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_69_319",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.600407,
+    "sources": 1,
+    "storm": 0.362346,
+    "supply": 0.071955,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_194_409",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.500541,
+    "sources": 0,
+    "storm": 0.321095,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_460_423",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.650101,
+    "sources": 1,
+    "storm": 0.327325,
+    "supply": 0.09011,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_107_298",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.592713,
+    "sources": 0,
+    "storm": 0.332996,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_181_327",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.570877,
+    "sources": 1,
+    "storm": 0.367372,
+    "supply": 0.07439,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_163_335",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.525104,
+    "sources": 1,
+    "storm": 0.269913,
+    "supply": 0.077267,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_406_410",
+    "cells": 15,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 15,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.680108,
+    "sources": 0,
+    "storm": 0.341764,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_635_461",
+    "cells": 15,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 15,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.698047,
+    "sources": 0,
+    "storm": 0.313988,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_225_318",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.604645,
+    "sources": 0,
+    "storm": 0.353451,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_25_268",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 9729,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.530983,
+    "sources": 0,
+    "storm": 0.417208,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_170_365",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.500694,
+    "sources": 0,
+    "storm": 0.36542,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_437_460",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.689339,
+    "sources": 0,
+    "storm": 0.341275,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_581_505",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.574478,
+    "sources": 1,
+    "storm": 0.339499,
+    "supply": 0.129329,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_294_409",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 12840,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.574977,
+    "sources": 0,
+    "storm": 0.278703,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_505_422",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.659491,
+    "sources": 0,
+    "storm": 0.410697,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_299_380",
+    "cells": 10,
+    "origin": "volcanic_satellite",
+    "parent": 12840,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 10,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.555761,
+    "sources": 0,
+    "storm": 0.406834,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_467_409",
+    "cells": 10,
+    "origin": "volcanic_satellite",
+    "parent": 13877,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 10,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.5941,
+    "sources": 0,
+    "storm": 0.415673,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_543_426",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 14914,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.644974,
+    "sources": 0,
+    "storm": 0.305614,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_649_469",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 15950,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.688256,
+    "sources": 0,
+    "storm": 0.379558,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_69_365",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.552047,
+    "sources": 0,
+    "storm": 0.453132,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_125_385",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.622362,
+    "sources": 0,
+    "storm": 0.350284,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_157_305",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 10766,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.561676,
+    "sources": 0,
+    "storm": 0.40971,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_181_415",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 11803,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.63241,
+    "sources": 0,
+    "storm": 0.331031,
+    "supply": 0,
+    "connectedEligible": false
+   }
+  ]
+ },
+ "1541067307": {
+  "hashes": [
+   "2b1e6c8cfcabd5f9611b8afc445c455b7aeee1f5cc9a1650376194d5dacaf7e7",
+   "fd33f451589158faf0d4e98ad064c02136c1c8998a1b775049e88a94ab021cf0"
+  ],
+  "projectionDigest": "114c364fdaf9df07eb4f1dbbe923e0eaf58efbd069870457b5f6f49a34c23dfd",
+  "mountains": [
+   {
+    "id": "mnt_01",
+    "start": {
+     "x": 160,
+     "y": 38
+    },
+    "end": {
+     "x": 217,
+     "y": 88
+    }
+   },
+   {
+    "id": "mnt_02",
+    "start": {
+     "x": 238,
+     "y": 43
+    },
+    "end": {
+     "x": 160,
+     "y": 38
+    }
+   },
+   {
+    "id": "mnt_03",
+    "start": {
+     "x": 35,
+     "y": 83
+    },
+    "end": {
+     "x": 107,
+     "y": 101
+    }
+   },
+   {
+    "id": "mnt_04",
+    "start": {
+     "x": 47,
+     "y": 21
+    },
+    "end": {
+     "x": 35,
+     "y": 83
+    }
+   },
+   {
+    "id": "mnt_05",
+    "start": {
+     "x": 47,
+     "y": 21
+    },
+    "end": {
+     "x": 107,
+     "y": 101
+    }
+   },
+   {
+    "id": "mnt_06",
+    "start": {
+     "x": 110,
+     "y": 19
+    },
+    "end": {
+     "x": 47,
+     "y": 21
+    }
+   }
+  ],
+  "waterEdges": 36,
+  "connected": 59,
+  "closure": [
+   "coastal_inlet_24940_26221"
+  ],
+  "family": [
+   "regional_island_1208_872",
+   "regional_island_1223_811"
+  ],
+  "counts": {
+   "inherited": 7,
+   "volcanic_satellite": 62
+  },
+  "islands": [
+   {
+    "id": "regional_island_1208_872",
+    "cells": 5711,
+    "origin": "inherited",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 5339,
+    "volcanic": 368,
+    "fault": 4,
+    "cold": {
+     "value": 0.562665,
+     "coveredLandCells": 4931
+    },
+    "wetness": 0.085796,
+    "sources": 417,
+    "storm": 0.044205,
+    "supply": 0.027292,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1373_902",
+    "cells": 2918,
+    "origin": "inherited",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 2540,
+    "volcanic": 378,
+    "fault": 0,
+    "cold": {
+     "value": 0.86189,
+     "coveredLandCells": 1960
+    },
+    "wetness": 0.132161,
+    "sources": 198,
+    "storm": 0.061582,
+    "supply": 0.032896,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1136_852",
+    "cells": 2586,
+    "origin": "inherited",
+    "parent": 27019,
+    "plate": "plate_07",
+    "inherited": 2092,
+    "volcanic": 491,
+    "fault": 3,
+    "cold": {
+     "value": 0.460896,
+     "coveredLandCells": 2013
+    },
+    "wetness": 0.178617,
+    "sources": 203,
+    "storm": 0.085279,
+    "supply": 0.052694,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1022_831",
+    "cells": 2369,
+    "origin": "inherited",
+    "parent": 25985,
+    "plate": "plate_07",
+    "inherited": 1981,
+    "volcanic": 388,
+    "fault": 0,
+    "cold": {
+     "value": 0.311489,
+     "coveredLandCells": 1650
+    },
+    "wetness": 0.174723,
+    "sources": 128,
+    "storm": 0.081916,
+    "supply": 0.0397,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_918_781",
+    "cells": 2061,
+    "origin": "inherited",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 1812,
+    "volcanic": 247,
+    "fault": 2,
+    "cold": {
+     "value": 0.17741,
+     "coveredLandCells": 1376
+    },
+    "wetness": 0.183196,
+    "sources": 159,
+    "storm": 0.072761,
+    "supply": 0.052782,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1478_975",
+    "cells": 1259,
+    "origin": "inherited",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 1018,
+    "volcanic": 241,
+    "fault": 0,
+    "cold": {
+     "value": 1,
+     "coveredLandCells": 818
+    },
+    "wetness": 0.132175,
+    "sources": 68,
+    "storm": 0.06591,
+    "supply": 0.019838,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1544_992",
+    "cells": 1156,
+    "origin": "inherited",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 1056,
+    "volcanic": 100,
+    "fault": 0,
+    "cold": {
+     "value": 1,
+     "coveredLandCells": 909
+    },
+    "wetness": 0.08863,
+    "sources": 52,
+    "storm": 0.040262,
+    "supply": 0.012192,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1229_825",
+    "cells": 316,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 316,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.452688,
+    "sources": 34,
+    "storm": 0.231697,
+    "supply": 0.152508,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1223_811",
+    "cells": 122,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 122,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.474301,
+    "sources": 8,
+    "storm": 0.285333,
+    "supply": 0.103294,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1291_953",
+    "cells": 115,
+    "origin": "volcanic_satellite",
+    "parent": 29089,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 115,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.344208,
+    "sources": 14,
+    "storm": 0.197405,
+    "supply": 0.085153,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1266_842",
+    "cells": 101,
+    "origin": "volcanic_satellite",
+    "parent": 29089,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 98,
+    "fault": 3,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.430631,
+    "sources": 9,
+    "storm": 0.238317,
+    "supply": 0.122894,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_911_811",
+    "cells": 86,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 86,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.467801,
+    "sources": 8,
+    "storm": 0.302572,
+    "supply": 0.140647,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_923_811",
+    "cells": 81,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 81,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.48883,
+    "sources": 5,
+    "storm": 0.184339,
+    "supply": 0.105054,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1205_809",
+    "cells": 80,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 80,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.479549,
+    "sources": 7,
+    "storm": 0.316801,
+    "supply": 0.138999,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1391_878",
+    "cells": 76,
+    "origin": "volcanic_satellite",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 76,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.423285,
+    "sources": 7,
+    "storm": 0.206773,
+    "supply": 0.132917,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1254_945",
+    "cells": 69,
+    "origin": "volcanic_satellite",
+    "parent": 29089,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 69,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.369211,
+    "sources": 8,
+    "storm": 0.132357,
+    "supply": 0.113054,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1211_819",
+    "cells": 68,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 68,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.501972,
+    "sources": 5,
+    "storm": 0.317292,
+    "supply": 0.122279,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1395_950",
+    "cells": 67,
+    "origin": "volcanic_satellite",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 67,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.339935,
+    "sources": 6,
+    "storm": 0.196655,
+    "supply": 0.06786,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1193_819",
+    "cells": 66,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 66,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.48431,
+    "sources": 5,
+    "storm": 0.299371,
+    "supply": 0.111675,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_872_796",
+    "cells": 59,
+    "origin": "volcanic_satellite",
+    "parent": 24171,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 59,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.343661,
+    "sources": 6,
+    "storm": 0.207615,
+    "supply": 0.088251,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1205_929",
+    "cells": 58,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 58,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.371135,
+    "sources": 3,
+    "storm": 0.258325,
+    "supply": 0.062836,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_911_826",
+    "cells": 57,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 57,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.436149,
+    "sources": 1,
+    "storm": 0.325361,
+    "supply": 0.016446,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1373_960",
+    "cells": 55,
+    "origin": "volcanic_satellite",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 55,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.318101,
+    "sources": 3,
+    "storm": 0.191675,
+    "supply": 0.033994,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1253_822",
+    "cells": 50,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 50,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.456941,
+    "sources": 2,
+    "storm": 0.250753,
+    "supply": 0.071809,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_972_789",
+    "cells": 49,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 49,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.24917,
+    "sources": 3,
+    "storm": 0.240121,
+    "supply": 0.045121,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1000_811",
+    "cells": 48,
+    "origin": "volcanic_satellite",
+    "parent": 25985,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 48,
+    "fault": 0,
+    "cold": {
+     "value": 0.318959,
+     "coveredLandCells": 4
+    },
+    "wetness": 0.480083,
+    "sources": 3,
+    "storm": 0.283033,
+    "supply": 0.079584,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1310_942",
+    "cells": 47,
+    "origin": "volcanic_satellite",
+    "parent": 29089,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 47,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.356021,
+    "sources": 2,
+    "storm": 0.208687,
+    "supply": 0.040319,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1566_989",
+    "cells": 46,
+    "origin": "volcanic_satellite",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 46,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.276107,
+    "sources": 3,
+    "storm": 0.168265,
+    "supply": 0.048055,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1222_937",
+    "cells": 44,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 44,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.333522,
+    "sources": 2,
+    "storm": 0.235106,
+    "supply": 0.030144,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1398_907",
+    "cells": 42,
+    "origin": "volcanic_satellite",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 42,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.374796,
+    "sources": 1,
+    "storm": 0.271252,
+    "supply": 0.032591,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1558_1012",
+    "cells": 40,
+    "origin": "volcanic_satellite",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 40,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.28808,
+    "sources": 2,
+    "storm": 0.212253,
+    "supply": 0.027121,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1391_893",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.384545,
+    "sources": 2,
+    "storm": 0.261943,
+    "supply": 0.057164,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_879_738",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 24171,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.378812,
+    "sources": 2,
+    "storm": 0.247184,
+    "supply": 0.054389,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1430_980",
+    "cells": 38,
+    "origin": "volcanic_satellite",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 38,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.242147,
+    "sources": 1,
+    "storm": 0.196699,
+    "supply": 0.014306,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_924_760",
+    "cells": 34,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 34,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.533652,
+    "sources": 1,
+    "storm": 0.314442,
+    "supply": 0.043855,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1134_870",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 27019,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.424208,
+    "sources": 1,
+    "storm": 0.244933,
+    "supply": 0.038797,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1466_996",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.292193,
+    "sources": 1,
+    "storm": 0.26839,
+    "supply": 0.024037,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1524_1004",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": 1,
+     "coveredLandCells": 7
+    },
+    "wetness": 0.165453,
+    "sources": 0,
+    "storm": 0.138529,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_830_722",
+    "cells": 32,
+    "origin": "volcanic_satellite",
+    "parent": 24171,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 32,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.256553,
+    "sources": 2,
+    "storm": 0.086997,
+    "supply": 0.048968,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1169_850",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.356716,
+    "sources": 1,
+    "storm": 0.272562,
+    "supply": 0.027268,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1535_966",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.300136,
+    "sources": 1,
+    "storm": 0.231983,
+    "supply": 0.018961,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_887_781",
+    "cells": 30,
+    "origin": "volcanic_satellite",
+    "parent": 24171,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 30,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.420755,
+    "sources": 1,
+    "storm": 0.335212,
+    "supply": 0.043422,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1054_782",
+    "cells": 29,
+    "origin": "volcanic_satellite",
+    "parent": 25985,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 29,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.448146,
+    "sources": 0,
+    "storm": 0.344818,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_943_810",
+    "cells": 29,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 29,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.516593,
+    "sources": 2,
+    "storm": 0.365665,
+    "supply": 0.103075,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1111_804",
+    "cells": 28,
+    "origin": "volcanic_satellite",
+    "parent": 27019,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 28,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.51065,
+    "sources": 1,
+    "storm": 0.350566,
+    "supply": 0.039918,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_899_796",
+    "cells": 26,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 26,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.487303,
+    "sources": 0,
+    "storm": 0.33065,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_878_772",
+    "cells": 25,
+    "origin": "volcanic_satellite",
+    "parent": 24171,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 25,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.182308,
+    "sources": 0,
+    "storm": 0,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_906_773",
+    "cells": 25,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 25,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.492799,
+    "sources": 0,
+    "storm": 0.324297,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_955_752",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.543301,
+    "sources": 2,
+    "storm": 0.331932,
+    "supply": 0.14868,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1067_825",
+    "cells": 23,
+    "origin": "volcanic_satellite",
+    "parent": 25985,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 23,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.343428,
+    "sources": 0,
+    "storm": 0.271924,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1474_945",
+    "cells": 23,
+    "origin": "volcanic_satellite",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 23,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.342107,
+    "sources": 0,
+    "storm": 0.24831,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1571_997",
+    "cells": 23,
+    "origin": "volcanic_satellite",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 23,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.301687,
+    "sources": 0,
+    "storm": 0.257657,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_955_819",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.489986,
+    "sources": 0,
+    "storm": 0.355911,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1117_878",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 27019,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.415254,
+    "sources": 0,
+    "storm": 0.273642,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1218_929",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.362055,
+    "sources": 1,
+    "storm": 0.276079,
+    "supply": 0.035668,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_969_819",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.464899,
+    "sources": 1,
+    "storm": 0.354346,
+    "supply": 0.049996,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1566_1004",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 31937,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.285835,
+    "sources": 0,
+    "storm": 0.214525,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1067_847",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 27019,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.456637,
+    "sources": 1,
+    "storm": 0.251999,
+    "supply": 0.057889,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1453_938",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.372991,
+    "sources": 0,
+    "storm": 0.300041,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_923_823",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.456778,
+    "sources": 0,
+    "storm": 0.358841,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1237_937",
+    "cells": 15,
+    "origin": "volcanic_satellite",
+    "parent": 29089,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 15,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.349204,
+    "sources": 0,
+    "storm": 0.236493,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1306_953",
+    "cells": 14,
+    "origin": "volcanic_satellite",
+    "parent": 29089,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 14,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.332278,
+    "sources": 0,
+    "storm": 0.343174,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1484_967",
+    "cells": 14,
+    "origin": "volcanic_satellite",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 14,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.32955,
+    "sources": 1,
+    "storm": 0.287629,
+    "supply": 0.046668,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_937_826",
+    "cells": 14,
+    "origin": "volcanic_satellite",
+    "parent": 24950,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 14,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.457732,
+    "sources": 0,
+    "storm": 0.442352,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1348_966",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 30123,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.333538,
+    "sources": 0,
+    "storm": 0.235352,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1006_782",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 25985,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.506985,
+    "sources": 0,
+    "storm": 0.441602,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1129_804",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 27019,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.515178,
+    "sources": 0,
+    "storm": 0.423165,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1448_996",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 31158,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.316312,
+    "sources": 0,
+    "storm": 0.193861,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1186_811",
+    "cells": 10,
+    "origin": "volcanic_satellite",
+    "parent": 28054,
+    "plate": "plate_07",
+    "inherited": 0,
+    "volcanic": 10,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.45418,
+    "sources": 0,
+    "storm": 0.38663,
+    "supply": 0,
+    "connectedEligible": false
+   }
+  ]
+ },
+ "2027109451": {
+  "hashes": [
+   "858d7cb91b59fc8f4f1065525102ff51405219782a53fe50f5b5370ae50624c7",
+   "0476cd129c54eecccebb4fd14ea9ddeda8b2e8aceb258da6dd19668272067b07"
+  ],
+  "projectionDigest": "b4d620b8024b53688290e821c1f548e5406440a6ad87f9c9ccf6bee35133b517",
+  "mountains": [
+   {
+    "id": "mnt_01",
+    "start": {
+     "x": 232,
+     "y": 42
+    },
+    "end": {
+     "x": 171,
+     "y": 29
+    }
+   },
+   {
+    "id": "mnt_02",
+    "start": {
+     "x": 171,
+     "y": 99
+    },
+    "end": {
+     "x": 238,
+     "y": 79
+    }
+   }
+  ],
+  "waterEdges": 45,
+  "connected": 85,
+  "closure": null,
+  "family": [
+   "regional_island_540_341",
+   "regional_island_506_387"
+  ],
+  "counts": {
+   "inherited": 9,
+   "volcanic_satellite": 104
+  },
+  "islands": [
+   {
+    "id": "regional_island_540_341",
+    "cells": 4067,
+    "origin": "inherited",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 3462,
+    "volcanic": 605,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2806
+    },
+    "wetness": 0.246908,
+    "sources": 311,
+    "storm": 0.071626,
+    "supply": 0.104046,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_873_252",
+    "cells": 3957,
+    "origin": "inherited",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 3345,
+    "volcanic": 610,
+    "fault": 2,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2677
+    },
+    "wetness": 0.221885,
+    "sources": 331,
+    "storm": 0.075764,
+    "supply": 0.08705,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_432_400",
+    "cells": 3666,
+    "origin": "inherited",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 3046,
+    "volcanic": 620,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 2663
+    },
+    "wetness": 0.308271,
+    "sources": 243,
+    "storm": 0.084669,
+    "supply": 0.125316,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1004_245",
+    "cells": 3508,
+    "origin": "inherited",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 2963,
+    "volcanic": 541,
+    "fault": 4,
+    "cold": {
+     "value": 0.002016,
+     "coveredLandCells": 2401
+    },
+    "wetness": 0.224264,
+    "sources": 314,
+    "storm": 0.081418,
+    "supply": 0.084576,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1062_231",
+    "cells": 3177,
+    "origin": "inherited",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 2609,
+    "volcanic": 566,
+    "fault": 2,
+    "cold": {
+     "value": 0.118087,
+     "coveredLandCells": 1959
+    },
+    "wetness": 0.219579,
+    "sources": 248,
+    "storm": 0.096043,
+    "supply": 0.068209,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_792_325",
+    "cells": 2932,
+    "origin": "inherited",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 2306,
+    "volcanic": 617,
+    "fault": 9,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 1842
+    },
+    "wetness": 0.303702,
+    "sources": 320,
+    "storm": 0.107438,
+    "supply": 0.127623,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1192_200",
+    "cells": 2653,
+    "origin": "inherited",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 2394,
+    "volcanic": 259,
+    "fault": 0,
+    "cold": {
+     "value": 0.234496,
+     "coveredLandCells": 1971
+    },
+    "wetness": 0.178051,
+    "sources": 190,
+    "storm": 0.072393,
+    "supply": 0.045243,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_354_425",
+    "cells": 1421,
+    "origin": "inherited",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 1344,
+    "volcanic": 72,
+    "fault": 5,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 1013
+    },
+    "wetness": 0.321029,
+    "sources": 86,
+    "storm": 0.06713,
+    "supply": 0.111196,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_629_364",
+    "cells": 1279,
+    "origin": "inherited",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 1181,
+    "volcanic": 91,
+    "fault": 7,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 829
+    },
+    "wetness": 0.306085,
+    "sources": 100,
+    "storm": 0.104906,
+    "supply": 0.089661,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_506_387",
+    "cells": 115,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 115,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.419115,
+    "sources": 11,
+    "storm": 0.201989,
+    "supply": 0.175071,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1070_186",
+    "cells": 74,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 74,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.489179,
+    "sources": 10,
+    "storm": 0.271842,
+    "supply": 0.188283,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1085_254",
+    "cells": 74,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 74,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.523914,
+    "sources": 6,
+    "storm": 0.27654,
+    "supply": 0.127874,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_838_297",
+    "cells": 72,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 72,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.589712,
+    "sources": 7,
+    "storm": 0.275583,
+    "supply": 0.203241,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_793_342",
+    "cells": 59,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 59,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.580677,
+    "sources": 5,
+    "storm": 0.285804,
+    "supply": 0.148423,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_331_396",
+    "cells": 54,
+    "origin": "volcanic_satellite",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 54,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.701359,
+    "sources": 4,
+    "storm": 0.354246,
+    "supply": 0.204407,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_787_284",
+    "cells": 54,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 54,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 19
+    },
+    "wetness": 0.403243,
+    "sources": 3,
+    "storm": 0.212368,
+    "supply": 0.072337,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1011_223",
+    "cells": 53,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 53,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.478486,
+    "sources": 5,
+    "storm": 0.270075,
+    "supply": 0.124083,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_354_438",
+    "cells": 53,
+    "origin": "volcanic_satellite",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 53,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.714226,
+    "sources": 4,
+    "storm": 0.301846,
+    "supply": 0.174881,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_750_276",
+    "cells": 52,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 52,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.542537,
+    "sources": 1,
+    "storm": 0.350548,
+    "supply": 0.051806,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1204_230",
+    "cells": 51,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 51,
+    "fault": 0,
+    "cold": {
+     "value": 0.234991,
+     "coveredLandCells": 3
+    },
+    "wetness": 0.461764,
+    "sources": 1,
+    "storm": 0.274782,
+    "supply": 0.026789,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_792_292",
+    "cells": 48,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 48,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.296517,
+    "sources": 0,
+    "storm": 0.131635,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_491_379",
+    "cells": 46,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 46,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.523065,
+    "sources": 3,
+    "storm": 0.276988,
+    "supply": 0.134517,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_493_357",
+    "cells": 46,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 46,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.618566,
+    "sources": 4,
+    "storm": 0.339251,
+    "supply": 0.190316,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1162_179",
+    "cells": 45,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 45,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.486563,
+    "sources": 3,
+    "storm": 0.316418,
+    "supply": 0.087052,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1162_214",
+    "cells": 45,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 45,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.521072,
+    "sources": 2,
+    "storm": 0.259515,
+    "supply": 0.067838,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_475_387",
+    "cells": 43,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 43,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.662655,
+    "sources": 4,
+    "storm": 0.3044,
+    "supply": 0.226143,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_580_387",
+    "cells": 42,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 42,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.658168,
+    "sources": 1,
+    "storm": 0.318098,
+    "supply": 0.05834,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_361_410",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.689191,
+    "sources": 2,
+    "storm": 0.3281,
+    "supply": 0.111555,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_455_357",
+    "cells": 39,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 39,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.651108,
+    "sources": 3,
+    "storm": 0.350608,
+    "supply": 0.159916,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1004_232",
+    "cells": 37,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 37,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.2977,
+    "sources": 0,
+    "storm": 0.143736,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1050_193",
+    "cells": 37,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 37,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.46117,
+    "sources": 4,
+    "storm": 0.28185,
+    "supply": 0.117712,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1180_230",
+    "cells": 37,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 37,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.518344,
+    "sources": 4,
+    "storm": 0.318102,
+    "supply": 0.158877,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1211_163",
+    "cells": 37,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 37,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.476119,
+    "sources": 1,
+    "storm": 0.327618,
+    "supply": 0.027317,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_443_349",
+    "cells": 37,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 37,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.619776,
+    "sources": 1,
+    "storm": 0.299188,
+    "supply": 0.04272,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_475_403",
+    "cells": 36,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 36,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.675678,
+    "sources": 1,
+    "storm": 0.326685,
+    "supply": 0.05198,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_635_320",
+    "cells": 36,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 36,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.604524,
+    "sources": 1,
+    "storm": 0.266371,
+    "supply": 0.047911,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_910_261",
+    "cells": 34,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 34,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.387422,
+    "sources": 1,
+    "storm": 0.279254,
+    "supply": 0.031825,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1123_201",
+    "cells": 33,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 33,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.356773,
+    "sources": 1,
+    "storm": 0.139486,
+    "supply": 0.024918,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1235_193",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.359111,
+    "sources": 2,
+    "storm": 0.239775,
+    "supply": 0.060809,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_813_305",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.479567,
+    "sources": 2,
+    "storm": 0.342944,
+    "supply": 0.090119,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_861_240",
+    "cells": 31,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 31,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.558457,
+    "sources": 0,
+    "storm": 0.332126,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_387_401",
+    "cells": 30,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 30,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.535005,
+    "sources": 1,
+    "storm": 0.289964,
+    "supply": 0.050222,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_973_201",
+    "cells": 30,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 30,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.484726,
+    "sources": 1,
+    "storm": 0.320785,
+    "supply": 0.035088,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_549_414",
+    "cells": 28,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 28,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.698484,
+    "sources": 1,
+    "storm": 0.293054,
+    "supply": 0.068157,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_829_253",
+    "cells": 28,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 28,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.53264,
+    "sources": 1,
+    "storm": 0.337209,
+    "supply": 0.048014,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_879_326",
+    "cells": 28,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 28,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.621245,
+    "sources": 0,
+    "storm": 0.400904,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_307_417",
+    "cells": 27,
+    "origin": "volcanic_satellite",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 27,
+    "fault": 0,
+    "cold": {
+     "value": 0,
+     "coveredLandCells": 1
+    },
+    "wetness": 0.400637,
+    "sources": 1,
+    "storm": 0.187292,
+    "supply": 0.046421,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_320_396",
+    "cells": 27,
+    "origin": "volcanic_satellite",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 27,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.71155,
+    "sources": 0,
+    "storm": 0.175941,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_994_209",
+    "cells": 26,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 26,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.526681,
+    "sources": 0,
+    "storm": 0.292729,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_531_327",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.633263,
+    "sources": 1,
+    "storm": 0.308468,
+    "supply": 0.067175,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_587_349",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.51017,
+    "sources": 0,
+    "storm": 0.302551,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_606_343",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.635514,
+    "sources": 0,
+    "storm": 0.425514,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_624_372",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.626685,
+    "sources": 1,
+    "storm": 0.299032,
+    "supply": 0.073052,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_823_269",
+    "cells": 24,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 24,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.561836,
+    "sources": 1,
+    "storm": 0.287044,
+    "supply": 0.05814,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_506_358",
+    "cells": 23,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 23,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.616567,
+    "sources": 0,
+    "storm": 0.249194,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_956_224",
+    "cells": 23,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 23,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.527374,
+    "sources": 0,
+    "storm": 0.33797,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1055_253",
+    "cells": 22,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 22,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.520702,
+    "sources": 1,
+    "storm": 0.300615,
+    "supply": 0.058136,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_910_305",
+    "cells": 22,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 22,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.499967,
+    "sources": 1,
+    "storm": 0.335224,
+    "supply": 0.05964,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1073_171",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.445622,
+    "sources": 1,
+    "storm": 0.328164,
+    "supply": 0.046025,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_387_387",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.588116,
+    "sources": 1,
+    "storm": 0.316982,
+    "supply": 0.079512,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_787_365",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.602087,
+    "sources": 1,
+    "storm": 0.355969,
+    "supply": 0.078038,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_916_283",
+    "cells": 21,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 21,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.454065,
+    "sources": 0,
+    "storm": 0.022582,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1050_209",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.515519,
+    "sources": 0,
+    "storm": 0.311299,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1156_193",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.507323,
+    "sources": 1,
+    "storm": 0.334003,
+    "supply": 0.055356,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_367_438",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 13609,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.680018,
+    "sources": 0,
+    "storm": 0.276614,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_395_379",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.53595,
+    "sources": 0,
+    "storm": 0,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_599_365",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.58895,
+    "sources": 2,
+    "storm": 0.307462,
+    "supply": 0.161856,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_785_253",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.512898,
+    "sources": 1,
+    "storm": 0.309427,
+    "supply": 0.063759,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_811_327",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.476797,
+    "sources": 1,
+    "storm": 0.286432,
+    "supply": 0.060315,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_823_245",
+    "cells": 20,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 20,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.483088,
+    "sources": 1,
+    "storm": 0.331828,
+    "supply": 0.059264,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1035_223",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.496169,
+    "sources": 1,
+    "storm": 0.297453,
+    "supply": 0.063861,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_1217_171",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.382625,
+    "sources": 1,
+    "storm": 0.313498,
+    "supply": 0.047417,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_387_425",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.57887,
+    "sources": 1,
+    "storm": 0.344239,
+    "supply": 0.083511,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_467_439",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.638554,
+    "sources": 1,
+    "storm": 0.369647,
+    "supply": 0.09275,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_829_305",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.582429,
+    "sources": 1,
+    "storm": 0.358612,
+    "supply": 0.077375,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_885_223",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.512801,
+    "sources": 1,
+    "storm": 0.363529,
+    "supply": 0.066547,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_962_201",
+    "cells": 19,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 19,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.468194,
+    "sources": 0,
+    "storm": 0.276177,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_425_446",
+    "cells": 18,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 18,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.719555,
+    "sources": 0,
+    "storm": 0.450703,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_493_343",
+    "cells": 18,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 18,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.582392,
+    "sources": 1,
+    "storm": 0.38132,
+    "supply": 0.082527,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_935_283",
+    "cells": 18,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 18,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.570177,
+    "sources": 1,
+    "storm": 0.316366,
+    "supply": 0.078984,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_387_363",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.58435,
+    "sources": 0,
+    "storm": 0.334143,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_399_357",
+    "cells": 17,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 17,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.569996,
+    "sources": 1,
+    "storm": 0.338713,
+    "supply": 0.090149,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_482_417",
+    "cells": 16,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 16,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.661645,
+    "sources": 0,
+    "storm": 0.413246,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_811_291",
+    "cells": 16,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 16,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.522947,
+    "sources": 0,
+    "storm": 0.280355,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_849_326",
+    "cells": 16,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 16,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.576638,
+    "sources": 0,
+    "storm": 0.305395,
+    "supply": 0,
+    "connectedEligible": true
+   },
+   {
+    "id": "regional_island_593_357",
+    "cells": 15,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 15,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.501153,
+    "sources": 1,
+    "storm": 0.290698,
+    "supply": 0.089371,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_654_314",
+    "cells": 15,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 15,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.636454,
+    "sources": 0,
+    "storm": 0.380415,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_506_335",
+    "cells": 14,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 14,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.591379,
+    "sources": 0,
+    "storm": 0.302651,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1005_291",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.60578,
+    "sources": 0,
+    "storm": 0.433652,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1229_171",
+    "cells": 13,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 13,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.44058,
+    "sources": 0,
+    "storm": 0.321052,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1135_214",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.415519,
+    "sources": 0,
+    "storm": 0.356288,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1205_151",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.425986,
+    "sources": 1,
+    "storm": 0.323652,
+    "supply": 0.077278,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_475_425",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.657573,
+    "sources": 1,
+    "storm": 0.418593,
+    "supply": 0.151731,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_735_334",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.589123,
+    "sources": 0,
+    "storm": 0.307175,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_817_341",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.591736,
+    "sources": 1,
+    "storm": 0.355958,
+    "supply": 0.124071,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_869_223",
+    "cells": 12,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 12,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.50457,
+    "sources": 1,
+    "storm": 0.398591,
+    "supply": 0.104071,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1122_223",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.26717,
+    "sources": 0,
+    "storm": 0,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1129_237",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 7304,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.426388,
+    "sources": 0,
+    "storm": 0.354207,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_674_335",
+    "cells": 11,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 11,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.47954,
+    "sources": 0,
+    "storm": 0.261496,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_572_403",
+    "cells": 10,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 10,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.643475,
+    "sources": 0,
+    "storm": 0.383041,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1155_171",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.452189,
+    "sources": 0,
+    "storm": 0.355265,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1241_179",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.425119,
+    "sources": 0,
+    "storm": 0.276091,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_455_438",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.684204,
+    "sources": 0,
+    "storm": 0.319623,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_587_395",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 11844,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.620568,
+    "sources": 0,
+    "storm": 0.352153,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_606_357",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 11089,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.611114,
+    "sources": 0,
+    "storm": 0.4043,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_773_371",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.608676,
+    "sources": 0,
+    "storm": 0.355821,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_805_365",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.572809,
+    "sources": 0,
+    "storm": 0.399906,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_923_261",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.500618,
+    "sources": 0,
+    "storm": 0.333499,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_942_239",
+    "cells": 9,
+    "origin": "volcanic_satellite",
+    "parent": 8314,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 9,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.550084,
+    "sources": 0,
+    "storm": 0.456002,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_1199_162",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 6549,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.486481,
+    "sources": 0,
+    "storm": 0.335426,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_405_439",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 12854,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.690968,
+    "sources": 0,
+    "storm": 0.355274,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_755_365",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 10079,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.607324,
+    "sources": 0,
+    "storm": 0.398758,
+    "supply": 0,
+    "connectedEligible": false
+   },
+   {
+    "id": "regional_island_923_297",
+    "cells": 8,
+    "origin": "volcanic_satellite",
+    "parent": 9069,
+    "plate": "plate_06",
+    "inherited": 0,
+    "volcanic": 8,
+    "fault": 0,
+    "cold": {
+     "value": null,
+     "coveredLandCells": 0
+    },
+    "wetness": 0.523757,
+    "sources": 0,
+    "storm": 0.313345,
+    "supply": 0,
+    "connectedEligible": false
+   }
+  ]
+ }
+}
