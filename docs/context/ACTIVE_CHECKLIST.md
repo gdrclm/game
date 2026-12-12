@@ -169,5 +169,13 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] [06-A2-D](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) measure 64,800 CRUST1.0 profiles, publish [paired inputs](review/earth/ledger.json) and compare two normalization assumptions with sensitivity bounds.
 - [x] Check [coupled water, load, wet/dry transitions and area replacement](review/earth/results.json) on the isolated operator. Reproduce the six source keys and inventories.
 - [x] Record unsupported neighbor pairs and four blocked conditional probes. No integrated version.
-- [ ] Resolve the [vertical convention](AUTHOR_REVIEW_QUEUE.md), two-dimensional spatial scale, inheritance and current displacement attribution before integration.
+- [x] Author selected mean-volume research convention and whole-body spatial research.
+- [ ] Resolve two-dimensional spatial scale, inheritance and current displacement attribution before integration.
 - [ ] Full regression and adoption remain gated.
+
+## 06-A2-E
+
+- [ ] Freeze exact approved volume convention and source ledger.
+- [ ] Measure spatial evidence and justify inherited body source and projection contract.
+- [ ] Verify isolated source/projection and coupled balance; document unresolved scale choices.
+- [ ] Integrate opt-in only if justified; full regression and adoption gated.

@@ -150,7 +150,7 @@ AUTHOR, 2026-12-12:
 
 Active 06-A2-D. Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces. Numerical scale and physical assumptions remain open; return for consequential unresolved choices.
 
-### 06-A2-D · вертикальная конвенция · решение открыто
+### 06-A2-D · вертикальная конвенция · решение принято
 
 [Отчёт](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Источники и допущения](review/earth/CONTRACT.md) · [Диаграммы](review/earth/figures.pdf)
 
@@ -161,3 +161,9 @@ Active 06-A2-D. Research authorization, not approval of numerical ranges, Earth-
 - Можно сохранить ограничение C3 без выбора шкалы.
 
 Связанная нагрузка уже предусмотрена решением §11. Выбор вертикального ориентира не устраняет недостатки двумерного источника и риск двойного учёта современных деформаций. Ни один вариант не означает согласования перехода генератора или запуска 06-A3.
+
+AUTHOR, 2026-12-12:
+- Вертикальная нормализация: Принять средний земной объём воды как исследовательскую конвенцию T₀/H ≈ 1,2954 при независимом запасе каждого seed.
+- Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
+
+Active 06-A2-E. Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs. Horizontal scale and current/inherited attribution remain open. Return for consequential unresolved choices.

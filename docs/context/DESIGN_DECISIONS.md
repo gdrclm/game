@@ -119,3 +119,11 @@ AUTHOR, 2026-12-12:
 - Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
 
 Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces.
+
+## Author decisions — 06-A2-D volume convention and inherited bodies
+
+AUTHOR, 2026-12-12:
+- Вертикальная нормализация: Принять средний земной объём воды как исследовательскую конвенцию T₀/H ≈ 1,2954 при независимом запасе каждого seed.
+- Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
+
+Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs.

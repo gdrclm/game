@@ -191,16 +191,24 @@ Investigate independent broad submarine support versus narrow contact deformatio
 
 Six controls, 138 diagnostic states. Before volcanism all 6615 dry cells of the ridge-load runs lie in the direct deformation footprint. With contact forcing disabled the three studied versions yield the same background per seed. The isolated initial bed channel has a transmitted height range below 0.030 versus minimum inventory 0.0667 (rounded). The empirical result for all background sources is limited to this cohort. No physical law or parameter was inferred from eligibility. The author gate concerns the source and vertical reference for inherited support. All four versions and existing thresholds stand.
 
-## Active 06-A2-C
+## Investigated 06-A2-C
 
 AUTHOR, 2026-12-12: «Исследовать совместную модель унаследованной геологической структуры и условного физического равновесия коры».
 
 Joint model contract and bounded prototype pending. Approval is for research, not a particular law, parameter range, mandatory emergence without current tectonics, or candidate adoption. Preserve all four existing versions, C3 default, approved geography and gameplay thresholds, independent water inventory and fail-closed retry. No land-first construction, quotas, arbitrary elevation bonuses or calibration against admission. No new epochs asserted as actual history. [Plan](NEXT_ENGINEERING_MILESTONE.md).
 
-## Active 06-A2-D
+## Investigated 06-A2-D
 
 AUTHOR, 2026-12-12:
 - Источник физических параметров: Исследовать нормализованную землеподобную модель толщины, плотности и компенсации.
 - Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
 
 06-A2-C isolated column lab passed 12 analytical groups, rejected 24 invalid states; scale remains underdetermined. No integrated candidate. Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Active 06-A2-E
+
+AUTHOR, 2026-12-12:
+- Вертикальная нормализация: Принять средний земной объём воды как исследовательскую конвенцию T₀/H ≈ 1,2954 при независимом запасе каждого seed.
+- Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
+
+06-A2-D verified coupled water on isolated columns; 4/6 strict neighbor windows blocked. No integrated candidate. Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs. [Plan](NEXT_ENGINEERING_MILESTONE.md).

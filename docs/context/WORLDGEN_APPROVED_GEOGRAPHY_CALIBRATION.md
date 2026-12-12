@@ -88,3 +88,11 @@ AUTHOR, 2026-12-12:
 - Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
 
 Утверждено направление исследования и включение связанной нагрузки в проектируемую модель, не численные параметры или переход на новую версию. Независимый запас воды, пороги и политика повторов сохранены. Пассивная вода остаётся исторической моделью C3 и диагностическим контролем.
+
+## 12. Объёмная конвенция и целостные геологические тела
+
+AUTHOR, 2026-12-12:
+- Вертикальная нормализация: Принять средний земной объём воды как исследовательскую конвенцию T₀/H ≈ 1,2954 при независимом запасе каждого seed.
+- Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
+
+Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs.
