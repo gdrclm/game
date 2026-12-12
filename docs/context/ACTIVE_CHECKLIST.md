@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-D laboratory checks.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-E laboratory checks.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -175,7 +175,9 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 ## 06-A2-E
 
-- [ ] Freeze exact approved volume convention and source ledger.
-- [ ] Measure spatial evidence and justify inherited body source and projection contract.
-- [ ] Verify isolated source/projection and coupled balance; document unresolved scale choices.
-- [ ] Integrate opt-in only if justified; full regression and adoption gated.
+- [x] [Freeze the approved volume convention](review/bodies/CONTRACT.md) and verify both source archives, joint pairs and original inventories.
+- [x] [Survey spatial evidence](review/bodies/spatial.json) along both axes and test a provisional whole-body source against six archived windows.
+- [x] [Verify isolated projection](review/bodies/results.json), clipping, lineage, mass, movement, inventory, coupled balance and resolution. [Inspect maps](review/bodies/atlas.pdf).
+- [x] [Document the direct-contact failure and scale alternatives](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md).
+- [ ] Resolve horizontal mapping and physical attribution of transition material before integration. [Author queue](AUTHOR_REVIEW_QUEUE.md).
+- [ ] Integrated experiment, downstream checks and wider regression remain gated. C3 stays canonical. F8/F9 remain open.

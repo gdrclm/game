@@ -167,3 +167,12 @@ AUTHOR, 2026-12-12:
 - Пространственная геология: Исследовать генерацию целостных унаследованных геологических тел с последующей проекцией на клетки.
 
 Active 06-A2-E. Research convention only, not canonical adoption or approval of horizontal scale, body geometry law, or new thresholds. Preserve all four existing versions, C3 default, Phase 0 packages, independent W and subseed, coupled water requirement, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, tuning against geography, or fabricated historical epochs. Horizontal scale and current/inherited attribution remain open. Return for consequential unresolved choices.
+
+## 06-A2-E · выбор после проверки проекции
+
+[Измерения и выводы](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Сравнительные карты](review/bodies/atlas.pdf). Вертикальная конвенция утверждена. Два решения остаются открытыми.
+
+1. Что должна сохранять горизонтальная шкала следующего опыта? Рекомендация для глобального аналога — суммарную площадь при 256 × 128 равновеликих клетках, шаг 1,122025 L. Для сопоставимости с меридиональным шагом наблюдений можно сохранить L, тогда охват составит около 79,4% площади аналога. Это разные физические области при том же числе клеток. Оба варианта проверены на стенде.
+2. Продолжить ли изолированное исследование составных тел с совместным происхождением ядра и переходной области? Это рекомендуемое направление. Пять пробных типов занимают лишь 1,186% измеренной границы A1. До интеграции требуется независимое обоснование унаследованной части мощности и массы перехода. Альтернатива — сохранить ограничение C3 и отложить новый источник.
+
+Выбор соглашения не разрешает перенос готовых современных деформаций, изменение порогов или принятие новой версии.

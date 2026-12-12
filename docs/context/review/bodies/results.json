@@ -1,0 +1,5174 @@
+{
+ "version": "inherited-bodies-lab-v1",
+ "grids": {
+  "half": [
+   16,
+   12,
+   0.5
+  ],
+  "matched": [
+   16,
+   12,
+   1
+  ],
+  "double": [
+   16,
+   12,
+   2
+  ],
+  "coarse": [
+   8,
+   6,
+   2
+  ],
+  "fine": [
+   32,
+   24,
+   0.5
+  ],
+  "wide": [
+   64,
+   48,
+   1
+  ],
+  "sphereArea": [
+   16,
+   12,
+   1.1220251636290293
+  ]
+ },
+ "fixtures": {
+  "correctDensity": 2.7933390132581293,
+  "wrongDensity": 2.8477745841725186,
+  "neckArea": 4.3999999999999995,
+  "neckFragments": 2,
+  "tieWinner": "B",
+  "rejected": 10,
+  "connectedDonors": 146
+ },
+ "rows": [
+  {
+   "seed": 2027808484,
+   "key": 282838178,
+   "macroSeed": 4087583415,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2160048715,
+    "curvature": 1.5029255327542606,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08580973353279074
+   },
+   "velocities": [
+    "2e4e0bc4dcf615fe0af2bdcfff8ff0e2c663288364c7011aa6267458ecfeb17e",
+    "989f76db276f4f30eeca8aa28c5ef3173ae17afffdc9b48621ba1e0d29a64101"
+   ],
+   "sourceHash": "0a667291d0f20409d674b3fc4ad7f1ec5c914df0c15251892e846f7e64f3d613",
+   "changedSource": "body-v1/10dbc4a2/21",
+   "coveredCells": 271,
+   "changedCells": 271,
+   "restored": true,
+   "samples": [
+    {
+     "key": "body-v1/10dbc4a2/45",
+     "sample": 651,
+     "priority": "17343438648907811312",
+     "area": 4.542095534266473,
+     "compact": 0.5213335020612272,
+     "clipped": 4.542095534266472,
+     "visible": 4.542095534266471,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/2",
+     "sample": 135,
+     "priority": "14148402477048742108",
+     "area": 10.008282328117199,
+     "compact": 0.4496212950739453,
+     "clipped": 10.008282328117197,
+     "visible": 10.0082823281172,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/22",
+     "sample": 1148,
+     "priority": "14106776655579406083",
+     "area": 160.03651105413988,
+     "compact": 0.3407962010877532,
+     "clipped": 21.55856679786484,
+     "visible": 21.558566797864838,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/32",
+     "sample": 677,
+     "priority": "13045926481842941711",
+     "area": 9.332486838620813,
+     "compact": 0.33671499205550326,
+     "clipped": 0.15948425109465802,
+     "visible": 0.15948425109465802,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/10dbc4a2/5",
+     "sample": 1289,
+     "priority": "12860021418090878555",
+     "area": 13.103639149549517,
+     "compact": 0.23912733816145978,
+     "clipped": 13.094179164988907,
+     "visible": 13.09417916498891,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/43",
+     "sample": 148,
+     "priority": "12518158932173955103",
+     "area": 42.5905036817082,
+     "compact": 0.6484469314227381,
+     "clipped": 41.17929537260949,
+     "visible": 41.179295372609495,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/21",
+     "sample": 125,
+     "priority": "11406906154748624795",
+     "area": 211.9470008193922,
+     "compact": 0.2713980974691104,
+     "clipped": 211.94700081939183,
+     "visible": 211.9470008193919,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/16",
+     "sample": 221,
+     "priority": "9792765185589848966",
+     "area": 11.47972337021937,
+     "compact": 0.6365417388551775,
+     "clipped": 11.479723370219372,
+     "visible": 11.479723370219372,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/4",
+     "sample": 669,
+     "priority": "8512760223429048772",
+     "area": 178.94582571378947,
+     "compact": 0.36281537393092167,
+     "clipped": 147.0559660742962,
+     "visible": 147.0559660742963,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/17",
+     "sample": 1148,
+     "priority": "6759672181534801573",
+     "area": 160.03651105413985,
+     "compact": 0.3407962010877537,
+     "clipped": 160.03651105413982,
+     "visible": 132.39917474676054,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/10dbc4a2/10",
+     "sample": 148,
+     "priority": "5379513652158977715",
+     "area": 42.59050368170821,
+     "compact": 0.6484469314227386,
+     "clipped": 42.59050368170819,
+     "visible": 41.20572627155215,
+     "parts": 1,
+     "raster": 1
+    }
+   ],
+   "substrateContactL": 329.85584654652007,
+   "greedy": {
+    "EW": {
+     "eligible": 124,
+     "eligibleMissing": 4,
+     "unseenTypeChange": 9,
+     "directOcean": 38,
+     "unseenOcean": 8,
+     "edges": 180,
+     "same": 133,
+     "unseenNS": 9,
+     "unseen": 9,
+     "corrT": 0.5398643781932928,
+     "corrRho": 0.49621255937676345,
+     "meanJumpT": 3.1831792244462815
+    },
+    "NS": {
+     "eligible": 123,
+     "eligibleMissing": 1,
+     "unseenTypeChange": 7,
+     "directOcean": 30,
+     "unseenOcean": 5,
+     "edges": 176,
+     "same": 130,
+     "unseenNS": 7,
+     "unseen": 7,
+     "corrT": 0.5528500276992299,
+     "corrRho": 0.45085904389017056,
+     "meanJumpT": 3.297981385755979
+    },
+    "components": 21,
+    "types": 10,
+    "meanT": 11.100350693696043,
+    "meanRho": 2.8713668870792604,
+    "pairCorrelation": -0.6395972962469322,
+    "sdT": 7.725709087918756,
+    "sdRho": 0.06226131429344584
+   },
+   "grids": {
+    "half": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 180,
+      "same": 174,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.8930551533352167,
+      "corrRho": 0.9323185690830407,
+      "meanJumpT": 0.5255757707212395
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 176,
+      "same": 168,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.8537104371912198,
+      "corrRho": 0.9236339519286705,
+      "meanJumpT": 0.6544130909242338
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 41.76227420479591,
+     "meanRho": 2.8039252942707846,
+     "pairCorrelation": 0.3004292569358922,
+     "sdT": 2.5081918300423127,
+     "sdRho": 0.016775191128900014,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 37.121679326506786,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 10.754766040160936,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 0.12355463333227729,
+       "fragments": 0,
+       "peak": 0.41813874663955153
+      }
+     ],
+     "mixed": 17,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 1.7763568394002505e-15,
+      "profiles": 1.7763568394002505e-14,
+      "thickness": 0.0,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 47.876445366667724,
+     "hash": "90192d10a3cc726060e99c91a66ddf6a30aa3163438134ee4f22248b73671587"
+    },
+    "matched": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 19,
+      "unseenTypeChange": 19,
+      "directOcean": 20,
+      "unseenOcean": 19,
+      "edges": 180,
+      "same": 154,
+      "unseenNS": 19,
+      "unseen": 19,
+      "corrT": 0.8383066455876323,
+      "corrRho": 0.8342528621859963,
+      "meanJumpT": 3.8000993519661064
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 14,
+      "unseenTypeChange": 14,
+      "directOcean": 15,
+      "unseenOcean": 14,
+      "edges": 176,
+      "same": 156,
+      "unseenNS": 14,
+      "unseen": 14,
+      "corrT": 0.890252626618778,
+      "corrRho": 0.8580500492439375,
+      "meanJumpT": 3.117020647729403
+     },
+     "components": 5,
+     "types": 3,
+     "meanT": 32.04483950827049,
+     "meanRho": 2.8222402738738026,
+     "pairCorrelation": -0.8300885530051083,
+     "sdT": 13.782980937345176,
+     "sdRho": 0.05056513471769587,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 87.45456051983234,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 53.58854381586151,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 50.956895664306145,
+       "fragments": 3,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 52,
+     "hidden": 0,
+     "split": 1,
+     "errors": {
+      "area": 2.1316282072803006e-14,
+      "profiles": 2.842170943040401e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 141.04310433569384,
+     "hash": "1a5b53f18569568c4589754cb5facb8fc0a68ed91a7745cbb10a3ac428ab70bb"
+    },
+    "double": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 24,
+      "unseenTypeChange": 24,
+      "directOcean": 24,
+      "unseenOcean": 23,
+      "edges": 180,
+      "same": 150,
+      "unseenNS": 24,
+      "unseen": 24,
+      "corrT": 0.8488357680631688,
+      "corrRho": 0.711296854178696,
+      "meanJumpT": 4.514474284356976
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 21,
+      "unseenTypeChange": 21,
+      "directOcean": 22,
+      "unseenOcean": 21,
+      "edges": 176,
+      "same": 149,
+      "unseenNS": 21,
+      "unseen": 21,
+      "corrT": 0.8444552540460023,
+      "corrRho": 0.6211110743596493,
+      "meanJumpT": 4.7392119210325525
+     },
+     "components": 5,
+     "types": 3,
+     "meanT": 19.220359854203483,
+     "meanRho": 2.8520425614623233,
+     "pairCorrelation": -0.7956766221132043,
+     "sdT": 14.343399601959138,
+     "sdRho": 0.05581292422845971,
+     "origins": 4,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 132.28289334745688,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 131.01734019363778,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/4",
+       "area": 0.27545835534908086,
+       "fragments": 0,
+       "peak": 0.06859501760279742
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 504.42430810355626,
+       "fragments": 3,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 59,
+     "hidden": 1,
+     "split": 1,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 1.1368683772161603e-13,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 263.57569189644374,
+     "hash": "3a6ae4a86a99d06d31b1169e8b471faee929281f9e35e55f44062f889e981ecb"
+    },
+    "coarse": {
+     "EW": {
+      "eligible": 42,
+      "eligibleMissing": 9,
+      "unseenTypeChange": 9,
+      "directOcean": 8,
+      "unseenOcean": 8,
+      "edges": 42,
+      "same": 29,
+      "unseenNS": 9,
+      "unseen": 9,
+      "corrT": 0.6623099082265254,
+      "corrRho": 0.7922985831613668,
+      "meanJumpT": 6.7653557495410706
+     },
+     "NS": {
+      "eligible": 40,
+      "eligibleMissing": 6,
+      "unseenTypeChange": 6,
+      "directOcean": 6,
+      "unseenOcean": 6,
+      "edges": 40,
+      "same": 31,
+      "unseenNS": 6,
+      "unseen": 6,
+      "corrT": 0.8330157412283303,
+      "corrRho": 0.7334348074850072,
+      "meanJumpT": 4.8996245281363215
+     },
+     "components": 5,
+     "types": 3,
+     "meanT": 32.04483950827049,
+     "meanRho": 2.8182871986395988,
+     "pairCorrelation": -0.8032283467056203,
+     "sdT": 12.75642025289644,
+     "sdRho": 0.04409826223254173,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 87.45456051983234,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 53.588543815861506,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 50.956895664306145,
+       "fragments": 3,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 25,
+     "hidden": 0,
+     "split": 1,
+     "errors": {
+      "area": 1.4210854715202004e-14,
+      "profiles": 7.105427357601002e-15,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 141.04310433569384,
+     "hash": "3d837e87568a3cee054dac28c5cf4dc26b5148e65636a93a174819dc99e34e25"
+    },
+    "fine": {
+     "EW": {
+      "eligible": 744,
+      "eligibleMissing": 36,
+      "unseenTypeChange": 36,
+      "directOcean": 39,
+      "unseenOcean": 36,
+      "edges": 744,
+      "same": 688,
+      "unseenNS": 36,
+      "unseen": 36,
+      "corrT": 0.913111923505899,
+      "corrRho": 0.9041763294779404,
+      "meanJumpT": 2.024759765269826
+     },
+     "NS": {
+      "eligible": 736,
+      "eligibleMissing": 30,
+      "unseenTypeChange": 30,
+      "directOcean": 35,
+      "unseenOcean": 30,
+      "edges": 736,
+      "same": 688,
+      "unseenNS": 30,
+      "unseen": 30,
+      "corrT": 0.9347334206941668,
+      "corrRho": 0.9229769446563968,
+      "meanJumpT": 1.764888677173297
+     },
+     "components": 6,
+     "types": 3,
+     "meanT": 32.04483950827049,
+     "meanRho": 2.824250169999528,
+     "pairCorrelation": -0.8377563748800454,
+     "sdT": 14.359983731976389,
+     "sdRho": 0.05344291935763948,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 87.45456051983234,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 53.58854381586151,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 50.956895664306145,
+       "fragments": 4,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 104,
+     "hidden": 0,
+     "split": 1,
+     "errors": {
+      "area": 2.1316282072803006e-14,
+      "profiles": 6.394884621840902e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 141.04310433569384,
+     "hash": "0103d2fa12cb772593f1a9dfb71e993939fe245ceaf2f6ea72afc1b485ac227b"
+    },
+    "wide": {
+     "EW": {
+      "eligible": 3024,
+      "eligibleMissing": 179,
+      "unseenTypeChange": 179,
+      "directOcean": 186,
+      "unseenOcean": 178,
+      "edges": 3024,
+      "same": 2825,
+      "unseenNS": 179,
+      "unseen": 179,
+      "corrT": 0.8854399198478099,
+      "corrRho": 0.7319659439761586,
+      "meanJumpT": 2.5799895564051636
+     },
+     "NS": {
+      "eligible": 3008,
+      "eligibleMissing": 178,
+      "unseenTypeChange": 178,
+      "directOcean": 186,
+      "unseenOcean": 178,
+      "edges": 3008,
+      "same": 2810,
+      "unseenNS": 178,
+      "unseen": 178,
+      "corrT": 0.8923400695445018,
+      "corrRho": 0.7455865516090565,
+      "meanJumpT": 2.511429649451515
+     },
+     "components": 12,
+     "types": 6,
+     "meanT": 14.794154091007352,
+     "meanRho": 2.870410947661243,
+     "pairCorrelation": -0.708360593851316,
+     "sdT": 12.559786846606354,
+     "sdRho": 0.055529320812534255,
+     "origins": 12,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/10",
+       "area": 41.205726271552166,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/16",
+       "area": 11.479723370219372,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 132.39917474676048,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/10dbc4a2/2",
+       "area": 10.008282328117202,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 211.94700081939206,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/10dbc4a2/22",
+       "area": 21.55856679786484,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/32",
+       "area": 0.1594842510946581,
+       "fragments": 0,
+       "peak": 0.12123200225295161
+      },
+      {
+       "key": "body-v1/10dbc4a2/4",
+       "area": 147.05596607429624,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/43",
+       "area": 41.17929537260949,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/45",
+       "area": 4.542095534266473,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/5",
+       "area": 13.094179164988903,
+       "fragments": 1,
+       "peak": 0.9607814255756708
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 2437.3705052688383,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 415,
+     "hidden": 1,
+     "split": 1,
+     "errors": {
+      "area": 3.637978807091713e-12,
+      "profiles": 5.684341886080801e-13,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 634.629494731162,
+     "hash": "f4172ceb5f8f911386688eb1661212b561f9113a1579aec27fba518929924fbd"
+    },
+    "sphereArea": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 21,
+      "unseenTypeChange": 21,
+      "directOcean": 23,
+      "unseenOcean": 21,
+      "edges": 180,
+      "same": 150,
+      "unseenNS": 21,
+      "unseen": 21,
+      "corrT": 0.8228537773793886,
+      "corrRho": 0.8220756190101699,
+      "meanJumpT": 4.376955340040376
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 16,
+      "unseenTypeChange": 16,
+      "directOcean": 17,
+      "unseenOcean": 15,
+      "edges": 176,
+      "same": 153,
+      "unseenNS": 16,
+      "unseen": 16,
+      "corrT": 0.8734977052244939,
+      "corrRho": 0.8351831191102682,
+      "meanJumpT": 3.5986337316875816
+     },
+     "components": 6,
+     "types": 3,
+     "meanT": 29.99929428599712,
+     "meanRho": 2.825610696884828,
+     "pairCorrelation": -0.8125894401174841,
+     "sdT": 14.499471381521355,
+     "sdRho": 0.052595323608045884,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/10dbc4a2/17",
+       "area": 98.00114331443237,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/10dbc4a2/21",
+       "area": 65.75481507232988,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/10dbc4a2/A1",
+       "area": 77.96061143405377,
+       "fragments": 4,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 59,
+     "hidden": 0,
+     "split": 1,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 1.0658141036401503e-14,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 0.0
+     },
+     "bodyArea": 163.75595838676225,
+     "hash": "fb54e4e2be6fdeaf6a11303d1c30adb9c51e199c79b430ce21f14b6fa1d57c6c"
+    }
+   },
+   "water": {
+    "half": {
+     "h": 0.24179297732659652,
+     "load": 1.7763568394002505e-15,
+     "water": -9.71445146547012e-17,
+     "field": "4c887157f86f17ca945619585c8dc9faea649576e06ab7de14a6872d126ff63b",
+     "lowH": 0.2284959967489295,
+     "highH": 0.25164968936369997,
+     "input": "935b777a71312aeb1ab8639fb9b6a6a1b95ac97bf41342de85333924c0be123c"
+    },
+    "matched": {
+     "h": 0.19097553479783275,
+     "load": 1.7763568394002505e-15,
+     "water": 8.326672684688674e-17,
+     "field": "5b175448459a6fdbcdab7d5f387d5af68d769791012decd172e208f26ae7d005",
+     "lowH": 0.17007045811015728,
+     "highH": 0.20108287472149153,
+     "input": "d97b848ce04e9831a53f0112ac8e75b4c2113a153859131ed0fead9cea55962f"
+    },
+    "double": {
+     "h": 0.09778191093335971,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "6df8858c7a9ab80f77de5a0cbcdcdc20291e0184c57dca4b21a449d7e17cec39",
+     "lowH": 0.07783482779944306,
+     "highH": 0.11250932738704154,
+     "input": "20a1fc10cd0de361ada608b2bce2b83e1218db53bc2460875482a5bb4da5482a"
+    },
+    "coarse": {
+     "h": 0.19104173284792828,
+     "load": 8.881784197001252e-16,
+     "water": 0,
+     "field": "149b64b9abd72b2d4ef17a07f99ae77bfc6e55c336a14aad0d5ea01c7e0807dd",
+     "lowH": 0.17174674186483654,
+     "highH": 0.20108287472149153,
+     "input": "0c56ac00494d5f89d53c9888f4725bf7af02beada50d7513a1d2778afbec5ce0"
+    },
+    "fine": {
+     "h": 0.19091541462800182,
+     "load": 1.7763568394002505e-15,
+     "water": 1.249000902703301e-16,
+     "field": "b85bd39afb5de2d3cf5aa3f34c4385f08328d2f3e785d6ab540c0433cc838cdb",
+     "lowH": 0.1693403287194397,
+     "highH": 0.20108287472149133,
+     "input": "b0a3878e632cc98c5fba57c4a8501c7666d922364eeed94e44e53cb803b47671"
+    },
+    "wide": {
+     "h": 0.07856649020839741,
+     "load": 1.7763568394002505e-15,
+     "water": -4.996003610813204e-16,
+     "field": "0631ac3dde969e5fd46b90bcb5f1539efb7b8517c3745143456b18e810f1db09",
+     "lowH": 0.061611034688865814,
+     "highH": 0.09100531925581858,
+     "input": "693404b794e45c10edc7c6d00353bd58f59dc253e7b30673541a711aff1d25e8"
+    },
+    "sphereArea": {
+     "h": 0.17624657240658612,
+     "load": 1.7763568394002505e-15,
+     "water": 5.551115123125783e-17,
+     "field": "8c268653de9b7f3b64a983a77e88649d19be7afa2e5e27d888b7ee85ecfaedf7",
+     "lowH": 0.1478068717234043,
+     "highH": 0.1898473518521358,
+     "input": "e71d0935388bbd899b48951d4114f2cea52baaa35e2228412e86767d6ce05f77"
+    },
+    "removed": {
+     "h": 0.07245161931013999,
+     "load": 1.7763568394002505e-15,
+     "water": -4.718447854656915e-16,
+     "field": "2db6de511e16cd2b40ebad3e6c68df8403db5b9470513d0440b9e411670b25b7",
+     "lowH": 0.056718079456259216,
+     "highH": 0.08401607052228073,
+     "input": "16f1618023736f8ac80416058ce9c825d353e9ba564c7eee648e65e6ecb4836f"
+    }
+   }
+  },
+  {
+   "seed": 1168653571,
+   "key": 2760148923,
+   "macroSeed": 1202866059,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2093288746,
+    "curvature": 1.487381766198059,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08530077094596968
+   },
+   "velocities": [
+    "5878c3434cacde0d2b711ef426f20cdb23cf5794b3400b267f6c9a17522bce22",
+    "badab57932340ca1ff87c0c358bb8fc31abbcdd95dd90aec818bef15aa404188"
+   ],
+   "sourceHash": "64ff775fdcee1064e46bc60778d9b56569c89b7ddd8dcaeaa3c8d32cafad8d5a",
+   "changedSource": "body-v1/a48487bb/4",
+   "coveredCells": 277,
+   "changedCells": 277,
+   "restored": true,
+   "samples": [
+    {
+     "key": "body-v1/a48487bb/3",
+     "sample": 154,
+     "priority": "17166790960271241361",
+     "area": 50.390884089849244,
+     "compact": 0.5151287790738709,
+     "clipped": 50.39088408984926,
+     "visible": 50.39088408984926,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/45",
+     "sample": 1192,
+     "priority": "16340351052594130436",
+     "area": 108.94499224610036,
+     "compact": 0.5469529198117274,
+     "clipped": 108.94499224610033,
+     "visible": 108.94499224610034,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/7",
+     "sample": 1232,
+     "priority": "15584423496791572577",
+     "area": 37.371664155396545,
+     "compact": 0.3449716666112311,
+     "clipped": 16.54764106611985,
+     "visible": 16.547641066119844,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/43",
+     "sample": 1121,
+     "priority": "15357245366834363087",
+     "area": 0.9862730832609323,
+     "compact": 0.7853606524558787,
+     "clipped": 0.9862730832609324,
+     "visible": 0.9862730832609324,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/41",
+     "sample": 1231,
+     "priority": "13064593457057014572",
+     "area": 18.662416463133496,
+     "compact": 0.6794607073200968,
+     "clipped": 10.624413341873224,
+     "visible": 5.770654657003487,
+     "parts": 2,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/a48487bb/22",
+     "sample": 638,
+     "priority": "11809544938282482606",
+     "area": 59.72261017499786,
+     "compact": 0.6564339614769394,
+     "clipped": 59.08258636914064,
+     "visible": 48.877530327695965,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/4",
+     "sample": 120,
+     "priority": "11632235834718501733",
+     "area": 234.42193185430952,
+     "compact": 0.396955566377065,
+     "clipped": 232.35077730236927,
+     "visible": 232.35077730236918,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/48",
+     "sample": 650,
+     "priority": "10661144877295864226",
+     "area": 10.050926172459107,
+     "compact": 0.5922810358574009,
+     "clipped": 10.050926172459107,
+     "visible": 6.382128108557664,
+     "parts": 1,
+     "raster": 3
+    },
+    {
+     "key": "body-v1/a48487bb/44",
+     "sample": 468,
+     "priority": "10603672943375679239",
+     "area": 0.7489462147852316,
+     "compact": 0.7692147353538915,
+     "clipped": 0.7489462147852316,
+     "visible": 0.7489462147852316,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/a48487bb/16",
+     "sample": 1016,
+     "priority": "10232363126812995899",
+     "area": 25.88062793452518,
+     "compact": 0.5973557233407901,
+     "clipped": 25.88062793452518,
+     "visible": 25.88062793452518,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/37",
+     "sample": 698,
+     "priority": "9634882679989063104",
+     "area": 6.531035210847569,
+     "compact": 0.6839906279658459,
+     "clipped": 6.531035210847569,
+     "visible": 6.531035210847568,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/40",
+     "sample": 1152,
+     "priority": "9524549527818665997",
+     "area": 2.9167765466940536,
+     "compact": 0.7195702577828287,
+     "clipped": 2.9167765466940545,
+     "visible": 0.0,
+     "parts": 0,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/a48487bb/10",
+     "sample": 222,
+     "priority": "6487539684064874197",
+     "area": 0.44619214981359967,
+     "compact": 0.6702237266867782,
+     "clipped": 0.44619214981359967,
+     "visible": 0.4461921498135996,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/a48487bb/51",
+     "sample": 815,
+     "priority": "6482278052750713204",
+     "area": 33.46555871976756,
+     "compact": 0.5187010585151427,
+     "clipped": 16.809927366406875,
+     "visible": 16.809927366406882,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/34",
+     "sample": 193,
+     "priority": "6175597066365094111",
+     "area": 0.3987440078648291,
+     "compact": 0.6402765030768731,
+     "clipped": 0.39874400786482916,
+     "visible": 0.3987440078648292,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/a48487bb/29",
+     "sample": 188,
+     "priority": "5211205859559504467",
+     "area": 20.88793512821739,
+     "compact": 0.3592397876738508,
+     "clipped": 18.214069353581127,
+     "visible": 18.214069353581124,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/a48487bb/54",
+     "sample": 1276,
+     "priority": "2016442019121093398",
+     "area": 104.98673300401079,
+     "compact": 0.70659408230806,
+     "clipped": 2.1408819386672002,
+     "visible": 2.1408819386672002,
+     "parts": 2,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/a48487bb/46",
+     "sample": 619,
+     "priority": "1490308298729807836",
+     "area": 4.418610641619784,
+     "compact": 0.7000636265293476,
+     "clipped": 4.418610641619784,
+     "visible": 4.391857957383527,
+     "parts": 1,
+     "raster": 1
+    }
+   ],
+   "substrateContactL": 309.09818419571553,
+   "greedy": {
+    "EW": {
+     "eligible": 126,
+     "eligibleMissing": 7,
+     "unseenTypeChange": 21,
+     "directOcean": 22,
+     "unseenOcean": 10,
+     "edges": 180,
+     "same": 117,
+     "unseenNS": 25,
+     "unseen": 21,
+     "corrT": 0.8410628027825715,
+     "corrRho": 0.7403135874659547,
+     "meanJumpT": 4.356703642835925
+    },
+    "NS": {
+     "eligible": 124,
+     "eligibleMissing": 7,
+     "unseenTypeChange": 14,
+     "directOcean": 17,
+     "unseenOcean": 7,
+     "edges": 176,
+     "same": 125,
+     "unseenNS": 15,
+     "unseen": 14,
+     "corrT": 0.8699519999398072,
+     "corrRho": 0.7547854301202882,
+     "meanJumpT": 3.843573679083765
+    },
+    "components": 28,
+    "types": 14,
+    "meanT": 22.68664158627375,
+    "meanRho": 2.8551972115400255,
+    "pairCorrelation": -0.7728711560327024,
+    "sdT": 15.511429835800103,
+    "sdRho": 0.061210771511087156
+   },
+   "grids": {
+    "half": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 180,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8637025955600561,
+      "corrRho": 0.8640189692015123,
+      "meanJumpT": 0.3499955859711841
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 176,
+      "same": 176,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8015498122209178,
+      "corrRho": 0.8037307615540954,
+      "meanJumpT": 0.41344352868221
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 7.895126403569347,
+     "meanRho": 2.898291889450716,
+     "pairCorrelation": -0.9958603795423198,
+     "sdT": 1.5033046245321398,
+     "sdRho": 0.049994158596218065,
+     "origins": 1,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 48.0,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 0,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 0.0,
+      "profiles": 3.552713678800501e-15,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 0.0,
+     "hash": "52472a5a86acbed88331317a6695e3c6aa961aa9a370b8b4eaff7ae6ea103e23"
+    },
+    "matched": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 180,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.4547297787207374,
+      "corrRho": 0.6943312410993372,
+      "meanJumpT": 0.7820794158696663
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 176,
+      "same": 176,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.612055750990403,
+      "corrRho": 0.6600900113836485,
+      "meanJumpT": 0.7578839386990766
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 7.888376251953498,
+     "meanRho": 2.8996478480096086,
+     "pairCorrelation": -0.8532277934827895,
+     "sdT": 1.6713982002349927,
+     "sdRho": 0.04371611555276721,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/44",
+       "area": 0.7489462147852315,
+       "fragments": 0,
+       "peak": 0.3970046575821253
+      },
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 191.25105378521476,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 6,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 7.105427357601002e-15,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 0.7489462147852315,
+     "hash": "d6c5e742859fc69d911d45a45bd311f812a04cd6436ace1e7bb5c08fefca573d"
+    },
+    "double": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 10,
+      "unseenTypeChange": 10,
+      "directOcean": 13,
+      "unseenOcean": 10,
+      "edges": 180,
+      "same": 167,
+      "unseenNS": 10,
+      "unseen": 10,
+      "corrT": 0.72890930874003,
+      "corrRho": 0.3901244869123526,
+      "meanJumpT": 2.949991640876268
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 7,
+      "unseenTypeChange": 7,
+      "directOcean": 8,
+      "unseenOcean": 7,
+      "edges": 176,
+      "same": 168,
+      "unseenNS": 7,
+      "unseen": 7,
+      "corrT": 0.8334458458087706,
+      "corrRho": 0.48024221800241546,
+      "meanJumpT": 2.2980098009188143
+     },
+     "components": 5,
+     "types": 4,
+     "meanT": 11.059183125680589,
+     "meanRho": 2.87987620682179,
+     "pairCorrelation": -0.6093110827345248,
+     "sdT": 8.357404349853171,
+     "sdRho": 0.04521365715802893,
+     "origins": 6,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/10",
+       "area": 0.4461921498135995,
+       "fragments": 0,
+       "peak": 0.08783002849326489
+      },
+      {
+       "key": "body-v1/a48487bb/37",
+       "area": 5.943104749588241,
+       "fragments": 1,
+       "peak": 0.7410625609325784
+      },
+      {
+       "key": "body-v1/a48487bb/4",
+       "area": 35.8324602869559,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/44",
+       "area": 0.7489462147852315,
+       "fragments": 0,
+       "peak": 0.18129712416439858
+      },
+      {
+       "key": "body-v1/a48487bb/45",
+       "area": 28.714971010520006,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 696.3143255883369,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 25,
+     "hidden": 2,
+     "split": 1,
+     "errors": {
+      "area": 4.547473508864641e-13,
+      "profiles": 5.684341886080802e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 71.68567441166297,
+     "hash": "c7c3e2d21d986c40fba3f6d09bc10544ded12f27dcb3d3353d4f0c22d79ab838"
+    },
+    "coarse": {
+     "EW": {
+      "eligible": 42,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 42,
+      "same": 42,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.2522733852778775,
+      "corrRho": 0.419747844944118,
+      "meanJumpT": 1.037148183203607
+     },
+     "NS": {
+      "eligible": 40,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 40,
+      "same": 40,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.2343940068781042,
+      "corrRho": 0.20569191989619232,
+      "meanJumpT": 1.1461609322962614
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 7.888376251953498,
+     "meanRho": 2.89765227077586,
+     "pairCorrelation": -0.8945347430576378,
+     "sdT": 1.359352947516664,
+     "sdRho": 0.038323524348297576,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/44",
+       "area": 0.7489462147852315,
+       "fragments": 0,
+       "peak": 0.18129712416439858
+      },
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 191.25105378521476,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 2,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 0.7489462147852315,
+     "hash": "e09b3ddfbb1748167e44638cfc563fd02c1c2442e765a95d7b58e90a9b6c3f56"
+    },
+    "fine": {
+     "EW": {
+      "eligible": 744,
+      "eligibleMissing": 3,
+      "unseenTypeChange": 3,
+      "directOcean": 4,
+      "unseenOcean": 3,
+      "edges": 744,
+      "same": 740,
+      "unseenNS": 3,
+      "unseen": 3,
+      "corrT": 0.6761185962969337,
+      "corrRho": 0.8366809644076705,
+      "meanJumpT": 0.45801889139414775
+     },
+     "NS": {
+      "eligible": 736,
+      "eligibleMissing": 2,
+      "unseenTypeChange": 2,
+      "directOcean": 4,
+      "unseenOcean": 2,
+      "edges": 736,
+      "same": 732,
+      "unseenNS": 2,
+      "unseen": 2,
+      "corrT": 0.6780704883199892,
+      "corrRho": 0.8231432877459953,
+      "meanJumpT": 0.48875840415365923
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 7.888376251953498,
+     "meanRho": 2.9010549807589356,
+     "pairCorrelation": -0.7803934520759629,
+     "sdT": 2.004933173815508,
+     "sdRho": 0.04693921485084272,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/44",
+       "area": 0.7489462147852315,
+       "fragments": 1,
+       "peak": 0.9000977126260526
+      },
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 191.25105378521476,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 10,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 4.263256414560601e-14,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 0.7489462147852313,
+     "hash": "3b29ac40542307256c00c77c0d52ed54a9c9a9f72b01bc6da0ba76be59ab2e6d"
+    },
+    "wide": {
+     "EW": {
+      "eligible": 3024,
+      "eligibleMissing": 152,
+      "unseenTypeChange": 152,
+      "directOcean": 165,
+      "unseenOcean": 151,
+      "edges": 3024,
+      "same": 2846,
+      "unseenNS": 155,
+      "unseen": 152,
+      "corrT": 0.8889927294866119,
+      "corrRho": 0.7119874801820152,
+      "meanJumpT": 2.3765160251977653
+     },
+     "NS": {
+      "eligible": 3008,
+      "eligibleMissing": 159,
+      "unseenTypeChange": 159,
+      "directOcean": 173,
+      "unseenOcean": 158,
+      "edges": 3008,
+      "same": 2831,
+      "unseenNS": 161,
+      "unseen": 159,
+      "corrT": 0.8869838282920484,
+      "corrRho": 0.7112887541377514,
+      "meanJumpT": 2.364640210638109
+     },
+     "components": 19,
+     "types": 6,
+     "meanT": 13.785136845916755,
+     "meanRho": 2.8792395072478727,
+     "pairCorrelation": -0.6690051159131307,
+     "sdT": 12.010190767904126,
+     "sdRho": 0.05064825875856506,
+     "origins": 18,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/10",
+       "area": 0.4461921498135995,
+       "fragments": 0,
+       "peak": 0.35132011397305957
+      },
+      {
+       "key": "body-v1/a48487bb/16",
+       "area": 25.880627934525183,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/22",
+       "area": 48.87753032769598,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/29",
+       "area": 18.21406935358113,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/3",
+       "area": 50.39088408984925,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/34",
+       "area": 0.3987440078648292,
+       "fragments": 0,
+       "peak": 0.24237920512023975
+      },
+      {
+       "key": "body-v1/a48487bb/37",
+       "area": 6.531035210847568,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/4",
+       "area": 232.35077730236927,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/a48487bb/41",
+       "area": 5.770654657003487,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/43",
+       "area": 0.9862730832609323,
+       "fragments": 1,
+       "peak": 0.527212210074833
+      },
+      {
+       "key": "body-v1/a48487bb/44",
+       "area": 0.7489462147852316,
+       "fragments": 0,
+       "peak": 0.3970046575821253
+      },
+      {
+       "key": "body-v1/a48487bb/45",
+       "area": 108.94499224610037,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/46",
+       "area": 4.391857957383526,
+       "fragments": 1,
+       "peak": 0.9695285799939193
+      },
+      {
+       "key": "body-v1/a48487bb/48",
+       "area": 6.382128108557661,
+       "fragments": 3,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/51",
+       "area": 16.80992736640688,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/a48487bb/54",
+       "area": 2.140881938667202,
+       "fragments": 2,
+       "peak": 0.6733798883325348
+      },
+      {
+       "key": "body-v1/a48487bb/7",
+       "area": 16.547641066119848,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 2526.186836985168,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 383,
+     "hidden": 3,
+     "split": 4,
+     "errors": {
+      "area": 1.3642420526593924e-12,
+      "profiles": 9.094947017729282e-13,
+      "thickness": 2.220446049250313e-16,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 545.813163014832,
+     "hash": "ae14c8684ad15e186b008d995b3a60d602b567efd475dc37612578d84de12153"
+    },
+    "sphereArea": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 180,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.5837594765498403,
+      "corrRho": 0.6399753081481526,
+      "meanJumpT": 0.7364214363330319
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 176,
+      "same": 176,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.5096063446237338,
+      "corrRho": 0.6094267395214716,
+      "meanJumpT": 0.7952104348420611
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 7.835431917911837,
+     "meanRho": 2.900539632286156,
+     "pairCorrelation": -0.9036671556057517,
+     "sdT": 1.466424801236964,
+     "sdRho": 0.04269838416767594,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/a48487bb/44",
+       "area": 0.7489462147852317,
+       "fragments": 0,
+       "peak": 0.3409388772182069
+      },
+      {
+       "key": "body-v1/a48487bb/A1",
+       "area": 240.96762360603077,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 4,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 4.263256414560601e-14,
+      "thickness": 0.0,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 0.7489462147852317,
+     "hash": "ef3ee3e72a132a8d6712936cbe9b9c1fbf39ab8660f42913b7d76fd4fc1f8727"
+    }
+   },
+   "water": {
+    "half": {
+     "h": 0.058671897364001406,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "7e03449b26c8f3c997a92430d7c9703205f3104e448d0312cdae50ee6c2abd96",
+     "lowH": 0.04572844768496459,
+     "highH": 0.06888214029973504,
+     "input": "cb6d5052f5031d05ea07b8afac74391c7fbc1a4bf908d3973157a2eac8dd6c7b"
+    },
+    "matched": {
+     "h": 0.05836010479184929,
+     "load": 1.7763568394002505e-15,
+     "water": 5.551115123125783e-17,
+     "field": "618a4039b1db61f885ca5c67f8974841d4ec8d7a890e19269aca4259cc0d91f1",
+     "lowH": 0.04534888836056621,
+     "highH": 0.06862380449687996,
+     "input": "685f77e1fc2ad09367eebb7d913585456db7bed79fc0f6946f91482897ab95c0"
+    },
+    "double": {
+     "h": 0.06840112296647217,
+     "load": 1.7763568394002505e-15,
+     "water": -5.551115123125783e-17,
+     "field": "e9a427331d68836020f122ae9bdcdddfb73b8b6ab954c911e5dc61f8f92cc68c",
+     "lowH": 0.053877134777421475,
+     "highH": 0.07977303576075648,
+     "input": "60eb4f250a82e29169de8bf2357c910bd7867bc8a75c2b91388152809ffb90e5"
+    },
+    "coarse": {
+     "h": 0.05841755396173807,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "d8cc0909f7f9257ffb74d8e63ff29348075e259ee7f7e19bf9c6b733a516296a",
+     "lowH": 0.04547410428270126,
+     "highH": 0.06862779689747171,
+     "input": "7a6b24651c3651adefa27fc7542b7d163aa430de6b563ae451ec1344189785ec"
+    },
+    "fine": {
+     "h": 0.058188944151038965,
+     "load": 1.7763568394002505e-15,
+     "water": 4.3021142204224816e-16,
+     "field": "48ec62968acb2baef2f531131d10e2214378bc153a6653880825a9180d80e373",
+     "lowH": 0.04517772771975589,
+     "highH": 0.06845264385606964,
+     "input": "dfe458e748897fec25110f5c02c398d62183b17ab84773c03e8bb60791afd490"
+    },
+    "wide": {
+     "h": 0.07408858945339944,
+     "load": 1.7763568394002505e-15,
+     "water": 1.6653345369377348e-16,
+     "field": "186796cae960d4aebcf7863be3ee367ee9ca30cbbfb8ac7534b5acc4d9007f69",
+     "lowH": 0.058163011249201244,
+     "highH": 0.08653336429596285,
+     "input": "5c5c748415da53798565d95c0cc54be15943197f144337e29fadd9d1535135b2"
+    },
+    "sphereArea": {
+     "h": 0.058067207702063944,
+     "load": 1.7763568394002505e-15,
+     "water": -6.938893903907228e-17,
+     "field": "154db45021eee69eb9db7ee153764050ee3287989cdb359f2c769c5292bc2ff3",
+     "lowH": 0.045104421724401635,
+     "highH": 0.06827745063779758,
+     "input": "dfa42e237aba159f17e3280eb62e2a5958353f36b9838fd7d4e305e133ea4fa2"
+    },
+    "removed": {
+     "h": 0.06732803000406344,
+     "load": 1.7763568394002505e-15,
+     "water": 8.881784197001252e-16,
+     "field": "9050f6dfddeeb6a650ee25b8f11a6b0a2f7451752d9567991b50f2762209e7fe",
+     "lowH": 0.0527440323901194,
+     "highH": 0.07875790169445965,
+     "input": "2c97d5f8bf4a3ef6efa08fc3640efe133909477c163ee26d502804f676e41153"
+    }
+   }
+  },
+  {
+   "seed": 1541067307,
+   "key": 1681792215,
+   "macroSeed": 1005569004,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1832698824,
+    "curvature": 1.4267084469149607,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08326990574289536
+   },
+   "velocities": [
+    "485d4fa396b7e70011b7df1c71c46196eb7cafa84847b5001514463102cb1a1d",
+    "414206b384f73fcd07249c980cb50e763e7a3f0698ba99a646c31430e7db3adc"
+   ],
+   "sourceHash": "d89f94e2dfe25dbca1c87f861f06828804a49d4dbbc5b0215e4604f0baa2ba7c",
+   "changedSource": "body-v1/643e1cd7/9",
+   "coveredCells": 463,
+   "changedCells": 463,
+   "restored": true,
+   "samples": [
+    {
+     "key": "body-v1/643e1cd7/33",
+     "sample": 113,
+     "priority": "17045744369279219374",
+     "area": 17.499522967088378,
+     "compact": 0.7141503155153617,
+     "clipped": 17.49952296708839,
+     "visible": 17.499522967088378,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/27",
+     "sample": 131,
+     "priority": "17030764105502130593",
+     "area": 0.3173006290651895,
+     "compact": 0.5744483778152532,
+     "clipped": 0.3173006290651896,
+     "visible": 0.3173006290651896,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/643e1cd7/10",
+     "sample": 98,
+     "priority": "15254536341196213008",
+     "area": 44.16824242877303,
+     "compact": 0.49997321750333484,
+     "clipped": 44.16824242877305,
+     "visible": 44.16824242877299,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/43",
+     "sample": 984,
+     "priority": "14864124748145518699",
+     "area": 13.994416378733513,
+     "compact": 0.503442826482807,
+     "clipped": 13.99441637873351,
+     "visible": 13.994416378733513,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/1",
+     "sample": 148,
+     "priority": "14382173331545180950",
+     "area": 42.59050368170822,
+     "compact": 0.648446931422738,
+     "clipped": 42.59050368170821,
+     "visible": 27.22356611042272,
+     "parts": 2,
+     "raster": 3
+    },
+    {
+     "key": "body-v1/643e1cd7/2",
+     "sample": 865,
+     "priority": "13604746979437528118",
+     "area": 19.76340422797114,
+     "compact": 0.4660053811040771,
+     "clipped": 9.965093756490356,
+     "visible": 9.965093756490356,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/15",
+     "sample": 959,
+     "priority": "13190876560833184667",
+     "area": 41.87766187644315,
+     "compact": 0.4037150953557388,
+     "clipped": 41.877661876443106,
+     "visible": 19.058100791414052,
+     "parts": 4,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/643e1cd7/22",
+     "sample": 669,
+     "priority": "11564668855821884842",
+     "area": 178.94582571378945,
+     "compact": 0.3628153739309212,
+     "clipped": 149.24387751881778,
+     "visible": 137.2197565580445,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/18",
+     "sample": 581,
+     "priority": "11155011291492557718",
+     "area": 11.164034297605106,
+     "compact": 0.5552825458290644,
+     "clipped": 11.164034297605106,
+     "visible": 11.164034297605106,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/21",
+     "sample": 189,
+     "priority": "10172346464616761473",
+     "area": 14.17506434948154,
+     "compact": 0.7390642669685115,
+     "clipped": 14.175064349481541,
+     "visible": 9.217918741714302,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/29",
+     "sample": 1195,
+     "priority": "9811433706720195130",
+     "area": 20.637958939429854,
+     "compact": 0.409632197604477,
+     "clipped": 20.637958939429854,
+     "visible": 20.637958939429854,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/39",
+     "sample": 86,
+     "priority": "8947530861202719275",
+     "area": 631.9869967294309,
+     "compact": 0.23332162650878766,
+     "clipped": 209.71945792438376,
+     "visible": 204.73482017567054,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/7",
+     "sample": 1305,
+     "priority": "8752120756217679000",
+     "area": 20.173611042249878,
+     "compact": 0.5825492622022189,
+     "clipped": 20.173611042249874,
+     "visible": 0.0,
+     "parts": 0,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/643e1cd7/37",
+     "sample": 387,
+     "priority": "7085084530656438625",
+     "area": 4.792892459887334,
+     "compact": 0.6357570328896459,
+     "clipped": 4.700046798161173,
+     "visible": 4.700046798161174,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/38",
+     "sample": 125,
+     "priority": "5915707928166000877",
+     "area": 211.9470008193921,
+     "compact": 0.2713980974691103,
+     "clipped": 211.94700081939214,
+     "visible": 147.15532112180003,
+     "parts": 1,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/643e1cd7/5",
+     "sample": 620,
+     "priority": "4715155157088352259",
+     "area": 23.10790838337318,
+     "compact": 0.4386289377487178,
+     "clipped": 23.107908383373175,
+     "visible": 23.10790838337318,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/36",
+     "sample": 1171,
+     "priority": "4482466115900441478",
+     "area": 0.9681353523150565,
+     "compact": 0.7851922909636712,
+     "clipped": 0.9681353523150564,
+     "visible": 0.0,
+     "parts": 0,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/643e1cd7/26",
+     "sample": 98,
+     "priority": "4143021519644425765",
+     "area": 44.168242428773056,
+     "compact": 0.4999732175033351,
+     "clipped": 44.168242428773034,
+     "visible": 44.16824242877304,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/31",
+     "sample": 120,
+     "priority": "3624242917561162680",
+     "area": 234.42193185430952,
+     "compact": 0.39695556637706475,
+     "clipped": 23.46920013137573,
+     "visible": 14.114673452496262,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/643e1cd7/9",
+     "sample": 551,
+     "priority": "1135924945530834055",
+     "area": 730.7167113117657,
+     "compact": 0.22929732179685694,
+     "clipped": 430.7728816357401,
+     "visible": 353.5521958871777,
+     "parts": 1,
+     "raster": 1
+    }
+   ],
+   "substrateContactL": 379.04138713778264,
+   "greedy": {
+    "EW": {
+     "eligible": 86,
+     "eligibleMissing": 6,
+     "unseenTypeChange": 19,
+     "directOcean": 28,
+     "unseenOcean": 9,
+     "edges": 180,
+     "same": 104,
+     "unseenNS": 21,
+     "unseen": 19,
+     "corrT": 0.5909592065036828,
+     "corrRho": 0.5291227477065923,
+     "meanJumpT": 6.830316018538796
+    },
+    "NS": {
+     "eligible": 89,
+     "eligibleMissing": 13,
+     "unseenTypeChange": 30,
+     "directOcean": 26,
+     "unseenOcean": 14,
+     "edges": 176,
+     "same": 99,
+     "unseenNS": 30,
+     "unseen": 30,
+     "corrT": 0.5719396388354029,
+     "corrRho": 0.5024786060236337,
+     "meanJumpT": 6.341409881261722
+    },
+    "components": 36,
+    "types": 17,
+    "meanT": 27.70963827474578,
+    "meanRho": 2.8217397062663685,
+    "pairCorrelation": -0.528014513811082,
+    "sdT": 12.233116852255677,
+    "sdRho": 0.04643446456628625
+   },
+   "grids": {
+    "half": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 180,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.7932646465081911,
+      "corrRho": 0.801951176323581,
+      "meanJumpT": 0.4502497389359424
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 176,
+      "same": 176,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.7255262352273515,
+      "corrRho": 0.7389408783094248,
+      "meanJumpT": 0.5214400478040905
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 8.019339625392833,
+     "meanRho": 2.8951886029527887,
+     "pairCorrelation": -0.9959915452698372,
+     "sdT": 1.474313973542293,
+     "sdRho": 0.05007681184657534,
+     "origins": 1,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 48.0,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 0,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 7.105427357601002e-15,
+      "profiles": 1.0658141036401503e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 0.0,
+     "hash": "99a69a8fc32ee59a93b183b889629616c80ea6a761430786c7a1d757e2047276"
+    },
+    "matched": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 3,
+      "unseenTypeChange": 3,
+      "directOcean": 3,
+      "unseenOcean": 3,
+      "edges": 180,
+      "same": 177,
+      "unseenNS": 3,
+      "unseen": 3,
+      "corrT": 0.8071902663493801,
+      "corrRho": 0.6150518950616394,
+      "meanJumpT": 1.1991951448323468
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 176,
+      "same": 172,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.7677916877008213,
+      "corrRho": 0.61448344909928,
+      "meanJumpT": 1.3488970369047626
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 8.955007429810237,
+     "meanRho": 2.8975353308284304,
+     "pairCorrelation": -0.5711031779793235,
+     "sdT": 5.674729428173659,
+     "sdRho": 0.04470249234945037,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/5",
+       "area": 7.33748637584163,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 184.66251362415835,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 9,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 7.33748637584163,
+     "hash": "1c551ce57262e5fddb1cecf22290556b50951d0a403b65fd5b9ee8616a351e7c"
+    },
+    "double": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 18,
+      "unseenTypeChange": 18,
+      "directOcean": 18,
+      "unseenOcean": 18,
+      "edges": 180,
+      "same": 157,
+      "unseenNS": 18,
+      "unseen": 18,
+      "corrT": 0.8319020703421365,
+      "corrRho": 0.5357775733878074,
+      "meanJumpT": 3.3557968409506422
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 16,
+      "unseenTypeChange": 16,
+      "directOcean": 16,
+      "unseenOcean": 16,
+      "edges": 176,
+      "same": 158,
+      "unseenNS": 16,
+      "unseen": 16,
+      "corrT": 0.7833688534978479,
+      "corrRho": 0.48774626880153094,
+      "meanJumpT": 3.7622296670407467
+     },
+     "components": 8,
+     "types": 4,
+     "meanT": 13.671115518180594,
+     "meanRho": 2.8749763349900603,
+     "pairCorrelation": -0.6839647008395046,
+     "sdT": 10.870934653703724,
+     "sdRho": 0.04409564666071641,
+     "origins": 9,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/1",
+       "area": 20.38531890075916,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/22",
+       "area": 19.708543022724005,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/29",
+       "area": 2.015501799968114,
+       "fragments": 0,
+       "peak": 0.455100004326293
+      },
+      {
+       "key": "body-v1/643e1cd7/33",
+       "area": 4.8884357048385505,
+       "fragments": 1,
+       "peak": 0.5318516598653007
+      },
+      {
+       "key": "body-v1/643e1cd7/38",
+       "area": 4.991923061605551,
+       "fragments": 0,
+       "peak": 0.451071855784556
+      },
+      {
+       "key": "body-v1/643e1cd7/39",
+       "area": 10.114533626228194,
+       "fragments": 1,
+       "peak": 0.9356636923729339
+      },
+      {
+       "key": "body-v1/643e1cd7/5",
+       "area": 22.855668890136894,
+       "fragments": 1,
+       "peak": 0.9744186417205
+      },
+      {
+       "key": "body-v1/643e1cd7/9",
+       "area": 52.65976332516325,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 630.3803116685763,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 50,
+     "hidden": 2,
+     "split": 2,
+     "errors": {
+      "area": 2.2737367544323206e-13,
+      "profiles": 1.4210854715202004e-13,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 137.6196883314237,
+     "hash": "301c6037417c447aa8cac6a8b6b36a3987b99100184b6101bd1e376ff127a014"
+    },
+    "coarse": {
+     "EW": {
+      "eligible": 42,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 42,
+      "same": 41,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.8079683632257955,
+      "corrRho": 0.3574371184721103,
+      "meanJumpT": 1.738024947316441
+     },
+     "NS": {
+      "eligible": 40,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 40,
+      "same": 39,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.7868973715567504,
+      "corrRho": 0.2236953160915697,
+      "meanJumpT": 1.8719452613241594
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 8.955007429810237,
+     "meanRho": 2.893931409205488,
+     "pairCorrelation": -0.6017897216571153,
+     "sdT": 4.863950754452652,
+     "sdRho": 0.038468838057274725,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/5",
+       "area": 7.33748637584163,
+       "fragments": 1,
+       "peak": 0.9581531647272394
+      },
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 184.66251362415835,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 4,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 0.0
+     },
+     "bodyArea": 7.33748637584163,
+     "hash": "20e095bf9e5707794ae5906704a33e116cd03e62d01976e7cbc18a10a1893289"
+    },
+    "fine": {
+     "EW": {
+      "eligible": 744,
+      "eligibleMissing": 7,
+      "unseenTypeChange": 7,
+      "directOcean": 7,
+      "unseenOcean": 7,
+      "edges": 744,
+      "same": 737,
+      "unseenNS": 7,
+      "unseen": 7,
+      "corrT": 0.9200105046472846,
+      "corrRho": 0.8124637641180346,
+      "meanJumpT": 0.688200117575059
+     },
+     "NS": {
+      "eligible": 736,
+      "eligibleMissing": 11,
+      "unseenTypeChange": 11,
+      "directOcean": 11,
+      "unseenOcean": 11,
+      "edges": 736,
+      "same": 727,
+      "unseenNS": 11,
+      "unseen": 11,
+      "corrT": 0.9066401995917274,
+      "corrRho": 0.8100242297648724,
+      "meanJumpT": 0.7354239842937358
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 8.95500742981024,
+     "meanRho": 2.898924745719455,
+     "pairCorrelation": -0.5632784629928476,
+     "sdT": 5.82799285714478,
+     "sdRho": 0.04792170803045182,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/5",
+       "area": 7.33748637584163,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 184.66251362415838,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 17,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 2.1316282072803006e-14,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 7.33748637584163,
+     "hash": "9cdd6849bb85a70d90c66b24d73e48f1f7ee128c0544b1a335893469b0fe384b"
+    },
+    "wide": {
+     "EW": {
+      "eligible": 3024,
+      "eligibleMissing": 219,
+      "unseenTypeChange": 219,
+      "directOcean": 217,
+      "unseenOcean": 210,
+      "edges": 3024,
+      "same": 2758,
+      "unseenNS": 221,
+      "unseen": 219,
+      "corrT": 0.9104702988582297,
+      "corrRho": 0.7518325633674947,
+      "meanJumpT": 2.6802800639268467
+     },
+     "NS": {
+      "eligible": 3008,
+      "eligibleMissing": 197,
+      "unseenTypeChange": 197,
+      "directOcean": 200,
+      "unseenOcean": 189,
+      "edges": 3008,
+      "same": 2746,
+      "unseenNS": 201,
+      "unseen": 197,
+      "corrT": 0.9135211916909799,
+      "corrRho": 0.7584684895847605,
+      "meanJumpT": 2.702495088622197
+     },
+     "components": 22,
+     "types": 6,
+     "meanT": 19.40463410056869,
+     "meanRho": 2.861599106567997,
+     "pairCorrelation": -0.7428774187954394,
+     "sdT": 14.656669710351565,
+     "sdRho": 0.052299051101358573,
+     "origins": 19,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/1",
+       "area": 27.223566110422716,
+       "fragments": 3,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/10",
+       "area": 44.16824242877303,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/15",
+       "area": 19.05810079141405,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/18",
+       "area": 11.16403429760511,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/2",
+       "area": 9.965093756490354,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/21",
+       "area": 9.217918741714303,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/22",
+       "area": 137.21975655804454,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/26",
+       "area": 44.168242428773034,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/27",
+       "area": 0.31730062906518963,
+       "fragments": 0,
+       "peak": 0.2456935042434713
+      },
+      {
+       "key": "body-v1/643e1cd7/29",
+       "area": 20.63795893942985,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/31",
+       "area": 14.114673452496262,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/33",
+       "area": 17.499522967088378,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/37",
+       "area": 4.700046798161174,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/38",
+       "area": 147.15532112180006,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/39",
+       "area": 204.73482017567048,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/643e1cd7/43",
+       "area": 13.994416378733515,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/5",
+       "area": 23.10790838337317,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/9",
+       "area": 353.5521958871776,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 1970.0008801537672,
+       "fragments": 7,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 598,
+     "hidden": 1,
+     "split": 4,
+     "errors": {
+      "area": 3.183231456205249e-12,
+      "profiles": 3.410605131648481e-13,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 1101.9991198462326,
+     "hash": "3cf0d527147184c4e72ac5ae4fe7aca6a9601bb0674d7f8e34a9380671611083"
+    },
+    "sphereArea": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 180,
+      "same": 176,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.8500717723706154,
+      "corrRho": 0.6809172658653672,
+      "meanJumpT": 1.2910889961405048
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 176,
+      "same": 172,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.796839361875071,
+      "corrRho": 0.598728728882131,
+      "meanJumpT": 1.453670444721294
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.228774924982515,
+     "meanRho": 2.894383482581491,
+     "pairCorrelation": -0.5801419119589465,
+     "sdT": 6.016547440286153,
+     "sdRho": 0.04485766601199228,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/643e1cd7/5",
+       "area": 10.914708175507451,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/643e1cd7/A1",
+       "area": 230.80186164530855,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 10,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 0.0,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 10.914708175507448,
+     "hash": "8f90cd3d5633bf24ab92b6ec260099b6b0d2f96d2a3ff2c66f08800324b64cf3"
+    }
+   },
+   "water": {
+    "half": {
+     "h": 0.058023282896485916,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "abd074104f528b9c271358c8def34807d502c63652def1ce5160517951072c7c",
+     "lowH": 0.04649049407706957,
+     "highH": 0.06964418669184003,
+     "input": "41f0f416ec893447066d5c32f841de8b8f5c8b5185012b87ee51aff30d2e6246"
+    },
+    "matched": {
+     "h": 0.05898656304411282,
+     "load": 1.7763568394002505e-15,
+     "water": 8.326672684688674e-17,
+     "field": "6d0f8c03087af9aa0b4a267622f7cd49fe0d606e56c1d9d31f8f63083ffb4506",
+     "lowH": 0.046952348623852294,
+     "highH": 0.07111272352622146,
+     "input": "079b4105b2b64c17eabfb41eb6716719002e8e4c7b7972a1b2b35e72230a6418"
+    },
+    "double": {
+     "h": 0.07525889831586238,
+     "load": 1.7763568394002505e-15,
+     "water": 2.7755575615628914e-17,
+     "field": "b08098efa39358cc2cd7e9cddc5b550c94ae9d54c8b22857853e82359e900b3a",
+     "lowH": 0.06106152202705922,
+     "highH": 0.08928081701226771,
+     "input": "86549ceac85607fffd2636680975ea89599b1df260f8e367ae73ab3003536b9f"
+    },
+    "coarse": {
+     "h": 0.0605005608346909,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "30316fad9e3df9971f5cce546dce43efe6793ee20e18a32c0cef8059e3feb047",
+     "lowH": 0.04847372058033581,
+     "highH": 0.07236871790228659,
+     "input": "460f7cb0331b65af1c70565c150cc3afeabbcb2a5ee300f23f3d0531a3963d1a"
+    },
+    "fine": {
+     "h": 0.05896287024651765,
+     "load": 1.7763568394002505e-15,
+     "water": -3.191891195797325e-16,
+     "field": "5ef7497394d5ade191bbf0613539a08e9e1e5cad6efc08fec4274d4d964b4354",
+     "lowH": 0.046908776406949876,
+     "highH": 0.07108285011234226,
+     "input": "31f39d1f3c0a1184557253439636c97441229c0e082cbb079d274db430e7a7f3"
+    },
+    "wide": {
+     "h": 0.09428490019051312,
+     "load": 1.7763568394002505e-15,
+     "water": -9.71445146547012e-17,
+     "field": "d1ad3ea3e3c5ce97ec60146af81a66299b83ea088784aff126b0a67faf9575eb",
+     "lowH": 0.07624151385544835,
+     "highH": 0.11204364059121295,
+     "input": "86b507deb87f88077fb9b01a48f7b44a094bd9fc7d18bf8e8f89c90a902e8025"
+    },
+    "sphereArea": {
+     "h": 0.06034585070158452,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "a7b494fe470f76508aa2bf1a142b027ca66eaebddad04c824755a9fb9c8d899f",
+     "lowH": 0.04822029954040269,
+     "highH": 0.07248850650925238,
+     "input": "ceaa85ade2250e294f0fdf75c8610c3c9a7a8729cc056448ec4dd82fe466e129"
+    },
+    "removed": {
+     "h": 0.08039331599204991,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "5410e83492c28dcac79e58590e74596d51e4fea274e3d0e6d8d89389b199acbc",
+     "lowH": 0.06498894771403599,
+     "highH": 0.09576212781849994,
+     "input": "8c2518441cfbd66780afc47093e1a8c42bf0b9ebd583a07c4f26e3324d424c64"
+    }
+   }
+  },
+  {
+   "seed": 2027109451,
+   "key": 2356501386,
+   "macroSeed": 1894381914,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1907087194,
+    "curvature": 1.4440283389864557,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08385693710124462
+   },
+   "velocities": [
+    "8a13a4d331e874d1977a6962661f4edc8ed6f9776e34cd7857bba46177f6ff5e",
+    "7a0dbc927ec032c0af5c29ed590226b1751c9f19896fd15e6e1e5bf5cf3398f6"
+   ],
+   "sourceHash": "9ce94ccc83bb4e183239a60e8e0b5f6392abc9faadef8c539667b2e74b931c3b",
+   "changedSource": "body-v1/8c755b8a/39",
+   "coveredCells": 423,
+   "changedCells": 423,
+   "restored": true,
+   "samples": [
+    {
+     "key": "body-v1/8c755b8a/2",
+     "sample": 779,
+     "priority": "16939349310043180812",
+     "area": 7.669290807922074,
+     "compact": 0.4488122847255455,
+     "clipped": 7.669290807922073,
+     "visible": 7.669290807922074,
+     "parts": 1,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/8c755b8a/17",
+     "sample": 677,
+     "priority": "16753998148401412558",
+     "area": 9.332486838620811,
+     "compact": 0.3367149920555032,
+     "clipped": 9.332486838620813,
+     "visible": 9.332486838620813,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/42",
+     "sample": 1095,
+     "priority": "14623974490409031758",
+     "area": 2.969438898478807,
+     "compact": 0.7010971155781353,
+     "clipped": 2.9694388984788063,
+     "visible": 2.9694388984788067,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/43",
+     "sample": 489,
+     "priority": "13021710642418938410",
+     "area": 13.492254900008176,
+     "compact": 0.5493530507905557,
+     "clipped": 13.492254900008176,
+     "visible": 13.49225490000817,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/39",
+     "sample": 86,
+     "priority": "11614603470919077191",
+     "area": 631.9869967294313,
+     "compact": 0.23332162650878777,
+     "clipped": 356.59676180426385,
+     "visible": 356.59676180426374,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/21",
+     "sample": 221,
+     "priority": "10764554214692565654",
+     "area": 11.479723370219377,
+     "compact": 0.6365417388551772,
+     "clipped": 8.255937275541,
+     "visible": 8.255937275540997,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/7",
+     "sample": 561,
+     "priority": "10652130340751148333",
+     "area": 42.50135863222355,
+     "compact": 0.3357975805669238,
+     "clipped": 42.50135863222357,
+     "visible": 32.06034302313235,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/32",
+     "sample": 1333,
+     "priority": "8995491509387704567",
+     "area": 16.97368904347598,
+     "compact": 0.46833287279695285,
+     "clipped": 16.97368904347598,
+     "visible": 16.973689043475982,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/34",
+     "sample": 1260,
+     "priority": "7812529745569982885",
+     "area": 74.36999450337285,
+     "compact": 0.25683820471180135,
+     "clipped": 0.033146070211745426,
+     "visible": 0.03314607021174542,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/8c755b8a/26",
+     "sample": 649,
+     "priority": "6947532931422327286",
+     "area": 15.467202843856766,
+     "compact": 0.583431196405032,
+     "clipped": 11.7031356384465,
+     "visible": 11.7031356384465,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/8c755b8a/12",
+     "sample": 619,
+     "priority": "4940779248207416890",
+     "area": 4.418610641619784,
+     "compact": 0.700063626529347,
+     "clipped": 4.418610641619784,
+     "visible": 4.418610641619784,
+     "parts": 1,
+     "raster": 1
+    }
+   ],
+   "substrateContactL": 236.42025773479213,
+   "greedy": {
+    "EW": {
+     "eligible": 58,
+     "eligibleMissing": 0,
+     "unseenTypeChange": 8,
+     "directOcean": 0,
+     "unseenOcean": 0,
+     "edges": 180,
+     "same": 97,
+     "unseenNS": 10,
+     "unseen": 8,
+     "corrT": 0.5901645765588012,
+     "corrRho": 0.52505441651392,
+     "meanJumpT": 4.0842497918040745
+    },
+    "NS": {
+     "eligible": 59,
+     "eligibleMissing": 0,
+     "unseenTypeChange": 17,
+     "directOcean": 0,
+     "unseenOcean": 0,
+     "edges": 176,
+     "same": 102,
+     "unseenNS": 22,
+     "unseen": 18,
+     "corrT": 0.5622608951771081,
+     "corrRho": 0.4821003825840876,
+     "meanJumpT": 4.290072546041826
+    },
+    "components": 39,
+    "types": 17,
+    "meanT": 42.911008999488296,
+    "meanRho": 2.7900335505487703,
+    "pairCorrelation": -0.11791311809418009,
+    "sdT": 7.6221366404157305,
+    "sdRho": 0.027484569198755637
+   },
+   "grids": {
+    "half": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 180,
+      "same": 174,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.8409706838528033,
+      "corrRho": 0.7531022906907107,
+      "meanJumpT": 1.5427570015000358
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 9,
+      "unseenTypeChange": 9,
+      "directOcean": 9,
+      "unseenOcean": 9,
+      "edges": 176,
+      "same": 167,
+      "unseenNS": 9,
+      "unseen": 9,
+      "corrT": 0.6144500031971211,
+      "corrRho": 0.766914737092264,
+      "meanJumpT": 2.132979234608424
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.81033123689663,
+     "meanRho": 2.9018728495205046,
+     "pairCorrelation": -0.6380706441027981,
+     "sdT": 7.945547116194317,
+     "sdRho": 0.04415172107095222,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 2.9442605715273484,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 45.05573942847265,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 18,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 4.440892098500626e-16,
+      "profiles": 3.552713678800501e-15,
+      "thickness": 2.220446049250313e-16,
+      "mass": 0.0
+     },
+     "bodyArea": 2.9442605715273484,
+     "hash": "56e6d56ef79f2aace2d37f446c0b212569629caaf53189b2fec74dc8096aa585"
+    },
+    "matched": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 6,
+      "unseenTypeChange": 6,
+      "directOcean": 6,
+      "unseenOcean": 6,
+      "edges": 180,
+      "same": 174,
+      "unseenNS": 6,
+      "unseen": 6,
+      "corrT": 0.814432001419724,
+      "corrRho": 0.6334406590068221,
+      "meanJumpT": 1.5500915947113714
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 14,
+      "unseenTypeChange": 14,
+      "directOcean": 14,
+      "unseenOcean": 14,
+      "edges": 176,
+      "same": 162,
+      "unseenNS": 14,
+      "unseen": 14,
+      "corrT": 0.40681414070189087,
+      "corrRho": 0.5106882316691203,
+      "meanJumpT": 2.8151155343777563
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.329614259777138,
+     "meanRho": 2.900365054971573,
+     "pairCorrelation": -0.6517860681666781,
+     "sdT": 6.184133410495144,
+     "sdRho": 0.041742481390762705,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 9.332486838620813,
+       "fragments": 1,
+       "peak": 0.9404442193659843
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 182.6675131613792,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 23,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 2.842170943040401e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 9.332486838620813,
+     "hash": "a686840d1f6e33e99d38a0cf5512d28d9018cf0c6c3b65da92107ea71ac00ed1"
+    },
+    "double": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 19,
+      "unseenTypeChange": 19,
+      "directOcean": 17,
+      "unseenOcean": 17,
+      "edges": 180,
+      "same": 161,
+      "unseenNS": 19,
+      "unseen": 19,
+      "corrT": 0.5992514565951836,
+      "corrRho": 0.5091557277199795,
+      "meanJumpT": 3.4211783339672985
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 17,
+      "unseenTypeChange": 17,
+      "directOcean": 19,
+      "unseenOcean": 17,
+      "edges": 176,
+      "same": 159,
+      "unseenNS": 17,
+      "unseen": 17,
+      "corrT": 0.5584154007357633,
+      "corrRho": 0.48806179338556127,
+      "meanJumpT": 3.478176799390188
+     },
+     "components": 8,
+     "types": 4,
+     "meanT": 10.949302257160225,
+     "meanRho": 2.883555772312955,
+     "pairCorrelation": -0.7258631642097304,
+     "sdT": 7.801075023733587,
+     "sdRho": 0.04623713771924266,
+     "origins": 6,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 9.332486838620811,
+       "fragments": 1,
+       "peak": 0.6796779467023919
+      },
+      {
+       "key": "body-v1/8c755b8a/2",
+       "area": 7.669290807922074,
+       "fragments": 1,
+       "peak": 0.7679545890252791
+      },
+      {
+       "key": "body-v1/8c755b8a/32",
+       "area": 16.27828976801748,
+       "fragments": 1,
+       "peak": 0.9978337542655504
+      },
+      {
+       "key": "body-v1/8c755b8a/39",
+       "area": 13.938845035536534,
+       "fragments": 1,
+       "peak": 0.7662862155153718
+      },
+      {
+       "key": "body-v1/8c755b8a/7",
+       "area": 28.22782966348488,
+       "fragments": 2,
+       "peak": 0.9882897096326514
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 692.5532578864182,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 44,
+     "hidden": 0,
+     "split": 2,
+     "errors": {
+      "area": 2.2737367544323206e-13,
+      "profiles": 1.4210854715202004e-13,
+      "thickness": 2.220446049250313e-16,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 75.44674211358178,
+     "hash": "d24b5e4276697c76fdbe40d0483d1b9613ec1407c34a812fc9de9484ccda4e1c"
+    },
+    "coarse": {
+     "EW": {
+      "eligible": 42,
+      "eligibleMissing": 2,
+      "unseenTypeChange": 2,
+      "directOcean": 2,
+      "unseenOcean": 2,
+      "edges": 42,
+      "same": 40,
+      "unseenNS": 2,
+      "unseen": 2,
+      "corrT": 0.7657977493384971,
+      "corrRho": 0.5000899613936228,
+      "meanJumpT": 1.9239103058475262
+     },
+     "NS": {
+      "eligible": 40,
+      "eligibleMissing": 6,
+      "unseenTypeChange": 6,
+      "directOcean": 6,
+      "unseenOcean": 6,
+      "edges": 40,
+      "same": 36,
+      "unseenNS": 6,
+      "unseen": 6,
+      "corrT": -0.02625544475488772,
+      "corrRho": 0.1669677893070942,
+      "meanJumpT": 3.8767850635090704
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.329614259777136,
+     "meanRho": 2.8967898696762635,
+     "pairCorrelation": -0.7062459561584895,
+     "sdT": 5.266094525627319,
+     "sdRho": 0.03627102079032054,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 9.332486838620811,
+       "fragments": 1,
+       "peak": 0.6796779467023919
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 182.6675131613792,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 8,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 0.0,
+      "profiles": 7.105427357601002e-15,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 0.0
+     },
+     "bodyArea": 9.332486838620811,
+     "hash": "f6c3808975f38e4b42ff3c8bca743f4d35854be421d5461a248afb57a5b40b69"
+    },
+    "fine": {
+     "EW": {
+      "eligible": 744,
+      "eligibleMissing": 14,
+      "unseenTypeChange": 14,
+      "directOcean": 14,
+      "unseenOcean": 14,
+      "edges": 744,
+      "same": 728,
+      "unseenNS": 14,
+      "unseen": 14,
+      "corrT": 0.8717419190016257,
+      "corrRho": 0.8105768739601896,
+      "meanJumpT": 1.0708443027595451
+     },
+     "NS": {
+      "eligible": 736,
+      "eligibleMissing": 28,
+      "unseenTypeChange": 28,
+      "directOcean": 28,
+      "unseenOcean": 28,
+      "edges": 736,
+      "same": 708,
+      "unseenNS": 28,
+      "unseen": 28,
+      "corrT": 0.7022606499973287,
+      "corrRho": 0.7422406321397614,
+      "meanJumpT": 1.6847709578757704
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.329614259777136,
+     "meanRho": 2.9026831059416884,
+     "pairCorrelation": -0.608327625968211,
+     "sdT": 7.083809865380796,
+     "sdRho": 0.0440629057768161,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 9.332486838620811,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 182.6675131613792,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 46,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 1.1102230246251565e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 9.33248683862081,
+     "hash": "c2fb19de21e54a6e667ee24d81825f84bc4ac1c1bfffd646e2b935e9de7534fc"
+    },
+    "wide": {
+     "EW": {
+      "eligible": 3024,
+      "eligibleMissing": 123,
+      "unseenTypeChange": 123,
+      "directOcean": 128,
+      "unseenOcean": 120,
+      "edges": 3024,
+      "same": 2892,
+      "unseenNS": 123,
+      "unseen": 123,
+      "corrT": 0.905374636345067,
+      "corrRho": 0.7193922430661505,
+      "meanJumpT": 1.9096301713311512
+     },
+     "NS": {
+      "eligible": 3008,
+      "eligibleMissing": 131,
+      "unseenTypeChange": 131,
+      "directOcean": 138,
+      "unseenOcean": 131,
+      "edges": 3008,
+      "same": 2867,
+      "unseenNS": 132,
+      "unseen": 131,
+      "corrT": 0.89659207788465,
+      "corrRho": 0.7142319244496097,
+      "meanJumpT": 2.015918601995351
+     },
+     "components": 12,
+     "types": 6,
+     "meanT": 12.92873347632092,
+     "meanRho": 2.8781195801463846,
+     "pairCorrelation": -0.6349922065289563,
+     "sdT": 11.164056970058802,
+     "sdRho": 0.05189640192290372,
+     "origins": 12,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/12",
+       "area": 4.418610641619783,
+       "fragments": 1,
+       "peak": 0.9848126255786226
+      },
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 9.332486838620813,
+       "fragments": 1,
+       "peak": 0.9404442193659843
+      },
+      {
+       "key": "body-v1/8c755b8a/2",
+       "area": 7.669290807922074,
+       "fragments": 2,
+       "peak": 0.9990645921751177
+      },
+      {
+       "key": "body-v1/8c755b8a/21",
+       "area": 8.255937275541,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/26",
+       "area": 11.703135638446502,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/32",
+       "area": 16.97368904347598,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/34",
+       "area": 0.03314607021174542,
+       "fragments": 0,
+       "peak": 0.03314607021174542
+      },
+      {
+       "key": "body-v1/8c755b8a/39",
+       "area": 356.5967618042638,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/8c755b8a/42",
+       "area": 2.9694388984788045,
+       "fragments": 1,
+       "peak": 0.8678357162822872
+      },
+      {
+       "key": "body-v1/8c755b8a/43",
+       "area": 13.492254900008174,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/7",
+       "area": 32.060343023132354,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 2608.494905058279,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 297,
+     "hidden": 1,
+     "split": 1,
+     "errors": {
+      "area": 3.637978807091713e-12,
+      "profiles": 1.1368683772161603e-12,
+      "thickness": 0.0,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 463.50509494172104,
+     "hash": "1259f3193199a4b7d2a685a48cf7445c482e51b8f515fa40b86b7672d71431f7"
+    },
+    "sphereArea": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 180,
+      "same": 176,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.7962161318306266,
+      "corrRho": 0.6381305249309017,
+      "meanJumpT": 1.4630504769293655
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 12,
+      "unseenTypeChange": 12,
+      "directOcean": 12,
+      "unseenOcean": 12,
+      "edges": 176,
+      "same": 164,
+      "unseenNS": 12,
+      "unseen": 12,
+      "corrT": 0.2914005704045655,
+      "corrRho": 0.42213794547193545,
+      "meanJumpT": 2.6733941600159663
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 8.999461805816436,
+     "meanRho": 2.9006948998126085,
+     "pairCorrelation": -0.6069812445220129,
+     "sdT": 5.656572287314011,
+     "sdRho": 0.041660768523746075,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/8c755b8a/17",
+       "area": 9.332486838620811,
+       "fragments": 1,
+       "peak": 0.9472461361971503
+      },
+      {
+       "key": "body-v1/8c755b8a/A1",
+       "area": 232.38408298219517,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 19,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 1.7763568394002505e-15,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 0.0
+     },
+     "bodyArea": 9.332486838620811,
+     "hash": "723642e5762fbbb7f0b199aee1808c42630b2177213d3cc736740a150309315d"
+    }
+   },
+   "water": {
+    "half": {
+     "h": 0.06048448758647307,
+     "load": 1.7763568394002505e-15,
+     "water": -1.249000902703301e-16,
+     "field": "77b60ace799db07e710596780c79601003e9d03201e4df0fa03092d3f81ab572",
+     "lowH": 0.047604796302111896,
+     "highH": 0.07252780761996346,
+     "input": "d34076d046e4949af3ae75bec78475723284de74b9b8d04bf5b8db904018d2a6"
+    },
+    "matched": {
+     "h": 0.060473271098051944,
+     "load": 1.7763568394002505e-15,
+     "water": -4.163336342344337e-17,
+     "field": "6f5e34d16627cda2ccf564bfb4e536ce53e3bc13e4500018c5bc5bba61e4d2bd",
+     "lowH": 0.04759357981369077,
+     "highH": 0.07247334319966274,
+     "input": "e8dcac3e2c4116eb4ecef6d42fe674510f5bb77965d831759c1b1bc79e6165b5"
+    },
+    "double": {
+     "h": 0.06728944884349523,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "600289acf944d0cec5b541d92b36af6b56c022fef1e5eec86e093a3d1c0a3be5",
+     "lowH": 0.05378107735023262,
+     "highH": 0.07987781764801123,
+     "input": "3db0e2bae638de453958f6ca7c912dd90f06f116ed695b7b1425a69a71d0d4c4"
+    },
+    "coarse": {
+     "h": 0.0618798277901434,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "6d994c168d34d28b6da196225b72abb64f2e78873d8fd22af609eeb661b498e6",
+     "lowH": 0.04898616645498987,
+     "highH": 0.07384051630914139,
+     "input": "4c28eeec38f93bce8074607f99e900e3142f1e8ae9ee9b1b435a67e73351e847"
+    },
+    "fine": {
+     "h": 0.059317312674556345,
+     "load": 1.7763568394002505e-15,
+     "water": -1.5265566588595902e-16,
+     "field": "13772cd0d5dbddf7ea384025e17e282dee996564eee9cfd1f9ed671ca9c3324e",
+     "lowH": 0.04663523589031314,
+     "highH": 0.07118000450814083,
+     "input": "48d95f75296e7068dad553d655a57a1e1c84427ae36cf3aeb266829d472a67b6"
+    },
+    "wide": {
+     "h": 0.07076620281340294,
+     "load": 1.7763568394002505e-15,
+     "water": 6.38378239159465e-16,
+     "field": "da778862e13e9052939e9ef607b37014b7e9559c039236355acdc40bf66e6a83",
+     "lowH": 0.05658020171925428,
+     "highH": 0.084002957756506,
+     "input": "793f03c4c8384937e8b85c5041b6946d95fa0294e3f504e9eb62fce439535035"
+    },
+    "sphereArea": {
+     "h": 0.05950582990209453,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "9e7f010781d7ea3dae9770b091b709bf63978f75d40ceeeeb10c9e7a5f32f2a0",
+     "lowH": 0.04703140401397236,
+     "highH": 0.07120650345328822,
+     "input": "becc25447843534f00e93e490ac31e07325acfd756461bbe15720fb6b10cd795"
+    },
+    "removed": {
+     "h": 0.061835725026355676,
+     "load": 1.7763568394002505e-15,
+     "water": -1.3877787807814457e-17,
+     "field": "46754a1b421026431ec58a5eece1e1e9ff0ce08f5ef7fd2366ddf9ca3ba4dcfe",
+     "lowH": 0.04935270629711785,
+     "highH": 0.0735202588400815,
+     "input": "d506817e76b68361f80bd99d4cc35ecf739912be9a1b77eb79dccd69debd2e0c"
+    }
+   }
+  },
+  {
+   "seed": 64847321,
+   "key": 275435869,
+   "macroSeed": 463592119,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3537226417,
+    "curvature": 1.8235747036113343,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09538585459773984
+   },
+   "velocities": [
+    "986a55710904ef2e018340a2f28d3d5681adbab0cf2796abf41423905dcb3526",
+    "48d6084774a429325efd26b2563b93ed933867b18bbca39a64d2556bdf85c4dc"
+   ],
+   "sourceHash": "ed676076f2269a7a776b22a01d5d0b8cfb1b21e73fb84d497f00087c734843d5",
+   "changedSource": "body-v1/106ad15d/11",
+   "coveredCells": 488,
+   "changedCells": 488,
+   "restored": true,
+   "samples": [
+    {
+     "key": "body-v1/106ad15d/34",
+     "sample": 189,
+     "priority": "16847555144564002454",
+     "area": 14.175064349481536,
+     "compact": 0.739064266968511,
+     "clipped": 14.175064349481536,
+     "visible": 14.175064349481538,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/19",
+     "sample": 1152,
+     "priority": "16561109565001186258",
+     "area": 2.91677654669406,
+     "compact": 0.7195702577828279,
+     "clipped": 2.91677654669406,
+     "visible": 2.9167765466940603,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/11",
+     "sample": 551,
+     "priority": "15756982019006944295",
+     "area": 730.7167113117665,
+     "compact": 0.22929732179685705,
+     "clipped": 424.0572532624672,
+     "visible": 424.05725326246716,
+     "parts": 1,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/106ad15d/38",
+     "sample": 407,
+     "priority": "15593975240257341873",
+     "area": 23.29845777647341,
+     "compact": 0.3598465784343493,
+     "clipped": 0.006979616467208829,
+     "visible": 0.00697961646720883,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/106ad15d/28",
+     "sample": 487,
+     "priority": "15434043088397003590",
+     "area": 0.7716147896629434,
+     "compact": 0.7723458575952796,
+     "clipped": 0.7716147896629435,
+     "visible": 0.7716147896629435,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/106ad15d/39",
+     "sample": 910,
+     "priority": "13755227754459878439",
+     "area": 28.872229618807992,
+     "compact": 0.7226882890947338,
+     "clipped": 24.10952502300447,
+     "visible": 24.10952502300447,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/23",
+     "sample": 994,
+     "priority": "12471343387155274616",
+     "area": 24.915047126383328,
+     "compact": 0.41785500748851095,
+     "clipped": 12.806606404406963,
+     "visible": 12.806606404406967,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/16",
+     "sample": 372,
+     "priority": "11829280556222384300",
+     "area": 0.6494398053120379,
+     "compact": 0.7499215510768884,
+     "clipped": 0.6494398053120379,
+     "visible": 0.6494398053120379,
+     "parts": 1,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/106ad15d/25",
+     "sample": 322,
+     "priority": "10699172990506531274",
+     "area": 11.769046774499923,
+     "compact": 0.4888449000067189,
+     "clipped": 11.769046774499921,
+     "visible": 11.769046774499923,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/10",
+     "sample": 900,
+     "priority": "7771812434719284663",
+     "area": 4.958986355502311,
+     "compact": 0.719805449956757,
+     "clipped": 4.958986355502311,
+     "visible": 4.958986355502311,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/1",
+     "sample": 756,
+     "priority": "4489334075757795848",
+     "area": 31.91908769993735,
+     "compact": 0.45281848558140386,
+     "clipped": 24.11353032600072,
+     "visible": 10.178333649191257,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/106ad15d/41",
+     "sample": 322,
+     "priority": "3520365058602005583",
+     "area": 11.769046774499921,
+     "compact": 0.4888449000067188,
+     "clipped": 11.769046774499921,
+     "visible": 11.769046774499921,
+     "parts": 1,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/106ad15d/14",
+     "sample": 86,
+     "priority": "2160100714890769247",
+     "area": 631.9869967294306,
+     "compact": 0.2333216265087873,
+     "clipped": 222.2047807554554,
+     "visible": 210.48583511422308,
+     "parts": 3,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/106ad15d/45",
+     "sample": 992,
+     "priority": "697420343190288096",
+     "area": 42.5426567589167,
+     "compact": 0.26218052454397206,
+     "clipped": 11.601932318236212,
+     "visible": 11.601932318236212,
+     "parts": 1,
+     "raster": 1
+    }
+   ],
+   "substrateContactL": 283.3527938681747,
+   "greedy": {
+    "EW": {
+     "eligible": 72,
+     "eligibleMissing": 13,
+     "unseenTypeChange": 32,
+     "directOcean": 30,
+     "unseenOcean": 14,
+     "edges": 180,
+     "same": 102,
+     "unseenNS": 33,
+     "unseen": 32,
+     "corrT": 0.6575809340583577,
+     "corrRho": 0.6011858178887193,
+     "meanJumpT": 7.095604178603324
+    },
+    "NS": {
+     "eligible": 73,
+     "eligibleMissing": 10,
+     "unseenTypeChange": 33,
+     "directOcean": 22,
+     "unseenOcean": 15,
+     "edges": 176,
+     "same": 93,
+     "unseenNS": 36,
+     "unseen": 33,
+     "corrT": 0.6351632331057984,
+     "corrRho": 0.5275727777278971,
+     "meanJumpT": 7.24038019641536
+    },
+    "components": 43,
+    "types": 19,
+    "meanT": 28.424187384809134,
+    "meanRho": 2.817416632100734,
+    "pairCorrelation": -0.662991186338609,
+    "sdT": 14.906771707731732,
+    "sdRho": 0.058569080117181885
+   },
+   "grids": {
+    "half": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 180,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8065217523222766,
+      "corrRho": 0.8124784884937215,
+      "meanJumpT": 0.5427184090284707
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 176,
+      "same": 176,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8412846288533463,
+      "corrRho": 0.8461444989604568,
+      "meanJumpT": 0.4430818113316398
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 8.426724807030666,
+     "meanRho": 2.8821172954569065,
+     "pairCorrelation": -0.9967258983883511,
+     "sdT": 1.6603956796779482,
+     "sdRho": 0.05591325895997937,
+     "origins": 1,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 48.0,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 0,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 0.0,
+      "profiles": 7.105427357601002e-15,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 0.0,
+     "hash": "cdbcc0998830242468edcb9c5717261b6271dff6b25764b34ff5496806dedea4"
+    },
+    "matched": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 3,
+      "unseenTypeChange": 3,
+      "directOcean": 3,
+      "unseenOcean": 3,
+      "edges": 180,
+      "same": 177,
+      "unseenNS": 3,
+      "unseen": 3,
+      "corrT": 0.8238906204828654,
+      "corrRho": 0.6496729018198375,
+      "meanJumpT": 1.2304634891165231
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 3,
+      "unseenTypeChange": 3,
+      "directOcean": 3,
+      "unseenOcean": 3,
+      "edges": 176,
+      "same": 173,
+      "unseenNS": 3,
+      "unseen": 3,
+      "corrT": 0.7578905322857524,
+      "corrRho": 0.6686813408548548,
+      "meanJumpT": 1.299464967238042
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 8.998347904702326,
+     "meanRho": 2.8969094937750697,
+     "pairCorrelation": -0.5532906248116473,
+     "sdT": 5.347824530663027,
+     "sdRho": 0.044903851131020446,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/11",
+       "area": 6.873084458475592,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/28",
+       "area": 0.7716147896629432,
+       "fragments": 0,
+       "peak": 0.4054782881240666
+      },
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 184.35530075186148,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 11,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 8.526512829121202e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 7.644699248138536,
+     "hash": "7fd944e387b0d76f8ac59449e06376cf14c849d95d964e70d989994d0ac1b96e"
+    },
+    "double": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 14,
+      "unseenTypeChange": 14,
+      "directOcean": 14,
+      "unseenOcean": 14,
+      "edges": 180,
+      "same": 166,
+      "unseenNS": 14,
+      "unseen": 14,
+      "corrT": 0.8331379141879378,
+      "corrRho": 0.5230903292080087,
+      "meanJumpT": 2.6816369187677846
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 15,
+      "unseenTypeChange": 15,
+      "directOcean": 15,
+      "unseenOcean": 15,
+      "edges": 176,
+      "same": 161,
+      "unseenNS": 15,
+      "unseen": 15,
+      "corrT": 0.7855834035732071,
+      "corrRho": 0.5407193108940123,
+      "meanJumpT": 2.9422480797848887
+     },
+     "components": 6,
+     "types": 3,
+     "meanT": 12.130628286370765,
+     "meanRho": 2.884698442013848,
+     "pairCorrelation": -0.6950236161844372,
+     "sdT": 9.23965496312868,
+     "sdRho": 0.04296158343400998,
+     "origins": 6,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/11",
+       "area": 100.75628980213237,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/14",
+       "area": 8.382922462920362,
+       "fragments": 2,
+       "peak": 0.8621339228216254
+      },
+      {
+       "key": "body-v1/106ad15d/19",
+       "area": 2.6812113559078488,
+       "fragments": 1,
+       "peak": 0.6243767005195289
+      },
+      {
+       "key": "body-v1/106ad15d/28",
+       "area": 0.7716147896629433,
+       "fragments": 0,
+       "peak": 0.1186124187252362
+      },
+      {
+       "key": "body-v1/106ad15d/34",
+       "area": 2.8700962368378535,
+       "fragments": 0,
+       "peak": 0.48566674273486254
+      },
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 652.5378653525386,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 37,
+     "hidden": 2,
+     "split": 2,
+     "errors": {
+      "area": 4.263256414560601e-14,
+      "profiles": 8.526512829121202e-14,
+      "thickness": 4.440892098500626e-16,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 115.46213464746137,
+     "hash": "89f79b6838ad74df4447f192aa07c05e6ff9fb5932aaeeaceee59d86bab59f66"
+    },
+    "coarse": {
+     "EW": {
+      "eligible": 42,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 42,
+      "same": 41,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.7575543261996202,
+      "corrRho": 0.31280518516237754,
+      "meanJumpT": 1.8544700871723416
+     },
+     "NS": {
+      "eligible": 40,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 40,
+      "same": 39,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.697375596585879,
+      "corrRho": 0.4027408647773711,
+      "meanJumpT": 2.0035410822017368
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 8.998347904702326,
+     "meanRho": 2.8943214880210646,
+     "pairCorrelation": -0.5713678878370861,
+     "sdT": 4.809744702177967,
+     "sdRho": 0.03987370880032225,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/11",
+       "area": 6.873084458475592,
+       "fragments": 1,
+       "peak": 0.9906498847941224
+      },
+      {
+       "key": "body-v1/106ad15d/28",
+       "area": 0.7716147896629433,
+       "fragments": 0,
+       "peak": 0.1186124187252362
+      },
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 184.35530075186145,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 5,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 2.1316282072803006e-14,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 7.644699248138536,
+     "hash": "b0785aaf946a1633279db7a4bb83d493aa8aa39ef1dbbdad5453abb5646fdcce"
+    },
+    "fine": {
+     "EW": {
+      "eligible": 744,
+      "eligibleMissing": 6,
+      "unseenTypeChange": 6,
+      "directOcean": 8,
+      "unseenOcean": 6,
+      "edges": 744,
+      "same": 736,
+      "unseenNS": 6,
+      "unseen": 6,
+      "corrT": 0.8929961655522934,
+      "corrRho": 0.8232467276671864,
+      "meanJumpT": 0.7239763806614182
+     },
+     "NS": {
+      "eligible": 736,
+      "eligibleMissing": 10,
+      "unseenTypeChange": 10,
+      "directOcean": 11,
+      "unseenOcean": 10,
+      "edges": 736,
+      "same": 725,
+      "unseenNS": 10,
+      "unseen": 10,
+      "corrT": 0.8602883378492685,
+      "corrRho": 0.8494654289773057,
+      "meanJumpT": 0.7452998704793292
+     },
+     "components": 3,
+     "types": 3,
+     "meanT": 8.998347904702328,
+     "meanRho": 2.898404466424783,
+     "pairCorrelation": -0.5426562915797876,
+     "sdT": 5.6595335274679375,
+     "sdRho": 0.04764236274079401,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/11",
+       "area": 6.873084458475591,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/28",
+       "area": 0.7716147896629435,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 184.35530075186148,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 22,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 5.684341886080802e-14,
+      "profiles": 3.552713678800501e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 7.644699248138535,
+     "hash": "1d6cda3eeb8c163ea70ec7d57e665ab55c65d0ddb40d0b46ad6110d58b0fa755"
+    },
+    "wide": {
+     "EW": {
+      "eligible": 3024,
+      "eligibleMissing": 144,
+      "unseenTypeChange": 144,
+      "directOcean": 153,
+      "unseenOcean": 144,
+      "edges": 3024,
+      "same": 2872,
+      "unseenNS": 145,
+      "unseen": 144,
+      "corrT": 0.9201785241900169,
+      "corrRho": 0.7408610164416006,
+      "meanJumpT": 2.0109477920440244
+     },
+     "NS": {
+      "eligible": 3008,
+      "eligibleMissing": 143,
+      "unseenTypeChange": 143,
+      "directOcean": 154,
+      "unseenOcean": 143,
+      "edges": 3008,
+      "same": 2843,
+      "unseenNS": 143,
+      "unseen": 143,
+      "corrT": 0.9179598452192482,
+      "corrRho": 0.7315697511294448,
+      "meanJumpT": 2.0418442164655026
+     },
+     "components": 18,
+     "types": 6,
+     "meanT": 15.264032736714428,
+     "meanRho": 2.876744619672731,
+     "pairCorrelation": -0.6893166926686323,
+     "sdT": 12.589007367181242,
+     "sdRho": 0.050083159187654235,
+     "origins": 15,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/1",
+       "area": 10.178333649191256,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/10",
+       "area": 4.9589863555023115,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/11",
+       "area": 424.0572532624671,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/106ad15d/14",
+       "area": 210.48583511422305,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/106ad15d/16",
+       "area": 0.6494398053120386,
+       "fragments": 0,
+       "peak": 0.44073341822065165
+      },
+      {
+       "key": "body-v1/106ad15d/19",
+       "area": 2.91677654669406,
+       "fragments": 1,
+       "peak": 0.859649311970532
+      },
+      {
+       "key": "body-v1/106ad15d/23",
+       "area": 12.806606404406967,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/25",
+       "area": 11.769046774499923,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/28",
+       "area": 0.7716147896629432,
+       "fragments": 0,
+       "peak": 0.4054782881240666
+      },
+      {
+       "key": "body-v1/106ad15d/34",
+       "area": 14.175064349481538,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/38",
+       "area": 0.00697961646720883,
+       "fragments": 0,
+       "peak": 0.00697961646720883
+      },
+      {
+       "key": "body-v1/106ad15d/39",
+       "area": 24.10952502300447,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/41",
+       "area": 11.76904677449992,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/45",
+       "area": 11.601932318236212,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 2331.743559216351,
+       "fragments": 4,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 344,
+     "hidden": 3,
+     "split": 4,
+     "errors": {
+      "area": 2.2737367544323206e-12,
+      "profiles": 1.0231815394945443e-12,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 740.2564407836489,
+     "hash": "968afeb644db5428aff16d7a1cd1c3cbc4e0866174b0dabfd063d76c53b48692"
+    },
+    "sphereArea": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 180,
+      "same": 176,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.8567503020290654,
+      "corrRho": 0.6040491378320713,
+      "meanJumpT": 1.444293533867356
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 4,
+      "unseenOcean": 4,
+      "edges": 176,
+      "same": 172,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.8448570902663011,
+      "corrRho": 0.6988731425510666,
+      "meanJumpT": 1.396449136660027
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.536125463564078,
+     "meanRho": 2.895458247802471,
+     "pairCorrelation": -0.5785409777580678,
+     "sdT": 6.392775996526323,
+     "sdRho": 0.044690396100630796,
+     "origins": 3,
+     "nonzero": [
+      {
+       "key": "body-v1/106ad15d/11",
+       "area": 13.667360038562187,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/106ad15d/28",
+       "area": 0.7716147896629433,
+       "fragments": 0,
+       "peak": 0.36741038928625297
+      },
+      {
+       "key": "body-v1/106ad15d/A1",
+       "area": 227.27759499259085,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 14,
+     "hidden": 1,
+     "split": 0,
+     "errors": {
+      "area": 8.526512829121202e-14,
+      "profiles": 1.4210854715202004e-14,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 14.438974828225131,
+     "hash": "5a8dadbda675c51597569563ec075324c107b7f4563a7f58b5fc0cd2fdc35ef8"
+    }
+   },
+   "water": {
+    "half": {
+     "h": 0.06945429804056334,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "8249734c08b1fd10da2e52ee022deb02b91ae5e0f1ceb648a8b276a787efbca1",
+     "lowH": 0.04950564055550652,
+     "highH": 0.07265933317027697,
+     "input": "cf9817b1ab51b7123347dcebe56ceb3a6c24c8f420ad70a4cd8d2709ae459227"
+    },
+    "matched": {
+     "h": 0.06861247160353366,
+     "load": 1.7763568394002505e-15,
+     "water": -4.163336342344337e-17,
+     "field": "8d7cd5ee238d3c21503de27731b5038a49f2bbca5a71a0838ead44bce2017ada",
+     "lowH": 0.04768950758697986,
+     "highH": 0.0719568560867131,
+     "input": "3097dec777553857d40adc438aaaad1c50a55a87655b2707c13e93b51e6873c0"
+    },
+    "double": {
+     "h": 0.07985017392069595,
+     "load": 1.7763568394002505e-15,
+     "water": -4.163336342344337e-17,
+     "field": "aa52308fe11bed02f5e2bcc3c429a797aaf55f0e5d1509da63e78681f5a8bdcf",
+     "lowH": 0.05627104292622346,
+     "highH": 0.08357966934436273,
+     "input": "cdb336634e77ea7fb9bb6bc924086e353943d9166feeaddf4382d4ba20fa8db5"
+    },
+    "coarse": {
+     "h": 0.06939934967661737,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "0f6f65870c00f01bcaef1900afb6520dee1fe4effc16d8b4352d4291d47b8432",
+     "lowH": 0.04858335925742765,
+     "highH": 0.07274249718686708,
+     "input": "1992e24ca299083be79ac990c618b93a080e219b8f9e7942c8e22637396005fc"
+    },
+    "fine": {
+     "h": 0.0681802606906131,
+     "load": 1.7763568394002505e-15,
+     "water": -1.942890293094024e-16,
+     "field": "e7abdf574c0f55fe9674f4b28eba90c86c77db44df17a674f4d9af9dfeaa51ac",
+     "lowH": 0.047341689351125295,
+     "highH": 0.07151145433877527,
+     "input": "b9f165ec368e094b7cff75f534242650646d5c372080c69a5245f22dcce22b38"
+    },
+    "wide": {
+     "h": 0.0890091684891032,
+     "load": 1.7763568394002505e-15,
+     "water": 0,
+     "field": "9896120171c7c725a20cab8a69903b1f67675999620bc292ca67b7ebcfb8d91b",
+     "lowH": 0.06264760648961887,
+     "highH": 0.09319942190936564,
+     "input": "f18b407dda13e5064a537b82efe4dccd915068f29dc33a02670861217ce1d45f"
+    },
+    "sphereArea": {
+     "h": 0.07014313207599933,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "2836aaa96f203c1c6a21755be4c10bcff4d3bacb5060304b8b927380a5ffc413",
+     "lowH": 0.0488429709070947,
+     "highH": 0.07354540551225751,
+     "input": "a1069d2b71d017345433a91646af0123e3c01418b658dc36961ebc05d19c60f8"
+    },
+    "removed": {
+     "h": 0.07490536808087879,
+     "load": 1.7763568394002505e-15,
+     "water": 4.440892098500626e-16,
+     "field": "bf5a8feee23c873830af809e998c139440f789e103e0f029c936e7deccbbd22b",
+     "lowH": 0.052506082424064994,
+     "highH": 0.07848901315542356,
+     "input": "36a1dbf263c8551c884bb50d140ccc58bf0fb51dc3baaf0e64293d599527f2a2"
+    }
+   }
+  },
+  {
+   "seed": 158928527,
+   "key": 1872696939,
+   "macroSeed": 2756911194,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3000040699,
+    "curvature": 1.6985014070986075,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.0918480876518603
+   },
+   "velocities": [
+    "64f2cca3d95f04bf7a86b5135ef0d67b67fd80e2e2e094cf9900c06c918e7abc",
+    "062b5940253633c46c533fee796791f62d31a202fd87eea6d4086054dc3c5be2"
+   ],
+   "sourceHash": "98492e162585b00ea18ce7c903931c528aff7bd54d2df70d88c652325eed1bde",
+   "changedSource": "body-v1/6f9f166b/41",
+   "coveredCells": 402,
+   "changedCells": 402,
+   "restored": true,
+   "samples": [
+    {
+     "key": "body-v1/6f9f166b/40",
+     "sample": 1096,
+     "priority": "17397283713567922706",
+     "area": 128.53939907432115,
+     "compact": 0.32015173893045434,
+     "clipped": 128.53939907432115,
+     "visible": 128.53939907432118,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/3",
+     "sample": 174,
+     "priority": "17353770582878433847",
+     "area": 50.6294792204673,
+     "compact": 0.6543819553577149,
+     "clipped": 50.62947922046733,
+     "visible": 50.62947922046734,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/7",
+     "sample": 1164,
+     "priority": "16767953334465174114",
+     "area": 15.23264369414122,
+     "compact": 0.32782087327192005,
+     "clipped": 14.115511096521827,
+     "visible": 14.11551109652183,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/24",
+     "sample": 15,
+     "priority": "15930217841391551700",
+     "area": 125.8318958633048,
+     "compact": 0.640956615698126,
+     "clipped": 125.83189586330478,
+     "visible": 125.83189586330477,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/45",
+     "sample": 160,
+     "priority": "15748780512662975025",
+     "area": 311.25133362429307,
+     "compact": 0.24872474585315085,
+     "clipped": 141.11756809815807,
+     "visible": 101.8163764528295,
+     "parts": 2,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/6f9f166b/42",
+     "sample": 620,
+     "priority": "13651911704393158110",
+     "area": 23.10790838337317,
+     "compact": 0.4386289377487175,
+     "clipped": 4.6640916297312005,
+     "visible": 4.6640916297312005,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/25",
+     "sample": 756,
+     "priority": "13455991326541907765",
+     "area": 31.91908769993735,
+     "compact": 0.4528184855814041,
+     "clipped": 31.919087699937343,
+     "visible": 31.919087699937343,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/44",
+     "sample": 677,
+     "priority": "8959355244061628453",
+     "area": 9.33248683862081,
+     "compact": 0.33671499205550354,
+     "clipped": 5.8359802627892154,
+     "visible": 0.0,
+     "parts": 0,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/6f9f166b/26",
+     "sample": 160,
+     "priority": "7762035011650153108",
+     "area": 311.25133362429295,
+     "compact": 0.2487247458531507,
+     "clipped": 172.4001579005867,
+     "visible": 157.77223493014492,
+     "parts": 2,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/29",
+     "sample": 15,
+     "priority": "6696929995971355395",
+     "area": 125.83189586330482,
+     "compact": 0.6409566156981256,
+     "clipped": 49.427787373619985,
+     "visible": 49.427787373619985,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/38",
+     "sample": 387,
+     "priority": "6177259799886718959",
+     "area": 4.792892459887333,
+     "compact": 0.6357570328896456,
+     "clipped": 1.679217459874436,
+     "visible": 1.0602174650892369,
+     "parts": 2,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/47",
+     "sample": 488,
+     "priority": "4425604800373879490",
+     "area": 0.7716147896629423,
+     "compact": 0.7723458575952785,
+     "clipped": 0.7716147896629423,
+     "visible": 0.0,
+     "parts": 0,
+     "raster": 0
+    },
+    {
+     "key": "body-v1/6f9f166b/19",
+     "sample": 985,
+     "priority": "4056130177164695811",
+     "area": 2.9989339109422346,
+     "compact": 0.7199768578814698,
+     "clipped": 2.998933910942234,
+     "visible": 2.998933910942234,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/41",
+     "sample": 86,
+     "priority": "3503389458797591522",
+     "area": 631.9869967294306,
+     "compact": 0.23332162650878754,
+     "clipped": 357.8216530554777,
+     "visible": 351.18575243564175,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/18",
+     "sample": 893,
+     "priority": "2278836585373233468",
+     "area": 268.28013821535177,
+     "compact": 0.22820920180729448,
+     "clipped": 130.2028347618086,
+     "visible": 91.10893788106783,
+     "parts": 2,
+     "raster": 2
+    },
+    {
+     "key": "body-v1/6f9f166b/9",
+     "sample": 650,
+     "priority": "601519625694903272",
+     "area": 10.05092617245911,
+     "compact": 0.592281035857402,
+     "clipped": 6.984242526553177,
+     "visible": 6.984242526553178,
+     "parts": 1,
+     "raster": 1
+    },
+    {
+     "key": "body-v1/6f9f166b/23",
+     "sample": 125,
+     "priority": "296277374915089442",
+     "area": 211.94700081939197,
+     "compact": 0.27139809746911003,
+     "clipped": 6.573494364238796,
+     "visible": 5.165888540311974,
+     "parts": 1,
+     "raster": 1
+    }
+   ],
+   "substrateContactL": 367.5921410683421,
+   "greedy": {
+    "EW": {
+     "eligible": 117,
+     "eligibleMissing": 0,
+     "unseenTypeChange": 1,
+     "directOcean": 41,
+     "unseenOcean": 1,
+     "edges": 180,
+     "same": 135,
+     "unseenNS": 1,
+     "unseen": 1,
+     "corrT": 0.39338869174128804,
+     "corrRho": 0.5355599072250609,
+     "meanJumpT": 1.2822657362567003
+    },
+    "NS": {
+     "eligible": 120,
+     "eligibleMissing": 0,
+     "unseenTypeChange": 1,
+     "directOcean": 35,
+     "unseenOcean": 1,
+     "edges": 176,
+     "same": 139,
+     "unseenNS": 1,
+     "unseen": 1,
+     "corrT": 0.3487056140117632,
+     "corrRho": 0.5394681043946117,
+     "meanJumpT": 1.4867437301912616
+    },
+    "components": 15,
+    "types": 5,
+    "meanT": 8.930924472885613,
+    "meanRho": 2.8795825323317303,
+    "pairCorrelation": -0.6865997225929431,
+    "sdT": 2.9293389890571278,
+    "sdRho": 0.05458479401627763
+   },
+   "grids": {
+    "half": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 180,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8484549067424492,
+      "corrRho": 0.8422236542064971,
+      "meanJumpT": 0.41105022833214283
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 0,
+      "unseenOcean": 0,
+      "edges": 176,
+      "same": 176,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8758108336576109,
+      "corrRho": 0.8789640670862917,
+      "meanJumpT": 0.3511081653020941
+     },
+     "components": 1,
+     "types": 1,
+     "meanT": 8.186181009073215,
+     "meanRho": 2.89022822241173,
+     "pairCorrelation": -0.99720168610344,
+     "sdT": 1.6396979339506947,
+     "sdRho": 0.055150740879351866,
+     "origins": 1,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 48.0,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 0,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 7.105427357601002e-15,
+      "profiles": 3.552713678800501e-15,
+      "thickness": 2.220446049250313e-16,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 0.0,
+     "hash": "cb5a03bf717e417e73018a3f8c81bb908e006ec5d8b7d4c2b3bd7befe8ac266e"
+    },
+    "matched": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 2,
+      "unseenOcean": 0,
+      "edges": 180,
+      "same": 178,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.8586258564328519,
+      "corrRho": 0.6987141551733402,
+      "meanJumpT": 1.0350443481374199
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 3,
+      "unseenTypeChange": 3,
+      "directOcean": 3,
+      "unseenOcean": 3,
+      "edges": 176,
+      "same": 173,
+      "unseenNS": 3,
+      "unseen": 3,
+      "corrT": 0.7200206509538695,
+      "corrRho": 0.654589681498189,
+      "meanJumpT": 1.2172339549969378
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.055857191563106,
+     "meanRho": 2.882944655861498,
+     "pairCorrelation": -0.5196529293158637,
+     "sdT": 4.681871242664399,
+     "sdRho": 0.05021191427196764,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/24",
+       "area": 5.431498809811532,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 186.56850119018847,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 8,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 2.842170943040401e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 5.431498809811532,
+     "hash": "90de9843e05162fae161c0c45ba5f90b57e1bd237ec670d361ef28cc50faf66c"
+    },
+    "double": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 14,
+      "unseenTypeChange": 14,
+      "directOcean": 15,
+      "unseenOcean": 14,
+      "edges": 180,
+      "same": 168,
+      "unseenNS": 14,
+      "unseen": 14,
+      "corrT": 0.8687459955716674,
+      "corrRho": 0.5957907191815865,
+      "meanJumpT": 2.9095555415212857
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 13,
+      "unseenTypeChange": 13,
+      "directOcean": 15,
+      "unseenOcean": 13,
+      "edges": 176,
+      "same": 159,
+      "unseenNS": 13,
+      "unseen": 13,
+      "corrT": 0.8551555552785568,
+      "corrRho": 0.6680857711823235,
+      "meanJumpT": 3.0775415562495314
+     },
+     "components": 4,
+     "types": 3,
+     "meanT": 14.549454987361296,
+     "meanRho": 2.8725569027414886,
+     "pairCorrelation": -0.6921637558744598,
+     "sdT": 11.327567014653987,
+     "sdRho": 0.04651840736072988,
+     "origins": 4,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/24",
+       "area": 106.34357146894442,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/40",
+       "area": 40.6467327406322,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/41",
+       "area": 23.768573300262382,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 597.241122490161,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 38,
+     "hidden": 0,
+     "split": 1,
+     "errors": {
+      "area": 1.1368683772161603e-13,
+      "profiles": 5.684341886080802e-14,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 170.758877509839,
+     "hash": "b4499ec763d7a5cf5cd68b52fdaa6e9f98c438548960ed7aeb59d48ef5c5965b"
+    },
+    "coarse": {
+     "EW": {
+      "eligible": 42,
+      "eligibleMissing": 0,
+      "unseenTypeChange": 0,
+      "directOcean": 1,
+      "unseenOcean": 0,
+      "edges": 42,
+      "same": 41,
+      "unseenNS": 0,
+      "unseen": 0,
+      "corrT": 0.7971925821008209,
+      "corrRho": 0.3706520594704379,
+      "meanJumpT": 1.6563606336894
+     },
+     "NS": {
+      "eligible": 40,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 1,
+      "unseenOcean": 1,
+      "edges": 40,
+      "same": 39,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.07994427123256655,
+      "corrRho": 0.41044673433431367,
+      "meanJumpT": 1.9374121106254911
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.055857191563106,
+     "meanRho": 2.8805828536544698,
+     "pairCorrelation": -0.5288007514215493,
+     "sdT": 4.407697617169455,
+     "sdRho": 0.0432362732828566,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/24",
+       "area": 5.431498809811532,
+       "fragments": 1,
+       "peak": 0.9949411130441954
+      },
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 186.56850119018847,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 4,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 7.105427357601002e-15,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 5.431498809811532,
+     "hash": "22a6c42ed42454755d6eb4130dba7e7a0b7a29af4a229b3b2d5de947447dfea8"
+    },
+    "fine": {
+     "EW": {
+      "eligible": 744,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 4,
+      "unseenOcean": 1,
+      "edges": 744,
+      "same": 740,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.9298027629781688,
+      "corrRho": 0.8350197885053572,
+      "meanJumpT": 0.6096073728061905
+     },
+     "NS": {
+      "eligible": 736,
+      "eligibleMissing": 4,
+      "unseenTypeChange": 4,
+      "directOcean": 6,
+      "unseenOcean": 4,
+      "edges": 736,
+      "same": 730,
+      "unseenNS": 4,
+      "unseen": 4,
+      "corrT": 0.8828738531880268,
+      "corrRho": 0.829337965488011,
+      "meanJumpT": 0.6694414986946918
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.055857191563106,
+     "meanRho": 2.8845539578399086,
+     "pairCorrelation": -0.5278843009239604,
+     "sdT": 4.789101596376044,
+     "sdRho": 0.05408688253872115,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/24",
+       "area": 5.431498809811532,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 186.56850119018847,
+       "fragments": 1,
+       "peak": 1.0
+      }
+     ],
+     "mixed": 13,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 2.1316282072803006e-14,
+      "thickness": 0.0,
+      "mass": 0.0
+     },
+     "bodyArea": 5.431498809811532,
+     "hash": "b8301c1f591658e607a3893579fe019b2d6e58d2f5da10d1b1eeeb75601a70b6"
+    },
+    "wide": {
+     "EW": {
+      "eligible": 3024,
+      "eligibleMissing": 187,
+      "unseenTypeChange": 187,
+      "directOcean": 209,
+      "unseenOcean": 186,
+      "edges": 3024,
+      "same": 2799,
+      "unseenNS": 194,
+      "unseen": 187,
+      "corrT": 0.9167646277325302,
+      "corrRho": 0.773202819070595,
+      "meanJumpT": 2.573943484184398
+     },
+     "NS": {
+      "eligible": 3008,
+      "eligibleMissing": 182,
+      "unseenTypeChange": 182,
+      "directOcean": 197,
+      "unseenOcean": 181,
+      "edges": 3008,
+      "same": 2775,
+      "unseenNS": 185,
+      "unseen": 182,
+      "corrT": 0.9127835520212435,
+      "corrRho": 0.7740440219405026,
+      "meanJumpT": 2.547622775307384
+     },
+     "components": 16,
+     "types": 5,
+     "meanT": 19.49198708257174,
+     "meanRho": 2.8627794124214163,
+     "pairCorrelation": -0.7378606129138554,
+     "sdT": 14.639944929145093,
+     "sdRho": 0.051267571537177564,
+     "origins": 16,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/18",
+       "area": 91.10893788106786,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/6f9f166b/19",
+       "area": 2.9989339109422346,
+       "fragments": 1,
+       "peak": 0.9926563298886343
+      },
+      {
+       "key": "body-v1/6f9f166b/23",
+       "area": 5.165888540311973,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/24",
+       "area": 125.83189586330482,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/6f9f166b/25",
+       "area": 31.91908769993734,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/26",
+       "area": 157.7722349301449,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/6f9f166b/29",
+       "area": 49.427787373619985,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/6f9f166b/3",
+       "area": 50.62947922046734,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/6f9f166b/38",
+       "area": 1.0602174650892373,
+       "fragments": 1,
+       "peak": 0.5650125156703756
+      },
+      {
+       "key": "body-v1/6f9f166b/40",
+       "area": 128.53939907432115,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/41",
+       "area": 351.1857524356418,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      },
+      {
+       "key": "body-v1/6f9f166b/42",
+       "area": 4.664091629731199,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/45",
+       "area": 101.81637645282952,
+       "fragments": 2,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/7",
+       "area": 14.115511096521828,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/9",
+       "area": 6.984242526553175,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 1948.7801638995156,
+       "fragments": 2,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 536,
+     "hidden": 0,
+     "split": 3,
+     "errors": {
+      "area": 4.547473508864641e-13,
+      "profiles": 7.389644451905042e-13,
+      "thickness": 0.0,
+      "mass": 2.220446049250313e-16
+     },
+     "bodyArea": 1123.2198361004844,
+     "hash": "897aa2de7cdcab5b4b7472da39b45c3253b84a4ed5d2aeaed4d7435a43ac228c"
+    },
+    "sphereArea": {
+     "EW": {
+      "eligible": 180,
+      "eligibleMissing": 1,
+      "unseenTypeChange": 1,
+      "directOcean": 3,
+      "unseenOcean": 1,
+      "edges": 180,
+      "same": 177,
+      "unseenNS": 1,
+      "unseen": 1,
+      "corrT": 0.8995931271006067,
+      "corrRho": 0.6602572076164398,
+      "meanJumpT": 1.1369856264079523
+     },
+     "NS": {
+      "eligible": 176,
+      "eligibleMissing": 2,
+      "unseenTypeChange": 2,
+      "directOcean": 4,
+      "unseenOcean": 2,
+      "edges": 176,
+      "same": 172,
+      "unseenNS": 2,
+      "unseen": 2,
+      "corrT": 0.8571812987913151,
+      "corrRho": 0.643664240448715,
+      "meanJumpT": 1.35020503130061
+     },
+     "components": 2,
+     "types": 2,
+     "meanT": 9.474203795243014,
+     "meanRho": 2.8820594801815846,
+     "pairCorrelation": -0.532248964139095,
+     "sdT": 5.488462004324567,
+     "sdRho": 0.0506640075345651,
+     "origins": 2,
+     "nonzero": [
+      {
+       "key": "body-v1/6f9f166b/24",
+       "area": 10.610919946863842,
+       "fragments": 1,
+       "peak": 1.0
+      },
+      {
+       "key": "body-v1/6f9f166b/A1",
+       "area": 231.10564987395216,
+       "fragments": 1,
+       "peak": 1.0000000000000002
+      }
+     ],
+     "mixed": 6,
+     "hidden": 0,
+     "split": 0,
+     "errors": {
+      "area": 2.842170943040401e-14,
+      "profiles": 2.1316282072803006e-14,
+      "thickness": 2.220446049250313e-16,
+      "mass": 1.1102230246251565e-16
+     },
+     "bodyArea": 10.610919946863842,
+     "hash": "ba09ab52ebf50ed5b0fa66fd9ae6b88670e61e84f200165780d96859c836f14a"
+    }
+   },
+   "water": {
+    "half": {
+     "h": 0.0652589569890037,
+     "load": 1.7763568394002505e-15,
+     "water": 2.220446049250313e-16,
+     "field": "c70085d6f68918185dc850733ff7769e182e1c5ed62cb8c43d09e0953b86a909",
+     "lowH": 0.04776767055617459,
+     "highH": 0.07092136317094504,
+     "input": "9dfa1806f8823775ce9a61cec0a8cfce05dfe971a39f6c9def3475bad2874061"
+    },
+    "matched": {
+     "h": 0.06796317496702983,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "0812a2642cd1c7ee5e5f1c80998d99e005dd73de606f05e2654dab8f9b9bc644",
+     "lowH": 0.04990992562358633,
+     "highH": 0.07377698238378244,
+     "input": "865ed752528fc308611bfa602ccdc18bd36c5ecedbfe40dbe7e8e0b549e5d8bb"
+    },
+    "double": {
+     "h": 0.08623146462903619,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "field": "4831c3a7481d96a5d0cbba314effb5c369f112100696003ec6a27753f90eafa0",
+     "lowH": 0.06356680599724034,
+     "highH": 0.09333736322725608,
+     "input": "b7b428fc336a7d886105bac33384fca183267616ff7de1eedb2a48458d6062bd"
+    },
+    "coarse": {
+     "h": 0.06834043119870939,
+     "load": 1.7763568394002505e-15,
+     "water": 1.3877787807814457e-17,
+     "field": "5fbedb5dd7945c1f5b3e05eeebbc557c9212ea5fbf2aab86b8f3f56e0f5c1542",
+     "lowH": 0.0502045859037535,
+     "highH": 0.07412331410792607,
+     "input": "dc1a3bb0ea7cf8ed495a87707cc38ec745244d7e9ee1a0ab2a4057f7ab4b5a80"
+    },
+    "fine": {
+     "h": 0.0678560593574734,
+     "load": 1.7763568394002505e-15,
+     "water": -1.6653345369377348e-16,
+     "field": "caed2aeeea4c6094d870273ab55138e5bb2fea06d8c89e4869116b71eceb0d81",
+     "lowH": 0.04985307624822719,
+     "highH": 0.07367764964894723,
+     "input": "cee9cd0472e9eb9fe3da420ee36444f7be297ce36052d82045c5eba422e316c5"
+    },
+    "wide": {
+     "h": 0.1039974989698876,
+     "load": 1.7763568394002505e-15,
+     "water": -1.942890293094024e-16,
+     "field": "c421ece0fd7bc32cf7a76d50ceb76f4edf295a56e28f1acd4eb1930b107fb788",
+     "lowH": 0.07671195770937361,
+     "highH": 0.11269452343284608,
+     "input": "d420988a228555a2e3854c7c36b87fd670476fa1a86b1744c904aa8162131b7c"
+    },
+    "sphereArea": {
+     "h": 0.0694100868452529,
+     "load": 1.7763568394002505e-15,
+     "water": -4.163336342344337e-17,
+     "field": "19eac2e95d178854e1aee5f616745571599ba75024348191787a9ef6a294c50d",
+     "lowH": 0.05099015555588196,
+     "highH": 0.07531868460032212,
+     "input": "b9cff83a1555502f6efddd17f9afcae9f7c45215d7fc85e67d7c25930c8fd946"
+    },
+    "removed": {
+     "h": 0.08784751014757033,
+     "load": 1.7763568394002505e-15,
+     "water": -3.0531133177191805e-16,
+     "field": "371487171459a6055c9ca5f421ed16b724e4e5f576639fe7c0ecf2bf1f51f227",
+     "lowH": 0.06443287927173066,
+     "highH": 0.0953534023746966,
+     "input": "9352fb4cd95e3b0c504b4600fec84aa28dbc26923564f9681b7e01e736c42ea4"
+    }
+   }
+  }
+ ]
+}

@@ -1,8 +1,14 @@
-# 06-A2-D · isolated coupled water verified, integration on hold
+# 06-A2-E · isolated projection verified, integration on hold
+
+[06-A2-E inherited bodies](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Contract](review/bodies/CONTRACT.md) · [Spatial survey](review/bodies/spatial.json) · [Checks](review/bodies/results.json) · [Atlas](review/bodies/atlas.pdf) · [Reproduction](review/bodies/README.md)
+
+The active scope is preserved below. Six controls expose a missing transition between the substrate and inclusions before rasterization. The horizontal mapping remains an [author choice](AUTHOR_REVIEW_QUEUE.md). Keep C3 canonical. No integrated candidate or 06-A3 launch.
+
+## 06-A2-D · prior coupled water checks
 
 [06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
 
-Keep C3 canonical. The [open decision](AUTHOR_REVIEW_QUEUE.md) concerns the proposed volume-based reference scale. A spatially supported inherited source and separation from present deformation are also unresolved. Preserve the Active 06-A2-D section below as the authorized scope. No 06-A3 launch or adoption.
+Keep C3 canonical. The author selected the volume-based research convention in §12. A spatially supported inherited source and separation from present deformation are also unresolved. The 06-A2-D section below records the prior scope. No 06-A3 launch or adoption.
 
 ## 06-A2-C · prior isolated equilibrium
 

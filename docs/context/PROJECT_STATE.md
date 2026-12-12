@@ -1,8 +1,12 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
+**Current checkpoint · 12 December 2026.** [06-A2-E inherited bodies](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Contract](review/bodies/CONTRACT.md) · [Spatial survey](review/bodies/spatial.json) · [Checks](review/bodies/results.json) · [Atlas](review/bodies/atlas.pdf) · [Reproduction](review/bodies/README.md)
 
-The isolated coupled balance passed on six laboratory grids under six conventions. The proposed global inventory convention gives T₀/H ≈ 1.2954. This remains an [author choice](AUTHOR_REVIEW_QUEUE.md). Pairwise transitions in CRUST1.0 do not establish a coherent two-dimensional source. A strict local alternative stopped on four of six grids. No integrated candidate or world admission tests. All four versions remain unchanged from `bc2e718`, with C3 canonical.
+The isolated lab verified 146 connected prototypes, six controls, 48 projected states and 192 coupled solves. The five inclusion classes account for only 1.186% of the observed A1 interface but exhaust the prototype’s possible substrate contacts. A physically supported transition and the horizontal mapping are unresolved. [Decision queue](AUTHOR_REVIEW_QUEUE.md). No integrated candidate, geographic tests or changes to the four generators, Phase 0 or admission. C3 stays canonical.
+
+**Prior checkpoint.** [06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
+
+The isolated coupled balance passed on six laboratory grids under six conventions. The proposed global inventory convention gives T₀/H ≈ 1.2954. The author subsequently approved this convention for research in §12. Pairwise transitions in CRUST1.0 do not establish a coherent two-dimensional source. A strict local alternative stopped on four of six grids. No integrated candidate or world admission tests. All four versions remain unchanged from `bc2e718`, with C3 canonical.
 
 **Prior checkpoint.** [06-A2-C equilibrium research](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Contract and units](review/columns/CONTRACT.md) · [Atlas](review/columns/atlas.pdf) · [Reproduction](review/columns/README.md)
 
