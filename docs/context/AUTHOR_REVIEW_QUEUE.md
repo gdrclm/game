@@ -181,9 +181,9 @@ AUTHOR, 2026-12-12:
 - Горизонтальная нормализация: Принять полную площадь земного аналога при 256 × 128 равновеликих макроклетках как исследовательскую конвенцию.
 - Пространственная геология: Исследовать совместную модель составных геологических тел и причинных процессов формирования их переходных структур.
 
-Active 06-A2-F. Research authorization only. No approval of a particular process law, parameter range, spherical topology, gameplay distances or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting or fabricated epochs. Process attribution and parameters remain open.
+Historical 06-A2-F. Research authorization only. No approval of a particular process law, parameter range, spherical topology, gameplay distances or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting or fabricated epochs. Process attribution and parameters remain open.
 
-## 06-A2-F · источник переходного материала
+## 06-A2-F · источник переходного материала · решение принято
 
 [Проверки и ограничения](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) · [Атлас](review/composite/atlas.pdf). Обе шкалы приняты для исследования. Краевая клетка не покрывает кристаллическую массу в 376 из 573 разрезов. Для 39 выходов группировка создала ненулевые осадки при нулевом местном запасе.
 
@@ -194,3 +194,7 @@ Active 06-A2-F. Research authorization only. No approval of a particular process
 3. Оставить ограничение C3 и отложить новый механизм.
 
 До решения интеграция остановлена. Ни один вариант не утверждает численные пороги или смену версии.
+
+AUTHOR, 2026-12-12: Исследовать ограниченную совместную модель обоснованного унаследованного состояния и причинных процессов с независимо определёнными источниками и материальным балансом.
+
+Active 06-A2-G. Research authorization only. Declared inherited initial conditions need independent source justification, not reconstruction of every prior process. Unsupported optional processes remain disabled, not fabricated. Preserve all four existing versions, C3 default, Phase 0 packages, approved horizontal/vertical conventions, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting, invented epochs or automatic adoption. Essential source and current-stage contracts remain open.

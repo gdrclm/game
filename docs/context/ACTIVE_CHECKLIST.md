@@ -170,7 +170,8 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] Check [coupled water, load, wet/dry transitions and area replacement](review/earth/results.json) on the isolated operator. Reproduce the six source keys and inventories.
 - [x] Record unsupported neighbor pairs and four blocked conditional probes. No integrated version.
 - [x] Author selected mean-volume research convention and whole-body spatial research.
-- [ ] Resolve two-dimensional spatial scale, inheritance and current displacement attribution before integration.
+- [x] Horizontal research convention approved in 06-A2-E and frozen in 06-A2-F.
+- [ ] Resolve inheritance and current displacement attribution before integration.
 - [ ] Full regression and adoption remain gated.
 
 ## 06-A2-E
@@ -189,5 +190,13 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] [Measure paired transitions](review/composite/survey.json) and compare the same 146 source templates.
 - [x] [Check isolated and joint processes](review/composite/results.json), accounting, zero reservoirs, movement, replay and projection on six inputs. [Inspect maps](review/composite/atlas.pdf).
 - [x] [Record the single-donor deficit](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) and grouped sediment artifact.
-- [ ] Establish physical source extent, inherited process attribution, sediment supply and substrate displacement. [Author queue](AUTHOR_REVIEW_QUEUE.md).
+- [x] Author selected bounded joint inheritance/process model.
+- [ ] Establish justified initial-state source and eligibility of essential processes; unsupported optional processes disabled.
 - [ ] Integration and wider regression remain gated. C3 stays canonical. F8/F9 remain open.
+
+## 06-A2-G
+
+- [ ] Establish bounded inherited source contract and operator eligibility ledger.
+- [ ] Verify actual local stocks, accounting, projection, independent interventions and coupled balance.
+- [ ] Generate six integrated control worlds only if essential contracts pass; record exact blockers otherwise.
+- [ ] Full regression and adoption remain gated.
