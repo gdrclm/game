@@ -1,8 +1,12 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A2-E inherited bodies](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Contract](review/bodies/CONTRACT.md) · [Spatial survey](review/bodies/spatial.json) · [Checks](review/bodies/results.json) · [Atlas](review/bodies/atlas.pdf) · [Reproduction](review/bodies/README.md)
+**Current checkpoint · 12 December 2026.** [06-A2-F composite bodies](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) · [Contract](review/composite/CONTRACT.md) · [Survey](review/composite/survey.json) · [Process ledger](review/composite/results.json) · [Atlas](review/composite/atlas.pdf) · [Reproduction](review/composite/README.md)
 
-The isolated lab verified 146 connected prototypes, six controls, 48 projected states and 192 coupled solves. The five inclusion classes account for only 1.186% of the observed A1 interface but exhaust the prototype’s possible substrate contacts. A physically supported transition and the horizontal mapping are unresolved. [Decision queue](AUTHOR_REVIEW_QUEUE.md). No integrated candidate, geographic tests or changes to the four generators, Phase 0 or admission. C3 stays canonical.
+The isolated lab tested 169 allocations in six windows, including 39 false positive sediment reservoirs after profile aggregation. A single donor falls short on 376 of 573 observed crystalline budgets and 538 of 570 sediment budgets. All 744 coupled solves passed per replay. Physical attribution and an actual sink for displaced A1 remain open. No integrated candidate or admission tests. All four versions remain unchanged from bc2e718. C3 stays canonical.
+
+**Prior checkpoint.** [06-A2-E inherited bodies](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Contract](review/bodies/CONTRACT.md) · [Spatial survey](review/bodies/spatial.json) · [Checks](review/bodies/results.json) · [Atlas](review/bodies/atlas.pdf) · [Reproduction](review/bodies/README.md)
+
+The isolated lab verified 146 connected prototypes, six controls, 48 projected states and 192 coupled solves. The five inclusion classes account for only 1.186% of the observed A1 interface but exhaust the prototype’s possible substrate contacts. The author subsequently approved the full-area research mapping in §13. [Decision queue](AUTHOR_REVIEW_QUEUE.md). No integrated candidate, geographic tests or changes to the four generators, Phase 0 or admission. C3 stays canonical.
 
 **Prior checkpoint.** [06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
 

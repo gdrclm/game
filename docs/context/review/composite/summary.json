@@ -1,0 +1,304 @@
+{
+ "observed": {
+  "rockBudget": {
+   "n": 573,
+   "p": [
+    0.13874340793758327,
+    0.6181530069005408,
+    1.6141539232441815
+   ],
+   "below": 376
+  },
+  "sedBudget": {
+   "n": 570,
+   "p": [
+    0.0,
+    0.06544665012406946,
+    1.0803755438516145
+   ],
+   "below": 538
+  },
+  "densityDiff": {
+   "n": 573,
+   "p": [
+    0.023987578225996842,
+    0.04701644799996885,
+    0.09705173921971033
+   ],
+   "below": 0
+  },
+  "rawDry": 81,
+  "minimumDensityDiff": 0.02133779865450869,
+  "multiCell": 373
+ },
+ "sampled": {
+  "rockBudget": {
+   "n": 169,
+   "p": [
+    0.14486900604584804,
+    0.3831091286592408,
+    1.7717042079404932
+   ],
+   "below": 127
+  },
+  "sedBudget": {
+   "n": 169,
+   "p": [
+    0.0,
+    0.026341476497902548,
+    0.9658873636879094
+   ],
+   "below": 160
+  },
+  "densityDiff": {
+   "n": 169,
+   "p": [
+    0.021409571788412407,
+    0.043814952267488216,
+    0.09701257861635204
+   ],
+   "below": 0
+  },
+  "quantilesByOccurrence": {
+   "modelT": [
+    3.707616617735234,
+    7.726852030767049,
+    19.229443412004226
+   ],
+   "rockT": [
+    19.18,
+    26.9,
+    31.56
+   ],
+   "lam": [
+    1.9505636197333733,
+    4.433924373548161,
+    10.445157006977107
+   ]
+  },
+  "rawDry": 39,
+  "groupDry": 0,
+  "groupDeficit": 162,
+  "distinct": 140,
+  "lower": 163
+ },
+ "old": {
+  "count": 91,
+  "cut": 40,
+  "obscured": 28,
+  "visible": 4609.42314941808
+ },
+ "new": {
+  "count": 91,
+  "cut": 40,
+  "obscured": 28,
+  "visible": 4532.224585013871
+ },
+ "wide": {
+  "previous": {
+   "coreArea": 4609.423149418081,
+   "interfaces": 2092,
+   "hidden": 9,
+   "split": 17,
+   "mixed": 2573,
+   "positive": 92,
+   "meanT": 15.944779722183315,
+   "changed": 0
+  },
+  "core": {
+   "coreArea": 4532.224585013871,
+   "interfaces": 2664,
+   "hidden": 10,
+   "split": 25,
+   "mixed": 3395,
+   "positive": 94,
+   "meanT": 15.848281270333523,
+   "changed": 0
+  },
+  "composite": {
+   "coreArea": 4532.224585013871,
+   "interfaces": 2664,
+   "hidden": 10,
+   "split": 25,
+   "mixed": 3395,
+   "positive": 94,
+   "meanT": 15.848281270333523,
+   "changed": 0
+  },
+  "stretch": {
+   "coreArea": 4816.422122575819,
+   "interfaces": 2857,
+   "hidden": 10,
+   "split": 26,
+   "mixed": 3675,
+   "positive": 94,
+   "meanT": 15.726642863019569,
+   "changed": 729
+  },
+  "sediment": {
+   "coreArea": 4532.224585013871,
+   "interfaces": 2664,
+   "hidden": 10,
+   "split": 25,
+   "mixed": 3395,
+   "positive": 94,
+   "meanT": 15.848281270333523,
+   "changed": 729
+  },
+  "joint": {
+   "coreArea": 4816.422122575819,
+   "interfaces": 2857,
+   "hidden": 10,
+   "split": 26,
+   "mixed": 3675,
+   "positive": 94,
+   "meanT": 15.726642863019569,
+   "changed": 729
+  }
+ },
+ "approved": {
+  "previous": {
+   "coreArea": 4453.4582579098815,
+   "interfaces": 1776,
+   "hidden": 8,
+   "split": 18,
+   "mixed": 2216,
+   "positive": 89,
+   "meanT": 15.961936797500577,
+   "changed": 0
+  },
+  "core": {
+   "coreArea": 4384.39737772452,
+   "interfaces": 2273,
+   "hidden": 8,
+   "split": 24,
+   "mixed": 2854,
+   "positive": 91,
+   "meanT": 15.87436271907159,
+   "changed": 0
+  },
+  "composite": {
+   "coreArea": 4384.39737772452,
+   "interfaces": 2273,
+   "hidden": 8,
+   "split": 24,
+   "mixed": 2854,
+   "positive": 91,
+   "meanT": 15.874362719071591,
+   "changed": 0
+  },
+  "stretch": {
+   "coreArea": 4667.714532230582,
+   "interfaces": 2442,
+   "hidden": 8,
+   "split": 25,
+   "mixed": 3081,
+   "positive": 91,
+   "meanT": 15.748286322174321,
+   "changed": 596
+  },
+  "sediment": {
+   "coreArea": 4384.39737772452,
+   "interfaces": 2273,
+   "hidden": 8,
+   "split": 24,
+   "mixed": 2854,
+   "positive": 91,
+   "meanT": 15.874349626288199,
+   "changed": 596
+  },
+  "joint": {
+   "coreArea": 4667.714532230582,
+   "interfaces": 2442,
+   "hidden": 8,
+   "split": 25,
+   "mixed": 3081,
+   "positive": 91,
+   "meanT": 15.748273229390927,
+   "changed": 596
+  }
+ },
+ "center": {
+  "previous": {
+   "coreArea": 209.80199439076515,
+   "interfaces": 79,
+   "hidden": 2,
+   "split": 1,
+   "mixed": 112,
+   "positive": 14,
+   "meanT": 12.51221536558583,
+   "changed": 0
+  },
+  "core": {
+   "coreArea": 215.65081382512008,
+   "interfaces": 107,
+   "hidden": 2,
+   "split": 2,
+   "mixed": 169,
+   "positive": 16,
+   "meanT": 12.603830372129716,
+   "changed": 0
+  },
+  "composite": {
+   "coreArea": 215.65081382512008,
+   "interfaces": 107,
+   "hidden": 2,
+   "split": 2,
+   "mixed": 169,
+   "positive": 16,
+   "meanT": 12.603830372129716,
+   "changed": 0
+  },
+  "stretch": {
+   "coreArea": 233.32755346453905,
+   "interfaces": 112,
+   "hidden": 4,
+   "split": 2,
+   "mixed": 189,
+   "positive": 19,
+   "meanT": 12.476570466957988,
+   "changed": 52
+  },
+  "sediment": {
+   "coreArea": 215.65081382512008,
+   "interfaces": 107,
+   "hidden": 2,
+   "split": 2,
+   "mixed": 169,
+   "positive": 16,
+   "meanT": 12.601918017444829,
+   "changed": 52
+  },
+  "joint": {
+   "coreArea": 233.32755346453905,
+   "interfaces": 112,
+   "hidden": 4,
+   "split": 2,
+   "mixed": 189,
+   "positive": 19,
+   "meanT": 12.474658112273099,
+   "changed": 52
+  }
+ },
+ "rejected": {
+  "clipped": 339,
+  "competing": 25,
+  "obscured": 56,
+  "overCore": 94,
+  "reused": 8
+ },
+ "proposed": 691,
+ "massA1": 6479.913937221208,
+ "sedimentMoved": 210.34489860376883,
+ "rockEngaged": 7748.892399395486,
+ "solves": 744,
+ "errors": {
+  "resolution": 8.100187187665142e-13,
+  "balance": 1.9984014443252818e-15,
+  "piece": 2.842170943040401e-14,
+  "grid": 5.240252676230739e-14,
+  "area": 4.547473508864641e-12,
+  "load": 1.7763568394002505e-15,
+  "water": 3.1780134079895106e-15
+ }
+}

@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-E laboratory checks.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-F laboratory checks.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -185,7 +185,9 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 ## 06-A2-F
 
-- [ ] Freeze exact horizontal convention and preserve vertical/inventory contract.
-- [ ] Establish source-backed transition process attribution and accounting.
-- [ ] Compare isolated and joint operators, projection, shape and causal controls.
-- [ ] Integrate opt-in only if justified; full regression and adoption gated.
+- [x] [Freeze full-area research scale](review/composite/CONTRACT.md) and preserve vertical conversion, inventory and coupled water.
+- [x] [Measure paired transitions](review/composite/survey.json) and compare the same 146 source templates.
+- [x] [Check isolated and joint processes](review/composite/results.json), accounting, zero reservoirs, movement, replay and projection on six inputs. [Inspect maps](review/composite/atlas.pdf).
+- [x] [Record the single-donor deficit](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) and grouped sediment artifact.
+- [ ] Establish physical source extent, inherited process attribution, sediment supply and substrate displacement. [Author queue](AUTHOR_REVIEW_QUEUE.md).
+- [ ] Integration and wider regression remain gated. C3 stays canonical. F8/F9 remain open.

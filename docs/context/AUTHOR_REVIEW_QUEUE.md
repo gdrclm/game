@@ -182,3 +182,15 @@ AUTHOR, 2026-12-12:
 - Пространственная геология: Исследовать совместную модель составных геологических тел и причинных процессов формирования их переходных структур.
 
 Active 06-A2-F. Research authorization only. No approval of a particular process law, parameter range, spherical topology, gameplay distances or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting or fabricated epochs. Process attribution and parameters remain open.
+
+## 06-A2-F · источник переходного материала
+
+[Проверки и ограничения](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) · [Атлас](review/composite/atlas.pdf). Обе шкалы приняты для исследования. Краевая клетка не покрывает кристаллическую массу в 376 из 573 разрезов. Для 39 выходов группировка создала ненулевые осадки при нулевом местном запасе.
+
+Какую степень причинной реконструкции переходов считать необходимой для V1?
+
+1. Рекомендую ограниченное исследование исходной протяжённости и состава многоклеточного донора по независимым восстановленным профилям. Отдельно нужны сток вытесненной подложки, бюджет магмы и локальный источник осадков.
+2. Допустить исследование унаследованного соприкосновения разных материалов без реконструкции самого растяжения. Всё ещё требуется обоснованный источник совместных пар и структуры.
+3. Оставить ограничение C3 и отложить новый механизм.
+
+До решения интеграция остановлена. Ни один вариант не утверждает численные пороги или смену версии.

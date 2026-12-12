@@ -5,6 +5,8 @@ Purpose: shared context between ChatGPT Project and Codex; navigation rather tha
 ## Session startup (bounded tasks)
 Read AGENTS.md, PLANS.md, [PROJECT_STATE.md](PROJECT_STATE.md), [ACTIVE_CHECKLIST.md](ACTIVE_CHECKLIST.md) and [NEXT_ENGINEERING_MILESTONE.md](NEXT_ENGINEERING_MILESTONE.md). Consult [HIGH_REASONING_REVIEW_QUEUE.md](HIGH_REASONING_REVIEW_QUEUE.md) for unresolved causal problems. The full reading order below is a reference map, not a requirement to reread every document per session. Use targeted file ranges and extracted metrics.
 
+[06-A2-F composite bodies](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) · [Contract](review/composite/CONTRACT.md) · [Survey](review/composite/survey.json) · [Process ledger](review/composite/results.json) · [Atlas](review/composite/atlas.pdf) · [Reproduction](review/composite/README.md)
+
 [06-A2-E inherited bodies](FOUNDATION_INHERITED_GEOLOGICAL_BODIES.md) · [Contract](review/bodies/CONTRACT.md) · [Spatial survey](review/bodies/spatial.json) · [Checks](review/bodies/results.json) · [Atlas](review/bodies/atlas.pdf) · [Reproduction](review/bodies/README.md)
 
 [06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
