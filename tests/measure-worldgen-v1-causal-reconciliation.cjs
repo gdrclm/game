@@ -16,6 +16,8 @@ const inventory = option('--inventory');
 const contact = option('--contact');
 const candidate = option('--candidate');
 const maps = option('--maps');
+const intervention = option('--mainland-control');
+const morphology = process.env.MAINLAND_OBSERVE === '1';
 const detailed = args.includes('--detail');
 const includeAdmission = args.includes('--admission');
 const repeat = args.includes('--repeat');
@@ -30,13 +32,18 @@ const hash = object => createHash('sha256').update(JSON.stringify(object)).diges
 const { worldgenMacro: macro, worldgenFoundation, worldgenPhase2: phase2 } =
     require(resolve(checkout, 'js/worldgen/foundation/node.cjs')).loadWorldGen();
 assert(!contact || inventory, 'A fixed contact model is available only for the independent inventory experiment.');
-assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared', 'versioned', 'default'].includes(candidate)));
-const generationVersion = candidate === 'versioned' ? worldgenFoundation.generationVersions.independent
+assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared', 'versioned', 'default', 'mainland'].includes(candidate)));
+if (intervention) {
+    assert(morphology && candidate === 'mainland');
+    require('./mainland-observer.cjs').intervene(macro, intervention);
+}
+const generationVersion = candidate === 'mainland' ? worldgenFoundation.generationVersions.mainlandExperiment
+    : candidate === 'versioned' ? worldgenFoundation.generationVersions.independent
     : candidate === 'default' ? undefined : worldgenFoundation.generationVersions?.legacy;
 if (candidate === 'default') assert.equal(worldgenFoundation.defaultGenerationVersion,
     worldgenFoundation.generationVersions.independent);
 if (inventory) installEarthInventory(macro, inventory, contact);
-if (candidate && !['versioned', 'default'].includes(candidate)) {
+if (candidate && !['versioned', 'default', 'mainland'].includes(candidate)) {
     const generate = macro.generateMacroGeographyEndToEnd;
     macro.generateMacroGeographyEndToEnd = input => {
         const study = { ...input, useObservedPlateContacts: candidate === 'contacts' || candidate === 'joint',
@@ -169,6 +176,11 @@ macro.buildMacroGeographyPackage = input => {
             regional: regional?.surface && Array.from(regional.surface.signed), grid: regional?.surface?.grid,
             paths: lanes.map(row => row.measuredWaterPath.vertices.map(exactGrid.point)), verifiedWaterPairs,
             storm: climate.stormCorridorField.values, seasonality: climate.seasonalityField.values };
+    }
+    if (morphology) {
+        const { record, fields } = require('./mainland-observer.cjs').observe(input, macro, maps);
+        observation.morphology = record;
+        if (maps) mapData.fields = fields;
     }
     return g;
 };

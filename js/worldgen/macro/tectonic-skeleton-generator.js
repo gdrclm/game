@@ -1797,7 +1797,7 @@
         };
     }
 
-    function buildSharedFaceBoundaryPairs(plateSeeds, { width, height }) {
+    function buildSharedFaceBoundaryPairs(plateSeeds, { width, height }, collectFaces = false) {
         const plates = plateSeeds.map(normalizePlateSeedForBoundary)
             .sort((left, right) => left.plateId.localeCompare(right.plateId));
         if (plates.length < 2) return [];
@@ -1819,17 +1819,23 @@
         }
 
         const pairs = new Map();
-        function recordContact(left, right) {
+        function recordContact(left, right, cell, vertical) {
             if (left === right) return;
             const plateA = plates[Math.min(left, right)];
             const plateB = plates[Math.max(left, right)];
             const boundaryId = createBoundaryId(plateA.plateId, plateB.plateId);
-            if (pairs.has(boundaryId)) return;
-            pairs.set(boundaryId, { boundaryId, plateA, plateB, distance: getPointDistance(plateA.seedPoint, plateB.seedPoint) });
+            if (!pairs.has(boundaryId)) {
+                pairs.set(boundaryId, { boundaryId, plateA, plateB,
+                    distance: getPointDistance(plateA.seedPoint, plateB.seedPoint), faces: [] });
+            }
+            if (collectFaces) pairs.get(boundaryId).faces.push({
+                x: cell % width + (vertical ? 0.5 : 0),
+                y: Math.floor(cell / width) + (vertical ? 0 : 0.5), vertical
+            });
         }
         for (let cell = 0; cell < owners.length; cell += 1) {
-            if (cell % width < width - 1) recordContact(owners[cell], owners[cell + 1]);
-            if (cell + width < owners.length) recordContact(owners[cell], owners[cell + width]);
+            if (cell % width < width - 1) recordContact(owners[cell], owners[cell + 1], cell, true);
+            if (cell + width < owners.length) recordContact(owners[cell], owners[cell + width], cell, false);
         }
         return [...pairs.values()].sort((left, right) => left.boundaryId.localeCompare(right.boundaryId));
     }
@@ -2110,7 +2116,7 @@
 
     function getDeformationSegment(boundary) {
         const [a, b] = boundary.plateIds;
-        return boundary.contactCarrier || [getBoundarySeedPoint(boundary, a), getBoundarySeedPoint(boundary, b)];
+        return boundary.loadSpan || boundary.contactCarrier || [getBoundarySeedPoint(boundary, a), getBoundarySeedPoint(boundary, b)];
     }
 
     function getBoundaryUpliftPotential(boundary) {
@@ -2495,20 +2501,14 @@
 
             for (let y = minY; y <= maxY; y += 1) {
                 for (let x = minX; x <= maxX; x += 1) {
-                    const distance = getDistanceToSegment(
-                        {
-                            x,
-                            y
-                        },
-                        startPoint,
-                        endPoint
-                    );
-                    const falloff = Math.max(0, 1 - (distance / influenceRadius));
+                    const falloff = boundary.loadSpan
+                        ? macro.finiteContact.finiteContactWeight(startPoint, endPoint, x, y, influenceRadius, 2)
+                        : Math.max(0, 1 - getDistanceToSegment({ x, y }, startPoint, endPoint) / influenceRadius);
                     if (falloff <= 0) {
                         continue;
                     }
 
-                    writeMaxFieldValue(field, x, y, upliftPotential * falloff * falloff);
+                    writeMaxFieldValue(field, x, y, boundary.loadSpan ? upliftPotential * falloff : upliftPotential * falloff * falloff);
                 }
             }
         });
@@ -2589,20 +2589,14 @@
 
             for (let y = minY; y <= maxY; y += 1) {
                 for (let x = minX; x <= maxX; x += 1) {
-                    const distance = getDistanceToSegment(
-                        {
-                            x,
-                            y
-                        },
-                        startPoint,
-                        endPoint
-                    );
-                    const falloff = Math.max(0, 1 - (distance / influenceRadius));
+                    const falloff = boundary.loadSpan
+                        ? macro.finiteContact.finiteContactWeight(startPoint, endPoint, x, y, influenceRadius, 2)
+                        : Math.max(0, 1 - getDistanceToSegment({ x, y }, startPoint, endPoint) / influenceRadius);
                     if (falloff <= 0) {
                         continue;
                     }
 
-                    writeMaxFieldValue(field, x, y, subsidencePotential * falloff * falloff);
+                    writeMaxFieldValue(field, x, y, boundary.loadSpan ? subsidencePotential * falloff : subsidencePotential * falloff * falloff);
                 }
             }
         });
@@ -2728,15 +2722,9 @@
 
             for (let y = minY; y <= maxY; y += 1) {
                 for (let x = minX; x <= maxX; x += 1) {
-                    const distance = getDistanceToSegment(
-                        {
-                            x,
-                            y
-                        },
-                        startPoint,
-                        endPoint
-                    );
-                    const falloff = Math.max(0, 1 - (distance / influenceRadius));
+                    const falloff = boundary.loadSpan
+                        ? macro.finiteContact.finiteContactWeight(startPoint, endPoint, x, y, influenceRadius, 1)
+                        : Math.max(0, 1 - getDistanceToSegment({ x, y }, startPoint, endPoint) / influenceRadius);
                     if (falloff <= 0) {
                         continue;
                     }
@@ -3142,8 +3130,7 @@
                 return;
             }
 
-            const startPoint = getBoundarySeedPoint(boundary, boundary.plateIds[0]);
-            const endPoint = getBoundarySeedPoint(boundary, boundary.plateIds[1]);
+            const [startPoint, endPoint] = boundary.loadSpan || boundary.plateIds.map(id => getBoundarySeedPoint(boundary, id));
             const seedPoint = {
                 x: Math.round((startPoint.x + endPoint.x) / 2),
                 y: Math.round((startPoint.y + endPoint.y) / 2)
@@ -3425,15 +3412,9 @@
 
             for (let y = minY; y <= maxY; y += 1) {
                 for (let x = minX; x <= maxX; x += 1) {
-                    const distance = getDistanceToSegment(
-                        {
-                            x,
-                            y
-                        },
-                        startPoint,
-                        endPoint
-                    );
-                    const falloff = Math.max(0, 1 - (distance / influenceRadius));
+                    const falloff = boundary.loadSpan
+                        ? macro.finiteContact.finiteContactWeight(startPoint, endPoint, x, y, influenceRadius, 2)
+                        : Math.max(0, 1 - getDistanceToSegment({ x, y }, startPoint, endPoint) / influenceRadius);
                     if (falloff <= 0) {
                         continue;
                     }
@@ -3444,7 +3425,7 @@
                         x,
                         y,
                         orientationVector,
-                        ridgeStrength * falloff * falloff
+                        boundary.loadSpan ? ridgeStrength * falloff : ridgeStrength * falloff * falloff
                     );
                 }
             }
@@ -5315,8 +5296,7 @@
                 return;
             }
 
-            const startPoint = getBoundarySeedPoint(boundary, boundary.plateIds[0]);
-            const endPoint = getBoundarySeedPoint(boundary, boundary.plateIds[1]);
+            const [startPoint, endPoint] = boundary.loadSpan || boundary.plateIds.map(id => getBoundarySeedPoint(boundary, id));
             const midpoint = {
                 x: Math.round((startPoint.x + endPoint.x) / 2),
                 y: Math.round((startPoint.y + endPoint.y) / 2)
@@ -5898,6 +5878,14 @@
             { useSharedFaces: Boolean(inheritedKinematics), useContactCarrier });
         const contactResolution = observedContacts ? resolveObservedPlateContacts(boundaryInput, originalClassification) : null;
         const plateBoundaryClassification = contactResolution?.classification ?? originalClassification;
+        if (observedContacts && input.finiteContact === true) {
+            const faces = new Map(buildSharedFaceBoundaryPairs(plateSeedDistribution.plateSeeds,
+                plateSeedDistribution.worldBounds, true).map(pair => [pair.boundaryId, pair.faces]));
+            for (const row of plateBoundaryClassification.boundaryClassifications) {
+                row.loadSpan = macro.finiteContact.projectContact(row, faces.get(row.boundaryId));
+            }
+            contactResolution.evidence.deformation = macro.finiteContact.model;
+        }
         const upliftField = generateUpliftField({
             ...normalizedInput,
             plateSeedDistribution,

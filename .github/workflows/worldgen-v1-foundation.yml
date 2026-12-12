@@ -33,6 +33,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify finite load geometry and version isolation
+        run: node tests/worldgen-v1-finite-contact.cjs
       - name: Verify measured admission and deterministic selection
         run: node tests/worldgen-v1-selection.cjs --real
       - name: Verify evidence-backed gameplay retries and terminal precedence

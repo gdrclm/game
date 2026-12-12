@@ -1,0 +1,33 @@
+name: WorldGen V1 experimental mainland
+on:
+  push:
+    branches: [worldgen/v1-foundation-closure]
+    paths:
+      - 'js/worldgen/macro/finite-contact.js'
+      - 'js/worldgen/macro/tectonic-skeleton-generator.js'
+      - 'tests/mainland-observer.cjs'
+      - 'tests/measure-worldgen-v1-mainland.cjs'
+      - '.github/workflows/worldgen-v1-mainland.yml'
+permissions:
+  contents: read
+jobs:
+  mainland:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Replay C3 holdout, finite contact cases and bounded selection
+        run: node tests/measure-worldgen-v1-mainland.cjs "${{ matrix.shard }}" > cases.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mainland-${{ matrix.shard }}
+          path: cases.jsonl
+          if-no-files-found: error

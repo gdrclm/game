@@ -91,9 +91,15 @@ async function run() {
             } });
             const selection = [paused.status, paused.cursor, paused.history[0][0].status,
                 selected.status, selected.effectiveSeed, selected.world.admission.connected];
-            return { defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths, selection,
+            const experiment = runWorldGenFoundation(1168653571, {
+                generationVersion: generationVersions.mainlandExperiment, includeAdmission: true
+            });
+            const mainland = [experiment.generationVersion, experiment.admission.connected,
+                experiment.phase1.macroGeographyPackage.plateContactProvenance.comparison.deformation];
+            return { mainland, defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths, selection,
                 negative, policyCheck, invalidVersionRejected, storageUnchanged: initialStorage === storage() };
         });
+        assert.deepEqual(foundation.mainland, ['worldgen-v1-06a-finite-contact', 86, 'finite_shared_face_load_v1']);
         assert.deepEqual(foundation.selection, ['cancelled', 1, 'geographic', 'accepted', 1168653571, 40]);
         assert.deepEqual(foundation.policyCheck, ['cancelled', 1, 'measured-suitability-v1', 'retryable_gameplay',
             0.28812853676745054]);

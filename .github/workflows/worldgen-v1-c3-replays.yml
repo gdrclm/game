@@ -5,6 +5,9 @@ on:
       - worldgen/v1-foundation-closure
     paths:
       - 'js/worldgen/foundation/**'
+      - 'js/worldgen/macro/finite-contact.js'
+      - 'js/worldgen/macro/tectonic-skeleton-generator.js'
+      - 'tests/mainland-observer.cjs'
       - 'js/worldgen/phase2/validation/index.js'
       - 'js/worldgen/macro/macro-validation-and-rebalance.js'
       - 'js/worldgen/macro/connectivity-graph-builder.js'
@@ -62,6 +65,7 @@ jobs:
           - {cohort: retryHoldout, shard: 4, total: 6}
           - {cohort: retryHoldout, shard: 5, total: 6}
     env:
+      MAINLAND_OBSERVE: '1'
       C3_REPLAY_MODE: default
       COHORT: ${{ matrix.cohort }}
       SHARD: ${{ matrix.shard }}

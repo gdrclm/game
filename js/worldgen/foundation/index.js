@@ -3,7 +3,8 @@
     const { worldgenPhase0: phase0, worldgenMacro: phase1, worldgenPhase2: phase2 } = systems;
     const generationVersions = Object.freeze({
         legacy: 'worldgen-v1-legacy',
-        independent: 'worldgen-v1-c3'
+        independent: 'worldgen-v1-c3',
+        mainlandExperiment: 'worldgen-v1-06a-finite-contact'
     });
     const retry = systems.worldgenRetry;
     const defaultGenerationVersion = generationVersions.independent;
@@ -43,7 +44,8 @@
                 macroSeed: macroGeographySeed,
                 macroSeedProfile,
                 phase1Constraints: phase1.normalizePhase1SeedConstraints(macroSeedProfile),
-                ...(generationVersion === generationVersions.independent && {
+                ...(generationVersion === generationVersions.mainlandExperiment && { finiteContact: true }),
+                ...(generationVersion !== generationVersions.legacy && {
                     useObservedPlateContacts: true, independentSeaLevel: true
                 }),
                 ...(includeAdmission && { measureAdmission: systems.worldgenAdmission.measureAdmission,
@@ -62,6 +64,11 @@
                 ...(includeCausalDiagnostics && { maritime: causalDiagnostics })
             });
             kind = 'integrity';
+            const expectedLoad = generationVersion === generationVersions.mainlandExperiment
+                ? phase1.finiteContact.model : undefined;
+            if (macroGeographyPackage.plateContactProvenance?.comparison?.deformation !== expectedLoad) {
+                throw new Error('Surface deformation model does not match the requested generator.');
+            }
             if (includeAdmission && !geography.admission) throw new Error('Missing admission measurement.');
             function classifyPhase1Failure() {
                 const decision = retry.classifyPhase1(geography, macroGeographySeed, hasRegionalSources);
