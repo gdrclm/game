@@ -2,6 +2,8 @@
 
 Current checkpoint (6 December 2026): 05-E1-C verified on `e7f65aa`. `worldgen-v1-c3` is the default foundation generator; use `worldgen-v1-legacy` for historical replay. C3 strictly exports 205/365 prior and 9/16 new worlds, with 36 and 2 expanded-geography positives. Both attempts match for all 381 unique seeds. The original 49 strict exports and 34 causal checks pass on the legacy version. The next bounded milestone, 05-E2, is queued. [Adoption report and atlas](FOUNDATION_C3_ADOPTION.md) · [Foundation CI](https://github.com/gdrclm/game/actions/runs/47644484519) · [C3 matrix](https://github.com/gdrclm/game/actions/runs/47644484558).
 
+On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for all 381 distinct seeds and five transport repeats. Focused transport, local recovery and Chromium tests passed again on `ff32d44`. The [verification note](FOUNDATION_C3_ADOPTION.md#повторная-сверка-12-декабря-2026-г) records water balance before and after coastal modification.
+
 ## Current status
 
 | System | Confirmed | Open |

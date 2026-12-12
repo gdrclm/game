@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-06 for verified C3 adoption and 05-E1-C closure.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after verifying the C3 adoption evidence.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -85,6 +85,7 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] C3 replay evidence: all 301 previously attempted seeds and 16 independent repeats on the pinned candidate. All 30 changed mandatory outcomes repeated, with 21 separate measured continent-count dispositions. [Per-seed evidence](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#полный-прогон-и-готовность).
 - [x] AUTHOR permits evidenced rejection of 3224355349 under independent C3, retains 0.30 and equivalent positive coverage.
 - [x] C3 adoption: version-specific negative replay, eligible strategic controls, original 49/34 preserved, 365 prior and 16 new deterministic replays, browser and actual default CI. [Adoption report](FOUNDATION_C3_ADOPTION.md).
+- [x] C3 verification on 2026-12-12: reconcile all 23 matrix artifacts with the ledger and atlas, repeat transport, controlled recovery and Chromium checks, and report the post-carving water residual. [Measurements](FOUNDATION_C3_ADOPTION.md#повторная-сверка-12-декабря-2026-г).
 - [x] C3 follow-up: verify exact regional closure and prevent overlapping route evidence from inflating usefulness. Recheck the unchanged physical surfaces on 301 known worlds, 16 new deterministic worlds and a separate 512-seed locality search. [C3 follow-up](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#дополнительная-проверка-c3--региональные-сечения-и-локальное-восстановление).
 - [x] C3 diagnostic coverage: verify two physically distinct closures on one marine lane and exercise unchanged local recovery on eligible `2638811423` under controlled, reversible closure of a measured mainland link. [Controls and maps](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#последовательные-горловины-и-географический-источник-восстановления).
 - [x] C3 revised passage survey on `2476569`: all 301 previous dispositions preserved, 13/16 new strict exports with 16/16 reproducible results, working 49/49 and 34/34. The later author decision reconciles the distinct `3224355349` outcome. [Pinned replay comparison](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#повтор-на-закреплённой-версии).
