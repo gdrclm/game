@@ -79,15 +79,24 @@ async function run() {
             const { selectWorld } = window.Game.systems.worldgenFoundation;
             const controller = new AbortController();
             const paused = await selectWorld(0, { signal: controller.signal, onAttempt: () => controller.abort() });
+            const cancelGameplay = new AbortController();
+            const checkpoint = await selectWorld(3224355349, { signal: cancelGameplay.signal,
+                onAttempt: () => cancelGameplay.abort() });
+            const resumed = await selectWorld(checkpoint.requestedSeed, { signal: cancelGameplay.signal,
+                resume: JSON.parse(JSON.stringify(checkpoint)) });
+            const policyCheck = [checkpoint.status, resumed.cursor, resumed.retryPolicy, resumed.history[0][0].status,
+                resumed.history[0][0].decision.predicates[0].actual];
             const selected = await selectWorld(1168653571, { onAttempt: row => {
                 if (row.status !== 'accepted') throw new Error('Expected C3 positive.');
             } });
             const selection = [paused.status, paused.cursor, paused.history[0][0].status,
                 selected.status, selected.effectiveSeed, selected.world.admission.connected];
             return { defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths, selection,
-                negative, invalidVersionRejected, storageUnchanged: initialStorage === storage() };
+                negative, policyCheck, invalidVersionRejected, storageUnchanged: initialStorage === storage() };
         });
         assert.deepEqual(foundation.selection, ['cancelled', 1, 'geographic', 'accepted', 1168653571, 40]);
+        assert.deepEqual(foundation.policyCheck, ['cancelled', 1, 'measured-suitability-v1', 'retryable_gameplay',
+            0.28812853676745054]);
         assert.equal(foundation.defaultGenerationVersion, 'worldgen-v1-c3');
         assert.deepEqual(foundation.historical, { generationVersion: 'worldgen-v1-legacy', continents: 2 });
         assert.deepEqual(foundation.positive, { generationVersion: 'worldgen-v1-c3', continents: 2 });

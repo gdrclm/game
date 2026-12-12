@@ -45,9 +45,16 @@ assert(adoptionHoldout.every(seed => !replayHistory.has(seed) && !previouslyAtte
 const admissionHoldout = stratified('Paths/F8/WorldSelection/AdmissionHoldout/v1', 16);
 assert(admissionHoldout.every(seed => !previouslyAttempted.has(seed) && !replayHistory.has(seed) && !adoptionHoldout.includes(seed)));
 const pinned = require('../docs/context/review/f8t/closure/independent-datum/c3-adoption-verification.json');
+const previousHoldout = require('../docs/context/review/retry/previous-holdout.json');
+const priorSelection = require('../docs/context/review/selection/attempts.json');
+const retryControls = [1205520015, 1013904284, 4083170950, 2638811423];
+const retryHoldout = stratified('Paths/WorldSelection/GameplayRetryHoldout/v1', 16);
+const observed = new Set([...previouslyAttempted, ...replayHistory, ...admissionHoldout, ...adoptionHoldout,
+    ...retryControls, ...Object.values(priorSelection).flat().flatMap(log => log.attempts.map(row => row.seed))]);
+assert(retryHoldout.every(seed => !observed.has(seed)));
 const transportControls = [3224355349, 1007421140, 3289041870, 424999842, 4267626835];
 const seeds = { known, initialFresh, fresh, serialHoldout, strategicHoldout, adoptionHoldout, transportControls,
-    admissionHoldout, locality, mainlandStructure }[cohort];
+    admissionHoldout, retryHoldout, retryControls, locality, mainlandStructure }[cohort];
 assert(seeds, 'Unknown C3 replay cohort.');
 const assigned = seeds.filter((_, index) => index % shardCount === shard);
 
@@ -148,13 +155,14 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
             const row = JSON.parse(line);
             assert.equal(row.generationVersion, 'worldgen-v1-c3');
             assertC3MandatoryOutcome(row);
-            assert(row.admission && ['accepted', 'geographic', 'gameplay'].includes(row.status), row.seed + ': ' + row.reason);
+            assert(row.admission && ['accepted', 'geographic', 'retryable_gameplay'].includes(row.status), row.seed + ': ' + row.reason);
             assert.equal(row.status === 'accepted', row.exported && row.admission.eligible);
             assert.equal(row.admission.connected, row.observation.model.islandCapacity ?? 0);
             assert.deepEqual(row.admission.continents.map(body => body.landCells).sort((a,b) => b-a),
                 row.observation.model.finalContinentAreas);
-            if (cohort !== 'admissionHoldout') {
-                const earlier = pinned.cases[cohort][row.seed];
+            if (row.status === 'retryable_gameplay') assert(row.decision.verified && row.decision.predicates.length);
+            if (!['retryHoldout', 'retryControls'].includes(cohort)) {
+                const earlier = (cohort === 'admissionHoldout' ? previousHoldout : pinned.cases[cohort])[row.seed];
                 assert.equal(row.exported, earlier.strictExport);
                 assert.equal(row.reason, earlier.reason);
                 assert.deepEqual(row.observation.hashes, earlier.sourceHashes);
@@ -167,7 +175,7 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
 // Finite CI observation window only. Exercise the real public API; if the
 // observer withdraws, record the cancellation, never count it as exhaustion.
 async function observeSelection() {
-    const { worldgenFoundation: foundation } = require('../js/worldgen/foundation/node.cjs').loadWorldGen();
+    const { worldgenFoundation: foundation, worldgenRetry: policy } = require('../js/worldgen/foundation/node.cjs').loadWorldGen();
     for (const seed of assigned) {
         const observer = new AbortController();
         const result = await foundation.selectWorld(seed, { signal: observer.signal,
@@ -177,15 +185,24 @@ async function observeSelection() {
         console.log(JSON.stringify({ selection, attempts }));
         assert.equal(attempts[0].seed, seed);
         assert.equal(new Set(attempts.map(row => row.seed)).size, result.cursor);
-        assert(attempts.slice(0, -1).every(row => row.status === 'geographic' && !row.admission.eligible));
+        assert.equal(selection.retryPolicy, policy.version);
+        assert(attempts.slice(0, -1).every(policy.canRetry));
+        const old = priorSelection[cohort]?.find(log => log.requestedSeed === seed);
+        if (old) {
+            assert.deepEqual(attempts.slice(0, old.cursor).map(row => [row.seed, row.strictExport]),
+                old.attempts.map(row => [row.seed, row.strict]));
+            if (old.status === 'accepted') assert.equal(selection.effectiveSeed, old.effectiveSeed);
+        }
         if (result.status === 'accepted') {
             assert(world.admission.eligible && attempts.at(-1).strictExport);
             assert.equal(attempts.at(-1).seed, result.effectiveSeed);
         } else {
-            assert(!world && (result.status === 'cancelled' || attempts.at(-1).status === 'gameplay'));
+            assert(!world && (result.status === 'cancelled' ||
+                (result.status === 'stopped' && !policy.canRetry(attempts.at(-1)))));
+            assert(!['execution', 'integrity'].includes(attempts.at(-1).status));
         }
     }
 }
-if (cohort === 'admissionHoldout' || cohort === 'transportControls') {
+if (['admissionHoldout', 'transportControls', 'retryHoldout'].includes(cohort)) {
     observeSelection().catch(error => { console.error(error); process.exitCode = 1; });
 }

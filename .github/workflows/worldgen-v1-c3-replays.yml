@@ -5,6 +5,9 @@ on:
       - worldgen/v1-foundation-closure
     paths:
       - 'js/worldgen/foundation/**'
+      - 'js/worldgen/phase2/validation/index.js'
+      - 'js/worldgen/macro/macro-validation-and-rebalance.js'
+      - 'js/worldgen/macro/connectivity-graph-builder.js'
       - 'tests/measure-worldgen-v1-causal-reconciliation.cjs'
       - 'js/worldgen/macro/macro-geography-generator.js'
       - 'js/worldgen/macro/regional-passage-geometry.js'
@@ -48,7 +51,16 @@ jobs:
           - {cohort: admissionHoldout, shard: 1, total: 4}
           - {cohort: admissionHoldout, shard: 2, total: 4}
           - {cohort: admissionHoldout, shard: 3, total: 4}
-          - {cohort: transportControls, shard: 0, total: 1}
+          - {cohort: transportControls, shard: 0, total: 3}
+          - {cohort: transportControls, shard: 1, total: 3}
+          - {cohort: transportControls, shard: 2, total: 3}
+          - {cohort: retryControls, shard: 0, total: 1}
+          - {cohort: retryHoldout, shard: 0, total: 6}
+          - {cohort: retryHoldout, shard: 1, total: 6}
+          - {cohort: retryHoldout, shard: 2, total: 6}
+          - {cohort: retryHoldout, shard: 3, total: 6}
+          - {cohort: retryHoldout, shard: 4, total: 6}
+          - {cohort: retryHoldout, shard: 5, total: 6}
     env:
       C3_REPLAY_MODE: default
       COHORT: ${{ matrix.cohort }}

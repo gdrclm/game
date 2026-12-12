@@ -5,6 +5,7 @@
         legacy: 'worldgen-v1-legacy',
         independent: 'worldgen-v1-c3'
     });
+    const retry = systems.worldgenRetry;
     const defaultGenerationVersion = generationVersions.independent;
 
     class FoundationGenerationError extends Error {
@@ -45,7 +46,8 @@
                 ...(generationVersion === generationVersions.independent && {
                     useObservedPlateContacts: true, independentSeaLevel: true
                 }),
-                ...(includeAdmission && { measureAdmission: systems.worldgenAdmission.measureAdmission }),
+                ...(includeAdmission && { measureAdmission: systems.worldgenAdmission.measureAdmission,
+                    measureRejection: retry.measureRejection }),
                 includeDebugArtifacts,
                 attachDebugToPackage: false,
                 includeCausalDiagnostics
@@ -61,16 +63,24 @@
             });
             kind = 'integrity';
             if (includeAdmission && !geography.admission) throw new Error('Missing admission measurement.');
+            function classifyPhase1Failure() {
+                const decision = retry.classifyPhase1(geography, macroGeographySeed, hasRegionalSources);
+                evidence = Object.freeze({ ...evidence, decision });
+                kind = decision.status;
+            }
             try {
                 phase1.assertMacroGeographyPackage(macroGeographyPackage, { requireSemanticCompleteness: true });
             } catch (error) {
-                if (includeAdmission && error.code === 'MACRO_GEOGRAPHY_PACKAGE_INVALID') {
-                    kind = classifyPhase1(geography, macroGeographySeed);
+                if (includeAdmission && error.code === 'MACRO_GEOGRAPHY_PACKAGE_INVALID'
+                    && error.validationResult?.isValid === false
+                    && JSON.stringify(error.validationResult) === JSON.stringify(
+                        phase1.validateMacroGeographyPackage(macroGeographyPackage, { requireSemanticCompleteness: true }))) {
+                    classifyPhase1Failure();
                 }
                 throw error;
             }
             if (!geographyAdmission?.measuredMaritimeChokepointIds?.length) {
-                if (includeAdmission) kind = classifyPhase1(geography, macroGeographySeed);
+                if (includeAdmission) classifyPhase1Failure();
                 throw new Error('No measured maritime chokepoint supported by an existing water lane.');
             }
             if (![1, 2].includes(macroGeographyPackage.marineGeometryVersion) || !Array.isArray(macroGeographyPackage.marineRouteSurvey?.weatherByRoute)) {
@@ -82,7 +92,7 @@
             if (macroGeographyPackage.macroSeed !== macroGeographySeed
                 || macroGeographyPackage.validationReport.isValid !== true
                 || macroGeographyHandoffPackage.validationSummary.isUsableDownstream !== true) {
-                if (includeAdmission) kind = classifyPhase1(geography, macroGeographySeed);
+                if (includeAdmission) classifyPhase1Failure();
                 throw new Error('Invalid Phase 1 handoff.');
             }
             phase1.assertFoundationRecordReferences(macroGeographyPackage);
@@ -93,12 +103,13 @@
 
             currentPhase = 'phase2';
             kind = 'execution';
-            const result = phase2.createPhase2Engine().run({
+            const phase2Input = {
                 macroGeographyPackage,
                 macroGeographyHandoffPackage,
                 pressureSeed,
                 rhythmSeed
-            });
+            };
+            const result = phase2.createPhase2Engine().run(phase2Input);
             if (!result.output.exportResult.exported || result.output.validationReport.finalStatus !== 'pass') {
                 // Failed candidates are diagnostic evidence only; never a downstream export.
                 const output = result.output;
@@ -127,10 +138,12 @@
                         })
                     } : {})
                 });
-                const failures = Object.values(output.validationReport).flatMap(section => section?.checks || [])
-                    .filter(row => row.status !== 'pass');
-                kind = failures.length && failures.every(row => /^phase2\.(design|gameplay)\./.test(row.checkId))
-                    ? 'gameplay' : 'integrity';
+                kind = 'integrity';
+                if (includeAdmission) {
+                    const decision = retry.classifyPhase2(phase2Input, result);
+                    evidence = Object.freeze({ ...evidence, decision });
+                    kind = decision.status;
+                }
                 throw new Error('Phase 2 export blocked by validation.');
             }
 
@@ -154,46 +167,6 @@
         }
     }
 
-    // A semantic minimum can fail before the normal reference, provenance
-    // and handoff checks. Re-run the structural contract without the minima
-    // and whitelist only measured absences, never a prefix of an error string.
-    function classifyPhase1(geography, expectedSeed) {
-        const { macroGeographyPackage: g, macroGeographyHandoffPackage: handoff, admission } = geography;
-        const { isValid, failReasons, scores } = g.validationReport;
-        const summary = handoff.validationSummary;
-        const regional = g.regionalArchipelago;
-        if (!phase1.validateMacroGeographyPackage(g).isValid || g.macroSeed !== expectedSeed
-            || !g.plateContactProvenance || !g.continentalCrust?.reliefResponse
-            || ![1, 2].includes(g.marineGeometryVersion) || !Array.isArray(g.marineRouteSurvey?.weatherByRoute)
-            || (regional && !hasRegionalSources(regional))
-            || isValid !== !failReasons.length || isValid !== summary.isUsableDownstream
-            || summary.blockedPhases.some(id => !['exportPackage', 'MacroGeographyPackageAssembly'].includes(id))) {
-            return 'integrity';
-        }
-        phase1.assertFoundationRecordReferences(g);
-        const missing = phase1.getMacroGeographyPackageContract().semanticConstraints
-            .filter(({ key, minLength }) => g[key].length < minLength);
-        const absent = {
-            continents: admission.continents.length < 2,
-            mountainSystems: !admission.mountains.length,
-            archipelagoRegions: admission.physicalParents.length < 2 && !regional,
-            chokepoints: !admission.passages.length
-        };
-        if (missing.some(({ key }) => !absent[key] && key !== 'macroRoutes')) return 'integrity';
-        const consequences = new Set();
-        if (absent.archipelagoRegions && scores.archipelagoSignificance === 0) {
-            consequences.add('archipelago significance score 0.00 is below the minimum threshold.');
-        }
-        if (!g.chokepoints.length && scores.chokeValue === 0) {
-            consequences.add('choke usefulness score 0.00 is below the minimum threshold.');
-        }
-        const other = failReasons.filter(reason => !consequences.has(reason));
-        if (other.length) return other.every(reason => /^(macro diversity|route richness|choke usefulness|archipelago significance|history potential|center-periphery contrast) score [0-9.]+ is below the minimum threshold\.$/.test(reason)
-            || reason === 'No macro routes or macro corridors are available for validation.') ? 'gameplay' : 'unknown';
-        if (!g.macroRoutes.length) return 'unknown';
-        return !admission.eligible && (missing.length || !admission.passages.length) ? 'geographic' : 'unknown';
-    }
-
     function hasRegionalSources(regional) {
         return regional?.waterContinuityModel === 'stitched_cardinal_water_v2' && regional.elevationRaster
             && Array.isArray(regional.sourcePeaks) && regional.sourcePeaks.length && Array.isArray(regional.sourceVents)
@@ -208,15 +181,15 @@
             const world = runWorldGenFoundation(seed, { generationVersion, includeAdmission: true });
             const { admission } = world;
             const status = admission.eligible ? 'accepted' : 'geographic';
-            return { attempt: Object.freeze({ seed, generationVersion, status, strictExport: true, admission }),
+            return { attempt: Object.freeze({ seed, generationVersion, retryPolicy: retry.version, status, strictExport: true, admission }),
                 world: admission.eligible ? world : null };
         } catch (error) {
-            const { admission, phase1Report, phase2Report } = error.evidence || {};
+            const { admission, phase1Report, phase2Report, decision } = error.evidence || {};
             const checks = Object.values(phase2Report || {}).flatMap(section => section?.checks || [])
                 .filter(row => row.status !== 'pass').map(({ checkId, details }) => ({ checkId, details }));
-            const attempt = systems.worldgenSelection.freeze({ seed, generationVersion, strictExport: false,
+            const attempt = systems.worldgenSelection.freeze({ seed, generationVersion, retryPolicy: retry.version, strictExport: false,
                 status: error instanceof FoundationGenerationError ? error.kind : 'unknown',
-                phase: error.phase, message: error.message, admission, checks,
+                phase: error.phase, message: error.message, admission, checks, decision,
                 phase1Reasons: phase1Report?.failReasons, scores: phase1Report?.scores });
             return { attempt, world: null };
         }
@@ -224,5 +197,5 @@
 
     const selectWorld = systems.worldgenSelection.createSelector(assessWorldSeed, generationVersions);
     systems.worldgenFoundation = Object.freeze({ runWorldGenFoundation, assessWorldSeed, selectWorld,
-        generationVersions, defaultGenerationVersion });
+        generationVersions, defaultGenerationVersion, retryPolicy: retry.version });
 })();

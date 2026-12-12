@@ -1752,7 +1752,7 @@
         return Number.isFinite(numericValue) ? numericValue : null;
     }
 
-    function runDesignTensionReliefCheck(report, pressurePackage, rhythmPackage) {
+    function measureTensionRelief(pressurePackage, rhythmPackage) {
         const pressureStats = computeDistributionStats(getPackageSynthesizedEntries(pressurePackage));
         const recoveryProfileMean = getFieldMeanValue(
             isPlainObject(rhythmPackage && rhythmPackage.synthesized)
@@ -1769,8 +1769,16 @@
             ? recoveryProfileMean
             : recoveryDomainStats.mean;
         const tensionReliefDelta = pressureStats.mean - resolvedRecoveryMean;
-        const overlyPunishing = pressureStats.mean >= 0.55 && resolvedRecoveryMean < 0.18;
-        const overlySoft = resolvedRecoveryMean > pressureStats.mean + 0.08;
+        const limits = { highPressure: 0.55, minimumRecovery: 0.18, maximumSurplus: 0.08 };
+        const overlyPunishing = pressureStats.mean >= limits.highPressure && resolvedRecoveryMean < limits.minimumRecovery;
+        const overlySoft = resolvedRecoveryMean > pressureStats.mean + limits.maximumSurplus;
+        return { pressureStats, resolvedRecoveryMean, tensionReliefDelta, overlyPunishing, overlySoft, limits,
+            directRecovery: Number.isFinite(recoveryProfileMean) };
+    }
+
+    function runDesignTensionReliefCheck(report, pressurePackage, rhythmPackage) {
+        const { pressureStats, resolvedRecoveryMean, tensionReliefDelta, overlyPunishing, overlySoft } =
+            measureTensionRelief(pressurePackage, rhythmPackage);
         const status = (overlyPunishing || overlySoft) ? 'rebalance_required' : 'pass';
 
         return addDesignValidationCheck(report, {
@@ -2105,7 +2113,7 @@
         });
     }
 
-    function runGameplayReliefRelevanceCheck(report, rhythmPackage) {
+    function measureReliefRelevance(rhythmPackage) {
         const rhythmSynthesized = isPlainObject(rhythmPackage && rhythmPackage.synthesized)
             ? rhythmPackage.synthesized
             : {};
@@ -2119,13 +2127,16 @@
             reliefPersistence: getFieldMeanValue(recoveryDomain.reliefPersistence),
             environmentalForgiveness: getFieldMeanValue(recoveryDomain.environmentalForgiveness)
         };
-        const presentCount = Object.values(reliefSignals).filter((value) => Number.isFinite(value) && value >= 0.18).length;
+        const signalFloor = 0.18, minimumCount = 3;
+        const presentCount = Object.values(reliefSignals).filter(value => Number.isFinite(value) && value >= signalFloor).length;
         const summaries = getPackageSummaries(rhythmPackage);
-        const status = presentCount >= 3
-            && hasNonEmptyString(summaries.recoverySummary)
-            && hasNonEmptyString(summaries.windowSummary)
-            ? 'pass'
-            : 'fail';
+        const summariesPresent = hasNonEmptyString(summaries.recoverySummary) && hasNonEmptyString(summaries.windowSummary);
+        return { signalFloor, minimumCount, presentCount, summariesPresent, reliefSignals };
+    }
+
+    function runGameplayReliefRelevanceCheck(report, rhythmPackage) {
+        const { presentCount, minimumCount, summariesPresent, reliefSignals } = measureReliefRelevance(rhythmPackage);
+        const status = presentCount >= minimumCount && summariesPresent ? 'pass' : 'fail';
 
         return addGameplayValidationCheck(report, {
             checkId: 'phase2.gameplay.relief_relevance',
@@ -2805,6 +2816,7 @@
     });
 
     Object.assign(phase2, {
+        measureReliefRelevance, measureTensionRelief,
         getPhase2ValidationModuleStub,
         getPhase2ValidationReportHelpersDescriptor,
         getPhase2ValidationFamilyIds,

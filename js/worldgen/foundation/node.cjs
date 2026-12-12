@@ -13,7 +13,7 @@ const phase2Scripts = [
 ].map(file => `js/worldgen/phase2/${file}`);
 const foundationBrowserScripts = Object.freeze([...phase2Scripts,
     'js/worldgen/foundation/record-references.js', 'js/worldgen/foundation/admission.js',
-    'js/worldgen/foundation/selection.js', 'js/worldgen/foundation/index.js']);
+    'js/worldgen/foundation/retry.js', 'js/worldgen/foundation/selection.js', 'js/worldgen/foundation/index.js']);
 
 function loadWorldGen({ includeFixtureHarness = false } = {}) {
     const html = readFileSync(resolve(repo, 'index.html'), 'utf8');

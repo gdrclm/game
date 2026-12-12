@@ -955,6 +955,9 @@
             endToEndDebugExport,
             geographyAdmission,
             ...(admission && { admission }),
+            ...(admission && !finalMacroGeographyPackage.validationReport.isValid && input.measureRejection && {
+                rejection: input.measureRejection(stageContext, finalMacroGeographyPackage, admission)
+            }),
             downstreamIntegrationHook,
             stageOutputIndex: buildStageOutputIndex(stageBundles),
             ...(input.includeCausalDiagnostics === true

@@ -79,7 +79,7 @@ async function verifySearch() {
     function fixtureSearch(outcome, size = 8) {
         return s.createSelector((seed, { generationVersion }) => {
             const status = outcome(seed);
-            return { attempt: { seed, generationVersion, status, admission: status === 'accepted' ? ok : partial },
+            return { attempt: { seed, generationVersion, status, strictExport: true, retryPolicy: f.retryPolicy, admission: status === 'accepted' ? ok : partial },
                 world: status === 'accepted' ? { seed } : null };
         }, versions, size, (seed, i) => (seed + i) % size);
     }

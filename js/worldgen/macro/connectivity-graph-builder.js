@@ -2882,6 +2882,7 @@
         getConnectivityGraphOutputContract,
         describeConnectivityGraphDependencyAvailability,
         resolvePhysicalCoastalTopology,
+        selectMajorRouteEndpoints,
         buildConnectivityGraph
     });
 })();

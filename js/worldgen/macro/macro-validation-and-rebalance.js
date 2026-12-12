@@ -538,6 +538,7 @@
         return {
             scoreKey,
             label: normalizeString(SCORE_LABELS[scoreKey], scoreKey),
+            rawScore: score,
             score: normalizedScore,
             band: classifyScoreBand(normalizedScore),
             componentScores: normalizedComponents,
@@ -910,18 +911,26 @@
 
     function buildValidationOutputs(input = {}, dependencyAvailability = {}) {
         const context = buildValidationContext(input, dependencyAvailability);
-        const diversityEntry = evaluateDiversity(context);
-        const routeRichnessEntry = evaluateRouteRichness(context);
-        const chokeValueEntry = evaluateChokeValue(context);
-        const archipelagoSignificanceEntry = evaluateArchipelagoSignificance(context);
-        const centerPeripheryContrastEntry = evaluateCenterPeripheryContrast(context);
-        const historyPotentialEntry = evaluateHistoryPotential(context, {
+        // Preserve the validator's pre-rounding operand separately. Neither
+        // scoreBreakdown nor any Phase 1/2 package acquires a new field.
+        const rawScores = {};
+        const failures = [];
+        function capture({ rawScore, ...entry }) {
+            rawScores[entry.scoreKey] = rawScore;
+            return entry;
+        }
+        const diversityEntry = capture(evaluateDiversity(context));
+        const routeRichnessEntry = capture(evaluateRouteRichness(context));
+        const chokeValueEntry = capture(evaluateChokeValue(context));
+        const archipelagoSignificanceEntry = capture(evaluateArchipelagoSignificance(context));
+        const centerPeripheryContrastEntry = capture(evaluateCenterPeripheryContrast(context));
+        const historyPotentialEntry = capture(evaluateHistoryPotential(context, {
             diversity: diversityEntry.score,
             routeRichness: routeRichnessEntry.score,
             chokeValue: chokeValueEntry.score,
             archipelagoSignificance: archipelagoSignificanceEntry.score,
             centerPeripheryContrast: centerPeripheryContrastEntry.score
-        });
+        }));
         const scoreEntries = {
             diversity: diversityEntry,
             routeRichness: routeRichnessEntry,
@@ -943,6 +952,7 @@
         Object.entries(scoreEntries).forEach(([scoreKey, entry]) => {
             const label = normalizeString(SCORE_LABELS[scoreKey], scoreKey);
             if (entry.score < FAIL_THRESHOLD) {
+                failures.push({ id: scoreKey, actual: rawScores[scoreKey], compared: entry.score, minimum: FAIL_THRESHOLD });
                 failReasons.push(`${label} score ${entry.score.toFixed(2)} is below the minimum threshold.`);
                 return;
             }
@@ -962,10 +972,12 @@
         }
 
         if ((context.routeRows || []).length === 0 && (context.corridorRows || []).length === 0) {
+            failures.push({ id: 'routeOrCorridor', actual: 0, minimum: 1 });
             failReasons.push('No macro routes or macro corridors are available for validation.');
         }
 
         if ((context.allStrategicCandidates || []).length === 0) {
+            failures.push({ id: 'strategicCandidates', actual: 0, minimum: 1 });
             failReasons.push('No strategic region candidates are available for downstream validation.');
         }
 
@@ -974,6 +986,7 @@
         }
 
         const selectiveRerollRecommendations = buildRecommendations(scoreEntries);
+        if (meanScore < PASS_THRESHOLD) failures.push({ id: 'meanScore', actual: meanScore, minimum: PASS_THRESHOLD });
         const isValid = failReasons.length === 0 && meanScore >= PASS_THRESHOLD;
         const blockedDownstreamPhases = isValid
             ? []
@@ -1046,6 +1059,7 @@
         return {
             validationReport,
             macroValidationDiagnostics,
+            predicateEvidence: { failures, rawScores, scores, meanScore },
             partialRegenerationRebalancePass
         };
     }
@@ -1134,6 +1148,9 @@
         getMacroValidationAndRebalanceInputContract,
         getMacroValidationAndRebalanceOutputContract,
         describeMacroValidationDependencyAvailability,
+        replayMacroValidation(input) {
+            return buildValidationOutputs(input, describeMacroValidationDependencyAvailability(input));
+        },
         validateAndRebalanceMacroWorld
     });
 })();

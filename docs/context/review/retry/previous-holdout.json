@@ -1,0 +1,278 @@
+{
+  "83650185": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "141106b707552dc745825adea2921827110ff114cbeec5f83810031af73d3e5e",
+      "drainage": "c744b37015e1d206657b6965fc03e9983a4ac19234f2ae87aa751d5fed466c5f",
+      "final": "ed9205a2acd1a185d7c4ccf4e8914db55d3c28b81dc41f10f1fac1efd845eaee",
+      "kinematics": "f74b212cb5352823218c8b87ba55da3f3e554e6a2510e787f14d5f59d4347bac",
+      "preWaterBed": "f79b3b0ffa971547611b75aa4444351797d44eece541afffa0322eeefee57b6e",
+      "regional": "6d3350f4138c551886ade05c25f94524a55782d22fd91ebcb443eeff056c3a0d",
+      "routes": "5c4c9238960b36dd5b4fc48db37293b1741454605f1faeb893ab5a7dd369bfd4",
+      "tectonics": "255ca92d5b93779e9d6a603433f2eda98a0d4ddbd84e1843f431a62689657ef1",
+      "volcanic": "03cc4c0cfa6f2ff5536c333a2c80d0f929b11f724f24c5d1c2b22ae1deb5be9b",
+      "weather": "cc323a407255f37335269636ce3d2eb58311ee51c739803b8176b75785584a2d"
+    },
+    "strictExport": false
+  },
+  "348882634": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "314b8bd33cf009b6cd3dd49d63f57b6334082ad79103aa4f9c1bd87e3a84b63e",
+      "drainage": "80ebdde868badd9f549bd3c879e20dbe5ed041997f5cc2c0770bf3f02c7db916",
+      "final": "66e9a9e43f9783d676d81a15835b4fae8453b2482615eb9ab0863bacf84f4dc3",
+      "kinematics": "8a957a5cebc72b7e92cffe6914a2d585475032ccb4f4d0da817cf94a7a4e8e12",
+      "preWaterBed": "32615fb68c92e71efee8ae4a765f1409457e4b2fb6e86c444e59447585ba498f",
+      "regional": "bae6d67d5f9ae292e2deb76f648f903e862090ce4aa31038d1119c9da1a5313a",
+      "routes": "66f9d74be86960a5e25d1441afd81b6aa353a3fe92fbd79c068125b0f5ccb9c1",
+      "tectonics": "d494737f8065752846b8e3b396a164639a79d4581ab8d2be3a1617de8215c6ab",
+      "volcanic": "280be7e069f31449dd87887716f3cc47c8ac0f6651e1e063bbd87e6b30a2047d",
+      "weather": "7645ba436d8fdd1385976b2e44cf8176cd4e301ce79043344e6b5abe0aff0b83"
+    },
+    "strictExport": false
+  },
+  "804430818": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "0ed9d46b06c7d85a2c733db85088a8579b746148b9b0f6fd51ac4710794596a2",
+      "drainage": "849a37eaa8bf73dd20eb6d1c76dcb6e9d1162e89f495c81ca74bae942321f15a",
+      "final": "0cf601bb3035da066d491354e429a3e5f951f155a3dcb25a7403f1692dd15b04",
+      "kinematics": "cfc2f22fae85d6d8342c5a0e53480d66e679b1048de7ca79df3a005a5cafa0a2",
+      "preWaterBed": "1f764880125fbf94de3eebf1a7f86abf980461c35242a15248f2987b2a76776a",
+      "regional": "9f602e8525940d372ad041d96b67558e7bd975cff832d4e276db8450afbf72ff",
+      "routes": "a0b54378920c113bb8c002f9a693aa050abfeeb65601baef535c329eaaa78b01",
+      "tectonics": "2c46c718e314ae6677f2f9100d5d378ee595fef864dcf686857f189563641404",
+      "volcanic": "70faa9c2e9c7123191e975ed6f62a974831a3e150aaa9684bf270f757b887195",
+      "weather": "be47731c5d2c2f120c550f2bd30615e8b93647f7537e79d6e3fc108b89891203"
+    },
+    "strictExport": false
+  },
+  "922463569": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "565e2ff9f604bf64e0466d64073c9e3ab6195220ba38e55d0add950406636a0c",
+      "drainage": "c4d6e1998267bc8ec882e590811f0d50c2e687f06bca74b6bc532bc0c9db5007",
+      "final": "46aacd995bc3de8036c808da2578c28ce661eb51bc87b34890fcfcbd2b565d8a",
+      "kinematics": "8dd71b613d62b70dcfeb6d787e36f119f88cdb9d2a03f960c1af7c83fde96fe3",
+      "preWaterBed": "44687e0506267806e553d76d3209fe821486cf96fc506f265affbc0aef937f64",
+      "regional": "f0529baec4f016a98533184979998de42ff14067a3beda110f138b7841d8eea0",
+      "routes": "6a968b1a87b54bae82f5d836be33c65a7c78586fba8941a7864d6c9b569ccee3",
+      "tectonics": "3fb083a4ae3dae1bd751fe7095b733eedc6fed472625dbe92ddbbc4e6d1a0f7e",
+      "volcanic": "c6f496506c5a370718d5bd7e5839619b9314c3b8c76cead1647e471bff30036b",
+      "weather": "fd390c10122235f7164960ca3edafcf8f43910f46624a98a035cde7193bb85df"
+    },
+    "strictExport": false
+  },
+  "1305827723": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "21c6f2b5f8a70f5835f8e1dd96de9639925916a3403d9fa19aae72f5cf18d02c",
+      "drainage": "5d3c52a481ccf3accfd352b31e0f41e7dcb2adc2c257678e4b0a12653ebc2261",
+      "final": "3ee4b74dcbd2af7d999b38785232a704fb03436cd2036e36b765ee0c192cda44",
+      "kinematics": "7bc4f66613c61954cc2b0c64a2dfb1413ecefd169135e36e978aa148938ef6a6",
+      "preWaterBed": "fc1e16d6e9572d982c602e489435ae82aa385b9014c583a86caf473cb8b1a2cc",
+      "regional": "4e8a345f44efae74d2ac89a470e6d93ddc45fe4c45feba9437010b74facef154",
+      "routes": "108e687893b861a450993cede2678f5a3cff961e44e5e2aa5d491154788eb1e6",
+      "tectonics": "c5b04b79c4135fd0095d8592d9c5fb95c56a65e38ff4f14177e1f145853c268c",
+      "volcanic": "764895efeabde7934b5d843747468b2fbcfe1942cbc65f156b0241a2f86adf37",
+      "weather": "c7a78fec12cd0da71a5e06255210386f79ea14ab53f0e151424c15438d9c9acd"
+    },
+    "strictExport": false
+  },
+  "1428735181": {
+    "packageHashes": [
+      "a2453e905cf2e8356a96301593646028b0ff20d9e13d617ae20da0a686e42941",
+      "91d067f152f58be76bf293192f4a54c387bef969f349ad80ed063304b4a71ce8",
+      "1f9557f99213e68208b29c934cd0873325540b3242df259c2c6ef5567a7d1843"
+    ],
+    "sourceHashes": {
+      "crust": "2f621da5ae0fbb663fa65c449ebebdf5b194bb4197f492f43d17faec1b49b4da",
+      "drainage": "e54696b6417847f9488eaa6c3f9dc68febe6ade520b5e2269e91392032543df9",
+      "final": "9088f3037ba7939e94c6818b165019eba6f5a91a73dd392b010fc507cb2d4a6b",
+      "kinematics": "878c0bde99a80a5175bc95f7e47c426697e931509be4023a5472a4bcd62bf048",
+      "preWaterBed": "9f4a488d507c9c73fca965e621438480b38f622a5f5db4d43ad98108a4d7bea4",
+      "regional": "edfc1e1ea8aa0676c19f89ed89386a09fe3549a6ed55c837de6909cf118c8fd0",
+      "routes": "7862676b647d87ed1f6f2dcb6d33392c51e0056c36e6510e6a53bd30dc9636de",
+      "tectonics": "26d8c7d913a25d56a4e4e9de81e9dc6dc3552e9d08cdbe8bd05f40b6a33d3d85",
+      "volcanic": "13ab543fa93b6480940181bd5246b411669a9266f6b8f490aa8e097079a8c4fa",
+      "weather": "be97fd38289b8e9794962c54ce3c81e7bac104bc571fab709f35659ea221df53"
+    },
+    "strictExport": true
+  },
+  "1780777804": {
+    "packageHashes": [
+      "071bd21713c1f1af3ae0999550413db52e821440f3382ca2e5fe7f6be8e42b0b",
+      "4d5664fc96c18aa56bb7cf89760ffe22578e16cf2aff07097f8b83add0cdb70e",
+      "155df2996f56d585dd0d51ee3125d3585e8c19704bae3095c9880f1b1557176e"
+    ],
+    "sourceHashes": {
+      "crust": "f32ba49f66c46a641ace17c4b232d37f8be920f681facea9fe99591bd718f740",
+      "drainage": "b1f18d851a0505fb00605a0254e8f33a2279ed8f92b0d944bdbf7cdcc055b60e",
+      "final": "6d67b46529aa572007a412d57021e7d3e533cda52aac3df2a098388c2708f153",
+      "kinematics": "e127cd3f4132a5efa0b62341be14e08c44ca3a9c53f9c39fcdb93af70ab409fc",
+      "preWaterBed": "d5db9d8be91bc9ecce3fb82f4c05ab8983fbae8b826c0d473099bcf03170a299",
+      "regional": "8d7c759d49451b3c71291e5c5b091de181b8864dc0d514a6adfc7b16dfb4ce04",
+      "routes": "05e066cb0a49daeaf6c4b4cd150a2b1ec4b5182d2ce6200d7e702cba95e559a8",
+      "tectonics": "fad938b529ffb4f28b42a7d00c2b51ebc040c517d344629584d095448ea0d71f",
+      "volcanic": "6560adf956943b741bf1d9294dff28dc6bd89d5a487e2f7a4fe75895c5b13701",
+      "weather": "7b0b07fe770437410649b43d5040100d3919961cbebc7ea8891ae0221c6352b6"
+    },
+    "strictExport": true
+  },
+  "2118533150": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "92ed9c0c8ebcaf2575b880a321f6e8479803ab949ab7314e0794415bcd671791",
+      "drainage": "dbcffc525fe902cbb7f36a66e4fa90a258aea0919c51b22a13b72b2f1bbc3831",
+      "final": "68b051f5c54ca59b9b5c26c43c0c0d8461034141553cc812cc1569f93e454171",
+      "kinematics": "e8f08919de597df45dd5407833b90507678b33327d2a93ef7aeb94286b664806",
+      "preWaterBed": "65895b9998d19396c6fa8763cd77516a52a5eefc0c74bfc9d80cbfa8c571f988",
+      "regional": "383317485e739bc63ba11def32f324d801e2121bbf26179bbf08edc1748aa197",
+      "routes": "d6cdc82e3dacd60edd482f8f6a8f18381e09795507db4c972a38268b90b66d1a",
+      "tectonics": "d234507541d095d1bb0b05f744571b17075e47c085d460b1bc6d3ada5e1be01a",
+      "volcanic": "af9011a659a19719f33f231876564c68087337e71382d6eaa2d94fe0f9052595",
+      "weather": "ae4a32525023690dea5f55649c9f4c81ca1600a84878a884665bae666f2ae2e9"
+    },
+    "strictExport": false
+  },
+  "2271428227": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "01076bea64aedff1c5b9eb3ce16853c9af93776d112936e6c56ae0486be5b250",
+      "drainage": "74529945e893f4e6bb3e67963f6634f4eda1a2951210e5536b3244ac3aa3bae0",
+      "final": "247b3660b35be899f1aa7a99de52fa65ef21836b9966e9310ffd1f480c1a6df0",
+      "kinematics": "493c565a11a53e672281bc0ff28e5320e20cea00160b55f348f99a2b18f22d6d",
+      "preWaterBed": "f5af48dca50c76bbf59750dafb417b6acf33ed02a9335945a819e2b6a5e1edb1",
+      "regional": "eeb5c306e58a93880f06f27066eb369e09f873d7f0ef528ac9827fe9f1f4398d",
+      "routes": "1c0ca1c50bba850d8e82f3085b0822f7f040d5d9186fddfbde00e5240a927fc5",
+      "tectonics": "452cc1f1e2d24fc6095498d3efce5cc7d7436c33143f96e3a6693a62c4022f74",
+      "volcanic": "1c816ce96352f5cca8dde6cbfe882db629252ff6f027b039bb5266d5fb9f566d",
+      "weather": "aa9be300f7fe246d710b663524b8554c3afecd50dc99a35e3f93822a690e8366"
+    },
+    "strictExport": false
+  },
+  "2669819080": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "a036e7b060d67a174058d68e2f1b7d2ae2e2cd2e95644d98d77a7400cdb7443e",
+      "drainage": "9c4eddb93fbdd6cb73f1c6ff66f062f8034a386bcedb48c1a9e88a3a1324718f",
+      "final": "c144efd5f5e7b939c3871a37dcc4fb4ff117284b2a7d53fd4ff6c0a5e2a5f376",
+      "kinematics": "31167786fcedd4a7e3da60b6891975ceb7744e2e120e055e7513136148546ed3",
+      "preWaterBed": "a81aa03747003e00f53815159d964396aa231526237812c3cf5c3f3ca0fa0ca5",
+      "regional": "315e7ab8c96fb7f74b984d54074043797c60d1d931e03ce7d1825d2b79d05dcd",
+      "routes": "81dc80c7acde95484e6c74049c9a443d081cb896b046f18fa813eb7e9b10bd17",
+      "tectonics": "6d0f526bd61a2da538148782ad0da090f022ce660955f72e5ca95f07fe3c98cd",
+      "volcanic": "cee4b32d1088a4d3ab82cc0993adb5d6a0c3cb4378f6d1008b73a512d0226880",
+      "weather": "c3fa3d5ba3ffeb24bf847b398eb7d7d5f29fbfb9a87f0c793312288096cb4c30"
+    },
+    "strictExport": false
+  },
+  "2866279896": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "37c60f6ccae1156d44670769de75c00bc9b5a38c4d81975c78b0c62e9e72999a",
+      "drainage": "66d0bd631844bb2093114e0d0b06ade4d8129e0c05a814a459438893229486c5",
+      "final": "b8ade2f73f721d77093a195a5487d19176bb827f7c6dd9e3fd286ba7da267bb6",
+      "kinematics": "167da5f8e736e5a6742b191640cd3ed0ca757d7496a60d5ddd153933b38d62bd",
+      "preWaterBed": "d073574bcf7ef5e8a39bb27e8df7c92060fe0670478a64306bef425ba5435033",
+      "regional": "8d0a1c2d783373af7e887f1b7d358b08bfdb299715238b263641e6cece22560a",
+      "routes": "4dcd84c456757cb3df2873867b42f52b1ec7442fab7500ddcd5daf8083d5aadb",
+      "tectonics": "6e176b639db9ba4c1c776d4fdab9638a4856e96596e7966de88f84accd0999a0",
+      "volcanic": "43c95c1bd7c551991dd44e5d03f24ea7c00cbf1140b4e88a6438977750445b24",
+      "weather": "2b3a3a662230eb2ab4b2ba058671a5d31f96840b1300188e1171096e9950aa65"
+    },
+    "strictExport": false
+  },
+  "3003675037": {
+    "packageHashes": [
+      "343469d40ff5720a583f45b3fc6b57117376e40d2c042fa8e7f10677e5599b4c",
+      "cfb9a7ece66b3e129a93761ce5232c160eeecbd21a7c9e597f2f59057ad61b5f",
+      "17b15ab08dd67ac5164ecb8b7d85a457c63ed0c1b4fefbad5da76935d701e221"
+    ],
+    "sourceHashes": {
+      "crust": "409944f56c17625cea114d48bb428da8b3ba069e41a5b8be78d7bb87c8a8bade",
+      "drainage": "75f9491954abc73920541b06849103bb7de0ea50de8a1026bddf8c0899513d5b",
+      "final": "08697c6127ac5e71ca7bbf94fb70361d0b084deb459e5c8b56090e99627406fd",
+      "kinematics": "18e72812cbde9d01e005065551075ff22fe67d181e54357518bc4220cdaa4070",
+      "preWaterBed": "b51b0140d507c905406502f076f1871e38ad390e9b101bd1bd67447aaa16abb8",
+      "regional": "4819f4121d0bdb2f4e997b63b06bb61e7440f10f5ddf02048f88c1bd84e4c996",
+      "routes": "291cd024027107d292ef889969450dae1ef76b8a36b4dd969f768186391340e1",
+      "tectonics": "376749cad8614a3ef1df3d882a65a7f7a8053007eb19d0a9067198235284e1b9",
+      "volcanic": "b0cbfdb8849b64075895918fb40dd41da1912ddfcfae6db271d1f0d9b1e33105",
+      "weather": "dd130815151c9301fa130b668feff0dbbd8548e06fb4e7c2f3422224aac4c3d7"
+    },
+    "strictExport": true
+  },
+  "3457396715": {
+    "packageHashes": [
+      "2e4afa1ee0fe5f0968c118241b04ca236ce24a88d0fdf0c5a90a93664741febf",
+      "8f640a284fa6179a5605aeeeed183fb93820d456f61e882ddfa9b9053e19aa35",
+      "6e72663f5532210288e2b0d4ce8a9115149efcfa965e2f1312d2b6aadf325eb6"
+    ],
+    "sourceHashes": {
+      "crust": "338f5830e9e513ab02372d4e591044d9c8e3188c364e3e4082f6b8ee4b8a4960",
+      "drainage": "76dd8ef17ee6219bcc90968cf109a4bee0c1c326291d28838c840a7018d69550",
+      "final": "ba15c32654e0b8920b50d0d3ae79c27a4ddc869202f7aba91e83454f956e8df0",
+      "kinematics": "bf1c82f278bde278bc1b9863c47a1d5c372a35e5c23fbfd45cbc6f179f23885e",
+      "preWaterBed": "7600d0cc68b1ccc5bc2e1c8b31f20daa66850e17931a0f28762296ea04037040",
+      "regional": "57f2014b0b8786eaafa71ad251194aaeffc5b9d693480e8271c1220b0667b3ff",
+      "routes": "12435bf9550b574151d5da8719fe2f042cb96ddc3a63cc06939f7240de610b56",
+      "tectonics": "32773301a32a01822e77e914dbdefd00046a4f38bba129768d2b25e691975c0e",
+      "volcanic": "19db0f235541a3310fc81fbf50f4c5c9978628106ad5fdf3b98c2148cd7aed98",
+      "weather": "bb446120e2084b997c2bc5d99ed5604808621ea4c338ec606c416dee6303e8e7"
+    },
+    "strictExport": true
+  },
+  "3712532238": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "75e678200e4f2e372ed6fb14cb7a43cb1713815a2697278fc394f9c647a75693",
+      "drainage": "2ff8d13b91293bbe3431e92384ee3289ebb9c1660de54756eccbd0755a8b91e3",
+      "final": "c3256ba810e62dec562b0203c1975c14d09f5fe9f2742d18f7245bb79b758ea6",
+      "kinematics": "f5a44084d1fce0b0f89cd0930b4b280cf00e6d3b5a9c3fbca80b3f00ac3d7aa4",
+      "preWaterBed": "bd163691edbbf0ec831d95ce7a26a21c3e089d32eeafcbf71416e8b913d647fc",
+      "regional": "4bc9bf45c6eeac88e21a1f1f114deeda01789f05e5defbc389d0885b9a2be128",
+      "routes": "7c31f7e4764f6dbf53e8f8faa9f14d7c2ebde86d3e4413606fbaed65ad5ebd7f",
+      "tectonics": "c5a51b040601f09ada2a8b015f5a1a00fd7cb957807e193a8612be94268bb15f",
+      "volcanic": "83137566546af72665546191b6eb29c98a815dc0adc6cd724ae32fbf5fceb7f0",
+      "weather": "2fd3b0dcbeee3a4af92560e53a327cd48a5001763c9e29d0e477d75498e3bb97"
+    },
+    "strictExport": false
+  },
+  "4012019677": {
+    "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "sourceHashes": {
+      "crust": "65991e590daafe16ee2443721b7ded68f02a8496f865e145f2579fa126e1de38",
+      "drainage": "9d2167e4319d6ad3f9629955c26e335efd96e798594c5f1dd1a98410925a8dce",
+      "final": "a9e92442b87d0e3d869a90d7b74d890e4076d1c68cbcc267c4896022bd6aff93",
+      "kinematics": "f507f43901326bdda90f4a79e680a01f3513d9dd3ec7c1659e87c6d2ad366510",
+      "preWaterBed": "7c680af2a9384a9913e203ddbbc280ddc2c9dd873a0d320e4cafae7965cd5841",
+      "regional": "8e54d94e5644f1efe5f74ced157434a8f842cfd1b616a8befcc19ae0bee46521",
+      "routes": "4ec090348b52c2b8efd2feddf5c54884331e898ed36e88e95fb6c9c00abc0c8c",
+      "tectonics": "4b3f49022427b693e90c1d155d305d9d3cfd3f76ad140ec0fb01a4f631055851",
+      "volcanic": "1bf4dcca8b50582f4491a30bf17d5c56a12cac73953a6bcc75ca7b51b1428b6d",
+      "weather": "cfe3cbab89ddf693013bf45daf2823352d6d1b8665d25ee7fe0fa66174550463"
+    },
+    "strictExport": false
+  },
+  "4217089097": {
+    "packageHashes": [
+      "7e2d0b7b0efe2471c3b09123b8560d9458fc585893bc3f420692fc875510bc51",
+      "06effad5f1fdefc61922e6da52e3eca6c8013325ec3a8f645f5e50a70795ad04",
+      "ac24825573230b8a981fc28baf89b19d14bedf47d8aea4ce415e41dbee1bdf00"
+    ],
+    "sourceHashes": {
+      "crust": "e263c520ad3fcf2f3953a2a4b0b0777cb125e64079e710fb7c33262ee2ce5993",
+      "drainage": "09e3a8629f4ee76935027ce2eb31507ab73359e77688195bd77a13b085400d78",
+      "final": "81bb06347046f96f4d930422207c39fd95449151570da612509c5ddcec856273",
+      "kinematics": "cfe5e135db9bffbcac5d61ab008ed49d6601a792842b3de78c17a8607563fb43",
+      "preWaterBed": "442146bf0d6e5aa8ceba3ab8c7b9686134a15939961c0f6ab114e80df8fee893",
+      "regional": "0889868ee08ff433b9433131938d1169f0aea56ca0cb15812fed79a3500d1012",
+      "routes": "ba4c6be4d4e8b878cd11514845a7a05f629b3e92787bf7970ea8ba550f73c598",
+      "tectonics": "8b0bd208f4bec990835f7f6415885747b61d9a8232f35461259d02920551147b",
+      "volcanic": "fe149649386442692a08f73ebd2bebdfeef20d875bc772ae8ef51743fb49d304",
+      "weather": "61bf782e345afb1fc39cf282931fbf6da3b736eafc56daae59969cec9ba345a0"
+    },
+    "strictExport": true
+  }
+}

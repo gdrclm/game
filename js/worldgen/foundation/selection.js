@@ -1,6 +1,7 @@
 (() => {
     const systems = window.Game.systems;
     const admissionVersion = systems.worldgenAdmission.version;
+    const retry = systems.worldgenRetry;
     const algorithm = 'uint32-weyl-9e3779b9-v1';
     const domain = 2 ** 32;
     const candidate = (seed, i) => (seed + Math.imul(i, 0x9e3779b9)) >>> 0;
@@ -16,10 +17,11 @@
     // binds the whole domain, never a caller-provided attempt limit.
     function createSelector(assess, versions, size = domain, next = candidate) {
         return async function selectWorld(requestedSeed, { generationVersion = versions.independent,
-            resume, signal, onAttempt } = {}) {
+            resume, signal, onAttempt, retryPolicy = retry.version } = {}) {
+            if (retryPolicy !== retry.version) throw new RangeError('Unsupported selection retry policy.');
             if (!Number.isInteger(requestedSeed) || requestedSeed < 0 || requestedSeed >= size
                 || !Object.values(versions).includes(generationVersion)) throw new RangeError('Invalid seed or generation version.');
-            const identity = { algorithm, admissionVersion, generationVersion, requestedSeed };
+            const identity = { retryPolicy, algorithm, admissionVersion, generationVersion, requestedSeed };
             // Pages also represent the last uint32 attempt (2^32 is not an array length).
             const history = [];
             let cursor = 0;
@@ -36,8 +38,7 @@
                     if (!Array.isArray(page) || !page.length || page.length > 256) invalid();
                     for (const row of page) {
                         if (row?.seed !== next(requestedSeed, cursor) || row.generationVersion !== generationVersion
-                            || row.status !== 'geographic' || row.admission?.version !== admissionVersion
-                            || row.admission.eligible !== false || !row.admission.reasons?.length) invalid();
+                            || !retry.canRetry(row)) invalid();
                         append(structuredClone(row));
                     }
                 }
@@ -54,7 +55,7 @@
                 append(attempt);
                 if (onAttempt) await onAttempt(attempt, cursor);
                 if (attempt.status === 'accepted') return finish('accepted', world);
-                if (attempt.status !== 'geographic') return finish('stopped');
+                if (!retry.canRetry(attempt)) return finish('stopped');
                 // A synchronous Phase 0–2 replay is atomic. Let the browser process cancellation.
                 if (cursor < size && !signal?.aborted) await new Promise(resolve => setTimeout(resolve, 0));
             }

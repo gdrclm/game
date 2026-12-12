@@ -215,7 +215,7 @@ function run() {
         if (!error.phase) throw error;
         const { phase1Report, phase2Report, geographyAdmission } = error.evidence || {};
         return { seed, exported: false, generationVersion: error.generationVersion, phase: error.phase, reason: error.message, observation, phase2Data,
-            ...(includeAdmission && { admission: error.evidence?.admission, status: error.kind }),
+            ...(includeAdmission && { admission: error.evidence?.admission, status: error.kind, decision: error.evidence?.decision }),
             checks: Object.values(phase2Report || {}).flatMap(section => section?.checks || [])
                 .filter(row => row.status !== 'pass').map(({ checkId, details }) => [checkId, details]),
             ...(error.phase === 'phase1' && {
