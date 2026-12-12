@@ -151,5 +151,12 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 - [x] [06-A2-B](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) audit sources, isolate contact forcing and quantify scale, far-field response and water balance on six inputs. [Evidence](review/broad/README.md)
 - [x] Document the missing independent vertical scale and alternatives. No justified candidate.
-- [ ] Resolve the source of inherited broad relief and its physical reference before implementing a new model.
+- [x] Author selected joint inherited structure and conditional crust equilibrium research; physical law and scale remain open.
 - [ ] Full regression remains deferred; no adoption of ridge-load candidate.
+
+## 06-A2-C
+
+- [ ] Define source ownership, inherited state, reference column, units and justified scale.
+- [ ] Derive joint law without duplicate contributions; isolated analytical tests.
+- [ ] Bounded opt-in integration only if justified; report blockers otherwise.
+- [ ] Full regression and adoption remain gated.

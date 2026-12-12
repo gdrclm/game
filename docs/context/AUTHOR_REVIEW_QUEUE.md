@@ -122,8 +122,12 @@ No new author choice required for bounded source-transmission diagnosis. C3 defa
 
 Bounded diagnosis of existing broad submarine support was authorized. No author approval of new thickness, density, elevation law or coefficient. Stop for consequential choice if existing sources cannot support a justified mechanism. No full matrices or adoption yet.
 
-### 06-A2-B · источник широкого основания · решение открыто
+### 06-A2-B · источник широкого основания · решение принято
 
 [Отчёт](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) · [Карты](review/broad/atlas.pdf). В шести мирах без передачи контактной деформации до вулканизма нет выхода суши. Геометрия материала не определяет толщину или высоту. Числовые критерии допуска остаются прежними.
 
 Какое начальное условие допустимо для V1? Предпочтительный для проверки вариант — высота унаследованной поверхности до текущей деформации с обоснованной общей шкалой и явной границей между прошлым и текущим воздействием. Альтернатива — независимый источник мощности или массы столба, контраст плотностей и условие компенсации. Можно сохранить ограничение текущей версии. Ни источник, ни коэффициенты пока не утверждены. Решение не разрешает подгонять сушу или начинать 06-A3.
+
+AUTHOR, 2026-12-12: «Исследовать совместную модель унаследованной геологической структуры и условного физического равновесия коры».
+
+Active 06-A2-C. Approval is for research, not a particular law, parameter range, mandatory emergence without current tectonics, or candidate adoption. Preserve all four existing versions, C3 default, approved geography and gameplay thresholds, independent water inventory and fail-closed retry. No land-first construction, quotas, arbitrary elevation bonuses or calibration against admission. No new epochs asserted as actual history. Return only for consequential unresolved law/scale choices or new evidence.
