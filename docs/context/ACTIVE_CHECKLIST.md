@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A comparison.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the bounded 06-A2 comparison.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -143,5 +143,6 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 ## 06-A2 follow-up
 
 - [x] 06-A finite-contact experiment and regression evidence; adoption withheld.
-- [ ] Trace primitive-source transmission and controlled interventions; focused versioned candidate only if justified.
+- [x] [06-A2](FOUNDATION_MAINLAND_TRANSMISSION.md) trace source transmission, test amplitude loss and isolate the opt-in correction on 13 inputs. [Atlas](review/transmission/atlas.pdf) and [ledger](review/transmission/README.md).
+- [ ] Resolve the collapse of broad relief outside the narrow contact loads. Joint admission is 0/13. Keep both experiments opt-in.
 - [ ] 06-A3 full regression and adoption review only after focused evidence.

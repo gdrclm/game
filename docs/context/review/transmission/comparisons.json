@@ -1,0 +1,1090 @@
+{
+  "program": "bc2e718e5d2d47503a54db0a560d7ffe00413954",
+  "samples": {
+    "atlas": [
+      2027808484,
+      1168653571,
+      1541067307,
+      2027109451
+    ],
+    "rejected": [
+      42,
+      3224355349,
+      2546155002
+    ],
+    "interior": [
+      64847321,
+      158928527
+    ],
+    "fresh": [
+      641416612,
+      1721601263,
+      2451688626,
+      3406291870
+    ]
+  },
+  "replay": [
+    {
+      "seed": 1541067307,
+      "generationVersion": "worldgen-v1-06a2-ridge-load",
+      "packages": [
+        "97ca459f840a62fde7d234aa5ef503ae059b6e106cbb6094bf78ab1c77e860dc",
+        "3eaf06903709aab0a9d88b45861c1f87c54549253da6ab83b6a609a56cec9244",
+        "b7d51afe52ba313eee90a19bf787cb17b21d733eeb81f074dc90d7f847b93254"
+      ],
+      "matched": true
+    },
+    {
+      "seed": 2027109451,
+      "generationVersion": "worldgen-v1-06a2-ridge-load",
+      "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+      "matched": true
+    },
+    {
+      "seed": 42,
+      "generationVersion": "worldgen-v1-legacy",
+      "packages": [
+        "ece13b235e7d0540d40a2214192e4fc6fd083feff5658c4809fbff98d13cdbdd",
+        "ff544a99c755aa586bc0d02db1b131a5194cfaeffe66774b7774f3386e587b91",
+        "5ced9873f5a4d50d14ce9e027673c2609b818c0dc7bb66a0389caafbc4ad2c76"
+      ],
+      "matched": true
+    },
+    {
+      "seed": 2027109451,
+      "generationVersion": "worldgen-v1-c3",
+      "packages": [
+        "8fd6631ce9c3125aa29c0d4997d24283ab6819e6e12e74b0dc4c66c34919c9f3",
+        "a23e92d7f2cac120dbd3e99d3a3e168e16247015e7918ae1b040a84754d19005",
+        "cc2a9ffe8ad90f2a80cc4789e58cddc35ab8958fb7f8f309cbd0924dae9778d2"
+      ],
+      "matched": true
+    },
+    {
+      "seed": 1168653571,
+      "generationVersion": "worldgen-v1-06a-finite-contact",
+      "packages": [
+        "95216cf6ec55c5b5039062ca7cd190cbd91eca66b6630b9242f491eef1298a8d",
+        "a190e7ccbbb674e55e5967a8e6b409d479d5091e34b9ae8704d22d38157061bf",
+        "510276c043e9aef58df11a6534c058cb3e33aed6677f99925ad6f5942e1f8a11"
+      ],
+      "matched": true
+    }
+  ],
+  "changes": [
+    {
+      "seed": 2027808484,
+      "seaContribution": 0.006904859969665833,
+      "lost": {
+        "cells": 2257,
+        "onRidge": 2254,
+        "pressure": -0.14213511564023038,
+        "rawRidgeTerm": -0.14247082888832677,
+        "baseMass": -0.06679111785556047,
+        "bed": -0.10471589482062002,
+        "volcanic": 0.0,
+        "marine": -1.6323881258307487e-05,
+        "final": -0.09782735090828534
+      },
+      "gained": {
+        "cells": 16,
+        "onRidge": 0,
+        "pressure": 0.0,
+        "rawRidgeTerm": 0.0,
+        "baseMass": -5.499999999998562e-06,
+        "bed": -0.0002220425561993704,
+        "volcanic": 0.0,
+        "marine": 0.0052293125000000005,
+        "final": 0.01191225
+      },
+      "preMarineLost": 2262,
+      "preMarineBodies": [
+        [
+          1568,
+          1506
+        ],
+        []
+      ]
+    },
+    {
+      "seed": 1168653571,
+      "seaContribution": 0.00910820365746759,
+      "lost": {
+        "cells": 3111,
+        "onRidge": 3109,
+        "pressure": -0.15175456894889103,
+        "rawRidgeTerm": -0.143979959612513,
+        "baseMass": -0.06772539151398264,
+        "bed": -0.10750701575775229,
+        "volcanic": 0.0,
+        "marine": -8.442558662809384e-05,
+        "final": -0.09848324268723883
+      },
+      "gained": {
+        "cells": 43,
+        "onRidge": 0,
+        "pressure": -7.186046511627873e-06,
+        "rawRidgeTerm": 0.0,
+        "baseMass": -8.302325581395905e-06,
+        "bed": -1.1015799027891534e-05,
+        "volcanic": 0.0,
+        "marine": 0.002581697674418605,
+        "final": 0.011678953488372092
+      },
+      "preMarineLost": 3057,
+      "preMarineBodies": [
+        [
+          1107,
+          1097,
+          901
+        ],
+        []
+      ]
+    },
+    {
+      "seed": 1541067307,
+      "seaContribution": 0.01599222980244769,
+      "lost": {
+        "cells": 4430,
+        "onRidge": 4424,
+        "pressure": -0.15120052911963883,
+        "rawRidgeTerm": -0.14203654331434729,
+        "baseMass": -0.06994300902934537,
+        "bed": -0.10881834271682521,
+        "volcanic": 0.0,
+        "marine": -2.210519187358916e-05,
+        "final": -0.09284821738148985
+      },
+      "gained": {
+        "cells": 66,
+        "onRidge": 0,
+        "pressure": 0.0,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 1.681818181818518e-05,
+        "bed": -6.557350277551877e-05,
+        "volcanic": 0.0,
+        "marine": 0.0030775454545454543,
+        "final": 0.019004151515151516
+      },
+      "preMarineLost": 4428,
+      "preMarineBodies": [
+        [
+          3936,
+          2878
+        ],
+        [
+          1345,
+          963
+        ]
+      ]
+    },
+    {
+      "seed": 2027109451,
+      "seaContribution": 0.003913155699905635,
+      "lost": {
+        "cells": 1604,
+        "onRidge": 1552,
+        "pressure": -0.1466143940149626,
+        "rawRidgeTerm": -0.14421659765825665,
+        "baseMass": -0.05987044389027431,
+        "bed": -0.10507281548863866,
+        "volcanic": 0.0,
+        "marine": -2.5747506234413966e-05,
+        "final": -0.10118541583541146
+      },
+      "gained": {
+        "cells": 22,
+        "onRidge": 0,
+        "pressure": 0.0,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 0.0,
+        "bed": 0.0,
+        "volcanic": 0.0,
+        "marine": 0.007832409090909091,
+        "final": 0.011745499999999999
+      },
+      "preMarineLost": 1602,
+      "preMarineBodies": [
+        [
+          2934
+        ],
+        [
+          1003
+        ]
+      ]
+    },
+    {
+      "seed": 42,
+      "seaContribution": 0.016106242512271718,
+      "lost": {
+        "cells": 4979,
+        "onRidge": 4972,
+        "pressure": -0.14648980016067484,
+        "rawRidgeTerm": -0.14318960113517668,
+        "baseMass": -0.06696794436633863,
+        "bed": -0.10586603980784604,
+        "volcanic": 1.7479413536854773e-06,
+        "marine": -0.00011382386021289416,
+        "final": -0.08987187266519381
+      },
+      "gained": {
+        "cells": 30,
+        "onRidge": 0,
+        "pressure": -0.0001371,
+        "rawRidgeTerm": 0.0,
+        "baseMass": -1.0866666666670133e-05,
+        "bed": -0.0007285054212516859,
+        "volcanic": 0.0004084666666666665,
+        "marine": 0.0015079000000000002,
+        "final": 0.017294033333333333
+      },
+      "preMarineLost": 4944,
+      "preMarineBodies": [
+        [
+          4071,
+          2742
+        ],
+        [
+          1384
+        ]
+      ]
+    },
+    {
+      "seed": 3224355349,
+      "seaContribution": 0.014977786564651291,
+      "lost": {
+        "cells": 4491,
+        "onRidge": 4488,
+        "pressure": -0.14348017924738365,
+        "rawRidgeTerm": -0.13776751152238986,
+        "baseMass": -0.0691068815408595,
+        "bed": -0.11000624134162507,
+        "volcanic": 2.597194388777559e-06,
+        "marine": -0.0004016813627254509,
+        "final": -0.09542754687152082
+      },
+      "gained": {
+        "cells": 33,
+        "onRidge": 0,
+        "pressure": -0.000429121212121212,
+        "rawRidgeTerm": 0.0,
+        "baseMass": -6.796969696969345e-05,
+        "bed": -0.00024080116775997688,
+        "volcanic": 0.00037763636363636574,
+        "marine": 0.002446666666666667,
+        "final": 0.017561393939393943
+      },
+      "preMarineLost": 4323,
+      "preMarineBodies": [
+        [
+          6042
+        ],
+        [
+          875
+        ]
+      ]
+    },
+    {
+      "seed": 2546155002,
+      "seaContribution": 0.024902930611762686,
+      "lost": {
+        "cells": 4560,
+        "onRidge": 4560,
+        "pressure": -0.14965495767543857,
+        "rawRidgeTerm": -0.13656439457776365,
+        "baseMass": -0.06604712149122809,
+        "bed": -0.11267521859152474,
+        "volcanic": 0.0,
+        "marine": -1.0673684210526321e-05,
+        "final": -0.0877829572368421
+      },
+      "gained": {
+        "cells": 46,
+        "onRidge": 0,
+        "pressure": -0.0008426956521739131,
+        "rawRidgeTerm": 0.0,
+        "baseMass": -0.00011817391304347758,
+        "bed": -0.0005317419256343326,
+        "volcanic": 0.0,
+        "marine": 0.0014813478260869565,
+        "final": 0.025852500000000007
+      },
+      "preMarineLost": 4566,
+      "preMarineBodies": [
+        [
+          3010,
+          1868,
+          825
+        ],
+        []
+      ]
+    },
+    {
+      "seed": 64847321,
+      "seaContribution": 0.01080625704262772,
+      "lost": {
+        "cells": 2711,
+        "onRidge": 2701,
+        "pressure": -0.1413402526742899,
+        "rawRidgeTerm": -0.14119331340043534,
+        "baseMass": -0.06635976134267799,
+        "bed": -0.10575363922195445,
+        "volcanic": 0.0,
+        "marine": -4.723939505717448e-05,
+        "final": -0.09499461895979341
+      },
+      "gained": {
+        "cells": 26,
+        "onRidge": 0,
+        "pressure": 0.0,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 0.00020965384615384658,
+        "bed": -0.00020150702688057022,
+        "volcanic": 0.0,
+        "marine": 0.002406769230769231,
+        "final": 0.013011538461538462
+      },
+      "preMarineLost": 2713,
+      "preMarineBodies": [
+        [
+          1619,
+          879
+        ],
+        []
+      ]
+    },
+    {
+      "seed": 158928527,
+      "seaContribution": 0.010797407827403849,
+      "lost": {
+        "cells": 2879,
+        "onRidge": 2874,
+        "pressure": -0.15004812087530392,
+        "rawRidgeTerm": -0.1445668904187212,
+        "baseMass": -0.06769867592914207,
+        "bed": -0.10691365717287439,
+        "volcanic": 0.0,
+        "marine": -3.5889544980896147e-05,
+        "final": -0.09615214310524488
+      },
+      "gained": {
+        "cells": 27,
+        "onRidge": 0,
+        "pressure": -6.185185185185177e-05,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 5.437037037037232e-05,
+        "bed": -0.00011254086037026856,
+        "volcanic": 0.0,
+        "marine": 0.0016083703703703702,
+        "final": 0.012293185185185185
+      },
+      "preMarineLost": 2883,
+      "preMarineBodies": [
+        [
+          2764,
+          865,
+          852
+        ],
+        [
+          1436
+        ]
+      ]
+    },
+    {
+      "seed": 641416612,
+      "seaContribution": 0.014085857569450494,
+      "lost": {
+        "cells": 2597,
+        "onRidge": 2515,
+        "pressure": -0.15032280092414327,
+        "rawRidgeTerm": -0.14620238915211164,
+        "baseMass": -0.06508498652291106,
+        "bed": -0.1036859309763931,
+        "volcanic": 0.0,
+        "marine": -4.344474393530996e-05,
+        "final": -0.08964353099730459
+      },
+      "gained": {
+        "cells": 44,
+        "onRidge": 0,
+        "pressure": -3.3272727272727355e-05,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 7.090909090918075e-06,
+        "bed": -0.00012128410531810421,
+        "volcanic": 0.0,
+        "marine": 0.0022233181818181818,
+        "final": 0.01618788636363636
+      },
+      "preMarineLost": 2616,
+      "preMarineBodies": [
+        [
+          4658
+        ],
+        [
+          1741
+        ]
+      ]
+    },
+    {
+      "seed": 1721601263,
+      "seaContribution": 0.010025411503768122,
+      "lost": {
+        "cells": 3246,
+        "onRidge": 3244,
+        "pressure": -0.14473947566235368,
+        "rawRidgeTerm": -0.1417225405669763,
+        "baseMass": -0.06815555144793592,
+        "bed": -0.10744034599733218,
+        "volcanic": 0.0,
+        "marine": -7.5970425138632035e-06,
+        "final": -0.09742253296364757
+      },
+      "gained": {
+        "cells": 25,
+        "onRidge": 0,
+        "pressure": 0.0,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 5.0960000000002114e-05,
+        "bed": -5.295136538830736e-05,
+        "volcanic": 0.0,
+        "marine": 0.0051062799999999995,
+        "final": 0.015078799999999998
+      },
+      "preMarineLost": 3248,
+      "preMarineBodies": [
+        [
+          3099,
+          1022
+        ],
+        []
+      ]
+    },
+    {
+      "seed": 2451688626,
+      "seaContribution": 0.014981459552406429,
+      "lost": {
+        "cells": 4825,
+        "onRidge": 4788,
+        "pressure": -0.15046805595854923,
+        "rawRidgeTerm": -0.1417052081467837,
+        "baseMass": -0.06819239295336786,
+        "bed": -0.10669077128204149,
+        "volcanic": 4.640829015544038e-06,
+        "marine": -3.133492227979273e-05,
+        "final": -0.09173600373056995
+      },
+      "gained": {
+        "cells": 41,
+        "onRidge": 0,
+        "pressure": -4.351219512195122e-05,
+        "rawRidgeTerm": 0.0,
+        "baseMass": -2.6926829268296595e-05,
+        "bed": -0.0005345274861393014,
+        "volcanic": 0.0004658292682926846,
+        "marine": 0.00253909756097561,
+        "final": 0.01745168292682927
+      },
+      "preMarineLost": 4806,
+      "preMarineBodies": [
+        [
+          3409,
+          3171
+        ],
+        [
+          914
+        ]
+      ]
+    },
+    {
+      "seed": 3406291870,
+      "seaContribution": 0.007546961830483423,
+      "lost": {
+        "cells": 2380,
+        "onRidge": 2379,
+        "pressure": -0.14618737394957984,
+        "rawRidgeTerm": -0.14517906599628627,
+        "baseMass": -0.06665797268907563,
+        "bed": -0.10557504940613611,
+        "volcanic": 0.0,
+        "marine": -2.3218487394957984e-05,
+        "final": -0.09805130420168066
+      },
+      "gained": {
+        "cells": 20,
+        "onRidge": 0,
+        "pressure": 0.0,
+        "rawRidgeTerm": 0.0,
+        "baseMass": 0.0,
+        "bed": 0.0,
+        "volcanic": 0.0,
+        "marine": 0.004206400000000001,
+        "final": 0.0117534
+      },
+      "preMarineLost": 2382,
+      "preMarineBodies": [
+        [
+          1807,
+          892
+        ],
+        []
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "seed": 2027808484,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        2
+      ],
+      "pair": [
+        0.32840669157057006,
+        0.6644322567540117
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "admission": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 2027808484,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        0
+      ],
+      "pair": [
+        0.6644322567540117,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 1168653571,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        3
+      ],
+      "pair": [
+        0.21853614995537043,
+        0.9025069637883009
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "admission": [
+        true,
+        true
+      ]
+    },
+    {
+      "seed": 1168653571,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        3,
+        0
+      ],
+      "pair": [
+        0.9025069637883009,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 1541067307,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        2
+      ],
+      "pair": [
+        0.39117147707979627,
+        0.2569806689168457
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "admission": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 1541067307,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        2
+      ],
+      "pair": [
+        0.2569806689168457,
+        0.22356630824372759
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 2027109451,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        1
+      ],
+      "pair": [
+        0.7651368239603533,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 2027109451,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        1,
+        1
+      ],
+      "pair": [
+        null,
+        null
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 42,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        2
+      ],
+      "pair": [
+        0.49680482015702027,
+        0.37223710649698594
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 42,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        1
+      ],
+      "pair": [
+        0.37223710649698594,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 3224355349,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        1
+      ],
+      "pair": [
+        0.37638562311051393,
+        null
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "admission": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 3224355349,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        1,
+        1
+      ],
+      "pair": [
+        null,
+        null
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 2546155002,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        3
+      ],
+      "pair": [
+        0.36083846281816667,
+        0.37630252100840333
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 2546155002,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        3,
+        0
+      ],
+      "pair": [
+        0.37630252100840333,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 64847321,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        1,
+        2
+      ],
+      "pair": [
+        null,
+        0.8544590312358533
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 64847321,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        0
+      ],
+      "pair": [
+        0.8544590312358533,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 158928527,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        1,
+        3
+      ],
+      "pair": [
+        null,
+        0.7070222963117316
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 158928527,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        3,
+        1
+      ],
+      "pair": [
+        0.7070222963117316,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 641416612,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        1,
+        1
+      ],
+      "pair": [
+        null,
+        null
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 641416612,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        1,
+        1
+      ],
+      "pair": [
+        null,
+        null
+      ],
+      "strict": [
+        false,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1721601263,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        2,
+        2
+      ],
+      "pair": [
+        0.2817143750977632,
+        0.3090327737809752
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 1721601263,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        0
+      ],
+      "pair": [
+        0.3090327737809752,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 2451688626,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        3,
+        2
+      ],
+      "pair": [
+        0.48449120261200795,
+        0.6264630033723467
+      ],
+      "strict": [
+        true,
+        true
+      ],
+      "admission": [
+        true,
+        false
+      ]
+    },
+    {
+      "seed": 2451688626,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        1
+      ],
+      "pair": [
+        0.6264630033723467,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 3406291870,
+      "old": "default",
+      "new": "mainland",
+      "count": [
+        1,
+        2
+      ],
+      "pair": [
+        null,
+        0.5168831168831168
+      ],
+      "strict": [
+        false,
+        true
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    },
+    {
+      "seed": 3406291870,
+      "old": "mainland",
+      "new": "transmission",
+      "count": [
+        2,
+        0
+      ],
+      "pair": [
+        0.5168831168831168,
+        null
+      ],
+      "strict": [
+        true,
+        false
+      ],
+      "admission": [
+        false,
+        false
+      ]
+    }
+  ],
+  "maxResidual": {
+    "pressure": 5.212533767950944e-07,
+    "mass": 5.237321033524367e-07,
+    "composite": 5.277615000576219e-07,
+    "deformed": 0.0,
+    "blend": 3.3306690738754696e-16,
+    "materialSum": 4.230123196169444e-15,
+    "preMarine": 9.96746655268499e-07
+  }
+}

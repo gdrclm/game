@@ -1,4 +1,10 @@
-# 06-A · measured contact correction tested, mainland diversity unresolved
+# 06-A2 · transmission isolated, mainland morphology still blocked
+
+[06-A2 transmission](FOUNDATION_MAINLAND_TRANSMISSION.md) · [Comparative atlas](review/transmission/atlas.pdf) · [Replay and interventions](review/transmission/README.md)
+
+The bounded investigation on `bc2e718` is complete. Keep C3 canonical. Neither experiment qualifies for adoption. Loss of large bodies prevents a positive morphology comparison. Do not start the full 06-A3 matrix on this candidate. The original task below remains the record of scope.
+
+## 06-A · measured contact correction tested, mainland diversity unresolved
 
 [06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
 

@@ -635,3 +635,7 @@ Codex при реализации не должен:
 3. normalization mode is `clamp`;
 4. constraints belong to the shared Physical + Macro input layer, not to UI/options;
 5. descriptive labels such as `worldTone` and `DerivedWorldTendencies` are not part of numeric bounds.
+
+## 06-A2 · experimental ridge amplitude
+
+Only `worldgen-v1-06a2-ridge-load` carries `ridgeDirectionField.loadModel = winning_ridge_load_v1` with `loadValues`. This internal scalar array uses row-major macro cells. It contains the unrounded maximum of line strength times finite contact weight, zero off support, finite in [0,1]. Keep xValues and yValues as orientation and preserve ridgeLines. Read the separate load for scalar ridge influence including pressure, relief, displacement magnitude and seafloor classification. Older versions keep their historical vector-norm behavior. No load multiplier, geometry or water rule changes.

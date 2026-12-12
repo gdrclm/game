@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
+**Current checkpoint · 12 December 2026.** [06-A2 transmission](FOUNDATION_MAINLAND_TRANSMISSION.md) · [Comparative atlas](review/transmission/atlas.pdf) · [Replay and interventions](review/transmission/README.md)
+
+Program `bc2e718` retains C3 as default. The opt-in 06-A2 model transmits the measured ridge load separately from orientation. Only one of 13 worlds exports, none qualifies and nine of ten 06-A pairs disappear. No adoption or 06-A3 launch. The broader morphology question and F8/F9 remain open.
+
+**Prior checkpoint.** [06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
 
 Program `c179539` preserves C3 as default. The opt-in finite contact experiment removes the false centreline load but fails the broader visual objective. In 150/237 comparable worlds shapes grew more alike and 790/800 large bodies touch the frame. Do not promote the candidate. No final author acceptance.
 
@@ -159,6 +163,10 @@ No final physical acceptance. Preserve approved thresholds, independent submarin
 
 [Active plan](NEXT_ENGINEERING_MILESTONE.md). The measured source correction is implemented only in `worldgen-v1-06a-finite-contact`. On 413 paired inputs C3 and the experiment export 230 and 300 respectively. Joint admission is 43 and 80. The same 37 requests completed in 332 and 198 attempts. A separate 16-input holdout gave 0 and 2 joint passes. All three CI runs passed. Historical hashes, retry policy and strict refusals were preserved. 06-A visual sufficiency remains open. 06-B/C/D and repeat review remain queued.
 
-## Active 06-A2 — 12 December 2026
+## 06-A2 starting point — 12 December 2026
 
 06-A finite-contact experiment corrected a false load axis but worsened median shape similarity and elongation; adoption blocked. C3 remains default. Three CI runs verified on c179539. Next bounded investigation isolates transmission of primitive tectonic and submarine-bed contributions; no full matrix until focused evidence. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## 06-A2 focused result
+
+The bed signal is measurable. Halving the local ridge amplitude leaves both older carriers unchanged downstream. The new reader restores that sensitivity, but the large bodies already disappear before marine abrasion. The remaining problem is independent support for broad relief away from narrow contact belts. No scientific or author basis for rescaling the bed. The tested paths and limitations are in the [report](FOUNDATION_MAINLAND_TRANSMISSION.md). Only bounded local tests were run for this program.
