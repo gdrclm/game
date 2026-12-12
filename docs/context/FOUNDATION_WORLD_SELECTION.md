@@ -1,5 +1,7 @@
 # 05-E2 · Допуск мира и воспроизводимый подбор seed
 
+> Исторический отчёт 05-E2. Описанная ниже остановка при любом игровом отказе заменена [политикой 05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md). Строгие результаты и географический допуск сохранены.
+
 12 декабря 2026 г. · `worldgen/v1-foundation-closure` · [Реализация dd56b30](https://github.com/gdrclm/game/commit/dd56b30510252a7f79d9017a71c4046aeb15fbb0)
 
 [Контракт и API](WORLDGEN_ADMISSION_CONTRACT.md) · [Карты четырёх принятых миров](review/selection/atlas.pdf) · [Измерения по seed](review/selection/verification.json) · [Журнал попыток](review/selection/attempts.json)

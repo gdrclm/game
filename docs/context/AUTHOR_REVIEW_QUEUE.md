@@ -1,6 +1,6 @@
 # Author review queue
 
-Current F8 review, 28 November 2026. No approval inferred. Technical state in [PROJECT_STATE.md](PROJECT_STATE.md). Record decisions in DESIGN_DECISIONS.md after explicit author response. Engineering may continue independently within existing contracts.
+F8 remains open. Latest update 12 December 2026. Earlier design discussions retain their historical scope. No approval inferred. Technical state in [PROJECT_STATE.md](PROJECT_STATE.md). Record decisions in DESIGN_DECISIONS.md after explicit author response. Engineering may continue independently within existing contracts.
 
 The author has now approved mandatory mountains and maritime chokepoints, retention of the current tectonic hybrid, and determining macro island scale before foundation closure. Latest author decision after 05-D: causal island sizes, minimum two continents with independent continental crust support, selection until success. Numerical calibration approved on 2026-11-29; implementation and F8/F9 remain open. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). [Approved decisions](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). [Scope](WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY.md). 05-D records the measured scale and both disposition cases. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
@@ -82,18 +82,14 @@ This explicitly supersedes the earlier seed-specific mandatory strict-export obl
 
 ## Active review boundary — 12 December 2026
 
-C3 adoption verified; no further author decision on 3224355349. 05-E2 verified the approved geography and preserved existing hard gates. Prior candidate-only statements are historical. Do not infer permission to retry other gameplay or integrity failures. Bring concrete new policy conflicts if necessary. F8/F9 and Phase 3 remain separate author gates. [Active plan](NEXT_ENGINEERING_MILESTONE.md).
+C3 adoption verified; no further author decision on 3224355349. 05-E2 verified the approved geography and preserved existing hard gates. Prior candidate-only statements are historical. See the subsequent general selection policy below. F8/F9 and Phase 3 remain separate author gates. [Active plan](NEXT_ENGINEERING_MILESTONE.md).
 
 ## Separate author review pending after 05-E2
 
-[Technical results](FOUNDATION_WORLD_SELECTION.md) · [Four measured worlds](review/selection/atlas.pdf) · [Attempt histories](review/selection/attempts.json). Review the fit of connected cores to visible land, chain shapes and scale, usable approaches and small stepping stones, and repeated geometric patterns. Compare 1541067307 (54.5% support on its second body) with 2027109451 (two fully supported bodies). Review local and transport counterfactuals separately from visual quality. This does not certify F8/F9. No decision is assumed about retrying gameplay failures. Even the authorized 3224355349 negative replay stops selection under the current policy.
-
-## Active 06 review packet
-
-Prepare actual visual/causal evidence per NEXT_ENGINEERING_MILESTONE.md. Selection currently stops on verified gameplay-contract rejection as well as technical failures; 15/16 fresh requests succeeded. Ask author whether separately proven gameplay-suitability rejections should permit next seed, without waiving any threshold or allowing integrity/unknown failures. No policy change inferred.
+[Technical results](FOUNDATION_WORLD_SELECTION.md) · [Four measured worlds](review/selection/atlas.pdf) · [Attempt histories](review/selection/attempts.json). Review the fit of connected cores to visible land, chain shapes and scale, usable approaches and small stepping stones, and repeated geometric patterns. Compare 1541067307 (54.5% support on its second body) with 2027109451 (two fully supported bodies). Review local and transport counterfactuals separately from visual quality. This does not certify F8/F9.
 
 ## Resolved selection policy — 12 December 2026
 
 AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
 
-Approved target policy, not yet implemented: retry independently evidenced gameplay-suitability rejection as well as verified geographic rejection. All thresholds and strict replay remain unchanged. Every failing predicate must be classified from typed measured evidence; integrity, execution, unknown, unclassified or missing evidence take terminal precedence even when geography or gameplay also fails. No blanket retry for Phase 1/2 or design validators. Preserve original negative controls and legacy versions. Prior question resolved; do not ask again. Only new concrete ambiguities in predicate classification require review. 06 queued after 05-E2-B.
+[05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged.

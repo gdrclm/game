@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after verifying 05-E2.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after verifying 05-E2-B.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -112,17 +112,19 @@ No Phase 3, new history or player runtime integration before their respective ga
 
 AUTHOR, 2026-12-06: «Допустить обоснованный отказ 3224355349, сохранить порог 0,30, независимую физику, исходный seed и равноценное положительное покрытие».
 
-- [x] Final C3 adoption verified; earlier mandatory strict export of this seed is superseded. Preserve all other hard gates and legacy replay. 05-E2 keeps this gameplay failure terminal. [Evidence](FOUNDATION_C3_ADOPTION.md).
+- [x] Final C3 adoption verified; earlier mandatory strict export of this seed is superseded. Preserve all other hard gates and legacy replay. 05-E2-B permits the next candidate only with measured proof. [Evidence](FOUNDATION_C3_ADOPTION.md).
 
 ## 06 author acceptance
 
 - [x] 05-E2 verified on dd56b30; both CI workflows passed.
 - [ ] Prepare aligned actual maps, causal witnesses and author review packet; no inferred acceptance.
-- [ ] Resolve any explicit selection retry-policy decision before changing fail-closed behavior.
+- [x] Author approved evidenced gameplay retry. See §8 of calibration.
 
 ## 05-E2-B gameplay retry
 
 - [x] Author approved evidence-backed gameplay retry, unchanged thresholds and terminal technical/unknown/unclassified errors.
-- [ ] Predicate evidence classification and versioned selection/resume policy.
-- [ ] Mixed-failure precedence, replay 397 seeds, selection cohorts, fresh holdout and CI.
-- [ ] Resume 06 after verified implementation.
+- [x] Predicate evidence classification and versioned selection/resume policy.
+- [x] Mixed-failure precedence, replay 397 seeds, selection cohorts, fresh holdout and CI.
+- [x] Resume 06 after verified implementation.
+
+[Verified implementation and CI](FOUNDATION_GAMEPLAY_RETRY.md) · [Attempt histories](review/retry/attempts.json)

@@ -94,4 +94,4 @@ This explicitly supersedes the earlier seed-specific mandatory strict-export obl
 
 AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
 
-Approved target policy, not yet implemented: retry independently evidenced gameplay-suitability rejection as well as verified geographic rejection. All thresholds and strict replay remain unchanged. Every failing predicate must be classified from typed measured evidence; integrity, execution, unknown, unclassified or missing evidence take terminal precedence even when geography or gameplay also fails. No blanket retry for Phase 1/2 or design validators. Preserve original negative controls and legacy versions.
+[05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged.

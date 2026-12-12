@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** 05-E2 technically verified on `dd56b30`. Both versions support strict replay. The separate `assessWorldSeed` and `selectWorld` APIs apply final-raster admission and stop on gameplay, integrity, unknown or execution failures. [Report](FOUNDATION_WORLD_SELECTION.md) · [Contract](WORLDGEN_ADMISSION_CONTRACT.md) · [Maps](review/selection/atlas.pdf). Next boundary is separate author visual and causal review. No acceptance or Phase 3 authorization.
+**Current checkpoint · 12 December 2026.** [05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged. [Contract](WORLDGEN_ADMISSION_CONTRACT.md). Next boundary is separate author visual and causal review. No F8/F9 closure or Phase 3 authorization.
 
 C3 baseline (6 December 2026): 05-E1-C verified on `e7f65aa`. `worldgen-v1-c3` is the default foundation generator; use `worldgen-v1-legacy` for historical replay. C3 strictly exports 205/365 prior and 9/16 new worlds, with 36 and 2 expanded-geography positives. Both attempts match for all 381 unique seeds. The original 49 strict exports and 34 causal checks pass on the legacy version. The separate 05-E2 work is recorded below. [Adoption report and atlas](FOUNDATION_C3_ADOPTION.md) · [Foundation CI](https://github.com/gdrclm/game/actions/runs/47644484519) · [C3 matrix](https://github.com/gdrclm/game/actions/runs/47644484558).
 
@@ -13,9 +13,9 @@ On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for 
 | Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
 | Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Independent contact and datum adopted in C3; approved geographic admission and selection now active; richer sediment transport and dated physical state transitions remain outside this milestone |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; candidate-specific relief and tension/relief gameplay rejections remain separately recorded |
-| V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author approved numeric minimum; enforcement pending |
+| V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | 0.25 macro-cell area, interior, landfall and marine connection enforced by selection. Visual scale and functional diversity pending author review |
 
-## Latest pinned verification
+## Historical pinned verification (before C3)
 
 On `7d1d473`, 281/285 known strict exports and 14/16 fresh strict exports; all 281 prior exports retained, four old geographic rejections unchanged. Macro relief, tectonics and drainage hashes match on all 285 known; regional geometry/routes and Phase 2 rebuilt. 71/285 joint approved diagnostic among known attempts, not enforcement. 49 mandatory worlds, 34 causal checks, supplemental cohorts, Phase 0 audit and browser/runtime pass. Full CI on `07495e3`. [Pinned evidence](review/f8t/closure/reconciliation/causal-reconciliation-verification.json).
 
@@ -131,12 +131,10 @@ Continental records now reflect component changes after marine abrasion. On `226
 
 C3 retained all physical hashes and strict outcomes over 381 known seeds. Of 214 strict exports, 38 also passed geography. 40 passed geography independently. The 16 new requests gave 5 initial strict exports, 2 initial joint positives and 15 selected worlds in 112 total attempts. One series stopped on an additional Phase 1 contract. [Attempt logs](review/selection/attempts.json) · [Evidence](review/selection/verification.json). Legacy 49/34 preserved. C3 33/34 native plus the separate controlled mainland intervention. Earlier candidate-only statements are historical.
 
-## Active 06
-
-Prepare author-facing evidence and visual review; selection remains fail-closed on independent gameplay contract failures pending explicit policy decision. [Plan](NEXT_ENGINEERING_MILESTONE.md).
-
-## Active 05-E2-B — 12 December 2026
+## Verified 05-E2-B — 12 December 2026
 
 AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
 
-Approved target policy, not yet implemented: retry independently evidenced gameplay-suitability rejection as well as verified geographic rejection. All thresholds and strict replay remain unchanged. Every failing predicate must be classified from typed measured evidence; integrity, execution, unknown, unclassified or missing evidence take terminal precedence even when geography or gameplay also fails. No blanket retry for Phase 1/2 or design validators. Preserve original negative controls and legacy versions. 05-E2 baseline verified; implementation pending. 06 queued after verification. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+[05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged.
+
+Both workflows passed on the code revision. All 397 earlier first attempts matched strict results, admission and available physical and package hashes. Of 397, 219 exported, 42 passed geography and 40 passed both. Among 16 new first attempts those counts were 11, 3 and 3. All 16 previous, 5 transport and 16 new searches succeeded in 122, 32 and 178 attempts respectively. No terminal fault in these series. Continuous and resumed histories agreed. Legacy 49/49 and 34/34, C3 33/34 native with the separate controlled recovery witness. [Evidence](review/retry/verification.json) · [Journals](review/retry/attempts.json).
