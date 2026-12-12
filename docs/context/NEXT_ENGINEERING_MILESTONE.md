@@ -1,4 +1,10 @@
-# 06-A2-C · isolated equilibrium tested, independent scale unresolved
+# 06-A2-D · isolated coupled water verified, integration on hold
+
+[06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
+
+Keep C3 canonical. The [open decision](AUTHOR_REVIEW_QUEUE.md) concerns the proposed volume-based reference scale. A spatially supported inherited source and separation from present deformation are also unresolved. Preserve the Active 06-A2-D section below as the authorized scope. No 06-A3 launch or adoption.
+
+## 06-A2-C · prior isolated equilibrium
 
 [06-A2-C equilibrium research](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Contract and units](review/columns/CONTRACT.md) · [Atlas](review/columns/atlas.pdf) · [Reproduction](review/columns/README.md)
 

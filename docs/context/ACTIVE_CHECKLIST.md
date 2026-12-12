@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-C bounded prototype.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-D laboratory checks.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -166,7 +166,8 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 ## 06-A2-D
 
 - [x] 06-A2-C isolated balance and scale non-identifiability documented; author selected Earth analogue and coupled water.
-- [ ] Source-backed normalization and independently justified common vertical scale.
-- [ ] Inherited domain contract and coupled water/load accounting, analytical tests.
-- [ ] Bounded opt-in integration only if justified; otherwise return concrete blocker.
+- [x] [06-A2-D](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) measure 64,800 CRUST1.0 profiles, publish [paired inputs](review/earth/ledger.json) and compare two normalization assumptions with sensitivity bounds.
+- [x] Check [coupled water, load, wet/dry transitions and area replacement](review/earth/results.json) on the isolated operator. Reproduce the six source keys and inventories.
+- [x] Record unsupported neighbor pairs and four blocked conditional probes. No integrated version.
+- [ ] Resolve the [vertical convention](AUTHOR_REVIEW_QUEUE.md), two-dimensional spatial scale, inheritance and current displacement attribution before integration.
 - [ ] Full regression and adoption remain gated.

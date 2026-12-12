@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A2-C equilibrium research](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Contract and units](review/columns/CONTRACT.md) · [Atlas](review/columns/atlas.pdf) · [Reproduction](review/columns/README.md)
+**Current checkpoint · 12 December 2026.** [06-A2-D Earth analogue](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Contract and sources](review/earth/CONTRACT.md) · [Figures](review/earth/figures.pdf) · [Reproduction](review/earth/README.md)
+
+The isolated coupled balance passed on six laboratory grids under six conventions. The proposed global inventory convention gives T₀/H ≈ 1.2954. This remains an [author choice](AUTHOR_REVIEW_QUEUE.md). Pairwise transitions in CRUST1.0 do not establish a coherent two-dimensional source. A strict local alternative stopped on four of six grids. No integrated candidate or world admission tests. All four versions remain unchanged from `bc2e718`, with C3 canonical.
+
+**Prior checkpoint.** [06-A2-C equilibrium research](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Contract and units](review/columns/CONTRACT.md) · [Atlas](review/columns/atlas.pdf) · [Reproduction](review/columns/README.md)
 
 The bounded column prototype passed 12 analytical groups. Reversing plate velocities on six inputs preserves the unforced background and changes the active response. Different masses produce identical surfaces and water depths. V1 provides no independent inherited buoyancy scale. Integration is on hold for the [author’s source and scale decision](AUTHOR_REVIEW_QUEUE.md). No runtime change from `bc2e718`. C3 remains canonical. No 06-A3.
 

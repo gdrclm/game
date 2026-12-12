@@ -149,3 +149,15 @@ AUTHOR, 2026-12-12:
 - Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
 
 Active 06-A2-D. Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces. Numerical scale and physical assumptions remain open; return for consequential unresolved choices.
+
+### 06-A2-D · вертикальная конвенция · решение открыто
+
+[Отчёт](FOUNDATION_EARTH_ANALOGUE_COUPLED_CRUST.md) · [Источники и допущения](review/earth/CONTRACT.md) · [Диаграммы](review/earth/figures.pdf)
+
+Допустимо ли приравнять средний по ансамблю запас W на единицу всей площади к земному эквиваленту океанической жидкости 2,617 км для исследовательской шкалы V1?
+
+- Рекомендуемый вариант даёт T₀/H ≈ 1,2954 для среднего столба обычной океанической коры с осадками. Прежний независимый W и его подсид у каждого мира остаются неизменными.
+- Альтернатива через ненагруженный контраст платформы и обычной океанической коры даёт T₀/H ≈ 1,4143 при медианной плотности замещения. Для неё дополнительно нужна физическая причина равенства этого контраста предельному вкладу впадины.
+- Можно сохранить ограничение C3 без выбора шкалы.
+
+Связанная нагрузка уже предусмотрена решением §11. Выбор вертикального ориентира не устраняет недостатки двумерного источника и риск двойного учёта современных деформаций. Ни один вариант не означает согласования перехода генератора или запуска 06-A3.
