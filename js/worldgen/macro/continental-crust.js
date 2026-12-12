@@ -136,5 +136,5 @@
     }
 
     Object.assign(macro, { buildContinentalCrust, sampleContinentalCrust, publishContinentalCrust,
-        evaluateContinentalCrust, validateContinentalCrust });
+        measureContinentalBodies, evaluateContinentalCrust, validateContinentalCrust });
 })();

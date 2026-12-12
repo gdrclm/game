@@ -42,7 +42,7 @@ async function run() {
         for (const file of foundationBrowserScripts) {
             await page.addScriptTag({ url: new URL(file, baseUrl).href });
         }
-        const foundation = await page.evaluate(() => {
+        const foundation = await page.evaluate(async () => {
             const { runWorldGenFoundation, generationVersions, defaultGenerationVersion } = window.Game.systems.worldgenFoundation;
             const storage = () => JSON.stringify([localStorage, sessionStorage]);
             const initialStorage = storage();
@@ -76,9 +76,18 @@ async function run() {
             } catch (error) {
                 invalidVersionRejected = error instanceof RangeError;
             }
-            return { defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths,
+            const { selectWorld } = window.Game.systems.worldgenFoundation;
+            const controller = new AbortController();
+            const paused = await selectWorld(0, { signal: controller.signal, onAttempt: () => controller.abort() });
+            const selected = await selectWorld(1168653571, { onAttempt: row => {
+                if (row.status !== 'accepted') throw new Error('Expected C3 positive.');
+            } });
+            const selection = [paused.status, paused.cursor, paused.history[0][0].status,
+                selected.status, selected.effectiveSeed, selected.world.admission.connected];
+            return { defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths, selection,
                 negative, invalidVersionRejected, storageUnchanged: initialStorage === storage() };
         });
+        assert.deepEqual(foundation.selection, ['cancelled', 1, 'geographic', 'accepted', 1168653571, 40]);
         assert.equal(foundation.defaultGenerationVersion, 'worldgen-v1-c3');
         assert.deepEqual(foundation.historical, { generationVersion: 'worldgen-v1-legacy', continents: 2 });
         assert.deepEqual(foundation.positive, { generationVersion: 'worldgen-v1-c3', continents: 2 });

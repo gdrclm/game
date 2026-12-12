@@ -33,6 +33,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify measured admission and deterministic selection
+        run: node tests/worldgen-v1-selection.cjs --real
       - name: Verify Phase 0 seed distribution and namespace stability
         run: node tests/worldgen-v1-seed-audit.cjs > worldgen-seed-report.json
       - name: Verify independent contact and water datum candidate

@@ -937,6 +937,12 @@
             endToEndDebugExport
         });
 
+        const geographyAdmission = describeGeographyAdmission(stageContext, finalMacroGeographyPackage);
+        const admission = input.measureAdmission?.({
+            surface, regional: stageContext.regionalArchipelago?.surface,
+            topology: stageContext.physicalCoastalTopology,
+            geography: finalMacroGeographyPackage, geographyAdmission
+        });
         return deepFreeze({
             moduleId: MODULE_ID,
             phaseId: macro.phaseId || 'phase1',
@@ -947,7 +953,8 @@
             macroGeographyPackage: finalMacroGeographyPackage,
             macroGeographyHandoffPackage,
             endToEndDebugExport,
-            geographyAdmission: describeGeographyAdmission(stageContext, finalMacroGeographyPackage),
+            geographyAdmission,
+            ...(admission && { admission }),
             downstreamIntegrationHook,
             stageOutputIndex: buildStageOutputIndex(stageBundles),
             ...(input.includeCausalDiagnostics === true

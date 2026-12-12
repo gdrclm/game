@@ -4,8 +4,8 @@ on:
     branches:
       - worldgen/v1-foundation-closure
     paths:
-      - 'js/worldgen/foundation/index.js'
-      - 'js/worldgen/foundation/node.cjs'
+      - 'js/worldgen/foundation/**'
+      - 'tests/measure-worldgen-v1-causal-reconciliation.cjs'
       - 'js/worldgen/macro/macro-geography-generator.js'
       - 'js/worldgen/macro/regional-passage-geometry.js'
       - 'js/worldgen/macro/strategic-region-synthesizer.js'
@@ -44,6 +44,10 @@ jobs:
           - {cohort: strategicHoldout, shard: 1, total: 2}
           - {cohort: adoptionHoldout, shard: 0, total: 2}
           - {cohort: adoptionHoldout, shard: 1, total: 2}
+          - {cohort: admissionHoldout, shard: 0, total: 4}
+          - {cohort: admissionHoldout, shard: 1, total: 4}
+          - {cohort: admissionHoldout, shard: 2, total: 4}
+          - {cohort: admissionHoldout, shard: 3, total: 4}
           - {cohort: transportControls, shard: 0, total: 1}
     env:
       C3_REPLAY_MODE: default

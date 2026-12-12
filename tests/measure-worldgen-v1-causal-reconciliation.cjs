@@ -17,9 +17,10 @@ const contact = option('--contact');
 const candidate = option('--candidate');
 const maps = option('--maps');
 const detailed = args.includes('--detail');
+const includeAdmission = args.includes('--admission');
 const repeat = args.includes('--repeat');
 const localRecovery = args.includes('--local-recovery');
-const seeds = args.filter(arg => !['--detail', '--repeat', '--local-recovery'].includes(arg)).map(s => {
+const seeds = args.filter(arg => !['--admission', '--detail', '--repeat', '--local-recovery'].includes(arg)).map(s => {
     assert(/^\d+$/.test(s) && +s <= 0xffffffff);
     return Number(s);
 });
@@ -196,7 +197,7 @@ phase2.createPhase2Engine = (...args) => {
 function run() {
     observation = mapData = phase2Data = undefined;
     try {
-        const result = worldgenFoundation.runWorldGenFoundation(seed, { generationVersion });
+        const result = worldgenFoundation.runWorldGenFoundation(seed, { generationVersion, includeAdmission });
         let locality;
         if (localRecovery) {
             try {
@@ -207,12 +208,14 @@ function run() {
             }
         }
         return { seed, exported: true, generationVersion: result.generationVersion, observation, phase2Data,
+            ...(includeAdmission && { admission: result.admission, status: result.admission.eligible ? 'accepted' : 'geographic' }),
             ...(locality && { locality }),
             packages: ['phase0', 'phase1', 'phase2'].map(key => hash(result[key])) };
     } catch (error) {
         if (!error.phase) throw error;
         const { phase1Report, phase2Report, geographyAdmission } = error.evidence || {};
         return { seed, exported: false, generationVersion: error.generationVersion, phase: error.phase, reason: error.message, observation, phase2Data,
+            ...(includeAdmission && { admission: error.evidence?.admission, status: error.kind }),
             checks: Object.values(phase2Report || {}).flatMap(section => section?.checks || [])
                 .filter(row => row.status !== 'pass').map(({ checkId, details }) => [checkId, details]),
             ...(error.phase === 'phase1' && {

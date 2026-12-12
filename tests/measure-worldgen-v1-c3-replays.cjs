@@ -42,9 +42,12 @@ const adoptionHoldout = stratified('Paths/F8/C3/VersionedAdoptionHoldout/v1', 16
 const replayHistory = new Set([...history, ...fresh, ...serialHoldout, ...strategicHoldout]);
 assert.equal(replayHistory.size, 365);
 assert(adoptionHoldout.every(seed => !replayHistory.has(seed) && !previouslyAttempted.has(seed)));
+const admissionHoldout = stratified('Paths/F8/WorldSelection/AdmissionHoldout/v1', 16);
+assert(admissionHoldout.every(seed => !previouslyAttempted.has(seed) && !replayHistory.has(seed) && !adoptionHoldout.includes(seed)));
+const pinned = require('../docs/context/review/f8t/closure/independent-datum/c3-adoption-verification.json');
 const transportControls = [3224355349, 1007421140, 3289041870, 424999842, 4267626835];
 const seeds = { known, initialFresh, fresh, serialHoldout, strategicHoldout, adoptionHoldout, transportControls,
-    locality, mainlandStructure }[cohort];
+    admissionHoldout, locality, mainlandStructure }[cohort];
 assert(seeds, 'Unknown C3 replay cohort.');
 const assigned = seeds.filter((_, index) => index % shardCount === shard);
 
@@ -134,7 +137,7 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
     const script = join(__dirname, 'measure-worldgen-v1-causal-reconciliation.cjs');
     const mode = process.env.C3_REPLAY_MODE || 'versioned';
     assert(['versioned', 'default'].includes(mode));
-    const options = ['--candidate', mode, '--repeat', ...(cohort === 'transportControls' ? ['--detail'] : [])];
+    const options = ['--candidate', mode, '--repeat', '--admission', ...(cohort === 'transportControls' ? ['--detail'] : [])];
     for (let i = 0; i < assigned.length; i += 5) {
         const result = spawnSync(process.execPath, [script, ...options, ...assigned.slice(i, i + 5).map(String)], {
             stdio: ['ignore', 'pipe', 'inherit'], encoding: 'utf8', maxBuffer: 8 * 1024 * 1024
@@ -145,6 +148,44 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
             const row = JSON.parse(line);
             assert.equal(row.generationVersion, 'worldgen-v1-c3');
             assertC3MandatoryOutcome(row);
+            assert(row.admission && ['accepted', 'geographic', 'gameplay'].includes(row.status), row.seed + ': ' + row.reason);
+            assert.equal(row.status === 'accepted', row.exported && row.admission.eligible);
+            assert.equal(row.admission.connected, row.observation.model.islandCapacity ?? 0);
+            assert.deepEqual(row.admission.continents.map(body => body.landCells).sort((a,b) => b-a),
+                row.observation.model.finalContinentAreas);
+            if (cohort !== 'admissionHoldout') {
+                const earlier = pinned.cases[cohort][row.seed];
+                assert.equal(row.exported, earlier.strictExport);
+                assert.equal(row.reason, earlier.reason);
+                assert.deepEqual(row.observation.hashes, earlier.sourceHashes);
+                assert.deepEqual(row.packages, earlier.packageHashes);
+            }
         }
     }
+}
+
+// Finite CI observation window only. Exercise the real public API; if the
+// observer withdraws, record the cancellation, never count it as exhaustion.
+async function observeSelection() {
+    const { worldgenFoundation: foundation } = require('../js/worldgen/foundation/node.cjs').loadWorldGen();
+    for (const seed of assigned) {
+        const observer = new AbortController();
+        const result = await foundation.selectWorld(seed, { signal: observer.signal,
+            onAttempt: (_, count) => { if (count === 64) observer.abort(); } });
+        const { world, history, ...selection } = result;
+        const attempts = history.flat();
+        console.log(JSON.stringify({ selection, attempts }));
+        assert.equal(attempts[0].seed, seed);
+        assert.equal(new Set(attempts.map(row => row.seed)).size, result.cursor);
+        assert(attempts.slice(0, -1).every(row => row.status === 'geographic' && !row.admission.eligible));
+        if (result.status === 'accepted') {
+            assert(world.admission.eligible && attempts.at(-1).strictExport);
+            assert.equal(attempts.at(-1).seed, result.effectiveSeed);
+        } else {
+            assert(!world && (result.status === 'cancelled' || attempts.at(-1).status === 'gameplay'));
+        }
+    }
+}
+if (cohort === 'admissionHoldout' || cohort === 'transportControls') {
+    observeSelection().catch(error => { console.error(error); process.exitCode = 1; });
 }
