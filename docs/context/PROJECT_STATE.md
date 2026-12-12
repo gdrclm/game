@@ -130,3 +130,7 @@ Continental records now reflect component changes after marine abrasion. On `226
 ## 05-E2 verification — 12 December 2026
 
 C3 retained all physical hashes and strict outcomes over 381 known seeds. Of 214 strict exports, 38 also passed geography. 40 passed geography independently. The 16 new requests gave 5 initial strict exports, 2 initial joint positives and 15 selected worlds in 112 total attempts. One series stopped on an additional Phase 1 contract. [Attempt logs](review/selection/attempts.json) · [Evidence](review/selection/verification.json). Legacy 49/34 preserved. C3 33/34 native plus the separate controlled mainland intervention. Earlier candidate-only statements are historical.
+
+## Active 06
+
+Prepare author-facing evidence and visual review; selection remains fail-closed on independent gameplay contract failures pending explicit policy decision. [Plan](NEXT_ENGINEERING_MILESTONE.md).

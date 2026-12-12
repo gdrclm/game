@@ -113,3 +113,9 @@ No Phase 3, new history or player runtime integration before their respective ga
 AUTHOR, 2026-12-06: «Допустить обоснованный отказ 3224355349, сохранить порог 0,30, независимую физику, исходный seed и равноценное положительное покрытие».
 
 - [x] Final C3 adoption verified; earlier mandatory strict export of this seed is superseded. Preserve all other hard gates and legacy replay. 05-E2 keeps this gameplay failure terminal. [Evidence](FOUNDATION_C3_ADOPTION.md).
+
+## 06 author acceptance
+
+- [x] 05-E2 verified on dd56b30; both CI workflows passed.
+- [ ] Prepare aligned actual maps, causal witnesses and author review packet; no inferred acceptance.
+- [ ] Resolve any explicit selection retry-policy decision before changing fail-closed behavior.

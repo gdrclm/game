@@ -87,3 +87,7 @@ C3 adoption verified; no further author decision on 3224355349. 05-E2 verified t
 ## Separate author review pending after 05-E2
 
 [Technical results](FOUNDATION_WORLD_SELECTION.md) · [Four measured worlds](review/selection/atlas.pdf) · [Attempt histories](review/selection/attempts.json). Review the fit of connected cores to visible land, chain shapes and scale, usable approaches and small stepping stones, and repeated geometric patterns. Compare 1541067307 (54.5% support on its second body) with 2027109451 (two fully supported bodies). Review local and transport counterfactuals separately from visual quality. This does not certify F8/F9. No decision is assumed about retrying gameplay failures. Even the authorized 3224355349 negative replay stops selection under the current policy.
+
+## Active 06 review packet
+
+Prepare actual visual/causal evidence per NEXT_ENGINEERING_MILESTONE.md. Selection currently stops on verified gameplay-contract rejection as well as technical failures; 15/16 fresh requests succeeded. Ask author whether separately proven gameplay-suitability rejections should permit next seed, without waiving any threshold or allowing integrity/unknown failures. No policy change inferred.
