@@ -162,3 +162,11 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] Document the [scale ambiguity and alternatives](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md). No integrated candidate.
 - [ ] Obtain an independent basis for inherited contrast and its scale before integration. [Author queue](AUTHOR_REVIEW_QUEUE.md)
 - [ ] Full regression and adoption remain gated.
+
+## 06-A2-D
+
+- [x] 06-A2-C isolated balance and scale non-identifiability documented; author selected Earth analogue and coupled water.
+- [ ] Source-backed normalization and independently justified common vertical scale.
+- [ ] Inherited domain contract and coupled water/load accounting, analytical tests.
+- [ ] Bounded opt-in integration only if justified; otherwise return concrete blocker.
+- [ ] Full regression and adoption remain gated.

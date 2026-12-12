@@ -111,3 +111,11 @@ No final physical acceptance. Preserve approved thresholds, independent submarin
 AUTHOR, 2026-12-12: «Исследовать совместную модель унаследованной геологической структуры и условного физического равновесия коры».
 
 Approval is for research, not a particular law, parameter range, mandatory emergence without current tectonics, or candidate adoption. Preserve all four existing versions, C3 default, approved geography and gameplay thresholds, independent water inventory and fail-closed retry. No land-first construction, quotas, arbitrary elevation bonuses or calibration against admission. No new epochs asserted as actual history.
+
+## Author decisions — 06-A2-C Earth analogue and coupled water
+
+AUTHOR, 2026-12-12:
+- Источник физических параметров: Исследовать нормализованную землеподобную модель толщины, плотности и компенсации.
+- Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
+
+Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces.

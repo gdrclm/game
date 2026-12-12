@@ -132,7 +132,7 @@ AUTHOR, 2026-12-12: «Исследовать совместную модель �
 
 Active 06-A2-C. Approval is for research, not a particular law, parameter range, mandatory emergence without current tectonics, or candidate adoption. Preserve all four existing versions, C3 default, approved geography and gameplay thresholds, independent water inventory and fail-closed retry. No land-first construction, quotas, arbitrary elevation bonuses or calibration against admission. No new epochs asserted as actual history. Return only for consequential unresolved law/scale choices or new evidence.
 
-### 06-A2-C · исходное состояние и вертикальная шкала · решение открыто
+### 06-A2-C · исходное состояние и вертикальная шкала · направление утверждено
 
 [Доказательство](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Контракт](review/columns/CONTRACT.md) · [Атлас](review/columns/atlas.pdf). Измерение высоты и запаса воды не различает столбы разной массы. Их реакция на одинаковое утолщение различается вдвое в аналитическом примере. У геометрии q нет независимой шкалы плавучести.
 
@@ -143,3 +143,9 @@ Active 06-A2-C. Approval is for research, not a particular law, parameter range,
 - Если независимого эталона нет, сохранить ограничение C3 и открытый вопрос морфологии.
 
 Физические параметры стенда не предложены для канона. Утверждение направления исследования в §10 сохраняется. Интеграция и 06-A3 отложены.
+
+AUTHOR, 2026-12-12:
+- Источник физических параметров: Исследовать нормализованную землеподобную модель толщины, плотности и компенсации.
+- Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
+
+Active 06-A2-D. Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces. Numerical scale and physical assumptions remain open; return for consequential unresolved choices.

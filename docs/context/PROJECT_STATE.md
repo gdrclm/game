@@ -192,3 +192,11 @@ Six controls, 138 diagnostic states. Before volcanism all 6615 dry cells of the 
 AUTHOR, 2026-12-12: «Исследовать совместную модель унаследованной геологической структуры и условного физического равновесия коры».
 
 Joint model contract and bounded prototype pending. Approval is for research, not a particular law, parameter range, mandatory emergence without current tectonics, or candidate adoption. Preserve all four existing versions, C3 default, approved geography and gameplay thresholds, independent water inventory and fail-closed retry. No land-first construction, quotas, arbitrary elevation bonuses or calibration against admission. No new epochs asserted as actual history. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Active 06-A2-D
+
+AUTHOR, 2026-12-12:
+- Источник физических параметров: Исследовать нормализованную землеподобную модель толщины, плотности и компенсации.
+- Водная нагрузка: Включить связанную водную нагрузку в проектируемую модель.
+
+06-A2-C isolated column lab passed 12 analytical groups, rejected 24 invalid states; scale remains underdetermined. No integrated candidate. Research authorization, not approval of numerical ranges, Earth-to-V1 conversion, a specific domain generator, or adoption. C3 remains default; preserve all four historical versions, Phase 0 packages, independent water inventory, existing geography/gameplay thresholds and fail-closed retry. No fitting to emerged geography, no mandatory dry land without current forces. [Plan](NEXT_ENGINEERING_MILESTONE.md).
