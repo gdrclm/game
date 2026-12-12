@@ -197,9 +197,9 @@ Historical 06-A2-F. Research authorization only. No approval of a particular pro
 
 AUTHOR, 2026-12-12: Исследовать ограниченную совместную модель обоснованного унаследованного состояния и причинных процессов с независимо определёнными источниками и материальным балансом.
 
-Active 06-A2-G. Research authorization only. Declared inherited initial conditions need independent source justification, not reconstruction of every prior process. Unsupported optional processes remain disabled, not fabricated. Preserve all four existing versions, C3 default, Phase 0 packages, approved horizontal/vertical conventions, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting, invented epochs or automatic adoption. Essential source and current-stage contracts remain open.
+Historical 06-A2-G. Research authorization only. Declared inherited initial conditions need independent source justification, not reconstruction of every prior process. Unsupported optional processes remain disabled, not fabricated. Preserve all four existing versions, C3 default, Phase 0 packages, approved horizontal/vertical conventions, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting, invented epochs or automatic adoption. Essential source and current-stage contracts remain open.
 
-## 06-A2-G · что определяет материал смешанной плиты · открыто
+## 06-A2-G · что определяет материал смешанной плиты · решение принято
 
 [Отчёт](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) · [Атлас](review/bounded/atlas.pdf) · [Свидетельства](review/bounded/native/support.json)
 
@@ -211,3 +211,7 @@ Active 06-A2-G. Research authorization only. Declared inherited initial conditio
 2. Если требуется самостоятельное глубинное свойство плиты, определить его физический источник и список потребителей. Отделить его от локального материала и опоры. Старый выбор метки по порядковому номеру не подтверждает это свойство.
 
 Выбор относится к исследованию, без утверждения формул, порогов или внедрения. Не разрешает подгонять материал под допуск. Необязательные X, S и магматический приток остаются отключёнными.
+
+AUTHOR, 2026-12-12: Оставить тектонической плите кинематическую роль. Определять физические свойства по локальному геологическому материалу в фактической области воздействия, а континентальную опору — по тому же реестру геологических тел.
+
+Active 06-A2-H. Research authorization only; no approval of a particular mixture law or transition classification. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds (including 819 cells, q > 0.5 and connected support >= 50%). No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or automatic adoption. Unsupported optional material operators remain disabled. Local mixture/transition semantics and essential consumer contracts remain open.

@@ -233,8 +233,14 @@ AUTHOR, 2026-12-12:
 
 06-A2-E verified isolated projection and 192 coupled solves; direct-contact source assumption remains unsupported, no integrated candidate. Research authorization only. No approval of a particular process law, parameter range, spherical topology, gameplay distances or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting or fabricated epochs. [Plan](NEXT_ENGINEERING_MILESTONE.md).
 
-## Active 06-A2-G
+## Investigated 06-A2-G
 
 AUTHOR, 2026-12-12: Исследовать ограниченную совместную модель обоснованного унаследованного состояния и причинных процессов с независимо определёнными источниками и материальным балансом.
 
 06-A2-F verified isolated projection and 744 coupled solves per pass; single donor insufficient in 376/573 crystalline and 538/570 sediment transects; grouped profiles introduced 39 false local sediment stocks. No integrated candidate. Research authorization only. Declared inherited initial conditions need independent source justification, not reconstruction of every prior process. Unsupported optional processes remain disabled, not fabricated. Preserve all four existing versions, C3 default, Phase 0 packages, approved horizontal/vertical conventions, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting, invented epochs or automatic adoption. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Active 06-A2-H
+
+AUTHOR, 2026-12-12: Оставить тектонической плите кинематическую роль. Определять физические свойства по локальному геологическому материалу в фактической области воздействия, а континентальную опору — по тому же реестру геологических тел.
+
+06-A2-G verified six full-size laboratory foundations, 869 bodies, all 48 mixed plate regions; no integrated worlds. Local source conflict and support attribution documented. Research authorization only; no approval of a particular mixture law or transition classification. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds (including 819 cells, q > 0.5 and connected support >= 50%). No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or automatic adoption. Unsupported optional material operators remain disabled. [Plan](NEXT_ENGINEERING_MILESTONE.md).

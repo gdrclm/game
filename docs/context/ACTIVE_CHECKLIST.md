@@ -199,6 +199,14 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] Document the [bounded inherited source](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) and [operator eligibility](review/bounded/OPERATORS.md).
 - [x] Verify local stocks, accounting, projection, independent interventions, coupled balance and deterministic replay on the six controls. Compare matched E/F/G panels.
 - [x] Test the essential contract on full-size grids and record the conflict before integration.
-- [ ] Resolve the [material source for mixed plates](AUTHOR_REVIEW_QUEUE.md) and verify versioned source replay.
+- [x] Author selected local material and kinematic plate identity.
+- [ ] Verify versioned local source replay in 06-A2-H.
 - [ ] Only after resolution, verify six integrated controls including abrasion, regional replacement, final load and downstream dependencies.
 - [ ] Wider regression, adoption and F8/F9 remain open. C3 stays canonical.
+
+## 06-A2-H
+
+- [ ] Audit consumers and establish local source/mixture contracts.
+- [ ] Verify contact, basin, volcanic and support attribution on six controls.
+- [ ] Integrate opt-in only after essential contracts pass; verify final coupled solve and downstream outputs.
+- [ ] Wider regression and adoption remain gated.
