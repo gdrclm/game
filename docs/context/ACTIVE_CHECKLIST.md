@@ -93,7 +93,7 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [x] C3 coverage at the transport boundary: rerun 301 known worlds, all three prior 16-world cohorts, new independent 16 and the working 49/34. Keep the candidate's 33/34 audit, the eligible controlled positive and the separate gameplay failures visible. [Replay evidence](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#регрессии-на-80dc3f6).
 - [x] 05-E1-C C4: 2165272924 exports with the measured 71-cell polar marine climate footprint. Zero land coverage, false land references and missing reciprocal sea links are checked. The pinned run preserves 264 prior exports, reaches 265/269 known and 16/16 new, and passes 49 mandatory worlds and 34 causal checks. [Evidence](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md#c4-источник-климата-полярного-моря).
 - [x] 05-E1-C physical-order gate: C3 is the versioned default, including independent sea datum, immutable terrain under routing, and projected mainland identities after regional terrain. [Report](FOUNDATION_C3_ADOPTION.md) · [Author clarification](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md).
-- [ ] 05-E2 (after E1-C): implement approved eligibility and selection until success with deterministic distinct seeds, explicit attempt history/cancellation/resume, complete structured admission and non-retryable errors. Retain strict replay and report strict vs selection metrics.
+- [ ] 05-E2 (active): implement approved eligibility and selection until success with deterministic distinct seeds, explicit attempt history/cancellation/resume, complete structured admission and non-retryable errors. Retain strict replay and report strict vs selection metrics.
 - [ ] Complete structured admission reasons for continent-count failure before any selection consumer uses them; preserve correct semantic rejection. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 - [ ] F8-D: the V1 area rule accepts two new second landmasses with entirely oceanic plate labels. Continental crust support and causal coupling verified in E1-B. Enforcement and author visual review remain open. [Implementation register](CRITICAL_GEOGRAPHY_CLOSURE.md) · [Author queue](AUTHOR_REVIEW_QUEUE.md)
 
@@ -110,4 +110,4 @@ No Phase 3, new history or player runtime integration before their respective ga
 
 AUTHOR, 2026-12-06: «Допустить обоснованный отказ 3224355349, сохранить порог 0,30, независимую физику, исходный seed и равноценное положительное покрытие».
 
-- [ ] Complete final adoption pass in NEXT_ENGINEERING_MILESTONE.md; earlier mandatory strict export of this seed is superseded. Preserve all other hard gates and legacy replay. No 05-E2 before verified adoption.
+- [x] Final C3 adoption verified; earlier mandatory strict export of this seed is superseded. Preserve all other hard gates and legacy replay. 05-E2 is now active. [Evidence](FOUNDATION_C3_ADOPTION.md).

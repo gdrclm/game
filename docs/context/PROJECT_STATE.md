@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-Current checkpoint (6 December 2026): 05-E1-C verified on `e7f65aa`. `worldgen-v1-c3` is the default foundation generator; use `worldgen-v1-legacy` for historical replay. C3 strictly exports 205/365 prior and 9/16 new worlds, with 36 and 2 expanded-geography positives. Both attempts match for all 381 unique seeds. The original 49 strict exports and 34 causal checks pass on the legacy version. The next bounded milestone, 05-E2, is queued. [Adoption report and atlas](FOUNDATION_C3_ADOPTION.md) · [Foundation CI](https://github.com/gdrclm/game/actions/runs/47644484519) · [C3 matrix](https://github.com/gdrclm/game/actions/runs/47644484558).
+Current checkpoint (6 December 2026): 05-E1-C verified on `e7f65aa`. `worldgen-v1-c3` is the default foundation generator; use `worldgen-v1-legacy` for historical replay. C3 strictly exports 205/365 prior and 9/16 new worlds, with 36 and 2 expanded-geography positives. Both attempts match for all 381 unique seeds. The original 49 strict exports and 34 causal checks pass on the legacy version. The active bounded milestone is 05-E2: authoritative admission and deterministic selection. [Adoption report and atlas](FOUNDATION_C3_ADOPTION.md) · [Foundation CI](https://github.com/gdrclm/game/actions/runs/47644484519) · [C3 matrix](https://github.com/gdrclm/game/actions/runs/47644484558).
 
 On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for all 381 distinct seeds and five transport repeats. Focused transport, local recovery and Chromium tests passed again on `ff32d44`. The [verification note](FOUNDATION_C3_ADOPTION.md#повторная-сверка-12-декабря-2026-г) records water balance before and after coastal modification.
 
@@ -9,7 +9,7 @@ On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for 
 | System | Confirmed | Open |
 |---|---|---|
 | Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
-| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Independent contact and datum implemented in candidate; adoption blocked by mandatory strategic transport contract and remaining disposition reconciliation; approved geographic admission and selection; richer sediment transport and dated physical state transitions |
+| Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Independent contact and datum adopted in C3; approved geographic admission and selection now active; richer sediment transport and dated physical state transitions remain outside this milestone |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; candidate-specific relief and tension/relief gameplay rejections remain separately recorded |
 | V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Measured proposal: minimum 0.25 macro-cell area with a dry interior and measured landfall; author approved numeric minimum; enforcement pending |
 
@@ -124,3 +124,7 @@ This explicitly supersedes the earlier seed-specific mandatory strict-export obl
 `3224355349` retains its strict legacy export and exact authorized C3 Phase 1 rejection (0.28812853676745054 at 0.30). Eligible worlds `1168653571` and `1541067307` cover real strategic closures, still-accessible ports, alternatives and distinct effects. C3 preserves 33 original causal checks directly. The reversible mainland closure on `2638811423` supplies the local-recovery intervention. The former natural positive remains in legacy.
 
 Continental records now reflect component changes after marine abrasion. On `2269445513` this restores strict export. On `358850513` the new record count exposes the existing one-continent geography and produces a measured Phase 1 rejection. The regional surface is constructed before record projection; all 365 prior physical hashes match. The 29 remaining results among the 49 required C3 seeds are measured geographic failures. Other gameplay contract failures retain their hard gates. Author acceptance, F8/F9 and Phase 3 remain open. [Decision, controls and full ledger](FOUNDATION_C3_ADOPTION.md).
+
+## Active work — 12 December 2026
+
+05-E2 is active; all earlier C3 blockers and candidate-only status statements are historical. Implement authoritative admission and separate versioned deterministic selection without changing physics or existing hard gates. [Plan](NEXT_ENGINEERING_MILESTONE.md).
