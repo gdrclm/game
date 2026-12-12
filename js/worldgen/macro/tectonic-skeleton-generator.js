@@ -2260,6 +2260,7 @@
         const x = clampGridCoordinate(normalizedPoint.x, width);
         const y = clampGridCoordinate(normalizedPoint.y, height);
         const index = (y * width) + x;
+        if (field.loadModel !== undefined) return readRidgeLoad(field, index);
         const vectorX = Number(field.xValues[index]);
         const vectorY = Number(field.yValues[index]);
         const magnitude = Math.hypot(
@@ -2268,6 +2269,19 @@
         );
 
         return clampUnitInterval(magnitude, fallback);
+    }
+
+    // A unit vector records the winning orientation. Only the opt-in model
+    // publishes the existing local maximum of strength times falloff.
+    const ridgeLoadModel = 'winning_ridge_load_v1';
+
+    function readRidgeLoad(field, cell) {
+        const value = field.loadValues?.[cell];
+        if (field.loadModel !== ridgeLoadModel || field.loadValues?.length !== field.width * field.height
+            || !Number.isFinite(value) || value < 0 || value > 1) {
+            throw new Error('Invalid local ridge load.');
+        }
+        return value;
     }
 
     function createStrengthTracker(worldBounds = DEFAULT_WORLD_BOUNDS) {
@@ -2280,6 +2294,9 @@
         }
 
         return {
+            snapshot() {
+                return values.map(value => Math.max(0, value));
+            },
             read(x, y) {
                 return values[toIndex(x, y)];
             },
@@ -3463,6 +3480,7 @@
 
         return {
             directionField,
+            strengthTracker,
             ridgeLines,
             influenceRadiusBase: roundMotionValue(influenceRadiusBase),
             threshold: DEFAULT_RIDGE_STRENGTH_THRESHOLD
@@ -3533,6 +3551,10 @@
             generationModel: 'tectonicRidgeLineSynthesisV1',
             ridgeLineCount: ridgeArtifacts.ridgeLines.length,
             ridgeLines: ridgeArtifacts.ridgeLines,
+            ...(input.transmitRidgeLoad === true && {
+                loadModel: ridgeLoadModel,
+                loadValues: ridgeArtifacts.strengthTracker.snapshot()
+            }),
             synthesisParameters: {
                 influenceRadiusBase: ridgeArtifacts.influenceRadiusBase,
                 ridgeStrengthThreshold: ridgeArtifacts.threshold,
@@ -5909,6 +5931,7 @@
         });
         const ridgeDirectionField = generateRidgeDirectionField({
             ...normalizedInput,
+            transmitRidgeLoad: input.transmitRidgeLoad,
             plateSeedDistribution,
             plateMotionVectors,
             plateBoundaryClassification,
@@ -5916,6 +5939,12 @@
             subsidenceField,
             fractureMaskField
         });
+        if (input.transmitRidgeLoad === true) {
+            if (!observedContacts || !input.finiteContact || ridgeDirectionField.loadModel !== ridgeLoadModel) {
+                throw new Error('Local ridge load requires the finite contact model.');
+            }
+            contactResolution.evidence.ridgeLoad = ridgeDirectionField.loadModel;
+        }
         const basinSeeds = generateBasinSeeds({
             ...normalizedInput,
             plateSeedDistribution,
@@ -6185,6 +6214,8 @@
         generateMountainBeltCandidates,
         generatePlainLowlandSmoothingField,
         buildTectonicFieldSnapshots,
+        ridgeLoadModel,
+        readRidgeLoad,
         createTectonicSkeletonPipeline,
         generateTectonicSkeleton,
         generateSharedFaceTectonicSkeleton,

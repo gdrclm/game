@@ -158,7 +158,8 @@
                 seaForms[cell] = oceanForm(-signed[cell], fromLand[cell], shape, fromOcean[cell] >= 0,
                     hotspotUplift[cell] > 0.006,
                     tectonics?.upliftField?.values[cell] || 0,
-                    ridge ? Math.hypot(ridge.xValues[cell], ridge.yValues[cell]) : 0);
+                    ridge?.loadModel !== undefined ? macro.readRidgeLoad(ridge, cell)
+                        : ridge ? Math.hypot(ridge.xValues[cell], ridge.yValues[cell]) : 0);
             }
         }
         const encode = (fieldId, values, range, valueEncoding, sourceFieldIds) => ({

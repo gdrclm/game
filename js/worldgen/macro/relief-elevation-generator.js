@@ -819,6 +819,10 @@
     }
 
     function readSerializedDirectionalFieldMagnitude(field, x, y, fallback = 0) {
+        if (field?.loadModel !== undefined) {
+            const index = clampGridCoordinate(y, field.height) * field.width + clampGridCoordinate(x, field.width);
+            return macro.readRidgeLoad(field, index);
+        }
         if (field && typeof field.read === 'function') {
             const direction = field.read(x, y, { x: 0, y: 0 });
             return clampUnitInterval(Math.hypot(Number(direction && direction.x) || 0, Number(direction && direction.y) || 0), fallback);

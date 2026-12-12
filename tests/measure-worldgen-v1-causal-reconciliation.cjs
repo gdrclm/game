@@ -32,18 +32,19 @@ const hash = object => createHash('sha256').update(JSON.stringify(object)).diges
 const { worldgenMacro: macro, worldgenFoundation, worldgenPhase2: phase2 } =
     require(resolve(checkout, 'js/worldgen/foundation/node.cjs')).loadWorldGen();
 assert(!contact || inventory, 'A fixed contact model is available only for the independent inventory experiment.');
-assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared', 'versioned', 'default', 'mainland'].includes(candidate)));
+assert(!candidate || (!inventory && ['contacts', 'water', 'joint', 'water-shared', 'versioned', 'default', 'mainland', 'transmission'].includes(candidate)));
 if (intervention) {
     assert(morphology && candidate === 'mainland');
     require('./mainland-observer.cjs').intervene(macro, intervention);
 }
-const generationVersion = candidate === 'mainland' ? worldgenFoundation.generationVersions.mainlandExperiment
+const generationVersion = candidate === 'transmission' ? worldgenFoundation.generationVersions.transmissionExperiment
+    : candidate === 'mainland' ? worldgenFoundation.generationVersions.mainlandExperiment
     : candidate === 'versioned' ? worldgenFoundation.generationVersions.independent
     : candidate === 'default' ? undefined : worldgenFoundation.generationVersions?.legacy;
 if (candidate === 'default') assert.equal(worldgenFoundation.defaultGenerationVersion,
     worldgenFoundation.generationVersions.independent);
 if (inventory) installEarthInventory(macro, inventory, contact);
-if (candidate && !['versioned', 'default', 'mainland'].includes(candidate)) {
+if (candidate && !['versioned', 'default', 'mainland', 'transmission'].includes(candidate)) {
     const generate = macro.generateMacroGeographyEndToEnd;
     macro.generateMacroGeographyEndToEnd = input => {
         const study = { ...input, useObservedPlateContacts: candidate === 'contacts' || candidate === 'joint',

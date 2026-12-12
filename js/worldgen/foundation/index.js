@@ -4,7 +4,8 @@
     const generationVersions = Object.freeze({
         legacy: 'worldgen-v1-legacy',
         independent: 'worldgen-v1-c3',
-        mainlandExperiment: 'worldgen-v1-06a-finite-contact'
+        mainlandExperiment: 'worldgen-v1-06a-finite-contact',
+        transmissionExperiment: 'worldgen-v1-06a2-ridge-load'
     });
     const retry = systems.worldgenRetry;
     const defaultGenerationVersion = generationVersions.independent;
@@ -40,11 +41,14 @@
 
             currentPhase = 'phase1';
             const macroSeedProfile = phase1.intakeMasterConstraints(phase1SafeSummaryBundle);
+            const transmit = generationVersion === generationVersions.transmissionExperiment;
+            const finite = transmit || generationVersion === generationVersions.mainlandExperiment;
             const geography = phase1.generateMacroGeographyEndToEnd({
                 macroSeed: macroGeographySeed,
                 macroSeedProfile,
                 phase1Constraints: phase1.normalizePhase1SeedConstraints(macroSeedProfile),
-                ...(generationVersion === generationVersions.mainlandExperiment && { finiteContact: true }),
+                ...(finite && { finiteContact: true }),
+                ...(transmit && { transmitRidgeLoad: true }),
                 ...(generationVersion !== generationVersions.legacy && {
                     useObservedPlateContacts: true, independentSeaLevel: true
                 }),
@@ -64,9 +68,9 @@
                 ...(includeCausalDiagnostics && { maritime: causalDiagnostics })
             });
             kind = 'integrity';
-            const expectedLoad = generationVersion === generationVersions.mainlandExperiment
-                ? phase1.finiteContact.model : undefined;
-            if (macroGeographyPackage.plateContactProvenance?.comparison?.deformation !== expectedLoad) {
+            const comparison = macroGeographyPackage.plateContactProvenance?.comparison;
+            if (comparison?.deformation !== (finite ? phase1.finiteContact.model : undefined)
+                || comparison?.ridgeLoad !== (transmit ? phase1.ridgeLoadModel : undefined)) {
                 throw new Error('Surface deformation model does not match the requested generator.');
             }
             if (includeAdmission && !geography.admission) throw new Error('Missing admission measurement.');
