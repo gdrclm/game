@@ -1,4 +1,10 @@
-# 06-A2 · transmission isolated, mainland morphology still blocked
+# 06-A2-B · bounded diagnosis complete, physical source decision open
+
+[06-A2-B diagnosis](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) · [Aligned atlas](review/broad/atlas.pdf) · [Source ledger and reproduction](review/broad/README.md)
+
+Keep C3 canonical. The initial bed carries long waves but their measured amplitude is insufficient for independent emergence in the six controls. The material field supplies affinity only. No new physical version is justified. Hold expansion and 06-A3 pending [source direction](AUTHOR_REVIEW_QUEUE.md) and independent physical support. The original Active 06-A2-B task below records the authorized scope.
+
+## 06-A2 · transmission isolated, mainland morphology still blocked
 
 [06-A2 transmission](FOUNDATION_MAINLAND_TRANSMISSION.md) · [Comparative atlas](review/transmission/atlas.pdf) · [Replay and interventions](review/transmission/README.md)
 

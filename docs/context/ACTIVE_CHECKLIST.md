@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the bounded 06-A2 comparison.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-B diagnosis.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -149,6 +149,7 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 ## 06-A2-B
 
-- [ ] Audit independent broad substrate sources and scale, isolate from contact load.
-- [ ] Focused candidate only if justified; otherwise report missing physical source and author choice.
+- [x] [06-A2-B](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) audit sources, isolate contact forcing and quantify scale, far-field response and water balance on six inputs. [Evidence](review/broad/README.md)
+- [x] Document the missing independent vertical scale and alternatives. No justified candidate.
+- [ ] Resolve the source of inherited broad relief and its physical reference before implementing a new model.
 - [ ] Full regression remains deferred; no adoption of ridge-load candidate.

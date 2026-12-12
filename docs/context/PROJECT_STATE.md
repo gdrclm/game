@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A2 transmission](FOUNDATION_MAINLAND_TRANSMISSION.md) · [Comparative atlas](review/transmission/atlas.pdf) · [Replay and interventions](review/transmission/README.md)
+**Current checkpoint · 12 December 2026.** [06-A2-B diagnosis](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) · [Aligned atlas](review/broad/atlas.pdf) · [Source ledger and reproduction](review/broad/README.md)
+
+Program `bc2e718` remains unchanged. The six controls retain broad spatial variation without contact forcing. Their entire pre-volcanic background stays submerged at the original inventory. Material affinity supplies no calibrated column height. No new model or 06-A3 launch. C3 remains canonical. [Author choice](AUTHOR_REVIEW_QUEUE.md) pending.
+
+**Prior checkpoint.** [06-A2 transmission](FOUNDATION_MAINLAND_TRANSMISSION.md) · [Comparative atlas](review/transmission/atlas.pdf) · [Replay and interventions](review/transmission/README.md)
 
 Program `bc2e718` retains C3 as default. The opt-in 06-A2 model transmits the measured ridge load separately from orientation. Only one of 13 worlds exports, none qualifies and nine of ten 06-A pairs disappear. No adoption or 06-A3 launch. The broader morphology question and F8/F9 remain open.
 
@@ -171,6 +175,10 @@ No final physical acceptance. Preserve approved thresholds, independent submarin
 
 The bed signal is measurable. Halving the local ridge amplitude leaves both older carriers unchanged downstream. The new reader restores that sensitivity, but the large bodies already disappear before marine abrasion. The remaining problem is independent support for broad relief away from narrow contact belts. No scientific or author basis for rescaling the bed. The tested paths and limitations are in the [report](FOUNDATION_MAINLAND_TRANSMISSION.md). Only bounded local tests were run for this program.
 
-## Active 06-A2-B
+## 06-A2-B starting point
 
 Investigate independent broad submarine support versus narrow contact deformation. No justified broad support mechanism established yet. C3 canonical, both experimental versions retained. Full matrices and CI deferred. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## 06-A2-B result · 12 December 2026
+
+Six controls, 138 diagnostic states. Before volcanism all 6615 dry cells of the ridge-load runs lie in the direct deformation footprint. With contact forcing disabled the three studied versions yield the same background per seed. The isolated initial bed channel has a transmitted height range below 0.030 versus minimum inventory 0.0667 (rounded). The empirical result for all background sources is limited to this cohort. No physical law or parameter was inferred from eligibility. The author gate concerns the source and vertical reference for inherited support. All four versions and existing thresholds stand.
