@@ -95,3 +95,13 @@ This explicitly supersedes the earlier seed-specific mandatory strict-export obl
 AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
 
 [05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged.
+
+## Author decision — 06 physical review (2026-12-12)
+
+AUTHOR, 2026-12-12:
+- Геометрия материков: Исследовать и доработать причины повторяемости.
+- Происхождение и масштаб островов: Дополнительно исследовать причинную вариативность семейств и масштабов.
+- Морские маршруты: Требуется дополнительная доработка.
+- Автономность островов: Требуется дополнительное исследование автономности.
+
+No final physical acceptance. Preserve approved thresholds, independent submarine-first causality, measured-suitability-v1 fail-closed policy and strict historical replay. No new size/origin quotas, arbitrary visual noise, forced water autonomy, new ecology or Phase 3. New physical candidates must have explicit version identity; keep C3 and legacy replay unchanged until separate verified adoption. Numerical shape metrics are diagnostic, not new author gates.

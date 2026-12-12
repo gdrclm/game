@@ -139,6 +139,18 @@ AUTHOR, 2026-12-12: «Продолжать поиск при доказанно�
 
 Both workflows passed on the code revision. All 397 earlier first attempts matched strict results, admission and available physical and package hashes. Of 397, 219 exported, 42 passed geography and 40 passed both. Among 16 new first attempts those counts were 11, 3 and 3. All 16 previous, 5 transport and 16 new searches succeeded in 122, 32 and 178 attempts respectively. No terminal fault in these series. Continuous and resumed histories agreed. Legacy 49/49 and 34/34, C3 33/34 native with the separate controlled recovery witness. [Evidence](review/retry/verification.json) · [Journals](review/retry/attempts.json).
 
-## Active 06 · awaiting author review
+## Completed 06 review packet · final acceptance withheld
 
 The [packet](FOUNDATION_AUTHOR_ACCEPTANCE.md) pairs the four prior geography pages with [measured sources](review/author/atlas.pdf) for the same final rasters. Of 236 eligible bodies across the four illustrations, 49 have no local source cells. A missing inherited cold-pressure signal is kept distinct from zero pressure. Repeated geometric motifs, scale and local autonomy remain author questions. No changes to selection rules or simulation. No F8/F9 closure.
+
+## Active 06-A — 12 December 2026
+
+AUTHOR, 2026-12-12:
+- Геометрия материков: Исследовать и доработать причины повторяемости.
+- Происхождение и масштаб островов: Дополнительно исследовать причинную вариативность семейств и масштабов.
+- Морские маршруты: Требуется дополнительная доработка.
+- Автономность островов: Требуется дополнительное исследование автономности.
+
+No final physical acceptance. Preserve approved thresholds, independent submarine-first causality, measured-suitability-v1 fail-closed policy and strict historical replay. No new size/origin quotas, arbitrary visual noise, forced water autonomy, new ecology or Phase 3. New physical candidates must have explicit version identity; keep C3 and legacy replay unchanged until separate verified adoption. Numerical shape metrics are diagnostic, not new author gates.
+
+[Active plan](NEXT_ENGINEERING_MILESTONE.md). 06-B/C/D and repeat review queued; implementation pending.

@@ -97,3 +97,15 @@ C3 adoption verified; no further author decision on 3224355349. 05-E2 verified t
 AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
 
 [05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged.
+
+## Resolved 06 review questions — 12 December 2026
+
+AUTHOR, 2026-12-12:
+- Геометрия материков: Исследовать и доработать причины повторяемости.
+- Происхождение и масштаб островов: Дополнительно исследовать причинную вариативность семейств и масштабов.
+- Морские маршруты: Требуется дополнительная доработка.
+- Автономность островов: Требуется дополнительное исследование автономности.
+
+No final physical acceptance. Preserve approved thresholds, independent submarine-first causality, measured-suitability-v1 fail-closed policy and strict historical replay. No new size/origin quotas, arbitrary visual noise, forced water autonomy, new ecology or Phase 3. New physical candidates must have explicit version identity; keep C3 and legacy replay unchanged until separate verified adoption. Numerical shape metrics are diagnostic, not new author gates.
+
+Active 06-A; subsequent 06-B/C/D and 06-R queued. Do not ask the same four questions again before new evidence.

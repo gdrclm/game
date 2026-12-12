@@ -118,7 +118,7 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 - [x] 05-E2 verified on dd56b30; both CI workflows passed.
 - [x] Prepare aligned maps and [causal review packet](FOUNDATION_AUTHOR_ACCEPTANCE.md).
-- [ ] Author assessment of physical forms, island scale, transport and water constraints. No acceptance inferred.
+- [x] Author decisions recorded: all four directions require follow-up; final acceptance withheld.
 - [x] Author approved evidenced gameplay retry. See §8 of calibration.
 
 ## 05-E2-B gameplay retry
@@ -129,3 +129,11 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] Resume 06 after verified implementation.
 
 [Verified implementation and CI](FOUNDATION_GAMEPLAY_RETRY.md) · [Attempt histories](review/retry/attempts.json)
+
+## 06 follow-up
+
+- [ ] 06-A reproduce, attribute and correct repeated mainland forms in versioned candidate; verify evidence and regressions.
+- [ ] 06-B causal island family and scale investigation.
+- [ ] 06-C measured marine route refinement.
+- [ ] 06-D autonomy and source coverage investigation.
+- [ ] 06-R repeat author review; no F8/F9 acceptance inferred.
