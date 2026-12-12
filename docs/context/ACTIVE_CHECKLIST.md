@@ -139,3 +139,9 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [ ] 06-C measured marine route refinement.
 - [ ] 06-D autonomy and source coverage investigation.
 - [ ] 06-R repeat author review; no F8/F9 acceptance inferred.
+
+## 06-A2 follow-up
+
+- [x] 06-A finite-contact experiment and regression evidence; adoption withheld.
+- [ ] Trace primitive-source transmission and controlled interventions; focused versioned candidate only if justified.
+- [ ] 06-A3 full regression and adoption review only after focused evidence.

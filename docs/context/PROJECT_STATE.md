@@ -158,3 +158,7 @@ AUTHOR, 2026-12-12:
 No final physical acceptance. Preserve approved thresholds, independent submarine-first causality, measured-suitability-v1 fail-closed policy and strict historical replay. No new size/origin quotas, arbitrary visual noise, forced water autonomy, new ecology or Phase 3. New physical candidates must have explicit version identity; keep C3 and legacy replay unchanged until separate verified adoption. Numerical shape metrics are diagnostic, not new author gates.
 
 [Active plan](NEXT_ENGINEERING_MILESTONE.md). The measured source correction is implemented only in `worldgen-v1-06a-finite-contact`. On 413 paired inputs C3 and the experiment export 230 and 300 respectively. Joint admission is 43 and 80. The same 37 requests completed in 332 and 198 attempts. A separate 16-input holdout gave 0 and 2 joint passes. All three CI runs passed. Historical hashes, retry policy and strict refusals were preserved. 06-A visual sufficiency remains open. 06-B/C/D and repeat review remain queued.
+
+## Active 06-A2 — 12 December 2026
+
+06-A finite-contact experiment corrected a false load axis but worsened median shape similarity and elongation; adoption blocked. C3 remains default. Three CI runs verified on c179539. Next bounded investigation isolates transmission of primitive tectonic and submarine-bed contributions; no full matrix until focused evidence. [Plan](NEXT_ENGINEERING_MILESTONE.md).

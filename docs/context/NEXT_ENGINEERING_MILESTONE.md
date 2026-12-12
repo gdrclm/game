@@ -193,7 +193,7 @@ Prepare a bounded author-facing review packet using actual accepted-world raster
 
 Selection review must use verified 05-E2-B evidence. Author approved evidence-backed gameplay retry; technical, unknown, unclassified and integrity failures remain terminal. Do not infer further policy changes. 07/F9 and Phase 3 remain gated by explicit author acceptance.
 
-## Active 06-A — causal diagnosis and correction of repeated mainland forms (12 December 2026)
+## Investigated 06-A — causal diagnosis and correction of repeated mainland forms (12 December 2026)
 
 AUTHOR, 2026-12-12:
 - Геометрия материков: Исследовать и доработать причины повторяемости.
@@ -221,4 +221,17 @@ Baseline: program 0839e8a67b1e39971b0e057d11c67d3a97d22fee, review fe022f09e2157
 - 06-D autonomy: investigate 49/236 eligible islands without local dry-season supply and missing inherited coldPressure coverage separately. Trace source cells, seasonal allocation, demand only where existing contract defines it, and measured external access. Distinguish zero from missing, local availability from potential supply via routes; no invented trade flows, settlement demand, forced autonomy or ecology. Report which data are sufficient for later gameplay and which are not.
 - 06-R repeat author review with comparable actual maps and causal evidence across all four decisions. 07/F9 and Phase 3 remain gated.
 
+
+
+## Active 06-A2 — causal transmission of submarine bed and tectonic deformation (12 December 2026)
+
+Baseline report 3863d9f, program c179539ac4284f347db52cb7e380f991acf5e5fa. C3 remains default; finite-contact 06-A is a verified but unadopted experiment. All three CI runs 48965669090, 48965669078, 48965669188 independently confirmed successful on c179539. Author decisions §9 unchanged. No new author decision required for bounded diagnosis.
+
+Read AGENTS.md, PLANS.md, context map, authorial vision, evolution protocol, FOUNDATION_MAINLAND_MORPHOLOGY.md and review/mainland/PLAN.md. Reuse existing evidence; do not repeat the finite-contact hypothesis as a new correction.
+
+1. Trace exact dependency graph and algebra of initial bed, uplift, pressure, fault/ridge/arc/unloading, base mass and final relief. Identify shared primitive contributions and their effective gains, distinguishing intentional physical response from repeated use of derived signals. Quantify local and spatial effects; do not equate correlation or duplicate appearance with erroneous double counting. Keep Phase 1 tectonic pressure distinct from Phase 2 environmental pressure.
+2. On four atlas seeds and existing failed controls, compare C3 and finite-contact with fixed seed/bed/motion and controlled interventions on primitive sources and transmission edges. Include unclipped bodies and separately report frame-clipped ones; no edge suppression or changes to world boundary conditions. Reconstruct field contributions and test zero/restore and independent source responses. Predeclare a small fresh stratified cohort before experiments. Use existing morphology metrics and actual aligned stage maps; report pair loss separately, never zero IoU for absent pair.
+3. Only if evidence establishes a causal defect and defensible correction, implement a minimal opt-in versioned transmission candidate, keeping all three existing versions reproducible. Preserve measurable inherited submarine bed, distinct deformation mechanisms, conservative crust response, independent water inventory, downstream terrain-before-routes and Phase 2 causal binding. Do not simply remove a term, amplify bed, tune weights to target shapes/admission, add noise, change plate layout or introduce a new physical law without justification. If attribution is insufficient, report the exact missing mechanism and stop for review. Along-contact variability and plate partition geometry remain separate hypotheses, not simultaneous changes.
+4. Bounded first gate: focused deterministic tests, four atlas worlds, prior failed controls, fresh cohort and before/after maps. Check physical/contract integrity, mandatory geography and strict replay; report changes in eligibility without optimizing it. Do not run full 429-world/37-search matrix yet unless separately authorized in next milestone; no candidate adoption. If focused evidence supports improvement, queue 06-A3 full regression/adoption review with pinned candidate, 429 prior first attempts, 37 requests, fresh holdout, legacy49/34, C3 replacement controls, browser/runtime and CI. If not, report failure and retain C3.
+5. Produce FOUNDATION_MAINLAND_TRANSMISSION.md, reproducible stage/intervention ledger and focused comparative atlas. Inspect rendered maps, commit focused results and update state/checklist/queue. Do not advance 06-B/C/D, F8/F9 or Phase 3.
 
