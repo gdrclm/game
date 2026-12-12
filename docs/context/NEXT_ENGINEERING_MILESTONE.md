@@ -1,4 +1,10 @@
-# 06-A2-B · bounded diagnosis complete, physical source decision open
+# 06-A2-C · isolated equilibrium tested, independent scale unresolved
+
+[06-A2-C equilibrium research](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Contract and units](review/columns/CONTRACT.md) · [Atlas](review/columns/atlas.pdf) · [Reproduction](review/columns/README.md)
+
+Hold integration for an [author decision](AUTHOR_REVIEW_QUEUE.md) on the initial source and its vertical reference. An equivalent buoyancy anomaly requires an independent amplitude. Explicit columns also require a thickness scale and density ratios. No experimental generator added. Keep C3 canonical, defer 06-A3 and preserve all existing gates. The Active 06-A2-C section below records the authorized research scope.
+
+## 06-A2-B · prior diagnosis and source decision
 
 [06-A2-B diagnosis](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) · [Aligned atlas](review/broad/atlas.pdf) · [Source ledger and reproduction](review/broad/README.md)
 

@@ -131,3 +131,15 @@ Bounded diagnosis of existing broad submarine support was authorized. No author 
 AUTHOR, 2026-12-12: «Исследовать совместную модель унаследованной геологической структуры и условного физического равновесия коры».
 
 Active 06-A2-C. Approval is for research, not a particular law, parameter range, mandatory emergence without current tectonics, or candidate adoption. Preserve all four existing versions, C3 default, approved geography and gameplay thresholds, independent water inventory and fail-closed retry. No land-first construction, quotas, arbitrary elevation bonuses or calibration against admission. No new epochs asserted as actual history. Return only for consequential unresolved law/scale choices or new evidence.
+
+### 06-A2-C · исходное состояние и вертикальная шкала · решение открыто
+
+[Доказательство](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Контракт](review/columns/CONTRACT.md) · [Атлас](review/columns/atlas.pdf). Измерение высоты и запаса воды не различает столбы разной массы. Их реакция на одинаковое утолщение различается вдвое в аналитическом примере. У геометрии q нет независимой шкалы плавучести.
+
+Какую величину допустимо ввести как исходное физическое данное и на какой независимый эталон опереться?
+
+- Для статической опоры достаточно приведённой аномалии плавучести в единицах V1 с обоснованным контрастом относительно глубины эталонной впадины H и происхождением связных областей. Толщина и плотность останутся неизвестными.
+- Для реакции на утолщение предпочтителен явный столб. Нужны основание для T₀/H, диапазон относительных толщин доменов, отношения плотностей и решение о пассивной или нагружающей воде.
+- Если независимого эталона нет, сохранить ограничение C3 и открытый вопрос морфологии.
+
+Физические параметры стенда не предложены для канона. Утверждение направления исследования в §10 сохраняется. Интеграция и 06-A3 отложены.

@@ -1,8 +1,12 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A2-B diagnosis](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) · [Aligned atlas](review/broad/atlas.pdf) · [Source ledger and reproduction](review/broad/README.md)
+**Current checkpoint · 12 December 2026.** [06-A2-C equilibrium research](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md) · [Contract and units](review/columns/CONTRACT.md) · [Atlas](review/columns/atlas.pdf) · [Reproduction](review/columns/README.md)
 
-Program `bc2e718` remains unchanged. The six controls retain broad spatial variation without contact forcing. Their entire pre-volcanic background stays submerged at the original inventory. Material affinity supplies no calibrated column height. No new model or 06-A3 launch. C3 remains canonical. [Author choice](AUTHOR_REVIEW_QUEUE.md) pending.
+The bounded column prototype passed 12 analytical groups. Reversing plate velocities on six inputs preserves the unforced background and changes the active response. Different masses produce identical surfaces and water depths. V1 provides no independent inherited buoyancy scale. Integration is on hold for the [author’s source and scale decision](AUTHOR_REVIEW_QUEUE.md). No runtime change from `bc2e718`. C3 remains canonical. No 06-A3.
+
+**Prior checkpoint.** [06-A2-B diagnosis](FOUNDATION_BROAD_SUBMARINE_SUPPORT.md) · [Aligned atlas](review/broad/atlas.pdf) · [Source ledger and reproduction](review/broad/README.md)
+
+Program `bc2e718` remains unchanged. The six controls retain broad spatial variation without contact forcing. Their entire pre-volcanic background stays submerged at the original inventory. Material affinity supplies no calibrated column height. No new model or 06-A3 launch. C3 remains canonical. Joint research was subsequently authorized in [§10](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md).
 
 **Prior checkpoint.** [06-A2 transmission](FOUNDATION_MAINLAND_TRANSMISSION.md) · [Comparative atlas](review/transmission/atlas.pdf) · [Replay and interventions](review/transmission/README.md)
 

@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-B diagnosis.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-C bounded prototype.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -156,7 +156,9 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 ## 06-A2-C
 
-- [ ] Define source ownership, inherited state, reference column, units and justified scale.
-- [ ] Derive joint law without duplicate contributions; isolated analytical tests.
-- [ ] Bounded opt-in integration only if justified; report blockers otherwise.
+- [x] Define the inherited state, deterministic keys, units, reference column and admissible domain in the [research contract](review/columns/CONTRACT.md).
+- [x] Verify local equilibrium, water loading, mass accounting and negative cases in [12 test groups](review/columns/fixtures.json).
+- [x] Reuse 138 archive records and isolate current motion at fixed background on [six inputs](review/columns/motion.json).
+- [x] Document the [scale ambiguity and alternatives](FOUNDATION_INHERITED_CRUST_EQUILIBRIUM.md). No integrated candidate.
+- [ ] Obtain an independent basis for inherited contrast and its scale before integration. [Author queue](AUTHOR_REVIEW_QUEUE.md)
 - [ ] Full regression and adoption remain gated.
