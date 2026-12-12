@@ -91,3 +91,9 @@ C3 adoption verified; no further author decision on 3224355349. 05-E2 verified t
 ## Active 06 review packet
 
 Prepare actual visual/causal evidence per NEXT_ENGINEERING_MILESTONE.md. Selection currently stops on verified gameplay-contract rejection as well as technical failures; 15/16 fresh requests succeeded. Ask author whether separately proven gameplay-suitability rejections should permit next seed, without waiving any threshold or allowing integrity/unknown failures. No policy change inferred.
+
+## Resolved selection policy — 12 December 2026
+
+AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
+
+Approved target policy, not yet implemented: retry independently evidenced gameplay-suitability rejection as well as verified geographic rejection. All thresholds and strict replay remain unchanged. Every failing predicate must be classified from typed measured evidence; integrity, execution, unknown, unclassified or missing evidence take terminal precedence even when geography or gameplay also fails. No blanket retry for Phase 1/2 or design validators. Preserve original negative controls and legacy versions. Prior question resolved; do not ask again. Only new concrete ambiguities in predicate classification require review. 06 queued after 05-E2-B.

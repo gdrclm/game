@@ -134,3 +134,9 @@ C3 retained all physical hashes and strict outcomes over 381 known seeds. Of 214
 ## Active 06
 
 Prepare author-facing evidence and visual review; selection remains fail-closed on independent gameplay contract failures pending explicit policy decision. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Active 05-E2-B — 12 December 2026
+
+AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
+
+Approved target policy, not yet implemented: retry independently evidenced gameplay-suitability rejection as well as verified geographic rejection. All thresholds and strict replay remain unchanged. Every failing predicate must be classified from typed measured evidence; integrity, execution, unknown, unclassified or missing evidence take terminal precedence even when geography or gameplay also fails. No blanket retry for Phase 1/2 or design validators. Preserve original negative controls and legacy versions. 05-E2 baseline verified; implementation pending. 06 queued after verification. [Plan](NEXT_ENGINEERING_MILESTONE.md).

@@ -119,3 +119,10 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] 05-E2 verified on dd56b30; both CI workflows passed.
 - [ ] Prepare aligned actual maps, causal witnesses and author review packet; no inferred acceptance.
 - [ ] Resolve any explicit selection retry-policy decision before changing fail-closed behavior.
+
+## 05-E2-B gameplay retry
+
+- [x] Author approved evidence-backed gameplay retry, unchanged thresholds and terminal technical/unknown/unclassified errors.
+- [ ] Predicate evidence classification and versioned selection/resume policy.
+- [ ] Mixed-failure precedence, replay 397 seeds, selection cohorts, fresh holdout and CI.
+- [ ] Resume 06 after verified implementation.

@@ -89,3 +89,9 @@ The old sorted summary gap is retained as diagnostic, not a standalone rejection
 AUTHOR, 2026-12-06: «Допустить обоснованный отказ 3224355349, сохранить порог 0,30, независимую физику, исходный seed и равноценное положительное покрытие».
 
 This explicitly supersedes the earlier seed-specific mandatory strict-export obligation for the independent C3 version only. Preserve legacy successful replay, original seed and measured causal assertions; expect the evidenced Phase 1 gameplay-suitability rejection (0.28812853676745054 < 0.30), not physical ineligibility or technical failure. Add equivalent eligible positive coverage of measured strategic passages, distinct closure effects and strict export. No threshold, geography, other gameplay or integrity gate changes; no blanket permission to reclassify other failures or retry them. Technical adoption is verified on `e7f65aa`. [Calibration §7](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) · [Measured adoption](FOUNDATION_C3_ADOPTION.md).
+
+## Author decision — selection retry policy (2026-12-12)
+
+AUTHOR, 2026-12-12: «Продолжать поиск при доказанной игровой непригодности, сохраняя все пороги и обязательную остановку при технических, неизвестных и неклассифицированных ошибках».
+
+Approved target policy, not yet implemented: retry independently evidenced gameplay-suitability rejection as well as verified geographic rejection. All thresholds and strict replay remain unchanged. Every failing predicate must be classified from typed measured evidence; integrity, execution, unknown, unclassified or missing evidence take terminal precedence even when geography or gameplay also fails. No blanket retry for Phase 1/2 or design validators. Preserve original negative controls and legacy versions.
