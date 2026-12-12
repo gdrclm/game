@@ -146,3 +146,9 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] [06-A2](FOUNDATION_MAINLAND_TRANSMISSION.md) trace source transmission, test amplitude loss and isolate the opt-in correction on 13 inputs. [Atlas](review/transmission/atlas.pdf) and [ledger](review/transmission/README.md).
 - [ ] Resolve the collapse of broad relief outside the narrow contact loads. Joint admission is 0/13. Keep both experiments opt-in.
 - [ ] 06-A3 full regression and adoption review only after focused evidence.
+
+## 06-A2-B
+
+- [ ] Audit independent broad substrate sources and scale, isolate from contact load.
+- [ ] Focused candidate only if justified; otherwise report missing physical source and author choice.
+- [ ] Full regression remains deferred; no adoption of ridge-load candidate.

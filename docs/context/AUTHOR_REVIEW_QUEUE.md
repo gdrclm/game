@@ -117,3 +117,7 @@ No new author choice required for bounded source-transmission diagnosis. C3 defa
 ### 06-A2 result · 12 December 2026
 
 [Evidence](FOUNDATION_MAINLAND_TRANSMISSION.md) and [maps](review/transmission/atlas.pdf). Withhold adoption. The orientation error is isolated but correcting amplitude alone loses both interior controls and all joint admissions. The unresolved engineering question is what physically supports large bodies beyond the immediate ridge. No change to author thresholds or mandate. No 06-A3 recommendation on this variant.
+
+## 06-A2-B boundary
+
+Bounded diagnosis of existing broad submarine support is next. No author approval of new thickness, density, elevation law or coefficient. Stop for consequential choice if existing sources cannot support a justified mechanism. No full matrices or adoption yet.

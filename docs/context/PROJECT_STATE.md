@@ -170,3 +170,7 @@ No final physical acceptance. Preserve approved thresholds, independent submarin
 ## 06-A2 focused result
 
 The bed signal is measurable. Halving the local ridge amplitude leaves both older carriers unchanged downstream. The new reader restores that sensitivity, but the large bodies already disappear before marine abrasion. The remaining problem is independent support for broad relief away from narrow contact belts. No scientific or author basis for rescaling the bed. The tested paths and limitations are in the [report](FOUNDATION_MAINLAND_TRANSMISSION.md). Only bounded local tests were run for this program.
+
+## Active 06-A2-B
+
+Investigate independent broad submarine support versus narrow contact deformation. No justified broad support mechanism established yet. C3 canonical, both experimental versions retained. Full matrices and CI deferred. [Plan](NEXT_ENGINEERING_MILESTONE.md).
