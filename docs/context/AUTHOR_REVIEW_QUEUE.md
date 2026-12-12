@@ -108,4 +108,4 @@ AUTHOR, 2026-12-12:
 
 No final physical acceptance. Preserve approved thresholds, independent submarine-first causality, measured-suitability-v1 fail-closed policy and strict historical replay. No new size/origin quotas, arbitrary visual noise, forced water autonomy, new ecology or Phase 3. New physical candidates must have explicit version identity; keep C3 and legacy replay unchanged until separate verified adoption. Numerical shape metrics are diagnostic, not new author gates.
 
-Active 06-A; subsequent 06-B/C/D and 06-R queued. Do not ask the same four questions again before new evidence.
+[06-A results](FOUNDATION_MAINLAND_MORPHOLOGY.md) and [atlas](review/mainland/atlas.pdf) on `c179539`. The false 100-cell diagonal on 1541067307 is explained and corrected experimentally. On 2027109451 the pair disappears. Repetition and clipping remain material blockers. No adoption recommended or inferred from higher admission rates. Keep 06-B/C/D and 06-R queued. The original four decisions stand.

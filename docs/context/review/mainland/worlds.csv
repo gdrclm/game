@@ -1,0 +1,859 @@
+seed,sample,version,strict,geography,status,bodies,supported,mountains,passages,shaped,landed,connected,maxIoU64,geographyReasons,strictFailure
+0,prior,worldgen-v1-c3,0,0,geographic,1,1,3,7,51,51,51,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+0,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,3,11,67,67,67,0.5082781456953642,,
+1,prior,worldgen-v1-c3,1,0,geographic,2,0,5,17,46,46,46,0.29102948131798834,connected_continental_support,
+1,prior,worldgen-v1-06a-finite-contact,1,1,accepted,4,2,5,12,52,52,32,0.8590878148400273,,
+2,prior,worldgen-v1-c3,1,0,geographic,2,0,1,10,45,45,45,0.36621126291236256,connected_continental_support,
+2,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,1,8,53,53,53,0.49954254345837146,connected_continental_support,
+42,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,2,4,1,0,0,0,0.49680482015702027,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+42,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,9,56,56,44,0.37223710649698594,connected_continental_support,
+137,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,1,3,0,0,0,0,,continent_count|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+137,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,10,51,51,47,0.37986192961778076,connected_continental_support,
+2026,prior,worldgen-v1-c3,1,0,geographic,2,1,2,6,48,48,48,0.3889265154080596,connected_continental_support,
+2026,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,13,46,46,46,0.2799562568348696,,
+73537,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,2,7,3,0,0,0,0.3040012753068707,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+73537,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,12,47,47,47,0.25313743495561675,connected_continental_support,
+2856344,prior,worldgen-v1-c3,1,0,geographic,2,1,5,12,49,49,49,0.3628200864649152,connected_continental_support,
+2856344,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,5,39,39,25,0.6025063638143724,connected_continental_support|marine_connectivity,
+4091667,prior,worldgen-v1-c3,1,0,geographic,2,1,1,16,68,68,68,0.4426835710512414,connected_continental_support,
+4091667,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,1,12,76,76,63,0.8509724106739032,,
+4194307,prior,worldgen-v1-c3,0,0,geographic,1,0,3,3,31,31,31,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4194307,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,14,63,63,63,0.417559626685102,connected_continental_support,
+16908799,prior,worldgen-v1-c3,1,0,geographic,2,1,8,11,48,48,48,0.3463687150837989,connected_continental_support,
+16908799,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,8,13,78,78,78,0.476473769605192,connected_continental_support,
+40681987,prior,worldgen-v1-c3,1,0,geographic,2,1,5,5,24,24,24,0.38381112984822935,connected_continental_support|island_capacity,
+40681987,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,9,98,98,77,0.5729667371659296,connected_continental_support,
+45391153,prior,worldgen-v1-c3,1,0,geographic,2,1,4,5,45,45,45,0.30106332328201874,connected_continental_support,
+45391153,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,11,73,73,73,0.25517558656647754,connected_continental_support,
+53084714,prior,worldgen-v1-c3,0,0,geographic,1,0,5,5,34,34,34,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+53084714,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,13,52,52,52,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+64847321,prior,worldgen-v1-c3,0,0,geographic,1,1,2,11,56,56,56,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+64847321,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,17,56,56,40,0.8544590312358533,connected_continental_support,
+76598953,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,3,1,0,0,0,0.2547848721482162,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+76598953,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,4,58,58,58,0.3489634748272458,connected_continental_support,
+82211472,prior,worldgen-v1-c3,0,0,geographic,1,1,2,12,49,49,49,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+82211472,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,15,68,68,41,0.2983653388351055,connected_continental_support,
+86978015,prior,worldgen-v1-c3,1,0,geographic,2,0,4,8,43,43,43,0.35445970544431576,connected_continental_support,
+86978015,prior,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,2,0,4,9,52,52,32,0.3847583643122677,connected_continental_support,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+121476770,prior,worldgen-v1-c3,1,0,geographic,2,1,3,14,91,91,91,0.3558648111332008,connected_continental_support,
+121476770,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,10,90,90,90,0.5023835716905024,connected_continental_support,
+137120629,prior,worldgen-v1-c3,0,0,geographic,1,0,6,9,48,48,48,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+137120629,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,6,4,29,29,29,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+158928527,prior,worldgen-v1-c3,0,0,geographic,1,0,3,10,52,52,52,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+158928527,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,3,17,50,50,50,0.7070222963117316,connected_continental_support,
+165891649,prior,worldgen-v1-c3,0,0,geographic,1,1,3,10,46,46,46,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+165891649,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,16,50,50,50,0.8132476739034116,,
+174804289,prior,worldgen-v1-c3,1,0,geographic,2,1,2,3,41,41,41,0.5699769938650306,connected_continental_support,
+174804289,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,11,78,78,78,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+180816365,prior,worldgen-v1-c3,0,0,geographic,1,1,5,15,67,67,67,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+180816365,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,15,84,84,84,0.5250418916402905,connected_continental_support,
+206998703,prior,worldgen-v1-c3,0,0,retryable_gameplay,3,2,2,1,0,0,0,0.7167399958097632,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+206998703,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,2,4,55,55,55,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+221373288,prior,worldgen-v1-c3,1,0,geographic,2,1,3,10,39,39,39,0.33398533007334963,connected_continental_support,
+221373288,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,12,62,62,62,0.3223981900452489,connected_continental_support,
+265082804,prior,worldgen-v1-c3,1,0,geographic,2,1,2,9,50,50,50,0.7832244008714597,connected_continental_support,
+265082804,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,2,6,73,73,73,0.6134884638138435,connected_continental_support,
+271828183,prior,worldgen-v1-c3,0,0,geographic,1,1,1,14,90,90,90,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+271828183,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,4,57,57,57,0.4583629893238434,connected_continental_support,
+293174010,prior,worldgen-v1-c3,1,0,geographic,2,0,3,8,54,54,54,0.5994539781591264,connected_continental_support,
+293174010,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,17,67,67,67,0.7756340776067635,connected_continental_support,
+294892020,prior,worldgen-v1-c3,1,0,geographic,2,0,8,12,73,73,73,0.306531066264103,connected_continental_support,
+294892020,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,7,12,75,75,75,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+296814581,prior,worldgen-v1-c3,0,0,geographic,1,0,7,7,42,42,42,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+296814581,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,9,67,67,67,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+318092342,prior,worldgen-v1-c3,0,0,geographic,1,0,8,5,20,20,20,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+318092342,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,8,9,52,52,52,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+318513630,prior,worldgen-v1-c3,0,0,geographic,1,0,2,4,45,45,45,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+318513630,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,2,11,53,53,38,0.8070136744596383,connected_continental_support,
+359393571,prior,worldgen-v1-c3,1,1,accepted,3,2,4,17,66,66,66,0.5392433653303218,,
+359393571,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,9,50,50,50,0.7275607180570222,,
+361873626,prior,worldgen-v1-c3,1,0,geographic,2,0,5,14,63,63,63,0.44522843535014994,connected_continental_support,
+361873626,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,9,97,97,78,0.3874957641477465,connected_continental_support,
+383299950,prior,worldgen-v1-c3,0,0,geographic,1,1,3,10,83,83,83,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+383299950,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,13,108,108,108,0.6379275855171034,connected_continental_support,
+402824157,prior,worldgen-v1-c3,1,0,geographic,2,1,3,10,82,82,82,0.2773881876266168,connected_continental_support,
+402824157,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,12,56,56,35,0.4093416063426405,connected_continental_support,
+406479959,prior,worldgen-v1-c3,1,0,geographic,3,1,3,9,30,30,30,0.7623038899634644,connected_continental_support,
+406479959,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,17,48,48,48,0.7575107296137339,connected_continental_support,
+419180565,prior,worldgen-v1-c3,1,0,geographic,2,0,2,5,41,41,41,0.4472708002119767,connected_continental_support,
+419180565,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,2,8,38,38,38,0.7935639229422067,connected_continental_support,
+422095321,prior,worldgen-v1-c3,1,0,geographic,2,1,5,3,37,37,37,0.5598095238095238,connected_continental_support,
+422095321,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,12,47,47,35,0.3980565973406069,connected_continental_support,
+424999842,prior,worldgen-v1-c3,1,0,geographic,3,1,2,13,87,87,87,0.7551938316556007,connected_continental_support,
+424999842,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,14,84,84,84,0.31814522621156016,connected_continental_support,
+431569505,prior,worldgen-v1-c3,1,0,geographic,2,1,4,8,33,33,33,0.20038111990618587,connected_continental_support,
+431569505,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,5,50,50,34,0.6230906566157508,,
+443909069,prior,worldgen-v1-c3,0,0,geographic,1,1,5,4,29,29,29,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+443909069,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,6,46,46,46,0.354683879510096,connected_continental_support,
+453639656,prior,worldgen-v1-c3,1,0,geographic,2,0,2,11,37,37,37,0.2454434993924666,connected_continental_support,
+453639656,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,11,55,55,55,0.5664563013960604,connected_continental_support,
+470489295,prior,worldgen-v1-c3,1,0,geographic,2,1,2,20,70,70,70,0.8389050931119587,connected_continental_support,
+470489295,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,8,63,63,63,0.8360986547085202,connected_continental_support,
+532213186,prior,worldgen-v1-c3,1,0,geographic,2,0,3,8,39,39,39,0.3403141361256545,connected_continental_support,
+532213186,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,2,15,67,67,50,0.6498289394244314,connected_continental_support,
+549004743,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,59,59,59,0.5000915918666422,connected_continental_support,
+549004743,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,9,42,42,42,0.5249627421758569,connected_continental_support,
+560997137,prior,worldgen-v1-c3,1,0,geographic,2,0,1,8,76,76,76,0.3803908355795148,connected_continental_support,
+560997137,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,1,6,58,58,58,0.42613537497824955,connected_continental_support,
+574742964,prior,worldgen-v1-c3,0,0,geographic,1,0,2,9,33,33,33,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+574742964,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,2,39,38,38,0.3138732959101844,connected_continental_support,
+591707749,prior,worldgen-v1-c3,0,0,geographic,1,0,4,10,50,50,50,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+591707749,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,9,73,73,73,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+592772009,prior,worldgen-v1-c3,1,1,accepted,2,2,2,10,66,66,66,0.4132388524023505,,
+592772009,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,2,15,72,72,72,0.754708904109589,,
+624031623,prior,worldgen-v1-c3,1,0,geographic,2,0,4,10,61,61,61,0.2990491283676704,connected_continental_support,
+624031623,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,2,12,110,110,110,0.7204707860445565,,
+640306144,prior,worldgen-v1-c3,1,0,geographic,2,1,4,14,60,60,60,0.2345679012345679,connected_continental_support,
+640306144,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,17,72,72,72,0.28793103448275864,connected_continental_support,
+650818254,prior,worldgen-v1-c3,1,1,accepted,2,2,6,8,64,64,64,0.37552459291589724,,
+650818254,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,13,76,76,76,0.30562191431756647,,
+650853426,prior,worldgen-v1-c3,0,0,geographic,1,0,1,6,67,67,67,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+650853426,prior,worldgen-v1-06a-finite-contact,0,0,geographic,0,0,1,16,110,110,110,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+684347148,prior,worldgen-v1-c3,1,0,geographic,2,0,4,2,24,24,24,0.5863874345549738,connected_continental_support|island_capacity,
+684347148,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,11,49,49,49,0.4745945945945946,connected_continental_support,
+698377633,prior,worldgen-v1-c3,1,0,geographic,2,1,6,4,30,30,30,0.4982642061026859,connected_continental_support,
+698377633,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,7,10,63,63,63,0.37083542608404485,connected_continental_support,
+725548890,prior,worldgen-v1-c3,1,0,geographic,2,1,4,9,51,51,51,0.279375,connected_continental_support,
+725548890,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,5,60,60,60,0.2759265026471504,connected_continental_support,
+733570811,prior,worldgen-v1-c3,1,0,geographic,2,1,4,17,57,57,57,0.4831399564902103,connected_continental_support,
+733570811,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,16,56,56,56,0.28481905060316465,connected_continental_support,
+764294789,prior,worldgen-v1-c3,0,0,geographic,1,1,3,10,68,68,68,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+764294789,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,17,65,65,65,0.6478278358809332,connected_continental_support,
+772555018,prior,worldgen-v1-c3,0,0,geographic,1,1,6,3,30,30,30,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+772555018,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,7,42,42,42,0.41185593658452524,,
+792866484,prior,worldgen-v1-c3,1,0,geographic,2,1,5,18,61,61,61,0.44988469043817636,connected_continental_support,
+792866484,prior,worldgen-v1-06a-finite-contact,1,0,geographic,4,1,5,9,47,47,47,0.8014511873350924,connected_continental_support,
+800258958,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,0,5,1,0,0,0,0.3887571960717914,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+800258958,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,6,39,39,39,0.3810246039770812,connected_continental_support,
+801384629,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,5,2,0,0,0,0.3849139385757678,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+801384629,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,9,47,47,47,0.864797081623347,connected_continental_support,
+813476365,prior,worldgen-v1-c3,1,0,geographic,2,1,6,19,64,64,64,0.5900621118012422,connected_continental_support,
+813476365,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,22,95,95,95,0.4749729924378826,connected_continental_support,
+822318635,prior,worldgen-v1-c3,1,0,geographic,2,1,5,7,28,28,28,0.3085887611749681,connected_continental_support|island_capacity,
+822318635,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,5,9,46,46,35,0.8279785809906292,,
+854949540,prior,worldgen-v1-c3,0,1,retryable_gameplay,2,2,1,8,49,49,49,0.7874427730542839,,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+854949540,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,1,9,49,49,49,0.8976140838545286,,
+874484998,prior,worldgen-v1-c3,1,0,geographic,2,1,5,2,23,23,12,0.3591105210753402,connected_continental_support|island_capacity|marine_connectivity,
+874484998,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,5,42,42,34,0.43209660483024154,connected_continental_support,
+875777636,prior,worldgen-v1-c3,0,0,geographic,1,0,1,9,49,49,49,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+875777636,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,13,61,61,61,0.40322304131664666,connected_continental_support,
+883547113,prior,worldgen-v1-c3,1,0,geographic,2,1,6,10,49,49,49,0.41767554479418884,connected_continental_support,
+883547113,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,6,10,57,57,57,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+884422869,prior,worldgen-v1-c3,0,0,geographic,1,1,2,4,56,56,56,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+884422869,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,2,15,70,70,70,0.7285986049461002,,
+894213317,prior,worldgen-v1-c3,1,0,geographic,2,0,4,6,30,30,30,0.34390404206375286,connected_continental_support,
+894213317,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,6,52,52,52,0.35868482231816673,connected_continental_support,
+936124867,prior,worldgen-v1-c3,1,0,geographic,2,1,5,11,80,80,80,0.39605643379228284,connected_continental_support,
+936124867,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,13,78,78,78,0.3621549717326239,connected_continental_support,
+942779331,prior,worldgen-v1-c3,0,0,geographic,1,0,5,7,34,34,34,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+942779331,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,9,50,50,38,0.8814882866329812,,
+958614127,prior,worldgen-v1-c3,1,0,geographic,2,1,2,9,48,48,48,0.5623928367308059,connected_continental_support,
+958614127,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,6,39,39,39,0.16337828246983677,connected_continental_support,
+974163850,prior,worldgen-v1-c3,0,0,geographic,1,0,2,9,44,44,44,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+974163850,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,6,52,52,46,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+981738812,prior,worldgen-v1-c3,1,0,geographic,2,2,4,4,27,27,27,0.3457744163104242,island_capacity,
+981738812,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,2,4,4,22,22,22,0.28173423070903114,island_capacity,
+984796669,prior,worldgen-v1-c3,1,0,geographic,2,1,6,13,43,43,43,0.6578254707430654,connected_continental_support,
+984796669,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,9,60,60,60,0.791602886507763,connected_continental_support,
+987930401,prior,worldgen-v1-c3,0,0,geographic,1,1,2,14,105,105,105,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+987930401,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,15,113,113,113,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1001386142,prior,worldgen-v1-c3,0,0,geographic,1,0,4,11,83,83,42,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1001386142,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,4,49,49,49,0.31928582917806014,connected_continental_support,
+1007421140,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,0,2,1,24,24,24,0.4015397775876818,connected_continental_support|island_capacity,[worldgen/foundation] phase1: Invalid Phase 1 handoff.
+1007421140,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,17,51,51,40,0.36377270454924177,connected_continental_support,
+1054323503,prior,worldgen-v1-c3,1,0,geographic,2,0,4,8,33,33,33,0.412840869865378,connected_continental_support,
+1054323503,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,12,49,49,47,0.6127634429781367,connected_continental_support,
+1085152882,prior,worldgen-v1-c3,0,0,geographic,1,0,3,9,33,33,33,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1085152882,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,6,36,36,36,0.39095699473057965,connected_continental_support,
+1099759953,prior,worldgen-v1-c3,0,0,geographic,1,0,4,5,48,48,48,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1099759953,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,11,84,84,84,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1122193213,prior,worldgen-v1-c3,1,0,geographic,2,1,4,18,55,55,55,0.42208355000866704,connected_continental_support,
+1122193213,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,6,50,50,31,0.42986741102581993,connected_continental_support,
+1136811783,prior,worldgen-v1-c3,1,0,geographic,2,0,5,7,25,25,25,0.30356574339382364,connected_continental_support|island_capacity,
+1136811783,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,5,15,60,60,60,0.6459003215434084,connected_continental_support,
+1139020259,prior,worldgen-v1-c3,1,1,accepted,2,2,5,5,31,31,31,0.40013679890560877,,
+1139020259,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,5,5,40,40,40,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1148112788,prior,worldgen-v1-c3,0,0,geographic,1,1,3,5,44,44,44,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1148112788,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,14,50,50,50,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1168653571,prior,worldgen-v1-c3,1,1,accepted,2,2,1,8,40,40,40,0.21853614995537043,,
+1168653571,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,1,12,86,86,86,0.9025069637883009,,
+1217359681,prior,worldgen-v1-c3,0,0,geographic,1,0,4,15,65,65,65,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1217359681,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,13,66,66,66,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1240171611,prior,worldgen-v1-c3,1,0,geographic,2,0,5,11,100,100,100,0.2564810553765915,connected_continental_support,
+1240171611,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,18,130,130,130,0.5475471698113208,connected_continental_support,
+1254763619,prior,worldgen-v1-c3,1,0,geographic,2,0,6,6,49,49,49,0.36378765185555,connected_continental_support,
+1254763619,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,16,125,125,125,0.531986531986532,connected_continental_support,
+1258291229,prior,worldgen-v1-c3,1,0,geographic,2,1,5,12,54,54,54,0.48737511353315166,connected_continental_support,
+1258291229,prior,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,2,0,5,8,62,62,62,0.4316157205240175,connected_continental_support,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+1267638948,prior,worldgen-v1-c3,0,0,geographic,1,0,6,8,34,34,34,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1267638948,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,8,40,40,34,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1268840307,prior,worldgen-v1-c3,1,0,geographic,2,2,3,4,26,26,26,0.4942423688539572,island_capacity,
+1268840307,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,7,70,70,70,0.4038065843621399,,
+1289932853,prior,worldgen-v1-c3,1,0,geographic,2,0,3,4,65,65,34,0.2609632251115556,connected_continental_support,
+1289932853,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,14,96,96,80,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1303302615,prior,worldgen-v1-c3,0,0,geographic,1,1,3,17,63,63,63,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1303302615,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,11,73,73,73,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1304039239,prior,worldgen-v1-c3,0,0,geographic,1,0,3,3,22,22,22,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1304039239,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,5,37,37,37,0.32444228903976724,connected_continental_support,
+1334643277,prior,worldgen-v1-c3,1,0,geographic,3,1,4,8,49,49,49,0.5139530585843651,connected_continental_support,
+1334643277,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,13,68,68,68,0.7805302042590179,connected_continental_support,
+1342059918,prior,worldgen-v1-c3,1,0,geographic,3,0,6,14,53,53,53,0.7127948236276351,connected_continental_support,
+1342059918,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,13,89,89,75,0.33425639354943804,connected_continental_support,
+1353719581,prior,worldgen-v1-c3,1,0,geographic,2,1,1,10,91,91,91,0.5032127776757849,connected_continental_support,
+1353719581,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,14,82,82,82,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1358964323,prior,worldgen-v1-c3,0,0,geographic,1,0,3,8,41,41,41,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1358964323,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,2,11,45,45,45,0.47407274036730285,,
+1399232894,prior,worldgen-v1-c3,1,1,accepted,2,2,6,9,49,49,49,0.4161909704203425,,
+1399232894,prior,worldgen-v1-06a-finite-contact,0,1,retryable_gameplay,2,2,6,6,34,34,34,0.288727959697733,,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+1431655765,prior,worldgen-v1-c3,0,0,geographic,1,1,1,9,65,65,65,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1431655765,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,12,85,85,85,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1440108742,prior,worldgen-v1-c3,0,0,retryable_gameplay,3,1,4,1,0,0,0,0.8035203520352036,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+1440108742,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,3,29,29,21,0.445679012345679,connected_continental_support|island_capacity|marine_connectivity,
+1440166579,prior,worldgen-v1-c3,1,0,geographic,2,1,6,8,43,43,43,0.7576733204550332,connected_continental_support,
+1440166579,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,4,53,53,53,0.5612497618594018,connected_continental_support,
+1441413188,prior,worldgen-v1-c3,1,0,geographic,2,1,3,17,75,75,75,0.5066152149944874,connected_continental_support,
+1441413188,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,4,57,57,57,0.18277705533882388,connected_continental_support,
+1444802095,prior,worldgen-v1-c3,1,0,geographic,2,0,5,8,44,44,44,0.4928909952606635,connected_continental_support,
+1444802095,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,14,56,56,56,0.571401188422465,connected_continental_support,
+1500333434,prior,worldgen-v1-c3,1,0,geographic,2,1,1,2,38,38,38,0.5155497963717142,connected_continental_support,
+1500333434,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,11,70,70,70,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1536241709,prior,worldgen-v1-c3,0,0,geographic,1,0,4,3,53,53,53,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1536241709,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,17,58,58,58,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1538734517,prior,worldgen-v1-c3,0,0,geographic,1,0,3,11,47,47,47,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1538734517,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,10,68,68,68,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1541067307,prior,worldgen-v1-c3,1,1,accepted,2,2,6,14,59,59,59,0.39117147707979627,,
+1541067307,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,18,58,58,58,0.2569806689168457,connected_continental_support,
+1545735428,prior,worldgen-v1-c3,0,0,geographic,1,1,3,7,34,34,34,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1545735428,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,9,27,27,27,0.35009035649745357,connected_continental_support|island_capacity,
+1562111381,prior,worldgen-v1-c3,0,0,geographic,1,1,1,11,58,58,58,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1562111381,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,1,17,83,83,83,0.770194384449244,,
+1565656776,prior,worldgen-v1-c3,1,0,geographic,2,1,1,10,31,31,31,0.3810246039770812,connected_continental_support,
+1565656776,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,10,62,62,46,0.42287003296893977,connected_continental_support,
+1570073644,prior,worldgen-v1-c3,1,0,geographic,3,1,5,9,37,37,37,0.5942846034214619,connected_continental_support,
+1570073644,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,3,53,53,38,0.6126746703404842,connected_continental_support,
+1582722719,prior,worldgen-v1-c3,1,1,accepted,2,2,2,18,47,47,47,0.46518704134598177,,
+1582722719,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,14,69,69,69,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1605633226,prior,worldgen-v1-c3,1,1,accepted,2,2,3,7,44,44,44,0.33555953738393873,,
+1605633226,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,8,54,54,54,0.2804630064132645,,
+1625188128,prior,worldgen-v1-c3,0,0,geographic,1,0,5,3,17,17,11,,continent_count|connected_continental_support|island_capacity|marine_connectivity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1625188128,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,7,59,59,59,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1665754063,prior,worldgen-v1-c3,1,0,geographic,2,1,6,6,39,39,39,0.48186902399422693,connected_continental_support,
+1665754063,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,21,80,80,80,0.46049338577046833,connected_continental_support,
+1683167796,prior,worldgen-v1-c3,1,0,geographic,2,0,3,4,41,41,41,0.4318420132820692,connected_continental_support,
+1683167796,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,12,57,57,57,0.42325743090561446,connected_continental_support,
+1701989539,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,52,52,52,0.3240530916154095,connected_continental_support,
+1701989539,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,13,62,62,62,0.48586956521739133,connected_continental_support,
+1715244351,prior,worldgen-v1-c3,0,0,geographic,1,1,5,4,26,26,26,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1715244351,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,18,62,62,62,0.5816779170684667,,
+1718847397,prior,worldgen-v1-c3,1,0,geographic,2,1,6,6,51,51,51,0.41630678873726035,connected_continental_support,
+1718847397,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,6,10,87,87,87,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1737645206,prior,worldgen-v1-c3,0,0,geographic,1,0,4,6,44,44,44,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1737645206,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,9,78,78,66,0.48656011623683254,connected_continental_support,
+1739745302,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,7,0,0,0,0,,continent_count|connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""macroRoutes"" must contain at least 1 item(s) for a semantically complete package."
+1739745302,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,5,3,36,36,36,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1779234781,prior,worldgen-v1-c3,1,0,geographic,2,2,5,6,26,26,26,0.26026133743274404,island_capacity,
+1779234781,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,5,17,56,56,56,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1788396420,prior,worldgen-v1-c3,0,0,geographic,1,1,5,5,24,24,24,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1788396420,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,8,50,50,50,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1793398718,prior,worldgen-v1-c3,0,0,geographic,1,0,1,22,123,123,123,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1793398718,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,3,41,41,41,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1801620481,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,62,62,62,0.2746774444271724,connected_continental_support,
+1801620481,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,2,12,72,72,72,0.7871643745907008,,
+1801655926,prior,worldgen-v1-c3,1,0,geographic,2,1,6,6,51,51,51,0.3705872511293291,connected_continental_support,
+1801655926,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,7,46,46,46,0.21769516728624536,connected_continental_support,
+1809118051,prior,worldgen-v1-c3,1,0,geographic,2,1,3,7,61,61,61,0.3722566594069358,connected_continental_support,
+1809118051,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,2,23,83,83,83,0.9321394910461829,connected_continental_support,
+1843480287,prior,worldgen-v1-c3,0,0,geographic,1,0,4,3,29,29,29,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1843480287,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,12,50,50,50,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1855525601,prior,worldgen-v1-c3,0,0,geographic,1,1,6,2,26,26,26,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1855525601,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,3,44,44,44,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1863959942,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,0,3,1,0,0,0,0.28044971892567144,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+1863959942,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,8,67,67,67,0.3985321727257211,connected_continental_support,
+1880886041,prior,worldgen-v1-c3,0,0,geographic,1,1,4,5,52,52,52,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1880886041,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,6,119,119,119,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1902133080,prior,worldgen-v1-c3,0,0,geographic,1,1,2,8,44,44,44,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1902133080,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,4,52,52,52,0.3309492847854356,,
+1908874353,prior,worldgen-v1-c3,0,0,geographic,1,1,3,11,67,67,67,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1908874353,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,8,65,65,65,0.36439406567761295,connected_continental_support,
+1909771886,prior,worldgen-v1-c3,0,0,geographic,1,0,3,13,70,70,70,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1909771886,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,16,64,64,64,0.43143754361479414,connected_continental_support,
+1935532540,prior,worldgen-v1-c3,1,0,geographic,2,1,2,24,68,68,68,0.8073779544952507,connected_continental_support,
+1935532540,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,10,82,82,82,0.8580820675583768,connected_continental_support,
+1942955558,prior,worldgen-v1-c3,1,0,geographic,2,0,5,12,57,57,57,0.38206036081605127,connected_continental_support,
+1942955558,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,12,91,91,61,0.38136164475901585,connected_continental_support,
+1952721542,prior,worldgen-v1-c3,1,0,geographic,3,1,4,14,67,67,67,0.7739281074058034,connected_continental_support,
+1952721542,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,4,21,92,92,92,0.641811986370014,connected_continental_support,
+1966467702,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,3,1,0,0,0,0.46616541353383456,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+1966467702,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,10,61,61,39,0.5200967621883141,connected_continental_support,
+1981263753,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,4,0,0,0,0,0.4014036288942143,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+1981263753,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,5,49,49,49,0.5205047318611987,connected_continental_support,
+1992816832,prior,worldgen-v1-c3,1,0,geographic,2,1,2,4,36,36,36,0.5273947074170704,connected_continental_support,
+1992816832,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,11,75,75,59,0.29554079696394686,connected_continental_support,
+2018958301,prior,worldgen-v1-c3,0,0,retryable_gameplay,3,1,3,1,0,0,0,0.8074547860608734,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+2018958301,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,12,43,43,43,0.9070796460176991,connected_continental_support,
+2023784311,prior,worldgen-v1-c3,1,0,geographic,2,0,7,3,35,35,35,0.3473684210526316,connected_continental_support,
+2023784311,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,7,9,50,50,50,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2030830666,prior,worldgen-v1-c3,1,0,geographic,2,0,6,9,30,30,30,0.48091879182492314,connected_continental_support,
+2030830666,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,7,66,66,66,0.2902819341628603,connected_continental_support,
+2033001457,prior,worldgen-v1-c3,1,0,geographic,2,1,5,5,45,45,45,0.21827109061151614,connected_continental_support,
+2033001457,prior,worldgen-v1-06a-finite-contact,1,1,accepted,4,2,5,10,37,37,37,0.8222469410456062,,
+2042681348,prior,worldgen-v1-c3,0,0,geographic,1,0,5,6,54,54,34,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2042681348,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,3,36,36,36,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2064513479,prior,worldgen-v1-c3,1,0,geographic,3,1,2,20,105,105,105,0.6824352118469765,connected_continental_support,
+2064513479,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,8,59,59,59,0.8228609625668449,connected_continental_support,
+2094783996,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,34,34,34,0.28901461574728904,connected_continental_support,
+2094783996,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,11,46,46,46,0.575792507204611,connected_continental_support,
+2135544484,prior,worldgen-v1-c3,1,1,accepted,2,2,2,11,45,45,45,0.3775012611400706,,
+2135544484,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,10,40,40,40,0.49488864549105516,connected_continental_support,
+2146574712,prior,worldgen-v1-c3,1,0,geographic,2,1,4,11,55,55,55,0.4324229691876751,connected_continental_support,
+2146574712,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,9,68,68,68,0.8158244680851063,,
+2147483647,prior,worldgen-v1-c3,1,1,accepted,2,2,3,4,37,37,37,0.3076062639821029,,
+2147483647,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,8,61,61,61,0.5557458143074582,,
+2147483648,prior,worldgen-v1-c3,1,1,accepted,2,2,3,8,72,72,72,0.3245997088791849,,
+2147483648,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,5,90,90,90,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2165272924,prior,worldgen-v1-c3,1,1,accepted,3,2,4,14,53,53,53,0.44471918050158954,,
+2165272924,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,18,68,68,68,0.6716965742251223,,
+2170157783,prior,worldgen-v1-c3,0,0,geographic,1,0,5,2,11,11,11,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2170157783,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,8,59,59,40,0.802773497688752,connected_continental_support,
+2185745753,prior,worldgen-v1-c3,1,0,geographic,2,1,5,15,76,76,76,0.4003762613305969,connected_continental_support,
+2185745753,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,2,55,55,36,0.37043856712420486,connected_continental_support,
+2186152241,prior,worldgen-v1-c3,1,0,geographic,2,1,8,13,50,50,50,0.3823827202159973,connected_continental_support,
+2186152241,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,8,5,79,79,55,0.32749675745784695,,
+2220939230,prior,worldgen-v1-c3,0,0,geographic,1,1,4,10,43,43,43,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2220939230,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,7,66,66,46,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2248663653,prior,worldgen-v1-c3,1,0,geographic,3,1,3,8,39,39,39,0.6566983228935138,connected_continental_support,
+2248663653,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,3,9,53,53,53,0.879183860614397,connected_continental_support,
+2260815340,prior,worldgen-v1-c3,1,0,geographic,2,0,5,2,19,19,19,0.23914687641809107,connected_continental_support|island_capacity,
+2260815340,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,9,59,59,59,0.5626788780767029,connected_continental_support,
+2269445513,prior,worldgen-v1-c3,1,1,accepted,2,2,2,11,61,61,61,0.3307317073170732,,
+2269445513,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,2,11,76,76,76,0.7914754098360656,,
+2270565022,prior,worldgen-v1-c3,1,1,accepted,2,2,5,9,56,56,56,0.31707709641075166,,
+2270565022,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,14,64,64,64,0.7624166845839604,,
+2320000332,prior,worldgen-v1-c3,1,0,geographic,2,1,2,7,55,55,55,0.37692823608316567,connected_continental_support,
+2320000332,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,11,83,83,83,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2325208885,prior,worldgen-v1-c3,1,0,geographic,2,1,2,9,59,59,59,0.8519774011299435,connected_continental_support,
+2325208885,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,5,87,87,87,0.727809403331225,connected_continental_support,
+2327750670,prior,worldgen-v1-c3,1,0,geographic,2,0,3,7,30,30,30,0.38465438566841303,connected_continental_support,
+2327750670,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,10,58,58,58,0.5329218106995884,connected_continental_support,
+2335575721,prior,worldgen-v1-c3,0,0,geographic,1,0,2,9,47,47,47,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2335575721,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,2,10,58,58,58,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2337086253,prior,worldgen-v1-c3,0,0,geographic,1,1,4,12,49,49,49,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2337086253,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,8,59,59,59,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2345998979,prior,worldgen-v1-c3,1,1,accepted,2,2,4,10,34,34,34,0.3519894337130593,,
+2345998979,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,13,73,73,63,0.4497167138810198,,
+2346873224,prior,worldgen-v1-c3,0,0,geographic,1,0,3,11,45,45,45,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2346873224,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,6,64,64,49,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2383317118,prior,worldgen-v1-c3,1,0,geographic,2,0,3,14,49,49,49,0.3518060366155369,connected_continental_support,
+2383317118,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,2,12,48,48,48,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2402593754,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,7,2,0,0,0,,continent_count|connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+2402593754,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,8,55,55,39,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2407305372,prior,worldgen-v1-c3,0,0,geographic,1,0,6,6,42,42,24,,continent_count|connected_continental_support|marine_connectivity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2407305372,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,8,80,80,80,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2426180938,prior,worldgen-v1-c3,1,0,geographic,2,0,3,14,67,67,67,0.4373903893370747,connected_continental_support,
+2426180938,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,15,73,73,73,0.6372018440569253,connected_continental_support,
+2429982171,prior,worldgen-v1-c3,0,0,geographic,1,1,1,4,40,40,40,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2429982171,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,18,90,90,90,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2461506081,prior,worldgen-v1-c3,1,1,accepted,2,2,5,9,44,44,44,0.41658031088082903,,
+2461506081,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,9,64,64,52,0.5177843645794739,connected_continental_support,
+2513252283,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,43,43,43,0.4161630115696771,connected_continental_support,
+2513252283,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,10,36,36,36,0.5895145631067961,connected_continental_support,
+2526149512,prior,worldgen-v1-c3,0,0,geographic,1,0,2,8,44,44,44,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2526149512,prior,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,2,0,2,8,45,45,45,0.8219848687138407,connected_continental_support,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+2533141890,prior,worldgen-v1-c3,1,0,geographic,2,0,1,16,84,84,84,0.38750634840020315,connected_continental_support,
+2533141890,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,1,12,74,74,74,0.457977207977208,connected_continental_support,
+2546155002,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,7,1,0,0,0,0.36083846281816667,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+2546155002,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,3,6,5,46,46,27,0.37630252100840333,marine_connectivity,
+2552393115,prior,worldgen-v1-c3,1,0,geographic,2,1,4,9,45,45,45,0.45299751684994677,connected_continental_support,
+2552393115,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,14,67,67,46,0.7156903765690377,connected_continental_support,
+2576980379,prior,worldgen-v1-c3,0,0,geographic,1,1,1,8,70,70,70,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2576980379,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,1,4,76,76,76,0.8103867403314917,,
+2601869029,prior,worldgen-v1-c3,1,0,geographic,2,0,4,12,41,41,40,0.1746693502012651,connected_continental_support,
+2601869029,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,6,50,50,31,0.33452885555917833,connected_continental_support,
+2608908478,prior,worldgen-v1-c3,0,0,geographic,1,1,4,8,45,45,45,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2608908478,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,5,55,55,55,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2614961530,prior,worldgen-v1-c3,0,0,geographic,1,1,2,13,71,71,71,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2614961530,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,17,94,94,94,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2616030423,prior,worldgen-v1-c3,1,0,geographic,2,1,5,1,14,14,14,0.5178736803111688,connected_continental_support|island_capacity,
+2616030423,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,5,6,52,52,31,0.7811682650392328,,
+2631106362,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,7,1,0,0,0,0.3055821371610845,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+2631106362,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,7,8,30,30,30,0.5463644948064211,,
+2657054012,prior,worldgen-v1-c3,0,0,geographic,1,0,4,4,28,28,18,,continent_count|connected_continental_support|island_capacity|marine_connectivity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2657054012,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,8,77,77,61,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2663581168,prior,worldgen-v1-c3,1,0,geographic,2,1,4,19,65,65,65,0.5172286031863653,connected_continental_support,
+2663581168,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,13,65,65,40,0.34096858638743455,connected_continental_support,
+2666689910,prior,worldgen-v1-c3,1,0,geographic,2,1,3,16,66,66,66,0.27896794370602035,connected_continental_support,
+2666689910,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,7,45,45,37,0.4530945203050186,connected_continental_support,
+2675813935,prior,worldgen-v1-c3,1,0,geographic,2,0,4,24,73,73,73,0.38551560379918587,connected_continental_support,
+2675813935,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,6,62,62,62,0.5126453756691896,connected_continental_support,
+2718133928,prior,worldgen-v1-c3,0,0,geographic,1,1,6,6,42,42,42,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2718133928,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,5,13,75,75,75,0.38063973063973067,,
+2727244283,prior,worldgen-v1-c3,0,0,geographic,1,1,4,3,20,20,20,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2727244283,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,7,65,65,65,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2731185818,prior,worldgen-v1-c3,1,0,geographic,2,0,4,16,55,55,55,0.42879581151832463,connected_continental_support,
+2731185818,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,17,115,115,103,0.6035665294924554,connected_continental_support,
+2742414840,prior,worldgen-v1-c3,1,1,accepted,2,2,5,13,41,41,41,0.30682180427159705,,
+2742414840,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,10,40,40,40,0.8083130665487508,connected_continental_support,
+2748250067,prior,worldgen-v1-c3,1,0,geographic,2,1,6,6,36,36,36,0.5094860932031682,connected_continental_support,
+2748250067,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,17,56,56,56,0.20769457547169812,,
+2750517239,prior,worldgen-v1-c3,0,0,geographic,1,0,3,13,57,57,57,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2750517239,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,13,89,89,89,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2764796977,prior,worldgen-v1-c3,0,0,geographic,1,1,1,10,51,51,51,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2764796977,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,7,70,70,70,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2777760525,prior,worldgen-v1-c3,0,0,geographic,1,0,3,13,59,59,35,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2777760525,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,10,65,65,65,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2809128594,prior,worldgen-v1-c3,1,0,geographic,2,1,3,18,69,69,69,0.43603224675779884,connected_continental_support,
+2809128594,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,22,79,79,79,0.720201807862098,connected_continental_support,
+2849157699,prior,worldgen-v1-c3,1,0,geographic,2,1,3,2,24,24,24,0.31474358974358974,connected_continental_support|island_capacity,
+2849157699,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,2,8,50,50,40,0.7176421229284665,,
+2869486218,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,4,0,0,0,0,0.3314935064935065,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+2869486218,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,17,67,67,67,0.815282392026578,connected_continental_support,
+2878790476,prior,worldgen-v1-c3,1,0,geographic,2,1,5,5,34,34,34,0.4198751300728408,connected_continental_support,
+2878790476,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,5,7,92,92,76,0.49199126319621406,,
+2878819102,prior,worldgen-v1-c3,1,0,geographic,2,1,5,7,30,30,30,0.15232067510548522,connected_continental_support,
+2878819102,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,14,49,49,49,0.3927359131025119,connected_continental_support,
+2886583721,prior,worldgen-v1-c3,1,1,accepted,2,2,4,6,37,37,37,0.4214732453092425,,
+2886583721,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,5,51,51,51,0.4429553870569564,,
+2917478163,prior,worldgen-v1-c3,1,0,geographic,2,0,5,11,39,39,39,0.5082842415316642,connected_continental_support,
+2917478163,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,7,43,43,36,0.43571924947880475,connected_continental_support,
+2924843656,prior,worldgen-v1-c3,0,0,geographic,1,1,2,12,47,47,47,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2924843656,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,12,62,62,62,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2944939198,prior,worldgen-v1-c3,1,0,geographic,2,0,5,6,18,18,18,0.2741709481550677,connected_continental_support|island_capacity,
+2944939198,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,10,55,55,42,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2964753490,prior,worldgen-v1-c3,1,1,accepted,2,2,1,10,95,95,95,0.6540169559951554,,
+2964753490,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,6,78,78,78,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2995168801,prior,worldgen-v1-c3,0,0,geographic,1,1,6,3,21,21,21,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2995168801,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,6,15,53,53,53,0.9294312013216899,,
+3019978005,prior,worldgen-v1-c3,0,0,geographic,1,0,3,8,69,69,69,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3019978005,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,9,63,63,63,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3032336979,prior,worldgen-v1-c3,0,0,geographic,1,0,4,7,63,63,63,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3032336979,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,9,46,46,46,0.4263782274947662,connected_continental_support,
+3040405728,prior,worldgen-v1-c3,1,0,geographic,2,1,4,7,38,38,38,0.34914361001317523,connected_continental_support,
+3040405728,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,11,41,41,41,0.3954994885782475,connected_continental_support,
+3069287496,prior,worldgen-v1-c3,0,0,geographic,1,0,4,14,42,42,42,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3069287496,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,9,73,73,63,0.4409130816505707,connected_continental_support,
+3071624507,prior,worldgen-v1-c3,1,1,accepted,3,3,2,21,93,93,93,0.8642369020501139,,
+3071624507,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,2,14,101,101,101,0.8634090909090909,,
+3073967311,prior,worldgen-v1-c3,0,0,geographic,1,1,5,8,43,43,43,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3073967311,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,5,11,68,68,55,0.5886689949553745,,
+3083083348,prior,worldgen-v1-c3,0,0,geographic,1,0,3,6,35,35,35,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3083083348,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,5,44,44,44,0.7707253886010362,connected_continental_support,
+3088870215,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,2,2,2,0,0,0,0.5327838141626077,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+3088870215,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,2,12,52,52,52,0.4907897136604049,,
+3091454969,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,0,5,0,0,0,0,0.4819779025538852,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+3091454969,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,5,35,35,35,0.2666048810627124,connected_continental_support,
+3097614528,prior,worldgen-v1-c3,1,0,geographic,2,1,6,13,43,43,43,0.5172094744633605,connected_continental_support,
+3097614528,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,6,15,51,51,51,0.7626316921092238,connected_continental_support,
+3104293446,prior,worldgen-v1-c3,1,0,geographic,2,0,1,20,114,114,114,0.34841256785655533,connected_continental_support,
+3104293446,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,1,10,104,104,104,0.43396886478922514,connected_continental_support,
+3167545861,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,6,1,0,0,0,0.3293237971391417,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+3167545861,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,6,59,59,59,0.39190105049135887,connected_continental_support,
+3192425024,prior,worldgen-v1-c3,1,0,geographic,2,0,7,8,38,38,38,0.34351395730706075,connected_continental_support,
+3192425024,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,7,4,46,46,38,0.41665224164791415,connected_continental_support,
+3206964149,prior,worldgen-v1-c3,1,1,accepted,2,2,3,11,61,61,61,0.324455205811138,,
+3206964149,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,4,43,43,43,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3220623973,prior,worldgen-v1-c3,0,0,geographic,1,1,1,6,41,41,41,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3220623973,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,10,70,70,70,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3224355349,prior,worldgen-v1-c3,0,1,retryable_gameplay,2,2,5,1,44,44,44,0.37638562311051393,,[worldgen/foundation] phase1: Invalid Phase 1 handoff.
+3224355349,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,7,55,55,39,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3271942068,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,61,61,61,0.4896325936704256,connected_continental_support,
+3271942068,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,11,55,55,55,0.3938000340657469,connected_continental_support,
+3272015243,prior,worldgen-v1-c3,1,0,geographic,3,1,5,8,39,39,39,0.483695652173913,connected_continental_support,
+3272015243,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,5,13,79,79,59,0.812223206377325,,
+3289041870,prior,worldgen-v1-c3,0,0,retryable_gameplay,3,1,5,0,0,0,0,0.5239955357142857,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+3289041870,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,7,36,36,36,0.5247856876630638,connected_continental_support,
+3302511633,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,6,2,17,17,17,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3302511633,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,7,10,44,44,44,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3318570709,prior,worldgen-v1-c3,1,0,geographic,2,1,3,12,43,43,43,0.4950765864332604,connected_continental_support,
+3318570709,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,16,74,74,74,0.4467031995757469,connected_continental_support,
+3338251652,prior,worldgen-v1-c3,0,0,geographic,1,1,2,4,22,22,22,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3338251652,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,8,98,98,63,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3341740965,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,1,6,1,0,0,0,,continent_count|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+3341740965,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,6,5,48,48,48,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3381507530,prior,worldgen-v1-c3,1,0,geographic,2,1,5,16,80,80,80,0.4477031802120141,connected_continental_support,
+3381507530,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,16,81,81,81,0.5930954228083786,connected_continental_support,
+3405387815,prior,worldgen-v1-c3,1,0,geographic,2,0,4,5,34,34,34,0.21845238095238095,connected_continental_support,
+3405387815,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,4,13,52,52,52,0.6311279394180949,connected_continental_support,
+3405691582,prior,worldgen-v1-c3,1,0,geographic,3,1,3,8,58,58,36,0.7983782599167214,connected_continental_support,
+3405691582,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,19,61,61,61,0.8709751084722539,connected_continental_support,
+3418526133,prior,worldgen-v1-c3,0,0,geographic,1,0,2,8,60,60,60,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3418526133,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,2,18,95,95,95,0.9031583836507199,connected_continental_support,
+3418647130,prior,worldgen-v1-c3,1,1,accepted,3,2,2,18,77,77,77,0.8480955600631057,,
+3418647130,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,16,104,104,104,0.6791564291564292,connected_continental_support,
+3422738236,prior,worldgen-v1-c3,1,0,geographic,2,1,5,12,60,60,60,0.1589300877441268,connected_continental_support,
+3422738236,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,3,58,58,49,0.3561734524991725,connected_continental_support,
+3454226354,prior,worldgen-v1-c3,0,0,geographic,1,1,7,11,46,46,46,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3454226354,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,7,15,60,60,60,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3458165169,prior,worldgen-v1-c3,1,0,geographic,2,0,2,11,77,77,77,0.34806902218570257,connected_continental_support,
+3458165169,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,2,10,91,91,91,0.5947788817455679,connected_continental_support,
+3479992453,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,7,0,0,0,0,,continent_count|connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+3479992453,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,6,9,73,73,55,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3497266055,prior,worldgen-v1-c3,0,0,geographic,1,0,3,10,48,48,48,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3497266055,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,8,102,102,67,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3508323923,prior,worldgen-v1-c3,0,0,geographic,1,1,6,9,45,45,45,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3508323923,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,17,77,77,77,0.3714429193170405,,
+3517636867,prior,worldgen-v1-c3,1,0,geographic,2,0,5,12,78,78,78,0.582078022402472,connected_continental_support,
+3517636867,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,6,69,69,69,0.43453111305872044,connected_continental_support,
+3555165180,prior,worldgen-v1-c3,0,0,geographic,1,1,2,14,61,61,61,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3555165180,prior,worldgen-v1-06a-finite-contact,1,1,accepted,4,3,1,10,67,67,67,0.8813948153246157,,
+3568089441,prior,worldgen-v1-c3,1,0,geographic,2,1,6,8,49,49,25,0.3832688099646524,connected_continental_support|marine_connectivity,
+3568089441,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,13,49,49,49,0.5409928544565626,connected_continental_support,
+3592346011,prior,worldgen-v1-c3,0,0,geographic,1,1,2,5,34,34,34,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3592346011,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,10,50,50,50,0.36811352253756263,connected_continental_support,
+3596127711,prior,worldgen-v1-c3,0,0,geographic,1,0,5,11,64,64,64,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3596127711,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,5,6,61,61,42,0.5550484883057616,,
+3603293420,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,0,3,9,45,45,45,0.32170542635658916,connected_continental_support,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+3603293420,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,11,50,50,40,0.5498392282958199,connected_continental_support,
+3619742929,prior,worldgen-v1-c3,1,1,accepted,2,2,4,7,57,57,57,0.493433053630062,,
+3619742929,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,5,54,54,33,0.5222965440356745,connected_continental_support,
+3625172019,prior,worldgen-v1-c3,0,0,geographic,1,1,3,17,55,55,55,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3625172019,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,15,79,79,79,0.3137317737542061,connected_continental_support,
+3663106187,prior,worldgen-v1-c3,0,0,geographic,1,0,5,8,50,50,50,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3663106187,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,5,37,37,37,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3666829532,prior,worldgen-v1-c3,1,1,accepted,2,2,4,15,53,53,53,0.34345756033492036,,
+3666829532,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,15,59,59,59,0.35091478490192846,,
+3669891307,prior,worldgen-v1-c3,0,0,geographic,1,0,3,6,43,43,43,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3669891307,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,3,19,75,75,75,0.6356388279848515,,
+3670141278,prior,worldgen-v1-c3,0,0,geographic,1,0,7,6,35,35,35,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3670141278,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,7,6,38,38,27,,continent_count|connected_continental_support|marine_connectivity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3683713563,prior,worldgen-v1-c3,1,0,geographic,2,1,4,14,39,39,39,0.21260541500221927,connected_continental_support,
+3683713563,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,16,63,63,63,0.3555923777961889,connected_continental_support,
+3716439855,prior,worldgen-v1-c3,0,0,geographic,1,1,1,3,68,68,68,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3716439855,prior,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,2,1,1,10,90,90,90,0.8639672429481347,connected_continental_support,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+3740629735,prior,worldgen-v1-c3,0,0,geographic,1,0,2,3,46,46,46,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3740629735,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,2,3,58,58,58,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3740851705,prior,worldgen-v1-c3,0,0,geographic,1,0,6,15,57,57,57,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3740851705,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,7,37,37,37,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3759569681,prior,worldgen-v1-c3,1,0,geographic,2,1,5,9,40,40,40,0.34306329944244013,connected_continental_support,
+3759569681,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,8,50,50,50,0.32118671396323767,connected_continental_support,
+3766715046,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,7,0,0,0,0,0.4599358974358974,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+3766715046,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,8,71,71,66,0.7505877324214576,connected_continental_support,
+3826957408,prior,worldgen-v1-c3,0,0,geographic,1,0,4,6,69,69,69,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3826957408,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,8,97,97,97,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3840024598,prior,worldgen-v1-c3,0,0,geographic,1,0,7,7,52,52,52,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3840024598,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,11,54,54,54,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3848375209,prior,worldgen-v1-c3,1,0,geographic,3,1,3,13,46,46,46,0.8134278750276978,connected_continental_support,
+3848375209,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,13,62,62,62,0.5838005026097043,connected_continental_support,
+3849283993,prior,worldgen-v1-c3,1,0,geographic,2,0,5,18,65,65,65,0.46887892376681617,connected_continental_support,
+3849283993,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,26,120,120,120,0.3925170068027211,connected_continental_support,
+3851236851,prior,worldgen-v1-c3,1,0,geographic,3,1,2,8,56,56,56,0.5227652852629623,connected_continental_support,
+3851236851,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,7,73,73,73,0.41006572120373574,connected_continental_support,
+3858850558,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,4,1,0,0,0,0.241588360109124,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+3858850558,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,8,61,61,61,0.2419550698239223,connected_continental_support,
+3897191389,prior,worldgen-v1-c3,0,0,geographic,1,0,5,5,30,30,30,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3897191389,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,6,54,54,54,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3900041903,prior,worldgen-v1-c3,0,0,geographic,1,0,2,15,71,71,71,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3900041903,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,2,10,63,63,63,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3928506518,prior,worldgen-v1-c3,0,0,geographic,1,0,5,13,52,52,52,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3928506518,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,9,38,38,38,0.40528936974068347,,
+3928839710,prior,worldgen-v1-c3,1,0,geographic,2,0,6,2,18,18,18,0.38628281117696867,connected_continental_support|island_capacity,
+3928839710,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,7,6,60,60,42,0.4281979783896828,connected_continental_support,
+3972956651,prior,worldgen-v1-c3,1,1,accepted,3,2,3,4,43,43,43,0.3584122238830759,,
+3972956651,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,2,5,53,53,53,0.6211401425178147,,
+3975257106,prior,worldgen-v1-c3,1,1,accepted,4,2,4,14,45,45,45,0.8286096853380942,,
+3975257106,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,3,5,33,33,33,0.8678685531720676,,
+3991564847,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,0,6,1,0,0,0,0.5344311377245509,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+3991564847,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,10,44,44,44,0.4788173787632955,connected_continental_support,
+4001700413,prior,worldgen-v1-c3,1,0,geographic,2,1,2,7,56,56,56,0.39876986160943106,connected_continental_support,
+4001700413,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,15,66,66,66,0.40598143691990374,connected_continental_support,
+4005014395,prior,worldgen-v1-c3,1,1,accepted,2,2,3,9,46,46,46,0.3446067969134789,,
+4005014395,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,12,57,57,40,0.7227618243243243,,
+4011398309,prior,worldgen-v1-c3,1,0,geographic,2,1,2,8,86,86,86,0.35006605019815057,connected_continental_support,
+4011398309,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,11,77,77,77,0.5256983240223464,connected_continental_support,
+4034694572,prior,worldgen-v1-c3,0,0,geographic,1,1,1,11,89,89,89,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4034694572,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,19,91,91,91,0.6713500305436775,connected_continental_support,
+4065529155,prior,worldgen-v1-c3,1,0,geographic,2,1,4,7,42,42,42,0.3368163265306122,connected_continental_support,
+4065529155,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,5,31,31,31,0.422075668170774,connected_continental_support,
+4085637119,prior,worldgen-v1-c3,1,0,geographic,2,1,3,10,51,51,51,0.3490364025695932,connected_continental_support,
+4085637119,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,15,50,50,50,0.4227162209100382,connected_continental_support,
+4092365955,prior,worldgen-v1-c3,1,0,geographic,2,1,3,4,19,19,19,0.28980490874764003,connected_continental_support|island_capacity,
+4092365955,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,6,53,53,47,0.20751104565537556,connected_continental_support,
+4114416417,prior,worldgen-v1-c3,1,1,accepted,2,2,2,15,47,47,47,0.3499176276771005,,
+4114416417,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,2,12,53,53,53,0.49216472303207,,
+4115911107,prior,worldgen-v1-c3,0,0,geographic,1,1,4,2,35,35,35,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4115911107,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,4,5,98,98,63,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4144686569,prior,worldgen-v1-c3,1,0,geographic,2,1,4,11,64,64,64,0.24699619771863118,connected_continental_support,
+4144686569,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,18,59,59,59,0.26405188387893763,,
+4150290747,prior,worldgen-v1-c3,1,0,geographic,2,0,2,7,63,63,63,0.5952195880295374,connected_continental_support,
+4150290747,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,2,13,88,88,69,0.2781498209001713,connected_continental_support,
+4164390769,prior,worldgen-v1-c3,1,0,geographic,2,1,3,18,72,72,72,0.4292205522544565,connected_continental_support,
+4164390769,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,6,47,47,47,0.7180025178346622,connected_continental_support,
+4176392891,prior,worldgen-v1-c3,0,0,retryable_gameplay,3,2,3,1,0,0,0,0.8154392191659272,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+4176392891,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,13,67,67,67,0.4541903409090909,connected_continental_support,
+4191218144,prior,worldgen-v1-c3,1,0,geographic,2,1,4,10,55,55,55,0.36442371752165226,connected_continental_support,
+4191218144,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,10,42,42,42,0.2916141235813367,connected_continental_support,
+4208830274,prior,worldgen-v1-c3,1,0,geographic,2,0,6,5,31,31,31,0.47309699478135686,connected_continental_support,
+4208830274,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,4,30,30,30,0.4479166666666667,connected_continental_support,
+4248553947,prior,worldgen-v1-c3,0,0,geographic,1,1,3,9,54,54,54,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4248553947,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,13,61,61,61,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4264079171,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,4,2,0,0,0,0.28634292000628636,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+4264079171,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,5,48,48,48,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4267626835,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,1,5,0,0,0,0,,continent_count|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""macroRoutes"" must contain at least 1 item(s) for a semantically complete package."
+4267626835,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,5,3,58,58,58,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4273083413,prior,worldgen-v1-c3,1,1,accepted,2,2,3,5,35,35,33,0.7772481040086674,,
+4273083413,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,6,39,39,39,0.43041732145975203,connected_continental_support,
+4286203588,prior,worldgen-v1-c3,1,0,geographic,2,0,3,4,34,34,34,0.5149612116734392,connected_continental_support,
+4286203588,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,3,7,29,29,29,0.69485218110399,connected_continental_support|island_capacity,
+4286438917,prior,worldgen-v1-c3,1,0,geographic,2,1,6,9,43,43,43,0.27117327117327117,connected_continental_support,
+4286438917,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,6,33,33,33,0.33948399738732854,connected_continental_support,
+4286578687,prior,worldgen-v1-c3,0,0,geographic,1,1,3,12,44,44,44,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4286578687,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,6,64,64,64,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4294967294,prior,worldgen-v1-c3,1,0,geographic,2,1,7,5,36,36,36,0.4090049836741708,connected_continental_support,
+4294967294,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,7,8,40,40,40,0.26948706028203934,connected_continental_support,
+4294967295,prior,worldgen-v1-c3,1,0,geographic,2,1,5,13,80,80,80,0.48039038496294956,connected_continental_support,
+4294967295,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,5,8,71,71,52,0.3866328257191201,,
+127794143,prior,worldgen-v1-c3,1,1,accepted,3,3,2,16,94,94,94,0.8833256775378961,,
+127794143,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,2,23,105,105,105,0.7934806388098884,,
+354004740,prior,worldgen-v1-c3,1,1,accepted,3,3,3,10,43,43,43,0.8061314512571681,,
+354004740,prior,worldgen-v1-06a-finite-contact,1,1,accepted,4,2,3,12,69,69,51,0.893666204345816,,
+736316776,prior,worldgen-v1-c3,0,0,geographic,1,0,4,5,80,80,80,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+736316776,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,21,121,121,121,0.3444827020823086,connected_continental_support,
+950078478,prior,worldgen-v1-c3,1,0,geographic,4,1,5,18,71,71,71,0.8249832999331997,connected_continental_support,
+950078478,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,9,54,54,54,0.4944292237442922,connected_continental_support,
+1330792188,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,8,1,0,0,0,,continent_count|connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+1330792188,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,8,8,58,58,51,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1398424112,prior,worldgen-v1-c3,1,0,geographic,2,1,6,10,67,67,67,0.5909972836631743,connected_continental_support,
+1398424112,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,6,3,42,42,42,0.3716532797858099,connected_continental_support,
+1841385598,prior,worldgen-v1-c3,1,0,geographic,3,1,2,15,70,70,70,0.8045344486022452,connected_continental_support,
+1841385598,prior,worldgen-v1-06a-finite-contact,0,1,retryable_gameplay,3,2,1,8,56,56,56,0.8872232472324724,,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+2102370667,prior,worldgen-v1-c3,1,0,geographic,3,0,1,10,64,64,64,0.8480126467931346,connected_continental_support,
+2102370667,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,1,15,80,80,80,0.8529411764705882,connected_continental_support,
+2161936150,prior,worldgen-v1-c3,0,0,geographic,1,1,2,9,52,52,52,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2161936150,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,7,46,46,35,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2604204176,prior,worldgen-v1-c3,1,0,geographic,2,1,3,13,75,75,75,0.574721475220899,connected_continental_support,
+2604204176,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,11,86,86,86,0.8540723981900452,connected_continental_support,
+2730403622,prior,worldgen-v1-c3,1,0,geographic,3,2,3,3,24,24,24,0.6075353218210361,island_capacity,
+2730403622,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,3,22,104,104,104,0.8640600136394635,,
+3215793198,prior,worldgen-v1-c3,1,0,geographic,2,1,4,13,48,48,48,0.23331328923631992,connected_continental_support,
+3215793198,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,8,72,72,72,0.30333863275039746,connected_continental_support,
+3240005595,prior,worldgen-v1-c3,0,0,geographic,1,1,5,3,7,7,7,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3240005595,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,10,51,51,41,0.5499810677773571,,
+3500638582,prior,worldgen-v1-c3,1,1,accepted,2,2,1,16,78,78,78,0.4813608396670286,,
+3500638582,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,1,15,84,84,84,0.5141274238227147,,
+3953377177,prior,worldgen-v1-c3,0,0,geographic,1,0,5,10,57,57,57,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3953377177,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,6,55,55,55,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4027468110,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,2,4,1,0,0,0,0.20270270270270271,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+4027468110,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,5,26,26,26,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+168940041,prior,worldgen-v1-c3,0,0,geographic,1,1,5,6,48,48,48,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+168940041,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,5,7,44,44,44,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+458436930,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,1,4,0,0,0,0,,continent_count|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+458436930,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,15,58,58,58,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+757411655,prior,worldgen-v1-c3,0,0,retryable_gameplay,3,2,5,4,0,0,0,0.735026455026455,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+757411655,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,5,9,58,58,46,0.8935334872979215,,
+1065833648,prior,worldgen-v1-c3,1,1,accepted,2,2,1,5,49,49,49,0.4748603351955307,,
+1065833648,prior,worldgen-v1-06a-finite-contact,0,1,retryable_gameplay,2,2,1,12,54,54,54,0.7201680672268908,,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+1282584983,prior,worldgen-v1-c3,1,0,geographic,2,0,4,16,79,79,79,0.21795252225519288,connected_continental_support,
+1282584983,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,4,17,100,100,88,0.6562247372675829,connected_continental_support,
+1462575633,prior,worldgen-v1-c3,0,0,geographic,1,1,1,14,70,70,70,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1462575633,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,1,5,30,30,30,0.8393980233602875,connected_continental_support,
+1651321149,prior,worldgen-v1-c3,1,0,geographic,2,1,6,6,17,17,17,0.3027362392618517,connected_continental_support|island_capacity,
+1651321149,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,13,44,44,44,0.3702960361264426,,
+1967625780,prior,worldgen-v1-c3,0,0,geographic,1,0,1,2,55,55,55,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1967625780,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,1,19,87,87,87,0.672445441566388,connected_continental_support,
+2335148060,prior,worldgen-v1-c3,1,0,geographic,2,1,5,14,68,68,68,0.5839120370370371,connected_continental_support,
+2335148060,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,10,85,85,85,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2645476828,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,6,2,0,0,0,,continent_count|connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""macroRoutes"" must contain at least 1 item(s) for a semantically complete package."
+2645476828,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,4,75,75,54,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2902974865,prior,worldgen-v1-c3,0,0,geographic,1,0,4,3,35,35,35,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2902974865,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,9,54,54,54,0.49044585987261147,connected_continental_support,
+3042324004,prior,worldgen-v1-c3,1,0,geographic,3,1,3,9,43,43,43,0.6173399014778325,connected_continental_support,
+3042324004,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,17,108,108,90,0.5124028137726768,connected_continental_support,
+3371579577,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,1,5,1,0,0,0,0.3382352941176471,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+3371579577,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,4,54,54,54,0.3826806212018906,connected_continental_support,
+3649739086,prior,worldgen-v1-c3,0,0,geographic,1,0,3,7,30,30,30,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3649739086,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,6,65,65,54,0.430240669689571,connected_continental_support,
+3762157356,prior,worldgen-v1-c3,0,0,geographic,1,0,3,9,78,78,78,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3762157356,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,13,88,88,88,0.3719257152417601,connected_continental_support,
+4092547162,prior,worldgen-v1-c3,1,0,geographic,2,0,5,9,63,63,63,0.40703862660944207,connected_continental_support,
+4092547162,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,4,18,100,100,100,0.8103562735118389,connected_continental_support,
+263337672,prior,worldgen-v1-c3,1,0,geographic,2,0,3,5,28,28,28,0.3809041835357625,connected_continental_support|island_capacity,
+263337672,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,6,41,41,41,0.6328405912904514,connected_continental_support,
+358850513,prior,worldgen-v1-c3,0,0,geographic,1,0,3,11,45,45,45,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+358850513,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,9,69,69,58,0.357379767827529,connected_continental_support,
+708842578,prior,worldgen-v1-c3,1,0,geographic,2,1,7,3,45,45,45,0.4711797450170587,connected_continental_support,
+708842578,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,9,47,47,47,0.40308483290488434,connected_continental_support,
+1005085857,prior,worldgen-v1-c3,1,0,geographic,2,1,3,10,50,50,50,0.3001587301587302,connected_continental_support,
+1005085857,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,9,33,33,33,0.7895655970312159,connected_continental_support,
+1093780416,prior,worldgen-v1-c3,0,0,geographic,1,1,1,8,59,59,59,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1093780416,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,11,60,60,60,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1368694806,prior,worldgen-v1-c3,1,0,geographic,2,1,4,10,64,64,64,0.5160155526754304,connected_continental_support,
+1368694806,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,6,70,70,48,0.4319174969410942,connected_continental_support,
+1719973677,prior,worldgen-v1-c3,1,0,geographic,2,1,4,9,47,47,47,0.40545641729581333,connected_continental_support,
+1719973677,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,8,50,50,50,0.3735969174066008,connected_continental_support,
+2091639320,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,7,1,0,0,0,,continent_count|connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""macroRoutes"" must contain at least 1 item(s) for a semantically complete package."
+2091639320,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,7,7,65,65,38,0.2529825634750688,connected_continental_support,
+2238449347,prior,worldgen-v1-c3,0,0,geographic,1,0,6,8,70,70,70,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2238449347,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,5,45,45,45,0.22674853976336679,connected_continental_support,
+2518649142,prior,worldgen-v1-c3,1,1,accepted,2,2,4,17,64,64,64,0.3266396761133603,,
+2518649142,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,4,8,67,67,67,0.806480052898391,,
+2699396710,prior,worldgen-v1-c3,1,0,geographic,2,0,3,16,57,57,57,0.3805116122517671,connected_continental_support,
+2699396710,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,16,54,54,54,0.38161888701517704,connected_continental_support,
+3163681337,prior,worldgen-v1-c3,1,0,geographic,2,0,7,1,19,19,19,0.2250562640660165,connected_continental_support|island_capacity,
+3163681337,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,7,4,32,32,32,0.3518732464102987,connected_continental_support,
+3389147141,prior,worldgen-v1-c3,1,0,geographic,2,1,4,13,90,90,90,0.5527962085308057,connected_continental_support,
+3389147141,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,16,83,83,83,0.44610778443113774,connected_continental_support,
+3503256655,prior,worldgen-v1-c3,1,0,geographic,2,1,7,9,50,50,50,0.38667117726657646,connected_continental_support,
+3503256655,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,5,7,36,36,36,0.5572867186015581,connected_continental_support,
+3960720048,prior,worldgen-v1-c3,1,0,geographic,2,1,1,14,93,93,93,0.8228355219229914,connected_continental_support,
+3960720048,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,9,56,56,56,0.5080125253269479,connected_continental_support,
+4035443992,prior,worldgen-v1-c3,1,0,geographic,2,1,1,14,74,74,74,0.3990770808408819,connected_continental_support,
+4035443992,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,10,64,64,64,0.37154811715481173,connected_continental_support,
+233411829,prior,worldgen-v1-c3,1,0,geographic,3,1,1,7,34,34,34,0.8126520681265207,connected_continental_support,
+233411829,prior,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,1,1,1,1,41,41,41,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+501910604,prior,worldgen-v1-c3,1,0,geographic,2,1,5,12,47,46,46,0.40548885077186964,connected_continental_support,
+501910604,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,24,83,83,83,0.5831884057971014,connected_continental_support,
+589164303,prior,worldgen-v1-c3,0,0,geographic,1,1,3,7,58,58,35,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+589164303,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,3,40,40,40,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1050623098,prior,worldgen-v1-c3,1,0,geographic,2,1,6,10,31,31,31,0.3016706443914081,connected_continental_support,
+1050623098,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,12,56,56,56,0.27997498827575423,connected_continental_support,
+1301435570,prior,worldgen-v1-c3,0,0,geographic,1,1,3,1,30,30,30,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1301435570,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,3,8,56,56,56,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1392253598,prior,worldgen-v1-c3,1,0,geographic,2,0,5,5,49,49,49,0.3306779385465778,connected_continental_support,
+1392253598,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,4,8,39,39,39,0.5180924104657636,connected_continental_support,
+1826772483,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,2,1,0,0,0,,continent_count|connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+1826772483,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,12,55,55,55,0.38163437236731257,connected_continental_support,
+2015939119,prior,worldgen-v1-c3,0,0,geographic,1,0,4,7,58,58,58,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2015939119,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,9,72,72,72,0.35980066445182723,connected_continental_support,
+2361255257,prior,worldgen-v1-c3,1,0,geographic,2,1,4,10,59,59,59,0.24980913116506337,connected_continental_support,
+2361255257,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,10,85,85,66,0.3714668004683057,connected_continental_support,
+2676430507,prior,worldgen-v1-c3,0,0,geographic,1,0,1,11,48,48,48,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2676430507,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,13,73,73,64,0.8400986768333707,connected_continental_support,
+2867043678,prior,worldgen-v1-c3,1,0,geographic,2,1,4,5,42,42,42,0.27920761191701765,connected_continental_support,
+2867043678,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,4,9,43,43,43,0.5173501577287066,connected_continental_support,
+3172494379,prior,worldgen-v1-c3,1,0,geographic,2,1,2,12,64,64,64,0.2551692449073365,connected_continental_support,
+3172494379,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,2,15,60,60,60,0.6152783260955389,,
+3282933370,prior,worldgen-v1-c3,1,0,geographic,3,1,2,11,35,35,35,0.8891194098662978,connected_continental_support,
+3282933370,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,2,12,54,54,39,0.7487726787620064,connected_continental_support,
+3567328062,prior,worldgen-v1-c3,1,0,geographic,2,0,3,5,17,17,17,0.33208651813302975,connected_continental_support|island_capacity,
+3567328062,prior,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,2,0,3,3,36,36,25,0.31529071635078704,connected_continental_support|marine_connectivity,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+3779071468,prior,worldgen-v1-c3,0,0,geographic,1,1,4,2,62,62,62,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3779071468,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,9,108,108,108,0.4289732770745429,connected_continental_support,
+4152925551,prior,worldgen-v1-c3,1,1,accepted,2,2,4,12,84,84,84,0.46190900981266725,,
+4152925551,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,22,83,83,83,0.4141623488773748,,
+41257622,prior,worldgen-v1-c3,1,0,geographic,2,1,4,24,70,70,70,0.3893775372124493,connected_continental_support,
+41257622,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,18,97,97,97,0.7042663891779396,connected_continental_support,
+486363218,prior,worldgen-v1-c3,1,0,geographic,3,1,3,6,38,38,38,0.8555580710889744,connected_continental_support,
+486363218,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,11,54,54,54,0.855039637599094,connected_continental_support,
+675527080,prior,worldgen-v1-c3,1,0,geographic,2,1,2,16,59,59,59,0.3298633702016916,connected_continental_support,
+675527080,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,2,5,56,56,56,0.3917035022101326,connected_continental_support,
+997261450,prior,worldgen-v1-c3,1,0,geographic,2,0,5,15,50,50,50,0.4219753515014754,connected_continental_support,
+997261450,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,7,47,47,47,0.5859601624444015,connected_continental_support,
+1216833861,prior,worldgen-v1-c3,1,1,accepted,2,2,4,6,39,39,39,0.4437004405286344,,
+1216833861,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,4,12,74,74,74,0.7723243243243243,connected_continental_support,
+1473463812,prior,worldgen-v1-c3,0,0,geographic,1,1,3,4,29,29,29,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1473463812,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,7,32,32,32,0.6125664762655111,,
+1758078550,prior,worldgen-v1-c3,0,0,geographic,1,0,5,5,30,30,30,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1758078550,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,7,55,55,55,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1964881016,prior,worldgen-v1-c3,1,1,accepted,2,2,5,14,46,46,46,0.41470994475138123,,
+1964881016,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,5,14,59,59,59,0.36078366262659806,,
+2322814792,prior,worldgen-v1-c3,1,0,geographic,2,0,6,15,52,52,52,0.3696088264794383,connected_continental_support,
+2322814792,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,6,15,48,48,48,0.7147946353730092,connected_continental_support,
+2598358490,prior,worldgen-v1-c3,1,0,geographic,2,1,3,11,42,42,42,0.4268526591107236,connected_continental_support,
+2598358490,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,7,55,55,55,0.8299866131191432,connected_continental_support,
+2815026162,prior,worldgen-v1-c3,0,0,geographic,1,0,5,9,34,34,34,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2815026162,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,7,53,53,53,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3088671339,prior,worldgen-v1-c3,0,0,geographic,1,1,2,4,43,43,43,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3088671339,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,2,11,43,43,43,0.7683506044905009,,
+3400530513,prior,worldgen-v1-c3,1,0,geographic,2,1,2,9,65,65,65,0.3082947099248841,connected_continental_support,
+3400530513,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,2,14,77,77,77,0.3169127086007702,,
+3620909666,prior,worldgen-v1-c3,0,0,geographic,1,0,1,6,61,61,51,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3620909666,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,1,20,113,113,83,0.38791786865772954,connected_continental_support,
+3916646213,prior,worldgen-v1-c3,0,0,geographic,1,0,7,7,26,26,26,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3916646213,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,7,3,57,57,49,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4123212775,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,0,4,1,0,0,0,,continent_count|connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+4123212775,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,2,31,31,31,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+83650185,prior,worldgen-v1-c3,0,0,geographic,1,0,3,9,53,53,53,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+83650185,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,12,55,55,55,0.3500247076264207,connected_continental_support,
+348882634,prior,worldgen-v1-c3,0,0,geographic,1,0,3,10,86,86,86,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+348882634,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,3,10,88,88,71,0.7349014621741895,connected_continental_support,
+804430818,prior,worldgen-v1-c3,0,0,geographic,1,1,3,10,60,60,60,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+804430818,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,7,68,68,68,0.5958317101675107,,
+922463569,prior,worldgen-v1-c3,0,0,geographic,1,0,1,2,55,55,55,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+922463569,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,7,88,88,88,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1305827723,prior,worldgen-v1-c3,0,0,geographic,1,0,3,8,81,81,81,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1305827723,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,16,113,113,113,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1428735181,prior,worldgen-v1-c3,1,0,geographic,2,0,5,11,45,45,45,0.1935860058309038,connected_continental_support,
+1428735181,prior,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,5,8,41,41,41,0.7874290702749891,connected_continental_support,
+1780777804,prior,worldgen-v1-c3,1,0,geographic,3,0,5,15,44,44,44,0.6838537387017255,connected_continental_support,
+1780777804,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,2,27,27,27,0.4456214689265537,connected_continental_support|island_capacity,
+2118533150,prior,worldgen-v1-c3,0,0,geographic,1,0,4,15,58,58,58,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2118533150,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,20,76,76,76,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2271428227,prior,worldgen-v1-c3,0,0,geographic,1,1,2,7,30,30,30,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2271428227,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,9,52,52,33,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2669819080,prior,worldgen-v1-c3,0,0,geographic,1,0,3,9,59,59,59,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2669819080,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,9,105,105,105,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2866279896,prior,worldgen-v1-c3,0,0,geographic,1,1,3,5,28,28,28,,continent_count|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2866279896,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,15,68,68,53,0.7455785212017899,,
+3003675037,prior,worldgen-v1-c3,1,0,geographic,2,1,5,11,58,58,58,0.5190061190432042,connected_continental_support,
+3003675037,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,17,62,62,62,0.3621234814444999,connected_continental_support,
+3457396715,prior,worldgen-v1-c3,1,1,accepted,2,2,4,16,57,57,57,0.39676595744680854,,
+3457396715,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,13,57,57,57,0.4199029126213592,,
+3712532238,prior,worldgen-v1-c3,0,0,geographic,1,0,4,4,49,49,49,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3712532238,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,7,61,61,61,0.2542892156862745,connected_continental_support,
+4012019677,prior,worldgen-v1-c3,0,0,geographic,1,0,6,11,54,54,54,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4012019677,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,5,15,66,66,66,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4217089097,prior,worldgen-v1-c3,1,1,accepted,3,3,3,11,55,55,55,0.8343777976723367,,
+4217089097,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,3,2,7,46,46,46,0.7802651597478809,,
+40417846,prior,worldgen-v1-c3,1,0,geographic,2,1,4,5,17,17,17,0.5675468809797168,connected_continental_support|island_capacity,
+40417846,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,7,69,69,69,0.3950596252129472,connected_continental_support,
+328672770,prior,worldgen-v1-c3,1,1,accepted,2,2,3,11,63,63,63,0.31832073347273604,,
+328672770,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,10,81,81,81,0.5852525643506871,,
+788380411,prior,worldgen-v1-c3,1,0,geographic,2,1,3,9,47,47,47,0.3551108170691366,connected_continental_support,
+788380411,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,5,39,39,39,0.5186214563646471,connected_continental_support,
+1071587381,prior,worldgen-v1-c3,1,1,accepted,2,2,4,10,47,47,47,0.4410003522367031,,
+1071587381,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,7,37,37,37,0.3976458546571136,connected_continental_support,
+1304102165,prior,worldgen-v1-c3,0,0,retryable_gameplay,1,1,1,1,0,0,0,,continent_count|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+1304102165,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,8,74,74,74,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1441686783,prior,worldgen-v1-c3,1,0,geographic,2,0,5,13,59,59,59,0.3140336808340016,connected_continental_support,
+1441686783,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,5,9,67,67,45,0.33921857119503024,connected_continental_support,
+1738569422,prior,worldgen-v1-c3,1,0,geographic,2,0,4,19,61,61,61,0.41398312381608404,connected_continental_support,
+1738569422,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,4,19,65,65,65,0.3561734524991725,connected_continental_support,
+2102282443,prior,worldgen-v1-c3,0,0,geographic,1,1,2,4,47,47,47,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2102282443,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,2,11,89,89,89,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2266739822,prior,worldgen-v1-c3,1,1,accepted,2,2,2,9,39,39,39,0.6488395560040363,,
+2266739822,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,3,9,43,43,43,0.662873399715505,,
+2457343019,prior,worldgen-v1-c3,0,0,geographic,1,0,6,8,54,54,54,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2457343019,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,5,39,39,39,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2800120892,prior,worldgen-v1-c3,0,0,retryable_gameplay,2,2,4,1,0,0,0,0.3640897755610973,archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+2800120892,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,4,5,51,51,51,0.4700609537468627,,
+3058124013,prior,worldgen-v1-c3,1,0,geographic,2,1,6,4,33,33,33,0.2384115959534954,connected_continental_support,
+3058124013,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,7,43,43,34,0.2561704737084164,,
+3342705326,prior,worldgen-v1-c3,1,0,geographic,2,1,3,12,48,48,48,0.47054597701149425,connected_continental_support,
+3342705326,prior,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,3,5,85,85,60,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3605652748,prior,worldgen-v1-c3,0,0,geographic,1,0,4,1,19,19,19,,continent_count|connected_continental_support|island_capacity,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3605652748,prior,worldgen-v1-06a-finite-contact,1,0,geographic,2,2,4,4,36,36,18,0.3528149248803038,marine_connectivity,
+3967302797,prior,worldgen-v1-c3,1,0,geographic,2,1,2,11,42,42,42,0.35061076262793,connected_continental_support,
+3967302797,prior,worldgen-v1-06a-finite-contact,1,1,accepted,3,2,2,16,76,76,76,0.8126934984520123,,
+4156097080,prior,worldgen-v1-c3,1,0,geographic,2,1,6,8,35,35,35,0.3578650754185314,connected_continental_support,
+4156097080,prior,worldgen-v1-06a-finite-contact,1,1,accepted,2,2,6,8,38,38,38,0.3486917887115353,,
+181537382,fresh,worldgen-v1-c3,0,0,retryable_gameplay,2,1,3,2,42,42,42,0.3526984650932497,connected_continental_support,[worldgen/foundation] phase1: Invalid Phase 1 handoff.
+181537382,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,3,10,78,78,78,0.8380439659039928,connected_continental_support,
+306802830,fresh,worldgen-v1-c3,0,0,retryable_gameplay,2,0,6,0,0,0,0,0.26770801113516857,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+306802830,fresh,worldgen-v1-06a-finite-contact,1,1,accepted,4,2,6,15,75,75,49,0.8991421284488755,,
+541417642,fresh,worldgen-v1-c3,0,0,geographic,1,1,2,13,80,80,80,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+541417642,fresh,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,2,17,79,79,79,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+946587851,fresh,worldgen-v1-c3,0,0,geographic,1,0,4,5,58,58,58,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+946587851,fresh,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,4,4,42,42,42,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1197811898,fresh,worldgen-v1-c3,0,0,geographic,1,0,1,5,43,43,43,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1197811898,fresh,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,1,11,67,67,67,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1560285272,fresh,worldgen-v1-c3,1,0,geographic,2,0,3,19,53,53,53,0.3004605367635382,connected_continental_support,
+1560285272,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,3,8,38,38,31,0.4629265678041808,connected_continental_support,
+1798142998,fresh,worldgen-v1-c3,0,0,geographic,1,0,2,15,77,77,77,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+1798142998,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,1,17,70,70,70,0.5547750142396051,connected_continental_support,
+2020625470,fresh,worldgen-v1-c3,0,0,retryable_gameplay,2,1,5,0,0,0,0,0.4742713206189277,connected_continental_support|measured_maritime_chokepoint|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] ""chokepoints"" must contain at least 1 item(s) for a semantically complete package."
+2020625470,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,5,17,64,64,64,0.3384514864423391,connected_continental_support,
+2312817607,fresh,worldgen-v1-c3,1,0,geographic,2,0,1,12,67,67,67,0.49270339292229115,connected_continental_support,
+2312817607,fresh,worldgen-v1-06a-finite-contact,0,0,retryable_gameplay,2,0,1,14,81,81,81,0.6966431827600498,connected_continental_support,[worldgen/foundation] phase2: Phase 2 export blocked by validation.
+2479701815,fresh,worldgen-v1-c3,0,0,retryable_gameplay,1,1,4,1,36,36,36,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2479701815,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,2,1,4,14,56,56,47,0.4253653444676409,connected_continental_support,
+2847351984,fresh,worldgen-v1-c3,0,0,geographic,1,0,6,6,47,47,47,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+2847351984,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,2,0,6,7,55,55,35,0.21957396097124982,connected_continental_support,
+3128503005,fresh,worldgen-v1-c3,0,0,geographic,1,0,3,7,49,49,49,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3128503005,fresh,worldgen-v1-06a-finite-contact,1,1,accepted,4,3,3,13,56,56,56,0.8525220538339742,,
+3376983188,fresh,worldgen-v1-c3,1,0,geographic,2,1,1,5,30,30,30,0.24199180203431,connected_continental_support,
+3376983188,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,3,1,1,13,50,50,50,0.8826096944635883,connected_continental_support,
+3612886934,fresh,worldgen-v1-c3,0,0,geographic,1,0,1,11,72,72,72,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3612886934,fresh,worldgen-v1-06a-finite-contact,0,0,geographic,1,1,1,7,57,57,57,,continent_count,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3948361802,fresh,worldgen-v1-c3,0,0,geographic,1,0,6,11,56,56,56,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+3948361802,fresh,worldgen-v1-06a-finite-contact,0,0,geographic,1,0,6,17,70,70,70,,continent_count|connected_continental_support,"[worldgen/foundation] phase1: [macroGeographyPackage] ""continents"" must contain at least 2 item(s) for a semantically complete package."
+4159887091,fresh,worldgen-v1-c3,0,0,retryable_gameplay,2,0,5,1,0,0,0,0.4997253250320454,connected_continental_support|archipelago,"[worldgen/foundation] phase1: [macroGeographyPackage] ""archipelagoRegions"" must contain at least 1 item(s) for a semantically complete package."
+4159887091,fresh,worldgen-v1-06a-finite-contact,1,0,geographic,3,0,5,12,54,54,42,0.5436216318070473,connected_continental_support,

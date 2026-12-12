@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after verifying 05-E2-B.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A comparison.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -132,7 +132,9 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 ## 06 follow-up
 
-- [ ] 06-A reproduce, attribute and correct repeated mainland forms in versioned candidate; verify evidence and regressions.
+- [x] 06-A reproduce both original atlases, attribute the false centreline axis and test the explicitly versioned finite load. [06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
+- [x] Reconcile 413 + 16 pairs, 37 searches per version, prior Legacy/C3 cohorts, Chromium and CI on `c179539`.
+- [ ] 06-A resolve remaining edge-dominated, repeated mainland profiles. The candidate is experimental. Preserve the C3 default and keep adoption gated.
 - [ ] 06-B causal island family and scale investigation.
 - [ ] 06-C measured marine route refinement.
 - [ ] 06-D autonomy and source coverage investigation.

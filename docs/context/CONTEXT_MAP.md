@@ -5,6 +5,8 @@ Purpose: shared context between ChatGPT Project and Codex; navigation rather tha
 ## Session startup (bounded tasks)
 Read AGENTS.md, PLANS.md, [PROJECT_STATE.md](PROJECT_STATE.md), [ACTIVE_CHECKLIST.md](ACTIVE_CHECKLIST.md) and [NEXT_ENGINEERING_MILESTONE.md](NEXT_ENGINEERING_MILESTONE.md). Consult [HIGH_REASONING_REVIEW_QUEUE.md](HIGH_REASONING_REVIEW_QUEUE.md) for unresolved causal problems. The full reading order below is a reference map, not a requirement to reread every document per session. Use targeted file ranges and extracted metrics.
 
+[06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
+
 [05-E2-B retry and verification](FOUNDATION_GAMEPLAY_RETRY.md) · [05-E2 technical checkpoint](FOUNDATION_WORLD_SELECTION.md) · [Admission and deterministic selection API](WORLDGEN_ADMISSION_CONTRACT.md) · [06 visual and causal review](FOUNDATION_AUTHOR_ACCEPTANCE.md)
 
 ## Reading order

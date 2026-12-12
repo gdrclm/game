@@ -1,4 +1,8 @@
-# 05-E2-B technically verified · 06 author review pending
+# 06-A · measured contact correction tested, mainland diversity unresolved
+
+[06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
+
+Keep `worldgen-v1-c3` as default. The technical experiment on `c179539` is complete. Adoption is blocked by repeated straight profiles and strong frame dependence. Preserve the original author scope below. No automatic transition to subsequent work.
 
 [05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged. [Evidence and replay](review/retry/README.md). No F8/F9 closure or Phase 3.
 
@@ -205,6 +209,10 @@ Baseline: program 0839e8a67b1e39971b0e057d11c67d3a97d22fee, review fe022f09e2157
 2. Run controlled fixed-seed interventions changing one causal owner at a time; preserve independent sources and record before/after fields, source IDs, changed consumers and negative controls. Distinguish shared physical inheritance from artificial repetition. If evidence supports a fix, implement smallest physically justified change at causal owner in an explicitly versioned candidate, not a contour postprocess, random noise, quota, sea-level targeting or selection bias. Rebuild downstream records in causal order. Preserve existing independent inventory, route-after-terrain and material-response invariants unless a specific conflict is documented for author review. Do not silently adopt new default or rewrite saves.
 3. Compare same-seed C3 and candidate maps at common scales, including failed cases. Demonstrate meaningful reduction of the diagnosed artifact with physical evidence and no loss of causal links. If no justified correction or conflicting author constraints, report blocker rather than force improvement. Check mandatory mountains, measured chokepoints, continent support, island shape/landing/capacity, Phase 2 bindings, suitability classification and resume version safety. Preserve legacy/C3 hashes and strict negative controls. Run focused counterfactual tests, then 413 prior first-attempt seeds (397+16), relevant 37 selection requests with bounded observers, legacy49/34, C3 replacement controls, predeclared fresh holdout, browser/runtime and CI. Candidate outcome changes require per-seed measured dispositions, not a requirement to preserve candidate geography or tune success rates.
 4. Report FOUNDATION_MAINLAND_MORPHOLOGY.md, actual aligned before/after atlas, stage attribution, diagnostic distributions, interventions, failed seeds, exact commands and CI. Verify rendered maps. Commit focused verified changes, update state/checklist/queue. Candidate adoption and further author review depend on evidence; no final F8/F9 acceptance.
+
+### 06-A evidence and remaining boundary
+
+[Measured result](FOUNDATION_MAINLAND_MORPHOLOGY.md). Reproduced the four author worlds and failed controls. The experimental contact span follows measured faces and the finite kernel limits very short contacts. Do not rerun this hypothesis as a new correction. The 413 paired first attempts and 16 new inputs show stronger association with real contacts alongside a strong frame effect. Neither the 37 successful searches nor passing CI establishes visual adequacy. Any further 06-A experiment needs an independent physical explanation for along-contact variation or transmission through the existing base mass and relief fields. No shape target, edge suppression or admission feedback.
 
 ## Queued follow-ups (bounded separately after 06-A)
 

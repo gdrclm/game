@@ -1,0 +1,1169 @@
+{
+ "revision": "c179539ac4284f347db52cb7e380f991acf5e5fa",
+ "baseline": "0839e8a67b1e39971b0e057d11c67d3a97d22fee",
+ "ci": [
+  48965669090,
+  48965669078,
+  48965669188
+ ],
+ "policy": "measured-suitability-v1",
+ "versions": [
+  "worldgen-v1-c3",
+  "worldgen-v1-06a-finite-contact"
+ ],
+ "matchedRawHistoricalRows": 422,
+ "freshSeeds": [
+  181537382,
+  306802830,
+  541417642,
+  946587851,
+  1197811898,
+  1560285272,
+  1798142998,
+  2020625470,
+  2312817607,
+  2479701815,
+  2847351984,
+  3128503005,
+  3376983188,
+  3612886934,
+  3948361802,
+  4159887091
+ ],
+ "prior": {
+  "twoVsTwo": {
+   "n": 166,
+   "higher": 96,
+   "delta": [
+    -0.15488736072089399,
+    0.025028020335121665,
+    0.24742470494261032
+   ]
+  },
+  "c3": {
+   "n": 413,
+   "strict": 230,
+   "geography": 45,
+   "status": {
+    "geographic": 325,
+    "retryable_gameplay": 45,
+    "accepted": 43
+   },
+   "failure": {
+    "continent_count": 152,
+    "connected_continental_support": 290,
+    "archipelago": 40,
+    "measured_maritime_chokepoint": 10,
+    "island_capacity": 40,
+    "marine_connectivity": 5
+   },
+   "mountains": 413,
+   "passages": 403,
+   "supported": 57,
+   "islands": {
+    "shaped": 333,
+    "landed": 333,
+    "connected": 331
+   },
+   "plateLines": 2284,
+   "errorRange": [
+    0.9999999999997758,
+    1.0000000000000004
+   ],
+   "abrasion": [
+    13.0,
+    19.0,
+    37.80000000000001
+   ],
+   "worldsTouchingFrame": 3,
+   "strictPredicates": {
+    "archipelagoSignificance": 40,
+    "meanScore": 40,
+    "chokeValue": 13,
+    "phase2.design.tension_vs_relief": 1,
+    "routeRichness": 4,
+    "historyPotential": 4,
+    "routeOrCorridor": 4,
+    "phase2.gameplay.relief_relevance": 1
+   },
+   "bodies": 712,
+   "atBorder": 3,
+   "pairs": 339,
+   "worldsWithPairs": 261,
+   "metric": {
+    "area": [
+     1075.4,
+     2945.5,
+     6652.099999999999
+    ],
+    "elongation": [
+     1.281295837155567,
+     2.0648240847397634,
+     4.2708543267614125
+    ],
+    "orientation": [
+     10.285054446296668,
+     90.37330099539842,
+     171.37199560721535
+    ],
+    "perimeter": [
+     175.30651506262083,
+     368.8355697996835,
+     707.775511859507
+    ],
+    "p4": [
+     206.0,
+     441.0,
+     843.8
+    ],
+    "pOverA": [
+     0.0990689794204137,
+     0.1289318515438333,
+     0.1674855725941826
+    ],
+    "compactness": [
+     0.1489042284859633,
+     0.27217213173506455,
+     0.4735926660692044
+    ],
+    "curvature4": [
+     0.05316249823442879,
+     0.06469627570937578,
+     0.0824980582671153
+    ],
+    "curvature8": [
+     0.03525689542902115,
+     0.04475587973478926,
+     0.05842876280373765
+    ],
+    "straight12": [
+     0.5389834303627408,
+     0.641718445992594,
+     0.7221264367816091
+    ]
+   },
+   "interiorElongation": [
+    1.2805638402197512,
+    2.06539156681852,
+    4.274851207527731
+   ],
+   "pairIoU": [
+    0.27580126278764566,
+    0.41398312381608404,
+    0.7792073011734029
+   ],
+   "worldMaxIoU": [
+    0.2741709481550677,
+    0.4014036288942143,
+    0.7576733204550332
+   ],
+   "scaleDifference": [
+    0.0003812305175682207,
+    0.0019204921631529315,
+    0.005077283957185672
+   ]
+  },
+  "finite": {
+   "n": 413,
+   "strict": 300,
+   "geography": 83,
+   "status": {
+    "accepted": 80,
+    "geographic": 324,
+    "retryable_gameplay": 9
+   },
+   "failure": {
+    "connected_continental_support": 281,
+    "marine_connectivity": 6,
+    "continent_count": 105,
+    "island_capacity": 7
+   },
+   "mountains": 413,
+   "passages": 413,
+   "supported": 86,
+   "islands": {
+    "shaped": 406,
+    "landed": 406,
+    "connected": 401
+   },
+   "plateLines": 2278,
+   "errorRange": [
+    0,
+    6.697875606238972e-07
+   ],
+   "abrasion": [
+    11.0,
+    15.0,
+    21.80000000000001
+   ],
+   "worldsTouchingFrame": 412,
+   "strictPredicates": {
+    "phase2.gameplay.relief_relevance": 4,
+    "phase2.design.tension_vs_relief": 4,
+    "meanScore": 1
+   },
+   "bodies": 800,
+   "atBorder": 790,
+   "pairs": 473,
+   "worldsWithPairs": 308,
+   "metric": {
+    "area": [
+     1028.8,
+     2118.0,
+     4536.0
+    ],
+    "elongation": [
+     1.5694685986456953,
+     2.7883862537408945,
+     4.243915149075846
+    ],
+    "orientation": [
+     16.093923586338914,
+     90.69786908993592,
+     155.74504764928218
+    ],
+    "perimeter": [
+     159.38691911333146,
+     285.22539674441657,
+     551.5306058209783
+    ],
+    "p4": [
+     180.0,
+     323.0,
+     636.2
+    ],
+    "pOverA": [
+     0.11257576304537739,
+     0.13229486880972785,
+     0.16316911968038242
+    ],
+    "compactness": [
+     0.18191060928177585,
+     0.34191944088396453,
+     0.5337840263564938
+    ],
+    "curvature4": [
+     0.052143310301890566,
+     0.06354509856643337,
+     0.08232864635543675
+    ],
+    "curvature8": [
+     0.036853383206181624,
+     0.04408069064710899,
+     0.05797731879451752
+    ],
+    "straight12": [
+     0.5564251207729469,
+     0.671857677383592,
+     0.7411227232009555
+    ]
+   },
+   "interiorElongation": [
+    1.833524426232625,
+    2.962377577665925,
+    4.18885229847445
+   ],
+   "pairIoU": [
+    0.3214290091796399,
+    0.5091210613598673,
+    0.8221945265792532
+   ],
+   "worldMaxIoU": [
+    0.31129881592321423,
+    0.49139048842830946,
+    0.8224311475019779
+   ],
+   "scaleDifference": [
+    0.00030522380281488014,
+    0.001965282246804756,
+    0.0056554810180223574
+   ]
+  },
+  "comparable": 237,
+  "deltaIoU": [
+   -0.1588307531467893,
+   0.06257725335221714,
+   0.3802536160054798
+  ],
+  "lower": 87,
+  "higher": 150,
+  "gainedPair": 71,
+  "lostPair": 24,
+  "hashTransitions": {
+   "crust": {
+    "same": 413
+   },
+   "drainage": {
+    "changed": 413
+   },
+   "final": {
+    "changed": 413
+   },
+   "kinematics": {
+    "same": 413
+   },
+   "preWaterBed": {
+    "changed": 413
+   },
+   "regional": {
+    "changed": 373,
+    "onlyFinite": 40
+   },
+   "routes": {
+    "changed": 413
+   },
+   "tectonics": {
+    "changed": 413
+   },
+   "volcanic": {
+    "changed": 413
+   },
+   "weather": {
+    "changed": 413
+   }
+  },
+  "transition": {
+   "geographic -> accepted": 48,
+   "geographic -> geographic": 270,
+   "retryable_gameplay -> geographic": 40,
+   "geographic -> retryable_gameplay": 7,
+   "accepted -> accepted": 27,
+   "retryable_gameplay -> accepted": 5,
+   "accepted -> geographic": 14,
+   "accepted -> retryable_gameplay": 2
+  }
+ },
+ "fresh": {
+  "twoVsTwo": {
+   "n": 4,
+   "higher": 3,
+   "delta": [
+    -0.046334074611419224,
+    0.18320291043920062,
+    0.4009237875188478
+   ]
+  },
+  "c3": {
+   "n": 16,
+   "strict": 3,
+   "geography": 0,
+   "status": {
+    "retryable_gameplay": 5,
+    "geographic": 11
+   },
+   "failure": {
+    "connected_continental_support": 14,
+    "measured_maritime_chokepoint": 2,
+    "archipelago": 3,
+    "continent_count": 9
+   },
+   "mountains": 16,
+   "passages": 14,
+   "supported": 0,
+   "islands": {
+    "shaped": 13,
+    "landed": 13,
+    "connected": 13
+   },
+   "plateLines": 80,
+   "errorRange": [
+    0.9999999999997856,
+    1.0000000000000002
+   ],
+   "abrasion": [
+    12.0,
+    17.5,
+    26.5
+   ],
+   "worldsTouchingFrame": 0,
+   "strictPredicates": {
+    "chokeValue": 3,
+    "archipelagoSignificance": 3,
+    "historyPotential": 1,
+    "meanScore": 4
+   },
+   "bodies": 23,
+   "atBorder": 0,
+   "pairs": 7,
+   "worldsWithPairs": 7,
+   "metric": {
+    "area": [
+     1200.6,
+     3277.0,
+     6827.6
+    ],
+    "elongation": [
+     1.4595574921137215,
+     1.8058591668753925,
+     4.508209663273529
+    ],
+    "orientation": [
+     12.156701886236164,
+     99.49004490764162,
+     170.8182151837338
+    ],
+    "perimeter": [
+     188.17341981845212,
+     403.01933598375706,
+     782.4136936313091
+    ],
+    "p4": [
+     218.4,
+     478.0,
+     918.4000000000001
+    ],
+    "pOverA": [
+     0.09734348323329127,
+     0.1259161340734532,
+     0.17082449800698443
+    ],
+    "compactness": [
+     0.15229603485232876,
+     0.28672888593669094,
+     0.45182979704175796
+    ],
+    "curvature4": [
+     0.055449759325295105,
+     0.06633158120194503,
+     0.0755874168393654
+    ],
+    "curvature8": [
+     0.03508899327549582,
+     0.044539661542393916,
+     0.05114460197735621
+    ],
+    "straight12": [
+     0.5760597706660273,
+     0.6217616580310881,
+     0.7117856872969093
+    ]
+   },
+   "interiorElongation": [
+    1.4595574921137215,
+    1.8058591668753925,
+    4.508209663273529
+   ],
+   "pairIoU": [
+    0.25742152749482516,
+    0.3526984650932497,
+    0.49551216576619284
+   ],
+   "worldMaxIoU": [
+    0.25742152749482516,
+    0.3526984650932497,
+    0.49551216576619284
+   ],
+   "scaleDifference": [
+    0.0003655649023278418,
+    0.0030431270434137514,
+    0.004108451367549616
+   ]
+  },
+  "finite": {
+   "n": 16,
+   "strict": 10,
+   "geography": 2,
+   "status": {
+    "geographic": 13,
+    "accepted": 2,
+    "retryable_gameplay": 1
+   },
+   "failure": {
+    "connected_continental_support": 13,
+    "continent_count": 5
+   },
+   "mountains": 16,
+   "passages": 16,
+   "supported": 2,
+   "islands": {
+    "shaped": 16,
+    "landed": 16,
+    "connected": 16
+   },
+   "plateLines": 79,
+   "errorRange": [
+    0,
+    6.548786331932187e-07
+   ],
+   "abrasion": [
+    8.5,
+    14.5,
+    19.0
+   ],
+   "worldsTouchingFrame": 16,
+   "strictPredicates": {
+    "phase2.design.tension_vs_relief": 1
+   },
+   "bodies": 33,
+   "atBorder": 33,
+   "pairs": 25,
+   "worldsWithPairs": 11,
+   "metric": {
+    "area": [
+     871.4,
+     1678.0,
+     4408.000000000001
+    ],
+    "elongation": [
+     1.7264704670234736,
+     3.0375094468630373,
+     4.168825597093672
+    ],
+    "orientation": [
+     19.703481476215575,
+     81.9973004309105,
+     149.8400474372972
+    ],
+    "perimeter": [
+     149.2582827844797,
+     214.71067811865515,
+     532.4889752606356
+    ],
+    "p4": [
+     160.8,
+     244.0,
+     598.8000000000001
+    ],
+    "pOverA": [
+     0.11005207978434578,
+     0.13857069925098534,
+     0.17277489990918704
+    ],
+    "compactness": [
+     0.20852954520654912,
+     0.42817787971478566,
+     0.5976162725347416
+    ],
+    "curvature4": [
+     0.054414008942669116,
+     0.06322515274672572,
+     0.07970512148917892
+    ],
+    "curvature8": [
+     0.03773102664047766,
+     0.04603023387084903,
+     0.0581784101062078
+    ],
+    "straight12": [
+     0.543937229733696,
+     0.6505376344086021,
+     0.7248611111111111
+    ]
+   },
+   "interiorElongation": null,
+   "pairIoU": [
+    0.4269169906624376,
+    0.5513257575757575,
+    0.8510166183048992
+   ],
+   "worldMaxIoU": [
+    0.3384514864423391,
+    0.5547750142396051,
+    0.8826096944635883
+   ],
+   "scaleDifference": [
+    0.0005239044709357767,
+    0.0017421088248112948,
+    0.0038979673218503042
+   ]
+  },
+  "comparable": 7,
+  "deltaIoU": [
+   -0.027990149605634326,
+   0.20393978983775862,
+   0.6351076273599355
+  ],
+  "lower": 1,
+  "higher": 6,
+  "gainedPair": 4,
+  "lostPair": 0,
+  "hashTransitions": {
+   "crust": {
+    "same": 16
+   },
+   "drainage": {
+    "changed": 16
+   },
+   "final": {
+    "changed": 16
+   },
+   "kinematics": {
+    "same": 16
+   },
+   "preWaterBed": {
+    "changed": 16
+   },
+   "regional": {
+    "changed": 13,
+    "onlyFinite": 3
+   },
+   "routes": {
+    "changed": 16
+   },
+   "tectonics": {
+    "changed": 16
+   },
+   "volcanic": {
+    "changed": 16
+   },
+   "weather": {
+    "changed": 16
+   }
+  },
+  "transition": {
+   "retryable_gameplay -> geographic": 4,
+   "retryable_gameplay -> accepted": 1,
+   "geographic -> geographic": 9,
+   "geographic -> retryable_gameplay": 1,
+   "geographic -> accepted": 1
+  }
+ },
+ "mandatory": {
+  "twoVsTwo": {
+   "n": 17,
+   "higher": 9,
+   "delta": [
+    -0.14115843859875138,
+    0.014780780254413872,
+    0.20936787533040305
+   ]
+  },
+  "c3": {
+   "n": 49,
+   "strict": 20,
+   "geography": 5,
+   "status": {
+    "retryable_gameplay": 8,
+    "geographic": 36,
+    "accepted": 5
+   },
+   "failure": {
+    "archipelago": 8,
+    "continent_count": 23,
+    "measured_maritime_chokepoint": 1,
+    "connected_continental_support": 26,
+    "island_capacity": 4
+   },
+   "mountains": 49,
+   "passages": 48,
+   "supported": 7,
+   "islands": {
+    "shaped": 37,
+    "landed": 37,
+    "connected": 37
+   },
+   "plateLines": 268,
+   "errorRange": [
+    0.9999999999997814,
+    1.0000000000000004
+   ],
+   "abrasion": [
+    13.8,
+    20.0,
+    35.400000000000006
+   ],
+   "worldsTouchingFrame": 1,
+   "strictPredicates": {
+    "archipelagoSignificance": 8,
+    "meanScore": 8,
+    "chokeValue": 1
+   },
+   "bodies": 79,
+   "atBorder": 1,
+   "pairs": 34,
+   "worldsWithPairs": 26,
+   "metric": {
+    "area": [
+     1308.8,
+     3429.0,
+     7015.200000000001
+    ],
+    "elongation": [
+     1.2946938252441933,
+     1.9956483461193453,
+     3.9059718019847223
+    ],
+    "orientation": [
+     8.91146868777334,
+     87.91357922463428,
+     172.64295542055234
+    ],
+    "perimeter": [
+     189.17098115668801,
+     397.60512242138407,
+     788.9681958742146
+    ],
+    "p4": [
+     216.0,
+     476.0,
+     914.4000000000001
+    ],
+    "pOverA": [
+     0.09750624681355947,
+     0.12738516607806785,
+     0.16402233015800965
+    ],
+    "compactness": [
+     0.14335679838757265,
+     0.24756845730087756,
+     0.44944761585484805
+    ],
+    "curvature4": [
+     0.05404359039691261,
+     0.06404810894079195,
+     0.07962772335569476
+    ],
+    "curvature8": [
+     0.03465648967536282,
+     0.04390854683249531,
+     0.05352145104421082
+    ],
+    "straight12": [
+     0.5704102564102563,
+     0.6563981042654028,
+     0.7141527758382105
+    ]
+   },
+   "interiorElongation": [
+    1.2943601625192547,
+    1.963424982996282,
+    3.9164845294595443
+   ],
+   "pairIoU": [
+    0.29164042659646167,
+    0.38436253421199856,
+    0.6265297202158505
+   ],
+   "worldMaxIoU": [
+    0.3173664913119719,
+    0.3869202269919137,
+    0.7261976079559385
+   ],
+   "scaleDifference": [
+    0.00031685173652234446,
+    0.0014783161580221305,
+    0.004888732527463057
+   ]
+  },
+  "finite": {
+   "n": 49,
+   "strict": 33,
+   "geography": 9,
+   "status": {
+    "geographic": 39,
+    "accepted": 9,
+    "retryable_gameplay": 1
+   },
+   "failure": {
+    "connected_continental_support": 32,
+    "marine_connectivity": 2,
+    "continent_count": 15
+   },
+   "mountains": 49,
+   "passages": 49,
+   "supported": 10,
+   "islands": {
+    "shaped": 49,
+    "landed": 49,
+    "connected": 47
+   },
+   "plateLines": 270,
+   "errorRange": [
+    0,
+    6.61305762683847e-07
+   ],
+   "abrasion": [
+    10.8,
+    14.0,
+    19.200000000000003
+   ],
+   "worldsTouchingFrame": 49,
+   "strictPredicates": {
+    "phase2.gameplay.relief_relevance": 1
+   },
+   "bodies": 93,
+   "atBorder": 92,
+   "pairs": 55,
+   "worldsWithPairs": 34,
+   "metric": {
+    "area": [
+     1046.8,
+     2012.0,
+     4687.0
+    ],
+    "elongation": [
+     1.563927684618297,
+     2.8080679123617784,
+     3.8068975427321354
+    ],
+    "orientation": [
+     18.433343534951867,
+     89.39224548064517,
+     153.24491584739854
+    ],
+    "perimeter": [
+     163.41707063234793,
+     266.85281374238633,
+     568.7511252418669
+    ],
+    "p4": [
+     180.8,
+     302.0,
+     663.2
+    ],
+    "pOverA": [
+     0.11181909015674761,
+     0.13284396408669275,
+     0.17103406016241243
+    ],
+    "compactness": [
+     0.18263307488574332,
+     0.3257601736541965,
+     0.5479460755576492
+    ],
+    "curvature4": [
+     0.05418495287512035,
+     0.06315801541330253,
+     0.08219038049001837
+    ],
+    "curvature8": [
+     0.037630038532057306,
+     0.044699131006856054,
+     0.05781721880553968
+    ],
+    "straight12": [
+     0.5750684931506849,
+     0.671875,
+     0.7389613259668508
+    ]
+   },
+   "interiorElongation": [
+    4.40639348084005,
+    4.40639348084005,
+    4.40639348084005
+   ],
+   "pairIoU": [
+    0.33222741992324095,
+    0.5638623326959847,
+    0.8526663812358636
+   ],
+   "worldMaxIoU": [
+    0.2910613257884627,
+    0.44066621720251864,
+    0.8607240730071196
+   ],
+   "scaleDifference": [
+    0.00019904846370639718,
+    0.0016014969334213758,
+    0.005343332778670407
+   ]
+  },
+  "comparable": 24,
+  "deltaIoU": [
+   -0.12657046011105905,
+   0.06297999090186163,
+   0.3180024310326783
+  ],
+  "lower": 9,
+  "higher": 15,
+  "gainedPair": 10,
+  "lostPair": 2,
+  "hashTransitions": {
+   "crust": {
+    "same": 49
+   },
+   "drainage": {
+    "changed": 49
+   },
+   "final": {
+    "changed": 49
+   },
+   "kinematics": {
+    "same": 49
+   },
+   "preWaterBed": {
+    "changed": 49
+   },
+   "regional": {
+    "onlyFinite": 8,
+    "changed": 41
+   },
+   "routes": {
+    "changed": 49
+   },
+   "tectonics": {
+    "changed": 49
+   },
+   "volcanic": {
+    "changed": 49
+   },
+   "weather": {
+    "changed": 49
+   }
+  },
+  "transition": {
+   "retryable_gameplay -> geographic": 8,
+   "geographic -> accepted": 5,
+   "geographic -> geographic": 30,
+   "accepted -> accepted": 4,
+   "geographic -> retryable_gameplay": 1,
+   "accepted -> geographic": 1
+  }
+ },
+ "searches": [
+  {
+   "status": {
+    "accepted": 37
+   },
+   "attempts": 332,
+   "lengths": {
+    "7": 3,
+    "17": 2,
+    "4": 5,
+    "1": 5,
+    "5": 6,
+    "12": 2,
+    "19": 1,
+    "3": 2,
+    "22": 3,
+    "9": 2,
+    "6": 2,
+    "29": 1,
+    "21": 1,
+    "25": 1,
+    "2": 1
+   },
+   "dispositions": {
+    "geographic": 255,
+    "accepted": 37,
+    "retryable_gameplay": 40
+   }
+  },
+  {
+   "status": {
+    "accepted": 37
+   },
+   "attempts": 198,
+   "lengths": {
+    "11": 2,
+    "5": 5,
+    "1": 10,
+    "6": 3,
+    "4": 5,
+    "12": 3,
+    "7": 2,
+    "2": 2,
+    "13": 1,
+    "17": 1,
+    "8": 2,
+    "3": 1
+   },
+   "dispositions": {
+    "geographic": 157,
+    "accepted": 37,
+    "retryable_gameplay": 4
+   }
+  }
+ ],
+ "supplement": [
+  {
+   "seed": 1205520015,
+   "version": "worldgen-v1-c3",
+   "status": "retryable_gameplay",
+   "strict": false,
+   "eligible": true,
+   "reason": "[worldgen/foundation] phase2: Phase 2 export blocked by validation."
+  },
+  {
+   "seed": 1205520015,
+   "version": "worldgen-v1-06a-finite-contact",
+   "status": "geographic",
+   "strict": true,
+   "eligible": false,
+   "reason": null
+  },
+  {
+   "seed": 1013904284,
+   "version": "worldgen-v1-c3",
+   "status": "retryable_gameplay",
+   "strict": false,
+   "eligible": false,
+   "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"archipelagoRegions\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"chokepoints\" must contain at least 1 item(s) for a semantically complete package."
+  },
+  {
+   "seed": 1013904284,
+   "version": "worldgen-v1-06a-finite-contact",
+   "status": "geographic",
+   "strict": true,
+   "eligible": false,
+   "reason": null
+  },
+  {
+   "seed": 4083170950,
+   "version": "worldgen-v1-c3",
+   "status": "retryable_gameplay",
+   "strict": false,
+   "eligible": false,
+   "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] \"archipelagoRegions\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"chokepoints\" must contain at least 1 item(s) for a semantically complete package. [macroGeographyPackage] \"macroRoutes\" must contain at least 1 item(s) for a semantically complete package."
+  },
+  {
+   "seed": 4083170950,
+   "version": "worldgen-v1-06a-finite-contact",
+   "status": "geographic",
+   "strict": false,
+   "eligible": false,
+   "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package."
+  },
+  {
+   "seed": 2638811423,
+   "version": "worldgen-v1-c3",
+   "status": "accepted",
+   "strict": true,
+   "eligible": true,
+   "reason": null
+  },
+  {
+   "seed": 2638811423,
+   "version": "worldgen-v1-06a-finite-contact",
+   "status": "geographic",
+   "strict": true,
+   "eligible": false,
+   "reason": null
+  }
+ ],
+ "resumed": {
+  "selection": {
+   "retryPolicy": "measured-suitability-v1",
+   "algorithm": "uint32-weyl-9e3779b9-v1",
+   "admissionVersion": "geography-admission-v1",
+   "generationVersion": "worldgen-v1-06a-finite-contact",
+   "requestedSeed": 2669819080,
+   "status": "accepted",
+   "cursor": 2,
+   "effectiveSeed": 1029287553
+  },
+  "paused": 1,
+  "historyMatches": true
+ },
+ "legacy": [
+  49,
+  34
+ ],
+ "other": {
+  "critical-regression": [
+   1665754063,
+   2666689910
+  ],
+  "plate-contact": [
+   1122193213,
+   3479992453,
+   3418526133
+  ],
+  "residual-geography": [
+   813476365,
+   3224355349
+  ],
+  "residual-recovery": [
+   1240171611,
+   4286438917,
+   4144686569,
+   1683167796,
+   2248663653
+  ]
+ },
+ "causal": [
+  "Recovery locality on seed 16908799"
+ ],
+ "controls": [
+  "locality",
+  "transport",
+  "independent-datum",
+  "measured-port-roles",
+  "seed-report"
+ ],
+ "browser": {
+  "revision": "c179539ac4284f347db52cb7e380f991acf5e5fa",
+  "node": "v22.23.5",
+  "chromium": "156.0.8078.79",
+  "tests": [
+   {
+    "path": "tests/worldgen-phase0-tests.html",
+    "total": 5,
+    "passed": 5,
+    "failed": 0,
+    "pageErrors": []
+   },
+   {
+    "path": "tests/crafting-tests.html",
+    "total": 270,
+    "passed": 270,
+    "failed": 0,
+    "pageErrors": []
+   }
+  ],
+  "gameBoot": {
+   "status": 200,
+   "canvases": [
+    "mapCanvas",
+    "gameCanvas",
+    "selectedCharacterPortrait"
+   ],
+   "pageErrors": []
+  },
+  "foundation": {
+   "mainland": [
+    "worldgen-v1-06a-finite-contact",
+    86,
+    "finite_shared_face_load_v1"
+   ],
+   "defaultGenerationVersion": "worldgen-v1-c3",
+   "historical": {
+    "generationVersion": "worldgen-v1-legacy",
+    "continents": 2
+   },
+   "positive": {
+    "generationVersion": "worldgen-v1-c3",
+    "continents": 2
+   },
+   "projected": {
+    "generationVersion": "worldgen-v1-c3",
+    "continents": 2
+   },
+   "polarSource": [
+    71,
+    0
+   ],
+   "stitchedPaths": {
+    "version": 2,
+    "routes": 6,
+    "crossesResolutions": true
+   },
+   "selection": [
+    "cancelled",
+    1,
+    "geographic",
+    "accepted",
+    1168653571,
+    40
+   ],
+   "negative": {
+    "phase": "phase1",
+    "generationVersion": "worldgen-v1-c3",
+    "score": 0.2881,
+    "reasons": [
+     "choke usefulness score 0.29 is below the minimum threshold."
+    ],
+    "passages": 1
+   },
+   "policyCheck": [
+    "cancelled",
+    1,
+    "measured-suitability-v1",
+    "retryable_gameplay",
+    0.28812853676745054
+   ],
+   "invalidVersionRejected": true,
+   "storageUnchanged": true
+  }
+ }
+}

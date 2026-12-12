@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged. [Contract](WORLDGEN_ADMISSION_CONTRACT.md). Active 06 awaits [author visual and causal review](FOUNDATION_AUTHOR_ACCEPTANCE.md). No F8/F9 closure or Phase 3 authorization.
+**Current checkpoint · 12 December 2026.** [06-A morphology](FOUNDATION_MAINLAND_MORPHOLOGY.md) · [Paired atlas](review/mainland/atlas.pdf) · [Commands and evidence](review/mainland/README.md)
+
+Program `c179539` preserves C3 as default. The opt-in finite contact experiment removes the false centreline load but fails the broader visual objective. In 150/237 comparable worlds shapes grew more alike and 790/800 large bodies touch the frame. Do not promote the candidate. No final author acceptance.
+
+**Previous checkpoint.** [05-E2-B](FOUNDATION_GAMEPLAY_RETRY.md) implements `measured-suitability-v1` on `0839e8a`. Retry requires evidence for every failed predicate. Integrity, execution, unknown and unclassified failures take precedence. Checkpoints without the policy version are rejected. Strict gates and both physical versions are unchanged. [Contract](WORLDGEN_ADMISSION_CONTRACT.md). Active 06 awaits [author visual and causal review](FOUNDATION_AUTHOR_ACCEPTANCE.md). No F8/F9 closure or Phase 3 authorization.
 
 C3 baseline (6 December 2026): 05-E1-C verified on `e7f65aa`. `worldgen-v1-c3` is the default foundation generator; use `worldgen-v1-legacy` for historical replay. C3 strictly exports 205/365 prior and 9/16 new worlds, with 36 and 2 expanded-geography positives. Both attempts match for all 381 unique seeds. The original 49 strict exports and 34 causal checks pass on the legacy version. The separate 05-E2 work is recorded below. [Adoption report and atlas](FOUNDATION_C3_ADOPTION.md) · [Foundation CI](https://github.com/gdrclm/game/actions/runs/47644484519) · [C3 matrix](https://github.com/gdrclm/game/actions/runs/47644484558).
 
@@ -153,4 +157,4 @@ AUTHOR, 2026-12-12:
 
 No final physical acceptance. Preserve approved thresholds, independent submarine-first causality, measured-suitability-v1 fail-closed policy and strict historical replay. No new size/origin quotas, arbitrary visual noise, forced water autonomy, new ecology or Phase 3. New physical candidates must have explicit version identity; keep C3 and legacy replay unchanged until separate verified adoption. Numerical shape metrics are diagnostic, not new author gates.
 
-[Active plan](NEXT_ENGINEERING_MILESTONE.md). 06-B/C/D and repeat review queued; implementation pending.
+[Active plan](NEXT_ENGINEERING_MILESTONE.md). The measured source correction is implemented only in `worldgen-v1-06a-finite-contact`. On 413 paired inputs C3 and the experiment export 230 and 300 respectively. Joint admission is 43 and 80. The same 37 requests completed in 332 and 198 attempts. A separate 16-input holdout gave 0 and 2 joint passes. All three CI runs passed. Historical hashes, retry policy and strict refusals were preserved. 06-A visual sufficiency remains open. 06-B/C/D and repeat review remain queued.
