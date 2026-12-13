@@ -1,0 +1,546 @@
+{
+ "seed": 2027808484,
+ "macroSeed": 4087583415,
+ "trials": {
+  "conflictPressure": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "conflictPressure"
+   ],
+   "intake": [
+    "macroSeed",
+    "conflictPressure"
+   ],
+   "normalized": [
+    "conflictPressure"
+   ],
+   "valid": true
+  },
+  "dynastyPressure": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "dynastyPressure"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "maritimeDependence": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "maritimeDependence"
+   ],
+   "intake": [
+    "macroSeed",
+    "maritimeDependence"
+   ],
+   "normalized": [
+    "maritimeDependence"
+   ],
+   "valid": true
+  },
+  "environmentalVolatility": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "environmentalVolatility"
+   ],
+   "intake": [
+    "macroSeed",
+    "environmentalVolatility"
+   ],
+   "normalized": [
+    "environmentalVolatility"
+   ],
+   "valid": true
+  },
+  "collapseIntensity": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "collapseIntensity"
+   ],
+   "intake": [
+    "macroSeed",
+    "collapseIntensity"
+   ],
+   "normalized": [
+    "collapseIntensity"
+   ],
+   "valid": true
+  },
+  "religiousInertia": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "religiousInertia"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "institutionalPlasticity": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "institutionalPlasticity"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "migrationPressure": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "migrationPressure"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "centralizationBias": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "centralizationBias"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "memoryPersistence": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "memoryPersistence"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "heroicAgencyBias": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "heroicAgencyBias"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "routeFragilityBias": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "routeFragilityBias"
+   ],
+   "intake": [
+    "macroSeed",
+    "routeFragilityBias"
+   ],
+   "normalized": [
+    "routeFragilityBias"
+   ],
+   "valid": true
+  },
+  "culturalPermeability": {
+   "changedSeeds": [
+    "macroGeographySeed",
+    "pressureSeed",
+    "rhythmSeed",
+    "religionSeed",
+    "mentalSeed",
+    "civilizationSeed",
+    "dynastySeed",
+    "eventSeed",
+    "collapseSeed",
+    "archipelagoSeed",
+    "islandHistorySeed",
+    "settlementSeed",
+    "spatialSeed",
+    "npcSeed"
+   ],
+   "profile": [
+    "culturalPermeability"
+   ],
+   "intake": [
+    "macroSeed"
+   ],
+   "normalized": [],
+   "valid": true
+  },
+  "worldPresetMode": {
+   "changedSeeds": [],
+   "profile": [],
+   "intake": [],
+   "normalized": [],
+   "valid": true
+  }
+ },
+ "baseline": {
+  "args": {
+   "conflictPressure": 0.3007786563919922,
+   "maritimeDependence": 0.3932713674960865,
+   "environmentalVolatility": 0.38138498853064245,
+   "coastJaggedness": 0.5,
+   "routeFragilityBias": 0.3831451715384092,
+   "collapseIntensity": 0.251496319922357
+  },
+  "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+  "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+  "archipelagoRegions": "4ebeb55dcf1b60f0f851984f770de28907a85a3370dd5ff371780cd6be8f1c8d",
+  "macroRoutes": "c812c0e8c8968444ccf8133347be1f86822916729a1de42db664317da62af098",
+  "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+  "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+  "chokepoints": "297d00909b9dd18b276e4299bb9b19bd6e1f6a4969938e19f37feaa875f8cc45",
+  "grid": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+  "handoff": "2ee8219255fe849ff46e1f6e459f4eed3c6ccaf267df20d5d351a37988876c5e",
+  "records": 70
+ },
+ "runs": {
+  "conflictPressure": {
+   "state": {
+    "args": {
+     "conflictPressure": 0.40077865639199217,
+     "maritimeDependence": 0.3932713674960865,
+     "environmentalVolatility": 0.38138498853064245,
+     "coastJaggedness": 0.5,
+     "routeFragilityBias": 0.3831451715384092,
+     "collapseIntensity": 0.251496319922357
+    },
+    "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+    "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+    "archipelagoRegions": "4ebeb55dcf1b60f0f851984f770de28907a85a3370dd5ff371780cd6be8f1c8d",
+    "macroRoutes": "c812c0e8c8968444ccf8133347be1f86822916729a1de42db664317da62af098",
+    "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+    "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+    "chokepoints": "297d00909b9dd18b276e4299bb9b19bd6e1f6a4969938e19f37feaa875f8cc45",
+    "grid": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+    "handoff": "2ee8219255fe849ff46e1f6e459f4eed3c6ccaf267df20d5d351a37988876c5e",
+    "records": 70
+   },
+   "changed": [
+    "args"
+   ]
+  },
+  "maritimeDependence": {
+   "state": {
+    "args": {
+     "conflictPressure": 0.3007786563919922,
+     "maritimeDependence": 0.49327136749608647,
+     "environmentalVolatility": 0.38138498853064245,
+     "coastJaggedness": 0.5,
+     "routeFragilityBias": 0.3831451715384092,
+     "collapseIntensity": 0.251496319922357
+    },
+    "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+    "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+    "archipelagoRegions": "7939daf33aa43b48a79e49a434262189eb3aa77875fb9d2755acb0b6b05d46f2",
+    "macroRoutes": "c812c0e8c8968444ccf8133347be1f86822916729a1de42db664317da62af098",
+    "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+    "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+    "chokepoints": "297d00909b9dd18b276e4299bb9b19bd6e1f6a4969938e19f37feaa875f8cc45",
+    "grid": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+    "handoff": "cddcf1c847b9b91a866bf953f179016eec1bccd9eede320644ab9406d20ef56e",
+    "records": 70
+   },
+   "changed": [
+    "args",
+    "archipelagoRegions",
+    "handoff"
+   ]
+  },
+  "environmentalVolatility": {
+   "state": {
+    "args": {
+     "conflictPressure": 0.3007786563919922,
+     "maritimeDependence": 0.3932713674960865,
+     "environmentalVolatility": 0.4813849885306425,
+     "coastJaggedness": 0.5,
+     "routeFragilityBias": 0.3831451715384092,
+     "collapseIntensity": 0.251496319922357
+    },
+    "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+    "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+    "archipelagoRegions": "6df73b98c5481d9f942d35cdc6a713a677dad0867cfc2d4727caadcaa48b2adb",
+    "macroRoutes": "bdf6286d57ff6697ccc2b7acdbb230d17aec28475f4e485d13fd1feefa6a2ec6",
+    "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+    "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+    "chokepoints": "66370fafe8c86cd7ce04cac824ee62731baf6788de93a16ebc270fa71516db97",
+    "grid": "48d6db275576e1d2ad7adb47a520f308691f258e9e390b95a7477ec8ee36e4cd",
+    "handoff": "c52a8c215cf2c362d08144a00285941239c4bdbc079c04bd1cad3e81651a680b",
+    "records": 70
+   },
+   "changed": [
+    "args",
+    "archipelagoRegions",
+    "macroRoutes",
+    "chokepoints",
+    "grid",
+    "handoff"
+   ]
+  },
+  "coastJaggedness": {
+   "state": {
+    "args": {
+     "conflictPressure": 0.3007786563919922,
+     "maritimeDependence": 0.3932713674960865,
+     "environmentalVolatility": 0.38138498853064245,
+     "coastJaggedness": 0.6,
+     "routeFragilityBias": 0.3831451715384092,
+     "collapseIntensity": 0.251496319922357
+    },
+    "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+    "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+    "archipelagoRegions": "4ebeb55dcf1b60f0f851984f770de28907a85a3370dd5ff371780cd6be8f1c8d",
+    "macroRoutes": "c812c0e8c8968444ccf8133347be1f86822916729a1de42db664317da62af098",
+    "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+    "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+    "chokepoints": "297d00909b9dd18b276e4299bb9b19bd6e1f6a4969938e19f37feaa875f8cc45",
+    "grid": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+    "handoff": "2ee8219255fe849ff46e1f6e459f4eed3c6ccaf267df20d5d351a37988876c5e",
+    "records": 70
+   },
+   "changed": [
+    "args"
+   ]
+  },
+  "routeFragilityBias": {
+   "state": {
+    "args": {
+     "conflictPressure": 0.3007786563919922,
+     "maritimeDependence": 0.3932713674960865,
+     "environmentalVolatility": 0.38138498853064245,
+     "coastJaggedness": 0.5,
+     "routeFragilityBias": 0.4831451715384092,
+     "collapseIntensity": 0.251496319922357
+    },
+    "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+    "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+    "archipelagoRegions": "4ebeb55dcf1b60f0f851984f770de28907a85a3370dd5ff371780cd6be8f1c8d",
+    "macroRoutes": "c812c0e8c8968444ccf8133347be1f86822916729a1de42db664317da62af098",
+    "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+    "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+    "chokepoints": "297d00909b9dd18b276e4299bb9b19bd6e1f6a4969938e19f37feaa875f8cc45",
+    "grid": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+    "handoff": "b378ce55dfde2c3dd3de4554173b6ab398eebb2dc64d987671ac9977c1de8c8d",
+    "records": 70
+   },
+   "changed": [
+    "args",
+    "handoff"
+   ]
+  },
+  "collapseIntensity": {
+   "state": {
+    "args": {
+     "conflictPressure": 0.3007786563919922,
+     "maritimeDependence": 0.3932713674960865,
+     "environmentalVolatility": 0.38138498853064245,
+     "coastJaggedness": 0.5,
+     "routeFragilityBias": 0.3831451715384092,
+     "collapseIntensity": 0.35149631992235697
+    },
+    "continents": "87e1aa9be016f668e643d7e93657d6eee3e8518d52370bb8bd98c73329b3ab6b",
+    "plates": "de83b2de33afdd71356f1112806c8481839a0407abafb9394f33df32433b6f91",
+    "archipelagoRegions": "4ebeb55dcf1b60f0f851984f770de28907a85a3370dd5ff371780cd6be8f1c8d",
+    "macroRoutes": "c812c0e8c8968444ccf8133347be1f86822916729a1de42db664317da62af098",
+    "mountainSystems": "4f070c760f138f19b6fe2616930063e41b6cbc4399cc0c27daa272ac1aec78d2",
+    "riverBasins": "aa85c5c951cf7298b8ded70775654dd029f3d766fe82dd8e60788580de2cfd40",
+    "chokepoints": "297d00909b9dd18b276e4299bb9b19bd6e1f6a4969938e19f37feaa875f8cc45",
+    "grid": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+    "handoff": "2ee8219255fe849ff46e1f6e459f4eed3c6ccaf267df20d5d351a37988876c5e",
+    "records": 70
+   },
+   "changed": [
+    "args"
+   ]
+  }
+ }
+}

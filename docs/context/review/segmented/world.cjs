@@ -38,7 +38,7 @@ m.generateMacroGeographyEndToEnd=input=>{
     output=originals.generateMacroGeographyEndToEnd(input);
     return output;
 };
-const result=foundation.assessWorldSeed(seed,{generationVersion:version});
+const result=foundation.assessWorldSeed(seed,{generationVersion:version,admissionVersion:'geography-admission-v1'});
 const a=result.attempt;
 console.log(a.status,a.phase,a.message,a.decision?.code,a.phase1Reasons,regionalRead);
 if(!output||!regionalRead||!['accepted','geographic','retryable_gameplay'].includes(a.status)){

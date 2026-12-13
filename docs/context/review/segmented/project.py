@@ -12,7 +12,7 @@ sys.path.insert(0,str(R.parent/'bounded'))
 from native import generate
 from source import S,catalog
 
-def project(folder,archives,index):
+def project(folder,archives,index,observe=None):
     row=json.loads((R.parent/'bounded/results.json').read_text())['rows'][index]
     root=json.loads((R.parent/'local-material/registry.json').read_text())[index]
     seed=str(row['seed'])
@@ -63,6 +63,7 @@ def project(folder,archives,index):
         total[:]+=np.asarray(mat.sum(0)).ravel()
         for v in [mat.indptr,mat.indices,mat.data]:
             digest.update(v.tobytes())
+        if observe is not None: observe(mat)
         cols=(mat@samples)/np.where(actual>0,actual,1)[:,None]
         return np.column_stack([area,cols[:,:12:2].sum(1),cols[:,1:12:2].sum(1),cols[:,12:]])
     output=[clip(macro)]

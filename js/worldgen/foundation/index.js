@@ -25,8 +25,10 @@
         generationVersion = defaultGenerationVersion,
         includeDebugArtifacts = false,
         includeCausalDiagnostics = false,
+        admissionVersion = systems.worldgenAdmission.version,
         includeAdmission = false
     } = {}) {
+        systems.worldgenAdmission.assertVersion(admissionVersion);
         if (!Object.values(generationVersions).includes(generationVersion)) {
             throw new RangeError('Unsupported WorldGen foundation generation version.');
         }
@@ -52,7 +54,7 @@
                 ...(generationVersion !== generationVersions.legacy && {
                     useObservedPlateContacts: true, independentSeaLevel: true
                 }),
-                ...(includeAdmission && { measureAdmission: systems.worldgenAdmission.measureAdmission,
+                ...(includeAdmission && { measureAdmission: input => systems.worldgenAdmission.measureAdmission(input, admissionVersion),
                     measureRejection: retry.measureRejection }),
                 includeDebugArtifacts,
                 attachDebugToPackage: false,
@@ -73,7 +75,8 @@
                 || comparison?.ridgeLoad !== (transmit ? phase1.ridgeLoadModel : undefined)) {
                 throw new Error('Surface deformation model does not match the requested generator.');
             }
-            if (includeAdmission && !geography.admission) throw new Error('Missing admission measurement.');
+            if (includeAdmission && (geography.admission?.version !== admissionVersion
+                || !systems.worldgenAdmission.consistent(geography.admission))) throw new Error('Missing admission measurement.');
             function classifyPhase1Failure() {
                 const decision = retry.classifyPhase1(geography, macroGeographySeed, hasRegionalSources);
                 evidence = Object.freeze({ ...evidence, decision });
@@ -185,11 +188,13 @@
             && regional.summary.areaSensitivity.every(row => Number.isSafeInteger(row.largestConnectedEligibleCount));
     }
 
-    function assessWorldSeed(seed, { generationVersion = defaultGenerationVersion } = {}) {
+    function assessWorldSeed(seed, { generationVersion = defaultGenerationVersion,
+        admissionVersion = systems.worldgenAdmission.version } = {}) {
+        systems.worldgenAdmission.assertVersion(admissionVersion);
         if (!Number.isInteger(seed) || seed < 0 || seed > 0xffffffff
             || !Object.values(generationVersions).includes(generationVersion)) throw new RangeError('Invalid seed or generation version.');
         try {
-            const world = runWorldGenFoundation(seed, { generationVersion, includeAdmission: true });
+            const world = runWorldGenFoundation(seed, { generationVersion, admissionVersion, includeAdmission: true });
             const { admission } = world;
             const status = admission.eligible ? 'accepted' : 'geographic';
             return { attempt: Object.freeze({ seed, generationVersion, retryPolicy: retry.version, status, strictExport: true, admission }),

@@ -1,0 +1,40 @@
+[
+ {
+  "seed": 28491773,
+  "admissionVersion": "geography-admission-v1",
+  "status": "geographic",
+  "strict": false,
+  "continents": "f062a5f608f802196ed1264a3d52ef6c7ce1fad3dd5be598644982cd5b8a9467",
+  "records": "5f4e6b3064b96d100acfc1a3d6eb50269a3a2dd49a43c88a01d16b2403292955",
+  "seas": "5797028b6c88e1319941416cd1d78d6c26595ceb577962453410eda82c5b0ad4",
+  "reasons": [
+   "continent_count"
+  ],
+  "connected": 58,
+  "exportedWorld": null
+ },
+ {
+  "seed": 28491773,
+  "admissionVersion": "geography-admission-v2",
+  "status": "geographic",
+  "strict": false,
+  "continents": "f062a5f608f802196ed1264a3d52ef6c7ce1fad3dd5be598644982cd5b8a9467",
+  "records": "5f4e6b3064b96d100acfc1a3d6eb50269a3a2dd49a43c88a01d16b2403292955",
+  "seas": "5797028b6c88e1319941416cd1d78d6c26595ceb577962453410eda82c5b0ad4",
+  "reasons": [
+   "continent_count"
+  ],
+  "connected": 58,
+  "extent": {
+   "detached": 104,
+   "clipped": 1,
+   "emergent": 104,
+   "dryArea": 375.390625,
+   "openWaterArea": 5503.0625,
+   "detachedArea": 333.859375,
+   "marineIslandArea": 333.859375,
+   "envelopeArea": 5880
+  },
+  "exportedWorld": null
+ }
+]

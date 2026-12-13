@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 13 December 2026.** [06-A2-I segmented response](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Contract](review/segmented/CONTRACT.md) · [Checks](review/segmented/checks.json) · [Atlas](review/segmented/atlas.pdf) · [Replay](review/segmented/README.md)
+**Current checkpoint · 13 December 2026.** [06-A2-J · материки](FOUNDATION_CONTINENTAL_EMERGENCE.md) · [Наследование](FOUNDATION_GEOGRAPHIC_MORPHOLOGICAL_INHERITANCE.md) · [06-B0 · допуск](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md) · [Атлас](review/inheritance/atlas.pdf) · [Повторение](review/inheritance/README.md)
+
+J reproduced all six I cases and corrected regional fault direction and final attribution in an isolated variant. Two strict reimports, four Phase 1 geographic stops, no admission in either series. The inherited source lacks a verified larger association of bodies. C3 remains the default physics. New measurements and selection default to geography-admission-v2. Request geography-admission-v1 explicitly for historical checkpoints. No change to generator hashes on five pinned C3 controls. Review before widening or adopting.
+
+**Prior checkpoint.** [06-A2-I segmented response](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Contract](review/segmented/CONTRACT.md) · [Checks](review/segmented/checks.json) · [Atlas](review/segmented/atlas.pdf) · [Replay](review/segmented/README.md)
 
 Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure.
 
@@ -273,4 +277,4 @@ Canonical design takes effect now; executable C3 admission remains historical un
 
 ## Active 06-A2-J
 
-Option A confirmed; 06-B0 is a bounded policy workstream, not a replacement for mainland research. See NEXT_ENGINEERING_MILESTONE.md. C3 remains executable default; I provisional. New count policy implementation pending.
+Option A confirmed; 06-B0 is a bounded policy workstream, not a replacement for mainland research. See NEXT_ENGINEERING_MILESTONE.md. C3 remains executable default; I provisional. The versioned policy is implemented and locally verified. Physical intent mapping awaits evidence.

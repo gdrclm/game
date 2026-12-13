@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the 06-A2-I limited integration.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the 06-A2-J limited integration.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -106,7 +106,7 @@ The 05-B checkpoint follows two source fixes and a bounded deformation experimen
 - [ ] F9: final reconciliation of contracts, code, evidence and phase readiness. Explicit approval before Phase 3 or merge.
 
 ## Boundaries
-No Phase 3, new history or player runtime integration before their respective gates. Do not change main. One archipelago and 30 V1 playable roles are existing scope; the approved 0.25 shape/landfall and half-connected continental criteria apply in the selection API; other sensitivity thresholds remain diagnostic. [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md) · [Current state](PROJECT_STATE.md).
+No Phase 3, new history or player runtime integration before their respective gates. Do not change main. An archipelago remains required. Thirty emergent bodies is a soft reference under admission v2, with old role windows outside this API. The approved 0.25 shape/landfall and half-connected continental criteria apply in the selection API; other sensitivity thresholds remain diagnostic. [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md) · [Current state](PROJECT_STATE.md).
 
 ## Latest adoption gate
 
@@ -227,15 +227,18 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 ## 06-B0
 
 - [x] Author selected A and superseded hard 30-island requirement.
-- [ ] Audit count gates and version admission/retry/checkpoints.
-- [ ] Define causal count/area parameter contract and focused replay.
+- [x] Audit count gates and version admission/retry/checkpoints.
+- [x] Define causal count/area parameter contract and focused replay.
 - [ ] Proceed to 06-B only after contract review. Experimental geology research continues in 06-A2-J; unresolved items retained.
 
 
 ## 06-A2-J
 
 - [x] Author selected A and revised island-count requirement.
-- [ ] Trace continental emergence and first loss of connected support on six integrated controls.
-- [ ] Correct proven causal owner and repeat full attempts.
-- [ ] Audit/version count policy in 06-B0; keep historical replay.
+- [x] Trace continental emergence and first loss of connected support on six integrated controls.
+- [x] Correct proven causal owner and repeat full attempts.
+- [x] Audit/version count policy in 06-B0; keep historical replay.
+- [x] Exact source, shoreline, family, passage and control ledgers. [06-A2-J · материки](FOUNDATION_CONTINENTAL_EMERGENCE.md) · [Наследование](FOUNDATION_GEOGRAPHIC_MORPHOLOGICAL_INHERITANCE.md) · [06-B0 · допуск](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md) · [Атлас](review/inheritance/atlas.pdf) · [Повторение](review/inheritance/README.md)
+- [ ] Establish defensible province-scale inheritance. One of seven large bodies supported. Keep short guides, source aperture and interior basin open.
+- [ ] Physical mapping of island-count intent and area awaits separate 06-B review.
 - [ ] Wider regression/adoption gated.

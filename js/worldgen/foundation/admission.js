@@ -1,7 +1,11 @@
 (() => {
     const systems = window.Game.systems;
     const macro = systems.worldgenMacro;
-    const version = 'geography-admission-v1';
+    const historical = 'geography-admission-v1';
+    const version = 'geography-admission-v2';
+    function assertVersion(value) {
+        if (value !== version && value !== historical) throw new RangeError('Unsupported geography admission version.');
+    }
     const minimumIslands = 30;
     const subdivision = 8;
     const minimumArea = 0.25;
@@ -89,7 +93,58 @@
         return { bodies, seas: [...seas.values()] };
     }
 
-    function evaluate({ macroSeed, minimumLandCells, continents, physicalParents, islands, mountains, passages, archipelagos }) {
+    // Count even sub-record outcrops, without granting them ports or gameplay roles.
+    // Components on the edge are censored. Do not silently call them islands.
+    function surveyExtent(surface) {
+        const { grid: { width, height, subdivision: scale }, signed } = surface;
+        requireSource(scale === subdivision && width * height === signed.length
+            && surface.coastalBoundary?.length === signed.length && signed.every(Number.isFinite),
+        'Invalid regional measurement grid.');
+        const seen = new Uint8Array(signed.length);
+        const queue = new Int32Array(signed.length);
+        const open = macro.indexRegionalOpenWater(surface);
+        // The measured rectangle has half-area outer rows/columns and quarter-area corners.
+        let openWeight = 0, dryWeight = 0;
+        for (let i = 0; i < signed.length; i++) {
+            const weight = (i < width || i >= signed.length - width ? 0.5 : 1)
+                * (i % width === 0 || (i + 1) % width === 0 ? 0.5 : 1);
+            if (signed[i] > 0) dryWeight += weight;
+            else if (open[i]) openWeight += weight;
+        }
+        let detached = 0, detachedCells = 0, emergent = 0, area = 0, clipped = 0;
+        for (let start = 0; start < signed.length; start++) {
+            if (seen[start] || signed[start] <= 0) continue;
+            let edge = false, marine = false, size = 1;
+            seen[start] = 1;
+            queue[0] = start;
+            for (let i = 0; i < size; i++) {
+                const cell = queue[i];
+                edge ||= cell < width || cell >= signed.length - width || !((cell + 1) % width) || !(cell % width);
+                macro.forEachCardinalNeighbor(cell, width, signed.length, n => {
+                    if (open[n]) marine = true;
+                    if (seen[n] || signed[n] <= 0) return;
+                    seen[n] = 1;
+                    queue[size++] = n;
+                });
+            }
+            if (edge) { clipped++; continue; }
+            detached++;
+            detachedCells += size;
+            if (marine) { emergent++; area += size; }
+        }
+        return { detached, clipped, emergent, dryArea: dryWeight / scale ** 2,
+            openWaterArea: openWeight / scale ** 2, detachedArea: detachedCells / scale ** 2,
+            marineIslandArea: area / scale ** 2, envelopeArea: (width - 1) * (height - 1) / scale ** 2 };
+    }
+
+    function evaluate({ macroSeed, minimumLandCells, continents, physicalParents, islands, mountains, passages, archipelagos },
+        admissionVersion = version) {
+        assertVersion(admissionVersion);
+        if (admissionVersion === version) {
+            requireSource(archipelagos.length ? physicalParents.length >= 2 && islands.extent && islands.bodies.length
+                : physicalParents.length < 2 && !islands.extent && !islands.bodies.length && !islands.seas.length,
+            'Missing or inconsistent archipelago measurement.');
+        }
         const supported = continents.filter(row => 2 * row.largestContinentalPatchCells >= row.landCells);
         const shaped = islands.bodies.filter(row => row.eligibleShape).length;
         const landed = islands.seas.reduce((n, sea) => n + sea.eligibleIds.length, 0);
@@ -108,18 +163,22 @@
         minimum('mountain_system', mountains.length, 1, 'mountainSystems');
         minimum('measured_maritime_chokepoint', passages.length, 1, 'coastalAccessTopology', 'chokepoints.recordLinks');
         minimum('archipelago', archipelagos.length, 1, 'physicalCoastalTopology.islands', 'archipelagoRegions');
-        if (archipelagos.length) {
+        if (admissionVersion === historical && archipelagos.length) {
             minimum('island_capacity', shaped, minimumIslands, raster);
             if (landed < shaped) minimum('open_water_landfall', landed, minimumIslands, raster, ports, 'macroSeafloorFormField');
             if (connected < landed) minimum('marine_connectivity', connected, minimumIslands, raster, ports,
                 'regionalArchipelago.waterNetwork.links', 'macroSeafloorFormField');
         }
-        return { version, macroSeed, eligible: !reasons.length, reasons, minimumLandCells, continents,
+        return { version: admissionVersion, macroSeed, eligible: !reasons.length, reasons, minimumLandCells, continents,
             supportedBodyCount: supported.length, physicalParents, mountains, passages, archipelagos,
-            minimumArea, subdivision, minimumIslands, shaped, landed, connected, ...islands };
+            minimumArea, subdivision, ...(admissionVersion === historical && { minimumIslands }), shaped, landed, connected,
+            bodies: islands.bodies, seas: islands.seas,
+            ...(admissionVersion === version && { extent: islands.extent ?? null }) };
     }
 
-    function measureAdmission({ surface, regional, topology, geography: g, geographyAdmission }) {
+    function measureAdmission({ surface, regional, topology, geography: g, geographyAdmission }, admissionVersion = version) {
+        assertVersion(admissionVersion);
+        requireSource(g?.continentalCrust && surface?.values && geographyAdmission, 'Missing geography evidence.');
         const crust = g.continentalCrust;
         const measured = macro.publishContinentalCrust(crust, surface);
         requireSource(measured && JSON.stringify(measured.landRuns) === JSON.stringify(crust.landRuns)
@@ -129,22 +188,97 @@
             && Boolean(regional) === Boolean(g.archipelagoRegions.length)
             && Boolean(regional) === (physicalParents.length >= 2), 'Missing or inconsistent regional source.');
         if (regional) {
+            requireSource(Array.isArray(g.regionalArchipelago.islandRecords)
+                && Array.isArray(g.regionalArchipelago.sourcePeaks)
+                && Array.isArray(g.regionalArchipelago.waterNetwork?.links)
+                && Array.isArray(g.regionalArchipelago.waterNetwork?.landfalls), 'Missing island or transport evidence.');
             // Records carry the source-backed extent of this archipelago. Re-extract
             // from dry components so a dropped record cannot lower the capacity.
             const { islandRecords, sourcePeaks } = g.regionalArchipelago;
             const extracted = macro.extractRegionalArchipelagoIslands(regional, topology,
                 { peaks: sourcePeaks }, surface.width, g.plates);
             const ids = new Set(islandRecords.map(row => row.islandId));
-            requireSource(ids.size === extracted.islandRecords.length
+            requireSource(ids.size === islandRecords.length && ids.size === extracted.islandRecords.length
                 && extracted.islandRecords.every(row => ids.has(row.islandId)), 'Incomplete regional component set.');
+        }
+        const islands = regional ? measureIslands(g.regionalArchipelago, regional) : { bodies: [], seas: [] };
+        if (regional && admissionVersion === version) {
+            islands.extent = surveyExtent(regional);
+            requireSource(islands.bodies.length > 0 && islands.extent.detached >= islands.bodies.length,
+                'Physical parents without resolved island records.');
         }
         return evaluate({ macroSeed: g.macroSeed, minimumLandCells: macro.getContinentMinimumSize(surface.values.length),
             continents: measured.bodies, physicalParents,
-            islands: regional ? measureIslands(g.regionalArchipelago, regional) : { bodies: [], seas: [] },
+            islands,
             mountains: g.mountainSystems.map(row => row.mountainSystemId),
             passages: geographyAdmission.measuredMaritimeChokepointIds,
-            archipelagos: g.archipelagoRegions.map(row => row.archipelagoId) });
+            archipelagos: g.archipelagoRegions.map(row => row.archipelagoId) }, admissionVersion);
     }
 
-    systems.worldgenAdmission = Object.freeze({ version, measureAdmission, measureIslands, evaluate });
+    // A checkpoint is a measurement log. Replay the decision from its stored
+    // carriers, including transit bodies. Physical replay still needs the seed.
+    function consistent(row) {
+        if (row?.version === historical) return true;
+        if (row?.version !== version || !['continents', 'physicalParents', 'mountains', 'passages',
+            'archipelagos', 'bodies', 'seas'].every(key => Array.isArray(row[key]))) return false;
+        const { bodies, seas, extent } = row;
+        if (!Number.isSafeInteger(row.minimumLandCells) || row.minimumLandCells < 1
+            || Boolean(row.archipelagos.length) !== (row.physicalParents.length >= 2)) return false;
+        if (row.archipelagos.length) {
+            if (!bodies.length || !extent || !Number.isInteger(extent.detached) || extent.detached < bodies.length
+                || !Number.isInteger(extent.emergent) || extent.emergent < 0 || extent.emergent > extent.detached
+                || !Number.isSafeInteger(extent.clipped) || extent.clipped < 0
+                || !(Number.isFinite(extent.envelopeArea) && extent.envelopeArea > 0 && extent.openWaterArea >= 0
+                    && extent.dryArea + extent.openWaterArea <= extent.envelopeArea
+                    && extent.detachedArea <= extent.dryArea && extent.detachedArea * subdivision ** 2 >= extent.detached
+                    && extent.marineIslandArea >= 0 && extent.marineIslandArea <= extent.detachedArea)) return false;
+        } else if (extent !== null || bodies.length || seas.length) return false;
+        const ports = new Map();
+        const ids = new Set();
+        let recordedCells = 0, portCells = 0;
+        for (const body of bodies) {
+            if (!body?.islandId || ids.has(body.islandId) || !Number.isInteger(body.areaCells)
+                || body.areaCells <= 0 || typeof body.square !== 'boolean' || typeof body.interior !== 'boolean'
+                || body.eligibleShape !== (body.square && body.interior && body.areaCells >= minimumArea * subdivision ** 2)) return false;
+            ids.add(body.islandId);
+            recordedCells += body.areaCells;
+            if (body.landfall !== null) {
+                if (body.landfall?.islandId !== body.islandId || !Number.isInteger(body.landfall.landCell)
+                    || !Number.isInteger(body.landfall.waterCell) || body.landfall.waterCell < 0 || body.landfall.landCell < 0
+                    || body.landfall.landCell === body.landfall.waterCell) return false;
+                portCells += body.areaCells;
+                ports.set(body.islandId, body.eligibleShape);
+            }
+        }
+        // Every marine record is a whole detached component with an open shore.
+        // Leave at least one cell for each unrecorded component in each class.
+        if (extent) {
+            const inland = extent.detached - extent.emergent;
+            if (ports.size > extent.emergent || bodies.length - ports.size > inland
+                || portCells + extent.emergent - ports.size > extent.marineIslandArea * subdivision ** 2
+                || recordedCells - portCells + inland - (bodies.length - ports.size)
+                    > (extent.detachedArea - extent.marineIslandArea) * subdivision ** 2) return false;
+        }
+        const waterCells = new Set();
+        for (const sea of seas) {
+            if (!Number.isInteger(sea?.waterCell) || sea.waterCell < 0 || waterCells.has(sea.waterCell)
+                || !(sea.eligibleIds?.length || sea.transitIds?.length)) return false;
+            waterCells.add(sea.waterCell);
+            for (const key of ['eligibleIds', 'transitIds']) {
+                if (!Array.isArray(sea?.[key])) return false;
+                for (const id of sea[key]) {
+                    if (ports.get(id) !== (key === 'eligibleIds')) return false;
+                    ports.delete(id);
+                }
+            }
+        }
+        if (ports.size || row.continents.some(b => !b || !Number.isInteger(b.landCells)
+            || b.landCells < row.minimumLandCells || !Number.isInteger(b.largestContinentalPatchCells)
+            || b.largestContinentalPatchCells < 0 || b.largestContinentalPatchCells > b.landCells)) return false;
+        const rebuilt = evaluate({ ...row, islands: { bodies, seas, extent } });
+        return Object.keys(rebuilt).every(key => JSON.stringify(row[key]) === JSON.stringify(rebuilt[key]));
+    }
+
+    systems.worldgenAdmission = Object.freeze({ version, historical, assertVersion, consistent,
+        measureAdmission, measureIslands, surveyExtent, evaluate });
 })();

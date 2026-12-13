@@ -1,6 +1,6 @@
 (() => {
     const systems = window.Game.systems;
-    const admissionVersion = systems.worldgenAdmission.version;
+    const admission = systems.worldgenAdmission;
     const retry = systems.worldgenRetry;
     const algorithm = 'uint32-weyl-9e3779b9-v1';
     const domain = 2 ** 32;
@@ -17,7 +17,8 @@
     // binds the whole domain, never a caller-provided attempt limit.
     function createSelector(assess, versions, size = domain, next = candidate) {
         return async function selectWorld(requestedSeed, { generationVersion = versions.independent,
-            resume, signal, onAttempt, retryPolicy = retry.version } = {}) {
+            resume, signal, onAttempt, admissionVersion = admission.version, retryPolicy = retry.version } = {}) {
+            admission.assertVersion(admissionVersion);
             if (retryPolicy !== retry.version) throw new RangeError('Unsupported selection retry policy.');
             if (!Number.isInteger(requestedSeed) || requestedSeed < 0 || requestedSeed >= size
                 || !Object.values(versions).includes(generationVersion)) throw new RangeError('Invalid seed or generation version.');
@@ -38,7 +39,7 @@
                     if (!Array.isArray(page) || !page.length || page.length > 256) invalid();
                     for (const row of page) {
                         if (row?.seed !== next(requestedSeed, cursor) || row.generationVersion !== generationVersion
-                            || !retry.canRetry(row)) invalid();
+                            || row.admission?.version !== admissionVersion || !retry.canRetry(row)) invalid();
                         append(structuredClone(row));
                     }
                 }
@@ -51,7 +52,8 @@
             while (cursor < size) {
                 if (signal?.aborted) return finish('cancelled');
                 const seed = next(requestedSeed, cursor);
-                const { attempt, world } = assess(seed, { generationVersion });
+                const { attempt, world } = assess(seed, { generationVersion, admissionVersion });
+                if (attempt.admission && attempt.admission.version !== admissionVersion) throw new RangeError('Admission version mismatch.');
                 append(attempt);
                 if (onAttempt) await onAttempt(attempt, cursor);
                 if (attempt.status === 'accepted') return finish('accepted', world);

@@ -1,0 +1,53 @@
+[
+ {
+  "seed": 981738812,
+  "strict": "e903ab98f5e4eb449f4e0c85596e4918ecd92c87822c636c4389aaa228aed2ef",
+  "original": "b22c0038fc6555ad3fce5b4967566fea2fcffa8bb09f4b2d9cad3347f1a10c0c",
+  "records": 33,
+  "connected": 27,
+  "reasons": [
+   "island_capacity"
+  ]
+ },
+ {
+  "seed": 406479959,
+  "strict": "51645c33bdba317511c74709a5593c2f67848ca4b8c71cc70846df49c423639a",
+  "original": "b219e09854e7bf844bcd67b8fd6a6c046897205ad42379843da4c6e3107949c4",
+  "records": 37,
+  "connected": 30,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "strict": "48441d9f1801a917fac53c3a3b282dae78417bdfde5587d65625ae16dde3e575",
+  "original": "8edd9fabb9d1f36d4d8b7d8909255bb81e97f802fa522642127d2cd363ea0b8d",
+  "records": 57,
+  "connected": 40,
+  "reasons": []
+ },
+ {
+  "seed": 2616030423,
+  "strict": "47d71b8d1a243594ce78c7ea6ec927504c366d8a2d1a61ea3c9f77b4732660f6",
+  "original": "316a08da8a0307b22d11bd87500c2c4ec23e1d4b25db47e77f43a2a5bc77f9a8",
+  "records": 20,
+  "connected": 14,
+  "reasons": [
+   "connected_continental_support",
+   "island_capacity"
+  ]
+ },
+ {
+  "seed": 874484998,
+  "strict": "179382ff1191df4c18d68e1134d616bed6132b9ccf52e3efddbab04a094f0b46",
+  "original": "e59d2169fef0be908a62db532322d4e627b746299aa27517a3bfa4c7f9664e9e",
+  "records": 28,
+  "connected": 12,
+  "reasons": [
+   "connected_continental_support",
+   "island_capacity",
+   "marine_connectivity"
+  ]
+ }
+]

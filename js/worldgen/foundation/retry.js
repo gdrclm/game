@@ -192,7 +192,7 @@
     }
 
     function canRetry(row) {
-        if (row?.retryPolicy !== version || row.admission?.version !== systems.worldgenAdmission.version) return false;
+        if (row?.retryPolicy !== version || !systems.worldgenAdmission.consistent(row.admission)) return false;
         const geographic = row.status === 'geographic' && row.admission.eligible === false && row.admission.reasons?.length > 0;
         if (row.strictExport === true) return geographic && !row.decision;
         const proof = row.decision;

@@ -14,11 +14,11 @@ assert.deepEqual(bodies.map(row => [row.landCells, row.largestContinentalPatchCe
 const fragmented = m.measureContinentalBodies(land, land.map((_, i) => i % 2 ? 0.6 : 0.5), width, height);
 assert(fragmented.every(row => row.continentalCells === 40 && row.largestContinentalPatchCells === 8));
 
-function fixture({ split = false, missingCell = false, small = false, blocked = false, narrow = false } = {}) {
-    const grid = { width: 193, height: 17, subdivision: 8, originX: 0, originY: 0 };
+function fixture({ count = 30, split = false, missingCell = false, small = false, blocked = false, narrow = false } = {}) {
+    const grid = { width: 201, height: 17, subdivision: 8, originX: 0, originY: 0 };
     const signed = new Float32Array(grid.width * grid.height).fill(-1);
     const coastalBoundary = new Uint8Array(signed.length).fill(blocked ? 0 : 1);
-    for (let i = 0; i < 30; i++) {
+    for (let i = 0; i < count; i++) {
         const smallBody = small && i === 15;
         for (let y = 0; y < (smallBody || (narrow && !i) ? 2 : 4); y++) {
             for (let x = 0; x < (narrow && !i ? 8 : 4); x++) {
@@ -37,8 +37,23 @@ function fixture({ split = false, missingCell = false, small = false, blocked = 
 }
 function evaluate({ region, surface }, continents = bodies) {
     return a.evaluate({ macroSeed: 1, minimumLandCells: 12, continents, physicalParents: ['p', 'q'],
-        islands: a.measureIslands(region, surface), mountains: ['m'], passages: ['c'], archipelagos: ['a'] });
+        islands: a.measureIslands(region, surface), mountains: ['m'], passages: ['c'], archipelagos: ['a'] }, a.historical);
 }
+for (const count of [1, 29, 30, 31]) {
+    const { region, surface } = fixture({ count });
+    const islands = { ...a.measureIslands(region, surface), extent: a.surveyExtent(surface) };
+    const dynamic = a.evaluate({ macroSeed: 1, minimumLandCells: 12, continents: bodies, physicalParents: ['p', 'q'],
+        islands, mountains: ['m'], passages: ['c'], archipelagos: ['a'] });
+    assert.equal(dynamic.extent.emergent, count);
+    assert.equal(dynamic.connected, count);
+    assert(dynamic.eligible && a.consistent(dynamic));
+}
+const empty = { macroSeed: 1, minimumLandCells: 12, continents: bodies, physicalParents: [],
+    islands: { bodies: [], seas: [] }, mountains: ['m'], passages: ['c'], archipelagos: [] };
+const absent = a.evaluate(empty);
+assert.equal(absent.reasons[0].code, 'archipelago');
+assert(a.consistent(absent));
+assert.throws(() => a.evaluate({ ...empty, physicalParents: ['p', 'q'], archipelagos: ['a'] }), /measurement/);
 const valid = fixture();
 const ok = evaluate(valid);
 assert.equal(ok.eligible, true);
@@ -50,7 +65,10 @@ assert(partial.bodies.some(row => row.areaCells === 15 && row.square && row.inte
 assert.equal(partial.reasons[0].code, 'island_capacity');
 assert.equal(evaluate(valid, fragmented).reasons[0].code, 'connected_continental_support');
 assert.equal(evaluate(valid, bodies.slice(1)).reasons[0].code, 'continent_count');
-const split = evaluate(fixture({ split: true }));
+const separate = fixture({ split: true });
+const split = evaluate(separate);
+const divided = a.evaluate({ ...split, islands: { bodies: split.bodies, seas: split.seas, extent: a.surveyExtent(separate.surface) } });
+assert(divided.eligible && a.consistent(divided));
 assert.equal(split.landed, 30);
 assert.equal(split.connected, 15);
 assert.equal(split.reasons[0].code, 'marine_connectivity');
@@ -83,7 +101,8 @@ async function verifySearch() {
                 world: status === 'accepted' ? { seed } : null };
         }, versions, size, (seed, i) => (seed + i) % size);
     }
-    const search = fixtureSearch(seed => seed === 4 ? 'accepted' : 'geographic');
+    const historicalSearch = fixtureSearch(seed => seed === 4 ? 'accepted' : 'geographic');
+    const search = (seed, options) => historicalSearch(seed, { ...options, admissionVersion: a.historical });
     const complete = await search(6);
     assert.equal(complete.effectiveSeed, 4);
     assert.deepEqual(complete.history.flat().map(row => row.seed), [6, 7, 0, 1, 2, 3, 4]);
@@ -96,12 +115,12 @@ async function verifySearch() {
     await assert.rejects(search(6, { resume: { ...resume, algorithm: 'other' } }), /checkpoint/);
     resume.history[0][1].seed = 6;
     await assert.rejects(search(6, { resume }), /checkpoint/);
-    const exhausted = await fixtureSearch(() => 'geographic', 257)(1);
+    const exhausted = await fixtureSearch(() => 'geographic', 257)(1, { admissionVersion: a.historical });
     assert.equal(exhausted.status, 'exhausted');
     assert.equal(exhausted.cursor, 257);
     assert.equal(exhausted.history.length, 2);
     for (const kind of ['integrity', 'gameplay', 'execution', 'unknown']) {
-        const result = await fixtureSearch(seed => seed === 0 ? kind : 'geographic')(6);
+        const result = await fixtureSearch(seed => seed === 0 ? kind : 'geographic')(6, { admissionVersion: a.historical });
         assert.equal(result.status, 'stopped');
         assert.equal(result.cursor, 3);
         assert.equal(result.world, null);

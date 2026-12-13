@@ -27,7 +27,19 @@ AUTHOR, 2026-12-12: «Продолжать поиск при доказанно�
 | `assessWorldSeed(seed, { generationVersion })` | Синхронно возвращает `{ attempt, world }`. Мир доступен только при положительном строгом экспорте и допуске. |
 | `await selectWorld(requestedSeed, { generationVersion, retryPolicy, signal, onAttempt, resume })` | Возвращает исходный seed, версию физики, `retryPolicy`, `algorithm`, `admissionVersion`, `status`, `cursor`, `history`, `effectiveSeed`, `world`. Последние два поля равны null до принятия. |
 
-## Измерение geography-admission-v1
+## Действующая geography-admission-v2
+
+[06-B0 и доказательства](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md). Во всех трёх вызовах с измерением доступен параметр admissionVersion. По умолчанию действует geography-admission-v2. Исторический запуск требует явной строки geography-admission-v1, в том числе при resume. Пример для локального журнала с подтверждённой политикой measured-suitability-v1 приведён ниже.
+
+```js
+await f.selectWorld(seed, { admissionVersion: 'geography-admission-v1', resume: savedV1 });
+```
+
+Две версии используют общие физические измерения и первые пять строк таблицы ниже. Только v1 применяет последние три строки и возвращает minimumIslands. В v2 shaped, landed и connected остаются измерениями. Дополнительное поле extent содержит detached, emergent, clipped и площади dryArea, detachedArea, marineIslandArea, openWaterArea, envelopeArea в квадратах макрошагов. При доказанном отсутствии архипелага extent равно null, действует причина archipelago. Потеря данных при наличии родителей прерывает обработку. Подбор не требует высадки на каждом острове. Строгая валидация физической сети и игровых критериев остаётся обязательной.
+
+Перед продолжением v2 проверяются согласованность тел и высадок, полнота распределения по сетям, измерения опоры, итоговые счётчики и причины. Несовпадение версии в заголовке или строках отклоняется до нового кандидата. Изменять номер прежнего журнала для продолжения по новой политике нельзя.
+
+## Историческая geography-admission-v1
 
 [Измеритель](../../js/worldgen/foundation/admission.js) работает после сборки физического мира. Он получает временные исходные поля до их освобождения. Критерии не участвуют в выборе геологии, уровня моря, рельефа или маршрутов. Пропущенные физические источники и противоречивые записи блокируют продолжение. При отсутствии самой физической группы архипелага (меньше двух измеренных родительских островов) региональная сетка не строится. В этом случае отказ относится к архипелагу, нулевые счётчики не означают измерения на отсутствующей сетке.
 
@@ -101,4 +113,4 @@ const { worldgenFoundation: f } = require('./js/worldgen/foundation/node.cjs').l
 AUTHOR, 2026-12-13 — canonical decision superseding the mandatory 30-island rule: continue the integrated research model (option A): retain local contact segments and independent volcanic sources as provisional research approximations and investigate causal mismatch between continental substrate and emergent relief in 06-A2-J. C3 remains the canonical executable generator until candidate adoption is explicitly approved. Prioritize inherited and interconnected submarine tectonic structures, plate environment and faults as causal sources of archipelago formation. Approximately 30 emergent islands is a recommended reference, not a minimum, quota or mandatory single-network capacity. Island count must be able to vary dynamically with island-count and archipelago-area parameters through causal generation. Do not force bodies, delete excess islands or fit geometry to a target count. Distinguish all emergent island bodies from landfall-eligible bodies and connected transport capacity. Independent origins remain possible; proximity alone is not ancestry. Other approved thresholds and technical stop rules remain unchanged unless separately authorized.
 
 Canonical design takes effect now; executable C3 admission remains historical until a versioned implementation is verified. Preserve historical generation/export hashes and old admission/retry/checkpoint semantics when explicitly requested; no silent reinterpretation of old checkpoints. The 30-island criterion must not cause rejection in the new policy, directly or indirectly through a disguised count gate. Audit existing archipelago existence, significance, capacity and connectivity checks; preserve independently justified gameplay/access requirements, do not silently waive other thresholds. Report conflicts requiring author decision.
-Предыдущие разделы описывают действующую историческую реализацию, а не новый утверждённый критерий. [06-B0](NEXT_ENGINEERING_MILESTONE.md).
+Состояние после проверки [06-B0](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md) отражено выше в действующем контракте v2.

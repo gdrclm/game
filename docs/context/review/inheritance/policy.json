@@ -1,0 +1,395 @@
+[
+ {
+  "seed": 981738812,
+  "model": "C3",
+  "extent": {
+   "detached": 74,
+   "clipped": 1,
+   "emergent": 74,
+   "dryArea": 212.2421875,
+   "openWaterArea": 2037.2734375,
+   "detachedArea": 175.765625,
+   "marineIslandArea": 175.765625,
+   "envelopeArea": 2254
+  },
+  "records": 33,
+  "shaped": 27,
+  "landed": 27,
+  "ports": 33,
+  "connected": 27,
+  "networks": 1,
+  "reasons": []
+ },
+ {
+  "seed": 406479959,
+  "model": "C3",
+  "extent": {
+   "detached": 57,
+   "clipped": 2,
+   "emergent": 57,
+   "dryArea": 203.265625,
+   "openWaterArea": 4539.25,
+   "detachedArea": 195.4375,
+   "marineIslandArea": 195.4375,
+   "envelopeArea": 4743
+  },
+  "records": 37,
+  "shaped": 30,
+  "landed": 30,
+  "ports": 37,
+  "connected": 30,
+  "networks": 1,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "model": "C3",
+  "extent": {
+   "detached": 83,
+   "clipped": 1,
+   "emergent": 83,
+   "dryArea": 254.046875,
+   "openWaterArea": 4874.71875,
+   "detachedArea": 224.484375,
+   "marineIslandArea": 224.484375,
+   "envelopeArea": 5130
+  },
+  "records": 57,
+  "shaped": 40,
+  "landed": 40,
+  "ports": 57,
+  "connected": 40,
+  "networks": 1,
+  "reasons": []
+ },
+ {
+  "seed": 2616030423,
+  "model": "C3",
+  "extent": {
+   "detached": 29,
+   "clipped": 1,
+   "emergent": 29,
+   "dryArea": 140.26171875,
+   "openWaterArea": 915.16015625,
+   "detachedArea": 71.390625,
+   "marineIslandArea": 71.390625,
+   "envelopeArea": 1056
+  },
+  "records": 20,
+  "shaped": 14,
+  "landed": 14,
+  "ports": 20,
+  "connected": 14,
+  "networks": 1,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 874484998,
+  "model": "C3",
+  "extent": {
+   "detached": 35,
+   "clipped": 2,
+   "emergent": 35,
+   "dryArea": 1546.765625,
+   "openWaterArea": 2195.859375,
+   "detachedArea": 88.515625,
+   "marineIslandArea": 88.515625,
+   "envelopeArea": 3744
+  },
+  "records": 28,
+  "shaped": 23,
+  "landed": 23,
+  "ports": 28,
+  "connected": 12,
+  "networks": 2,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 2027808484,
+  "model": "I",
+  "extent": {
+   "detached": 108,
+   "clipped": 6,
+   "emergent": 108,
+   "dryArea": 694.59375,
+   "openWaterArea": 4263.328125,
+   "detachedArea": 348.765625,
+   "marineIslandArea": 348.765625,
+   "envelopeArea": 4960
+  },
+  "records": 90,
+  "shaped": 72,
+  "landed": 72,
+  "ports": 90,
+  "connected": 72,
+  "networks": 1,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "model": "I",
+  "extent": {
+   "detached": 141,
+   "clipped": 5,
+   "emergent": 141,
+   "dryArea": 639.6015625,
+   "openWaterArea": 4674.1171875,
+   "detachedArea": 548.953125,
+   "marineIslandArea": 548.953125,
+   "envelopeArea": 5320
+  },
+  "records": 104,
+  "shaped": 85,
+  "landed": 85,
+  "ports": 104,
+  "connected": 85,
+  "networks": 1,
+  "reasons": [
+   "continent_count"
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "model": "I",
+  "extent": {
+   "detached": 149,
+   "clipped": 6,
+   "emergent": 149,
+   "dryArea": 1242.80078125,
+   "openWaterArea": 5603.77734375,
+   "detachedArea": 548.890625,
+   "marineIslandArea": 548.890625,
+   "envelopeArea": 6848
+  },
+  "records": 117,
+  "shaped": 98,
+  "landed": 98,
+  "ports": 117,
+  "connected": 98,
+  "networks": 1,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "model": "I",
+  "extent": {
+   "detached": 161,
+   "clipped": 3,
+   "emergent": 160,
+   "dryArea": 2009.04296875,
+   "openWaterArea": 8097.36328125,
+   "detachedArea": 1129.234375,
+   "marineIslandArea": 1129.21875,
+   "envelopeArea": 10120
+  },
+  "records": 137,
+  "shaped": 118,
+  "landed": 118,
+  "ports": 137,
+  "connected": 118,
+  "networks": 1,
+  "reasons": [
+   "continent_count",
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 64847321,
+  "model": "I",
+  "extent": {
+   "detached": 102,
+   "clipped": 2,
+   "emergent": 102,
+   "dryArea": 901.15234375,
+   "openWaterArea": 4377.26953125,
+   "detachedArea": 473.890625,
+   "marineIslandArea": 473.890625,
+   "envelopeArea": 5280
+  },
+  "records": 89,
+  "shaped": 77,
+  "landed": 77,
+  "ports": 89,
+  "connected": 77,
+  "networks": 1,
+  "reasons": [
+   "continent_count",
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 158928527,
+  "model": "I",
+  "extent": {
+   "detached": 124,
+   "clipped": 5,
+   "emergent": 122,
+   "dryArea": 1410.48828125,
+   "openWaterArea": 4498.88671875,
+   "detachedArea": 326.25,
+   "marineIslandArea": 326.1875,
+   "envelopeArea": 5916
+  },
+  "records": 95,
+  "shaped": 75,
+  "landed": 75,
+  "ports": 95,
+  "connected": 75,
+  "networks": 1,
+  "reasons": [
+   "continent_count",
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 2027808484,
+  "model": "J",
+  "extent": {
+   "detached": 108,
+   "clipped": 6,
+   "emergent": 108,
+   "dryArea": 694.578125,
+   "openWaterArea": 4263.34375,
+   "detachedArea": 348.734375,
+   "marineIslandArea": 348.734375,
+   "envelopeArea": 4960
+  },
+  "records": 90,
+  "shaped": 72,
+  "landed": 72,
+  "ports": 90,
+  "connected": 72,
+  "networks": 1,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "model": "J",
+  "extent": {
+   "detached": 137,
+   "clipped": 5,
+   "emergent": 137,
+   "dryArea": 640.0078125,
+   "openWaterArea": 4673.7109375,
+   "detachedArea": 549.5,
+   "marineIslandArea": 549.5,
+   "envelopeArea": 5320
+  },
+  "records": 104,
+  "shaped": 86,
+  "landed": 86,
+  "ports": 104,
+  "connected": 86,
+  "networks": 1,
+  "reasons": [
+   "continent_count"
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "model": "J",
+  "extent": {
+   "detached": 151,
+   "clipped": 6,
+   "emergent": 151,
+   "dryArea": 1242.94140625,
+   "openWaterArea": 5603.62109375,
+   "detachedArea": 548.90625,
+   "marineIslandArea": 548.90625,
+   "envelopeArea": 6848
+  },
+  "records": 117,
+  "shaped": 98,
+  "landed": 98,
+  "ports": 117,
+  "connected": 98,
+  "networks": 1,
+  "reasons": [
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "model": "J",
+  "extent": {
+   "detached": 160,
+   "clipped": 3,
+   "emergent": 159,
+   "dryArea": 2009.11328125,
+   "openWaterArea": 8097.29296875,
+   "detachedArea": 1129.359375,
+   "marineIslandArea": 1129.34375,
+   "envelopeArea": 10120
+  },
+  "records": 136,
+  "shaped": 117,
+  "landed": 117,
+  "ports": 136,
+  "connected": 117,
+  "networks": 1,
+  "reasons": [
+   "continent_count",
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 64847321,
+  "model": "J",
+  "extent": {
+   "detached": 102,
+   "clipped": 2,
+   "emergent": 102,
+   "dryArea": 901.48828125,
+   "openWaterArea": 4376.93359375,
+   "detachedArea": 473.984375,
+   "marineIslandArea": 473.984375,
+   "envelopeArea": 5280
+  },
+  "records": 89,
+  "shaped": 77,
+  "landed": 77,
+  "ports": 89,
+  "connected": 77,
+  "networks": 1,
+  "reasons": [
+   "continent_count",
+   "connected_continental_support"
+  ]
+ },
+ {
+  "seed": 158928527,
+  "model": "J",
+  "extent": {
+   "detached": 125,
+   "clipped": 5,
+   "emergent": 123,
+   "dryArea": 1410.89453125,
+   "openWaterArea": 4498.48046875,
+   "detachedArea": 326.4375,
+   "marineIslandArea": 326.375,
+   "envelopeArea": 5916
+  },
+  "records": 95,
+  "shaped": 75,
+  "landed": 75,
+  "ports": 95,
+  "connected": 75,
+  "networks": 1,
+  "reasons": [
+   "continent_count",
+   "connected_continental_support"
+  ]
+ }
+]
