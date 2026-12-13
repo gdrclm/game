@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 13 December 2026.** [06-A2-H local material](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) · [Contract](review/local-material/CONTRACT.md) · [Consumer ledger](review/local-material/CONSUMERS.md) · [Checks](review/local-material/summary.json) · [Atlas](review/local-material/atlas.pdf) · [Reproduction](review/local-material/README.md)
+**Current checkpoint · 13 December 2026.** [06-A2-I segmented response](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Contract](review/segmented/CONTRACT.md) · [Checks](review/segmented/checks.json) · [Atlas](review/segmented/atlas.pdf) · [Replay](review/segmented/README.md)
+
+Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure.
+
+**Prior checkpoint.** [06-A2-H local material](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) · [Contract](review/local-material/CONTRACT.md) · [Consumer ledger](review/local-material/CONSUMERS.md) · [Checks](review/local-material/summary.json) · [Atlas](review/local-material/atlas.pdf) · [Reproduction](review/local-material/README.md)
 
 Local attribution and independent support replay verified on six 256 × 128 grids. Plate relabeling no longer changes the lab response. Two local layer hypotheses reverse both arc carriers on 2027109451 and change 221 wet/dry cells. Changing the hotspot source area changes three winners. Hold integration for [source and interaction decisions](AUTHOR_REVIEW_QUEUE.md). Laboratory results only, before abrasion. No world exports. All four versions remain unchanged from bc2e718. C3 stays canonical.
 
@@ -249,10 +253,12 @@ AUTHOR, 2026-12-12: Оставить тектонической плите ки�
 
 06-A2-G verified six full-size laboratory foundations, 869 bodies, all 48 mixed plate regions; no integrated worlds. Local source conflict and support attribution documented. Research authorization only; no approval of a particular mixture law or transition classification. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds (including 819 cells, q > 0.5 and connected support >= 50%). No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or automatic adoption. Unsupported optional material operators remain disabled. [Plan](NEXT_ENGINEERING_MILESTONE.md).
 
-## Active 06-A2-I
+## Investigated 06-A2-I
 
 AUTHOR, 2026-12-13:
 - Механический отклик: Исследовать условную модель локальных согласованных участков контакта по контрасту кристаллического основания с сохранением массы всех слоёв в равновесии.
 - Вулканические источники: Исследовать независимую область измерения до ранжирования и раздельный вклад фактических материалов без категориальных скачков.
 
-H verified local attribution on six grids and 36 conditional pre-abrasion branches; no integrated worlds. Arc polarity and independent hotspot footprint/mixture remain essential contracts. Research authorization only, not approval of a polarity law, footprint radius, mixture coefficients or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. Preserve local material provenance and kinematic-only plate identity. No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or fabricated mass transfers. Unsupported optional operators remain disabled. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+H verified local attribution on six grids and 36 conditional pre-abrasion branches; no integrated worlds. I tested bounded proxies for both open operators. Research authorization only, not approval of a polarity law, footprint radius, mixture coefficients or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. Preserve local material provenance and kinematic-only plate identity. No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or fabricated mass transfers. Unsupported optional operators remain disabled. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure.

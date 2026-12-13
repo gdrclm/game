@@ -5,6 +5,8 @@ Purpose: shared context between ChatGPT Project and Codex; navigation rather tha
 ## Session startup (bounded tasks)
 Read AGENTS.md, PLANS.md, [PROJECT_STATE.md](PROJECT_STATE.md), [ACTIVE_CHECKLIST.md](ACTIVE_CHECKLIST.md) and [NEXT_ENGINEERING_MILESTONE.md](NEXT_ENGINEERING_MILESTONE.md). Consult [HIGH_REASONING_REVIEW_QUEUE.md](HIGH_REASONING_REVIEW_QUEUE.md) for unresolved causal problems. The full reading order below is a reference map, not a requirement to reread every document per session. Use targeted file ranges and extracted metrics.
 
+[06-A2-I segmented response](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Contract](review/segmented/CONTRACT.md) · [Checks](review/segmented/checks.json) · [Atlas](review/segmented/atlas.pdf) · [Replay](review/segmented/README.md)
+
 [06-A2-H local material](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) · [Contract](review/local-material/CONTRACT.md) · [Consumer ledger](review/local-material/CONSUMERS.md) · [Checks](review/local-material/summary.json) · [Atlas](review/local-material/atlas.pdf) · [Reproduction](review/local-material/README.md)
 
 [06-A2-G bounded inheritance](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) · [Contract](review/bounded/CONTRACT.md) · [Eligibility](review/bounded/OPERATORS.md) · [Stocks](review/bounded/stocks.json) · [Support](review/bounded/native/support.json) · [Atlas](review/bounded/atlas.pdf) · [Reproduction](review/bounded/README.md)

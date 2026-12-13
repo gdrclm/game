@@ -1,6 +1,6 @@
 # Author review queue
 
-F8 remains open. Latest update 12 December 2026. Earlier design discussions retain their historical scope. No approval inferred. Technical state in [PROJECT_STATE.md](PROJECT_STATE.md). Record decisions in DESIGN_DECISIONS.md after explicit author response. Engineering may continue independently within existing contracts.
+F8 remains open. Latest update 13 December 2026. Earlier design discussions retain their historical scope. No approval inferred. Technical state in [PROJECT_STATE.md](PROJECT_STATE.md). Record decisions in DESIGN_DECISIONS.md after explicit author response. Engineering may continue independently within existing contracts.
 
 The author has now approved mandatory mountains and maritime chokepoints, retention of the current tectonic hybrid, and determining macro island scale before foundation closure. Latest author decision after 05-D: causal island sizes, minimum two continents with independent continental crust support, selection until success. Numerical calibration approved on 2026-11-29; implementation and F8/F9 remain open. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). [Approved decisions](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). [Scope](WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY.md). 05-D records the measured scale and both disposition cases. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)
 
@@ -231,4 +231,10 @@ AUTHOR, 2026-12-13:
 - Механический отклик: Исследовать условную модель локальных согласованных участков контакта по контрасту кристаллического основания с сохранением массы всех слоёв в равновесии.
 - Вулканические источники: Исследовать независимую область измерения до ранжирования и раздельный вклад фактических материалов без категориальных скачков.
 
-Active 06-A2-I. Research authorization only, not approval of a polarity law, footprint radius, mixture coefficients or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. Preserve local material provenance and kinematic-only plate identity. No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or fabricated mass transfers. Unsupported optional operators remain disabled. Essential polarity, footprint and mixture contracts remain open.
+06-A2-I mandate. Research authorization only, not approval of a polarity law, footprint radius, mixture coefficients or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. Preserve local material provenance and kinematic-only plate identity. No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or fabricated mass transfers. Unsupported optional operators remain disabled. Essential polarity, footprint and mixture contracts remain open.
+
+## 06-A2-I · ограниченная интеграция, решение открыто
+
+[Результат](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Карты](review/segmented/atlas.pdf)
+
+Исследованные приближения не утверждены для канонической версии. Для оценки доступны условная кристаллическая полярность, конечные участки и долевой отклик пробы радиуса 3,584 шага. Из 307 направляющих 270 имеют неполное покрытие ядра. Только одно из семи крупных тел достигает связной опоры. Два строгих экспорта не дают основания для принятия. Рассмотреть смысл пространственной связи текущей деформации с унаследованным ядром до расширения выборки. Пороги и C3 сохранены.

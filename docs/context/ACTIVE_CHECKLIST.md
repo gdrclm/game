@@ -1,6 +1,6 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-12 after the 06-A2-F laboratory checks.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the 06-A2-I limited integration.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)
@@ -209,14 +209,17 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] [Audit consumers](review/local-material/CONSUMERS.md) and define [versioned local provenance, support and mixture bounds](review/local-material/CONTRACT.md).
 - [x] [Replay G and verify local attribution](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) on six grids including conditional response through coupled water.
 - [x] Author approved research of crystalline-contrast local segments and independent pre-ranking footprint with separate material contributions.
-- [ ] Resolve and verify these contracts in 06-A2-I.
+- [x] Verify bounded experimental proxies in 06-A2-I. Adoption remains open.
 - [ ] Verify a selected interior basin downstream if the integrated controls exercise it. Current evidence stops at its candidate score.
-- [ ] Integrate opt-in only after essential contracts pass; verify final coupled solve and downstream outputs.
+- [x] Verify opt-in integration through final coupled geography and downstream outputs where permitted.
 - [ ] Wider regression and adoption remain gated.
 
 ## 06-A2-I
 
-- [ ] Replay H and verify segmented polarity and independent footprint/mixture contracts.
-- [ ] Verify local interventions, neutral/restore, continuity, provenance and coupled balance.
-- [ ] Integrate opt-in after essential contracts pass; complete six control attempts and report actual stages.
-- [ ] Wider regression and adoption remain gated.
+- [x] [06-A2-I segmented response](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Contract](review/segmented/CONTRACT.md) · [Checks](review/segmented/checks.json) · [Atlas](review/segmented/atlas.pdf) · [Replay](review/segmented/README.md)
+- [x] Replay H, partition all 4522 faces and verify all 48 independent source apertures and constituent responses.
+- [x] Check local interventions, neutral/restore, source replay, 39,419 common samples and material/water balances.
+- [x] Complete six final geographies, two strict Phase 2 round trips and four documented geographic Phase 1 rejections.
+- [ ] Interior basin after selection. No interior candidate selected on the six controls.
+- [ ] Resolve sparse connected support and review 270 short guides. No eligible controls.
+- [ ] Wider regression, adoption and F8/F9 remain gated.

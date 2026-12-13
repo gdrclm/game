@@ -1,4 +1,10 @@
-# 06-A2-H · local source verified, interaction law open
+# 06-A2-I · limited experiment complete, adoption blocked
+
+[06-A2-I segmented response](FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md) · [Contract](review/segmented/CONTRACT.md) · [Checks](review/segmented/checks.json) · [Atlas](review/segmented/atlas.pdf) · [Replay](review/segmented/README.md)
+
+Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure.
+
+## 06-A2-H · prior source verification
 
 [06-A2-H local material](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) · [Contract](review/local-material/CONTRACT.md) · [Consumer ledger](review/local-material/CONSUMERS.md) · [Checks](review/local-material/summary.json) · [Atlas](review/local-material/atlas.pdf) · [Reproduction](review/local-material/README.md)
 
@@ -385,7 +391,7 @@ Baseline 34aa154; production program bc2e718. Read AGENTS.md, PLANS.md, context 
 4. If essential contracts pass, implement explicit opt-in integrated version. Recompute current response on inherited B with measured finite contacts and true ridge amplitude; subtract matched no-contact response, no archived displacement or double background. Apply exchange once and distinguish geometric displacement from mass transfer. Account for volcanic displacement before coupled solve; apply abrasion to unloaded surface and re-solve; replace macro parent area by regional children without double count, final coupled solve before rebuilding geographic/hydrologic/routes/Phase2 derivatives. Verify water/load residuals, topology, source replay, versioned exports/imports and unchanged thresholds. Generate six full controls first, report actual failures and maps, morphology, support, mountains, routes, island capacity, strict export and Phase2 where executed. No tuning to admission; small predeclared fresh cohort only if promising.
 5. Produce FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md, consumer/source ledger, versioned contracts, focused fixtures, aligned maps, exact commands and limitations. Distinguish lab from integrated results. Update state/checklist/queue and commit. Focused local checks only; defer full 429-world/37-search matrices, browser and broad CI; [skip ci] on all pushes, no workflow changes. No automatic adoption, 06-A3 without promising evidence, 06-B/C/D, F8/F9 or Phase3.
 
-## Active 06-A2-I — segmented tectonic response and independent volcanic sources
+## Investigated 06-A2-I — segmented tectonic response and independent volcanic sources
 
 AUTHOR, 2026-12-13:
 - Механический отклик: Исследовать условную модель локальных согласованных участков контакта по контрасту кристаллического основания с сохранением массы всех слоёв в равновесии.
@@ -402,3 +408,4 @@ Baseline 18c619b; production program bc2e718. Read AGENTS.md, PLANS.md, context 
 5. If essential contracts pass, implement explicit opt-in integrated version. Complete coupled pre-abrasion solve, abrasion delta on unloaded field and re-solve, regional area replacement (no parent/child double count), final coupled solve, then rebuild geographic components, support, hydrology, routes, mountains, islands, Phase2 and strict exports/imports. Verify shared topology, source replay, versioned contracts, unchanged thresholds and no downstream feedback. Generate six complete control attempts, report actual stage reached and failures, aligned maps, mainland morphology, support, island origins/capacity, mountains, routes and Phase2 where run. Physical rejection is a valid result, not a reason to stop integration or tune physics; integrity/unknown failures stop. If promising, small predeclared fresh cohort only. If blocked, identify minimal essential missing contract, not another broad geophysics investigation.
 6. Produce FOUNDATION_SEGMENTED_TECTONIC_VOLCANIC_SOURCES.md, versioned contracts, source/segment/footprint ledger, focused fixtures, aligned maps and exact reproduction commands. Distinguish lab from integrated results and report limitations. Update state/checklist/queue and commit. Focused local checks only; defer full 429-world/37-search matrices, browser and broad CI; [skip ci] on all pushes, no workflow changes. No automatic adoption, 06-A3 without promising evidence, 06-B/C/D, F8/F9 or Phase3.
 
+**Result · 13 December 2026.** Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure. The selected interior-basin case remains unexercised. Hold for review of material support and response assumptions. No next stage is authorized here.

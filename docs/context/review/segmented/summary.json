@@ -1,0 +1,1070 @@
+[
+ {
+  "seed": 2027808484,
+  "forms": {
+   "pre": {
+    "bodies": [
+     {
+      "anchor": 15243,
+      "area": 1515,
+      "cx": 137.83168316831683,
+      "cy": 103.03828382838284,
+      "border": true,
+      "elongation": 1.6687117634772244,
+      "orientation": 84.83757287430569,
+      "curvature4": 0.17712325114726243,
+      "curvature8": 0.07960496510143457,
+      "straight12": 0.12171052631578948,
+      "p4": 388,
+      "perimeter": 315.3624817342649,
+      "pOverA": 0.20816005395000986,
+      "compactness": 0.1914266713568427
+     },
+     {
+      "anchor": 66,
+      "area": 835,
+      "cx": 88.89820359281437,
+      "cy": 13.524550898203593,
+      "border": true,
+      "elongation": 1.8088627949628047,
+      "orientation": 36.081628986185905,
+      "curvature4": 0.21420314670540866,
+      "curvature8": 0.09292600108910003,
+      "straight12": 0.09047619047619047,
+      "p4": 290,
+      "perimeter": 234.35028842544477,
+      "pOverA": 0.2806590280544249,
+      "compactness": 0.19105805611414617
+     }
+    ],
+    "pairs": [
+     {
+      "anchors": [
+       15243,
+       66
+      ],
+      "angleGap": 48.75594388811979,
+      "areaRatio": 0.5511551155115512,
+      "iou32": 0.4576512455516014,
+      "iou64": 0.4638511095204009
+     }
+    ]
+   },
+   "post": {
+    "bodies": [
+     {
+      "anchor": 15243,
+      "area": 1518,
+      "cx": 137.82608695652175,
+      "cy": 103.03293807641634,
+      "border": true,
+      "elongation": 1.6717028222337003,
+      "orientation": 84.8659606708918,
+      "curvature4": 0.17096999980765246,
+      "curvature8": 0.07858706149502771,
+      "straight12": 0.06840390879478828,
+      "p4": 400,
+      "perimeter": 318.57568516986146,
+      "pOverA": 0.2098654052502381,
+      "compactness": 0.18795608220517124
+     },
+     {
+      "anchor": 66,
+      "area": 833,
+      "cx": 88.8547418967587,
+      "cy": 13.529411764705882,
+      "border": true,
+      "elongation": 1.8076462873739512,
+      "orientation": 36.17541921702323,
+      "curvature4": 0.21685919824894562,
+      "curvature8": 0.09590426857667127,
+      "straight12": 0.09004739336492891,
+      "p4": 294,
+      "perimeter": 235.42135623731028,
+      "pOverA": 0.28261867495475423,
+      "compactness": 0.18887007415454846
+     }
+    ],
+    "pairs": [
+     {
+      "anchors": [
+       15243,
+       66
+      ],
+      "angleGap": 48.69054145386856,
+      "areaRatio": 0.5487483530961792,
+      "iou32": 0.46214285714285713,
+      "iou64": 0.46507879656160456
+     }
+    ]
+   },
+   "final": {
+    "bodies": [
+     {
+      "anchor": 15243,
+      "area": 1515,
+      "cx": 137.83960396039603,
+      "cy": 103.0877887788779,
+      "border": true,
+      "elongation": 1.6669645368843367,
+      "orientation": 84.88214475813382,
+      "curvature4": 0.17109307873100166,
+      "curvature8": 0.07916938701957703,
+      "straight12": 0.08823529411764706,
+      "p4": 396,
+      "perimeter": 316.91883092036903,
+      "pOverA": 0.20918734714215778,
+      "compactness": 0.18955114251809632
+     },
+     {
+      "anchor": 66,
+      "area": 833,
+      "cx": 88.8547418967587,
+      "cy": 13.529411764705882,
+      "border": true,
+      "elongation": 1.8076462873739512,
+      "orientation": 36.17541921702323,
+      "curvature4": 0.21685919824894562,
+      "curvature8": 0.09590426857667127,
+      "straight12": 0.09004739336492891,
+      "p4": 294,
+      "perimeter": 235.42135623731028,
+      "pOverA": 0.28261867495475423,
+      "compactness": 0.18887007415454846
+     }
+    ],
+    "pairs": [
+     {
+      "anchors": [
+       15243,
+       66
+      ],
+      "angleGap": 48.706725541110586,
+      "areaRatio": 0.5498349834983498,
+      "iou32": 0.4612651030561478,
+      "iou64": 0.46457960644007157
+     }
+    ]
+   }
+  },
+  "stages": {
+   "segments": 315,
+   "arcs": 0,
+   "faces": 722,
+   "neutral": 8,
+   "exactChanges": 0,
+   "winner": "plate_01",
+   "mountains": 2,
+   "volcanic": 3,
+   "routes": 15,
+   "origins": {
+    "inherited": 4,
+    "volcanic_satellite": 56,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 30
+   },
+   "waterLinks": 177,
+   "basins": [
+    "boundary_plate_05_plate_08",
+    "boundary_plate_03_plate_07",
+    "boundary_plate_02_plate_05"
+   ],
+   "strict": true,
+   "status": "geographic"
+  },
+  "final": {
+   "continents": [
+    {
+     "anchorCell": 66,
+     "landCells": 833,
+     "continentalCells": 792,
+     "largestContinentalPatchCells": 792,
+     "meanContinentalAffinity": 0.922609
+    },
+    {
+     "anchorCell": 15243,
+     "landCells": 1515,
+     "continentalCells": 793,
+     "largestContinentalPatchCells": 569,
+     "meanContinentalAffinity": 0.514404
+    }
+   ],
+   "supportedBodyCount": 1,
+   "passages": [
+    "chk_coastal_inlet_16258_17794",
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_island_chain_003",
+    "chk_regional_passage_119719_117799",
+    "chk_regional_passage_120947_117747",
+    "chk_regional_passage_157366_157370",
+    "chk_regional_passage_64589_61389",
+    "chk_regional_passage_80658_80662",
+    "chk_regional_passage_83859_83873"
+   ],
+   "shaped": 72,
+   "landed": 72,
+   "connected": 72,
+   "eligible": false,
+   "reasons": [
+    {
+     "code": "connected_continental_support",
+     "actual": 1,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField",
+      "continentalCrust.sources"
+     ]
+    }
+   ]
+  },
+  "changedFromH": 884
+ },
+ {
+  "seed": 1168653571,
+  "forms": {
+   "pre": {
+    "bodies": [],
+    "pairs": []
+   },
+   "post": {
+    "bodies": [],
+    "pairs": []
+   },
+   "final": {
+    "bodies": [],
+    "pairs": []
+   }
+  },
+  "stages": {
+   "segments": 315,
+   "arcs": 24,
+   "faces": 728,
+   "neutral": 6,
+   "exactChanges": 0,
+   "winner": "plate_06",
+   "mountains": 1,
+   "volcanic": 25,
+   "routes": 10,
+   "origins": {
+    "inherited": 4,
+    "volcanic_satellite": 60,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 40
+   },
+   "waterLinks": 185,
+   "basins": [
+    "boundary_plate_01_plate_06"
+   ],
+   "strict": false,
+   "status": "geographic"
+  },
+  "final": {
+   "continents": [],
+   "supportedBodyCount": 0,
+   "passages": [
+    "chk_coastal_inlet_17372_17879",
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_regional_passage_119710_118190",
+    "chk_regional_passage_145627_152485",
+    "chk_regional_passage_145693_141133",
+    "chk_regional_passage_231941_238790"
+   ],
+   "shaped": 85,
+   "landed": 85,
+   "connected": 85,
+   "eligible": false,
+   "reasons": [
+    {
+     "code": "continent_count",
+     "actual": 0,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField"
+     ]
+    }
+   ]
+  },
+  "changedFromH": 41
+ },
+ {
+  "seed": 1541067307,
+  "forms": {
+   "pre": {
+    "bodies": [
+     {
+      "anchor": 9232,
+      "area": 1647,
+      "cx": 55.37279902853673,
+      "cy": 72.4146933819065,
+      "border": true,
+      "elongation": 2.037664590472074,
+      "orientation": 46.379307224112814,
+      "curvature4": 0.15227734125475093,
+      "curvature8": 0.06643680107152483,
+      "straight12": 0.2013888888888889,
+      "p4": 520,
+      "perimeter": 434.4751801064732,
+      "pOverA": 0.2637979235619145,
+      "compactness": 0.10964113415675031
+     },
+     {
+      "anchor": 192,
+      "area": 1114,
+      "cx": 194.21633752244165,
+      "cy": 42.33842010771993,
+      "border": true,
+      "elongation": 4.438967685646953,
+      "orientation": 105.56863372820952,
+      "curvature4": 0.1493190144291481,
+      "curvature8": 0.06686609090336455,
+      "straight12": 0.15384615384615385,
+      "p4": 298,
+      "perimeter": 249.3797256769676,
+      "pOverA": 0.22385971784287936,
+      "compactness": 0.22509858714867542
+     }
+    ],
+    "pairs": [
+     {
+      "anchors": [
+       9232,
+       192
+      ],
+      "angleGap": 59.189326504096705,
+      "areaRatio": 0.676381299332119,
+      "iou32": 0.29375,
+      "iou64": 0.2899827016826545
+     }
+    ]
+   },
+   "post": {
+    "bodies": [
+     {
+      "anchor": 9232,
+      "area": 1643,
+      "cx": 55.44674376141205,
+      "cy": 72.37370663420572,
+      "border": true,
+      "elongation": 2.0363002092212916,
+      "orientation": 46.376367133161644,
+      "curvature4": 0.14302553258610723,
+      "curvature8": 0.06623201392466688,
+      "straight12": 0.1794871794871795,
+      "p4": 524,
+      "perimeter": 431.4457428549504,
+      "pOverA": 0.2625963133627209,
+      "compactness": 0.11091621764359402
+     },
+     {
+      "anchor": 192,
+      "area": 1113,
+      "cx": 194.21293800539084,
+      "cy": 42.32524707996406,
+      "border": true,
+      "elongation": 4.46431682153653,
+      "orientation": 105.64564868781196,
+      "curvature4": 0.1457152602333639,
+      "curvature8": 0.06445938324525619,
+      "straight12": 0.12048192771084337,
+      "p4": 306,
+      "perimeter": 251.52186130069865,
+      "pOverA": 0.2259854998209332,
+      "compactness": 0.22108208510727062
+     }
+    ],
+    "pairs": [
+     {
+      "anchors": [
+       9232,
+       192
+      ],
+      "angleGap": 59.26928155465031,
+      "areaRatio": 0.6774193548387096,
+      "iou32": 0.28884711779448624,
+      "iou64": 0.2885705289672544
+     }
+    ]
+   },
+   "final": {
+    "bodies": [
+     {
+      "anchor": 9232,
+      "area": 1637,
+      "cx": 55.389126450824676,
+      "cy": 72.36346976175932,
+      "border": true,
+      "elongation": 2.0388044841101074,
+      "orientation": 46.40420090143693,
+      "curvature4": 0.1451939064585785,
+      "curvature8": 0.066669360590047,
+      "straight12": 0.1712962962962963,
+      "p4": 530,
+      "perimeter": 435.10259710444285,
+      "pOverA": 0.2657926677485906,
+      "compactness": 0.10866137399437428
+     },
+     {
+      "anchor": 192,
+      "area": 1111,
+      "cx": 194.1899189918992,
+      "cy": 42.37803780378038,
+      "border": true,
+      "elongation": 4.459801010707598,
+      "orientation": 105.61871085970634,
+      "curvature4": 0.1450362011842297,
+      "curvature8": 0.06512806067213414,
+      "straight12": 0.13709677419354838,
+      "p4": 304,
+      "perimeter": 250.69343417595246,
+      "pOverA": 0.2256466554238996,
+      "compactness": 0.2221457473111037
+     }
+    ],
+    "pairs": [
+     {
+      "anchors": [
+       9232,
+       192
+      ],
+      "angleGap": 59.21450995826941,
+      "areaRatio": 0.6786805131337813,
+      "iou32": 0.2913287585776669,
+      "iou64": 0.289436509182232
+     }
+    ]
+   }
+  },
+  "stages": {
+   "segments": 329,
+   "arcs": 108,
+   "faces": 760,
+   "neutral": 3,
+   "exactChanges": 0,
+   "winner": "plate_05",
+   "mountains": 5,
+   "volcanic": 108,
+   "routes": 21,
+   "origins": {
+    "inherited": 5,
+    "volcanic_satellite": 67,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 45
+   },
+   "waterLinks": 215,
+   "basins": [
+    "boundary_plate_01_plate_03",
+    "boundary_plate_01_plate_08",
+    "boundary_plate_03_plate_08"
+   ],
+   "strict": true,
+   "status": "geographic"
+  },
+  "final": {
+   "continents": [
+    {
+     "anchorCell": 192,
+     "landCells": 1111,
+     "continentalCells": 73,
+     "largestContinentalPatchCells": 32,
+     "meanContinentalAffinity": 0.066508
+    },
+    {
+     "anchorCell": 9232,
+     "landCells": 1637,
+     "continentalCells": 456,
+     "largestContinentalPatchCells": 244,
+     "meanContinentalAffinity": 0.273969
+    }
+   ],
+   "supportedBodyCount": 0,
+   "passages": [
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_island_chain_003",
+    "chk_island_chain_004",
+    "chk_regional_passage_279944_279946",
+    "chk_regional_passage_301566_299854",
+    "chk_regional_passage_303023_299599",
+    "chk_regional_passage_316848_320276",
+    "chk_regional_passage_319568_327281",
+    "chk_regional_passage_331568_335858",
+    "chk_regional_passage_341787_336651"
+   ],
+   "shaped": 98,
+   "landed": 98,
+   "connected": 98,
+   "eligible": false,
+   "reasons": [
+    {
+     "code": "connected_continental_support",
+     "actual": 0,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField",
+      "continentalCrust.sources"
+     ]
+    }
+   ]
+  },
+  "changedFromH": 245,
+  "otherWorlds": [
+   {
+    "anchor": 9232,
+    "other": "2027808484",
+    "match": 15243,
+    "iou64": 0.19316860465116278
+   },
+   {
+    "anchor": 9232,
+    "other": "2027808484",
+    "match": 66,
+    "iou64": 0.20198917653941786
+   },
+   {
+    "anchor": 192,
+    "other": "2027808484",
+    "match": 15243,
+    "iou64": 0.3852403520649966
+   },
+   {
+    "anchor": 192,
+    "other": "2027808484",
+    "match": 66,
+    "iou64": 0.40531732418524874
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "forms": {
+   "pre": {
+    "bodies": [
+     {
+      "anchor": 197,
+      "area": 1084,
+      "cx": 201.73062730627305,
+      "cy": 28.50369003690037,
+      "border": true,
+      "elongation": 3.432054552071353,
+      "orientation": 100.0248381682425,
+      "curvature4": 0.1185075840607995,
+      "curvature8": 0.06097999185542839,
+      "straight12": 0.3626943005181347,
+      "p4": 236,
+      "perimeter": 200.26702730475924,
+      "pOverA": 0.1847481801704421,
+      "compactness": 0.33964110372332873
+     }
+    ],
+    "pairs": []
+   },
+   "post": {
+    "bodies": [
+     {
+      "anchor": 197,
+      "area": 1087,
+      "cx": 201.7506899724011,
+      "cy": 28.499540018399266,
+      "border": true,
+      "elongation": 3.4342323534486363,
+      "orientation": 100.1324246226398,
+      "curvature4": 0.111418288325772,
+      "curvature8": 0.06191735041539367,
+      "straight12": 0.3298429319371728,
+      "p4": 236,
+      "perimeter": 197.92388155425166,
+      "pOverA": 0.18208268772240263,
+      "compactness": 0.348692823486376
+     }
+    ],
+    "pairs": []
+   },
+   "final": {
+    "bodies": [
+     {
+      "anchor": 197,
+      "area": 1082,
+      "cx": 201.75785582255082,
+      "cy": 28.47966728280961,
+      "border": true,
+      "elongation": 3.440808533084869,
+      "orientation": 100.1074468507142,
+      "curvature4": 0.11708289744204259,
+      "curvature8": 0.06083751752379519,
+      "straight12": 0.32989690721649484,
+      "p4": 240,
+      "perimeter": 200.75230867899785,
+      "pOverA": 0.1855381780767078,
+      "compactness": 0.33737743179434937
+     }
+    ],
+    "pairs": []
+   }
+  },
+  "stages": {
+   "segments": 366,
+   "arcs": 53,
+   "faces": 746,
+   "neutral": 12,
+   "exactChanges": 1,
+   "winner": "plate_05",
+   "mountains": 2,
+   "volcanic": 54,
+   "routes": 15,
+   "origins": {
+    "inherited": 5,
+    "volcanic_satellite": 93,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 39
+   },
+   "waterLinks": 310,
+   "basins": [
+    "boundary_plate_01_plate_05",
+    "boundary_plate_03_plate_06",
+    "boundary_plate_05_plate_07",
+    "boundary_plate_04_plate_08",
+    "boundary_plate_02_plate_06"
+   ],
+   "strict": false,
+   "status": "geographic"
+  },
+  "final": {
+   "continents": [
+    {
+     "anchorCell": 197,
+     "landCells": 1082,
+     "continentalCells": 24,
+     "largestContinentalPatchCells": 8,
+     "meanContinentalAffinity": 0.024433
+    }
+   ],
+   "supportedBodyCount": 0,
+   "passages": [
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_island_chain_003",
+    "chk_island_chain_004",
+    "chk_island_chain_005",
+    "chk_island_chain_006",
+    "chk_regional_passage_200187_198715",
+    "chk_regional_passage_222200_228104",
+    "chk_regional_passage_332586_332590",
+    "chk_regional_passage_87497_87501"
+   ],
+   "shaped": 118,
+   "landed": 118,
+   "connected": 118,
+   "eligible": false,
+   "reasons": [
+    {
+     "code": "continent_count",
+     "actual": 1,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField"
+     ]
+    },
+    {
+     "code": "connected_continental_support",
+     "actual": 0,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField",
+      "continentalCrust.sources"
+     ]
+    }
+   ]
+  },
+  "changedFromH": 190,
+  "otherWorlds": [
+   {
+    "anchor": 197,
+    "other": "2027808484",
+    "match": 15243,
+    "iou64": 0.4706199460916442
+   },
+   {
+    "anchor": 197,
+    "other": "2027808484",
+    "match": 66,
+    "iou64": 0.5234287839345482
+   },
+   {
+    "anchor": 197,
+    "other": "1541067307",
+    "match": 9232,
+    "iou64": 0.21721736553563492
+   },
+   {
+    "anchor": 197,
+    "other": "1541067307",
+    "match": 192,
+    "iou64": 0.5420824703445679
+   }
+  ]
+ },
+ {
+  "seed": 64847321,
+  "forms": {
+   "pre": {
+    "bodies": [
+     {
+      "anchor": 9550,
+      "area": 1493,
+      "cx": 99.28533154722037,
+      "cy": 63.14601473543202,
+      "border": false,
+      "elongation": 2.5330369277203344,
+      "orientation": 38.3715200821421,
+      "curvature4": 0.19834397252612157,
+      "curvature8": 0.10533011526087235,
+      "straight12": 0.12162162162162163,
+      "p4": 538,
+      "perimeter": 431.9726547895317,
+      "pOverA": 0.2893319857933903,
+      "compactness": 0.10054423191232296
+     }
+    ],
+    "pairs": []
+   },
+   "post": {
+    "bodies": [
+     {
+      "anchor": 9550,
+      "area": 1494,
+      "cx": 99.30053547523427,
+      "cy": 63.144578313253014,
+      "border": false,
+      "elongation": 2.5431749368321337,
+      "orientation": 38.412837282987084,
+      "curvature4": 0.20094678475480343,
+      "curvature8": 0.1034848238103076,
+      "straight12": 0.08355795148247978,
+      "p4": 538,
+      "perimeter": 427.87214972614345,
+      "pOverA": 0.2863936745154909,
+      "compactness": 0.10254923461039243
+     }
+    ],
+    "pairs": []
+   },
+   "final": {
+    "bodies": [
+     {
+      "anchor": 9550,
+      "area": 1489,
+      "cx": 99.2558764271323,
+      "cy": 63.10745466756212,
+      "border": false,
+      "elongation": 2.54392299314727,
+      "orientation": 38.37770825250777,
+      "curvature4": 0.19912163066301863,
+      "curvature8": 0.10310200204558026,
+      "straight12": 0.08378378378378379,
+      "p4": 538,
+      "perimeter": 426.70057685088966,
+      "pOverA": 0.28656855396298836,
+      "compactness": 0.10276804665222312
+     }
+    ],
+    "pairs": []
+   }
+  },
+  "stages": {
+   "segments": 355,
+   "arcs": 17,
+   "faces": 769,
+   "neutral": 10,
+   "exactChanges": 0,
+   "winner": "plate_01",
+   "mountains": 2,
+   "volcanic": 4,
+   "routes": 21,
+   "origins": {
+    "inherited": 6,
+    "volcanic_satellite": 49,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 34
+   },
+   "waterLinks": 163,
+   "basins": [
+    "boundary_plate_01_plate_02",
+    "boundary_plate_07_plate_08",
+    "boundary_plate_01_plate_03"
+   ],
+   "strict": false,
+   "status": "geographic"
+  },
+  "final": {
+   "continents": [
+    {
+     "anchorCell": 9550,
+     "landCells": 1489,
+     "continentalCells": 917,
+     "largestContinentalPatchCells": 622,
+     "meanContinentalAffinity": 0.588527
+    }
+   ],
+   "supportedBodyCount": 0,
+   "passages": [
+    "chk_coastal_inlet_14911_15682",
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_island_chain_003",
+    "chk_island_chain_004",
+    "chk_island_chain_005",
+    "chk_regional_passage_111518_112930",
+    "chk_regional_passage_117346_120170",
+    "chk_regional_passage_129334_129353",
+    "chk_regional_passage_148539_148545",
+    "chk_regional_passage_155501_155517",
+    "chk_regional_passage_80550_86904"
+   ],
+   "shaped": 77,
+   "landed": 77,
+   "connected": 77,
+   "eligible": false,
+   "reasons": [
+    {
+     "code": "continent_count",
+     "actual": 1,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField"
+     ]
+    },
+    {
+     "code": "connected_continental_support",
+     "actual": 0,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField",
+      "continentalCrust.sources"
+     ]
+    }
+   ]
+  },
+  "changedFromH": 37,
+  "otherWorlds": [
+   {
+    "anchor": 9550,
+    "other": "2027808484",
+    "match": 15243,
+    "iou64": 0.4839528558476881
+   },
+   {
+    "anchor": 9550,
+    "other": "2027808484",
+    "match": 66,
+    "iou64": 0.4767483777937996
+   },
+   {
+    "anchor": 9550,
+    "other": "1541067307",
+    "match": 9232,
+    "iou64": 0.19265389082462253
+   },
+   {
+    "anchor": 9550,
+    "other": "1541067307",
+    "match": 192,
+    "iou64": 0.43056768558951963
+   },
+   {
+    "anchor": 9550,
+    "other": "2027109451",
+    "match": 197,
+    "iou64": 0.5647688192586932
+   }
+  ]
+ },
+ {
+  "seed": 158928527,
+  "forms": {
+   "pre": {
+    "bodies": [
+     {
+      "anchor": 196,
+      "area": 2112,
+      "cx": 205.97111742424244,
+      "cy": 49.886837121212125,
+      "border": true,
+      "elongation": 3.137099980311715,
+      "orientation": 39.48919269191978,
+      "curvature4": 0.18437257720135428,
+      "curvature8": 0.09333379444441987,
+      "straight12": 0.1540130151843818,
+      "p4": 640,
+      "perimeter": 508.1980515339484,
+      "pOverA": 0.24062407743084677,
+      "compactness": 0.10276323954831923
+     }
+    ],
+    "pairs": []
+   },
+   "post": {
+    "bodies": [
+     {
+      "anchor": 195,
+      "area": 2116,
+      "cx": 206.0359168241966,
+      "cy": 49.86625708884688,
+      "border": true,
+      "elongation": 3.1315031884446753,
+      "orientation": 39.59473666096474,
+      "curvature4": 0.18063818816267607,
+      "curvature8": 0.08987117020676426,
+      "straight12": 0.17248908296943233,
+      "p4": 636,
+      "perimeter": 503.61226509632155,
+      "pOverA": 0.23800201564098372,
+      "compactness": 0.10484142866981926
+     }
+    ],
+    "pairs": []
+   },
+   "final": {
+    "bodies": [
+     {
+      "anchor": 196,
+      "area": 2111,
+      "cx": 206.04689720511607,
+      "cy": 49.93036475603979,
+      "border": true,
+      "elongation": 3.144171905239023,
+      "orientation": 39.51352879723973,
+      "curvature4": 0.18184998368310717,
+      "curvature8": 0.09089210496973012,
+      "straight12": 0.17248908296943233,
+      "p4": 638,
+      "perimeter": 504.4406922210677,
+      "pOverA": 0.23895816779775828,
+      "compactness": 0.10425043393468698
+     }
+    ],
+    "pairs": []
+   }
+  },
+  "stages": {
+   "segments": 407,
+   "arcs": 105,
+   "faces": 797,
+   "neutral": 11,
+   "exactChanges": 0,
+   "winner": "plate_03",
+   "mountains": 2,
+   "volcanic": 88,
+   "routes": 10,
+   "origins": {
+    "inherited": 4,
+    "volcanic_satellite": 50,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 41
+   },
+   "waterLinks": 196,
+   "basins": [
+    "boundary_plate_01_plate_07",
+    "boundary_plate_03_plate_04"
+   ],
+   "strict": false,
+   "status": "geographic"
+  },
+  "final": {
+   "continents": [
+    {
+     "anchorCell": 196,
+     "landCells": 2111,
+     "continentalCells": 777,
+     "largestContinentalPatchCells": 562,
+     "meanContinentalAffinity": 0.358263
+    }
+   ],
+   "supportedBodyCount": 0,
+   "passages": [
+    "chk_coastal_inlet_12211_12460",
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_regional_passage_131533_127357",
+    "chk_regional_passage_136331_137727",
+    "chk_regional_passage_199690_161410",
+    "chk_regional_passage_237158_237185"
+   ],
+   "shaped": 75,
+   "landed": 75,
+   "connected": 75,
+   "eligible": false,
+   "reasons": [
+    {
+     "code": "continent_count",
+     "actual": 1,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField"
+     ]
+    },
+    {
+     "code": "connected_continental_support",
+     "actual": 0,
+     "required": 2,
+     "sources": [
+      "finalRelativeElevationField",
+      "continentalCrust.sources"
+     ]
+    }
+   ]
+  },
+  "changedFromH": 809,
+  "otherWorlds": [
+   {
+    "anchor": 196,
+    "other": "2027808484",
+    "match": 15243,
+    "iou64": 0.35805541728886675
+   },
+   {
+    "anchor": 196,
+    "other": "2027808484",
+    "match": 66,
+    "iou64": 0.36452955870108245
+   },
+   {
+    "anchor": 196,
+    "other": "1541067307",
+    "match": 9232,
+    "iou64": 0.22189173111243307
+   },
+   {
+    "anchor": 196,
+    "other": "1541067307",
+    "match": 192,
+    "iou64": 0.5095834869148544
+   },
+   {
+    "anchor": 196,
+    "other": "2027109451",
+    "match": 197,
+    "iou64": 0.5703604294478528
+   },
+   {
+    "anchor": 196,
+    "other": "64847321",
+    "match": 9550,
+    "iou64": 0.4451305575158786
+   }
+  ]
+ }
+]
