@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Causal Canon Propagation](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Проверка на границах фаз](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md) · [Два случая распространения по стоку](review/canon-propagation/README.md).
+
 [Phase 0 · изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) · [Локальная проверка](review/tone-isolation/README.md). Лабораторный вывод меняет старые миры. Исполняемая C3 сохраняет прежнюю подпись.
 
 [Причинная идентичность Paths](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Аудит Phase 0–1, восемь гипотез и воспроизведение](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) · [Текущая граница после J](NEXT_ENGINEERING_MILESTONE.md). Для вывода о физическом влиянии отличать адресацию потоков от смыслового вклада, лабораторные данные от канонического пакета.

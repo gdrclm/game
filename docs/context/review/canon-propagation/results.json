@@ -1,0 +1,431 @@
+{
+  "1168653571": {
+    "streams": "1183708f54669da090c2ddf28fdc9027a1f58bfff72dd1f3cc3768418ad4dde4",
+    "geography": "befb7d085c158b1322b4ff1624940b00878f62453162e1b189fc886e28ff520e",
+    "terrain": {
+      "choice": {
+        "count": 22,
+        "cell": 6097,
+        "next": 5841,
+        "gap": 2910,
+        "area": 2,
+        "sill": 27100
+      },
+      "input": 0,
+      "path": [
+        5841,
+        5585,
+        5329,
+        5073,
+        4817
+      ],
+      "sources": [
+        {
+          "tributaries": [],
+          "nextIsSource": 0,
+          "served": 0
+        },
+        {
+          "tributaries": [],
+          "nextIsSource": 0,
+          "served": 0
+        }
+      ],
+      "original": 0.03001,
+      "land": 4189,
+      "above": {
+        "catchmentId": "drainage_outlet_4817",
+        "outletCellIndex": 4817,
+        "receivingCellIndex": 4561,
+        "receiver": "ocean",
+        "contributingCells": 12,
+        "runoffPotential": 0,
+        "inputPotential": 0,
+        "lowInputPotential": 0,
+        "spillElevation": null,
+        "storageSpace": 0,
+        "retentionToSurfaceWater": null,
+        "reliefRegionCells": {
+          "relief_001": 11
+        },
+        "riverBasinCells": {
+          "basin_002": 12
+        }
+      },
+      "below": {
+        "catchmentId": "drainage_outlet_6097",
+        "outletCellIndex": 6097,
+        "receivingCellIndex": -1,
+        "receiver": "local_depression",
+        "contributingCells": 7,
+        "runoffPotential": 0,
+        "inputPotential": 0,
+        "lowInputPotential": 0,
+        "spillElevation": 0.0271,
+        "storageSpace": 0.000001,
+        "retentionToSurfaceWater": {
+          "spillElevation": 0.0271,
+          "storageSpace": 0.000001
+        },
+        "reliefRegionCells": {
+          "relief_001": 7
+        },
+        "riverBasinCells": {
+          "basin_002": 7
+        }
+      },
+      "fromOriginalToAbove": {
+        "edges": [
+          6096,
+          6098,
+          6352,
+          6354
+        ],
+        "rerouted": [
+          6096,
+          6098,
+          6351,
+          6352,
+          6354
+        ],
+        "differentReceiver": [],
+        "flowChanges": [],
+        "sourceChanges": [],
+        "accessChanges": [],
+        "waterByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "meanAscent": [
+                0.004868,
+                0.004871
+              ]
+            }
+          }
+        ],
+        "refugeByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "shelteredLandCells": [
+                553,
+                551
+              ]
+            }
+          }
+        ]
+      },
+      "across": {
+        "edges": [
+          6097
+        ],
+        "rerouted": [
+          6096,
+          6097,
+          6098,
+          6351,
+          6352,
+          6353,
+          6354
+        ],
+        "differentReceiver": [
+          6096,
+          6097,
+          6098,
+          6351,
+          6352,
+          6353,
+          6354
+        ],
+        "flowChanges": [],
+        "sourceChanges": [],
+        "accessChanges": [],
+        "waterByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "storageSpace": [
+                0,
+                0.000001
+              ],
+              "storageSpaceToSurfaceWater": [
+                0,
+                0.000001
+              ]
+            }
+          }
+        ],
+        "refugeByRegion": []
+      }
+    }
+  },
+  "2027808484": {
+    "streams": "780dec699f346db6251db15b66dce0bf7617d00d78bbc47cfb515294b3d55825",
+    "geography": "4cc3f3fac400e0211939f02de2470d02c6179e6864f09fa2fbd4e560de46a6b4",
+    "terrain": {
+      "choice": {
+        "count": 75,
+        "cell": 12248,
+        "next": 12249,
+        "gap": 358,
+        "area": 11,
+        "sill": 33810
+      },
+      "input": 0.241898,
+      "path": [
+        12249,
+        12250,
+        12507,
+        12508,
+        12765,
+        13022,
+        13279,
+        13536
+      ],
+      "sources": [
+        {
+          "tributaries": [
+            11993,
+            12248
+          ],
+          "nextIsSource": 1,
+          "served": 12
+        },
+        {
+          "tributaries": [
+            11993
+          ],
+          "nextIsSource": 0,
+          "served": 0
+        }
+      ],
+      "original": 0.034168,
+      "land": 3893,
+      "above": {
+        "catchmentId": "drainage_outlet_13536",
+        "outletCellIndex": 13536,
+        "receivingCellIndex": 13537,
+        "receiver": "ocean",
+        "contributingCells": 80,
+        "runoffPotential": 1.627945,
+        "inputPotential": 1.627945,
+        "lowInputPotential": 0.874126,
+        "spillElevation": null,
+        "storageSpace": 0,
+        "retentionToSurfaceWater": null,
+        "reliefRegionCells": {
+          "relief_001": 79
+        },
+        "riverBasinCells": {
+          "basin_001": 80
+        }
+      },
+      "below": {
+        "catchmentId": "drainage_outlet_12248",
+        "outletCellIndex": 12248,
+        "receivingCellIndex": -1,
+        "receiver": "local_depression",
+        "contributingCells": 15,
+        "runoffPotential": 0.241898,
+        "inputPotential": 0.241898,
+        "lowInputPotential": 0.130146,
+        "spillElevation": 0.03381,
+        "storageSpace": 0.000001,
+        "retentionToSurfaceWater": {
+          "spillElevation": 0.03381,
+          "storageSpace": 0.000001
+        },
+        "reliefRegionCells": {
+          "relief_001": 15
+        },
+        "riverBasinCells": {
+          "basin_001": 15
+        }
+      },
+      "fromOriginalToAbove": {
+        "edges": [
+          11992,
+          12503
+        ],
+        "rerouted": [],
+        "differentReceiver": [],
+        "flowChanges": [
+          12247,
+          12248
+        ],
+        "sourceChanges": [],
+        "accessChanges": [],
+        "waterByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "meanSourceFlow": [
+                0.414423,
+                0.41481
+              ],
+              "meanSourceLowFlow": [
+                0.221903,
+                0.222088
+              ]
+            }
+          }
+        ],
+        "refugeByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "shelteredLandCells": [
+                888,
+                889
+              ],
+              "ordinaryInput": [
+                20.30295,
+                20.314697
+              ],
+              "lowSeasonInput": [
+                11.761072,
+                11.767535
+              ],
+              "wateredLandCells": [
+                596,
+                597
+              ]
+            }
+          }
+        ]
+      },
+      "across": {
+        "edges": [
+          12248
+        ],
+        "rerouted": [
+          11225,
+          11480,
+          11736,
+          11992,
+          12247,
+          12248,
+          12503,
+          12504,
+          12759,
+          12760,
+          13015,
+          13016,
+          13271,
+          13272,
+          13528
+        ],
+        "differentReceiver": [
+          11225,
+          11480,
+          11736,
+          11992,
+          12247,
+          12248,
+          12503,
+          12504,
+          12759,
+          12760,
+          13015,
+          13016,
+          13271,
+          13272,
+          13528
+        ],
+        "flowChanges": [
+          12249,
+          12250,
+          12507,
+          12508,
+          12765,
+          13022,
+          13279,
+          13536
+        ],
+        "sourceChanges": [
+          12249
+        ],
+        "accessChanges": [
+          11225,
+          11481,
+          11737,
+          11993,
+          12249,
+          12505,
+          12761,
+          13017,
+          13273,
+          13529,
+          13785,
+          14041
+        ],
+        "waterByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "sourceCellCount": [
+                112,
+                111
+              ],
+              "storageSpace": [
+                0.005765,
+                0.005766
+              ],
+              "storageSpaceToSurfaceWater": [
+                0.005765,
+                0.005766
+              ],
+              "meanDistance": [
+                3.422613,
+                3.428101
+              ],
+              "meanSourceFlow": [
+                0.41481,
+                0.411345
+              ],
+              "meanSourceLowFlow": [
+                0.222088,
+                0.220247
+              ],
+              "allocatedSupplyPerArea": [
+                0.025078,
+                0.0251
+              ],
+              "allocatedLowSupplyPerArea": [
+                0.013268,
+                0.01328
+              ]
+            }
+          }
+        ],
+        "refugeByRegion": [
+          {
+            "id": "relief_001",
+            "fields": {
+              "wateredPatchCount": [
+                152,
+                153
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "climate": {
+      "before": {
+        "volatility": 0.38138498853064245,
+        "storm": "213037d016f59a68a9487fb093505dcf18d62fa877048a33eb9e0aaa786b81ab",
+        "regional": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+        "routeWeather": "ab108a7da31d496311bac4877eab7abac73d9b181a9f9802969d47163f353a79",
+        "geography": "4cc3f3fac400e0211939f02de2470d02c6179e6864f09fa2fbd4e560de46a6b4"
+      },
+      "after": {
+        "volatility": 0.4813849885306425,
+        "storm": "c96cc4625cc6ecf88d246138a2658533695d5c119a60e159b9840d6485e8e5d9",
+        "regional": "48d6db275576e1d2ad7adb47a520f308691f258e9e390b95a7477ec8ee36e4cd",
+        "routeWeather": "4014cbdbd3b2b2e6c4edda1f320d9553a39e99bd909cece5e5bae083150544af",
+        "geography": "90efb537d1d6a51f9dfa9a054f3eb3975615df03b36a2c875bf39e93f332e0ad"
+      }
+    }
+  }
+}

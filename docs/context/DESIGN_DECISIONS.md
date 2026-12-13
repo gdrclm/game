@@ -4,6 +4,7 @@ Labels: AUTHOR = explicit author direction in available discussion; CONTRACT = r
 
 | Status | Keep | Reject |
 |---|---|---|
+| AUTHOR | [Causal Canon Propagation](PATHS_CAUSAL_IDENTITY_FOUNDATION.md). Любое изменение обстоятельств может распространяться через реальные зависимости без гарантии или ограничения масштаба. Сохранять независимые потоки. Объективный канон предшествует интерпретации. Воздействие общества на среду возможно через последующие процессы. | Подмена последствий пересевом, обязательный глобальный эффект или ретроспективная правка географии |
 | AUTHOR | [Причинная идентичность](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) возникает из обстоятельств, наследования и взаимодействия при устойчивых законах. Субъективная реакция в будущем зависит также от опыта и знаний. | Назначение темы до генерации, родство по соседству, тождество общей географии и предписанной судьбы |
 | WORKING | [Аудит Phase 0–1](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) отделяет эффект адресации потока от физического вклада. [Лабораторная изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) устраняет зависимость и меняет прежние миры. Внедрение требует решения автора. | Скрытая замена подписи, переиздание замороженных миров или автоматическое принятие J |
 | AUTHOR | Emergent contextual facts from probabilities and prior culture/environment/history | Selecting prewritten NPC grave stories as canonical facts |

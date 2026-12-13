@@ -1,6 +1,12 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the bounded worldTone experiment.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the bounded Phase 0–1 propagation checks.
+
+## Causal Canon Propagation
+
+- [x] [Принцип автора](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) и [проверка зависимостей](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md) включены в действующую документацию.
+- [x] [Повторяемые опыты](review/canon-propagation/README.md) на двух входах. Измерены смена водоприёмника, перенос по ветви стока и отсутствие передачи при нулевом притоке. Проверен возврат исходных данных.
+- [ ] Разделение независимых потоков при штатном изменении профиля не подтверждено. Изоляция одного worldTone не решает вопрос общей числовой подписи. Решение о версии остаётся открытым.
 
 ## Причинная идентичность · граница после 06-A2-J
 
