@@ -84,3 +84,9 @@
 Главное ограничение для дальнейшего решения — слабое пространственное совпадение крупных надводных тел с непрерывным ядром. Его недостаточно объяснить неопределённостью переходной каймы. Причина такого несовпадения не установлена. Нельзя из этих измерений выводить необходимость усиливать ядро, менять уровень воды или пороги. Для следующего решения отдельно оценить допустимость коротких участков, исходной области пробы и сохранения опоры на масштабе родителя. Отбор внутренней впадины и отклик зависящих от неё систем требуют своего положительного свидетельства.
 
 Сравнение с bc2e718 не выявило изменений в js, tests, index.html, package.json и workflows. Широкие матрицы, браузер и массовый CI не запускались. Не выполнялись 06-A3, 06-B/C/D или Phase 3. F8/F9 открыты.
+
+## Авторское решение после исследования
+
+AUTHOR, 2026-12-13 — canonical decision superseding the mandatory 30-island rule: defer adoption and further integration of 06-A2-I (option C); retain C3 as canonical generator and proceed to other WorldGen work. Prioritize inherited and interconnected submarine tectonic structures, plate environment and faults as causal sources of archipelago formation. Approximately 30 emergent islands is a recommended reference, not a minimum, quota or mandatory single-network capacity. Island count must be able to vary dynamically with island-count and archipelago-area parameters through causal generation. Do not force bodies, delete excess islands or fit geometry to a target count. Distinguish all emergent island bodies from landfall-eligible bodies and connected transport capacity. Independent origins remain possible; proximity alone is not ancestry. Other approved thresholds and technical stop rules remain unchanged unless separately authorized.
+
+Результаты исследования неизменны. 06-A2-J и 06-A3 отложены. [Следующий этап](NEXT_ENGINEERING_MILESTONE.md).

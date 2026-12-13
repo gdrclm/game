@@ -223,3 +223,10 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [ ] Interior basin after selection. No interior candidate selected on the six controls.
 - [ ] Resolve sparse connected support and review 270 short guides. No eligible controls.
 - [ ] Wider regression, adoption and F8/F9 remain gated.
+
+## 06-B0
+
+- [x] Author selected C and superseded hard 30-island requirement.
+- [ ] Audit count gates and version admission/retry/checkpoints.
+- [ ] Define causal count/area parameter contract and focused replay.
+- [ ] Proceed to 06-B only after contract review. Experimental geology deferred, unresolved items retained.
