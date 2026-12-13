@@ -5,7 +5,7 @@ Labels: AUTHOR = explicit author direction in available discussion; CONTRACT = r
 | Status | Keep | Reject |
 |---|---|---|
 | AUTHOR | [Причинная идентичность](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) возникает из обстоятельств, наследования и взаимодействия при устойчивых законах. Субъективная реакция в будущем зависит также от опыта и знаний. | Назначение темы до генерации, родство по соседству, тождество общей географии и предписанной судьбы |
-| WORKING | [Аудит Phase 0–1](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) отделяет эффект адресации потока от физического вклада. Первая проверка совместимости касается worldTone. | Скрытая замена подписи, переиздание замороженных миров или автоматическое принятие J |
+| WORKING | [Аудит Phase 0–1](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) отделяет эффект адресации потока от физического вклада. [Лабораторная изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) устраняет зависимость и меняет прежние миры. Внедрение требует решения автора. | Скрытая замена подписи, переиздание замороженных миров или автоматическое принятие J |
 | AUTHOR | Emergent contextual facts from probabilities and prior culture/environment/history | Selecting prewritten NPC grave stories as canonical facts |
 | AUTHOR | No combat; non-combat survival, crafting, exploration and investigation | Combat RPG or loot primarily for fighting |
 | AUTHOR | Settlements and populations can move by physically possible maritime routes, remain, divide, perish or adapt; later occupation and territorial transfer arise from context and history | Fixed settlement-to-land identity, automatic flight/death, unconditional takeover, scripted wars or migration stories |

@@ -1,12 +1,14 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the limited Phase 0–1 audit.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the bounded worldTone experiment.
 
 ## Причинная идентичность · граница после 06-A2-J
 
 - [x] Закреплены [авторские принципы](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) и граница субъективных реакций будущих фаз.
 - [x] [Карта владельцев и восемь гипотез](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md). Проверены граница классификатора на допустимых профилях, фиксация потоков, региональный разлом и целевая изрезанность макроберега C3, графы и водные компоненты шести J.
-- [ ] Проверка совместимости изоляции worldTone по [единственному следующему промпту](NEXT_ENGINEERING_MILESTONE.md). Исполняемая подпись сохранена.
+- [x] [Изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) на двух входах. Три допустимых профиля, обычный и вынужденный вывод, числовое вмешательство и возврат, проверка искажений и перекрёстного чтения. [Повторяемый журнал](review/tone-isolation/results.json).
+- [x] Выявлена несовместимость старых миров и [истории подбора](review/tone-isolation/checkpoint.json) при скрытой смене подписи. До второго кандидата не переходили.
+- [ ] Внедрение изоляции worldTone остановлено до [авторского решения](AUTHOR_REVIEW_QUEUE.md). Исторический вывод и C3 остаются действующими.
 - [ ] Не считать J принятым или вопрос общей провинции решённым. 06-A3 и Phase 3 не запущены. F8/F9 остаются открытыми.
 
 ## Confirmed

@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**13 декабря 2026 · причинная идентичность Phase 0–1.** [Контракт](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Аудит и команды](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) · [Ограниченный следующий промпт](NEXT_ENGINEERING_MILESTONE.md)
+**13 декабря 2026 · Phase 0, изоляция worldTone.** [Результат](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) · [Повторение](review/tone-isolation/README.md) · [Граница внедрения](NEXT_ENGINEERING_MILESTONE.md)
+
+На f5cfa3a проверена только лабораторная подпись без описательной категории. A/B/C дают одинаковые 14 потоков, поля и пакет географии. Оба исходных мира меняются при смене подписи. В лаборатории 2027808484 получил 0,24949347712928624 при пороге полезности 0,30 и остановился в Phase 1. 1168653571 сохранил строгий экспорт с другой картой. Действующая C3 воспроизвела оба прежних мира. Нужна явная граница версий при генерации, проверке и возобновлении. Внедрение остановлено до [решения автора](AUTHOR_REVIEW_QUEUE.md). Исполняемые файлы и политики прежние. F8/F9 открыты.
+
+**Предыдущая проверка · 13 декабря 2026 · причинная идентичность Phase 0–1.** [Контракт](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Аудит и команды](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) · [Инженерный план](NEXT_ENGINEERING_MILESTONE.md)
 
 На исходной ревизии 0b92e18 при одинаковой числовой части подписи переход между двумя допустимыми описаниями меняет все 14 подсемян. При удержании потока диагностическое переименование сохраняет пакет географии. На 2027808484 C3 поворот следа при фиксированных пиках и жерлах меняет 755 признаков суши через региональный разлом. Отдельно целевая изрезанность меняет физическую береговую маску до допуска. В шести сохранённых J найдены минимум три неизоморфных графа контактов. Это структурное различие. Концептуальная вариативность пока не доказана. Новых пакетов, физической версии, изменения допуска и авторской приёмки нет. C3 остаётся основной. F8/F9 открыты.
 
@@ -58,7 +62,7 @@ On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for 
 
 | System | Confirmed | Open |
 |---|---|---|
-| Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Descriptive worldTone participates in physical stream derivation. Historical consumers |
+| Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Descriptive worldTone still participates in canonical stream derivation. Laboratory isolation breaks historical replay and needs an explicit version decision |
 | Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Independent contact and datum adopted in C3; approved geographic admission and selection now active; richer sediment transport and dated physical state transitions remain outside this milestone |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; candidate-specific relief and tension/relief gameplay rejections remain separately recorded |
 | V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | 0.25 macro-cell area, interior, landfall and marine connection enforced by selection. Visual scale and functional diversity pending author review |

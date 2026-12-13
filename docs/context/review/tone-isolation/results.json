@@ -1,0 +1,1777 @@
+{
+ "base": "f5cfa3a7c152fa1ed2b7c3f083da0f3c0c5175b3",
+ "node": "v22.23.5",
+ "derivation": {
+  "owner": "fa161bb8ef31f4e315d25e2c05db1a815cda244e3fd363eba2d4af1bfb53519d",
+  "registry": [
+   {
+    "contractKey": "macroGeographySeed",
+    "namespaceId": "phase1.macro_geography",
+    "phaseNumber": 1,
+    "phaseSlug": "macro_geography",
+    "phaseLabel": "Macro Geography"
+   },
+   {
+    "contractKey": "pressureSeed",
+    "namespaceId": "phase2.pressure",
+    "phaseNumber": 2,
+    "phaseSlug": "pressure",
+    "phaseLabel": "Pressure"
+   },
+   {
+    "contractKey": "rhythmSeed",
+    "namespaceId": "phase2.rhythm",
+    "phaseNumber": 2,
+    "phaseSlug": "rhythm",
+    "phaseLabel": "Environmental Rhythm"
+   },
+   {
+    "contractKey": "religionSeed",
+    "namespaceId": "phase4.religion",
+    "phaseNumber": 4,
+    "phaseSlug": "religion",
+    "phaseLabel": "Religious Cosmology"
+   },
+   {
+    "contractKey": "mentalSeed",
+    "namespaceId": "phase5.mental",
+    "phaseNumber": 5,
+    "phaseSlug": "mental",
+    "phaseLabel": "Mental Model"
+   },
+   {
+    "contractKey": "civilizationSeed",
+    "namespaceId": "phase7.civilization",
+    "phaseNumber": 7,
+    "phaseSlug": "civilization",
+    "phaseLabel": "Civilization Emergence"
+   },
+   {
+    "contractKey": "dynastySeed",
+    "namespaceId": "phase9.dynasty",
+    "phaseNumber": 9,
+    "phaseSlug": "dynasty",
+    "phaseLabel": "Dynasty and Elite"
+   },
+   {
+    "contractKey": "eventSeed",
+    "namespaceId": "phase11.event",
+    "phaseNumber": 11,
+    "phaseSlug": "event",
+    "phaseLabel": "Era Simulation"
+   },
+   {
+    "contractKey": "collapseSeed",
+    "namespaceId": "phase14.collapse",
+    "phaseNumber": 14,
+    "phaseSlug": "collapse",
+    "phaseLabel": "Collapse Cascade"
+   },
+   {
+    "contractKey": "archipelagoSeed",
+    "namespaceId": "phase15.archipelago",
+    "phaseNumber": 15,
+    "phaseSlug": "archipelago",
+    "phaseLabel": "Archipelago Role"
+   },
+   {
+    "contractKey": "islandHistorySeed",
+    "namespaceId": "phase17.island_history",
+    "phaseNumber": 17,
+    "phaseSlug": "island_history",
+    "phaseLabel": "Island History"
+   },
+   {
+    "contractKey": "settlementSeed",
+    "namespaceId": "phase20.settlement",
+    "phaseNumber": 20,
+    "phaseSlug": "settlement",
+    "phaseLabel": "Settlement"
+   },
+   {
+    "contractKey": "spatialSeed",
+    "namespaceId": "phase22.spatial",
+    "phaseNumber": 22,
+    "phaseSlug": "spatial",
+    "phaseLabel": "Spatial Consequence"
+   },
+   {
+    "contractKey": "npcSeed",
+    "namespaceId": "phase24.npc",
+    "phaseNumber": 24,
+    "phaseSlug": "npc",
+    "phaseLabel": "Local NPC"
+   }
+  ],
+  "results": {
+   "original": {
+    "seed": 2027808484,
+    "dynastyPressure": 0.7367126926623168,
+    "tone": "continental_iron_order",
+    "numericSignature": "b7de97d0c7ba10f3c5c55f5e3dd34253fd06e36d4bb5df11fe5b974319c36146",
+    "historical": {
+     "map": {
+      "macroGeographySeed": 4087583415,
+      "pressureSeed": 2855711977,
+      "rhythmSeed": 1244314475,
+      "religionSeed": 3654306819,
+      "mentalSeed": 1288864032,
+      "civilizationSeed": 2856464658,
+      "dynastySeed": 3391529656,
+      "eventSeed": 2625384207,
+      "collapseSeed": 2088346008,
+      "archipelagoSeed": 3989643327,
+      "islandHistorySeed": 100212782,
+      "settlementSeed": 2753362711,
+      "spatialSeed": 3395742205,
+      "npcSeed": 1465655439
+     },
+     "first": {
+      "macroGeographySeed": 2683628064,
+      "pressureSeed": 2945377234,
+      "rhythmSeed": 1679298484,
+      "religionSeed": 769015068,
+      "mentalSeed": 659623973,
+      "civilizationSeed": 2116891799,
+      "dynastySeed": 816698637,
+      "eventSeed": 2984666856,
+      "collapseSeed": 3872114221,
+      "archipelagoSeed": 3498808088,
+      "islandHistorySeed": 1057781571,
+      "settlementSeed": 3557946176,
+      "spatialSeed": 1620565030,
+      "npcSeed": 2094248808
+     },
+     "second": {
+      "macroGeographySeed": 2733960921,
+      "pressureSeed": 2928599615,
+      "rhythmSeed": 1729631341,
+      "religionSeed": 819347925,
+      "mentalSeed": 609291116,
+      "civilizationSeed": 2133669418,
+      "dynastySeed": 766365780,
+      "eventSeed": 3034999713,
+      "collapseSeed": 3821781364,
+      "archipelagoSeed": 3549140945,
+      "islandHistorySeed": 1074559190,
+      "settlementSeed": 3608279033,
+      "spatialSeed": 1603787411,
+      "npcSeed": 2144581665
+     }
+    },
+    "lab": {
+     "map": {
+      "macroGeographySeed": 1934650470,
+      "pressureSeed": 1694302386,
+      "rhythmSeed": 3813914508,
+      "religionSeed": 3201918988,
+      "mentalSeed": 1698059603,
+      "civilizationSeed": 1056385533,
+      "dynastySeed": 2916333099,
+      "eventSeed": 1920046654,
+      "collapseSeed": 3999824661,
+      "archipelagoSeed": 94171726,
+      "islandHistorySeed": 352788769,
+      "settlementSeed": 3566861382,
+      "spatialSeed": 1135871108,
+      "npcSeed": 2722320914
+     },
+     "first": {
+      "macroGeographySeed": 2761501515,
+      "pressureSeed": 2991742199,
+      "rhythmSeed": 1441456337,
+      "religionSeed": 3985185361,
+      "mentalSeed": 4127895404,
+      "civilizationSeed": 1851563046,
+      "dynastySeed": 3523240052,
+      "eventSeed": 3692459027,
+      "collapseSeed": 1589272046,
+      "archipelagoSeed": 2571875875,
+      "islandHistorySeed": 1329710490,
+      "settlementSeed": 3380516459,
+      "spatialSeed": 2541299289,
+      "npcSeed": 3256280983
+     },
+     "second": {
+      "macroGeographySeed": 2778279134,
+      "pressureSeed": 3008519818,
+      "rhythmSeed": 1391123480,
+      "religionSeed": 3934852504,
+      "mentalSeed": 4178228261,
+      "civilizationSeed": 1834785427,
+      "dynastySeed": 3573572909,
+      "eventSeed": 3709236646,
+      "collapseSeed": 1572494427,
+      "archipelagoSeed": 2588653494,
+      "islandHistorySeed": 1312932871,
+      "settlementSeed": 3397294078,
+      "spatialSeed": 2490966432,
+      "npcSeed": 3273058602
+     }
+    }
+   },
+   "A": {
+    "seed": 2027808484,
+    "dynastyPressure": 0.32173427,
+    "tone": "ritual_basin_civilization",
+    "numericSignature": "643ad30399ee5d55f656aa26c4638531919cd41dab5dcc21ef95d0b7dee32c6b",
+    "historical": {
+     "map": {
+      "macroGeographySeed": 3461332962,
+      "pressureSeed": 3056219582,
+      "rhythmSeed": 743942984,
+      "religionSeed": 579277232,
+      "mentalSeed": 2897708903,
+      "civilizationSeed": 1439642849,
+      "dynastySeed": 3388693591,
+      "eventSeed": 2302262850,
+      "collapseSeed": 264096705,
+      "archipelagoSeed": 464517882,
+      "islandHistorySeed": 1466870141,
+      "settlementSeed": 3340458314,
+      "spatialSeed": 304024952,
+      "npcSeed": 2157992030
+     },
+     "first": {
+      "macroGeographySeed": 325188839,
+      "pressureSeed": 2976656019,
+      "rhythmSeed": 1819567133,
+      "religionSeed": 565035317,
+      "mentalSeed": 3882220496,
+      "civilizationSeed": 3712410970,
+      "dynastySeed": 3145743232,
+      "eventSeed": 67513095,
+      "collapseSeed": 2875726330,
+      "archipelagoSeed": 1160136079,
+      "islandHistorySeed": 1880421030,
+      "settlementSeed": 1813617439,
+      "spatialSeed": 3260937677,
+      "npcSeed": 2496207347
+     },
+     "second": {
+      "macroGeographySeed": 341966458,
+      "pressureSeed": 2993433638,
+      "rhythmSeed": 1769234276,
+      "religionSeed": 514702460,
+      "mentalSeed": 3932553353,
+      "civilizationSeed": 3695633351,
+      "dynastySeed": 3196076089,
+      "eventSeed": 84290714,
+      "collapseSeed": 2858948711,
+      "archipelagoSeed": 1176913698,
+      "islandHistorySeed": 1863643411,
+      "settlementSeed": 1830395058,
+      "spatialSeed": 3210604820,
+      "npcSeed": 2512984966
+     }
+    },
+    "lab": {
+     "map": {
+      "macroGeographySeed": 2936610783,
+      "pressureSeed": 1957238865,
+      "rhythmSeed": 634527347,
+      "religionSeed": 2028150571,
+      "mentalSeed": 1525403592,
+      "civilizationSeed": 752188986,
+      "dynastySeed": 116964912,
+      "eventSeed": 3566882919,
+      "collapseSeed": 2411466320,
+      "archipelagoSeed": 371775639,
+      "islandHistorySeed": 2679802214,
+      "settlementSeed": 3039024719,
+      "spatialSeed": 2194729397,
+      "npcSeed": 1964752647
+     },
+     "first": {
+      "macroGeographySeed": 3199725688,
+      "pressureSeed": 748476426,
+      "rhythmSeed": 3298305100,
+      "religionSeed": 518744948,
+      "mentalSeed": 4147263901,
+      "civilizationSeed": 2376715215,
+      "dynastySeed": 1973333685,
+      "eventSeed": 1968776912,
+      "collapseSeed": 2596514197,
+      "archipelagoSeed": 4182557632,
+      "islandHistorySeed": 2589758027,
+      "settlementSeed": 176480296,
+      "spatialSeed": 3039654094,
+      "npcSeed": 3706444592
+     },
+     "second": {
+      "macroGeographySeed": 3250058545,
+      "pressureSeed": 731698807,
+      "rhythmSeed": 3348637957,
+      "religionSeed": 569077805,
+      "mentalSeed": 4096931044,
+      "civilizationSeed": 2393492834,
+      "dynastySeed": 1923000828,
+      "eventSeed": 2019109769,
+      "collapseSeed": 2546181340,
+      "archipelagoSeed": 4232890489,
+      "islandHistorySeed": 2606535646,
+      "settlementSeed": 226813153,
+      "spatialSeed": 3022876475,
+      "npcSeed": 3756777449
+     }
+    }
+   },
+   "B": {
+    "seed": 2027808484,
+    "dynastyPressure": 0.32173428,
+    "tone": "continental_iron_order",
+    "numericSignature": "643ad30399ee5d55f656aa26c4638531919cd41dab5dcc21ef95d0b7dee32c6b",
+    "historical": {
+     "map": {
+      "macroGeographySeed": 3515140338,
+      "pressureSeed": 4234541070,
+      "rhythmSeed": 529429400,
+      "religionSeed": 3642546560,
+      "mentalSeed": 2138117431,
+      "civilizationSeed": 4009793009,
+      "dynastySeed": 2066017447,
+      "eventSeed": 3797686290,
+      "collapseSeed": 322374417,
+      "archipelagoSeed": 3337308618,
+      "islandHistorySeed": 4176695757,
+      "settlementSeed": 1636319258,
+      "spatialSeed": 2428981448,
+      "npcSeed": 855751342
+     },
+     "first": {
+      "macroGeographySeed": 4075160375,
+      "pressureSeed": 787666403,
+      "rhythmSeed": 1013177389,
+      "religionSeed": 3532523973,
+      "mentalSeed": 951335328,
+      "civilizationSeed": 269704298,
+      "dynastySeed": 622061840,
+      "eventSeed": 2271680919,
+      "collapseSeed": 2307201994,
+      "archipelagoSeed": 3268056223,
+      "islandHistorySeed": 1433615158,
+      "settlementSeed": 3877395183,
+      "spatialSeed": 3311996061,
+      "npcSeed": 856985283
+     },
+     "second": {
+      "macroGeographySeed": 4091937994,
+      "pressureSeed": 804444022,
+      "rhythmSeed": 962844532,
+      "religionSeed": 3482191116,
+      "mentalSeed": 1001668185,
+      "civilizationSeed": 252926679,
+      "dynastySeed": 672394697,
+      "eventSeed": 2288458538,
+      "collapseSeed": 2290424375,
+      "archipelagoSeed": 3284833842,
+      "islandHistorySeed": 1416837539,
+      "settlementSeed": 3894172802,
+      "spatialSeed": 3261663204,
+      "npcSeed": 873762902
+     }
+    },
+    "lab": {
+     "map": {
+      "macroGeographySeed": 2936610783,
+      "pressureSeed": 1957238865,
+      "rhythmSeed": 634527347,
+      "religionSeed": 2028150571,
+      "mentalSeed": 1525403592,
+      "civilizationSeed": 752188986,
+      "dynastySeed": 116964912,
+      "eventSeed": 3566882919,
+      "collapseSeed": 2411466320,
+      "archipelagoSeed": 371775639,
+      "islandHistorySeed": 2679802214,
+      "settlementSeed": 3039024719,
+      "spatialSeed": 2194729397,
+      "npcSeed": 1964752647
+     },
+     "first": {
+      "macroGeographySeed": 3199725688,
+      "pressureSeed": 748476426,
+      "rhythmSeed": 3298305100,
+      "religionSeed": 518744948,
+      "mentalSeed": 4147263901,
+      "civilizationSeed": 2376715215,
+      "dynastySeed": 1973333685,
+      "eventSeed": 1968776912,
+      "collapseSeed": 2596514197,
+      "archipelagoSeed": 4182557632,
+      "islandHistorySeed": 2589758027,
+      "settlementSeed": 176480296,
+      "spatialSeed": 3039654094,
+      "npcSeed": 3706444592
+     },
+     "second": {
+      "macroGeographySeed": 3250058545,
+      "pressureSeed": 731698807,
+      "rhythmSeed": 3348637957,
+      "religionSeed": 569077805,
+      "mentalSeed": 4096931044,
+      "civilizationSeed": 2393492834,
+      "dynastySeed": 1923000828,
+      "eventSeed": 2019109769,
+      "collapseSeed": 2546181340,
+      "archipelagoSeed": 4232890489,
+      "islandHistorySeed": 2606535646,
+      "settlementSeed": 226813153,
+      "spatialSeed": 3022876475,
+      "npcSeed": 3756777449
+     }
+    }
+   },
+   "C": {
+    "seed": 2027808484,
+    "dynastyPressure": 0.32173429,
+    "tone": "continental_iron_order",
+    "numericSignature": "643ad30399ee5d55f656aa26c4638531919cd41dab5dcc21ef95d0b7dee32c6b",
+    "historical": {
+     "map": {
+      "macroGeographySeed": 3515140338,
+      "pressureSeed": 4234541070,
+      "rhythmSeed": 529429400,
+      "religionSeed": 3642546560,
+      "mentalSeed": 2138117431,
+      "civilizationSeed": 4009793009,
+      "dynastySeed": 2066017447,
+      "eventSeed": 3797686290,
+      "collapseSeed": 322374417,
+      "archipelagoSeed": 3337308618,
+      "islandHistorySeed": 4176695757,
+      "settlementSeed": 1636319258,
+      "spatialSeed": 2428981448,
+      "npcSeed": 855751342
+     },
+     "first": {
+      "macroGeographySeed": 4075160375,
+      "pressureSeed": 787666403,
+      "rhythmSeed": 1013177389,
+      "religionSeed": 3532523973,
+      "mentalSeed": 951335328,
+      "civilizationSeed": 269704298,
+      "dynastySeed": 622061840,
+      "eventSeed": 2271680919,
+      "collapseSeed": 2307201994,
+      "archipelagoSeed": 3268056223,
+      "islandHistorySeed": 1433615158,
+      "settlementSeed": 3877395183,
+      "spatialSeed": 3311996061,
+      "npcSeed": 856985283
+     },
+     "second": {
+      "macroGeographySeed": 4091937994,
+      "pressureSeed": 804444022,
+      "rhythmSeed": 962844532,
+      "religionSeed": 3482191116,
+      "mentalSeed": 1001668185,
+      "civilizationSeed": 252926679,
+      "dynastySeed": 672394697,
+      "eventSeed": 2288458538,
+      "collapseSeed": 2290424375,
+      "archipelagoSeed": 3284833842,
+      "islandHistorySeed": 1416837539,
+      "settlementSeed": 3894172802,
+      "spatialSeed": 3261663204,
+      "npcSeed": 873762902
+     }
+    },
+    "lab": {
+     "map": {
+      "macroGeographySeed": 2936610783,
+      "pressureSeed": 1957238865,
+      "rhythmSeed": 634527347,
+      "religionSeed": 2028150571,
+      "mentalSeed": 1525403592,
+      "civilizationSeed": 752188986,
+      "dynastySeed": 116964912,
+      "eventSeed": 3566882919,
+      "collapseSeed": 2411466320,
+      "archipelagoSeed": 371775639,
+      "islandHistorySeed": 2679802214,
+      "settlementSeed": 3039024719,
+      "spatialSeed": 2194729397,
+      "npcSeed": 1964752647
+     },
+     "first": {
+      "macroGeographySeed": 3199725688,
+      "pressureSeed": 748476426,
+      "rhythmSeed": 3298305100,
+      "religionSeed": 518744948,
+      "mentalSeed": 4147263901,
+      "civilizationSeed": 2376715215,
+      "dynastySeed": 1973333685,
+      "eventSeed": 1968776912,
+      "collapseSeed": 2596514197,
+      "archipelagoSeed": 4182557632,
+      "islandHistorySeed": 2589758027,
+      "settlementSeed": 176480296,
+      "spatialSeed": 3039654094,
+      "npcSeed": 3706444592
+     },
+     "second": {
+      "macroGeographySeed": 3250058545,
+      "pressureSeed": 731698807,
+      "rhythmSeed": 3348637957,
+      "religionSeed": 569077805,
+      "mentalSeed": 4096931044,
+      "civilizationSeed": 2393492834,
+      "dynastySeed": 1923000828,
+      "eventSeed": 2019109769,
+      "collapseSeed": 2546181340,
+      "archipelagoSeed": 4232890489,
+      "islandHistorySeed": 2606535646,
+      "settlementSeed": 226813153,
+      "spatialSeed": 3022876475,
+      "npcSeed": 3756777449
+     }
+    }
+   },
+   "numeric": {
+    "seed": 2027808484,
+    "dynastyPressure": 0.32173528,
+    "tone": "continental_iron_order",
+    "numericSignature": "5171cf268b8d4eac77f8d0de152bafb8cc09e86abc22f370f87960f8671e5b12",
+    "historical": {
+     "map": {
+      "macroGeographySeed": 247231803,
+      "pressureSeed": 3760845181,
+      "rhythmSeed": 2984690703,
+      "religionSeed": 1414129119,
+      "mentalSeed": 1493222220,
+      "civilizationSeed": 1277516862,
+      "dynastySeed": 3049815580,
+      "eventSeed": 2372071211,
+      "collapseSeed": 2188872668,
+      "archipelagoSeed": 1200623395,
+      "islandHistorySeed": 2378942450,
+      "settlementSeed": 1289287699,
+      "spatialSeed": 3177326857,
+      "npcSeed": 2933821011
+     },
+     "first": {
+      "macroGeographySeed": 2785824004,
+      "pressureSeed": 2083343014,
+      "rhythmSeed": 3362829800,
+      "religionSeed": 805315192,
+      "mentalSeed": 713663121,
+      "civilizationSeed": 2997331475,
+      "dynastySeed": 2571194337,
+      "eventSeed": 572250996,
+      "collapseSeed": 3517476257,
+      "archipelagoSeed": 4233353468,
+      "islandHistorySeed": 1138667575,
+      "settlementSeed": 2577902892,
+      "spatialSeed": 771623986,
+      "npcSeed": 3628149356
+     },
+     "second": {
+      "macroGeographySeed": 2836156861,
+      "pressureSeed": 2066565395,
+      "rhythmSeed": 3413162657,
+      "religionSeed": 855648049,
+      "mentalSeed": 663330264,
+      "civilizationSeed": 3014109094,
+      "dynastySeed": 2520861480,
+      "eventSeed": 622583853,
+      "collapseSeed": 3467143400,
+      "archipelagoSeed": 4283686325,
+      "islandHistorySeed": 1155445194,
+      "settlementSeed": 2628235749,
+      "spatialSeed": 754846367,
+      "npcSeed": 3678482213
+     }
+    },
+    "lab": {
+     "map": {
+      "macroGeographySeed": 3681681366,
+      "pressureSeed": 4236803106,
+      "rhythmSeed": 3153805052,
+      "religionSeed": 102957820,
+      "mentalSeed": 2754522243,
+      "civilizationSeed": 4006454253,
+      "dynastySeed": 2518198363,
+      "eventSeed": 1898188206,
+      "collapseSeed": 4127006981,
+      "archipelagoSeed": 1127765822,
+      "islandHistorySeed": 2626951057,
+      "settlementSeed": 1994326454,
+      "spatialSeed": 330651892,
+      "npcSeed": 2337527682
+     },
+     "first": {
+      "macroGeographySeed": 4234986939,
+      "pressureSeed": 1099849255,
+      "rhythmSeed": 2891063425,
+      "religionSeed": 1281797249,
+      "mentalSeed": 4260726428,
+      "civilizationSeed": 438217878,
+      "dynastySeed": 369321444,
+      "eventSeed": 2115598275,
+      "collapseSeed": 4095480478,
+      "archipelagoSeed": 1804797715,
+      "islandHistorySeed": 2655398218,
+      "settlementSeed": 1732376411,
+      "spatialSeed": 1287694985,
+      "npcSeed": 3832403527
+     },
+     "second": {
+      "macroGeographySeed": 4251764558,
+      "pressureSeed": 1116626874,
+      "rhythmSeed": 2840730568,
+      "religionSeed": 1231464392,
+      "mentalSeed": 16091989,
+      "civilizationSeed": 421440259,
+      "dynastySeed": 419654301,
+      "eventSeed": 2132375894,
+      "collapseSeed": 4078702859,
+      "archipelagoSeed": 1821575334,
+      "islandHistorySeed": 2638620599,
+      "settlementSeed": 1749154030,
+      "spatialSeed": 1237362128,
+      "npcSeed": 3849181146
+     }
+    }
+   },
+   "control": {
+    "seed": 1168653571,
+    "dynastyPressure": 0.3567968188681536,
+    "tone": "continental_iron_order",
+    "numericSignature": "94fd096546a22393ef03664475ffbe87d55e4bb04249786c8f49f7136c8f70b5",
+    "historical": {
+     "map": {
+      "macroGeographySeed": 1202866059,
+      "pressureSeed": 1506177997,
+      "rhythmSeed": 1720293087,
+      "religionSeed": 2787988655,
+      "mentalSeed": 450652316,
+      "civilizationSeed": 3149488654,
+      "dynastySeed": 2283479148,
+      "eventSeed": 2681091195,
+      "collapseSeed": 704464812,
+      "archipelagoSeed": 1645628659,
+      "islandHistorySeed": 2091167682,
+      "settlementSeed": 1427677155,
+      "spatialSeed": 921322713,
+      "npcSeed": 640064547
+     },
+     "first": {
+      "macroGeographySeed": 634588692,
+      "pressureSeed": 2071937334,
+      "rhythmSeed": 3304228216,
+      "religionSeed": 1400315464,
+      "mentalSeed": 2696173409,
+      "civilizationSeed": 3958780899,
+      "dynastySeed": 1930287089,
+      "eventSeed": 1314931012,
+      "collapseSeed": 528308017,
+      "archipelagoSeed": 2346792908,
+      "islandHistorySeed": 2818865031,
+      "settlementSeed": 2442611644,
+      "spatialSeed": 2968967874,
+      "npcSeed": 3955199996
+     },
+     "second": {
+      "macroGeographySeed": 684921549,
+      "pressureSeed": 2055159715,
+      "rhythmSeed": 3354561073,
+      "religionSeed": 1450648321,
+      "mentalSeed": 2645840552,
+      "civilizationSeed": 3975558518,
+      "dynastySeed": 1879954232,
+      "eventSeed": 1365263869,
+      "collapseSeed": 477975160,
+      "archipelagoSeed": 2397125765,
+      "islandHistorySeed": 2835642650,
+      "settlementSeed": 2492944501,
+      "spatialSeed": 2952190255,
+      "npcSeed": 4005532853
+     }
+    },
+    "lab": {
+     "map": {
+      "macroGeographySeed": 4054984650,
+      "pressureSeed": 3606330630,
+      "rhythmSeed": 1998287056,
+      "religionSeed": 3112625464,
+      "mentalSeed": 2383043183,
+      "civilizationSeed": 2945818537,
+      "dynastySeed": 666663055,
+      "eventSeed": 3476094138,
+      "collapseSeed": 3571669977,
+      "archipelagoSeed": 4276330098,
+      "islandHistorySeed": 2653136213,
+      "settlementSeed": 728115650,
+      "spatialSeed": 3813306256,
+      "npcSeed": 1404977846
+     },
+     "first": {
+      "macroGeographySeed": 397184671,
+      "pressureSeed": 1793415467,
+      "rhythmSeed": 4199454997,
+      "religionSeed": 1929471117,
+      "mentalSeed": 617581064,
+      "civilizationSeed": 2508136594,
+      "dynastySeed": 1613773672,
+      "eventSeed": 3863072591,
+      "collapseSeed": 3620556738,
+      "archipelagoSeed": 1202142135,
+      "islandHistorySeed": 1797215022,
+      "settlementSeed": 242681223,
+      "spatialSeed": 4183902165,
+      "npcSeed": 145754715
+     },
+     "second": {
+      "macroGeographySeed": 413962290,
+      "pressureSeed": 1810193086,
+      "rhythmSeed": 4149122140,
+      "religionSeed": 1879138260,
+      "mentalSeed": 667913921,
+      "civilizationSeed": 2491358975,
+      "dynastySeed": 1664106529,
+      "eventSeed": 3879850210,
+      "collapseSeed": 3603779119,
+      "archipelagoSeed": 1218919754,
+      "islandHistorySeed": 1780437403,
+      "settlementSeed": 259458842,
+      "spatialSeed": 4133569308,
+      "npcSeed": 162532334
+     }
+    }
+   }
+  }
+ },
+ "emptyCheckpoint": {
+  "retryPolicy": "measured-suitability-v1",
+  "algorithm": "uint32-weyl-9e3779b9-v1",
+  "admissionVersion": "geography-admission-v2",
+  "generationVersion": "worldgen-v1-c3",
+  "requestedSeed": 2027808484,
+  "status": "cancelled",
+  "cursor": 0,
+  "history": [],
+  "effectiveSeed": null,
+  "world": null
+ },
+ "historical": {
+  "original": {
+   "macroSeed": 4087583415,
+   "phase0": "c20ab5e5e965657b301747c992c156a213a603ef716faed38f13b595c06fb135",
+   "input": "2f9141c89aebe9b4661b158fbbee4479b72e553479f80998f535e8bada45ca97",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2160048715,
+    "curvature": 1.5029255327542606,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08580973353279074
+   },
+   "centres": [
+    [
+     226,
+     47
+    ],
+    [
+     169,
+     18
+    ],
+    [
+     30,
+     82
+    ],
+    [
+     96,
+     21
+    ],
+    [
+     171,
+     95
+    ],
+    [
+     96,
+     86
+    ],
+    [
+     24,
+     36
+    ],
+    [
+     220,
+     109
+    ]
+   ],
+   "plates": "6a44d576b908729e6b7f9bf50fbdfd6a78b3f79984c165059cfe623197b782f5",
+   "fracture": "db68e866b23ce06ce27aa046b14d147c46fc422054930e9ad84406e7fbbebb15",
+   "signed": "4bba8fa15a29ea5c4e9902c01627a9f97768b9e8237f8f9796329cb603f963b6",
+   "regional": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+   "package": "4cc3f3fac400e0211939f02de2470d02c6179e6864f09fa2fbd4e560de46a6b4",
+   "handoff": "2ee8219255fe849ff46e1f6e459f4eed3c6ccaf267df20d5d351a37988876c5e",
+   "report": {
+    "valid": true,
+    "reasons": []
+   },
+   "strict": {
+    "exported": true,
+    "world": "52d48a761204c7835d11763aed7085060c2c097fb46c173a0913dfdaa03b350c",
+    "phase2": "45d97eb67e31d73652d1540081024fb7179c2f283c3dad898c9fe6ba501a2e6b",
+    "historicalAdmission": "c1ae03ea779b4e161a75f5003217ca9cb410085be24f729ccc46fef354cede93"
+   }
+  },
+  "control": {
+   "macroSeed": 1202866059,
+   "phase0": "fe9f400a1b44ab2d47ba7533c25d122c1f5ec80149f7db3ebced55c5d3dc6be2",
+   "input": "8b7134fe8bd322ac33b83c1604924433e154a34e8a1677c6ffc4041989e9497c",
+   "constraints": "c67d2e83d1c91b65be9ff8d12731aff2ee39349cbc99b3ccc9cc1b539b9df6e8",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2093288746,
+    "curvature": 1.487381766198059,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08530077094596968
+   },
+   "centres": [
+    [
+     91,
+     108
+    ],
+    [
+     35,
+     93
+    ],
+    [
+     236,
+     100
+    ],
+    [
+     151,
+     41
+    ],
+    [
+     155,
+     95
+    ],
+    [
+     39,
+     42
+    ],
+    [
+     112,
+     35
+    ],
+    [
+     233,
+     18
+    ]
+   ],
+   "plates": "a18cc3b747da8f745cfc0f21349aa7f3a6ea13c58fb38282beb6d8027b3c9711",
+   "fracture": "f2b684ad81d899974c870d7363162c3ff676cfc9483bdf400d7bd704915da80d",
+   "signed": "be05ca42ad549e41efac22a4144ce3cb645b7b90765b73a17676600e4dc50d1b",
+   "regional": "f6b0a2563c9e361197f152c82f228a9ba29152595b45d3e5dd1c2f9204ded8fc",
+   "package": "befb7d085c158b1322b4ff1624940b00878f62453162e1b189fc886e28ff520e",
+   "handoff": "d5b35f20866f48deed6641085169de676b1850cae48f5787e9651040c8c938b5",
+   "report": {
+    "valid": true,
+    "reasons": []
+   },
+   "strict": {
+    "exported": true,
+    "world": "48441d9f1801a917fac53c3a3b282dae78417bdfde5587d65625ae16dde3e575",
+    "phase2": "cd1e2e099a58811b49a53c5b801f1dd62ce2a7d1b7e319abfeb281d04477c04e",
+    "historicalAdmission": "8edd9fabb9d1f36d4d8b7d8909255bb81e97f802fa522642127d2cd363ea0b8d"
+   }
+  },
+  "fixedAlias": {
+   "macroSeed": 4087583415,
+   "phase0": "c20ab5e5e965657b301747c992c156a213a603ef716faed38f13b595c06fb135",
+   "input": "8be7ec5878530463a017ccfc0cbfa53399b395441c40fdc5ed8d77c10b56b4d7",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2160048715,
+    "curvature": 1.5029255327542606,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08580973353279074
+   },
+   "centres": [
+    [
+     226,
+     47
+    ],
+    [
+     169,
+     18
+    ],
+    [
+     30,
+     82
+    ],
+    [
+     96,
+     21
+    ],
+    [
+     171,
+     95
+    ],
+    [
+     96,
+     86
+    ],
+    [
+     24,
+     36
+    ],
+    [
+     220,
+     109
+    ]
+   ],
+   "plates": "6a44d576b908729e6b7f9bf50fbdfd6a78b3f79984c165059cfe623197b782f5",
+   "fracture": "db68e866b23ce06ce27aa046b14d147c46fc422054930e9ad84406e7fbbebb15",
+   "signed": "4bba8fa15a29ea5c4e9902c01627a9f97768b9e8237f8f9796329cb603f963b6",
+   "regional": "6bffaf146ae2b108af33101ebffccf77b55a5d9e621db3d9b295cc36f9868378",
+   "package": "4cc3f3fac400e0211939f02de2470d02c6179e6864f09fa2fbd4e560de46a6b4",
+   "handoff": "2ee8219255fe849ff46e1f6e459f4eed3c6ccaf267df20d5d351a37988876c5e",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "A": {
+   "macroSeed": 3461332962,
+   "phase0": "d42b9c40e44477a68b6c0b45812292e63059158c15d58559472e97a1b853e27d",
+   "input": "9c0739e03f8fe772a6388f720ffbb08b22b594e8f424654c14b57bf1a2c66004",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3196723991,
+    "curvature": 1.7442953045815917,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09317081921648854
+   },
+   "centres": [
+    [
+     212,
+     81
+    ],
+    [
+     167,
+     81
+    ],
+    [
+     33,
+     25
+    ],
+    [
+     85,
+     105
+    ],
+    [
+     167,
+     17
+    ],
+    [
+     39,
+     86
+    ],
+    [
+     231,
+     29
+    ],
+    [
+     95,
+     15
+    ]
+   ],
+   "plates": "c550d35d36cb99d3deb87ac0235738fff48bdf0af9cf30aefe4bf654e51c5990",
+   "fracture": "8a2917bde1c625a1862cce88bab6edb886835a852b11728f387ed534dad7f665",
+   "signed": "a3dfa9355b929cf4c261d0854482b0ed450818cc450db76fda7dc44fbeb2f4a6",
+   "regional": "b30c2badc9c72e7ad9a8dbf1c1cb4327a61884d99617cb87ab2151fad1497cb3",
+   "package": "c7a0c72aee5d5a0cfe919fb73a8bfb355416fa212e62715818912a89ac5b6861",
+   "handoff": "f564451216334b6b6166bd79d06927e3f4827a8e9da68a88856f2c777dda01d7",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "B": {
+   "macroSeed": 3515140338,
+   "phase0": "34e144118db282f1573a81d0c55c73e6e1a11531ee460206b0e989f2da927559",
+   "input": "385403f885e0b6cc877ec77fcb3cd855c58aaaa5f2c53c1ecb325f9b003d574c",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 690918967,
+    "curvature": 1.1608671078367314,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.07345244632136518
+   },
+   "centres": [
+    [
+     223,
+     42
+    ],
+    [
+     144,
+     85
+    ],
+    [
+     159,
+     23
+    ],
+    [
+     107,
+     87
+    ],
+    [
+     16,
+     103
+    ],
+    [
+     219,
+     89
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     89,
+     20
+    ]
+   ],
+   "plates": "32d486d26ca649467aebde108776717e2496d6490e894919e1f698bc57b642a3",
+   "fracture": "9025759deaf66b402204307ef7714a496621a33473a68a2f1a7f4c5f45313ab2",
+   "signed": "609ed07392f117ff68fc8230d37df2aa35a26910aa4b15b72974bdfe3ad1c6f9",
+   "regional": "e2f1ccdd7730a2a2419e028246165c0d1009d0ceaea765b186acd48c02885c76",
+   "package": "2efb51bbbadd9b34183fe257ce442ebc0e9f11190bce1d3f7d167e1bbd82b046",
+   "handoff": "6bd9b9be94d37f1ef407b191d26e18d4cd7caffcca8acecd68cc82a932935e90",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "C": {
+   "macroSeed": 3515140338,
+   "phase0": "4ee4b0ea6aede50bfb43b27e0f287f4a6c7d884447f35fe9cd6dd48c52370e42",
+   "input": "9e4093a5fb6002a873df266719b06f65109dcf21d0f9b0af71d60e486ee00111",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 690918967,
+    "curvature": 1.1608671078367314,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.07345244632136518
+   },
+   "centres": [
+    [
+     223,
+     42
+    ],
+    [
+     144,
+     85
+    ],
+    [
+     159,
+     23
+    ],
+    [
+     107,
+     87
+    ],
+    [
+     16,
+     103
+    ],
+    [
+     219,
+     89
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     89,
+     20
+    ]
+   ],
+   "plates": "32d486d26ca649467aebde108776717e2496d6490e894919e1f698bc57b642a3",
+   "fracture": "9025759deaf66b402204307ef7714a496621a33473a68a2f1a7f4c5f45313ab2",
+   "signed": "609ed07392f117ff68fc8230d37df2aa35a26910aa4b15b72974bdfe3ad1c6f9",
+   "regional": "e2f1ccdd7730a2a2419e028246165c0d1009d0ceaea765b186acd48c02885c76",
+   "package": "2efb51bbbadd9b34183fe257ce442ebc0e9f11190bce1d3f7d167e1bbd82b046",
+   "handoff": "6bd9b9be94d37f1ef407b191d26e18d4cd7caffcca8acecd68cc82a932935e90",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "numeric": {
+   "macroSeed": 247231803,
+   "phase0": "0c60431ef66c9046cddc8b8e064355bceabc8ad015a86ba441d8cf02346d5d2e",
+   "input": "7a2764227e12780be61ee60b88052357c9ab3a37fd32f038881d62bdcc72d990",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2881381011,
+    "curvature": 1.6708737955593675,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.0910341182298674
+   },
+   "centres": [
+    [
+     145,
+     29
+    ],
+    [
+     211,
+     101
+    ],
+    [
+     48,
+     48
+    ],
+    [
+     239,
+     24
+    ],
+    [
+     145,
+     113
+    ],
+    [
+     18,
+     86
+    ],
+    [
+     93,
+     79
+    ],
+    [
+     79,
+     31
+    ]
+   ],
+   "plates": "c9a78bfe5835caca601c79c0900a89233c54fe62806642a4cae076c5eadbf3d0",
+   "fracture": "76f5668da522da832a5f8d54f883465ce0fba3573d717af6a4b4fbf4d1c6814d",
+   "signed": "97b3a674a8164a3c0d6135894cee5d39cb8e92629c4c7d1c260497964e87444e",
+   "regional": "a82d95aa040da42aff9ced14b6a53ff553745b914fd64bab9aa8ab1ce7e4b9cf",
+   "package": "8ace758d5c8917f539a0863048a2a9c805da6507a9194b58e88dddadb184c161",
+   "handoff": "b88d49b0f958e2cc8888062f12efa8b1b545d48c8dba1b6ff470f4fc897bc606",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "fixedNumeric": {
+   "macroSeed": 3515140338,
+   "phase0": "34e144118db282f1573a81d0c55c73e6e1a11531ee460206b0e989f2da927559",
+   "input": "7005ec1ece68f87470b0593728758dfe44f0c6ae28537765f2c80391f5c2bbc3",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 690918967,
+    "curvature": 1.1608671078367314,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.07345244632136518
+   },
+   "centres": [
+    [
+     223,
+     42
+    ],
+    [
+     144,
+     85
+    ],
+    [
+     159,
+     23
+    ],
+    [
+     107,
+     87
+    ],
+    [
+     16,
+     103
+    ],
+    [
+     219,
+     89
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     89,
+     20
+    ]
+   ],
+   "plates": "32d486d26ca649467aebde108776717e2496d6490e894919e1f698bc57b642a3",
+   "fracture": "9025759deaf66b402204307ef7714a496621a33473a68a2f1a7f4c5f45313ab2",
+   "signed": "609ed07392f117ff68fc8230d37df2aa35a26910aa4b15b72974bdfe3ad1c6f9",
+   "regional": "e2f1ccdd7730a2a2419e028246165c0d1009d0ceaea765b186acd48c02885c76",
+   "package": "2efb51bbbadd9b34183fe257ce442ebc0e9f11190bce1d3f7d167e1bbd82b046",
+   "handoff": "6bd9b9be94d37f1ef407b191d26e18d4cd7caffcca8acecd68cc82a932935e90",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  }
+ },
+ "lab": {
+  "original": {
+   "macroSeed": 1934650470,
+   "phase0": "eca8cb7d3c144b68ac7f0d1ddd112c5687877103551861f9a291017911803d6d",
+   "input": "08a12b1c2d489061d058d1a877ced4f2496045f0cb7681afa59557c883c28cf4",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 4039130701,
+    "curvature": 1.9404334011348974,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.0984883236740419
+   },
+   "centres": [
+    [
+     146,
+     112
+    ],
+    [
+     16,
+     96
+    ],
+    [
+     234,
+     28
+    ],
+    [
+     228,
+     112
+    ],
+    [
+     99,
+     35
+    ],
+    [
+     34,
+     16
+    ],
+    [
+     81,
+     79
+    ],
+    [
+     165,
+     33
+    ]
+   ],
+   "plates": "39dff1178a516cdc388f9cba1369b1982b35a7d514ce5e7b0c9c071efde916c7",
+   "fracture": "d90a1bad82befeb1714fef53613efb60a4adcad309348d35b0a2003d4b7d40e5",
+   "signed": "33065b6ce7978351ed58de15c9b59d57535c8e463c68316e75e54c9114690f48",
+   "regional": "89da3a8a97ddba27f644ca8847b6d48a409a57fd8ebae55c21a943207a7fea48",
+   "package": "a983944c9785d055691cd0a79dcd90151948c0659fc65631e413d6fc3d587eda",
+   "handoff": "674cb0855db8eb1d049d4d7e0add150f24b1eedadea1f1ccf0ce52d62e85ebfd",
+   "report": {
+    "valid": false,
+    "reasons": [
+     "choke usefulness score 0.25 is below the minimum threshold."
+    ]
+   },
+   "strict": {
+    "exported": false,
+    "phase": "phase1",
+    "kind": "retryable_gameplay",
+    "message": "[worldgen/foundation] phase1: Invalid Phase 1 handoff.",
+    "decision": {
+     "phase": "phase1",
+     "verified": true,
+     "predicates": [
+      {
+       "id": "chokeValue",
+       "actual": 0.24949347712928624,
+       "compared": 0.2495,
+       "minimum": 0.3,
+       "sources": [
+        "chokepointRecords",
+        "strategicRegionCandidates",
+        "coastalAccessTopology"
+       ],
+       "geographic": false
+      }
+     ],
+     "scores": {
+      "diversity": 0.5536,
+      "routeRichness": 0.7767,
+      "chokeValue": 0.2495,
+      "archipelagoSignificance": 0.6985,
+      "centerPeripheryContrast": 0.5465,
+      "historyPotential": 0.5965
+     },
+     "meanScore": 0.5702166666666666,
+     "macroSeed": 1934650470,
+     "reportedFailures": [
+      "choke usefulness score 0.25 is below the minimum threshold."
+     ],
+     "sourceCounts": {
+      "continentSummaryCount": 2,
+      "seaIdentityCount": 2,
+      "coastalProfileCount": 1,
+      "exceptionalCoastalNodeCount": 0,
+      "routeCount": 6,
+      "corridorCount": 5,
+      "chokepointCount": 1,
+      "isolatedZoneCount": 1,
+      "peripheryClusterCount": 2,
+      "archipelagoMacrozoneCount": 1,
+      "strategicCandidateCount": 6
+     },
+     "endpointIds": [
+      "land_node_regseg_002",
+      "land_node_regseg_001",
+      "land_terminal_coastal_access_22542",
+      "land_terminal_coastal_access_24884"
+     ],
+     "references": [
+      [
+       "chk_regional_passage_130146_130155",
+       "regional_passage_130146_130155"
+      ]
+     ],
+     "dependencies": 14,
+     "status": "retryable_gameplay",
+     "missing": [],
+     "phase2": "not_run"
+    }
+   }
+  },
+  "control": {
+   "macroSeed": 4054984650,
+   "phase0": "e625a442b50a9104bab55553341c1088c01887f1136754dd142dca2b8eb0caff",
+   "input": "63376ba064a2a16f3791e2441e5cf2dde5f1eb1e6ef29a597d7860fad8b57b23",
+   "constraints": "c67d2e83d1c91b65be9ff8d12731aff2ee39349cbc99b3ccc9cc1b539b9df6e8",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1246738868,
+    "curvature": 1.2902790131723227,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.07842976282599816
+   },
+   "centres": [
+    [
+     106,
+     43
+    ],
+    [
+     98,
+     81
+    ],
+    [
+     22,
+     20
+    ],
+    [
+     230,
+     96
+    ],
+    [
+     238,
+     27
+    ],
+    [
+     155,
+     101
+    ],
+    [
+     149,
+     41
+    ],
+    [
+     30,
+     81
+    ]
+   ],
+   "plates": "e42bd4f5ffaa5b66836ca1620b687682f1b553266c46df432a5e7de8cb6675f3",
+   "fracture": "868eb4f241f597ad20c1a5116032f9d565896fd2b9549f6ea65d098be60d8b69",
+   "signed": "167f44c34f13e3f2af167e8183071438210344c800ff39ed2c79a99d67df6536",
+   "regional": "695a06ecab92d0ce5a3e31cd4e613cbcc5c28f4c85a877cc066faff158721027",
+   "package": "31d85b2d308087ea6aacb993ccabd2ab8afd3ee50d2c02ea3e5296df9b2a00b4",
+   "handoff": "260eb679f527e1969f568821cf9b2b684f73cd85704b1ca0e056f0aeb892f9ea",
+   "report": {
+    "valid": true,
+    "reasons": []
+   },
+   "strict": {
+    "exported": true,
+    "world": "2a32f199b41763584f28ae9eaa389ad5adc20f0711a296043b8334e491935a7e",
+    "phase2": "5dafb10ac260ddd8e30eeddd43c317d3f7069b8d50a0a9d3b6824b34be7ef903",
+    "historicalAdmission": "2e3570f9c0b73a5e8c3dc0e0d6c59b6db11e368eab9965887d9e429ffb76f77b"
+   }
+  },
+  "fixedAlias": {
+   "macroSeed": 1934650470,
+   "phase0": "eca8cb7d3c144b68ac7f0d1ddd112c5687877103551861f9a291017911803d6d",
+   "input": "95be36156c8974209c129355aa8b85bf4e883cffdefd5214d133036d968ebd90",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 4039130701,
+    "curvature": 1.9404334011348974,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.0984883236740419
+   },
+   "centres": [
+    [
+     146,
+     112
+    ],
+    [
+     16,
+     96
+    ],
+    [
+     234,
+     28
+    ],
+    [
+     228,
+     112
+    ],
+    [
+     99,
+     35
+    ],
+    [
+     34,
+     16
+    ],
+    [
+     81,
+     79
+    ],
+    [
+     165,
+     33
+    ]
+   ],
+   "plates": "39dff1178a516cdc388f9cba1369b1982b35a7d514ce5e7b0c9c071efde916c7",
+   "fracture": "d90a1bad82befeb1714fef53613efb60a4adcad309348d35b0a2003d4b7d40e5",
+   "signed": "33065b6ce7978351ed58de15c9b59d57535c8e463c68316e75e54c9114690f48",
+   "regional": "89da3a8a97ddba27f644ca8847b6d48a409a57fd8ebae55c21a943207a7fea48",
+   "package": "a983944c9785d055691cd0a79dcd90151948c0659fc65631e413d6fc3d587eda",
+   "handoff": "674cb0855db8eb1d049d4d7e0add150f24b1eedadea1f1ccf0ce52d62e85ebfd",
+   "report": {
+    "valid": false,
+    "reasons": [
+     "choke usefulness score 0.25 is below the minimum threshold."
+    ]
+   }
+  },
+  "A": {
+   "macroSeed": 2936610783,
+   "phase0": "2381963a15ab81be24d469f73ce56ec34bcf34cbe88fce1bbe7d9e1eedbb3a60",
+   "input": "b8a36114e3c10dd354ba7ea2f2f9bcad0ba9074447e3724ee7b0ad935b8a1c4e",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3966738350,
+    "curvature": 1.923578243452026,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09805224333997896
+   },
+   "centres": [
+    [
+     212,
+     24
+    ],
+    [
+     111,
+     39
+    ],
+    [
+     234,
+     103
+    ],
+    [
+     26,
+     98
+    ],
+    [
+     93,
+     106
+    ],
+    [
+     167,
+     33
+    ],
+    [
+     37,
+     40
+    ],
+    [
+     160,
+     111
+    ]
+   ],
+   "plates": "4a3bfa915c0deed480a8f842f87027f1caabcdf14799ebd608da14185c5caf59",
+   "fracture": "00f457d4c9f88030fb5a8263bd76443c18e848458543e8d5ec497f0d0eac158d",
+   "signed": "37c7bc7449375adcf38720e80bad781ced4093935b6c40b1f5c63cbb93e07234",
+   "regional": "4acc93229deae1a3cd9ce930710f62130bc432a3b3fd77bae7ea25a92d4c3a39",
+   "package": "f99ca7f88d42b8b867caf526b02892b2c4a315d389ecf6141b88106dcf8c1657",
+   "handoff": "1eab07338baaf58da296e7e5997111dec329f4ed0cb18e6290de2706e82244b5",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "B": {
+   "macroSeed": 2936610783,
+   "phase0": "3d8a272cb4871ccaf62a98171c72d761182a731f0f589a44d77f0fe0438294ae",
+   "input": "ce83312454beae654c0c6980651a5d946391d169d00a7bc77dec13185ff508de",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3966738350,
+    "curvature": 1.923578243452026,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09805224333997896
+   },
+   "centres": [
+    [
+     212,
+     24
+    ],
+    [
+     111,
+     39
+    ],
+    [
+     234,
+     103
+    ],
+    [
+     26,
+     98
+    ],
+    [
+     93,
+     106
+    ],
+    [
+     167,
+     33
+    ],
+    [
+     37,
+     40
+    ],
+    [
+     160,
+     111
+    ]
+   ],
+   "plates": "4a3bfa915c0deed480a8f842f87027f1caabcdf14799ebd608da14185c5caf59",
+   "fracture": "00f457d4c9f88030fb5a8263bd76443c18e848458543e8d5ec497f0d0eac158d",
+   "signed": "37c7bc7449375adcf38720e80bad781ced4093935b6c40b1f5c63cbb93e07234",
+   "regional": "4acc93229deae1a3cd9ce930710f62130bc432a3b3fd77bae7ea25a92d4c3a39",
+   "package": "f99ca7f88d42b8b867caf526b02892b2c4a315d389ecf6141b88106dcf8c1657",
+   "handoff": "1eab07338baaf58da296e7e5997111dec329f4ed0cb18e6290de2706e82244b5",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "C": {
+   "macroSeed": 2936610783,
+   "phase0": "a50c9e14eaaeac8b062aca6b0624b86234397eb287945cdeab074a8b6386bdc4",
+   "input": "f5483814961630c924fe1cef5b32781485067bbde79e20c003f4b53e2d29a4fe",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3966738350,
+    "curvature": 1.923578243452026,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09805224333997896
+   },
+   "centres": [
+    [
+     212,
+     24
+    ],
+    [
+     111,
+     39
+    ],
+    [
+     234,
+     103
+    ],
+    [
+     26,
+     98
+    ],
+    [
+     93,
+     106
+    ],
+    [
+     167,
+     33
+    ],
+    [
+     37,
+     40
+    ],
+    [
+     160,
+     111
+    ]
+   ],
+   "plates": "4a3bfa915c0deed480a8f842f87027f1caabcdf14799ebd608da14185c5caf59",
+   "fracture": "00f457d4c9f88030fb5a8263bd76443c18e848458543e8d5ec497f0d0eac158d",
+   "signed": "37c7bc7449375adcf38720e80bad781ced4093935b6c40b1f5c63cbb93e07234",
+   "regional": "4acc93229deae1a3cd9ce930710f62130bc432a3b3fd77bae7ea25a92d4c3a39",
+   "package": "f99ca7f88d42b8b867caf526b02892b2c4a315d389ecf6141b88106dcf8c1657",
+   "handoff": "1eab07338baaf58da296e7e5997111dec329f4ed0cb18e6290de2706e82244b5",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "numeric": {
+   "macroSeed": 3681681366,
+   "phase0": "33d7cc222032dffb1de77641c1fbdc3ae2b48a23cfeb34eab55f4ec5fc57c13d",
+   "input": "5ff8230a33f06d585126c8981b3bcb03f83c75062d17c9964a2e6b741eab9410",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3807210862,
+    "curvature": 1.8864353557318532,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09707792272678208
+   },
+   "centres": [
+    [
+     89,
+     112
+    ],
+    [
+     236,
+     25
+    ],
+    [
+     110,
+     15
+    ],
+    [
+     213,
+     105
+    ],
+    [
+     155,
+     14
+    ],
+    [
+     162,
+     109
+    ],
+    [
+     41,
+     110
+    ],
+    [
+     15,
+     18
+    ]
+   ],
+   "plates": "6f61893e1714f145151f3dcd8c1cd9309dbc1fbc587eb0a287f6d161d2e6ff51",
+   "fracture": "309fdb47d5ac493bd3cdecae2886114e94628a03f9c15b5a8f4abf927f813bb5",
+   "signed": "acaf186d2bc2bbe0438285eaec247ab5d16c0af657ba338ec34f6ca8c75583bb",
+   "regional": "5e1317984b60ebc5c4ef3b37416a16f3c40609273bf075e1b97fab7c127c3abc",
+   "package": "38f49d6bb2fd085a09bb60c0311951dae0840a57f8fa52dafc90990219756cad",
+   "handoff": "1349f3e593d2551d9bc32d90e4edb66ee65648263842470839dff3930e2ad6c4",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  },
+  "fixedNumeric": {
+   "macroSeed": 2936610783,
+   "phase0": "3d8a272cb4871ccaf62a98171c72d761182a731f0f589a44d77f0fe0438294ae",
+   "input": "507cd041f33b00d88ee954c4e8d7b2917c289fdff07309bc33f9fe3ecc6cf6e2",
+   "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+   "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3966738350,
+    "curvature": 1.923578243452026,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09805224333997896
+   },
+   "centres": [
+    [
+     212,
+     24
+    ],
+    [
+     111,
+     39
+    ],
+    [
+     234,
+     103
+    ],
+    [
+     26,
+     98
+    ],
+    [
+     93,
+     106
+    ],
+    [
+     167,
+     33
+    ],
+    [
+     37,
+     40
+    ],
+    [
+     160,
+     111
+    ]
+   ],
+   "plates": "4a3bfa915c0deed480a8f842f87027f1caabcdf14799ebd608da14185c5caf59",
+   "fracture": "00f457d4c9f88030fb5a8263bd76443c18e848458543e8d5ec497f0d0eac158d",
+   "signed": "37c7bc7449375adcf38720e80bad781ced4093935b6c40b1f5c63cbb93e07234",
+   "regional": "4acc93229deae1a3cd9ce930710f62130bc432a3b3fd77bae7ea25a92d4c3a39",
+   "package": "f99ca7f88d42b8b867caf526b02892b2c4a315d389ecf6141b88106dcf8c1657",
+   "handoff": "1eab07338baaf58da296e7e5997111dec329f4ed0cb18e6290de2706e82244b5",
+   "report": {
+    "valid": true,
+    "reasons": []
+   }
+  }
+ }
+}

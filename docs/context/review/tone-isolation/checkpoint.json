@@ -1,0 +1,21 @@
+{
+  "seed": 2027808484,
+  "cursor": 1,
+  "checkpoint": "a33839f8137ead6b55833cf2126dfda25a790fd76ff2e9adf8d5ec35c87d57e1",
+  "generationVersion": "worldgen-v1-c3",
+  "admissionVersion": "geography-admission-v2",
+  "retryPolicy": "measured-suitability-v1",
+  "algorithm": "uint32-weyl-9e3779b9-v1",
+  "predicate": {
+    "id": "chokeValue",
+    "actual": 0.24949347712928624,
+    "compared": 0.2495,
+    "minimum": 0.3,
+    "sources": [
+      "chokepointRecords",
+      "strategicRegionCandidates",
+      "coastalAccessTopology"
+    ],
+    "geographic": false
+  }
+}
