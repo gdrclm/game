@@ -74,3 +74,22 @@ buildFrozenPhase0OutputWrappers(phase0Bundle)
 5. Phase 1-safe summary exports may expose upstream-ready Phase 0 inputs for PHASE 1, but may not contain generated macro geography.
 6. frozen output wrappers may add immutable handoff metadata, but may not rewrite the wrapped exports.
 7. `phase1Input.derivedWorldTendencies` is the official descriptive-tendency payload for Phase 1 seed/profile intake; the `summary` section is readability-oriented and must not replace the full contract.
+
+## Explicit stream contract, additive to phase0-v1
+
+[Evidence and scope](../../../../docs/context/FOUNDATION_PHASE_0_CAUSAL_STREAMS.md). The signatures above and the untagged JSON shapes are the historical path. C3 remains the default. Only worldgen-v1-causal-streams uses phase0-streams-v1. No guessing from map contents, no fallback on validation failure.
+
+```js
+const {worldgenPhase0: p, worldgenFoundation: f} = systems;
+const version = p.causalStreams.version; // phase0-streams-v1
+const bundle = p.createPhase0World(seed, {}, version);
+const validation = p.validatePhase0Export(bundle, version);
+const frozen = p.createPhase0OrchestrationAdapter(version).run(seed);
+const config = {generationVersion: f.generationVersions.causal};
+const world = f.runWorldGenFoundation(seed, config); // strict, may reject
+const copy = f.importWorldGenFoundation(JSON.stringify(world), config);
+```
+
+With this explicit choice add required streamVersion to the Phase 0 bundle, frozen wrappers, Phase 1 safe summary and JSON snapshot (including its bundle). The corresponding contract getters accept the same version. The physical input and map keys stay unchanged. The version-aware address owner p.causalStreams.derive accepts only the normalized uint32. deriveWorldSubSeedMap remains historical. Diagnostics and validation recompute with the selected algorithm. The caller must pass the expected version to validatePhase0Export. Shape validation alone does not establish provenance.
+
+The strict foundation importer accepts the JSON.stringify representation with producer field order, optionally including admission with the expected version. It parses and validates the Phase 0 boundary, replays the declared root with the caller's pinned version and compares the entire serialized export. Reordering keys, debug artifacts, lab overrides, selection envelopes and standalone downstream packages are outside this wire contract. The importer does not load or migrate gameplay saves. A strict failure, missing version or mismatch ends the operation.

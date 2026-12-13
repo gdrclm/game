@@ -78,6 +78,7 @@
         }
 
         return phase0.assemblePhase0Bundle({
+            streamVersion: source.streamVersion,
             worldSeedProfile: pickComponent(source, 'worldSeedProfile', [
                 'profile',
                 'seedProfile'
@@ -101,11 +102,13 @@
         return adapterIds.slice();
     }
 
-    function getPhase1SafeSummaryBundleContract() {
+    function getPhase1SafeSummaryBundleContract(streamVersion) {
+        phase0.getPhase0BundleContract(streamVersion);
         return deepFreeze({
             exportKind: PHASE1_SAFE_SUMMARY_EXPORT_KIND,
             requiredKeys: Object.freeze([
                 'exportKind',
+                ...(streamVersion ? ['streamVersion'] : []),
                 'phaseId',
                 'phaseVersion',
                 'freezePoint',
@@ -143,6 +146,7 @@
 
         return deepFreeze({
             exportKind: PHASE1_SAFE_SUMMARY_EXPORT_KIND,
+            ...(bundle.streamVersion && { streamVersion: bundle.streamVersion }),
             phaseId: phase0.phaseId || 'phase0',
             phaseVersion: phase0.phaseVersion || 'phase0-v1',
             freezePoint: 'A',
@@ -164,11 +168,13 @@
         });
     }
 
-    function getFrozenPhase0OutputWrappersContract() {
+    function getFrozenPhase0OutputWrappersContract(streamVersion) {
+        phase0.getPhase0BundleContract(streamVersion);
         return deepFreeze({
             exportKind: FROZEN_OUTPUT_WRAPPERS_EXPORT_KIND,
             requiredKeys: Object.freeze([
                 'exportKind',
+                ...(streamVersion ? ['streamVersion'] : []),
                 'phaseId',
                 'phaseVersion',
                 'freezePoint',
@@ -190,6 +196,7 @@
 
         return deepFreeze({
             exportKind: FROZEN_OUTPUT_WRAPPERS_EXPORT_KIND,
+            ...(phase0Bundle.streamVersion && { streamVersion: phase0Bundle.streamVersion }),
             phaseId: phase0.phaseId || 'phase0',
             phaseVersion: phase0.phaseVersion || 'phase0-v1',
             freezePoint: 'A',
@@ -202,10 +209,10 @@
         });
     }
 
-    function createPhase0OrchestrationAdapter() {
+    function createPhase0OrchestrationAdapter(streamVersion) {
         return Object.freeze({
             run(baseSeed, options = {}) {
-                const bundle = phase0.createPhase0World(baseSeed, options);
+                const bundle = phase0.createPhase0World(baseSeed, options, streamVersion);
                 if (!bundle.validationReport.isValid) {
                     throw new Error('[worldgen/phase0] Invalid world cannot cross freeze point A.');
                 }

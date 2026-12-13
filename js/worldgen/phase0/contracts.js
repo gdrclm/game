@@ -429,7 +429,12 @@
         const result = createValidationResult(PHASE0_EXPORT_BUNDLE_CONTRACT_ID);
         const path = 'phase0Bundle';
 
-        if (!validateObjectShape(result, bundle, PHASE0_EXPORT_BUNDLE_REQUIRED_KEYS, path)) {
+        const versioned = bundle && hasOwn(bundle, 'streamVersion');
+        if (versioned && (!phase0.causalStreams || bundle.streamVersion !== phase0.causalStreams.version)) {
+            pushError(result, 'Unsupported Phase 0 stream version.');
+        }
+        const keys = versioned ? [...PHASE0_EXPORT_BUNDLE_REQUIRED_KEYS, 'streamVersion'] : PHASE0_EXPORT_BUNDLE_REQUIRED_KEYS;
+        if (!validateObjectShape(result, bundle, keys, path)) {
             return finalizeValidationResult(result);
         }
 
@@ -523,8 +528,11 @@
         return PHASE0_VALIDATION_REPORT_CONTRACT;
     }
 
-    function getPhase0BundleContract() {
-        return PHASE0_EXPORT_BUNDLE_CONTRACT;
+    function getPhase0BundleContract(streamVersion) {
+        if (streamVersion === undefined) return PHASE0_EXPORT_BUNDLE_CONTRACT;
+        if (streamVersion !== phase0.causalStreams.version) throw new RangeError('Unsupported Phase 0 stream version.');
+        return deepFreeze({ ...PHASE0_EXPORT_BUNDLE_CONTRACT, streamVersion,
+            requiredKeys: ['streamVersion', ...PHASE0_EXPORT_BUNDLE_REQUIRED_KEYS] });
     }
 
     function getPhase0ContractIds() {

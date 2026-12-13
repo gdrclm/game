@@ -4,11 +4,17 @@
     const generationVersions = Object.freeze({
         legacy: 'worldgen-v1-legacy',
         independent: 'worldgen-v1-c3',
+        causal: 'worldgen-v1-causal-streams',
         mainlandExperiment: 'worldgen-v1-06a-finite-contact',
         transmissionExperiment: 'worldgen-v1-06a2-ridge-load'
     });
     const retry = systems.worldgenRetry;
     const defaultGenerationVersion = generationVersions.independent;
+
+    function streamIdentity(generationVersion) {
+        return generationVersion === generationVersions.causal
+            ? { streamVersion: phase0.causalStreams.version } : {};
+    }
 
     class FoundationGenerationError extends Error {
         constructor(phase, message, { cause, evidence, generationVersion, kind } = {}) {
@@ -18,6 +24,7 @@
             this.kind = kind;
             this.evidence = evidence;
             this.generationVersion = generationVersion;
+            Object.assign(this, streamIdentity(generationVersion));
         }
     }
 
@@ -36,8 +43,11 @@
         let evidence;
         let kind = 'execution';
         try {
-            const frozen = phase0.createPhase0OrchestrationAdapter().run(input);
+            const { streamVersion } = streamIdentity(generationVersion);
+            const frozen = phase0.createPhase0OrchestrationAdapter(streamVersion).run(input);
             const { phase0Bundle, phase1SafeSummaryBundle } = frozen.outputs;
+            if (frozen.streamVersion !== streamVersion || phase1SafeSummaryBundle.streamVersion !== streamVersion
+                || phase0Bundle.streamVersion !== streamVersion) throw new Error('Inconsistent freeze A stream version.');
             const { macroGeographySeed, pressureSeed, rhythmSeed } = phase0Bundle.worldSubSeedMap;
             if (phase0Bundle.validationReport.isValid !== true) throw new Error('Invalid Phase 0 export.');
 
@@ -181,6 +191,29 @@
         }
     }
 
+    // Import only the canonical JSON wire format of a strict run (no debug
+    // artifacts). Replay also detects splices between independently valid phases.
+    // The caller pins the expected version. Never try another version on failure.
+    function importWorldGenFoundation(json, { generationVersion = defaultGenerationVersion,
+        admissionVersion = systems.worldgenAdmission.version } = {}) {
+        const saved = JSON.parse(json);
+        const { streamVersion } = streamIdentity(generationVersion);
+        const frozen = saved?.phase0;
+        const bundle = frozen?.outputs?.phase0Bundle;
+        if (!Object.values(generationVersions).includes(generationVersion)
+            || saved?.generationVersion !== generationVersion || !bundle
+            || frozen.streamVersion !== streamVersion || frozen.outputs.phase1SafeSummaryBundle?.streamVersion !== streamVersion
+            || !phase0.validatePhase0Export(bundle, streamVersion).isValid) {
+            throw new RangeError('Invalid foundation export or incompatible generation version.');
+        }
+        const includeAdmission = Object.hasOwn(saved, 'admission');
+        if (includeAdmission && saved.admission?.version !== admissionVersion) throw new RangeError('Admission version mismatch.');
+        const replay = runWorldGenFoundation(bundle.worldSeedProfile.worldSeed,
+            { generationVersion, includeAdmission, admissionVersion });
+        if (JSON.stringify(saved) !== JSON.stringify(replay)) throw new Error('Foundation export differs from strict replay.');
+        return replay;
+    }
+
     function hasRegionalSources(regional) {
         return regional?.waterContinuityModel === 'stitched_cardinal_water_v2' && regional.elevationRaster
             && Array.isArray(regional.sourcePeaks) && regional.sourcePeaks.length && Array.isArray(regional.sourceVents)
@@ -197,13 +230,13 @@
             const world = runWorldGenFoundation(seed, { generationVersion, admissionVersion, includeAdmission: true });
             const { admission } = world;
             const status = admission.eligible ? 'accepted' : 'geographic';
-            return { attempt: Object.freeze({ seed, generationVersion, retryPolicy: retry.version, status, strictExport: true, admission }),
+            return { attempt: Object.freeze({ seed, generationVersion, ...streamIdentity(generationVersion), retryPolicy: retry.version, status, strictExport: true, admission }),
                 world: admission.eligible ? world : null };
         } catch (error) {
             const { admission, phase1Report, phase2Report, decision } = error.evidence || {};
             const checks = Object.values(phase2Report || {}).flatMap(section => section?.checks || [])
                 .filter(row => row.status !== 'pass').map(({ checkId, details }) => ({ checkId, details }));
-            const attempt = systems.worldgenSelection.freeze({ seed, generationVersion, retryPolicy: retry.version, strictExport: false,
+            const attempt = systems.worldgenSelection.freeze({ seed, generationVersion, ...streamIdentity(generationVersion), retryPolicy: retry.version, strictExport: false,
                 status: error instanceof FoundationGenerationError ? error.kind : 'unknown',
                 phase: error.phase, message: error.message, admission, checks, decision,
                 phase1Reasons: phase1Report?.failReasons, scores: phase1Report?.scores });
@@ -212,6 +245,6 @@
     }
 
     const selectWorld = systems.worldgenSelection.createSelector(assessWorldSeed, generationVersions);
-    systems.worldgenFoundation = Object.freeze({ runWorldGenFoundation, assessWorldSeed, selectWorld,
+    systems.worldgenFoundation = Object.freeze({ runWorldGenFoundation, importWorldGenFoundation, assessWorldSeed, selectWorld,
         generationVersions, defaultGenerationVersion, retryPolicy: retry.version });
 })();

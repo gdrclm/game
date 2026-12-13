@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Phase 0 · версионированные потоки](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) · [13 осей и 14 адресов](review/causal-streams/CONSUMERS.md) · [Команды и доказательства](review/causal-streams/README.md). C3 остаётся основной.
+
 [Causal Canon Propagation](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Проверка на границах фаз](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md) · [Два случая распространения по стоку](review/canon-propagation/README.md).
 
 [Phase 0 · изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) · [Локальная проверка](review/tone-isolation/README.md). Лабораторный вывод меняет старые миры. Исполняемая C3 сохраняет прежнюю подпись.

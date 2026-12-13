@@ -1,5 +1,9 @@
 # Контракт географического допуска и подбора V1
 
+## Выбираемый вывод Phase 0
+
+[Проверенная версия](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) выбирается через generationVersion = worldgenFoundation.generationVersions.causal в runWorldGenFoundation, assessWorldSeed и selectWorld. Только для worldgen-v1-causal-streams добавляется обязательная streamVersion = phase0-streams-v1 в заголовок, каждую попытку и ошибки генерации. До продолжения сверяются версия генерации и вывода в заголовке и строках, последовательность кандидатов, макроподсемя каждой новой записи из её корня, допуск и доказательство повторяемости отказа. Для старых версий поле отсутствует. Историю между версиями не переносить. Порядок uint32, measured-suitability-v1 и geography-admission-v2 остаются прежними. Число 30 служит ориентиром.
+
 05-E2-B · [Критерии автора, §1, 6–8](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md) · [Допуск](FOUNDATION_WORLD_SELECTION.md) · [Повторы](FOUNDATION_GAMEPLAY_RETRY.md)
 
 ## Статус версии и утверждённое изменение

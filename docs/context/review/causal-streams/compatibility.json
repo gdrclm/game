@@ -1,0 +1,65 @@
+{
+  "generationVersion": "worldgen-v1-causal-streams",
+  "streamVersion": "phase0-streams-v1",
+  "profileDraws": [
+    [
+      2027808484,
+      "1f1e92ca544a7455ab49757bddc5eb3186f3d46f1ce98bd4382d00bc789f90c3",
+      238
+    ],
+    [
+      2027808484,
+      "1f1e92ca544a7455ab49757bddc5eb3186f3d46f1ce98bd4382d00bc789f90c3",
+      238
+    ],
+    [
+      2027808484,
+      "1f1e92ca544a7455ab49757bddc5eb3186f3d46f1ce98bd4382d00bc789f90c3",
+      238
+    ],
+    [
+      2027808484,
+      "1f1e92ca544a7455ab49757bddc5eb3186f3d46f1ce98bd4382d00bc789f90c3",
+      238
+    ],
+    [
+      2027808484,
+      "1f1e92ca544a7455ab49757bddc5eb3186f3d46f1ce98bd4382d00bc789f90c3",
+      238
+    ],
+    [
+      1168653571,
+      "bd32f654ac35e745f481010f6fc34286d6b7b9ef4128bc29c7d2120cda45df22",
+      238
+    ]
+  ],
+  "phase2Probe": {
+    "original": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921",
+    "pressureSeed": {
+      "original": 951056157,
+      "changed": 951056156,
+      "phase2": "418b7ef5691f35e4d3311cf1594d37f2f7e0b288ca8a988b4d90f6e46333e490"
+    },
+    "rhythmSeed": {
+      "original": 3190878255,
+      "changed": 3190878254,
+      "phase2": "1e2b378d2f76fef93dd498cb822ff854ff6cc670e2da03885626ca8b8b619720"
+    }
+  },
+  "accepted": {
+    "hash": "405de5596fb2341f70999fa0210cbac87b5ab0d7e6f3ee443e60e41a211ee613",
+    "admission": "53a3dafdc964782b677e7a95b6af53fcb2372b3af1baa200e1096a3dd1c3306a",
+    "connected": 10,
+    "history": "b5d0a3117a1a1f043f584f3b589196075268bfd1f41371cdc85005650266a71a"
+  },
+  "cancelled": {
+    "hash": "4679a1bf87a899573d7d14aabf94f07ac14eca32b070b8f2619d6c256fadd180",
+    "cursor": 1,
+    "history": "a315c3a3bfbcc1f88591f32bacce0e29bdf657f617f6c8b8ee9fac0ea5630526",
+    "continuedFixture": "77fc09278c7cf2bff41d4fd5f2eef8fb32b1d82e3c6495635e8e42d73e5c3ad0",
+    "retry": "measured-suitability-v1",
+    "algorithm": "uint32-weyl-9e3779b9-v1"
+  },
+  "worldgen-v1-legacy": "46ebb75ed09c182a932fe072f2087b8f5f8902e43c61263426cbe946c32b4f78",
+  "worldgen-v1-c3": "52d48a761204c7835d11763aed7085060c2c097fb46c173a0913dfdaa03b350c"
+}

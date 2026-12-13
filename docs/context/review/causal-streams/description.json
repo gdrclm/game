@@ -1,0 +1,52 @@
+[
+  {
+    "id": "A",
+    "tone": "ritual_basin_civilization",
+    "input": "42df46b94b0d4ab49c4973e91e7a0826a18b6a979744f569f285bd01b5f1efe6",
+    "profile": "8addc96195119998331e49af3b7845d84b47a3865d3d5f90e338de4c97da3433",
+    "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+    "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+    "geography": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703"
+  },
+  {
+    "id": "B",
+    "tone": "continental_iron_order",
+    "input": "4ab13900bed30c90d3a32024c424aa662cefeac424454f2ead1a142698a73bc8",
+    "profile": "b1eb6028c80db0ef9f90f0f2d97d1251ac7778a9a0ed9e96884ccba81cebbee9",
+    "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+    "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+    "geography": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703"
+  },
+  {
+    "id": "C",
+    "tone": "continental_iron_order",
+    "input": "da5cf3f286b0afb223926a5be1bd00bb2f70007fac007302a4a52a091914a359",
+    "profile": "fe5d930804f161ac784c087e929d47e09c3ecdec71864701d0098f6144cde36a",
+    "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+    "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+    "geography": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703"
+  },
+  {
+    "id": "numeric",
+    "tone": "continental_iron_order",
+    "input": "bdc636c1a6ec1715c223a0292924870fe9a9db7170c644da854611dc5f3eb7e4",
+    "profile": "23a4d5103b7adaa858665bf36d628544816240169b1849e9494153c99ba2e8e1",
+    "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+    "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+    "geography": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703"
+  },
+  {
+    "id": "alias",
+    "tone": "continental_iron_order_alias",
+    "input": "72f05f354b75d7aaef6fa3034bd82920138c48fdf3496d444d21034d39b36ab7",
+    "profile": "b1eb6028c80db0ef9f90f0f2d97d1251ac7778a9a0ed9e96884ccba81cebbee9",
+    "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+    "constraints": "03368e140ef19e20632835f73a1010cf8c3677beacf1c00e6ddf7ac8186bba26",
+    "geography": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703"
+  }
+]

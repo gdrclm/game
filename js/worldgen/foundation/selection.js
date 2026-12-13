@@ -22,7 +22,9 @@
             if (retryPolicy !== retry.version) throw new RangeError('Unsupported selection retry policy.');
             if (!Number.isInteger(requestedSeed) || requestedSeed < 0 || requestedSeed >= size
                 || !Object.values(versions).includes(generationVersion)) throw new RangeError('Invalid seed or generation version.');
-            const identity = { retryPolicy, algorithm, admissionVersion, generationVersion, requestedSeed };
+            const streams = generationVersion === versions.causal ? systems.worldgenPhase0.causalStreams : null;
+            const identity = { retryPolicy, algorithm, admissionVersion, generationVersion, requestedSeed,
+                ...(streams && { streamVersion: streams.version }) };
             // Pages also represent the last uint32 attempt (2^32 is not an array length).
             const history = [];
             let cursor = 0;
@@ -34,11 +36,14 @@
             if (resume !== undefined) {
                 const invalid = () => { throw new RangeError('Invalid or incompatible selection checkpoint.'); };
                 if (resume?.status !== 'cancelled' || !Array.isArray(resume.history)
+                    || resume.streamVersion !== identity.streamVersion
                     || Object.entries(identity).some(([key, value]) => resume[key] !== value)) invalid();
                 for (const page of resume.history) {
                     if (!Array.isArray(page) || !page.length || page.length > 256) invalid();
                     for (const row of page) {
                         if (row?.seed !== next(requestedSeed, cursor) || row.generationVersion !== generationVersion
+                            || row.streamVersion !== identity.streamVersion
+                            || (streams && row.admission?.macroSeed !== streams.derive(row.seed).macroGeographySeed)
                             || row.admission?.version !== admissionVersion || !retry.canRetry(row)) invalid();
                         append(structuredClone(row));
                     }

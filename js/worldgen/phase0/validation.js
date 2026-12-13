@@ -377,7 +377,7 @@
             && typeof phase0.deriveWorldSubSeedMap === 'function'
             && isUint32(resolvedWorldSeedProfile.worldSeed)
             ? normalizeWorldSubSeedMapForValidation(
-                phase0.deriveWorldSubSeedMap(resolvedWorldSeedProfile.worldSeed, resolvedWorldSeedProfile)
+                phase0.deriveStreamsForProfile(resolvedWorldSeedProfile, normalizedInput.streamVersion)
             )
             : null;
 
@@ -990,13 +990,14 @@
         return deepFreeze(validationReport);
     }
 
-    function validatePhase0Export(phase0Bundle) {
+    function validatePhase0Export(phase0Bundle, streamVersion) {
         phase0.assertPhase0BundleShape(phase0Bundle);
         const { worldSeedProfile, derivedWorldTendencies, worldSubSeedMap } = phase0Bundle;
-        const input = { worldSeedProfile, derivedWorldTendencies, worldSubSeedMap };
+        if (phase0Bundle.streamVersion !== streamVersion) throw new RangeError('Phase 0 stream version mismatch.');
+        const input = { worldSeedProfile, derivedWorldTendencies, worldSubSeedMap, streamVersion };
         const diagnostics = buildPhase0DownstreamUsabilityDiagnostics(input);
         const expectedTendencies = phase0.deriveWorldTendencies(worldSeedProfile);
-        const expectedSeeds = phase0.deriveWorldSubSeedMap(worldSeedProfile.worldSeed, worldSeedProfile);
+        const expectedSeeds = phase0.deriveStreamsForProfile(worldSeedProfile, streamVersion);
         const equalFields = (actual, expected) => Object.keys(expected)
             .every(key => actual[key] === expected[key]);
         const warnings = [];

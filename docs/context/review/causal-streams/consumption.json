@@ -1,0 +1,108 @@
+[
+  {
+    "seed": 2027808484,
+    "prefix": [
+      [
+        "stressCluster",
+        "conflictPressure",
+        0.33579283650033176
+      ],
+      [
+        "continuityCluster",
+        "dynastyPressure",
+        0.8072436875663698
+      ],
+      [
+        "mobilityCluster",
+        "maritimeDependence",
+        0.535114384489134
+      ],
+      [
+        "volatilityCluster",
+        "environmentalVolatility",
+        0.5069097485393286
+      ]
+    ],
+    "control": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921",
+    "rows": {
+      "pressureSeed": {
+        "classes": {
+          "exportBundleId": 1,
+          "deterministicSeedUsed": 43,
+          "validationId": 1
+        },
+        "paths": "462100681c3d0dee1914f79e157e5166b1ece5cc0becfea4d07ec0d11ffd5a5c",
+        "example": [
+          "/exportBundleId",
+          "phase2Export:Phase2ValidationOrchestrationShell:macroGeographyPackage:phase1-v1:1690824539:951056157:3190878255",
+          "phase2Export:Phase2ValidationOrchestrationShell:macroGeographyPackage:phase1-v1:1690824539:951056156:3190878255"
+        ]
+      },
+      "rhythmSeed": {
+        "classes": {
+          "exportBundleId": 1,
+          "deterministicSeedUsed": 27,
+          "validationId": 1
+        },
+        "paths": "2b47f300ee9718a72c3a0fc5932b19d6319f02f422a95f1b22a4f60a8d54c766",
+        "example": [
+          "/exportBundleId",
+          "phase2Export:Phase2ValidationOrchestrationShell:macroGeographyPackage:phase1-v1:1690824539:951056157:3190878255",
+          "phase2Export:Phase2ValidationOrchestrationShell:macroGeographyPackage:phase1-v1:1690824539:951056157:3190878254"
+        ]
+      }
+    }
+  },
+  {
+    "seed": 1168653571,
+    "prefix": [
+      [
+        "stressCluster",
+        "conflictPressure",
+        0.7639807774685323
+      ],
+      [
+        "continuityCluster",
+        "dynastyPressure",
+        0.3396837816108018
+      ],
+      [
+        "mobilityCluster",
+        "maritimeDependence",
+        0.3826536927372217
+      ],
+      [
+        "volatilityCluster",
+        "environmentalVolatility",
+        0.873971396824345
+      ]
+    ],
+    "control": "905eff6110caac24738620c017cef5b3ab395874c5ed28d453a8d8ffbe347148",
+    "rows": {
+      "pressureSeed": {
+        "classes": {
+          "deterministicSeedUsed": 43,
+          "validationId": 1
+        },
+        "paths": "67344ca566e6258f5c4fdbd89e2fbeaf2d6c435474a1e57bb3cf3cd8307e6bd8",
+        "example": [
+          "/pressure/domains/climate/coldPressure/deterministicSeedUsed",
+          3128848205,
+          3128848204
+        ]
+      },
+      "rhythmSeed": {
+        "classes": {
+          "deterministicSeedUsed": 27,
+          "validationId": 1
+        },
+        "paths": "bbc6fa7197f7f2a212b5ee355c9a355a8dfad08d16a9ca5e4a90ade5064654fa",
+        "example": [
+          "/rhythm/domains/seasonality/seasonalityStrength/deterministicSeedUsed",
+          3643857503,
+          3643857502
+        ]
+      }
+    }
+  }
+]

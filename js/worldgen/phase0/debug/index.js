@@ -83,6 +83,10 @@
 
     function normalizePhase0DebugBundle(input = {}) {
         const source = unwrapDebugInput(input);
+        // A report alone lacks the inputs needed to recompute downstream coverage.
+        // Preserve the frozen report for versioned snapshots, and the historical
+        // debug serialization for untagged worlds.
+        if (source.streamVersion !== undefined) return normalizePhase0SnapshotBundle(source);
         const validationInput = pickComponent(source, 'validationReport', [
             'report',
             'phase0ValidationReport'
@@ -120,6 +124,7 @@
         }
 
         return phase0.assemblePhase0Bundle({
+            streamVersion: source.streamVersion,
             worldSeedProfile: pickComponent(source, 'worldSeedProfile', [
                 'profile',
                 'seedProfile'
@@ -279,6 +284,7 @@
         return deepFreeze({
             phaseId: phase0.phaseId || 'phase0',
             phaseVersion: phase0.phaseVersion || 'phase0-v1',
+            ...(bundle.streamVersion && { streamVersion: bundle.streamVersion }),
             worldSeed: worldSeedProfile.worldSeed,
             worldTone: worldSeedProfile.worldTone,
             isValid: validationReport.isValid,
@@ -381,7 +387,9 @@
             exportKind: 'phase0.json_snapshot',
             phaseId: phase0.phaseId || 'phase0',
             phaseVersion: phase0.phaseVersion || 'phase0-v1',
+            ...(bundle.streamVersion && { streamVersion: bundle.streamVersion }),
             bundle: {
+                ...(bundle.streamVersion && { streamVersion: bundle.streamVersion }),
                 worldSeedProfile: bundle.worldSeedProfile,
                 derivedWorldTendencies: bundle.derivedWorldTendencies,
                 worldSubSeedMap: bundle.worldSubSeedMap,
@@ -403,6 +411,7 @@
 
         return deepFreeze({
             artifactKinds: getPhase0DebugArtifactKinds(),
+            ...(bundle.streamVersion && { streamVersion: bundle.streamVersion }),
             worldSeedProfileSnapshot: bundle.worldSeedProfile,
             derivedWorldTendenciesSnapshot: bundle.derivedWorldTendencies,
             worldSubSeedMapSnapshot: bundle.worldSubSeedMap,

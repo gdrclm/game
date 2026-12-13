@@ -264,6 +264,7 @@
         }
 
         const assembledBundle = {
+            ...(normalizedComponents.streamVersion !== undefined && { streamVersion: normalizedComponents.streamVersion }),
             worldSeedProfile: createWorldSeedProfileSkeleton(
                 pickBundleComponent(normalizedComponents, 'worldSeedProfile', [
                     'profile',
@@ -297,22 +298,28 @@
         return deepFreeze(assembledBundle);
     }
 
-    function createPhase0World(baseSeed, options = {}) {
+    function deriveStreamsForProfile(profile, streamVersion) {
+        if (streamVersion === undefined) return phase0.deriveWorldSubSeedMap(profile.worldSeed, profile);
+        if (streamVersion !== phase0.causalStreams.version) throw new RangeError('Unsupported Phase 0 stream version.');
+        return phase0.causalStreams.derive(profile.worldSeed);
+    }
+
+    function createPhase0World(baseSeed, options = {}, streamVersion) {
         const input = normalizePhase0Input(baseSeed, options);
         const worldSeedProfile = phase0.buildWorldSeedProfile(input.baseRandomSeed, {
             worldPresetMode: input.worldPresetMode,
             hardConstraintsProfile: input.hardConstraintsProfile
         });
         const derivedWorldTendencies = phase0.deriveWorldTendencies(worldSeedProfile);
-        const worldSubSeedMap = phase0.deriveWorldSubSeedMap(input.baseRandomSeed, worldSeedProfile);
-        const components = { worldSeedProfile, derivedWorldTendencies, worldSubSeedMap };
+        const worldSubSeedMap = deriveStreamsForProfile(worldSeedProfile, streamVersion);
+        const components = { worldSeedProfile, derivedWorldTendencies, worldSubSeedMap, streamVersion };
         const provisional = assemblePhase0Bundle({
             ...components,
             validationReport: phase0.buildPhase0ValidationReport(components)
         });
         return assemblePhase0Bundle({
             ...components,
-            validationReport: phase0.validatePhase0Export(provisional)
+            validationReport: phase0.validatePhase0Export(provisional, streamVersion)
         });
     }
 
@@ -364,6 +371,7 @@
         intakeHardConstraintsProfile,
         normalizePhase0Options,
         normalizePhase0Input,
+        deriveStreamsForProfile,
         assemblePhase0Bundle,
         createPhase0World,
         getPhase0GenerationScaffoldStatus
