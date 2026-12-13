@@ -1,6 +1,13 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the 06-A2-J limited integration.
+Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the limited Phase 0–1 audit.
+
+## Причинная идентичность · граница после 06-A2-J
+
+- [x] Закреплены [авторские принципы](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) и граница субъективных реакций будущих фаз.
+- [x] [Карта владельцев и восемь гипотез](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md). Проверены граница классификатора на допустимых профилях, фиксация потоков, региональный разлом и целевая изрезанность макроберега C3, графы и водные компоненты шести J.
+- [ ] Проверка совместимости изоляции worldTone по [единственному следующему промпту](NEXT_ENGINEERING_MILESTONE.md). Исполняемая подпись сохранена.
+- [ ] Не считать J принятым или вопрос общей провинции решённым. 06-A3 и Phase 3 не запущены. F8/F9 остаются открытыми.
 
 ## Confirmed
 - [x] F1–F7: official Phase 0 intake, Phase 1 geography and physical links, Phase 2 export, deterministic orchestration, fail-closed contracts and original review packet. [Evidence](review/README.md)

@@ -1,5 +1,9 @@
 # Author review queue
 
+## Причинная идентичность · 13 декабря 2026
+
+[Авторские принципы](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) зафиксированы. Повторного решения о мягком ориентире числа островов не требуется. [Аудит](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) выявил участие описания в расчёте начальных условий. Изменение канонической подписи, способ версионирования новых миров и перенос старых результатов не утверждены. Оценивать совместимость после ограниченной проверки. Вопрос об общем геологическом источнике J ниже остаётся открытым. F8/F9 открыты.
+
 F8 remains open. Latest update 13 December 2026. Earlier design discussions retain their historical scope. No approval inferred. Technical state in [PROJECT_STATE.md](PROJECT_STATE.md). Record decisions in DESIGN_DECISIONS.md after explicit author response. Engineering may continue independently within existing contracts.
 
 The author has now approved mandatory mountains and maritime chokepoints, retention of the current tectonic hybrid, and determining macro island scale before foundation closure. Latest author decision after 05-D: causal island sizes, minimum two continents with independent continental crust support, selection until success. Numerical calibration approved on 2026-11-29; implementation and F8/F9 remain open. [Calibration](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). [Direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md). [Approved decisions](WORLDGEN_V1_GEOGRAPHY_AND_ISLAND_SCALE.md). [Scope](WORLDGEN_GAMEPLAY_PHYSICAL_SUFFICIENCY.md). 05-D records the measured scale and both disposition cases. [05-D admission and scale](FOUNDATION_GEOGRAPHY_ADMISSION_AND_SCALE.md)

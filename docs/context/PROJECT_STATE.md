@@ -1,6 +1,10 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 13 December 2026.** [06-A2-J · материки](FOUNDATION_CONTINENTAL_EMERGENCE.md) · [Наследование](FOUNDATION_GEOGRAPHIC_MORPHOLOGICAL_INHERITANCE.md) · [06-B0 · допуск](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md) · [Атлас](review/inheritance/atlas.pdf) · [Повторение](review/inheritance/README.md)
+**13 декабря 2026 · причинная идентичность Phase 0–1.** [Контракт](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Аудит и команды](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) · [Ограниченный следующий промпт](NEXT_ENGINEERING_MILESTONE.md)
+
+На исходной ревизии 0b92e18 при одинаковой числовой части подписи переход между двумя допустимыми описаниями меняет все 14 подсемян. При удержании потока диагностическое переименование сохраняет пакет географии. На 2027808484 C3 поворот следа при фиксированных пиках и жерлах меняет 755 признаков суши через региональный разлом. Отдельно целевая изрезанность меняет физическую береговую маску до допуска. В шести сохранённых J найдены минимум три неизоморфных графа контактов. Это структурное различие. Концептуальная вариативность пока не доказана. Новых пакетов, физической версии, изменения допуска и авторской приёмки нет. C3 остаётся основной. F8/F9 открыты.
+
+**Предыдущая проверка · 13 декабря 2026.** [06-A2-J · материки](FOUNDATION_CONTINENTAL_EMERGENCE.md) · [Наследование](FOUNDATION_GEOGRAPHIC_MORPHOLOGICAL_INHERITANCE.md) · [06-B0 · допуск](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md) · [Атлас](review/inheritance/atlas.pdf) · [Повторение](review/inheritance/README.md)
 
 J reproduced all six I cases and corrected regional fault direction and final attribution in an isolated variant. Two strict reimports, four Phase 1 geographic stops, no admission in either series. The inherited source lacks a verified larger association of bodies. C3 remains the default physics. New measurements and selection default to geography-admission-v2. Request geography-admission-v1 explicitly for historical checkpoints. No change to generator hashes on five pinned C3 controls. Review before widening or adopting.
 
@@ -54,7 +58,7 @@ On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for 
 
 | System | Confirmed | Open |
 |---|---|---|
-| Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Historical consumers |
+| Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Descriptive worldTone participates in physical stream derivation. Historical consumers |
 | Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Independent contact and datum adopted in C3; approved geographic admission and selection now active; richer sediment transport and dated physical state transitions remain outside this milestone |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; candidate-specific relief and tension/relief gameplay rejections remain separately recorded |
 | V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | 0.25 macro-cell area, interior, landfall and marine connection enforced by selection. Visual scale and functional diversity pending author review |
