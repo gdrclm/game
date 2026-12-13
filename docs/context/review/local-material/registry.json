@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 2027808484,
+  "source": "a3c03aa25739e0b8b044325f044dc923ceb4c4d9cfa4ca491559d8bdb1eab555",
+  "registry": "c44e8381aa9271e34258709df0cc3452a68b5f3e9febda5e314a0f76d4756ea2",
+  "owners": 148,
+  "pieces": 21658,
+  "witnesses": 115863,
+  "profiles": 14631,
+  "zeroSediment": 189
+ },
+ {
+  "seed": 1168653571,
+  "source": "2e9da4ad817b14bfd7c92a2538cca071768247bc865bd402e7510bff6709adc6",
+  "registry": "1691f706020fd9ac34b37ebf006f9ffc7cdce7851ca7e67659bda722487a8232",
+  "owners": 136,
+  "pieces": 17943,
+  "witnesses": 106320,
+  "profiles": 13591,
+  "zeroSediment": 189
+ },
+ {
+  "seed": 1541067307,
+  "source": "071ada6eb004f6740f447ca6e5a0bfb550a4be13882756d958dc67ef8f35846b",
+  "registry": "22eb7f032807c27c10f46653dcd12f03f1a69e54d94dbd2e19d8b5a74b80f49a",
+  "owners": 135,
+  "pieces": 21613,
+  "witnesses": 116137,
+  "profiles": 15569,
+  "zeroSediment": 182
+ },
+ {
+  "seed": 2027109451,
+  "source": "9d6d454d4739f1e95fc0d9ea6eb860b57140b9211f6f28b745fa6bc69fe8fc09",
+  "registry": "2b4b2c017eacfc65552263e136c16fd52128b4088a2b794fc85e9a5a6494e9a9",
+  "owners": 130,
+  "pieces": 19800,
+  "witnesses": 112221,
+  "profiles": 14943,
+  "zeroSediment": 194
+ },
+ {
+  "seed": 64847321,
+  "source": "f56298860274ecb52d5c975bacc9baa01275e91243d13408d6220470ebb2db54",
+  "registry": "adc8ab038cd80cb9827e4f2d06532eb0c56a9e16b2880ff4e84fb8dcc950b0e6",
+  "owners": 160,
+  "pieces": 22098,
+  "witnesses": 117297,
+  "profiles": 15415,
+  "zeroSediment": 189
+ },
+ {
+  "seed": 158928527,
+  "source": "6cf4e0ee9dff5608e5798ba96b513805a2e4f73059980f0ee6bf387588152785",
+  "registry": "165bcaed2b86825597438056aa899fd43e7dca059cbe36f59e8fdd80894782b3",
+  "owners": 160,
+  "pieces": 22084,
+  "witnesses": 116761,
+  "profiles": 15663,
+  "zeroSediment": 181
+ }
+]

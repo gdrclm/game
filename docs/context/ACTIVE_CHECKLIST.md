@@ -200,13 +200,15 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 - [x] Verify local stocks, accounting, projection, independent interventions, coupled balance and deterministic replay on the six controls. Compare matched E/F/G panels.
 - [x] Test the essential contract on full-size grids and record the conflict before integration.
 - [x] Author selected local material and kinematic plate identity.
-- [ ] Verify versioned local source replay in 06-A2-H.
+- [x] Verify versioned local source replay in the 06-A2-H lab.
 - [ ] Only after resolution, verify six integrated controls including abrasion, regional replacement, final load and downstream dependencies.
 - [ ] Wider regression, adoption and F8/F9 remain open. C3 stays canonical.
 
 ## 06-A2-H
 
-- [ ] Audit consumers and establish local source/mixture contracts.
-- [ ] Verify contact, basin, volcanic and support attribution on six controls.
+- [x] [Audit consumers](review/local-material/CONSUMERS.md) and define [versioned local provenance, support and mixture bounds](review/local-material/CONTRACT.md).
+- [x] [Replay G and verify local attribution](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) on six grids including conditional response through coupled water.
+- [ ] Resolve arc polarity along heterogeneous contacts and pre-ranking volcanic source footprint/response. The author approved local attribution only.
+- [ ] Verify a selected interior basin downstream if the integrated controls exercise it. Current evidence stops at its candidate score.
 - [ ] Integrate opt-in only after essential contracts pass; verify final coupled solve and downstream outputs.
 - [ ] Wider regression and adoption remain gated.

@@ -1,8 +1,12 @@
 # Project state · Paths WorldGen V1
 
-**Current checkpoint · 12 December 2026.** [06-A2-G bounded inheritance](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) · [Contract](review/bounded/CONTRACT.md) · [Eligibility](review/bounded/OPERATORS.md) · [Stocks](review/bounded/stocks.json) · [Support](review/bounded/native/support.json) · [Atlas](review/bounded/atlas.pdf) · [Reproduction](review/bounded/README.md)
+**Current checkpoint · 13 December 2026.** [06-A2-H local material](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) · [Contract](review/local-material/CONTRACT.md) · [Consumer ledger](review/local-material/CONSUMERS.md) · [Checks](review/local-material/summary.json) · [Atlas](review/local-material/atlas.pdf) · [Reproduction](review/local-material/README.md)
 
-Six matched windows and six 256 × 128 laboratory grids passed layer accounting, projection and coupled balance. Changing only the material classification at the hotspot candidate moves two volcanic chains. Plate-derived and body-derived support disagree in 109,038 cells even under extreme transition weights. [Author decision pending](AUTHOR_REVIEW_QUEUE.md) on the material source for mixed plates. No integrated candidate or world admission results. All four versions remain unchanged from bc2e718. C3 stays canonical.
+Local attribution and independent support replay verified on six 256 × 128 grids. Plate relabeling no longer changes the lab response. Two local layer hypotheses reverse both arc carriers on 2027109451 and change 221 wet/dry cells. Changing the hotspot source area changes three winners. Hold integration for [source and interaction decisions](AUTHOR_REVIEW_QUEUE.md). Laboratory results only, before abrasion. No world exports. All four versions remain unchanged from bc2e718. C3 stays canonical.
+
+**Prior checkpoint.** [06-A2-G bounded inheritance](FOUNDATION_BOUNDED_GEOLOGICAL_INHERITANCE.md) · [Contract](review/bounded/CONTRACT.md) · [Eligibility](review/bounded/OPERATORS.md) · [Stocks](review/bounded/stocks.json) · [Support](review/bounded/native/support.json) · [Atlas](review/bounded/atlas.pdf) · [Reproduction](review/bounded/README.md)
+
+Six matched windows and six 256 × 128 laboratory grids passed layer accounting, projection and coupled balance. Changing only the material classification at the hotspot candidate moves two volcanic chains. Plate-derived and body-derived support disagree in 109,038 cells even under extreme transition weights. Local attribution authorized in [§15](WORLDGEN_APPROVED_GEOGRAPHY_CALIBRATION.md). No integrated candidate or world admission results. All four versions remain unchanged from bc2e718. C3 stays canonical.
 
 **Prior checkpoint.** [06-A2-F composite bodies](FOUNDATION_COMPOSITE_GEOLOGICAL_BODIES.md) · [Contract](review/composite/CONTRACT.md) · [Survey](review/composite/survey.json) · [Process ledger](review/composite/results.json) · [Atlas](review/composite/atlas.pdf) · [Reproduction](review/composite/README.md)
 

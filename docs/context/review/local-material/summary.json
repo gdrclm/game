@@ -1,0 +1,198 @@
+{
+ "totals": {
+  "grids": 6,
+  "contacts": 78,
+  "faces": 4522,
+  "mixedHints": 14,
+  "threeHints": 8,
+  "types": {
+   "transform": 37,
+   "collision": 19,
+   "divergence": 22
+  },
+  "guides": 13,
+  "tied": 13,
+  "basins": 70,
+  "fixedBasins": 70,
+  "selectedBasins": 17,
+  "basinRoles": {
+   "mixed": 59,
+   "oceanic": 11
+  },
+  "hot": 48,
+  "fixedHot": 47,
+  "aperture": {
+   "mixed": 30,
+   "oceanic": 17,
+   "continental": 1
+  },
+  "changed": 18,
+  "owners": 869,
+  "witnesses": 684599,
+  "pieces": 125196,
+  "zeroSediment": 1124,
+  "limitChanges": {
+   "hot": 0,
+   "segments": 1,
+   "basins": 2
+  },
+  "states": 36,
+  "load": 2.6645352591003757e-15,
+  "water": 1.1796119636642288e-15
+ },
+ "checks": [
+  {
+   "seed": 2027808484,
+   "faces": 722,
+   "basins": 13,
+   "guides": 0,
+   "winner": {
+    "center": "plate_01",
+    "aperture": "plate_06",
+    "peak": "plate_06"
+   },
+   "wetDry": {
+    "alternative": 0,
+    "siteChange": 885,
+    "polarityChange": 0,
+    "exchangeChange": 0
+   },
+   "changedSides": [],
+   "major": [
+    835,
+    1515
+   ],
+   "supported": [
+    1,
+    1
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "faces": 728,
+   "basins": 9,
+   "guides": 1,
+   "winner": {
+    "center": "plate_06",
+    "aperture": "plate_06",
+    "peak": "plate_07"
+   },
+   "wetDry": {
+    "alternative": 0,
+    "siteChange": 0,
+    "polarityChange": 39,
+    "exchangeChange": 0
+   },
+   "changedSides": [],
+   "major": [],
+   "supported": [
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 1541067307,
+   "faces": 760,
+   "basins": 11,
+   "guides": 5,
+   "winner": {
+    "center": "plate_03",
+    "aperture": "plate_05",
+    "peak": "plate_03"
+   },
+   "wetDry": {
+    "alternative": 0,
+    "siteChange": 775,
+    "polarityChange": 269,
+    "exchangeChange": 0
+   },
+   "changedSides": [],
+   "major": [
+    1171,
+    2382
+   ],
+   "supported": [
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 2027109451,
+   "faces": 746,
+   "basins": 15,
+   "guides": 2,
+   "winner": {
+    "center": "plate_05",
+    "aperture": "plate_05",
+    "peak": null
+   },
+   "wetDry": {
+    "alternative": 221,
+    "siteChange": 0,
+    "polarityChange": 221,
+    "exchangeChange": 0
+   },
+   "changedSides": [
+    "boundary_plate_01_plate_08",
+    "boundary_plate_04_plate_05"
+   ],
+   "major": [
+    1194
+   ],
+   "supported": [
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 64847321,
+   "faces": 769,
+   "basins": 11,
+   "guides": 2,
+   "winner": {
+    "center": "plate_04",
+    "aperture": "plate_01",
+    "peak": "plate_01"
+   },
+   "wetDry": {
+    "alternative": 0,
+    "siteChange": 582,
+    "polarityChange": 27,
+    "exchangeChange": 1
+   },
+   "changedSides": [],
+   "major": [
+    1488
+   ],
+   "supported": [
+    0,
+    0
+   ]
+  },
+  {
+   "seed": 158928527,
+   "faces": 797,
+   "basins": 11,
+   "guides": 3,
+   "winner": {
+    "center": "plate_01",
+    "aperture": "plate_01",
+    "peak": "plate_01"
+   },
+   "wetDry": {
+    "alternative": 0,
+    "siteChange": 0,
+    "polarityChange": 208,
+    "exchangeChange": 0
+   },
+   "changedSides": [],
+   "major": [
+    2182
+   ],
+   "supported": [
+    0,
+    0
+   ]
+  }
+ ]
+}
