@@ -226,7 +226,16 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 ## 06-B0
 
-- [x] Author selected C and superseded hard 30-island requirement.
+- [x] Author selected A and superseded hard 30-island requirement.
 - [ ] Audit count gates and version admission/retry/checkpoints.
 - [ ] Define causal count/area parameter contract and focused replay.
-- [ ] Proceed to 06-B only after contract review. Experimental geology deferred, unresolved items retained.
+- [ ] Proceed to 06-B only after contract review. Experimental geology research continues in 06-A2-J; unresolved items retained.
+
+
+## 06-A2-J
+
+- [x] Author selected A and revised island-count requirement.
+- [ ] Trace continental emergence and first loss of connected support on six integrated controls.
+- [ ] Correct proven causal owner and repeat full attempts.
+- [ ] Audit/version count policy in 06-B0; keep historical replay.
+- [ ] Wider regression/adoption gated.
