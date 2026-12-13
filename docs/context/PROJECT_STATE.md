@@ -243,8 +243,16 @@ AUTHOR, 2026-12-12: Исследовать ограниченную совмес
 
 06-A2-F verified isolated projection and 744 coupled solves per pass; single donor insufficient in 376/573 crystalline and 538/570 sediment transects; grouped profiles introduced 39 false local sediment stocks. No integrated candidate. Research authorization only. Declared inherited initial conditions need independent source justification, not reconstruction of every prior process. Unsupported optional processes remain disabled, not fabricated. Preserve all four existing versions, C3 default, Phase 0 packages, approved horizontal/vertical conventions, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. No land-first construction, quotas, arbitrary elevation bonuses, geography fitting, invented epochs or automatic adoption. [Plan](NEXT_ENGINEERING_MILESTONE.md).
 
-## Active 06-A2-H
+## Investigated 06-A2-H
 
 AUTHOR, 2026-12-12: Оставить тектонической плите кинематическую роль. Определять физические свойства по локальному геологическому материалу в фактической области воздействия, а континентальную опору — по тому же реестру геологических тел.
 
 06-A2-G verified six full-size laboratory foundations, 869 bodies, all 48 mixed plate regions; no integrated worlds. Local source conflict and support attribution documented. Research authorization only; no approval of a particular mixture law or transition classification. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds (including 819 cells, q > 0.5 and connected support >= 50%). No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or automatic adoption. Unsupported optional material operators remain disabled. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+
+## Active 06-A2-I
+
+AUTHOR, 2026-12-13:
+- Механический отклик: Исследовать условную модель локальных согласованных участков контакта по контрасту кристаллического основания с сохранением массы всех слоёв в равновесии.
+- Вулканические источники: Исследовать независимую область измерения до ранжирования и раздельный вклад фактических материалов без категориальных скачков.
+
+H verified local attribution on six grids and 36 conditional pre-abrasion branches; no integrated worlds. Arc polarity and independent hotspot footprint/mixture remain essential contracts. Research authorization only, not approval of a polarity law, footprint radius, mixture coefficients or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. Preserve local material provenance and kinematic-only plate identity. No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or fabricated mass transfers. Unsupported optional operators remain disabled. [Plan](NEXT_ENGINEERING_MILESTONE.md).

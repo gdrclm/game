@@ -208,7 +208,15 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 - [x] [Audit consumers](review/local-material/CONSUMERS.md) and define [versioned local provenance, support and mixture bounds](review/local-material/CONTRACT.md).
 - [x] [Replay G and verify local attribution](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) on six grids including conditional response through coupled water.
-- [ ] Resolve arc polarity along heterogeneous contacts and pre-ranking volcanic source footprint/response. The author approved local attribution only.
+- [x] Author approved research of crystalline-contrast local segments and independent pre-ranking footprint with separate material contributions.
+- [ ] Resolve and verify these contracts in 06-A2-I.
 - [ ] Verify a selected interior basin downstream if the integrated controls exercise it. Current evidence stops at its candidate score.
 - [ ] Integrate opt-in only after essential contracts pass; verify final coupled solve and downstream outputs.
+- [ ] Wider regression and adoption remain gated.
+
+## 06-A2-I
+
+- [ ] Replay H and verify segmented polarity and independent footprint/mixture contracts.
+- [ ] Verify local interventions, neutral/restore, continuity, provenance and coupled balance.
+- [ ] Integrate opt-in after essential contracts pass; complete six control attempts and report actual stages.
 - [ ] Wider regression and adoption remain gated.

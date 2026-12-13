@@ -214,9 +214,9 @@ Historical 06-A2-G. Research authorization only. Declared inherited initial cond
 
 AUTHOR, 2026-12-12: Оставить тектонической плите кинематическую роль. Определять физические свойства по локальному геологическому материалу в фактической области воздействия, а континентальную опору — по тому же реестру геологических тел.
 
-Active 06-A2-H. Research authorization only; no approval of a particular mixture law or transition classification. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds (including 819 cells, q > 0.5 and connected support >= 50%). No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or automatic adoption. Unsupported optional material operators remain disabled. Local mixture/transition semantics and essential consumer contracts remain open.
+Historical 06-A2-H. Research authorization only; no approval of a particular mixture law or transition classification. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds (including 819 cells, q > 0.5 and connected support >= 50%). No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or automatic adoption. Unsupported optional material operators remain disabled. Local mixture/transition semantics and essential consumer contracts remain open.
 
-## 06-A2-H · механический отклик локального материала · открыто
+## 06-A2-H · механический отклик локального материала · решение принято
 
 [Отчёт](FOUNDATION_LOCAL_MATERIAL_ATTRIBUTION.md) · [Атлас](review/local-material/atlas.pdf) · [Измерения](review/local-material/summary.json)
 
@@ -226,3 +226,9 @@ Active 06-A2-H. Research authorization only; no approval of a particular mixture
 2. **Что определяет область очага до расчёта его силы?** Предлагается проверять заранее заданную базовую область помощника и раздельный вклад фактических материалов. Альтернатива — локальный столб в центре источника. В трёх случаях меняется победитель. Радиус готового пика дал цикл на одном из 48 кандидатов. Точную механику смеси ещё предстоит обосновать.
 
 Разрешение дальнейшего исследования не означает утверждение коэффициентов или допуска. Не использовать число успешных экспортов как критерий выбора.
+
+AUTHOR, 2026-12-13:
+- Механический отклик: Исследовать условную модель локальных согласованных участков контакта по контрасту кристаллического основания с сохранением массы всех слоёв в равновесии.
+- Вулканические источники: Исследовать независимую область измерения до ранжирования и раздельный вклад фактических материалов без категориальных скачков.
+
+Active 06-A2-I. Research authorization only, not approval of a polarity law, footprint radius, mixture coefficients or candidate adoption. Preserve all four existing versions, C3 default, Phase 0 packages, approved scales, independent W/subseed, coupled water, measured-suitability-v1 and all admission thresholds. Preserve local material provenance and kinematic-only plate identity. No geography fitting, land-first construction, quotas, arbitrary elevation bonuses or fabricated mass transfers. Unsupported optional operators remain disabled. Essential polarity, footprint and mixture contracts remain open.
