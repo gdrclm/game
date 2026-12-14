@@ -1,0 +1,30 @@
+[
+  {
+    "name": "CRUST1.0 and crust types add-on",
+    "authors": "G. Laske, G. Masters, Z. Ma, M. Pasyanos, UCSD, EGU2013-2658",
+    "version": "1.0, exact archives pinned in hashes.json",
+    "url": "https://igppweb.ucsd.edu/~gabi/crust1.html",
+    "license": "Citation requested. No express redistribution license established for these archives. Download only, no raw files included.",
+    "grid": "180 x 360, 1 degree, west -180 north 90, cells on sphere R=6371 km",
+    "units": "km, g/cm3, column mass in 10^6 kg/m2",
+    "fields": ["crust1.bnds","crust1.rho","CNtype1-1.txt","CNtype1_key.txt"],
+    "provenance": "Present-day seismic model and class-based extrapolation. Three sediment and three crystalline layers, excluding water and ice.",
+    "limits": "Not a dated reconstruction. Nominal age classes are not local ages or an ancestry graph. Nonuniform observational support."
+  },
+  {
+    "name": "New Maps of Global Geological Provinces and Tectonic Plates",
+    "authors": "D. Hasterok, J. A. Halpin, A. S. Collins, M. Hand, C. Kreemer, M. G. Gard, S. Glorie (2022)",
+    "article": "https://doi.org/10.1016/j.earscirev.2022.104069",
+    "version": "6cdcbf021178e9adf65e7f9c3d77c5497a976bf4",
+    "url": "https://github.com/dhasterok/global_tectonics/tree/6cdcbf021178e9adf65e7f9c3d77c5497a976bf4",
+    "license": "GitHub LICENSE GPL-3.0. Related static Zenodo record 10.5281/zenodo.5093930 CC BY 4.0, not used as a substitute license. No shapes redistributed.",
+    "grid": "WGS84 longitude/latitude degrees, irregular vector boundaries. No uniform accuracy supplied. Only tested at 1 degree.",
+    "layers": {
+      "global_gprv": "914 province features, prov_name, prov_type, prov_group, crust_type, lastorogen, conjugate1/2, prov_ref. Belts, wide rifts, shields, passive margins, interpreted associations.",
+      "cratons": "114 features, largely derived from global_gprv with other mapped basement evidence. Archean basement interpretation and reworked flag, not independent age samples.",
+      "oc_boundaries": "93 ocean-continent boundary polylines. Intersection diagnostic only."
+    },
+    "provenance": "Published regional interpretations compiled into a modern tectonic map. Province links are hypotheses from the mapping authors.",
+    "limits": "No joint pre-deformation layer inventories, restoration vectors, material flux, fault activity or common transition law. Geometry and categorical boundaries can share upstream evidence with CRUST1.0."
+  }
+]

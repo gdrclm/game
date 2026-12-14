@@ -1,0 +1,389 @@
+[
+ {
+  "seed": 2027808484,
+  "savedResult": "6a41210d53aaf08f4a077229e1274a7b14568d8317ecdf7172f07c9556e5ce29",
+  "version": "worldgen-v1-06a2j-inherited",
+  "macroSeed": 4087583415,
+  "registry": "c44e8381aa9271e34258709df0cc3452a68b5f3e9febda5e314a0f76d4756ea2",
+  "maximum": [
+   501.99911186064315,
+   501.99911186064253,
+   501.9991118606425
+  ],
+  "sources": 148,
+  "cropped": 13,
+  "hidden": 40,
+  "continuous": 790.2726577950017,
+  "core": 793,
+  "upper": 801,
+  "largestDry": {
+   "inherited": 818,
+   "contact": 1527,
+   "exchange": 1526,
+   "arcs": 1526,
+   "hotSignals": 1526,
+   "pre": 1515,
+   "post": 1518,
+   "final": 1515
+  },
+  "support": [
+   {
+    "anchorCell": 66,
+    "landCells": 833,
+    "continentalCells": 792,
+    "largestContinentalPatchCells": 792,
+    "meanContinentalAffinity": 0.922609
+   },
+   {
+    "anchorCell": 15243,
+    "landCells": 1515,
+    "continentalCells": 793,
+    "largestContinentalPatchCells": 569,
+    "meanContinentalAffinity": 0.514404
+   }
+  ],
+  "strict": true,
+  "geography": "28cf0e31ab35832826cd0c0e823ea4380ed6a818a42cef36fb32e4f048d7c6c5",
+  "phase2": "6a415d7921d0ff0d02768277bc8bdf62e41ddf5e43fc2a46600439e4fa571495",
+  "policyV2": {
+   "seed": 2027808484,
+   "model": "J",
+   "extent": {
+    "detached": 108,
+    "clipped": 6,
+    "emergent": 108,
+    "dryArea": 694.578125,
+    "openWaterArea": 4263.34375,
+    "detachedArea": 348.734375,
+    "marineIslandArea": 348.734375,
+    "envelopeArea": 4960
+   },
+   "records": 90,
+   "shaped": 72,
+   "landed": 72,
+   "ports": 90,
+   "connected": 72,
+   "networks": 1,
+   "reasons": [
+    "connected_continental_support"
+   ]
+  }
+ },
+ {
+  "seed": 1168653571,
+  "savedResult": "fbd6d265ac38cca07afe58e19599ee0d0d91e77525784453f265d0f542cb279b",
+  "version": "worldgen-v1-06a2j-inherited",
+  "macroSeed": 1202866059,
+  "registry": "1691f706020fd9ac34b37ebf006f9ffc7cdce7851ca7e67659bda722487a8232",
+  "maximum": [
+   501.99911186064315,
+   501.9991118606427,
+   439.0773942340493
+  ],
+  "sources": 136,
+  "cropped": 9,
+  "hidden": 22,
+  "continuous": 582.0337535415132,
+  "core": 589,
+  "upper": 611,
+  "largestDry": {
+   "inherited": 632,
+   "contact": 643,
+   "exchange": 642,
+   "arcs": 642,
+   "hotSignals": 642,
+   "pre": 639,
+   "post": 641,
+   "final": 640
+  },
+  "support": [],
+  "strict": false,
+  "geography": "4c12ebdf7b4354c95915f7464262863e51a8ca2f2407c1d84966bcbf5e437257",
+  "phase2": null,
+  "policyV2": {
+   "seed": 1168653571,
+   "model": "J",
+   "extent": {
+    "detached": 137,
+    "clipped": 5,
+    "emergent": 137,
+    "dryArea": 640.0078125,
+    "openWaterArea": 4673.7109375,
+    "detachedArea": 549.5,
+    "marineIslandArea": 549.5,
+    "envelopeArea": 5320
+   },
+   "records": 104,
+   "shaped": 86,
+   "landed": 86,
+   "ports": 104,
+   "connected": 86,
+   "networks": 1,
+   "reasons": [
+    "continent_count"
+   ]
+  }
+ },
+ {
+  "seed": 1541067307,
+  "savedResult": "132c8855fbb88805d7b11322a55346a7989c7deff60519cbfcd5a85612fac959",
+  "version": "worldgen-v1-06a2j-inherited",
+  "macroSeed": 1005569004,
+  "registry": "22eb7f032807c27c10f46653dcd12f03f1a69e54d94dbd2e19d8b5a74b80f49a",
+  "maximum": [
+   580.4219738674163,
+   580.4219738674158,
+   531.2640729477687
+  ],
+  "sources": 135,
+  "cropped": 18,
+  "hidden": 40,
+  "continuous": 724.0610622206805,
+  "core": 723,
+  "upper": 729,
+  "largestDry": {
+   "inherited": 761,
+   "contact": 1634,
+   "exchange": 1634,
+   "arcs": 1661,
+   "hotSignals": 1661,
+   "pre": 1647,
+   "post": 1643,
+   "final": 1637
+  },
+  "support": [
+   {
+    "anchorCell": 192,
+    "landCells": 1111,
+    "continentalCells": 73,
+    "largestContinentalPatchCells": 32,
+    "meanContinentalAffinity": 0.066508
+   },
+   {
+    "anchorCell": 9232,
+    "landCells": 1637,
+    "continentalCells": 456,
+    "largestContinentalPatchCells": 244,
+    "meanContinentalAffinity": 0.273969
+   }
+  ],
+  "strict": true,
+  "geography": "925caf23e87e4b7a5d8dcf58fb8fd8fb5b3a35a749888d6d0db6d867716b3016",
+  "phase2": "65888a4ff15340acf4fd0245fa9101602cfe0bc075378d65733959a684f330b4",
+  "policyV2": {
+   "seed": 1541067307,
+   "model": "J",
+   "extent": {
+    "detached": 151,
+    "clipped": 6,
+    "emergent": 151,
+    "dryArea": 1242.94140625,
+    "openWaterArea": 5603.62109375,
+    "detachedArea": 548.90625,
+    "marineIslandArea": 548.90625,
+    "envelopeArea": 6848
+   },
+   "records": 117,
+   "shaped": 98,
+   "landed": 98,
+   "ports": 117,
+   "connected": 98,
+   "networks": 1,
+   "reasons": [
+    "connected_continental_support"
+   ]
+  }
+ },
+ {
+  "seed": 2027109451,
+  "savedResult": "21b6ccfc92a0c75af945a0c3972d0613b565199078ecf11b08cb84f3926e0de0",
+  "version": "worldgen-v1-06a2j-inherited",
+  "macroSeed": 1894381914,
+  "registry": "2b4b2c017eacfc65552263e136c16fd52128b4088a2b794fc85e9a5a6494e9a9",
+  "maximum": [
+   580.4219738674169,
+   580.4219738674157,
+   566.1501034374028
+  ],
+  "sources": 130,
+  "cropped": 5,
+  "hidden": 26,
+  "continuous": 750.2675631012045,
+  "core": 757,
+  "upper": 776,
+  "largestDry": {
+   "inherited": 800,
+   "contact": 1019,
+   "exchange": 1020,
+   "arcs": 1029,
+   "hotSignals": 1029,
+   "pre": 1084,
+   "post": 1087,
+   "final": 1082
+  },
+  "support": [
+   {
+    "anchorCell": 197,
+    "landCells": 1082,
+    "continentalCells": 24,
+    "largestContinentalPatchCells": 8,
+    "meanContinentalAffinity": 0.024433
+   }
+  ],
+  "strict": false,
+  "geography": "80e2a31df4d59c259bbee8c387de79d69a35a1a3a2f0757c7d2e82a1570d58a4",
+  "phase2": null,
+  "policyV2": {
+   "seed": 2027109451,
+   "model": "J",
+   "extent": {
+    "detached": 160,
+    "clipped": 3,
+    "emergent": 159,
+    "dryArea": 2009.11328125,
+    "openWaterArea": 8097.29296875,
+    "detachedArea": 1129.359375,
+    "marineIslandArea": 1129.34375,
+    "envelopeArea": 10120
+   },
+   "records": 136,
+   "shaped": 117,
+   "landed": 117,
+   "ports": 136,
+   "connected": 117,
+   "networks": 1,
+   "reasons": [
+    "continent_count",
+    "connected_continental_support"
+   ]
+  }
+ },
+ {
+  "seed": 64847321,
+  "savedResult": "b36f060258f95a5f50ef14836087ec1ad842e20cf173ffb2d080da750be79ba9",
+  "version": "worldgen-v1-06a2j-inherited",
+  "macroSeed": 463592119,
+  "registry": "adc8ab038cd80cb9827e4f2d06532eb0c56a9e16b2880ff4e84fb8dcc950b0e6",
+  "maximum": [
+   580.4219738674161,
+   580.4219738674158,
+   572.6528777742769
+  ],
+  "sources": 160,
+  "cropped": 14,
+  "hidden": 35,
+  "continuous": 619.8729337393678,
+  "core": 632,
+  "upper": 644,
+  "largestDry": {
+   "inherited": 640,
+   "contact": 1499,
+   "exchange": 1499,
+   "arcs": 1502,
+   "hotSignals": 1502,
+   "pre": 1493,
+   "post": 1494,
+   "final": 1489
+  },
+  "support": [
+   {
+    "anchorCell": 9550,
+    "landCells": 1489,
+    "continentalCells": 917,
+    "largestContinentalPatchCells": 622,
+    "meanContinentalAffinity": 0.588527
+   }
+  ],
+  "strict": false,
+  "geography": "15791ff5fa9b786c32d47095be86f5d8f7a4e20def01b26c76268cba63f77087",
+  "phase2": null,
+  "policyV2": {
+   "seed": 64847321,
+   "model": "J",
+   "extent": {
+    "detached": 102,
+    "clipped": 2,
+    "emergent": 102,
+    "dryArea": 901.48828125,
+    "openWaterArea": 4376.93359375,
+    "detachedArea": 473.984375,
+    "marineIslandArea": 473.984375,
+    "envelopeArea": 5280
+   },
+   "records": 89,
+   "shaped": 77,
+   "landed": 77,
+   "ports": 89,
+   "connected": 77,
+   "networks": 1,
+   "reasons": [
+    "continent_count",
+    "connected_continental_support"
+   ]
+  }
+ },
+ {
+  "seed": 158928527,
+  "savedResult": "271050eea65d2ed8df388bf187d20c4ace3ad9a38b21343d3760cdc41491ca83",
+  "version": "worldgen-v1-06a2j-inherited",
+  "macroSeed": 2756911194,
+  "registry": "165bcaed2b86825597438056aa899fd43e7dca059cbe36f59e8fdd80894782b3",
+  "maximum": [
+   580.421973867416,
+   580.4219738674159,
+   438.1396964218661
+  ],
+  "sources": 160,
+  "cropped": 18,
+  "hidden": 40,
+  "continuous": 743.8195985054052,
+  "core": 747,
+  "upper": 755,
+  "largestDry": {
+   "inherited": 753,
+   "contact": 2023,
+   "exchange": 2023,
+   "arcs": 2038,
+   "hotSignals": 2038,
+   "pre": 2112,
+   "post": 2116,
+   "final": 2111
+  },
+  "support": [
+   {
+    "anchorCell": 196,
+    "landCells": 2111,
+    "continentalCells": 777,
+    "largestContinentalPatchCells": 562,
+    "meanContinentalAffinity": 0.358263
+   }
+  ],
+  "strict": false,
+  "geography": "42a521d8331f3e52d186c343dc2ef36fff14575289576899641b09d8fe97cb83",
+  "phase2": null,
+  "policyV2": {
+   "seed": 158928527,
+   "model": "J",
+   "extent": {
+    "detached": 125,
+    "clipped": 5,
+    "emergent": 123,
+    "dryArea": 1410.89453125,
+    "openWaterArea": 4498.48046875,
+    "detachedArea": 326.4375,
+    "marineIslandArea": 326.375,
+    "envelopeArea": 5916
+   },
+   "records": 95,
+   "shaped": 75,
+   "landed": 75,
+   "ports": 95,
+   "connected": 75,
+   "networks": 1,
+   "reasons": [
+    "continent_count",
+    "connected_continental_support"
+   ]
+  }
+ }
+]

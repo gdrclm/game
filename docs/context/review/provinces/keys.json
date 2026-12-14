@@ -1,0 +1,212 @@
+[
+ {
+  "seed": 2027808484,
+  "historical": {
+   "generation": "worldgen-v1-c3",
+   "streams": null,
+   "profile": "c20ab5e5e965657b301747c992c156a213a603ef716faed38f13b595c06fb135",
+   "map": "780dec699f346db6251db15b66dce0bf7617d00d78bbc47cfb515294b3d55825",
+   "macroSeed": 4087583415,
+   "key": 282838178,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2160048715,
+    "curvature": 1.5029255327542606,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08580973353279074
+   }
+  },
+  "causal": {
+   "generation": "worldgen-v1-causal-streams",
+   "streams": "phase0-streams-v1",
+   "profile": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+   "map": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+   "macroSeed": 1690824539,
+   "key": 2946026472,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2537359295,
+    "curvature": 1.5907749979735293,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08860343512870011
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "historical": {
+   "generation": "worldgen-v1-c3",
+   "streams": null,
+   "profile": "fe9f400a1b44ab2d47ba7533c25d122c1f5ec80149f7db3ebced55c5d3dc6be2",
+   "map": "1183708f54669da090c2ddf28fdc9027a1f58bfff72dd1f3cc3768418ad4dde4",
+   "macroSeed": 1202866059,
+   "key": 2760148923,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2093288746,
+    "curvature": 1.487381766198059,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08530077094596968
+   }
+  },
+  "causal": {
+   "generation": "worldgen-v1-causal-streams",
+   "streams": "phase0-streams-v1",
+   "profile": "bb3b6a0121793b6b922c47681e097ab29134e8e66de20a23ab79c3aa26e9c8d2",
+   "map": "ce65a2c02f64b0a5cfde4048ac1117424e11056ccccf00d54ea1748ae6ab4c26",
+   "macroSeed": 2081892875,
+   "key": 2959235831,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1309699006,
+    "curvature": 1.3049380626308122,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.07896898749092135
+   }
+  }
+ },
+ {
+  "seed": 1541067307,
+  "historical": {
+   "generation": "worldgen-v1-c3",
+   "streams": null,
+   "profile": "904c0507912727208916acb03c2570c47b85b039e33748b2054571f4e839f83a",
+   "map": "49c9962dad1bae00dd3b4b13e74443095c03e108fff2978937ff4fca681e495e",
+   "macroSeed": 1005569004,
+   "key": 1681792215,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1832698824,
+    "curvature": 1.4267084469149607,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08326990574289536
+   }
+  },
+  "causal": {
+   "generation": "worldgen-v1-causal-streams",
+   "streams": "phase0-streams-v1",
+   "profile": "9fd426da799984a9d14a2bc5ca85c1d08f3dad3c98f5393557375e3455f9b3fb",
+   "map": "8234b2715d7876d6f87ec47e19250adb9864a1ec2acfd20a3b0b5f8e4434bd31",
+   "macroSeed": 805036950,
+   "key": 2601570420,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2968419909,
+    "curvature": 1.6911391182083495,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09163236952332567
+   }
+  }
+ },
+ {
+  "seed": 2027109451,
+  "historical": {
+   "generation": "worldgen-v1-c3",
+   "streams": null,
+   "profile": "8b986dbd13d3bbe2ac1c5e7046612888ef70149197c2b61e7428e0dd7e88f8dc",
+   "map": "019f62a95a5f3b6aba6e2ea5568fb873bf661fe562732a54239717c3708dcabd",
+   "macroSeed": 1894381914,
+   "key": 2356501386,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1907087194,
+    "curvature": 1.4440283389864557,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08385693710124462
+   }
+  },
+  "causal": {
+   "generation": "worldgen-v1-causal-streams",
+   "streams": "phase0-streams-v1",
+   "profile": "db65dc6b7fc8b0c78e3ead3dfe04b181ca800bdc892cbbfb14bcad9f0970ea33",
+   "map": "ac47b14bdc533af7489cba260ae43b6627325e858fec7332669a24e6a185d014",
+   "macroSeed": 1288484057,
+   "key": 3426655905,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 1909941818,
+    "curvature": 1.44469298292992,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08387934658264501
+   }
+  }
+ },
+ {
+  "seed": 64847321,
+  "historical": {
+   "generation": "worldgen-v1-c3",
+   "streams": null,
+   "profile": "d4139a6065d37905e0c0cc0f8e8bb88f16bc5784fcc2acf83ec8942ccd23507c",
+   "map": "c46a07abbb5655dbfe9d5a380dac7846b9f5598d6c644d63c3d4ce1ed5c1d29b",
+   "macroSeed": 463592119,
+   "key": 275435869,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3537226417,
+    "curvature": 1.8235747036113343,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09538585459773984
+   }
+  },
+  "causal": {
+   "generation": "worldgen-v1-causal-streams",
+   "streams": "phase0-streams-v1",
+   "profile": "887e87c472f9e01906396b1784afda6cafea62458c26c8663ebd1a34301cca0a",
+   "map": "d4f288312146eca57dad55394abe479b216f70c0c6fd484eba1e11c3998e9518",
+   "macroSeed": 227971895,
+   "key": 2197603193,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3218392799,
+    "curvature": 1.7493404670966184,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09331456998629188
+   }
+  }
+ },
+ {
+  "seed": 158928527,
+  "historical": {
+   "generation": "worldgen-v1-c3",
+   "streams": null,
+   "profile": "3b49a40d57c10cc0729e92aae8ec1845fb8890d2b53adff7069eb8ea8c6ad9bb",
+   "map": "0c52340b8c95be6fd054a6311b45ccd09783c7693b5723d37f36eea0192a25bd",
+   "macroSeed": 2756911194,
+   "key": 1872696939,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3000040699,
+    "curvature": 1.6985014070986075,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.0918480876518603
+   }
+  },
+  "causal": {
+   "generation": "worldgen-v1-causal-streams",
+   "streams": "phase0-streams-v1",
+   "profile": "f21eba56477a03fb8505c502a3ae10dc8c9bf7e260fa535ec806c98a65f97ceb",
+   "map": "ea0ecfeb4dc782711617b2d94b24144f37b351eebf44959594b667cdd5af999b",
+   "macroSeed": 2317035337,
+   "key": 3313684942,
+   "inventory": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 3686880987,
+    "curvature": 1.8584188734782905,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.09633059211132054
+   }
+  }
+ }
+]
