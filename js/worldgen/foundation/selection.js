@@ -16,7 +16,7 @@
     // The test harness uses a small finite permutation. Production always
     // binds the whole domain, never a caller-provided attempt limit.
     function createSelector(assess, versions, size = domain, next = candidate) {
-        return async function selectWorld(requestedSeed, { generationVersion = versions.independent,
+        return async function selectWorld(requestedSeed, { generationVersion = systems.worldgenFoundation.defaultGenerationVersion,
             resume, signal, onAttempt, admissionVersion = admission.version, retryPolicy = retry.version } = {}) {
             admission.assertVersion(admissionVersion);
             if (retryPolicy !== retry.version) throw new RangeError('Unsupported selection retry policy.');
