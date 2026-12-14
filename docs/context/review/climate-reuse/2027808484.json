@@ -1,0 +1,225 @@
+{
+  "seed": 2027808484,
+  "macroSeed": 1690824539,
+  "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+  "cases": [
+    {
+      "label": "A",
+      "early": [
+        "generateObservedContactTectonicSkeleton",
+        "referenceBasinWaterInventory",
+        "generateReliefElevation",
+        "generateHydrosphere",
+        "generateMarineCarving",
+        "generateRiverSystem"
+      ],
+      "climateCalls": 1,
+      "result": "18e99e3de54441606cc138afe553939371d7889e680ce2a79bb1ce63b070b442"
+    },
+    {
+      "label": "B",
+      "early": [
+        "generateObservedContactTectonicSkeleton",
+        "referenceBasinWaterInventory",
+        "generateReliefElevation",
+        "generateHydrosphere",
+        "generateMarineCarving",
+        "generateRiverSystem"
+      ],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "prefix",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "stale A",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "current B",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "forged content and claimed digest",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "wrong version",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "missing provenance",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "stale suffix",
+      "early": [],
+      "climateCalls": 1,
+      "result": "8f7b1e2ef5d059d68abf6558227d7f04545ebd5ea30621d900fe55f4883b21dc"
+    },
+    {
+      "label": "restore A with B climate",
+      "early": [],
+      "climateCalls": 1,
+      "result": "18e99e3de54441606cc138afe553939371d7889e680ce2a79bb1ce63b070b442"
+    }
+  ],
+  "prefix": {
+    "tectonicSkeleton": "ce3117951b2ff628a44308d4f6761a18ba2ae80065fad004ae4383470497457c",
+    "reliefElevation": "961c4bb1c4df814121cecc8bd9331f29f347d75f845c005a56830b05c6dc51bc",
+    "hydrosphere": "3af7021aeb979f4bc596852063a41847618b14ac16e298b0b202c4d917321eff",
+    "marineCarving": "c3dc5c5d1622a0254cb8ccdc757ae4f6a6baf0b01e76cd360de607774aebe399",
+    "riverSystem": "8a10d482599629285d05c1fe5115d6aee2c1c82c65602dc792babb90c33984d8"
+  },
+  "water": {
+    "model": "referenceBasinInventoryV1",
+    "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+    "draw": 2537359295,
+    "curvature": 1.5907749979735293,
+    "referenceDepth": 0.2,
+    "equivalentDepth": 0.08860343512870011
+  },
+  "A": {
+    "climateCalls": 1,
+    "climate": "2893b83847ffd0eb16ebdb771a2b4f048d883d5905e700ef63a41375c25c69a8",
+    "storm": "6057ff5d7488db9e505e357e729274428a0c73597e52da1cc660e76fc39216e5",
+    "phase1": "de5cd1c527b96676c8b22f27570c188311dd9b68bef56791b4c151f1dbf503e0",
+    "package": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703",
+    "admission": "53a3dafdc964782b677e7a95b6af53fcb2372b3af1baa200e1096a3dd1c3306a",
+    "weather": "b9aed5b43633460303560eaeec5cbcb59f009f372c393cb75d393f2e722de8a5",
+    "regional": "28cdccbdd18f6117699d42f839cda17c834e56d28523d36a5528d9a4721416f9",
+    "source": "macroGeographyPackage:phase1-v1:1690824539",
+    "intake": "6bd194f4d46d7ba531482660e8c9ffe10bce9feb5beb3b5e76a91ea8ceedb8f3",
+    "strict": "405de5596fb2341f70999fa0210cbac87b5ab0d7e6f3ee443e60e41a211ee613",
+    "phase2": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921"
+  },
+  "B": {
+    "climateCalls": 1,
+    "climate": "9e8a01bbb88372e58da77b6d6e5e17feac0b7700049240e4b4d258d21a9172b0",
+    "storm": "847206cd6f6fd5570d0646ccefcb8c05fe187d39373d2f953c31e3222c0a3b47",
+    "phase1": "17d1637770200f823e16bb652d1d1ed24fe1a5a228b767ff4d45fbb2f0472853",
+    "package": "a5c2a97712fb805f41d1faaa8e713d5560b2fa36d1fe4cab2776b5c8638d6872",
+    "handoff": "00687f717b156acf7d08fa067b6ec149295234e5190b8c49d66544dddcb0be1a",
+    "admission": "8181c0443df25846728307b6783adea8d09b7644216af3b8cee5963bfce79a79",
+    "weather": "7a4af99ee79eba604bbbe64d58615436b3146d4be30cd6e30f4267a33a0ffac9",
+    "regional": "ba0e4cc05a3b76d3a07060517c7a8312cb51bfcec4c35f19f6556f3769621f92",
+    "source": "macroGeographyPackage:phase1-v1:1690824539",
+    "intake": "52b016d5c96c76bffb209036b6a5f0690da87775d5e6237b68ca9ce088064614",
+    "strict": "830482852b3d6d8e05b86fb319cfeaf75bae1e9b7a828554dd4746320134831e",
+    "phase2": "12783779559348562cdb51f1008105cb3cee44279cadb308a92261e4469e10fc"
+  },
+  "operator": {
+    "phaseVersion": "phase1-v1",
+    "macroSeed": 1690824539,
+    "worldBounds": {
+      "width": 256,
+      "height": 128
+    },
+    "seedHooks": {
+      "dependencyIntake": {
+        "namespace": "macro.climateEnvelope.dependencyIntake",
+        "seed": 2776955450,
+        "plannedOutputs": [
+          "dependencyAvailability"
+        ]
+      },
+      "latitudeBandsScaffold": {
+        "namespace": "macro.climateEnvelope.latitudeBands",
+        "seed": 610204829,
+        "plannedOutputs": [
+          "latitudeBandBaselineField"
+        ]
+      },
+      "windEnvelopeScaffold": {
+        "namespace": "macro.climateEnvelope.prevailingWind",
+        "seed": 3657941811,
+        "plannedOutputs": [
+          "prevailingWindField"
+        ]
+      },
+      "humidityEnvelopeScaffold": {
+        "namespace": "macro.climateEnvelope.humidityTransport",
+        "seed": 638234537,
+        "plannedOutputs": [
+          "humidityTransportField"
+        ]
+      },
+      "rainShadowEffect": {
+        "namespace": "macro.climateEnvelope.rainShadow",
+        "seed": 1468865121,
+        "plannedOutputs": [
+          "rainShadowEffect",
+          "wetnessField"
+        ]
+      },
+      "temperatureEnvelopeScaffold": {
+        "namespace": "macro.climateEnvelope.temperatureColdLoad",
+        "seed": 1778331219,
+        "plannedOutputs": [
+          "temperatureColdLoadField"
+        ]
+      },
+      "stormAndDecayScaffold": {
+        "namespace": "macro.climateEnvelope.stormDecaySeasonality",
+        "seed": 1032478997,
+        "plannedOutputs": [
+          "stormCorridorField",
+          "coastalDecayBurdenField",
+          "seasonalityField"
+        ]
+      },
+      "climateBandScaffold": {
+        "namespace": "macro.climateEnvelope.climateBands",
+        "seed": 3121406059,
+        "plannedOutputs": [
+          "climateZoneClassification",
+          "climateBands",
+          "regionalClimateSummaries"
+        ]
+      },
+      "climateStressScaffold": {
+        "namespace": "macro.climateEnvelope.climateStress",
+        "seed": 3355219069,
+        "plannedOutputs": [
+          "climateStressField",
+          "climateStressRegionalSummaries"
+        ]
+      },
+      "debugExportScaffold": {
+        "namespace": "macro.climateEnvelope.debugExport",
+        "seed": 2075939678,
+        "plannedOutputs": [
+          "climateEnvelopeFieldSnapshots",
+          "climateEnvelopeDebugArtifacts"
+        ]
+      }
+    }
+  },
+  "changedFields": [
+    "stormCorridorField",
+    "coastalDecayBurdenField",
+    "seasonalityField",
+    "climateStressField"
+  ],
+  "storm": {
+    "index": 0,
+    "from": 0.34694,
+    "to": 0.353245,
+    "changed": 28918
+  }
+}

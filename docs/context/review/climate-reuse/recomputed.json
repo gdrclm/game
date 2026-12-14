@@ -1,0 +1,101 @@
+{
+  "before": {
+    "tectonicSkeleton": "03a2dd29035d74554d3c1f155989a3edb5c474c45bbe7a51eac5fba90e5a2427",
+    "reliefElevation": "b5c489d80d1e78a4ebfba4a9105d1721fdafadb5c1a2fdb40efc6261215dae42",
+    "hydrosphere": "007233387ad7a815026a06371de4dd593a3d69b047b7d9c59cfa575a25d65402",
+    "marineCarving": "e16545e8329911f26bc61c944117997c2cefc56575c8dfbb774a9132aab80bd9",
+    "riverSystem": "854b4b8a86ef3d7630d49c2b9a913a1a69bb5a8921314f6ebe6539e8f651ceef"
+  },
+  "original": {
+    "volatility": 0.38138498853064245,
+    "source": "macroGeographyPackage:phase1-v1:1690824539",
+    "package": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703",
+    "intake": "6bd194f4d46d7ba531482660e8c9ffe10bce9feb5beb3b5e76a91ea8ceedb8f3",
+    "valid": true,
+    "bounds": {
+      "width": 256,
+      "height": 128
+    },
+    "negative": 28918,
+    "grid": {
+      "originX": 68,
+      "originY": 37,
+      "subdivision": 8,
+      "width": 313,
+      "height": 353
+    },
+    "regional": "28cdccbdd18f6117699d42f839cda17c834e56d28523d36a5528d9a4721416f9",
+    "islands": 17,
+    "witnesses": 0
+  },
+  "rebuilt": {
+    "volatility": 0.4813849885306425,
+    "source": "macroGeographyPackage:phase1-v1:1690824539",
+    "package": "a5c2a97712fb805f41d1faaa8e713d5560b2fa36d1fe4cab2776b5c8638d6872",
+    "handoff": "00687f717b156acf7d08fa067b6ec149295234e5190b8c49d66544dddcb0be1a",
+    "intake": "52b016d5c96c76bffb209036b6a5f0690da87775d5e6237b68ca9ce088064614",
+    "valid": true,
+    "bounds": {
+      "width": 256,
+      "height": 128
+    },
+    "negative": 28918,
+    "grid": {
+      "originX": 68,
+      "originY": 37,
+      "subdivision": 8,
+      "width": 313,
+      "height": 353
+    },
+    "regional": "ba0e4cc05a3b76d3a07060517c7a8312cb51bfcec4c35f19f6556f3769621f92",
+    "islands": 17,
+    "witnesses": 0
+  },
+  "restored": {
+    "volatility": 0.38138498853064245,
+    "source": "macroGeographyPackage:phase1-v1:1690824539",
+    "package": "c8af5aff0c5363ac4507a1947e62601be7d6254080808280721d88bb8109e2ef",
+    "handoff": "cdd097af7cafec9593e1ab2bc1c11913e3dc275018164fd2cbda6a4d8ed5c703",
+    "intake": "6bd194f4d46d7ba531482660e8c9ffe10bce9feb5beb3b5e76a91ea8ceedb8f3",
+    "valid": true,
+    "bounds": {
+      "width": 256,
+      "height": 128
+    },
+    "negative": 28918,
+    "grid": {
+      "originX": 68,
+      "originY": 37,
+      "subdivision": 8,
+      "width": 313,
+      "height": 353
+    },
+    "regional": "28cdccbdd18f6117699d42f839cda17c834e56d28523d36a5528d9a4721416f9",
+    "islands": 17,
+    "witnesses": 0
+  },
+  "recomputed": {
+    "volatility": 0.4813849885306425,
+    "source": "macroGeographyPackage:phase1-v1:1690824539",
+    "package": "a5c2a97712fb805f41d1faaa8e713d5560b2fa36d1fe4cab2776b5c8638d6872",
+    "handoff": "00687f717b156acf7d08fa067b6ec149295234e5190b8c49d66544dddcb0be1a",
+    "intake": "52b016d5c96c76bffb209036b6a5f0690da87775d5e6237b68ca9ce088064614",
+    "valid": true,
+    "bounds": {
+      "width": 256,
+      "height": 128
+    },
+    "negative": 28918,
+    "grid": {
+      "originX": 68,
+      "originY": 37,
+      "subdivision": 8,
+      "width": 313,
+      "height": 353
+    },
+    "regional": "ba0e4cc05a3b76d3a07060517c7a8312cb51bfcec4c35f19f6556f3769621f92",
+    "islands": 17,
+    "witnesses": 0
+  }
+}

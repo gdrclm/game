@@ -52,11 +52,14 @@ const digest = () => Object.fromEntries(keys.map(k=>[k,hash(prefix[k])]));
 const before = digest();
 const rebuilt = observe(changed,prefix,trial);
 const restored = observe(initial,prefix,base);
-// Negative characterization of the *current* low-level contract. Revisit when invalidation is added.
-const stale = observe(changed,{...prefix,climateEnvelope:oldClimate},base);
+// The previous stale result is retained in reuse.json for revision 494e0c5.
+const priorReuse = require('./reuse.json');
+const recomputed = observe(changed,{...prefix,climateEnvelope:oldClimate},trial);
 assert.deepEqual(before,digest());
 assert.deepEqual(restored,original);
-assert.equal(stale.volatility,rebuilt.volatility);
+assert.deepEqual(recomputed,rebuilt);
 assert.equal(rebuilt.source,original.source);
-assert.notEqual(rebuilt.package,stale.package);
-console.log(JSON.stringify({before,original,rebuilt,restored,stale},null,2));
+assert.notEqual(rebuilt.package,priorReuse.stale.package);
+assert.deepEqual({before,original,rebuilt,restored},
+    {before:priorReuse.before,original:priorReuse.original,rebuilt:priorReuse.rebuilt,restored:priorReuse.restored});
+console.log(JSON.stringify({before,original,rebuilt,restored,recomputed},null,2));

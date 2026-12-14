@@ -860,7 +860,24 @@
         };
     }
 
+    // A standalone climate bundle has no binding to all consumed fields or
+    // environmentalVolatility. Recompute from the supplied physical prefix.
+    // Remove it before materialization: nested readers can see stageContext
+    // and the continental projection may invoke these generators a second time.
+    function invalidateSuppliedClimate(input) {
+        if (!hasOwn(input, 'climateEnvelope')) return input;
+        const fresh = { ...input };
+        const start = STAGE_SEQUENCE.findIndex(stage => stage.key === 'climateEnvelope');
+        for (const stage of STAGE_SEQUENCE.slice(start)) {
+            delete fresh[stage.key];
+            for (const alias of stage.aliases || []) delete fresh[alias];
+        }
+        delete fresh.validationRebalance;
+        return fresh;
+    }
+
     function generateMacroGeographyEndToEnd(input = {}) {
+        input = invalidateSuppliedClimate(input);
         const normalizedSeed = typeof macro.normalizeSeed === 'function'
             ? macro.normalizeSeed(hasOwn(input, 'macroSeed') ? input.macroSeed : input.seed)
             : 0;

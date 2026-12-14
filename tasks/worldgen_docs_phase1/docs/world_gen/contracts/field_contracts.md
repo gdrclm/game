@@ -1137,6 +1137,8 @@
 
 ## Climate Envelope Generator Partial Output
 
+**Partial recalculation contract (14 December 2026).** A standalone `climateEnvelope` does not authenticate its inputs or output. In the Phase 1 end-to-end entry point, supplying this key now invalidates the supplied climate, all following pipeline bundles (including aliases) and `validationRebalance`. The generator recomputes them even when the supplied climate is correct. The caller must supply current constraints and a matching physical prefix, or let the generator produce that prefix. No climate ID, version or caller-provided digest grants cache validity. This boundary does not validate arbitrary upstream fields, other standalone stages or overrides sent directly to helpers. The strict package and historical replay formats are unchanged. See [measurements and inputs](../../../../../docs/context/FOUNDATION_CLIMATE_REUSE_INTEGRITY.md).
+
 ```json
 {
   "contractId": "climateEnvelopeOutput",
