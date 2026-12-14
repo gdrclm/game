@@ -11,7 +11,7 @@ const summary=v=>({extent:v.extent,records:v.bodies.length,shaped:v.shaped,lande
 async function run(){
     const log=[];
     for(const {seed,strict,original} of require('./historical.json')){
-        const options={includeAdmission:true};
+        const options={generationVersion:f.generationVersions.independent,includeAdmission:true};
         const {admission:old,...prior}=f.runWorldGenFoundation(seed,{...options,admissionVersion:a.historical});
         assert.equal(hash(old),original);
         assert.equal(hash(prior),strict);
@@ -26,22 +26,22 @@ async function run(){
     const pause=async(seed,admissionVersion)=>{
         const controller=new AbortController();
         const signal=controller.signal;
-        const resume=JSON.parse(JSON.stringify(await f.selectWorld(seed,{admissionVersion,signal,onAttempt:()=>controller.abort()})));
+        const resume=JSON.parse(JSON.stringify(await f.selectWorld(seed,{generationVersion:f.generationVersions.independent,admissionVersion,signal,onAttempt:()=>controller.abort()})));
         assert.equal(resume.status,'cancelled');
         assert.equal(resume.cursor,1);
-        assert.deepEqual(JSON.parse(JSON.stringify(await f.selectWorld(seed,{admissionVersion,resume,signal}))),resume);
-        await assert.rejects(f.selectWorld(seed,{admissionVersion:admissionVersion===a.version?a.historical:a.version,resume,signal}),/checkpoint/);
+        assert.deepEqual(JSON.parse(JSON.stringify(await f.selectWorld(seed,{generationVersion:f.generationVersions.independent,admissionVersion,resume,signal}))),resume);
+        await assert.rejects(f.selectWorld(seed,{generationVersion:f.generationVersions.independent,admissionVersion:admissionVersion===a.version?a.historical:a.version,resume,signal}),/checkpoint/);
         return resume;
     };
     await pause(981738812,a.historical);
-    const chosen=await f.selectWorld(981738812);
+    const chosen=await f.selectWorld(981738812,{generationVersion:f.generationVersions.independent});
     assert.equal(chosen.effectiveSeed,981738812);
     assert.equal(chosen.cursor,1);
     const resume=await pause(406479959,a.version);
     for(const corrupt of [v=>delete v.extent,v=>v.extent.emergent=0,v=>v.extent.marineIslandArea=0,v=>v.connected++,v=>v.bodies.pop(),v=>v.seas.pop(),v=>v.reasons.pop()]){
         const bad=structuredClone(resume);
         corrupt(bad.history[0][0].admission);
-        await assert.rejects(f.selectWorld(406479959,{resume:bad,signal:AbortSignal.abort()}),/checkpoint/);
+        await assert.rejects(f.selectWorld(406479959,{generationVersion:f.generationVersions.independent,resume:bad,signal:AbortSignal.abort()}),/checkpoint/);
     }
     assert.throws(()=>a.measureAdmission({}),/Missing/);
     for(const model of ['I','J'])for(const {seed} of require('../local-material/registry.json')){

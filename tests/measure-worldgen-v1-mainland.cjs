@@ -37,7 +37,7 @@ const measure = (mode,seeds,repeat) => {
     assert.deepEqual(rows.map(row=>row.seed),seeds);
     for (const row of rows) {
         const experimental=mode==='mainland';
-        assert.equal(row.generationVersion,experimental ? generationVersion : f.defaultGenerationVersion);
+        assert.equal(row.generationVersion,experimental ? generationVersion : f.generationVersions.independent);
         if (!row.observation) {
             assert(!row.exported && ['integrity','execution','unknown'].includes(row.status));
             continue;
@@ -69,7 +69,7 @@ async function main() {
     else assert(selection.status==='cancelled' && attempts.length===32);
     for(let i=0;i<batch.length;i+=4) measure('mainland',batch.slice(i,i+4),false);
     if(shard<fresh.length){
-        measure('default',[fresh[shard]],true);
+        measure('versioned',[fresh[shard]],true);
         measure('mainland',[fresh[shard]],true);
     }
 }

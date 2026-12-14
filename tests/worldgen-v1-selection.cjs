@@ -102,7 +102,7 @@ async function verifySearch() {
         }, versions, size, (seed, i) => (seed + i) % size);
     }
     const historicalSearch = fixtureSearch(seed => seed === 4 ? 'accepted' : 'geographic');
-    const search = (seed, options) => historicalSearch(seed, { ...options, admissionVersion: a.historical });
+    const search = (seed, options) => historicalSearch(seed, { generationVersion: versions.independent, ...options, admissionVersion: a.historical });
     const complete = await search(6);
     assert.equal(complete.effectiveSeed, 4);
     assert.deepEqual(complete.history.flat().map(row => row.seed), [6, 7, 0, 1, 2, 3, 4]);
@@ -136,13 +136,13 @@ async function verifySearch() {
             result.macroGeographyPackage.macroRoutes[0].fromRegion = 'missing-source';
             return result;
         };
-        const stopped = await f.selectWorld(0);
+        const stopped = await f.selectWorld(0, { generationVersion: versions.independent });
         assert.equal(stopped.cursor, 1);
         assert.equal(stopped.history[0][0].status, 'integrity');
         assert.equal(stopped.history[0][0].admission.continents.length, 1);
         m.generateMacroGeographyEndToEnd = generate;
         for (const seed of [1168653571, 1541067307]) {
-            const selected = await f.selectWorld(seed, { onAttempt: row => assert.equal(row.status, 'accepted') });
+            const selected = await f.selectWorld(seed, { generationVersion: versions.independent, onAttempt: row => assert.equal(row.status, 'accepted') });
             assert.equal(selected.effectiveSeed, seed);
             assert.equal(selected.cursor, 1);
         }

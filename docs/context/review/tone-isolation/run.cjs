@@ -21,7 +21,7 @@ function changed(a, b) {
 async function checkpoint() {
     const stop = AbortSignal.abort();
     const [seed] = cases.original;
-    const run = (sys, resume) => sys.worldgenFoundation.selectWorld(seed, { signal: stop, resume });
+    const run = (sys, resume) => sys.worldgenFoundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3', signal: stop, resume });
     const serialized = JSON.parse(JSON.stringify(await run(historical)));
     assert.equal(serialized.status, 'cancelled');
     assert.equal(serialized.cursor, 0);

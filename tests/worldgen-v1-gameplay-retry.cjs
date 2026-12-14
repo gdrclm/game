@@ -13,7 +13,7 @@ async function main() {
     let original;
     macro.generateMacroGeographyEndToEnd = input => (original = generate(input));
     const controller = new AbortController();
-    const paused = await f.selectWorld(3224355349, { signal: controller.signal, onAttempt: () => controller.abort() });
+    const paused = await f.selectWorld(3224355349, { generationVersion, signal: controller.signal, onAttempt: () => controller.abort() });
     const first = paused.history[0][0];
     assert.equal(paused.status, 'cancelled');
     assert.equal(first.status, 'retryable_gameplay');
@@ -27,7 +27,7 @@ async function main() {
             edit(data);
             return data;
         };
-        const result = await f.selectWorld(3224355349, { onAttempt: (_, i) => assert.equal(i, 1) });
+        const result = await f.selectWorld(3224355349, { generationVersion, onAttempt: (_, i) => assert.equal(i, 1) });
         assert.equal(result.status, 'stopped');
         assert.equal(result.history[0][0].status, expected);
     };
@@ -42,21 +42,22 @@ async function main() {
         data => { delete data.history[0][0].decision; }, data => { data.history[0][0].decision.predicates[0].actual = 1; }]) {
         const bad = clone(checkpoint);
         change(bad);
-        await assert.rejects(f.selectWorld(first.seed, { resume: bad }), /checkpoint/);
+        await assert.rejects(f.selectWorld(first.seed, { generationVersion, resume: bad }), /checkpoint/);
     }
     await assert.rejects(f.selectWorld(first.seed, { retryPolicy: 'unregistered' }), RangeError);
     const simulate = (status, size) => selection.createSelector(seed => {
         if (seed === 3 && status !== 'retryable_gameplay') return { attempt: { ...first, seed, status } };
         return { attempt: { ...first, seed } };
     }, f.generationVersions, size, (seed, i) => (seed + i) % size);
-    const run = simulate('retryable_gameplay', 7);
+    const select = simulate('retryable_gameplay', 7);
+    const run = (seed, opts) => select(seed, { generationVersion, ...opts });
     const exhausted = await run(0);
     assert.equal(exhausted.status, 'exhausted');
     const signal = new AbortController();
     const pause = await run(0, { signal: signal.signal, onAttempt: (_, i) => { if (i === 2) signal.abort(); } });
     assert.deepEqual(clone(await run(0, { resume: clone(pause) })), clone(exhausted));
     for (const status of ['unknown', 'integrity', 'execution', 'gameplay']) {
-        const result = await simulate(status, 7)(0);
+        const result = await simulate(status, 7)(0, { generationVersion });
         assert.equal(result.cursor, 4);
         assert.equal(result.status, 'stopped');
     }

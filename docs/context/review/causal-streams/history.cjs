@@ -24,12 +24,12 @@ m.generateMacroGeographyEndToEnd = input=>{
     for (const seed of [2027808484,1168653571,42,3224355349]) {
         row = {seed};
         const stop = new AbortController();
-        const result = await f.selectWorld(seed,{signal:stop.signal,onAttempt:()=>stop.abort()});
+        const result = await f.selectWorld(seed,{ generationVersion:f.generationVersions.independent,signal:stop.signal,onAttempt:()=>stop.abort()});
         assert.equal(result.cursor,1);
         assert.equal(result.generationVersion,'worldgen-v1-c3');
         const {world,...checkpoint} = result;
         const a = result.history[0][0];
-        if (!world) assert.deepEqual(JSON.parse(JSON.stringify(await f.selectWorld(seed,{
+        if (!world) assert.deepEqual(JSON.parse(JSON.stringify(await f.selectWorld(seed,{ generationVersion:f.generationVersions.independent,
             signal:stop.signal,resume:JSON.parse(JSON.stringify(result))
         }))),JSON.parse(JSON.stringify(result)));
         console.log(JSON.stringify({...row,status:result.status,history:hash(checkpoint),

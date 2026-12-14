@@ -1,8 +1,8 @@
 # Context map — read before work
 
-[Причинная эволюция географии](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) · [Решение о переходе](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) · [Аудит носителей](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) · [Команды и журналы](review/streams-adoption/README.md). Автор утвердил Causal Streams для новых миров; исполняемый default пока C3. [Активный промпт Codex](CAUSAL_STREAMS_SWITCH_AND_CLIMATE_REUSE_CODEX_PROMPT.md).
+[Причинная эволюция географии](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) · [Решение о переходе](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) · [Аудит носителей](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) · [Команды и журналы](review/streams-adoption/README.md). [Основная версия новых миров](FOUNDATION_CAUSAL_STREAMS_SWITCH.md) — worldgen-v1-causal-streams. C3 доступна явно. [Активный промпт Codex](CAUSAL_STREAMS_SWITCH_AND_CLIMATE_REUSE_CODEX_PROMPT.md).
 
-[Phase 0 · версионированные потоки](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) · [13 осей и 14 адресов](review/causal-streams/CONSUMERS.md) · [Команды и доказательства](review/causal-streams/README.md). C3 остаётся основной.
+[Phase 0 · версионированные потоки](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) · [13 осей и 14 адресов](review/causal-streams/CONSUMERS.md) · [Команды и доказательства](review/causal-streams/README.md). C3 воспроизводится явно.
 
 [Causal Canon Propagation](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Проверка на границах фаз](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md) · [Два случая распространения по стоку](review/canon-propagation/README.md).
 

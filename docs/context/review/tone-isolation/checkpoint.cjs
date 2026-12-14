@@ -6,7 +6,7 @@ const { historical, experiment, cases, hash } = require('./derivation.cjs');
 async function prove() {
     const [seed] = cases.original;
     const controller = new AbortController();
-    const snapshot = await experiment.worldgenFoundation.selectWorld(seed, {
+    const snapshot = await experiment.worldgenFoundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3',
         signal: controller.signal,
         onAttempt(row, cursor) {
             controller.abort();
@@ -26,14 +26,14 @@ async function prove() {
     assert.equal(attempt.decision.predicates[0].minimum, .30);
     assert.equal(historical.worldgenPhase0.createPhase0World(seed).worldSubSeedMap.macroGeographySeed, 4087583415);
     for (const sys of [experiment, historical]) {
-        const again = await sys.worldgenFoundation.selectWorld(seed, {
+        const again = await sys.worldgenFoundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3',
             signal: AbortSignal.abort(), resume, onAttempt: () => assert.fail('Unexpected next seed')
         });
         assert.deepEqual(again, resume);
     }
     const incompatible = structuredClone(resume);
     incompatible.history[0][0].generationVersion = 'worldgen-v1-legacy';
-    await assert.rejects(historical.worldgenFoundation.selectWorld(seed, {
+    await assert.rejects(historical.worldgenFoundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3',
         signal: AbortSignal.abort(), resume: incompatible
     }), /incompatible/);
     console.log(JSON.stringify({ seed, cursor: resume.cursor, checkpoint: hash(resume),

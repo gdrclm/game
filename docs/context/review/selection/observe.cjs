@@ -12,17 +12,17 @@ const hash = data => createHash('sha256').update(JSON.stringify(data)).digest('h
 
 async function observe(seed, expectedCount, pauseAt, expectedSeed) {
     const boundary = (_, count) => assert(count <= expectedCount);
-    const { world, history, ...selection } = await f.selectWorld(seed, { onAttempt: boundary });
+    const { world, history, ...selection } = await f.selectWorld(seed, { generationVersion: 'worldgen-v1-c3', onAttempt: boundary });
     assert.equal(selection.cursor, expectedCount);
     assert.equal(selection.effectiveSeed, expectedSeed);
     assert.equal(selection.status, expectedSeed === null ? 'stopped' : 'accepted');
     if (pauseAt) {
         const control = new AbortController();
-        const checkpoint = await f.selectWorld(seed, { signal: control.signal,
+        const checkpoint = await f.selectWorld(seed, { generationVersion: 'worldgen-v1-c3', signal: control.signal,
             onAttempt: (_, count) => { if (count === pauseAt) control.abort(); } });
         assert.equal(checkpoint.status, 'cancelled');
         assert.equal(checkpoint.cursor, pauseAt);
-        const resumed = await f.selectWorld(seed, { resume: clone(checkpoint), onAttempt: boundary });
+        const resumed = await f.selectWorld(seed, { generationVersion: 'worldgen-v1-c3', resume: clone(checkpoint), onAttempt: boundary });
         assert.equal(resumed.effectiveSeed, selection.effectiveSeed);
         assert.deepEqual(clone(resumed.history), clone(history));
         assert.deepEqual(resumed.world.phase2, world.phase2);

@@ -3,7 +3,7 @@
 const assert = require('node:assert/strict');
 const {worldgenMacro:m,worldgenFoundation:f} = require('../js/worldgen/foundation/node.cjs').loadWorldGen();
 const versions=f.generationVersions;
-assert.equal(f.defaultGenerationVersion,versions.independent);
+assert.equal(versions.independent,'worldgen-v1-c3');
 assert.equal(versions.transmissionExperiment,'worldgen-v1-06a2-ridge-load');
 const input={macroSeed:2026,worldBounds:{width:256,height:128},finiteContact:true};
 const generate=transmitRidgeLoad=>m.generateObservedContactTectonicSkeleton({...input,transmitRidgeLoad}).outputs;

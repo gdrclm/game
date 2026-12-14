@@ -11,14 +11,14 @@ const observer = (_, count) => assert(count <= 64, 'Test observation budget exce
 
 async function observe(seed, after) {
     const controller = new AbortController();
-    const paused = await foundation.selectWorld(seed, {
+    const paused = await foundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3',
         signal: controller.signal,
         onAttempt: (_, count) => { if (count === after) controller.abort(); }
     });
     assert.equal(paused.status, 'cancelled');
     assert.equal(paused.cursor, after);
     assert.equal(paused.history.flat().at(-1).status, 'retryable_gameplay');
-    const { world, history, ...selection } = await foundation.selectWorld(seed, {
+    const { world, history, ...selection } = await foundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3',
         resume: roundTrip(paused), onAttempt: observer
     });
     assert.equal(selection.status, 'accepted');
@@ -26,7 +26,7 @@ async function observe(seed, after) {
     writeFileSync(join(process.argv[2], 'resume-' + seed + '.json'), JSON.stringify(log));
     // The full 3224355349 journal is independently compared with CI by ledger.py.
     if (seed === 42) {
-        const continuous = await foundation.selectWorld(seed, { onAttempt: observer });
+        const continuous = await foundation.selectWorld(seed, { generationVersion: 'worldgen-v1-c3', onAttempt: observer });
         assert.equal(continuous.effectiveSeed, selection.effectiveSeed);
         assert.deepEqual(roundTrip(continuous.history), roundTrip(history));
         assert.deepEqual(continuous.world.phase2, world.phase2);

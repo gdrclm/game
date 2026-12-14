@@ -16,8 +16,13 @@
     // The test harness uses a small finite permutation. Production always
     // binds the whole domain, never a caller-provided attempt limit.
     function createSelector(assess, versions, size = domain, next = candidate) {
-        return async function selectWorld(requestedSeed, { generationVersion = systems.worldgenFoundation.defaultGenerationVersion,
-            resume, signal, onAttempt, admissionVersion = admission.version, retryPolicy = retry.version } = {}) {
+        return async function selectWorld(requestedSeed, { resume, signal, onAttempt,
+            generationVersion = resume === undefined ? systems.worldgenFoundation.defaultGenerationVersion : undefined,
+            admissionVersion = admission.version, retryPolicy = retry.version } = {}) {
+            // New-world defaults must never reinterpret a checkpoint.
+            if (resume !== undefined && generationVersion === undefined) {
+                throw new RangeError('Selection checkpoint requires an explicit generation version.');
+            }
             admission.assertVersion(admissionVersion);
             if (retryPolicy !== retry.version) throw new RangeError('Unsupported selection retry policy.');
             if (!Number.isInteger(requestedSeed) || requestedSeed < 0 || requestedSeed >= size

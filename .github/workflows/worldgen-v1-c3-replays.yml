@@ -66,7 +66,7 @@ jobs:
           - {cohort: retryHoldout, shard: 5, total: 6}
     env:
       MAINLAND_OBSERVE: '1'
-      C3_REPLAY_MODE: default
+      C3_REPLAY_MODE: versioned
       COHORT: ${{ matrix.cohort }}
       SHARD: ${{ matrix.shard }}
       SHARD_COUNT: ${{ matrix.total }}
@@ -75,7 +75,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Measure the default generator and repeat each outcome
+      - name: Measure historical C3 and repeat each outcome
         run: node tests/measure-worldgen-v1-c3-replays.cjs "$COHORT" "$SHARD" "$SHARD_COUNT" > cases.jsonl
       - uses: actions/upload-artifact@v4
         if: always()

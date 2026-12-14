@@ -42,7 +42,7 @@ const generationVersion = candidate === 'transmission' ? worldgenFoundation.gene
     : candidate === 'versioned' ? worldgenFoundation.generationVersions.independent
     : candidate === 'default' ? undefined : worldgenFoundation.generationVersions?.legacy;
 if (candidate === 'default') assert.equal(worldgenFoundation.defaultGenerationVersion,
-    worldgenFoundation.generationVersions.independent);
+    worldgenFoundation.generationVersions.causal);
 if (inventory) installEarthInventory(macro, inventory, contact);
 if (candidate && !['versioned', 'default', 'mainland', 'transmission'].includes(candidate)) {
     const generate = macro.generateMacroGeographyEndToEnd;

@@ -77,7 +77,7 @@ buildFrozenPhase0OutputWrappers(phase0Bundle)
 
 ## Explicit stream contract, additive to phase0-v1
 
-[Evidence and scope](../../../../docs/context/FOUNDATION_PHASE_0_CAUSAL_STREAMS.md). The signatures above and the untagged JSON shapes are the historical path. C3 remains the default. Only worldgen-v1-causal-streams uses phase0-streams-v1. No guessing from map contents, no fallback on validation failure.
+[Evidence and scope](../../../../docs/context/FOUNDATION_PHASE_0_CAUSAL_STREAMS.md). The signatures above and the untagged JSON shapes are the historical path. The [new-world default](../../../../docs/context/FOUNDATION_CAUSAL_STREAMS_SWITCH.md) for foundation run, assess and select is worldgen-v1-causal-streams. Direct unversioned Phase 0 primitives retain historical semantics. Strict import and checkpoint continuation require an explicit generationVersion, including for C3. Only worldgen-v1-causal-streams uses phase0-streams-v1. No guessing from map contents, no fallback on validation failure.
 
 ```js
 const {worldgenPhase0: p, worldgenFoundation: f} = systems;

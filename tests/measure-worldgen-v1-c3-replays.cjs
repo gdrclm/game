@@ -117,7 +117,7 @@ function findLocalRecovery(seeds, requireMultipleSegments) {
     for (const seed of seeds) {
         row = { i: (requireMultipleSegments ? mainlandStructure : locality).indexOf(seed), seed };
         try {
-            const world = foundation.runWorldGenFoundation(seed);
+            const world = foundation.runWorldGenFoundation(seed, { generationVersion: foundation.generationVersions.independent });
             const geography = world.phase1.macroGeographyPackage;
             row.exported = true;
             row.mountains = geography.mountainSystems.length;
@@ -143,7 +143,7 @@ if (cohort === 'locality' || cohort === 'mainlandStructure') {
 } else {
     const script = join(__dirname, 'measure-worldgen-v1-causal-reconciliation.cjs');
     const mode = process.env.C3_REPLAY_MODE || 'versioned';
-    assert(['versioned', 'default'].includes(mode));
+    assert.equal(mode, 'versioned', 'C3 regressions require an explicit historical version.');
     const options = ['--candidate', mode, '--repeat', '--admission', ...(cohort === 'transportControls' ? ['--detail'] : [])];
     for (let i = 0; i < assigned.length; i += 5) {
         const result = spawnSync(process.execPath, [script, ...options, ...assigned.slice(i, i + 5).map(String)], {
@@ -178,7 +178,7 @@ async function observeSelection() {
     const { worldgenFoundation: foundation, worldgenRetry: policy } = require('../js/worldgen/foundation/node.cjs').loadWorldGen();
     for (const seed of assigned) {
         const observer = new AbortController();
-        const result = await foundation.selectWorld(seed, { signal: observer.signal,
+        const result = await foundation.selectWorld(seed, { generationVersion: foundation.generationVersions.independent, signal: observer.signal,
             onAttempt: (_, count) => { if (count === 64) observer.abort(); } });
         const { world, history, ...selection } = result;
         const attempts = history.flat();

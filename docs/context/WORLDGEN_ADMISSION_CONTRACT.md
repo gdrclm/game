@@ -1,6 +1,8 @@
 # Контракт географического допуска и подбора V1
 
-## Выбираемый вывод Phase 0
+## Создание и воспроизведение
+
+[Основная версия новых миров](FOUNDATION_CAUSAL_STREAMS_SWITCH.md) — worldgen-v1-causal-streams. C3 доступна явно. runWorldGenFoundation, assessWorldSeed и новый selectWorld используют общий выбор. importWorldGenFoundation и selectWorld с resume требуют generationVersion от вызывающей стороны. При отсутствии ключа операция отклоняется до вычисления нового мира. Версия допуска прежней точки v1 также должна быть указана. Для v2 и measured-suitability-v1 проверяется совпадение действующих настроек с историей. Ключи нельзя восстанавливать по одному seed.
 
 [Проверенная версия](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) выбирается через generationVersion = worldgenFoundation.generationVersions.causal в runWorldGenFoundation, assessWorldSeed и selectWorld. Только для worldgen-v1-causal-streams добавляется обязательная streamVersion = phase0-streams-v1 в заголовок, каждую попытку и ошибки генерации. До продолжения сверяются версия генерации и вывода в заголовке и строках, последовательность кандидатов, макроподсемя каждой новой записи из её корня, допуск и доказательство повторяемости отказа. Для старых версий поле отсутствует. Историю между версиями не переносить. Порядок uint32, measured-suitability-v1 и geography-admission-v2 остаются прежними. Число 30 служит ориентиром.
 
@@ -22,7 +24,7 @@ AUTHOR, 2026-12-12: «Продолжать поиск при доказанно�
 
 ## Граница ответственности
 
-Системы доступны через `loadWorldGen().worldgenFoundation` из [node.cjs](../../js/worldgen/foundation/node.cjs) и через `window.Game.systems.worldgenFoundation` после загрузки того же набора скриптов в браузере. Входы подбора — только целые числа от 0 до 4294967295. Версии генерации — `worldgen-v1-c3` по умолчанию, по явному запросу доступны `worldgen-v1-legacy`, `worldgen-v1-causal-streams` и эксперименты `worldgen-v1-06a-finite-contact` и `worldgen-v1-06a2-ridge-load`. Указание неизвестной версии или недопустимого seed у подбора вызывает RangeError до первой попытки. Вызовы не записывают сохранения.
+Системы доступны через `loadWorldGen().worldgenFoundation` из [node.cjs](../../js/worldgen/foundation/node.cjs) и через `window.Game.systems.worldgenFoundation` после загрузки того же набора скриптов в браузере. Входы подбора — только целые числа от 0 до 4294967295. Версии генерации — `worldgen-v1-causal-streams` по умолчанию, по явному запросу доступны `worldgen-v1-legacy`, `worldgen-v1-c3` и эксперименты `worldgen-v1-06a-finite-contact` и `worldgen-v1-06a2-ridge-load`. Указание неизвестной версии или недопустимого seed у подбора вызывает RangeError до первой попытки. Вызовы не записывают сохранения.
 
 | Вызов | Результат |
 |---|---|
@@ -104,6 +106,7 @@ const { worldgenFoundation: f } = require('./js/worldgen/foundation/node.cjs').l
     if (paused.status === 'cancelled') {
         const result = await f.selectWorld(paused.requestedSeed, {
             generationVersion: paused.generationVersion,
+            admissionVersion: paused.admissionVersion,
             retryPolicy: paused.retryPolicy,
             resume: JSON.parse(JSON.stringify(paused))
         });

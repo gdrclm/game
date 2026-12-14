@@ -9,7 +9,7 @@
         transmissionExperiment: 'worldgen-v1-06a2-ridge-load'
     });
     const retry = systems.worldgenRetry;
-    const defaultGenerationVersion = generationVersions.independent;
+    const defaultGenerationVersion = generationVersions.causal;
 
     function streamIdentity(generationVersion) {
         return generationVersion === generationVersions.causal
@@ -194,7 +194,7 @@
     // Import only the canonical JSON wire format of a strict run (no debug
     // artifacts). Replay also detects splices between independently valid phases.
     // The caller pins the expected version. Never try another version on failure.
-    function importWorldGenFoundation(json, { generationVersion = defaultGenerationVersion,
+    function importWorldGenFoundation(json, { generationVersion,
         admissionVersion = systems.worldgenAdmission.version } = {}) {
         const saved = JSON.parse(json);
         const { streamVersion } = streamIdentity(generationVersion);

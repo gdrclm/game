@@ -4,8 +4,7 @@ const assert = require('node:assert/strict');
 const { spawnSync } = require('node:child_process');
 const { join } = require('node:path');
 
-const useDefault = process.argv.includes('--default');
-const version = useDefault ? [] : ['--generation-version', 'worldgen-v1-c3'];
+const version = ['--generation-version', 'worldgen-v1-c3'];
 const audit = spawnSync(process.execPath, [join(__dirname, 'worldgen-v1-foundation-audit.cjs'),
     ...version, '--causal', '359393571', '16908799', '3271942068'], {
     encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit']

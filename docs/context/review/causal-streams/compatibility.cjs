@@ -7,7 +7,7 @@ const streamVersion=p.causalStreams.version;
 const clone=x=>JSON.parse(JSON.stringify(x));
 const seed=2027808484;
 const report={generationVersion,streamVersion};
-assert.equal(f.defaultGenerationVersion,'worldgen-v1-c3');
+assert.equal(versions.independent,'worldgen-v1-c3');
 assert.equal(generationVersion,'worldgen-v1-causal-streams');
 assert.throws(()=>p.createPhase0World(seed,{},'unknown'),RangeError);
 assert.throws(()=>f.runWorldGenFoundation(seed,{generationVersion:'unknown'}),RangeError);
@@ -95,7 +95,7 @@ async function check(){
     const json=JSON.stringify(world);
     assert.equal(hash(f.importWorldGenFoundation(json,opts)),hash(world));
     assert.throws(()=>f.importWorldGenFoundation(json),/incompatible/);
-    assert.throws(()=>f.importWorldGenFoundation(JSON.stringify({...world,generationVersion:versions.independent})),/incompatible/);
+    assert.throws(()=>f.importWorldGenFoundation(JSON.stringify({...world,generationVersion:versions.independent}),{generationVersion:versions.independent}),/incompatible/);
     assert.throws(()=>f.importWorldGenFoundation(JSON.stringify({...world,phase2:{}}),opts),/strict replay/);
     report.accepted={hash:hash(strict),admission:hash(admission),connected:admission.connected,history:hash(accepted.history)};
     const control=new AbortController();

@@ -111,8 +111,8 @@ function runCausalChecks(systems, canonical, saveStormPair) {
     const { phase0Bundle, phase1SafeSummaryBundle } = canonical.phase0.outputs;
     const { macroGeographySeed, pressureSeed, rhythmSeed } = phase0Bundle.worldSubSeedMap;
     const profile = macro.intakeMasterConstraints(phase1SafeSummaryBundle);
-    const independentVersion = systems.worldgenFoundation.generationVersions?.independent;
-    const independent = independentVersion && canonical.generationVersion === independentVersion;
+    const versions = systems.worldgenFoundation.generationVersions;
+    const independent = versions && canonical.generationVersion && [versions.independent, versions.causal].includes(canonical.generationVersion);
     assert.equal(profile.routeFragilityBias, phase0Bundle.worldSeedProfile.routeFragilityBias);
 
     function intervene(channel, value, debug = false) {

@@ -19,8 +19,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Compare new-world defaults with explicit Causal Streams
+        run: node tests/worldgen-v1-causal-default.cjs
       - name: Verify the original candidate causal audit and document missing natural locality
-        run: node tests/worldgen-v1-c3-causal-coverage.cjs --default > worldgen-c3-causal-coverage.json
+        run: node tests/worldgen-v1-c3-causal-coverage.cjs > worldgen-c3-causal-coverage.json
       - uses: actions/upload-artifact@v4
         with:
           name: worldgen-c3-causal-coverage

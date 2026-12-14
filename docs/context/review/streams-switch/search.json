@@ -1,0 +1,227 @@
+{
+  "checkpoint": "d62d731b677ff9825b9176f4cab10dc46eccff032daa16e21f189cb6ca9fd7e6",
+  "retryPolicy": "measured-suitability-v1",
+  "algorithm": "uint32-weyl-9e3779b9-v1",
+  "admissionVersion": "geography-admission-v2",
+  "generationVersion": "worldgen-v1-causal-streams",
+  "requestedSeed": 42,
+  "streamVersion": "phase0-streams-v1",
+  "status": "cancelled",
+  "cursor": 8,
+  "effectiveSeed": null,
+  "continued": [
+    387276999,
+    3041712768,
+    1401181241
+  ],
+  "continuous": [
+    42,
+    2654435811,
+    1013904284,
+    3668340053,
+    2027808526,
+    387276999,
+    3041712768,
+    1401181241
+  ],
+  "directHash": "7601668e56f39f61844f7f6a5f35afae9fe7509377327c033afc9a73d0ec8719",
+  "continuedHash": "7601668e56f39f61844f7f6a5f35afae9fe7509377327c033afc9a73d0ec8719",
+  "world": null,
+  "attempts": [
+    {
+      "seed": 42,
+      "status": "retryable_gameplay",
+      "phase": "phase1",
+      "strict": false,
+      "reasons": [
+        {
+          "code": "connected_continental_support",
+          "actual": 1,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        },
+        {
+          "code": "archipelago",
+          "actual": 0,
+          "required": 1,
+          "sources": [
+            "physicalCoastalTopology.islands",
+            "archipelagoRegions"
+          ]
+        }
+      ],
+      "decision": [
+        {
+          "id": "archipelagoSignificance",
+          "actual": 0,
+          "compared": 0,
+          "minimum": 0.3,
+          "sources": [
+            "archipelagoMacroZones",
+            "physicalCoastalTopology"
+          ],
+          "geographic": true
+        },
+        {
+          "id": "meanScore",
+          "actual": 0.4053,
+          "minimum": 0.55,
+          "sources": [
+            "validationReport.scores"
+          ],
+          "geographic": false
+        }
+      ],
+      "hash": "7c7c04370c1e0fe6007d7bab3f2a39d1adf0592076f23471839faa386063f299"
+    },
+    {
+      "seed": 2654435811,
+      "status": "geographic",
+      "phase": "phase1",
+      "strict": false,
+      "reasons": [
+        {
+          "code": "continent_count",
+          "actual": 1,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField"
+          ]
+        },
+        {
+          "code": "connected_continental_support",
+          "actual": 0,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "01bfe65bafade9e2564e32a203385c60dacc0879cce0e03cd43904bdca1cdc0b"
+    },
+    {
+      "seed": 1013904284,
+      "status": "geographic",
+      "strict": true,
+      "reasons": [
+        {
+          "code": "connected_continental_support",
+          "actual": 0,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "b43772989467fc5603d5fed0586f1e91b362146a0470acd155670da96551d315"
+    },
+    {
+      "seed": 3668340053,
+      "status": "geographic",
+      "strict": true,
+      "reasons": [
+        {
+          "code": "connected_continental_support",
+          "actual": 0,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "6b232689ebed52830a8bf152aadbc1d63adc8b7341365e08bad25eeda2b15354"
+    },
+    {
+      "seed": 2027808526,
+      "status": "geographic",
+      "strict": true,
+      "reasons": [
+        {
+          "code": "connected_continental_support",
+          "actual": 1,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "09b0adcd9e77629b2aecad8efa0d368cca27afcd7262fde897ee59cc1f8c4ef3"
+    },
+    {
+      "seed": 387276999,
+      "status": "geographic",
+      "strict": true,
+      "reasons": [
+        {
+          "code": "connected_continental_support",
+          "actual": 1,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "85b88d1f5c04aca169a7ed26b99150944241e68915d451977262053fc90660d2"
+    },
+    {
+      "seed": 3041712768,
+      "status": "geographic",
+      "phase": "phase1",
+      "strict": false,
+      "reasons": [
+        {
+          "code": "continent_count",
+          "actual": 1,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField"
+          ]
+        },
+        {
+          "code": "connected_continental_support",
+          "actual": 0,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "d2a3fb6d01c0a3d9719192c51469fbaa20caee8a2a118f8654f89a3e6341b918"
+    },
+    {
+      "seed": 1401181241,
+      "status": "geographic",
+      "phase": "phase1",
+      "strict": false,
+      "reasons": [
+        {
+          "code": "continent_count",
+          "actual": 1,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField"
+          ]
+        },
+        {
+          "code": "connected_continental_support",
+          "actual": 0,
+          "required": 2,
+          "sources": [
+            "finalRelativeElevationField",
+            "continentalCrust.sources"
+          ]
+        }
+      ],
+      "hash": "c2e14e36b79a1779dea7ba24de973bee2c0800864b9996271808438520c0a3cf"
+    }
+  ]
+}

@@ -14,7 +14,8 @@ function measure(sys, id, edit, replay) {
     const macroSeedProfile = m.intakeMasterConstraints(handoff);
     const macroSeed = macroSeedProfile.macroSeed;
     const phase1Constraints = m.normalizePhase1SeedConstraints(macroSeedProfile);
-    assert.equal(f.defaultGenerationVersion, 'worldgen-v1-c3');
+    const generationVersion = f.generationVersions.independent;
+    assert.equal(generationVersion, 'worldgen-v1-c3');
     const row = { macroSeed, phase0: hash(b), input: hash(handoff), constraints: hash(phase1Constraints) };
     const roots = {};
     function observe(name, capture) {
@@ -56,9 +57,9 @@ function measure(sys, id, edit, replay) {
             assert(!edit);
             try {
                 const { admission, ...world } = f.runWorldGenFoundation(args[0],
-                    { includeAdmission: true, admissionVersion: 'geography-admission-v1' });
+                    { generationVersion, includeAdmission: true, admissionVersion: 'geography-admission-v1' });
                 assert.deepEqual(world.phase0, frozen);
-                assert.equal(world.generationVersion, f.defaultGenerationVersion);
+                assert.equal(world.generationVersion, generationVersion);
                 assert.equal(hash(world.phase1.macroGeographyPackage), row.package);
                 row.strict = { exported: true, world: hash(world), phase2: hash(world.phase2),
                     historicalAdmission: hash(admission) };

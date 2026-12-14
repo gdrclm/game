@@ -5,7 +5,7 @@ const versions = Object.values(f.generationVersions);
 const seed = 2027808484, signal = AbortSignal.abort();
 (async()=>{
     const report = [];
-    assert.equal(f.defaultGenerationVersion,'worldgen-v1-c3');
+    assert.equal(f.defaultGenerationVersion,'worldgen-v1-causal-streams');
     assert.equal((await f.selectWorld(seed,{signal})).generationVersion,f.defaultGenerationVersion);
     for(const generationVersion of versions) {
         const resume = JSON.parse(JSON.stringify(await f.selectWorld(seed,{generationVersion,signal})));

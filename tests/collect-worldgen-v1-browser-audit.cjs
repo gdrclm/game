@@ -47,12 +47,15 @@ async function run() {
             const storage = () => JSON.stringify([localStorage, sessionStorage]);
             const initialStorage = storage();
             const legacy = { generationVersion: generationVersions.legacy };
+            const c3 = { generationVersion: generationVersions.independent };
+            const current = runWorldGenFoundation(2027808484);
+            const creation = [current.generationVersion, current.phase0.streamVersion];
             const measure = ({ generationVersion, phase1 }) => ({
                 generationVersion, continents: phase1.macroGeographyPackage.continents.length
             });
             const historical = measure(runWorldGenFoundation(3224355349, legacy));
-            const positive = measure(runWorldGenFoundation(1168653571));
-            const projected = measure(runWorldGenFoundation(2269445513));
+            const positive = measure(runWorldGenFoundation(1168653571, c3));
+            const projected = measure(runWorldGenFoundation(2269445513, c3));
             const polar = runWorldGenFoundation(2165272924, legacy).phase1.macroGeographyPackage;
             const band = polar.climateBands.find(row => row.climateBandId === 'climate_marine_sea_04');
             const polarSource = [band.marineSource.cellCount, polar.environmentalCoverage.climateBands[band.climateBandId].landCellCount];
@@ -64,7 +67,7 @@ async function run() {
             let negative;
             let invalidVersionRejected;
             try {
-                runWorldGenFoundation(3224355349);
+                runWorldGenFoundation(3224355349, c3);
             } catch (error) {
                 const report = error.evidence.phase1Report;
                 negative = { phase: error.phase, generationVersion: error.generationVersion,
@@ -78,15 +81,15 @@ async function run() {
             }
             const { selectWorld } = window.Game.systems.worldgenFoundation;
             const controller = new AbortController();
-            const paused = await selectWorld(0, { signal: controller.signal, onAttempt: () => controller.abort() });
+            const paused = await selectWorld(0, { ...c3, signal: controller.signal, onAttempt: () => controller.abort() });
             const cancelGameplay = new AbortController();
-            const checkpoint = await selectWorld(3224355349, { signal: cancelGameplay.signal,
+            const checkpoint = await selectWorld(3224355349, { ...c3, signal: cancelGameplay.signal,
                 onAttempt: () => cancelGameplay.abort() });
-            const resumed = await selectWorld(checkpoint.requestedSeed, { signal: cancelGameplay.signal,
+            const resumed = await selectWorld(checkpoint.requestedSeed, { ...c3, signal: cancelGameplay.signal,
                 resume: JSON.parse(JSON.stringify(checkpoint)) });
             const policyCheck = [checkpoint.status, resumed.cursor, resumed.retryPolicy, resumed.history[0][0].status,
                 resumed.history[0][0].decision.predicates[0].actual];
-            const selected = await selectWorld(1168653571, { onAttempt: row => {
+            const selected = await selectWorld(1168653571, { ...c3, onAttempt: row => {
                 if (row.status !== 'accepted') throw new Error('Expected C3 positive.');
             } });
             const selection = [paused.status, paused.cursor, paused.history[0][0].status,
@@ -96,14 +99,15 @@ async function run() {
             });
             const mainland = [experiment.generationVersion, experiment.admission.connected,
                 experiment.phase1.macroGeographyPackage.plateContactProvenance.comparison.deformation];
-            return { mainland, defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths, selection,
+            return { mainland, creation, defaultGenerationVersion, historical, positive, projected, polarSource, stitchedPaths, selection,
                 negative, policyCheck, invalidVersionRejected, storageUnchanged: initialStorage === storage() };
         });
         assert.deepEqual(foundation.mainland, ['worldgen-v1-06a-finite-contact', 86, 'finite_shared_face_load_v1']);
         assert.deepEqual(foundation.selection, ['cancelled', 1, 'geographic', 'accepted', 1168653571, 40]);
         assert.deepEqual(foundation.policyCheck, ['cancelled', 1, 'measured-suitability-v1', 'retryable_gameplay',
             0.28812853676745054]);
-        assert.equal(foundation.defaultGenerationVersion, 'worldgen-v1-c3');
+        assert.equal(foundation.defaultGenerationVersion, 'worldgen-v1-causal-streams');
+        assert.deepEqual(foundation.creation, [foundation.defaultGenerationVersion, 'phase0-streams-v1']);
         assert.deepEqual(foundation.historical, { generationVersion: 'worldgen-v1-legacy', continents: 2 });
         assert.deepEqual(foundation.positive, { generationVersion: 'worldgen-v1-c3', continents: 2 });
         assert.deepEqual(foundation.projected, foundation.positive);

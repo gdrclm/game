@@ -27,7 +27,7 @@ for (const p of [1,2]) {
     }
 }
 const versions=f.generationVersions;
-assert.equal(f.defaultGenerationVersion,versions.independent);
+assert.equal(versions.independent,'worldgen-v1-c3');
 assert.equal(f.retryPolicy,'measured-suitability-v1');
 assert.equal(versions.mainlandExperiment,'worldgen-v1-06a-finite-contact');
 async function checkpoint() {
