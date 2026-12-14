@@ -1,12 +1,14 @@
 # Context map — read before work
 
+[Причинная эволюция географии](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) · [Решение о переходе](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) · [Аудит носителей](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) · [Команды и журналы](review/streams-adoption/README.md). C3 по умолчанию, смена версии требует подтверждения.
+
 [Phase 0 · версионированные потоки](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) · [13 осей и 14 адресов](review/causal-streams/CONSUMERS.md) · [Команды и доказательства](review/causal-streams/README.md). C3 остаётся основной.
 
 [Causal Canon Propagation](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Проверка на границах фаз](WORLDGEN_PHASE_EVOLUTION_PROTOCOL.md) · [Два случая распространения по стоку](review/canon-propagation/README.md).
 
 [Phase 0 · изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) · [Локальная проверка](review/tone-isolation/README.md). Лабораторный вывод меняет старые миры. Исполняемая C3 сохраняет прежнюю подпись.
 
-[Причинная идентичность Paths](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Аудит Phase 0–1, восемь гипотез и воспроизведение](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) · [Текущая граница после J](NEXT_ENGINEERING_MILESTONE.md). Для вывода о физическом влиянии отличать адресацию потоков от смыслового вклада, лабораторные данные от канонического пакета.
+[Причинная идентичность Paths](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) · [Аудит Phase 0–1, восемь гипотез и воспроизведение](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md) · [Текущая инженерная граница](NEXT_ENGINEERING_MILESTONE.md). Для вывода о физическом влиянии отличать адресацию потоков от смыслового вклада, лабораторные данные от канонического пакета.
 
 Purpose: shared context between ChatGPT Project and Codex; navigation rather than duplicate specifications. Source provenance: repository at afc59830bb4e40ea953572e80f6dbf625faddcab plus available project-chat summaries and current discussion. Full historical chat archive has NOT been reviewed or exported. Missing/ambiguous details remain open; do not invent them.
 

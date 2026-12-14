@@ -22,7 +22,7 @@ AUTHOR, 2026-12-12: «Продолжать поиск при доказанно�
 
 ## Граница ответственности
 
-Системы доступны через `loadWorldGen().worldgenFoundation` из [node.cjs](../../js/worldgen/foundation/node.cjs) и через `window.Game.systems.worldgenFoundation` после загрузки того же набора скриптов в браузере. Входы подбора — только целые числа от 0 до 4294967295. Версии генерации — `worldgen-v1-c3` по умолчанию, явно указанная `worldgen-v1-legacy` и экспериментальные `worldgen-v1-06a-finite-contact` и `worldgen-v1-06a2-ridge-load` только по явному запросу. Указание неизвестной версии или недопустимого seed у подбора вызывает RangeError до первой попытки. Вызовы не записывают сохранения.
+Системы доступны через `loadWorldGen().worldgenFoundation` из [node.cjs](../../js/worldgen/foundation/node.cjs) и через `window.Game.systems.worldgenFoundation` после загрузки того же набора скриптов в браузере. Входы подбора — только целые числа от 0 до 4294967295. Версии генерации — `worldgen-v1-c3` по умолчанию, по явному запросу доступны `worldgen-v1-legacy`, `worldgen-v1-causal-streams` и эксперименты `worldgen-v1-06a-finite-contact` и `worldgen-v1-06a2-ridge-load`. Указание неизвестной версии или недопустимого seed у подбора вызывает RangeError до первой попытки. Вызовы не записывают сохранения.
 
 | Вызов | Результат |
 |---|---|
@@ -36,7 +36,7 @@ AUTHOR, 2026-12-12: «Продолжать поиск при доказанно�
 [06-B0 и доказательства](FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md). Во всех трёх вызовах с измерением доступен параметр admissionVersion. По умолчанию действует geography-admission-v2. Исторический запуск требует явной строки geography-admission-v1, в том числе при resume. Пример для локального журнала с подтверждённой политикой measured-suitability-v1 приведён ниже.
 
 ```js
-await f.selectWorld(seed, { admissionVersion: 'geography-admission-v1', resume: savedV1 });
+await f.selectWorld(seed, { generationVersion: savedV1.generationVersion, admissionVersion: 'geography-admission-v1', resume: savedV1 });
 ```
 
 Две версии используют общие физические измерения и первые пять строк таблицы ниже. Только v1 применяет последние три строки и возвращает minimumIslands. В v2 shaped, landed и connected остаются измерениями. Дополнительное поле extent содержит detached, emergent, clipped и площади dryArea, detachedArea, marineIslandArea, openWaterArea, envelopeArea в квадратах макрошагов. При доказанном отсутствии архипелага extent равно null, действует причина archipelago. Потеря данных при наличии родителей прерывает обработку. Подбор не требует высадки на каждом острове. Строгая валидация физической сети и игровых критериев остаётся обязательной.
@@ -112,7 +112,9 @@ const { worldgenFoundation: f } = require('./js/worldgen/foundation/node.cjs').l
 })();
 ```
 
-## Каноническое изменение от 13 декабря 2026 — реализация ожидается
+## Историческая формулировка от 13 декабря 2026
+
+Указанный ниже переход был отложен до 06-B0. Сейчас действует v2. [Проверка версий](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) не изменяет порядок обхода, критерии или политику повторов. Для импорта и продолжения явно закреплять ожидаемую версию генератора и допуска. При несовпадении истории не пытаться автоматически переиграть её в другой версии.
 
 AUTHOR, 2026-12-13 — canonical decision superseding the mandatory 30-island rule: continue the integrated research model (option A): retain local contact segments and independent volcanic sources as provisional research approximations and investigate causal mismatch between continental substrate and emergent relief in 06-A2-J. C3 remains the canonical executable generator until candidate adoption is explicitly approved. Prioritize inherited and interconnected submarine tectonic structures, plate environment and faults as causal sources of archipelago formation. Approximately 30 emergent islands is a recommended reference, not a minimum, quota or mandatory single-network capacity. Island count must be able to vary dynamically with island-count and archipelago-area parameters through causal generation. Do not force bodies, delete excess islands or fit geometry to a target count. Distinguish all emergent island bodies from landfall-eligible bodies and connected transport capacity. Independent origins remain possible; proximity alone is not ancestry. Other approved thresholds and technical stop rules remain unchanged unless separately authorized.
 

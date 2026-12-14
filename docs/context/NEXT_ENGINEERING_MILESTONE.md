@@ -1,12 +1,28 @@
-# 06-A2 · граница текущего исследования после J
+# Phase 0–2 · готовность к смене адресации и наследованию географии
 
-## Следующая граница · авторская оценка Phase 0 causal streams
+## Текущая граница · 14 декабря 2026
+
+[Авторский принцип](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) · [Переход](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) · [Аудит](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) · [Журнал](review/streams-adoption/README.md).
+
+Ограниченная проверка d0f0b09 завершена. До [решения автора](AUTHOR_REVIEW_QUEUE.md) основной остаётся worldgen-v1-c3. После согласия отдельно применить план синхронного выбора версии для новых генераций. Исторические пакеты и продолжения воспроизводить с явными версиями.
+
+### Рекомендуемый ограниченный опыт
+
+1. Воспроизвести на 2027808484 `node docs/context/review/streams-adoption/reuse.cjs`. При тех же пяти ранних стадиях и изменённой environmentalVolatility добиться совпадения с полным расчётом. Сейчас переданный прежний climateEnvelope оставляет устаревший результат с valid=true.
+2. Установить фактически читаемые источники и версии одной климатической стадии. Проверять их при явном повторном использовании. Не принимать несовместимый или неподтверждённый результат. Проверить отказ либо повтор зависимых расчётов, возврат исходного состояния, неизменность независимых потоков и старых строгих экспортов.
+3. Не менять физику J, V7, провинции, политику допуска и историю. Отдельно остаются вопросы синтеза осей, кластеров и числового воздействия подсемян Phase 2. Не начинать 06-A3, 06-B/C/D или Phase 3. F8/F9 открыты.
+
+## Архив постановок и результатов
+
+Все разделы ниже относятся к предыдущим итерациям. Их указания о запуске относятся к указанным там ревизиям.
+
+## Предыдущая граница · явная версия Phase 0
 
 13 декабря 2026 · AUTHOR: разрешена отдельная новая версия генерации с точным сохранением исторической C3; исследовать полную причинную изоляцию всех 13 осей Phase 0 с сохранением Causal Canon Propagation. Phase 0–2 формируют физическую и природную основу; историческая, цивилизационная, культурная и сюжетная надстройки принадлежат последующим фазам. C3 остаётся основной до отдельной приёмки; формула вывода и имя версии — инженерные решения, подлежащие проверке.
 
 [Задание](PHASE_0_CAUSAL_STREAMS_CODEX_PROMPT.md) выполнено в ограниченной выборке. [Отчёт](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md) · [Реестр](review/causal-streams/CONSUMERS.md) · [Воспроизведение](review/causal-streams/README.md).
 
-Следующий шаг — сопоставить четыре уже рассчитанные пары и решить, оставлять ли новую адресацию только явной. Оценивать потерю прежнего положительного результата 1168653571 и новый успех 3224355349 по отдельности. Без отдельного решения сохранить C3 основной и прежние сохранения без миграции. Не начинать другие фазы или исправления J, V7 и провинций. F8/F9 открыты. Нижележащие задания исторические.
+Четыре пары сопоставлены в отчёте о переходе. Оценивать потерю прежнего положительного результата 1168653571 и новый успех 3224355349 по отдельности. Без отдельного решения сохранить C3 основной и прежние сохранения без миграции. Не начинать другие фазы или исправления J, V7 и провинций. F8/F9 открыты. Нижележащие задания исторические.
 
 ## Уточнение действующего контракта · Causal Canon Propagation
 
@@ -20,7 +36,7 @@
 
 Концептуальный контракт и аудит выполнены на 0b92e18. Вариант A и результаты 06-A2-J сохранены. Происхождение крупной совместной структуры материала остаётся открытым. Прежние разделы Active и Queued ниже фиксируют исходные задания и должны читаться вместе с их результатами. 06-B0 уже реализовал версионированное снятие количественного барьера. Исследование физических параметров площади и числа остаётся отложенным.
 
-## Текущая граница · проверка V1 завершена, внедрение остановлено
+## Архив · исходная проверка V1 до разрешения отдельной версии
 
 [Изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) · [Команды и границы](review/tone-isolation/README.md) · [Числовой журнал](review/tone-isolation/results.json) · [Проверка истории](review/tone-isolation/checkpoint.json) · [Авторское решение](AUTHOR_REVIEW_QUEUE.md)
 
@@ -115,7 +131,7 @@ Fixed seed and unrelated physical inputs: change only modeled material, measure 
 ## C — verification and report
 Compare all 237 known seeds (233 old strict exports) on pinned old/new models, separate contract-eligible vs genuinely faulty. Prior 60/237 combined half+shape diagnostic is baseline, not a required success rate. Preserve independent prior causal regressions incl 49 mandatory/34 checks, with explicit legitimate outcome changes under new model/policy, and validate deterministic repeats, Phase 0 audit, browser/runtime/CI. If changes break existing fixtures due to intentional geography, retain underlying causal test and justify updates rather than relax validators. Fresh predeclared holdout only after stable candidate; report all attempted seeds. Produce FOUNDATION_CRUST_RELIEF_INTEGRATION.md with causal formula/provenance, actual maps, ablations, independent metrics, old/new acceptance counts, regression disposition, remaining limitations and readiness. Update contracts and state/queues, commit verified result. Stop before 05-E2. No full geophysics, local runtime, history, Phase 3, merge/main/deploy.
 
-## Next 05-E1-C — bounded submarine-first physical coherence
+## Архив · Next 05-E1-C — bounded submarine-first physical coherence
 
 WORKING engineering follow-up to author clarification recorded 2026-12-04; do not erase the verified E1-B checkpoint or infer a new numerical author gate. Pin `8601c42` as tested program and read the latest E1-B report, calibration §5, causal scale §§7–8, landscape memory, AGENTS/PLANS, active contracts and actual implementation. Recommended High / Standard. The goal is a casual, causally ordered physical process on inherited submarine terrain, not full geophysics.
 
@@ -129,7 +145,7 @@ WORKING engineering follow-up to author clarification recorded 2026-12-04; do no
 
 `87a7d69016ac3aeebd7f5506e94dc75025903463` preserves the 05-E1-B routing and introduces ocean-sourced regional abrasion. Passed 249/253 known and 15/16 independent strict exports, 49 mandatory worlds and 34 checks. The full one-way refinement experiment removes route influence on 2026 but failed two mandatory Phase 2 worlds. The legacy sea datum has measurable continent-count feedback. Both remain open for 05-E1-C. [Report and atlas](FOUNDATION_SUBMARINE_PHYSICAL_COHERENCE.md) · [CI](https://github.com/gdrclm/game/actions/runs/47262858166).
 
-## Next executable pass — 05-E1-C continuation (C2/C3/C4 working task labels, 4 December 2026)
+## Архив · Next executable pass — 05-E1-C continuation (C2/C3/C4 working task labels, 4 December 2026)
 
 Do not repeat the completed ocean-source abrasion patch or mark E1-C complete. Pin canonical program `87a7d69`, report commit `76684e0`, route-first experiment `f942466` and the recorded full cohorts. Recommended High / Standard. These are engineering tasks implementing existing author direction, not new author-approved formulas or thresholds.
 
@@ -153,7 +169,7 @@ Do not repeat the completed ocean-source abrasion patch or mark E1-C complete. P
 
 C4 is verified on `ea52847`. A scoped marine record resolves the missing source on 2165272924 using the wet basin itself. Keep that correction and the ocean-sourced abrasion. C2 experimental projection removes route feedback, but the stitched wet graph finds seven omitted terminal pairs on 3073967311 and a physically weighted route trial still hits the mandatory Phase 2 ranked-distribution rule. Reconcile route representation and the now-approved causal-vs-diagnostic rule before changing canonical order. C3 trial inventories solve the independent water datum and show physically ineligible single-continent configurations among mandatory replays. The author approved evidence-backed rejection dispositions; a supported V1 inventory and actual per-seed proof remain required. [Current evidence](FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md).
 
-## Next executable pass — E1-C C2/C3 reconciliation after ea52847 (4 December 2026)
+## Архив · Next executable pass — E1-C C2/C3 reconciliation after ea52847 (4 December 2026)
 
 Pin verified program `ea52847e32f64e937ba44a1a8bc187cc06bb1d59`, report `5d624ce1` and evidence in FOUNDATION_SUBMARINE_CAUSAL_CLOSURE.md. C1 and C4 are complete; do not repeat them. High / Standard. This is a refinement of existing C2/C3, not a new phase or author approval. Keep canonical baseline until a supported replacement passes the applicable gates. **AUTHOR, 4 December 2026.** Explicit response: «Различие давления и природных ритмов: Причинная независимость обязательна, числовое различие распределений диагностическое»; «Ранее обязательные контрольные seed: Допустить обоснованный отказ после изменения физики, сохранив причинные проверки и добавив пригодные положительные контроли». Both decisions are approved; implementation and evidence are pending. No F8/F9 approval, change to geographic thresholds, inventory calibration, or waiver of independent relief/gameplay/integrity requirements.
 
@@ -174,13 +190,13 @@ Pin verified program `ea52847e32f64e937ba44a1a8bc187cc06bb1d59`, report `5d624ce
 - Update current report with isolated C2a/C2b/C3 hypotheses and quantitative results; use a separate follow-up report FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md, aligned real maps, source/transition hashes and full dispositions. Reconcile 285 previously attempted seeds (269 known +16 latest holdout) on stable candidates, 49 mandatory/34 prior causal checks, added positive and negative controls, fresh predeclared holdout, deterministic repeat, Phase 0/browser/runtime/CI. Reconcile expectations only with the now-approved policies and per-case evidence; preserve original cohort and test intents. Report old/new results, dispositions and actual coverage, not merely a green score.
 - Implement C2a, C2b and C3 under the approved policies; no further response is needed for these two choices. Stop before canonical integration if physical calibration, route integrity, meaningful causal coverage or a distinct unresolved contract conflict remains unsupported. Keep C1/C4 verified, no new flora/fauna, history, runtime or Phase 3. 05-E2 remains queued. No F8/F9 approval inferred.
 
-## Current 05-E1-C checkpoint — C2 implemented, C3 open (5 December 2026)
+## Архив · Current 05-E1-C checkpoint — C2 implemented, C3 open (5 December 2026)
 
 The working program `7d1d473` uses lossless cross-scale marine paths after terrain formation and implements the approved hard Phase 2 source replay. It preserves 281 prior strict exports across all 285 known replays, the 49 mandatory worlds and the 34 causal checks. The fresh 14/16 result includes one physically single-continent case and one distinct Phase 1 chokepoint-usefulness failure with measured short bypasses. The independent-inventory trial exports 101/285 known and 9/16 fresh worlds, with measured geographic rejections and separate Phase 1/2 contract outcomes. See the [reconciliation report](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md) for the atlas and per-seed evidence.
 
 Continue **C3 only**. Establish an independent V1 vertical scale or an equivalent physical inventory source, and resolve the legacy contact and coastline feedback before promoting the water datum. Freeze physical inputs upstream of eligibility. Reconcile any changed mandatory outcome against measured topology, preserve its causal coverage, and keep Phase 1/2 contract failures separate. Retain C1, C2a, C2b and C4. 05-E2 remains queued.
 
-## Next executable pass — finish C3: independent geology and water state (5 December 2026)
+## Архив · Next executable pass — finish C3: independent geology and water state (5 December 2026)
 
 Pin canonical physical program `7d1d473`, verified diagnostic/CI `07495e3`, report `76c825e` and FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md. High / Standard. C1/C2a/C2b/C4 are complete; do not repeat or reopen their architecture. C3 is the remaining gate. The following are engineering subdivisions, not additional phases or author-approved constants.
 
@@ -204,13 +220,13 @@ Pin canonical physical program `7d1d473`, verified diagnostic/CI `07495e3`, repo
 - Work in isolated candidates before canonical integration. Compare both contact variants and independent datum on fixed inputs; run all 301 previously attempted seeds (285 known +16 fresh), retain original 49/34 causal coverage, add positive and negative controls, deterministic repeats, fresh predeclared holdout after stable model, Phase 0/browser/runtime/CI. Report old/new strict exports, expected physical rejections, unexpected defects, joint approved eligibility and coverage separately. No target pass rate. Provide actual aligned maps and source hashes, audit no hidden eligibility inputs in physical formation. Preserve previous 49-world legacy evidence; if changed dispositions are justified, report expected-outcome success and separate export counts.
 - Produce FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md with actual source evidence, calibration rationale, old/new dispositions and limitations, comparative atlas, and a clear readiness recommendation. Update contracts/state/checklist/queue and commit verified code on the working branch; if no supported replacement, retain verified baseline and report exact blockers. Do not pass 05-E2, F8/F9 or Phase 3 prematurely. No new vegetation/fauna/history/runtime or full geophysics.
 
-## Current C3 engineering checkpoint — independent candidate verified
+## Архив · Current C3 engineering checkpoint — independent candidate verified
 
 Revision `bac77ca` provides the observed-face contact policy, bounded pre-water volcanism and a conditional reference-basin inventory in V1 units. Revision `2362759` adds exact regional sections and excludes effects already covered by macro closures. On fixed `3224355349` the extra active closure shares the effect of the existing passage and the measured usefulness remains 0.2881. This is a distinct Phase 1 gameplay-contract disposition. The candidate reproduces the original local-recovery intervention on strict export `3271942068`, which lacks expanded continental support. A 512-seed search produced 60 strictly exported geography-qualified worlds without a continental isolation carrier. Combined coverage and the supplemental gameplay disposition remain prerequisites for promoting the candidate. Keep the approved thresholds and working replay rules. [C3 follow-up and evidence](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#дополнительная-проверка-c3--региональные-сечения-и-локальное-восстановление).
 
 Revision `2476569` measures separate serial closures along an active lane after preserving the existing section survey. Both CI workflows passed. The independent replays retain 166 of 301 strict exports with identical physical and route hashes, and export 13 of 16 new deterministic worlds. The current `3224355349` scores 0.2881. The author confirmed that a strict export on this specific control remains mandatory for C3 adoption. Geographically eligible `2638811423` supplies a causal positive when closing its measured inland link in the access analysis, which produces a mainland isolation carrier and exercises the unchanged recovery intervention. The unmodified world exports without mainland isolation. Adoption remains open and 05-E2 stays queued. [Measured controls and maps](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#последовательные-горловины-и-географический-источник-восстановления).
 
-## Next executable pass — C3 adoption boundary: measured strategic transport (6 December 2026)
+## Архив · Next executable pass — C3 adoption boundary: measured strategic transport (6 December 2026)
 
 Pin candidate program `24765691c121d50503299bf367dd9c917195c15d`, report `0d842c2`, successful CI 47555209015 and 47555209053. Read FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md (serial passages), FOUNDATION_RESIDUAL_GEOGRAPHY_CLOSURE.md, approved calibration §7 and the actual route/validation contracts. High / Standard. This supersedes the older C3 investigation instructions as the next executable task; retain them as historical evidence. Do not repeat independent contact, reference-basin, volcanic uplift, serial-transect or broad locality searches. C3.1/C3.2 have implemented candidate evidence, not canonical adoption or author approval of numeric constants. C3.3 is the remaining reconciliation. Keep the verified working mode until adoption conditions are met.
 
@@ -306,7 +322,7 @@ Baseline: program 0839e8a67b1e39971b0e057d11c67d3a97d22fee, review fe022f09e2157
 
 [Measured result](FOUNDATION_MAINLAND_MORPHOLOGY.md). Reproduced the four author worlds and failed controls. The experimental contact span follows measured faces and the finite kernel limits very short contacts. Do not rerun this hypothesis as a new correction. The 413 paired first attempts and 16 new inputs show stronger association with real contacts alongside a strong frame effect. Neither the 37 successful searches nor passing CI establishes visual adequacy. Any further 06-A experiment needs an independent physical explanation for along-contact variation or transmission through the existing base mass and relief fields. No shape target, edge suppression or admission feedback.
 
-## Queued follow-ups (bounded separately after 06-A)
+## Архив · Queued follow-ups (bounded separately after 06-A)
 
 - 06-B island family and scale: trace actual shared submarine/tectonic/material ancestry, inherited/volcanic/fault/shelf contributions, distinguish independent origins; investigate 285/309 volcanic satellites and 3733 vs 45 cells within one family. Measure family-conditioned area/shape/spacing and scale transitions against independent controls, including distance confounds. No fixed size progression, equal-area demand, artificial origin quotas or proximity-only kinship. Correct causal owner only with evidence.
 - 06-C marine routes: distinguish grid rendering from physical path geometry, examine resolution, directional bias, path length/cost, shore approaches, narrow passages, alternatives and closure independence on revised surface. Any improved representation must remain traversable on actual wet topology; no smoothing across land or route-to-terrain feedback. Preserve exact measured path witnesses and strategic effects. No new transport mechanics.
@@ -448,7 +464,7 @@ Baseline 18c619b; production program bc2e718. Read AGENTS.md, PLANS.md, context 
 
 **Result · 13 December 2026.** Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure. The selected interior-basin case remains unexercised. Hold for review of material support and response assumptions. No next stage is authorized here.
 
-## Queued 06-B0 — dynamic archipelago admission and causal parameter contract
+## Архив · Queued 06-B0 — dynamic archipelago admission and causal parameter contract
 
 AUTHOR, 2026-12-13 — canonical decision superseding the mandatory 30-island rule: continue the integrated research model (option A): retain local contact segments and independent volcanic sources as provisional research approximations and investigate causal mismatch between continental substrate and emergent relief in 06-A2-J. C3 remains the canonical executable generator until candidate adoption is explicitly approved. Prioritize inherited and interconnected submarine tectonic structures, plate environment and faults as causal sources of archipelago formation. Approximately 30 emergent islands is a recommended reference, not a minimum, quota or mandatory single-network capacity. Island count must be able to vary dynamically with island-count and archipelago-area parameters through causal generation. Do not force bodies, delete excess islands or fit geometry to a target count. Distinguish all emergent island bodies from landfall-eligible bodies and connected transport capacity. Independent origins remain possible; proximity alone is not ancestry. Other approved thresholds and technical stop rules remain unchanged unless separately authorized.
 
@@ -463,7 +479,7 @@ Baseline f94a79d. 06-A2-J active; 06-A3 gated, not completed. Preserve 06-A2-I r
 5. Produce FOUNDATION_DYNAMIC_ARCHIPELAGO_CONTRACT.md, audit ledger, policy/parameter contracts, focused fixtures, exact commands and limitations. Update state/checklist/queue, commit. 06-B causal island families and scale follows the mainland research and policy contract review; then 06-C/D/R. No automatic adoption of experimental geology, no F8/F9 closure or Phase3.
 
 
-## Active 06-A2-J — continental emergence and geological coherence
+## Архив · Active 06-A2-J — continental emergence and geological coherence
 
 Author selected A, not C. The previous documentation commit 5ec5f24 misrecorded the choice; this correction supersedes it. The canonical dynamic archipelago decision in §17 is retained. The former mandatory 30 eligible islands in one network is superseded; approximately 30 emergent islands is a soft reference only. Keep other criteria unchanged. Historical executable policies remain versioned until replacement is verified.
 

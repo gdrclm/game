@@ -1,0 +1,103 @@
+[
+  {
+    "resume": {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-legacy",
+      "requestedSeed": 2027808484,
+      "status": "cancelled",
+      "cursor": 0,
+      "history": [],
+      "effectiveSeed": null,
+      "world": null
+    },
+    "rejected": [
+      "worldgen-v1-c3",
+      "worldgen-v1-causal-streams",
+      "worldgen-v1-06a-finite-contact",
+      "worldgen-v1-06a2-ridge-load"
+    ]
+  },
+  {
+    "resume": {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-c3",
+      "requestedSeed": 2027808484,
+      "status": "cancelled",
+      "cursor": 0,
+      "history": [],
+      "effectiveSeed": null,
+      "world": null
+    },
+    "rejected": [
+      "worldgen-v1-legacy",
+      "worldgen-v1-causal-streams",
+      "worldgen-v1-06a-finite-contact",
+      "worldgen-v1-06a2-ridge-load"
+    ]
+  },
+  {
+    "resume": {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-causal-streams",
+      "requestedSeed": 2027808484,
+      "streamVersion": "phase0-streams-v1",
+      "status": "cancelled",
+      "cursor": 0,
+      "history": [],
+      "effectiveSeed": null,
+      "world": null
+    },
+    "rejected": [
+      "worldgen-v1-legacy",
+      "worldgen-v1-c3",
+      "worldgen-v1-06a-finite-contact",
+      "worldgen-v1-06a2-ridge-load"
+    ]
+  },
+  {
+    "resume": {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-06a-finite-contact",
+      "requestedSeed": 2027808484,
+      "status": "cancelled",
+      "cursor": 0,
+      "history": [],
+      "effectiveSeed": null,
+      "world": null
+    },
+    "rejected": [
+      "worldgen-v1-legacy",
+      "worldgen-v1-c3",
+      "worldgen-v1-causal-streams",
+      "worldgen-v1-06a2-ridge-load"
+    ]
+  },
+  {
+    "resume": {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-06a2-ridge-load",
+      "requestedSeed": 2027808484,
+      "status": "cancelled",
+      "cursor": 0,
+      "history": [],
+      "effectiveSeed": null,
+      "world": null
+    },
+    "rejected": [
+      "worldgen-v1-legacy",
+      "worldgen-v1-c3",
+      "worldgen-v1-causal-streams",
+      "worldgen-v1-06a-finite-contact"
+    ]
+  }
+]

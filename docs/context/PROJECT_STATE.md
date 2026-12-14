@@ -1,5 +1,7 @@
 # Project state · Paths WorldGen V1
 
+**14 декабря 2026 · [Проверка перехода](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md).** База d0f0b09. C3 остаётся основной. [Авторский принцип](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) закреплён для будущих потребителей. На шести входах causal дала два экспорта и два допуска. На 42 две формы подбора совпали до внешней отмены после пятой попытки. [Аудит](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) выявил, что низкоуровневая сборка доверяет явно переданному устаревшему климату. Строгий запуск вычисляет его заново. Предложена проверка происхождения этой стадии. [Решение о переключении](AUTHOR_REVIEW_QUEUE.md) ожидается. Историческая симуляция не реализована, F8/F9 открыты.
+
 **Действующее авторское решение.** 13 декабря 2026 · AUTHOR: разрешена отдельная новая версия генерации с точным сохранением исторической C3; исследовать полную причинную изоляцию всех 13 осей Phase 0 с сохранением Causal Canon Propagation. Phase 0–2 формируют физическую и природную основу; историческая, цивилизационная, культурная и сюжетная надстройки принадлежат последующим фазам. C3 остаётся основной до отдельной приёмки; формула вывода и имя версии — инженерные решения, подлежащие проверке. Прежние остановки ниже исторические.
 
 **13 декабря 2026 · [результат Phase 0](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md).** Доступен явный worldgen-v1-causal-streams. На двух профилях 26 изменений сохранили адреса всех 14 потоков. Подтверждены три числовых пути. Для четырёх корней исходные пакеты и отказы Legacy и C3 воспроизведены. При переходе между версиями изменились все четыре поверхности. Из четырёх строгих запусков новой версии два успешны, у 42 отказ Phase 1, у 1168653571 отказ Phase 2. [Совместимость и ограничения](review/causal-streams/README.md) проверены локально. C3 остаётся основной. F8/F9 открыты.
@@ -70,10 +72,14 @@ On 12 December 2026 the 23 C3 matrix artifacts matched the committed ledger for 
 
 | System | Confirmed | Open |
 |---|---|---|
-| Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Descriptive worldTone still participates in canonical stream derivation. Laboratory isolation breaks historical replay and needs an explicit version decision |
+| Phase 0 | 1,031 seeds, 14 namespaces, deterministic export | Descriptive worldTone still participates in canonical stream derivation. An explicit causal-streams alternative now preserves historical replay. Default switch pending |
 | Phase 1 | Signed relief, measured isolated inland water, source-checked routes and weather, physical passages, contact-model provenance, independently sourced material response on the common bed and regional split witnesses | Independent contact and datum adopted in C3; approved geographic admission and selection now active; richer sediment transport and dated physical state transitions remain outside this milestone |
 | Phase 2 | Raw numerical axes separate from presentation contrast; path-local navigation weather; separate static burden, recovery channels and refuge opportunity | Relative physical indices, actual water losses/duration, attenuation, practical access and synchronized closure chronology; candidate-specific relief and tension/relief gameplay rejections remain separately recorded |
-| V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | 0.25 macro-cell area, interior, landfall and marine connection enforced by selection. Visual scale and functional diversity pending author review |
+| V1 islands | Full footprints, stable IDs, origin, maritime connectivity, local environment | Area, interior, landfall and marine connectivity measured separately. No count gate in v2. Visual scale and functional diversity pending author review |
+
+## Архив проверок и прежних инженерных заданий
+
+Формулировки задач ниже фиксируют состояние на соответствующую дату. Для текущей работы использовать [действующий план](NEXT_ENGINEERING_MILESTONE.md) и [допуск v2](WORLDGEN_ADMISSION_CONTRACT.md).
 
 ## Historical pinned verification (before C3)
 
@@ -125,7 +131,7 @@ Permanent author direction (2026-11-28): earlier phases remain open to future im
 
 [Checklist](ACTIVE_CHECKLIST.md) · [High queue](HIGH_REASONING_REVIEW_QUEUE.md) · [Physical coverage](FOUNDATION_PHYSICAL_COVERAGE.md) · [Global goal](WORLDGEN_PHASE0_2_GLOBAL_GOAL.md). Historical checkpoints remain in reports and git.
 
-## Next checkpoint — 05-E1-C (working engineering follow-up, 4 December 2026)
+## Архив · Next checkpoint — 05-E1-C (working engineering follow-up, 4 December 2026)
 
 The author clarified gradual emergence from submarine geology/tectonics/relief in a casual model, with land and water sharing a causally evolved landscape. E1-B technical results remain pinned, not rejected. Known limit: in seed 2026 swapping derived macro route paths at fixed regional physical inputs changes island topology (75→66 bodies, 68→59 qualifying). E1-B also documents sea-level selection conditions and bounded coastal-only water feedback. These are the concrete focus of the follow-up; no new runtime or historical/ecological systems. The exact depth of sequential modeling and sediment transport is not an approved formula. Preserve independent admission requirements and evidence; 05-E2 is queued until the bounded causal gate is reconciled. [Author direction](WORLDGEN_CAUSAL_ISLAND_SCALE_AND_ADMISSION.md) · [Next engineering milestone](NEXT_ENGINEERING_MILESTONE.md).
 
@@ -159,7 +165,7 @@ C2a and C2b are in the working branch. The V2 stitched routes reconstruct all se
 
 C3 is experimental. The joint trial exports 101/285 known and 9/16 fresh seeds. Separate findings include measured continent-count failures, Phase 1 chokepoint usefulness and Phase 2 relief or other gameplay checks. The normalized water inventory lacks an independent vertical scale for V1. Original mandatory replay expectations remain intact. This is the remaining physical-order gate before 05-E2. [Reconciliation report, atlas and cases](FOUNDATION_SUBMARINE_CAUSAL_RECONCILIATION.md).
 
-## Next executable work — finish C3 (5 December 2026)
+## Архив · Next executable work — finish C3 (5 December 2026)
 
 C1/C2a/C2b/C4 verified; no further work on them except regression preservation. Two existing upstream feedback paths are confirmed: selectContinentalShoreline uses continent/offshore body targets, resolvePlateContactRelief uses the resulting geography to select a contact interpretation. Remove both with a source-justified upstream policy and independent water inventory. The experimental 101/285 result fixes nearest contacts and uses an unapproved normalized Earth-analogy column; it is not canonical and not an isolated sea-level effect. C3.1–C3.3 are engineering task labels for contact selection, water-state calibration and separate failure dispositions. Keep approved hybrid intent, independent gameplay validators, prior test coverage and numeric eligibility; no arbitrary conversion or target success rate. [Next plan](NEXT_ENGINEERING_MILESTONE.md).
 
@@ -169,7 +175,7 @@ The pinned candidate exports 161/301 known and 10/16 fresh cases. Twenty-one man
 
 The current candidate on `2476569` measures two independently effective closures along one route after preserving the earlier section survey. It retains 166/301 known strict exports and gives 13/16 new strict exports with 16/16 reproducible outcomes. On `2638811423`, a fixed-surface closure of the sole measured link to a mainland segment supplies the local-recovery counterfactual on an eligible strict export. The regular replay has no mainland isolation zone. The author retained the strict-export requirement on `3224355349`, whose independent geography still gives chokepoint usefulness 0.2881 under the unchanged 0.30 rule. The candidate remains separate from the working program. [Results and comparative maps](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#последовательные-горловины-и-географический-источник-восстановления).
 
-## Current executable boundary — 6 December 2026
+## Архив · Current executable boundary — 6 December 2026
 
 The bounded transport audit is complete. Revision `80dc3f6` repairs the trade-belt lookup of measured corridor ports. The 28 measured lanes, six selected routes and all five usefulness components on `3224355349` reproduce on the frozen physical surface. The independent run keeps one active passage and usefulness 0.2881, below 0.30. The required strict replay is still available in the working physical mode. C3 adoption stays open, and the controlled recovery result on `2638811423` remains separate from the normal replay. [Measured transport audit](FOUNDATION_INDEPENDENT_GEOLOGY_AND_WATER_DATUM.md#граница-внедрения-c3--измеренный-стратегический-транспорт).
 
@@ -203,7 +209,7 @@ Both workflows passed on the code revision. All 397 earlier first attempts match
 
 The [packet](FOUNDATION_AUTHOR_ACCEPTANCE.md) pairs the four prior geography pages with [measured sources](review/author/atlas.pdf) for the same final rasters. Of 236 eligible bodies across the four illustrations, 49 have no local source cells. A missing inherited cold-pressure signal is kept distinct from zero pressure. Repeated geometric motifs, scale and local autonomy remain author questions. No changes to selection rules or simulation. No F8/F9 closure.
 
-## Active 06-A — 12 December 2026
+## Архив · Active 06-A — 12 December 2026
 
 AUTHOR, 2026-12-12:
 - Геометрия материков: Исследовать и доработать причины повторяемости.
@@ -283,14 +289,14 @@ H verified local attribution on six grids and 36 conditional pre-abrasion branch
 
 Six isolated experimental worlds reached final coupled geography. Two strict Phase 2 exports replayed on import. Four geographic stops in Phase 1. No eligible worlds. Only one of seven large bodies meets connected support even at the upper transition bound. C3 stays canonical. No expansion, adoption or F8/F9 closure.
 
-## Queued 06-B0 — canonical archipelago policy revision
+## Архив · Queued 06-B0 — canonical archipelago policy revision
 
 AUTHOR, 2026-12-13 — canonical decision superseding the mandatory 30-island rule: continue the integrated research model (option A): retain local contact segments and independent volcanic sources as provisional research approximations and investigate causal mismatch between continental substrate and emergent relief in 06-A2-J. C3 remains the canonical executable generator until candidate adoption is explicitly approved. Prioritize inherited and interconnected submarine tectonic structures, plate environment and faults as causal sources of archipelago formation. Approximately 30 emergent islands is a recommended reference, not a minimum, quota or mandatory single-network capacity. Island count must be able to vary dynamically with island-count and archipelago-area parameters through causal generation. Do not force bodies, delete excess islands or fit geometry to a target count. Distinguish all emergent island bodies from landfall-eligible bodies and connected transport capacity. Independent origins remain possible; proximity alone is not ancestry. Other approved thresholds and technical stop rules remain unchanged unless separately authorized.
 
 Canonical design takes effect now; executable C3 admission remains historical until a versioned implementation is verified. Preserve historical generation/export hashes and old admission/retry/checkpoint semantics when explicitly requested; no silent reinterpretation of old checkpoints. The 30-island criterion must not cause rejection in the new policy, directly or indirectly through a disguised count gate. Audit existing archipelago existence, significance, capacity and connectivity checks; preserve independently justified gameplay/access requirements, do not silently waive other thresholds. Report conflicts requiring author decision.
-06-A2-J authorized; 06-A3 remains gated. [Plan](NEXT_ENGINEERING_MILESTONE.md).
+06-A2-J bounded study recorded. 06-A3 remains gated. [Plan](NEXT_ENGINEERING_MILESTONE.md).
 
 
-## Active 06-A2-J
+## Архив · Active 06-A2-J
 
 Option A confirmed; 06-B0 is a bounded policy workstream, not a replacement for mainland research. See NEXT_ENGINEERING_MILESTONE.md. C3 remains executable default; I provisional. The versioned policy is implemented and locally verified. Physical intent mapping awaits evidence.

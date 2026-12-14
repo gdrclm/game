@@ -1,5 +1,13 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
+## Переход и наследование · 14 декабря 2026
+
+- [x] [Принцип](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) и [аудит](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) с источниками, потребителями и границами повторного расчёта.
+- [x] [Ограниченная проверка](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) четырёх известных и двух дополнительных входов, исторического воспроизведения, реального подбора и несовместимости контрольных точек.
+- [x] [Контрпример](review/streams-adoption/reuse.json) передачи прежнего климата при изменённой исходной оси. Рабочий запуск не получает переданных стадий.
+- [ ] Проверить происхождение готового климата в отдельной ограниченной итерации. Не расширять до универсальной системы хранения.
+- [ ] [Решение автора](AUTHOR_REVIEW_QUEUE.md) о смене основной версии. До него C3. F8/F9 открыты, Phase 3 не начата.
+
 ## Phase 0 · [отдельный вывод потоков](FOUNDATION_PHASE_0_CAUSAL_STREAMS.md)
 
 - [x] Автор разрешил отдельную версию и исследование всех 13 осей.
@@ -7,9 +15,7 @@
 - [x] Проверка отдельной версии и исторического воспроизведения, импорта и checkpoint identity.
 - [x] Ограниченная проверка Phase 0–2; без исторической надстройки. [Задание](PHASE_0_CAUSAL_STREAMS_CODEX_PROMPT.md).
 
-- [ ] Отдельная авторская оценка смены версии. C3 остаётся основной.
-
-Current engineering work only. Past iterations and measurements are preserved in git and the linked reports. Updated 2026-12-13 after the bounded Phase 0–1 propagation checks.
+Последующие разделы сохраняют результаты и открытые вопросы прежних итераций. Они не запускают новые этапы.
 
 ## Causal Canon Propagation
 
@@ -22,7 +28,7 @@ Current engineering work only. Past iterations and measurements are preserved in
 - [x] Закреплены [авторские принципы](PATHS_CAUSAL_IDENTITY_FOUNDATION.md) и граница субъективных реакций будущих фаз.
 - [x] [Карта владельцев и восемь гипотез](PHASE_0_1_CAUSAL_IDENTITY_AUDIT.md). Проверены граница классификатора на допустимых профилях, фиксация потоков, региональный разлом и целевая изрезанность макроберега C3, графы и водные компоненты шести J.
 - [x] [Изоляция worldTone](FOUNDATION_PHASE_0_CAUSAL_ISOLATION.md) на двух входах. Три допустимых профиля, обычный и вынужденный вывод, числовое вмешательство и возврат, проверка искажений и перекрёстного чтения. [Повторяемый журнал](review/tone-isolation/results.json).
-- [x] Выявлена несовместимость старых миров и [истории подбора](review/tone-isolation/checkpoint.json) при скрытой смене подписи. До второго кандидата не переходили.
+- [x] Выявлена несовместимость старых миров и [истории подбора](review/tone-isolation/checkpoint.json) при скрытой смене подписи. В опыте изоляции тона ограничились первой попыткой.
 - [x] Явная версия проверена отдельно от исторического вывода и C3.
 - [ ] Не считать J принятым или вопрос общей провинции решённым. 06-A3 и Phase 3 не запущены. F8/F9 остаются открытыми.
 
@@ -252,8 +258,8 @@ AUTHOR, 2026-12-06: «Допустить обоснованный отказ 322
 
 - [x] Author selected A and superseded hard 30-island requirement.
 - [x] Audit count gates and version admission/retry/checkpoints.
-- [x] Define causal count/area parameter contract and focused replay.
-- [ ] Proceed to 06-B only after contract review. Experimental geology research continues in 06-A2-J; unresolved items retained.
+- [x] Document the count/area parameter boundary and focused replay. No physical mapping adopted.
+- [ ] Proceed to 06-B only after contract review. 06-A2-J evidence retained. Physical parameter mapping still pending.
 
 
 ## 06-A2-J

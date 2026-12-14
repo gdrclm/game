@@ -1,0 +1,297 @@
+{
+  "full": {
+    "retryPolicy": "measured-suitability-v1",
+    "algorithm": "uint32-weyl-9e3779b9-v1",
+    "admissionVersion": "geography-admission-v2",
+    "generationVersion": "worldgen-v1-causal-streams",
+    "requestedSeed": 42,
+    "streamVersion": "phase0-streams-v1",
+    "status": "cancelled",
+    "cursor": 5,
+    "effectiveSeed": null,
+    "seen": [
+      42,
+      2654435811,
+      1013904284,
+      3668340053,
+      2027808526
+    ],
+    "hash": "d62d731b677ff9825b9176f4cab10dc46eccff032daa16e21f189cb6ca9fd7e6",
+    "history": "aa25b6549f37cc4428b89c72329197425de0604e75b408fbe8d53627e1df4800",
+    "attempts": [
+      {
+        "seed": 42,
+        "strict": false,
+        "status": "retryable_gameplay",
+        "phase": "phase1",
+        "reasons": [
+          "connected_continental_support",
+          "archipelago"
+        ],
+        "decision": [
+          {
+            "id": "archipelagoSignificance",
+            "actual": 0,
+            "compared": 0,
+            "minimum": 0.3,
+            "sources": [
+              "archipelagoMacroZones",
+              "physicalCoastalTopology"
+            ],
+            "geographic": true
+          },
+          {
+            "id": "meanScore",
+            "actual": 0.4053,
+            "minimum": 0.55,
+            "sources": [
+              "validationReport.scores"
+            ],
+            "geographic": false
+          }
+        ],
+        "hash": "7c7c04370c1e0fe6007d7bab3f2a39d1adf0592076f23471839faa386063f299"
+      },
+      {
+        "seed": 2654435811,
+        "strict": false,
+        "status": "geographic",
+        "phase": "phase1",
+        "reasons": [
+          "continent_count",
+          "connected_continental_support"
+        ],
+        "hash": "01bfe65bafade9e2564e32a203385c60dacc0879cce0e03cd43904bdca1cdc0b"
+      },
+      {
+        "seed": 1013904284,
+        "strict": true,
+        "status": "geographic",
+        "reasons": [
+          "connected_continental_support"
+        ],
+        "hash": "b43772989467fc5603d5fed0586f1e91b362146a0470acd155670da96551d315"
+      },
+      {
+        "seed": 3668340053,
+        "strict": true,
+        "status": "geographic",
+        "reasons": [
+          "connected_continental_support"
+        ],
+        "hash": "6b232689ebed52830a8bf152aadbc1d63adc8b7341365e08bad25eeda2b15354"
+      },
+      {
+        "seed": 2027808526,
+        "strict": true,
+        "status": "geographic",
+        "reasons": [
+          "connected_continental_support"
+        ],
+        "hash": "09b0adcd9e77629b2aecad8efa0d368cca27afcd7262fde897ee59cc1f8c4ef3"
+      }
+    ]
+  },
+  "first": {
+    "retryPolicy": "measured-suitability-v1",
+    "algorithm": "uint32-weyl-9e3779b9-v1",
+    "admissionVersion": "geography-admission-v2",
+    "generationVersion": "worldgen-v1-causal-streams",
+    "requestedSeed": 42,
+    "streamVersion": "phase0-streams-v1",
+    "status": "cancelled",
+    "cursor": 1,
+    "effectiveSeed": null,
+    "seen": [
+      42
+    ],
+    "hash": "4679a1bf87a899573d7d14aabf94f07ac14eca32b070b8f2619d6c256fadd180",
+    "history": "a315c3a3bfbcc1f88591f32bacce0e29bdf657f617f6c8b8ee9fac0ea5630526",
+    "attempts": [
+      {
+        "seed": 42,
+        "strict": false,
+        "status": "retryable_gameplay",
+        "phase": "phase1",
+        "reasons": [
+          "connected_continental_support",
+          "archipelago"
+        ],
+        "decision": [
+          {
+            "id": "archipelagoSignificance",
+            "actual": 0,
+            "compared": 0,
+            "minimum": 0.3,
+            "sources": [
+              "archipelagoMacroZones",
+              "physicalCoastalTopology"
+            ],
+            "geographic": true
+          },
+          {
+            "id": "meanScore",
+            "actual": 0.4053,
+            "minimum": 0.55,
+            "sources": [
+              "validationReport.scores"
+            ],
+            "geographic": false
+          }
+        ],
+        "hash": "7c7c04370c1e0fe6007d7bab3f2a39d1adf0592076f23471839faa386063f299"
+      }
+    ]
+  },
+  "continued": {
+    "retryPolicy": "measured-suitability-v1",
+    "algorithm": "uint32-weyl-9e3779b9-v1",
+    "admissionVersion": "geography-admission-v2",
+    "generationVersion": "worldgen-v1-causal-streams",
+    "requestedSeed": 42,
+    "streamVersion": "phase0-streams-v1",
+    "status": "cancelled",
+    "cursor": 5,
+    "effectiveSeed": null,
+    "seen": [
+      2654435811,
+      1013904284,
+      3668340053,
+      2027808526
+    ],
+    "hash": "d62d731b677ff9825b9176f4cab10dc46eccff032daa16e21f189cb6ca9fd7e6",
+    "history": "aa25b6549f37cc4428b89c72329197425de0604e75b408fbe8d53627e1df4800",
+    "attempts": [
+      {
+        "seed": 42,
+        "strict": false,
+        "status": "retryable_gameplay",
+        "phase": "phase1",
+        "reasons": [
+          "connected_continental_support",
+          "archipelago"
+        ],
+        "decision": [
+          {
+            "id": "archipelagoSignificance",
+            "actual": 0,
+            "compared": 0,
+            "minimum": 0.3,
+            "sources": [
+              "archipelagoMacroZones",
+              "physicalCoastalTopology"
+            ],
+            "geographic": true
+          },
+          {
+            "id": "meanScore",
+            "actual": 0.4053,
+            "minimum": 0.55,
+            "sources": [
+              "validationReport.scores"
+            ],
+            "geographic": false
+          }
+        ],
+        "hash": "7c7c04370c1e0fe6007d7bab3f2a39d1adf0592076f23471839faa386063f299"
+      },
+      {
+        "seed": 2654435811,
+        "strict": false,
+        "status": "geographic",
+        "phase": "phase1",
+        "reasons": [
+          "continent_count",
+          "connected_continental_support"
+        ],
+        "hash": "01bfe65bafade9e2564e32a203385c60dacc0879cce0e03cd43904bdca1cdc0b"
+      },
+      {
+        "seed": 1013904284,
+        "strict": true,
+        "status": "geographic",
+        "reasons": [
+          "connected_continental_support"
+        ],
+        "hash": "b43772989467fc5603d5fed0586f1e91b362146a0470acd155670da96551d315"
+      },
+      {
+        "seed": 3668340053,
+        "strict": true,
+        "status": "geographic",
+        "reasons": [
+          "connected_continental_support"
+        ],
+        "hash": "6b232689ebed52830a8bf152aadbc1d63adc8b7341365e08bad25eeda2b15354"
+      },
+      {
+        "seed": 2027808526,
+        "strict": true,
+        "status": "geographic",
+        "reasons": [
+          "connected_continental_support"
+        ],
+        "hash": "09b0adcd9e77629b2aecad8efa0d368cca27afcd7262fde897ee59cc1f8c4ef3"
+      }
+    ]
+  },
+  "holdouts": [
+    {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-causal-streams",
+      "requestedSeed": 302201402,
+      "streamVersion": "phase0-streams-v1",
+      "status": "cancelled",
+      "cursor": 1,
+      "effectiveSeed": null,
+      "seen": [
+        302201402
+      ],
+      "hash": "2b45ca02a4685120316c88f30cc2e1333a3c10c3497d2b19a5695ef631d19bb5",
+      "history": "160784330b507f8b60e0b75b36795f0f2c27f8c0ee08be1d4fcaed96286758eb",
+      "attempts": [
+        {
+          "seed": 302201402,
+          "strict": false,
+          "status": "geographic",
+          "phase": "phase1",
+          "reasons": [
+            "continent_count",
+            "connected_continental_support"
+          ],
+          "hash": "bce50b7c9f0e6b4abf7ca5a11daa439e3a86a71593870d7d5c5e3f7f69004435"
+        }
+      ]
+    },
+    {
+      "retryPolicy": "measured-suitability-v1",
+      "algorithm": "uint32-weyl-9e3779b9-v1",
+      "admissionVersion": "geography-admission-v2",
+      "generationVersion": "worldgen-v1-causal-streams",
+      "requestedSeed": 1888564794,
+      "streamVersion": "phase0-streams-v1",
+      "status": "cancelled",
+      "cursor": 1,
+      "effectiveSeed": null,
+      "seen": [
+        1888564794
+      ],
+      "hash": "f201c2b73111ae724341392d3c883c0d1836ebe59ea5f4956e9de0590688abbb",
+      "history": "17e3468d5966f10d05bacf1c06db397c30b05b10ce21cc3d666e926fa6194d0c",
+      "attempts": [
+        {
+          "seed": 1888564794,
+          "strict": false,
+          "status": "geographic",
+          "phase": "phase1",
+          "reasons": [
+            "continent_count"
+          ],
+          "hash": "c403e9ac810f7690bd86e7cf6ffc1a31ddf8e515d8fc4142e02e4ba99279fc65"
+        }
+      ]
+    }
+  ]
+}
