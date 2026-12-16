@@ -135,6 +135,7 @@ if(mode==='pre'){
     const worldFile=require.resolve('../segmented/world.cjs');
     let world=once(fs.readFileSync(worldFile,'utf8'),"admissionVersion:'geography-admission-v1'",
             "admissionVersion:'geography-admission-v2'");
+    world=once(world,'/i/checks.json','/i/'+seed+'-checks.json');
     world=once(world,"const state=integrate(folder,i);",
         "const state=integrate(folder,i);require('node:child_process').execFileSync('python',["+
         JSON.stringify(path.join(__dirname,'fine.py'))+",folder,String(i)],{stdio:'inherit'});");

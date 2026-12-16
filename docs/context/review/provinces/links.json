@@ -1,0 +1,58 @@
+[
+ {
+  "seed": "2027808484",
+  "stream": "historical",
+  "verified": 1786,
+  "rejected": 5358,
+  "samePositionsJ": 0,
+  "samePositionsNull": 7
+ },
+ {
+  "seed": "1168653571",
+  "stream": "historical",
+  "verified": 1367,
+  "rejected": 4101,
+  "samePositionsJ": 0,
+  "samePositionsNull": 12
+ },
+ {
+  "seed": "1541067307",
+  "stream": "historical",
+  "verified": 2223,
+  "rejected": 6669,
+  "samePositionsJ": 0,
+  "samePositionsNull": 12
+ },
+ {
+  "seed": "2027109451",
+  "stream": "historical",
+  "verified": 1767,
+  "rejected": 5301,
+  "samePositionsJ": 0,
+  "samePositionsNull": 12
+ },
+ {
+  "seed": "64847321",
+  "stream": "historical",
+  "verified": 2048,
+  "rejected": 6144,
+  "samePositionsJ": 0,
+  "samePositionsNull": 6
+ },
+ {
+  "seed": "158928527",
+  "stream": "historical",
+  "verified": 2036,
+  "rejected": 6108,
+  "samePositionsJ": 0,
+  "samePositionsNull": 17
+ },
+ {
+  "seed": "2027808484",
+  "stream": "causal",
+  "verified": 1283,
+  "rejected": 3849,
+  "samePositionsJ": 0,
+  "samePositionsNull": 10
+ }
+]
