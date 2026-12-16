@@ -1,0 +1,61 @@
+{
+  "pulse": {
+    "turn": [
+      3,
+      5
+    ],
+    "branch": [
+      0.5,
+      0.5
+    ],
+    "exit": 1,
+    "ray": [
+      9,
+      8,
+      7,
+      6
+    ],
+    "receiver": 10,
+    "hash": "258aa0a8028c9138b085f12606ca73fb9d65f779f46f13a270b5a92542ec200a"
+  },
+  "grid": [
+    {
+      "dx": 1,
+      "dt": 0.5,
+      "variance": 4.0,
+      "hash": "bfef9fe5da3ba252bc5bd58edab5908d74895da35b044fc51b4203df7c407e0f"
+    },
+    {
+      "dx": 0.5,
+      "dt": 0.25,
+      "variance": 2.0,
+      "hash": "228b958a7186f41b255acbf4765b0024421ec99261c365e326e85ae2c0f54a57"
+    },
+    {
+      "dx": 0.25,
+      "dt": 0.125,
+      "variance": 1.0,
+      "hash": "8066363c3f132b76fa9b9db8495c5b250f3a19318a4287d1d1baa7571b576ea3"
+    }
+  ],
+  "time": [
+    {
+      "dx": 1,
+      "dt": 1,
+      "variance": 0.0,
+      "hash": "b3e156d5088be6370393c1cee5a7361ca746c1a5a458245eade550d8c854b580"
+    },
+    {
+      "dx": 1,
+      "dt": 0.5,
+      "variance": 4.0,
+      "hash": "bfef9fe5da3ba252bc5bd58edab5908d74895da35b044fc51b4203df7c407e0f"
+    },
+    {
+      "dx": 1,
+      "dt": 0.25,
+      "variance": 6.0,
+      "hash": "fb66f3e8fe7fec568f3d405701e9e9a2c50eb5f7ec855ebe2b9a07ede653b5de"
+    }
+  ]
+}
