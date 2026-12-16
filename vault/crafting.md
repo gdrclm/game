@@ -6,12 +6,12 @@
 
 ## Код и ориентиры
 
-- `js/crafting/component-registry.js` · getMerchantInterestForInventoryItemId / matchesMerchantInterest
-- `js/crafting/compression-runtime.js` · evaluateCompressionForSourceItem / compressSourceItem
-- `js/crafting/container-registry.js` · isContainerItem / getFillTargetStateId
-- `js/crafting/craft-balance-runtime.js` · buildCraftTreeBalanceAudit / validateCraftTreeBalance
-- `js/crafting/crafting-runtime.js` · unlockRecipe / unlockStation
-- `js/crafting/island-need-profile.js` · expandNeedBucket / getExpandedNeedWindow
-- `js/crafting/recipe-registry.js` · getRecipesForIsland / getRecipesByResultId
-- `js/crafting/resource-registry.js` · getTerrainGatherLegacyItemIds / getLegacyTerrainGatherItemIds
-- `js/crafting/station-runtime.js` · resolveAvailableStations / getActiveStationContext
+- [[code/js/crafting/component-registry|crafting/component-registry.js]] · `js/crafting/component-registry.js` · getMerchantInterestForInventoryItemId / matchesMerchantInterest
+- [[code/js/crafting/compression-runtime|crafting/compression-runtime.js]] · `js/crafting/compression-runtime.js` · evaluateCompressionForSourceItem / compressSourceItem
+- [[code/js/crafting/container-registry|crafting/container-registry.js]] · `js/crafting/container-registry.js` · isContainerItem / getFillTargetStateId
+- [[code/js/crafting/craft-balance-runtime|crafting/craft-balance-runtime.js]] · `js/crafting/craft-balance-runtime.js` · buildCraftTreeBalanceAudit / validateCraftTreeBalance
+- [[code/js/crafting/crafting-runtime|crafting/crafting-runtime.js]] · `js/crafting/crafting-runtime.js` · unlockRecipe / unlockStation
+- [[code/js/crafting/island-need-profile|crafting/island-need-profile.js]] · `js/crafting/island-need-profile.js` · expandNeedBucket / getExpandedNeedWindow
+- [[code/js/crafting/recipe-registry|crafting/recipe-registry.js]] · `js/crafting/recipe-registry.js` · getRecipesForIsland / getRecipesByResultId
+- [[code/js/crafting/resource-registry|crafting/resource-registry.js]] · `js/crafting/resource-registry.js` · getTerrainGatherLegacyItemIds / getLegacyTerrainGatherItemIds
+- [[code/js/crafting/station-runtime|crafting/station-runtime.js]] · `js/crafting/station-runtime.js` · resolveAvailableStations / getActiveStationContext

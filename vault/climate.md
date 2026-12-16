@@ -6,13 +6,13 @@
 
 ## Код и ориентиры
 
-- `js/worldgen/macro/biome-envelope-helper.js` · getBiomeEnvelopeClassificationContract / getBiomeEnvelopeHelperDescriptor
-- `js/worldgen/macro/climate-envelope-generator.js` · generateWetnessField / generateRainShadowEffect
-- `js/worldgen/macro/climate-pressure-generator.js` · generateClimatePressure
-- `js/worldgen/macro/environmental-coverage.js` · buildEnvironmentalCoverage / validateEnvironmentalCoverage
-- `js/worldgen/macro/final-drainage.js` · routeSurfaceDrainage / buildFinalDrainage
-- `js/worldgen/macro/hydrosphere-generator.js` · createHydrospherePipeline / generateHydrosphere
-- `js/worldgen/macro/local-water.js` · validRetentionToSurfaceWater / validateDrainageCoverage
-- `js/worldgen/macro/marine-carving-generator.js` · getCoastJaggednessControlledLandWaterMaskFieldContract / getCoastJaggednessControlSummaryContract
-- `js/worldgen/macro/marine-climate-source.js` · validMarineClimateRecord / validateMarineClimateSources
-- `js/worldgen/macro/river-system-generator.js` · generateHydrologyDebugExport / generateRiverSystem
+- [[code/js/worldgen/macro/biome-envelope-helper|worldgen/macro/biome-envelope-helper.js]] · `js/worldgen/macro/biome-envelope-helper.js` · getBiomeEnvelopeClassificationContract / getBiomeEnvelopeHelperDescriptor
+- [[code/js/worldgen/macro/climate-envelope-generator|worldgen/macro/climate-envelope-generator.js]] · `js/worldgen/macro/climate-envelope-generator.js` · generateWetnessField / generateRainShadowEffect
+- [[code/js/worldgen/macro/climate-pressure-generator|worldgen/macro/climate-pressure-generator.js]] · `js/worldgen/macro/climate-pressure-generator.js` · generateClimatePressure
+- [[code/js/worldgen/macro/environmental-coverage|worldgen/macro/environmental-coverage.js]] · `js/worldgen/macro/environmental-coverage.js` · buildEnvironmentalCoverage / validateEnvironmentalCoverage
+- [[code/js/worldgen/macro/final-drainage|worldgen/macro/final-drainage.js]] · `js/worldgen/macro/final-drainage.js` · routeSurfaceDrainage / buildFinalDrainage
+- [[code/js/worldgen/macro/hydrosphere-generator|worldgen/macro/hydrosphere-generator.js]] · `js/worldgen/macro/hydrosphere-generator.js` · createHydrospherePipeline / generateHydrosphere
+- [[code/js/worldgen/macro/local-water|worldgen/macro/local-water.js]] · `js/worldgen/macro/local-water.js` · validRetentionToSurfaceWater / validateDrainageCoverage
+- [[code/js/worldgen/macro/marine-carving-generator|worldgen/macro/marine-carving-generator.js]] · `js/worldgen/macro/marine-carving-generator.js` · getCoastJaggednessControlledLandWaterMaskFieldContract / getCoastJaggednessControlSummaryContract
+- [[code/js/worldgen/macro/marine-climate-source|worldgen/macro/marine-climate-source.js]] · `js/worldgen/macro/marine-climate-source.js` · validMarineClimateRecord / validateMarineClimateSources
+- [[code/js/worldgen/macro/river-system-generator|worldgen/macro/river-system-generator.js]] · `js/worldgen/macro/river-system-generator.js` · generateHydrologyDebugExport / generateRiverSystem

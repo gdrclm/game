@@ -6,6 +6,6 @@
 
 ## Код и ориентиры
 
-- `js/game-state.js` · stateSchema
-- `js/state/game-state-schema.js` · createInitialState / normalizeState
-- `js/state/save-load.js` · loadFromStorage / clearStorage
+- [[code/js/game-state|game-state.js]] · `js/game-state.js` · stateSchema
+- [[code/js/state/game-state-schema|state/game-state-schema.js]] · `js/state/game-state-schema.js` · createInitialState / normalizeState
+- [[code/js/state/save-load|state/save-load.js]] · `js/state/save-load.js` · loadFromStorage / clearStorage

@@ -6,4 +6,4 @@
 
 ## Код и ориентиры
 
-- `js/events/game-events.js` · emitStationUsed / emitRecipeUnlocked
+- [[code/js/events/game-events|events/game-events.js]] · `js/events/game-events.js` · emitStationUsed / emitRecipeUnlocked

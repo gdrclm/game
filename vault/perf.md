@@ -6,4 +6,4 @@
 
 ## Код и ориентиры
 
-- `js/perf/runtime-profiler.js` · runBaseline / setEnabled
+- [[code/js/perf/runtime-profiler|perf/runtime-profiler.js]] · `js/perf/runtime-profiler.js` · runBaseline / setEnabled

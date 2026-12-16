@@ -6,6 +6,6 @@
 
 ## Код и ориентиры
 
-- `js/interaction-system.js` · router / spawns
-- `js/interactions/interaction-router.js` · resolveHouseClickTarget / resolveClickTarget
-- `js/interactions/world-spawn-runtime.js` · replaceGroundItemAtWorld / removeInteraction
+- [[code/js/interaction-system|interaction-system.js]] · `js/interaction-system.js` · router / spawns
+- [[code/js/interactions/interaction-router|interactions/interaction-router.js]] · `js/interactions/interaction-router.js` · resolveHouseClickTarget / resolveClickTarget
+- [[code/js/interactions/world-spawn-runtime|interactions/world-spawn-runtime.js]] · `js/interactions/world-spawn-runtime.js` · replaceGroundItemAtWorld / removeInteraction

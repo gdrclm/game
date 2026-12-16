@@ -6,14 +6,14 @@
 
 ## Код и ориентиры
 
-- `js/worldgen/macro/continental-cohesion-analyzer.js` · getContinentalCohesionOutputContract / analyzeContinentalCohesion
-- `js/worldgen/macro/continental-crust.js` · evaluateContinentalCrust / validateContinentalCrust
-- `js/worldgen/macro/continental-shoreline.js` · inspectLevel / resolveSupportedChain
-- `js/worldgen/macro/crust-relief-response.js` · describeCrustReliefResponse / validateCrustReliefResponse
-- `js/worldgen/macro/final-terrain.js` · oceanForm / buildFinalTerrain
-- `js/worldgen/macro/finite-contact.js` · finiteContactWeight / primitive
-- `js/worldgen/macro/hotspot-drift-trace.js` · bendHotspotTrack
-- `js/worldgen/macro/independent-water-datum.js` · visit / buildIndependentShoreline
-- `js/worldgen/macro/offshore-elevation.js` · raiseOffshoreHotspotChain / depositInheritedHotspotChain
-- `js/worldgen/macro/relief-elevation-generator.js` · generateReliefElevation / getReliefElevationGeneratorDescriptor
-- `js/worldgen/macro/tectonic-skeleton-generator.js` · generateContactDeformationTectonicSkeleton / getTectonicSkeletonGeneratorDescriptor
+- [[code/js/worldgen/macro/continental-cohesion-analyzer|worldgen/macro/continental-cohesion-analyzer.js]] · `js/worldgen/macro/continental-cohesion-analyzer.js` · getContinentalCohesionOutputContract / analyzeContinentalCohesion
+- [[code/js/worldgen/macro/continental-crust|worldgen/macro/continental-crust.js]] · `js/worldgen/macro/continental-crust.js` · evaluateContinentalCrust / validateContinentalCrust
+- [[code/js/worldgen/macro/continental-shoreline|worldgen/macro/continental-shoreline.js]] · `js/worldgen/macro/continental-shoreline.js` · inspectLevel / resolveSupportedChain
+- [[code/js/worldgen/macro/crust-relief-response|worldgen/macro/crust-relief-response.js]] · `js/worldgen/macro/crust-relief-response.js` · describeCrustReliefResponse / validateCrustReliefResponse
+- [[code/js/worldgen/macro/final-terrain|worldgen/macro/final-terrain.js]] · `js/worldgen/macro/final-terrain.js` · oceanForm / buildFinalTerrain
+- [[code/js/worldgen/macro/finite-contact|worldgen/macro/finite-contact.js]] · `js/worldgen/macro/finite-contact.js` · finiteContactWeight / primitive
+- [[code/js/worldgen/macro/hotspot-drift-trace|worldgen/macro/hotspot-drift-trace.js]] · `js/worldgen/macro/hotspot-drift-trace.js` · bendHotspotTrack
+- [[code/js/worldgen/macro/independent-water-datum|worldgen/macro/independent-water-datum.js]] · `js/worldgen/macro/independent-water-datum.js` · visit / buildIndependentShoreline
+- [[code/js/worldgen/macro/offshore-elevation|worldgen/macro/offshore-elevation.js]] · `js/worldgen/macro/offshore-elevation.js` · raiseOffshoreHotspotChain / depositInheritedHotspotChain
+- [[code/js/worldgen/macro/relief-elevation-generator|worldgen/macro/relief-elevation-generator.js]] · `js/worldgen/macro/relief-elevation-generator.js` · generateReliefElevation / getReliefElevationGeneratorDescriptor
+- [[code/js/worldgen/macro/tectonic-skeleton-generator|worldgen/macro/tectonic-skeleton-generator.js]] · `js/worldgen/macro/tectonic-skeleton-generator.js` · generateContactDeformationTectonicSkeleton / getTectonicSkeletonGeneratorDescriptor

@@ -6,11 +6,11 @@
 
 ## Код и ориентиры
 
-- `js/worldgen/macro/archipelago-significance-generator.js` · getArchipelagoSignificanceOutputContract / generateArchipelagoSignificance
-- `js/worldgen/macro/regional-archipelago-islands.js` · extractRegionalArchipelagoIslands / validateRegionalIslandSurface
-- `js/worldgen/macro/regional-archipelago-surface.js` · buildVentRaster / buildRegionalArchipelagoSurface
-- `js/worldgen/macro/regional-archipelago-water.js` · measureRegionalCarrierCapacity / measureRegionalIslandEligibility
-- `js/worldgen/macro/regional-archipelago.js` · bindRegionalArchipelago / validateRegionalArchipelago
-- `js/worldgen/macro/regional-island-environment.js` · countIslandSeaLinks / validateRegionalIslandEnvironment
-- `js/worldgen/macro/regional-island-terrain.js` · measureIslandPhysicalSetting / validateIslandPhysicalSetting
-- `js/worldgen/macro/regional-water-projection.js` · crossesWater / allowsRegionalWaterStep
+- [[code/js/worldgen/macro/archipelago-significance-generator|worldgen/macro/archipelago-significance-generator.js]] · `js/worldgen/macro/archipelago-significance-generator.js` · getArchipelagoSignificanceOutputContract / generateArchipelagoSignificance
+- [[code/js/worldgen/macro/regional-archipelago-islands|worldgen/macro/regional-archipelago-islands.js]] · `js/worldgen/macro/regional-archipelago-islands.js` · extractRegionalArchipelagoIslands / validateRegionalIslandSurface
+- [[code/js/worldgen/macro/regional-archipelago-surface|worldgen/macro/regional-archipelago-surface.js]] · `js/worldgen/macro/regional-archipelago-surface.js` · buildVentRaster / buildRegionalArchipelagoSurface
+- [[code/js/worldgen/macro/regional-archipelago-water|worldgen/macro/regional-archipelago-water.js]] · `js/worldgen/macro/regional-archipelago-water.js` · measureRegionalCarrierCapacity / measureRegionalIslandEligibility
+- [[code/js/worldgen/macro/regional-archipelago|worldgen/macro/regional-archipelago.js]] · `js/worldgen/macro/regional-archipelago.js` · bindRegionalArchipelago / validateRegionalArchipelago
+- [[code/js/worldgen/macro/regional-island-environment|worldgen/macro/regional-island-environment.js]] · `js/worldgen/macro/regional-island-environment.js` · countIslandSeaLinks / validateRegionalIslandEnvironment
+- [[code/js/worldgen/macro/regional-island-terrain|worldgen/macro/regional-island-terrain.js]] · `js/worldgen/macro/regional-island-terrain.js` · measureIslandPhysicalSetting / validateIslandPhysicalSetting
+- [[code/js/worldgen/macro/regional-water-projection|worldgen/macro/regional-water-projection.js]] · `js/worldgen/macro/regional-water-projection.js` · crossesWater / allowsRegionalWaterStep

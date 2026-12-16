@@ -6,12 +6,12 @@
 
 ## Код и ориентиры
 
-- `js/effects-system.js` · getActiveEffects / clearAllEffects
-- `js/render/camera-system.js` · getZoom / setZoom
-- `js/render/chunk-renderer.js` · drawChunkLayers / drawChunk
-- `js/render/debug-renderer.js` · drawCraftAvailabilityChip / drawDebugOverlay
-- `js/render/effect-renderer.js` · drawRewardFloat / drawEffects
-- `js/render/entity-renderer.js` · drawWorldOverlays / drawSceneEntities
-- `js/render/interaction-renderer.js` · drawInteractionList / drawInteractions
-- `js/render/player-renderer.js` · drawPlayer / resetFacing
-- `js/render/scene-renderer.js` · stopCameraAnimation / settleCameraOnPlayer
+- [[code/js/effects-system|effects-system.js]] · `js/effects-system.js` · getActiveEffects / clearAllEffects
+- [[code/js/render/camera-system|render/camera-system.js]] · `js/render/camera-system.js` · getZoom / setZoom
+- [[code/js/render/chunk-renderer|render/chunk-renderer.js]] · `js/render/chunk-renderer.js` · drawChunkLayers / drawChunk
+- [[code/js/render/debug-renderer|render/debug-renderer.js]] · `js/render/debug-renderer.js` · drawCraftAvailabilityChip / drawDebugOverlay
+- [[code/js/render/effect-renderer|render/effect-renderer.js]] · `js/render/effect-renderer.js` · drawRewardFloat / drawEffects
+- [[code/js/render/entity-renderer|render/entity-renderer.js]] · `js/render/entity-renderer.js` · drawWorldOverlays / drawSceneEntities
+- [[code/js/render/interaction-renderer|render/interaction-renderer.js]] · `js/render/interaction-renderer.js` · drawInteractionList / drawInteractions
+- [[code/js/render/player-renderer|render/player-renderer.js]] · `js/render/player-renderer.js` · drawPlayer / resetFacing
+- [[code/js/render/scene-renderer|render/scene-renderer.js]] · `js/render/scene-renderer.js` · stopCameraAnimation / settleCameraOnPlayer

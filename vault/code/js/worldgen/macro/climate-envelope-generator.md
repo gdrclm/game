@@ -1,0 +1,19 @@
+# climate-envelope-generator.js
+
+Код — `js/worldgen/macro/climate-envelope-generator.js` · загрузка через `index.html`
+Раздел — [[climate]]
+
+## Точки входа
+`worldgenMacro.getClimateEnvelopeGeneratorDescriptor`, `worldgenMacro.describeIsolatedInlandWater`, `worldgenMacro.generateClimateEnvelope`, `worldgenMacro.getClimateEnvelopeInputContract`, `worldgenMacro.getClimateEnvelopeOutputContract`, `worldgenMacro.getLatitudeBandBaselineFieldContract`, `worldgenMacro.getPrevailingWindFieldContract`, `worldgenMacro.getHumidityTransportFieldContract`, `worldgenMacro.getTemperatureColdLoadFieldContract`, `worldgenMacro.getStormCorridorFieldContract` и ещё 27
+
+## Читает
+- [[code/js/worldgen/macro/shared|worldgen/macro/shared.js]] · `worldgenMacro.phaseVersion`, `worldgenMacro.normalizeSeed`, `worldgenMacro.phaseId` и ещё 2
+- [[code/js/worldgen/macro/deterministic-rng|worldgen/macro/deterministic-rng.js]] · `worldgenMacro.buildMacroSubSeedNamespace`, `worldgenMacro.deriveMacroSubSeed`
+- [[code/js/worldgen/macro/region-contracts|worldgen/macro/region-contracts.js]] · `worldgenMacro.createClimateBandRecordSkeleton`, `worldgenMacro.assertClimateBandRecord`
+- [[code/js/worldgen/macro/biome-envelope-helper|worldgen/macro/biome-envelope-helper.js]] · `worldgenMacro.generateBiomeEnvelopeClassification`
+
+## Где используется
+- [[code/js/worldgen/macro/physical/generators/index|worldgen/macro/physical/generators/index.js]] · `worldgenMacro.getClimateEnvelopeGeneratorDescriptor`, `worldgenMacro.generateClimateEnvelope`
+- [[code/js/worldgen/macro/macro-geography-package-builder|worldgen/macro/macro-geography-package-builder.js]] · `worldgenMacro.describeIsolatedInlandWater`
+
+Неоднозначные имена — `worldgenMacro.buildFieldDebugArtifact`.

@@ -6,20 +6,20 @@
 
 ## Код и ориентиры
 
-- `js/worldgen/phase2/binding/index.js` · assertPhase2RecordBindingLayer / bindMacroRouteCarriers
-- `js/worldgen/phase2/contracts/index.js` · getRhythmSynthesizedSchemaContract / getPhase2ContractExportIndex
-- `js/worldgen/phase2/debug/index.js` · createPhase2RecordProfileCollectionSnapshot / getPhase2DebugSnapshotScaffoldDescriptor
-- `js/worldgen/phase2/deterministic-rng.js` · createRng / createChildRng
-- `js/worldgen/phase2/environmental-context.js` · landWeightedPressure / interpretRegionalIslandEnvironment
-- `js/worldgen/phase2/export/index.js` · getValidationBlockingSnapshot / createPhase2ExportEnvelopeShell
-- `js/worldgen/phase2/index.js` · getPhase2SkeletonStatus / getPhase2PublicApi
-- `js/worldgen/phase2/intake/index.js` · assertPhase2InputBundle / getPhase2RequiredMacroRootRecordKeys
-- `js/worldgen/phase2/normalization.js` · getPhase2FieldNormalizationLayerDescriptor / getPhase2NormalizationModuleStub
-- `js/worldgen/phase2/orchestration/index.js` · restampPackagesFromReport / createPhase2Engine
-- `js/worldgen/phase2/pressure/index.js` · createPressureSynthesis / getPhase2PressureModuleStub
-- `js/worldgen/phase2/rebalance/index.js` · createPhase2SelectiveRebalancePlanSkeleton / createPhase2SelectiveRebalanceShell
-- `js/worldgen/phase2/recovery/index.js` · getPhase2RecoveryModuleStub
-- `js/worldgen/phase2/rhythm/index.js` · createEnvironmentalRhythmSynthesis / getPhase2RhythmModuleStub
-- `js/worldgen/phase2/summaries/index.js` · createPhase2SummaryGeneratorScaffold / getPhase2SummaryModuleStub
-- `js/worldgen/phase2/tests/index.js` · runPhase2TestHarness / getPhase2TestsModuleStub
-- `js/worldgen/phase2/validation/index.js` · createPhase2ValidationOrchestrationShell / getPhase2ValidationReportHelpersDescriptor
+- [[code/js/worldgen/phase2/binding/index|worldgen/phase2/binding/index.js]] · `js/worldgen/phase2/binding/index.js` · assertPhase2RecordBindingLayer / bindMacroRouteCarriers
+- [[code/js/worldgen/phase2/contracts/index|worldgen/phase2/contracts/index.js]] · `js/worldgen/phase2/contracts/index.js` · getRhythmSynthesizedSchemaContract / getPhase2ContractExportIndex
+- [[code/js/worldgen/phase2/debug/index|worldgen/phase2/debug/index.js]] · `js/worldgen/phase2/debug/index.js` · createPhase2RecordProfileCollectionSnapshot / getPhase2DebugSnapshotScaffoldDescriptor
+- [[code/js/worldgen/phase2/deterministic-rng|worldgen/phase2/deterministic-rng.js]] · `js/worldgen/phase2/deterministic-rng.js` · createRng / createChildRng
+- [[code/js/worldgen/phase2/environmental-context|worldgen/phase2/environmental-context.js]] · `js/worldgen/phase2/environmental-context.js` · landWeightedPressure / interpretRegionalIslandEnvironment
+- [[code/js/worldgen/phase2/export/index|worldgen/phase2/export/index.js]] · `js/worldgen/phase2/export/index.js` · getValidationBlockingSnapshot / createPhase2ExportEnvelopeShell
+- [[code/js/worldgen/phase2/index|worldgen/phase2/index.js]] · `js/worldgen/phase2/index.js` · getPhase2SkeletonStatus / getPhase2PublicApi
+- [[code/js/worldgen/phase2/intake/index|worldgen/phase2/intake/index.js]] · `js/worldgen/phase2/intake/index.js` · assertPhase2InputBundle / getPhase2RequiredMacroRootRecordKeys
+- [[code/js/worldgen/phase2/normalization|worldgen/phase2/normalization.js]] · `js/worldgen/phase2/normalization.js` · getPhase2FieldNormalizationLayerDescriptor / getPhase2NormalizationModuleStub
+- [[code/js/worldgen/phase2/orchestration/index|worldgen/phase2/orchestration/index.js]] · `js/worldgen/phase2/orchestration/index.js` · restampPackagesFromReport / createPhase2Engine
+- [[code/js/worldgen/phase2/pressure/index|worldgen/phase2/pressure/index.js]] · `js/worldgen/phase2/pressure/index.js` · createPressureSynthesis / getPhase2PressureModuleStub
+- [[code/js/worldgen/phase2/rebalance/index|worldgen/phase2/rebalance/index.js]] · `js/worldgen/phase2/rebalance/index.js` · createPhase2SelectiveRebalancePlanSkeleton / createPhase2SelectiveRebalanceShell
+- [[code/js/worldgen/phase2/recovery/index|worldgen/phase2/recovery/index.js]] · `js/worldgen/phase2/recovery/index.js` · getPhase2RecoveryModuleStub
+- [[code/js/worldgen/phase2/rhythm/index|worldgen/phase2/rhythm/index.js]] · `js/worldgen/phase2/rhythm/index.js` · createEnvironmentalRhythmSynthesis / getPhase2RhythmModuleStub
+- [[code/js/worldgen/phase2/summaries/index|worldgen/phase2/summaries/index.js]] · `js/worldgen/phase2/summaries/index.js` · createPhase2SummaryGeneratorScaffold / getPhase2SummaryModuleStub
+- [[code/js/worldgen/phase2/tests/index|worldgen/phase2/tests/index.js]] · `js/worldgen/phase2/tests/index.js` · runPhase2TestHarness / getPhase2TestsModuleStub
+- [[code/js/worldgen/phase2/validation/index|worldgen/phase2/validation/index.js]] · `js/worldgen/phase2/validation/index.js` · createPhase2ValidationOrchestrationShell / getPhase2ValidationReportHelpersDescriptor

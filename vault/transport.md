@@ -6,15 +6,15 @@
 
 ## Код и ориентиры
 
-- `js/worldgen/macro/chokepoint-analyzer.js` · getChokepointOutputContract / analyzeChokepoints
-- `js/worldgen/macro/coastal-access-topology.js` · findApproachShorelines / buildCoastalAccessTopology
-- `js/worldgen/macro/coastal-opportunity-analyzer.js` · buildCoastalOpportunityAnalysisPlan / analyzeCoastalOpportunity
-- `js/worldgen/macro/connectivity-graph-builder.js` · resolvePhysicalCoastalTopology / buildConnectivityGraph
-- `js/worldgen/macro/flow-route-analyzer.js` · analyzeFlowRoutes
-- `js/worldgen/macro/isolation-periphery-analyzer.js` · getIsolationPeripheryOutputContract / analyzeIsolationPeriphery
-- `js/worldgen/macro/marine-passage-geometry.js` · buildIslandPassageSections / buildCoastalInletSections
-- `js/worldgen/macro/marine-route-geometry.js` · validateMarineRouteGeometry / validLeg
-- `js/worldgen/macro/regional-passage-geometry.js` · firstBank / survey
-- `js/worldgen/macro/stitched-marine-survey.js` · measure / surveyStitchedMarineGeometry
-- `js/worldgen/macro/stitched-water-grid.js` · trace / readPath
-- `js/worldgen/macro/strategic-region-synthesizer.js` · getStrategicRegionOutputContract / synthesizeStrategicRegions
+- [[code/js/worldgen/macro/chokepoint-analyzer|worldgen/macro/chokepoint-analyzer.js]] · `js/worldgen/macro/chokepoint-analyzer.js` · getChokepointOutputContract / analyzeChokepoints
+- [[code/js/worldgen/macro/coastal-access-topology|worldgen/macro/coastal-access-topology.js]] · `js/worldgen/macro/coastal-access-topology.js` · findApproachShorelines / buildCoastalAccessTopology
+- [[code/js/worldgen/macro/coastal-opportunity-analyzer|worldgen/macro/coastal-opportunity-analyzer.js]] · `js/worldgen/macro/coastal-opportunity-analyzer.js` · buildCoastalOpportunityAnalysisPlan / analyzeCoastalOpportunity
+- [[code/js/worldgen/macro/connectivity-graph-builder|worldgen/macro/connectivity-graph-builder.js]] · `js/worldgen/macro/connectivity-graph-builder.js` · resolvePhysicalCoastalTopology / buildConnectivityGraph
+- [[code/js/worldgen/macro/flow-route-analyzer|worldgen/macro/flow-route-analyzer.js]] · `js/worldgen/macro/flow-route-analyzer.js` · analyzeFlowRoutes
+- [[code/js/worldgen/macro/isolation-periphery-analyzer|worldgen/macro/isolation-periphery-analyzer.js]] · `js/worldgen/macro/isolation-periphery-analyzer.js` · getIsolationPeripheryOutputContract / analyzeIsolationPeriphery
+- [[code/js/worldgen/macro/marine-passage-geometry|worldgen/macro/marine-passage-geometry.js]] · `js/worldgen/macro/marine-passage-geometry.js` · buildIslandPassageSections / buildCoastalInletSections
+- [[code/js/worldgen/macro/marine-route-geometry|worldgen/macro/marine-route-geometry.js]] · `js/worldgen/macro/marine-route-geometry.js` · validateMarineRouteGeometry / validLeg
+- [[code/js/worldgen/macro/regional-passage-geometry|worldgen/macro/regional-passage-geometry.js]] · `js/worldgen/macro/regional-passage-geometry.js` · firstBank / survey
+- [[code/js/worldgen/macro/stitched-marine-survey|worldgen/macro/stitched-marine-survey.js]] · `js/worldgen/macro/stitched-marine-survey.js` · measure / surveyStitchedMarineGeometry
+- [[code/js/worldgen/macro/stitched-water-grid|worldgen/macro/stitched-water-grid.js]] · `js/worldgen/macro/stitched-water-grid.js` · trace / readPath
+- [[code/js/worldgen/macro/strategic-region-synthesizer|worldgen/macro/strategic-region-synthesizer.js]] · `js/worldgen/macro/strategic-region-synthesizer.js` · getStrategicRegionOutputContract / synthesizeStrategicRegions

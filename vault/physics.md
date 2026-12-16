@@ -6,5 +6,5 @@
 
 ## Код и ориентиры
 
-- `js/movement.js` · checkChunkLoading / unloadDistantChunks
-- `js/pathfinding.js` · createSingleQueryTileInfoAccessor / canTraverseWorldStep
+- [[code/js/movement|movement.js]] · `js/movement.js` · checkChunkLoading / unloadDistantChunks
+- [[code/js/pathfinding|pathfinding.js]] · `js/pathfinding.js` · createSingleQueryTileInfoAccessor / canTraverseWorldStep

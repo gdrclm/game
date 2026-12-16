@@ -6,6 +6,6 @@
 
 ## Код и ориентиры
 
-- `js/world-system.js` · world
-- `js/world/chunk-store.js` · storeChunk / unloadChunk
-- `js/world/tile-query.js` · getTileInfo / updatePlayerContext
+- [[code/js/world-system|world-system.js]] · `js/world-system.js` · world
+- [[code/js/world/chunk-store|world/chunk-store.js]] · `js/world/chunk-store.js` · storeChunk / unloadChunk
+- [[code/js/world/tile-query|world/tile-query.js]] · `js/world/tile-query.js` · getTileInfo / updatePlayerContext

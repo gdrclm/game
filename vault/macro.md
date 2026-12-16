@@ -6,26 +6,26 @@
 
 ## Код и ориентиры
 
-- `js/worldgen/macro/contracts.js` · validateMacroGeographyPackage / assertMacroGeographyPackage
-- `js/worldgen/macro/debug/index.js` · buildFieldDebugArtifact / buildDebugArtifactBundle
-- `js/worldgen/macro/deterministic-rng.js` · createRng / createChildRng
-- `js/worldgen/macro/index.js` · getMacroEntryPoints
-- `js/worldgen/macro/macro-geography-generator.js` · generateMacroGeographyPackage / getMacroGenerationScaffoldStatus
-- `js/worldgen/macro/macro-geography-package-builder.js` · getMacroGeographyPackageBuilderInputContract / getMacroGeographyPackageBuilderOutputContract
-- `js/worldgen/macro/macro-layer/analyzers/index.js` · freezeValue / getMacroLayerAnalyzerEntryPoints
-- `js/worldgen/macro/macro-layer/contracts/index.js` · freezeValue / getMacroLayerContractEntryPoints
-- `js/worldgen/macro/macro-layer/debug/index.js` · freezeValue / getMacroLayerDebugEntryPoints
-- `js/worldgen/macro/macro-layer/index.js` · freezeValue / getMacroLayerEntryPoints
-- `js/worldgen/macro/macro-seed-profile.js` · buildMacroSeedProfileDebugExport / getMacroSeedProfileContract
-- `js/worldgen/macro/macro-types.js` · getMacroTypeRegistries / getMacroTypesApi
-- `js/worldgen/macro/macro-validation-and-rebalance.js` · getMacroValidationAndRebalanceOutputContract / validateAndRebalanceMacroWorld
-- `js/worldgen/macro/master-constraints-intake.js` · intakeMasterConstraints
-- `js/worldgen/macro/orchestration/index.js` · freezeValue / getPhysicalMacroOrchestrationEntryPoints
-- `js/worldgen/macro/physical/contracts/index.js` · freezeValue / getPhysicalContractEntryPoints
-- `js/worldgen/macro/physical/debug/index.js` · freezeValue / getPhysicalDebugEntryPoints
-- `js/worldgen/macro/physical/generators/index.js` · freezeValue / getPhysicalGeneratorEntryPoints
-- `js/worldgen/macro/physical/index.js` · freezeValue / getPhysicalLayerEntryPoints
-- `js/worldgen/macro/region-contracts.js` · assertMacroRouteRecord / assertStrategicRegionRecord
-- `js/worldgen/macro/seed-constraint-bounds.js` · createDefaultPhase1SeedConstraints / normalizePhase1SeedConstraints
-- `js/worldgen/macro/shared.js` · getPipelineStepDescriptors / getExpectedPipelineStepIds
-- `js/worldgen/macro/validation-report-builder.js` · buildMacroValidationReport
+- [[code/js/worldgen/macro/contracts|worldgen/macro/contracts.js]] · `js/worldgen/macro/contracts.js` · validateMacroGeographyPackage / assertMacroGeographyPackage
+- [[code/js/worldgen/macro/debug/index|worldgen/macro/debug/index.js]] · `js/worldgen/macro/debug/index.js` · buildFieldDebugArtifact / buildDebugArtifactBundle
+- [[code/js/worldgen/macro/deterministic-rng|worldgen/macro/deterministic-rng.js]] · `js/worldgen/macro/deterministic-rng.js` · createRng / createChildRng
+- [[code/js/worldgen/macro/index|worldgen/macro/index.js]] · `js/worldgen/macro/index.js` · getMacroEntryPoints
+- [[code/js/worldgen/macro/macro-geography-generator|worldgen/macro/macro-geography-generator.js]] · `js/worldgen/macro/macro-geography-generator.js` · generateMacroGeographyPackage / getMacroGenerationScaffoldStatus
+- [[code/js/worldgen/macro/macro-geography-package-builder|worldgen/macro/macro-geography-package-builder.js]] · `js/worldgen/macro/macro-geography-package-builder.js` · getMacroGeographyPackageBuilderInputContract / getMacroGeographyPackageBuilderOutputContract
+- [[code/js/worldgen/macro/macro-layer/analyzers/index|worldgen/macro/macro-layer/analyzers/index.js]] · `js/worldgen/macro/macro-layer/analyzers/index.js` · freezeValue / getMacroLayerAnalyzerEntryPoints
+- [[code/js/worldgen/macro/macro-layer/contracts/index|worldgen/macro/macro-layer/contracts/index.js]] · `js/worldgen/macro/macro-layer/contracts/index.js` · freezeValue / getMacroLayerContractEntryPoints
+- [[code/js/worldgen/macro/macro-layer/debug/index|worldgen/macro/macro-layer/debug/index.js]] · `js/worldgen/macro/macro-layer/debug/index.js` · freezeValue / getMacroLayerDebugEntryPoints
+- [[code/js/worldgen/macro/macro-layer/index|worldgen/macro/macro-layer/index.js]] · `js/worldgen/macro/macro-layer/index.js` · freezeValue / getMacroLayerEntryPoints
+- [[code/js/worldgen/macro/macro-seed-profile|worldgen/macro/macro-seed-profile.js]] · `js/worldgen/macro/macro-seed-profile.js` · buildMacroSeedProfileDebugExport / getMacroSeedProfileContract
+- [[code/js/worldgen/macro/macro-types|worldgen/macro/macro-types.js]] · `js/worldgen/macro/macro-types.js` · getMacroTypeRegistries / getMacroTypesApi
+- [[code/js/worldgen/macro/macro-validation-and-rebalance|worldgen/macro/macro-validation-and-rebalance.js]] · `js/worldgen/macro/macro-validation-and-rebalance.js` · getMacroValidationAndRebalanceOutputContract / validateAndRebalanceMacroWorld
+- [[code/js/worldgen/macro/master-constraints-intake|worldgen/macro/master-constraints-intake.js]] · `js/worldgen/macro/master-constraints-intake.js` · intakeMasterConstraints
+- [[code/js/worldgen/macro/orchestration/index|worldgen/macro/orchestration/index.js]] · `js/worldgen/macro/orchestration/index.js` · freezeValue / getPhysicalMacroOrchestrationEntryPoints
+- [[code/js/worldgen/macro/physical/contracts/index|worldgen/macro/physical/contracts/index.js]] · `js/worldgen/macro/physical/contracts/index.js` · freezeValue / getPhysicalContractEntryPoints
+- [[code/js/worldgen/macro/physical/debug/index|worldgen/macro/physical/debug/index.js]] · `js/worldgen/macro/physical/debug/index.js` · freezeValue / getPhysicalDebugEntryPoints
+- [[code/js/worldgen/macro/physical/generators/index|worldgen/macro/physical/generators/index.js]] · `js/worldgen/macro/physical/generators/index.js` · freezeValue / getPhysicalGeneratorEntryPoints
+- [[code/js/worldgen/macro/physical/index|worldgen/macro/physical/index.js]] · `js/worldgen/macro/physical/index.js` · freezeValue / getPhysicalLayerEntryPoints
+- [[code/js/worldgen/macro/region-contracts|worldgen/macro/region-contracts.js]] · `js/worldgen/macro/region-contracts.js` · assertMacroRouteRecord / assertStrategicRegionRecord
+- [[code/js/worldgen/macro/seed-constraint-bounds|worldgen/macro/seed-constraint-bounds.js]] · `js/worldgen/macro/seed-constraint-bounds.js` · createDefaultPhase1SeedConstraints / normalizePhase1SeedConstraints
+- [[code/js/worldgen/macro/shared|worldgen/macro/shared.js]] · `js/worldgen/macro/shared.js` · getPipelineStepDescriptors / getExpectedPipelineStepIds
+- [[code/js/worldgen/macro/validation-report-builder|worldgen/macro/validation-report-builder.js]] · `js/worldgen/macro/validation-report-builder.js` · buildMacroValidationReport
