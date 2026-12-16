@@ -1,0 +1,2951 @@
+[
+ {
+  "seed": "2027808484",
+  "stream": "historical",
+  "organization": {
+   "pairs": 1786,
+   "cross": 0,
+   "eligible": 9389,
+   "edges": 15352,
+   "externalEdges": 0,
+   "realized": {
+    "J": 131,
+    "pairs": 1863,
+    "null": 250
+   },
+   "links": "7f940e1073f4cf6e6f2030eabecd99b5c4e7138468e3b9e06ffeba52d9768365"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 2027808484,
+     "source": "a3c03aa25739e0b8b044325f044dc923ceb4c4d9cfa4ca491559d8bdb1eab555",
+     "registry": "c44e8381aa9271e34258709df0cc3452a68b5f3e9febda5e314a0f76d4756ea2",
+     "owners": 148,
+     "pieces": 21658,
+     "witnesses": 115863,
+     "profiles": 14631,
+     "zeroSediment": 189
+    },
+    "stock": [
+     15513.850178720339,
+     30494.322913349784,
+     8258.217869059315,
+     19564.761754327712,
+     1121.7750385782201,
+     2867.8912182700983,
+     87377.47165684552,
+     235495.48871974653,
+     116624.27704801263,
+     330154.30919860053,
+     203405.0855890033,
+     612805.7082259632
+    ],
+    "relative": 0.0,
+    "projection": 3.651785886345256e-14,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 2027808484,
+     "source": "25c7e15e90fe792979b076e27ab567c230ec92d40cd8164391eaedb2c6e64d21",
+     "registry": "4607ef32b2f1cf95e87bc5afb1ffa6906d39864634d3732a6a561c3bf961ee85",
+     "owners": 148,
+     "pieces": 21658,
+     "witnesses": 115863,
+     "profiles": 14631,
+     "zeroSediment": 188
+    },
+    "stock": [
+     15513.85017872034,
+     30494.322913349788,
+     8258.217869059315,
+     19564.761754327705,
+     1121.77503857822,
+     2867.8912182700983,
+     87377.47165684549,
+     235495.48871974729,
+     116624.27704801253,
+     330154.30919860076,
+     203405.0855890033,
+     612805.7082259627
+    ],
+    "relative": 3.213223302020844e-15,
+    "projection": 3.200220964915471e-14,
+    "moved": 5720
+   },
+   "null": {
+    "root": {
+     "seed": 2027808484,
+     "source": "1b89b9dee9790f5a2f31f34294884f02c7e38711eceaeb3a379f1270c1367819",
+     "registry": "96df883e775e5fd300aa09785de44b0163224dd25e0c397bb9dd2c5a8455e0d6",
+     "owners": 148,
+     "pieces": 21658,
+     "witnesses": 115863,
+     "profiles": 14631,
+     "zeroSediment": 186
+    },
+    "stock": [
+     15513.850178720342,
+     30494.322913349777,
+     8258.217869059314,
+     19564.761754327705,
+     1121.7750385782197,
+     2867.8912182700988,
+     87377.47165684549,
+     235495.4887197473,
+     116624.27704801252,
+     330154.30919860076,
+     203405.08558900337,
+     612805.7082259627
+    ],
+    "relative": 3.33680881363703e-15,
+    "projection": 3.1805877074619997e-14,
+    "moved": 5703
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-J",
+     "stream": "historical",
+     "seed": 2027808484,
+     "kinematics": "09509ca67beddde6c2adc09e777911b56d7253f341e9ef0508838cfd77f7f776",
+     "registry": "c44e8381aa9271e34258709df0cc3452a68b5f3e9febda5e314a0f76d4756ea2",
+     "q": "7a16750725203e9072bb9474ff3a0d62517bc1f867e5b54fb5756442e5e23a38",
+     "columns": "b8925ad611f759adb0a5c790e766b4fdf4d4782632ecb1053b536dae03a0253e",
+     "delivery": "ece94fd68865a7c42bcee32992dfc30dd7ed875218e7d4ecf0ef9acb5e418662",
+     "parts": 315,
+     "arcs": 0,
+     "winner": "plate_01",
+     "stock": 0.08580973353279074,
+     "bed": {
+      "level": 0.07454483089698531,
+      "error": -5.967448757360216e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "4ec6e75d56b564e51bc056e0590f3cfcf56f1f655edd9485a3c7b6d19eddb8a1",
+      "wet": 27118,
+      "changes": 1802
+     },
+     "pre": {
+      "dx": "d188a5804269b97bc0615475a6436290bf57d1a5fe8a1fc37bf30aad2b77da27",
+      "movement": "c092320f754b3fdf70b2d4b3c9d17f0b55d65f86bb6b7c839695bb3c9859dbe3",
+      "rise": "69314f6c644c6c408babc9629cc53a607228b01bd44694eb70edd221c810b179",
+      "winner": "plate_01",
+      "free": "86ad8411056bdcabdf4d72346731975b403c52f2816475b21d3596272c00757c",
+      "signed": "064aa77d2e14379e2a0fdb289e8db1a883cf210aa810d001ca6c33d710f41e2c",
+      "level": 0.06600641831312856,
+      "load": 1.7763568394002505e-15,
+      "water": 5.273559366969494e-16
+     },
+     "doubleWater": {
+      "level": 0.13723240869277414,
+      "error": -1.1102230246251565e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "ffc44574f6c95cae1d7c21014dcef9bd43ec29cfdf665c546648a4ef35412571",
+      "wet": 28676,
+      "changes": 2508
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.810000000000014,
+     7.0565614266102665,
+     7.602043264955454,
+     12.030225825468511,
+     51.35678317844474
+    ],
+    "rho": [
+     2.462839879154078,
+     2.827107685529468,
+     2.8943614178569756,
+     2.9313670973133084,
+     2.9564469914040115
+    ],
+    "core": {
+     "total": 5113,
+     "n": 116,
+     "max": 793,
+     "innerMax": 255,
+     "inside": 105
+    },
+    "land": {
+     "total": 6600,
+     "n": 207,
+     "max": 1515,
+     "innerMax": 297,
+     "inside": 195
+    },
+    "dryPatch": 793,
+    "support": [
+     -0.19544838582217744,
+     -0.0016777752220631659,
+     3.3992451070441465e-05,
+     0.003878198707077625,
+     0.23056305585813267
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-pairs",
+     "stream": "historical",
+     "seed": 2027808484,
+     "kinematics": "09509ca67beddde6c2adc09e777911b56d7253f341e9ef0508838cfd77f7f776",
+     "registry": "4607ef32b2f1cf95e87bc5afb1ffa6906d39864634d3732a6a561c3bf961ee85",
+     "q": "7a16750725203e9072bb9474ff3a0d62517bc1f867e5b54fb5756442e5e23a38",
+     "columns": "7b3ed3f1fd83481e0bff58922104b7a791f81ac2e1c3a3d06af28598b93b4a7b",
+     "delivery": "13d6db86f78b4f590e9826226bc0bb03b6e1054b9e808d08964c65b81596aa2d",
+     "parts": 316,
+     "arcs": 0,
+     "winner": "plate_01",
+     "stock": 0.08580973353279074,
+     "bed": {
+      "level": 0.07454638598130875,
+      "error": 5.828670879282072e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "31d1f903ab2a2fdc93ee59f05b823bafdd6a404a470ad18e92394a56d27233cd",
+      "wet": 27121,
+      "changes": 1806
+     },
+     "pre": {
+      "dx": "164b8f025f39643d7be5e9c47fe9c0bda9c1b1c9a756b19e25bfe9a040574181",
+      "movement": "e83b87db1e83b2ab13259fed8dc7e41d99eea18661df16436231bd3a44a6630b",
+      "rise": "f1b92bfa25919b139dde2cc87297b4a215dc3f681847c74bcd21ce990a7a33a5",
+      "winner": "plate_01",
+      "free": "6abc40af0bfc7889547a6393d1f7168e39dd794373238cd2ee4492e265fb4dd9",
+      "signed": "54843b5a0e8a2aed74c70730c2ddbaa66230c2720e434dc0e0d8fb5de3770665",
+      "level": 0.06600674997424186,
+      "load": 1.7763568394002505e-15,
+      "water": -4.3021142204224816e-16
+     },
+     "doubleWater": {
+      "level": 0.1372290477551368,
+      "error": 8.326672684688674e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "4fa7056057b4566c6768b0bf3c8620d088f1e19f88157ad5fb3cd7930e026b24",
+      "wet": 28648,
+      "changes": 2487
+     },
+     "renamed": true,
+     "restored": true,
+     "intervention": {
+      "controls": {
+       "i": 215,
+       "j": 214,
+       "original": {
+        "delta": -0.034439433882832104,
+        "sign": -1
+       },
+       "site": 13791,
+       "away": 30175,
+       "dry": 0.590445,
+       "wet": 0.724845,
+       "reversed": "d8fbb7d3e6c438ee5f17d1aae236a0c117a6395ebfed6cf665a54a584db8a503",
+       "reverseField": "cf4e27ad147f93fa726bb61dc723f81a23f022daffebab97dec6123f5bb83e8f",
+       "restored": "13d6db86f78b4f590e9826226bc0bb03b6e1054b9e808d08964c65b81596aa2d"
+      },
+      "full": {
+       "dx": "164b8f025f39643d7be5e9c47fe9c0bda9c1b1c9a756b19e25bfe9a040574181",
+       "movement": "e83b87db1e83b2ab13259fed8dc7e41d99eea18661df16436231bd3a44a6630b",
+       "rise": "f1b92bfa25919b139dde2cc87297b4a215dc3f681847c74bcd21ce990a7a33a5",
+       "winner": "plate_01",
+       "free": "6abc40af0bfc7889547a6393d1f7168e39dd794373238cd2ee4492e265fb4dd9",
+       "signed": "54843b5a0e8a2aed74c70730c2ddbaa66230c2720e434dc0e0d8fb5de3770665",
+       "level": 0.06600674997424186,
+       "load": 1.7763568394002505e-15,
+       "water": -4.3021142204224816e-16,
+       "arcs": 0,
+       "parts": 326,
+       "changed": 0
+      },
+      "upper": {
+       "dx": "164b8f025f39643d7be5e9c47fe9c0bda9c1b1c9a756b19e25bfe9a040574181",
+       "movement": "e83b87db1e83b2ab13259fed8dc7e41d99eea18661df16436231bd3a44a6630b",
+       "rise": "f1b92bfa25919b139dde2cc87297b4a215dc3f681847c74bcd21ce990a7a33a5",
+       "winner": "plate_01",
+       "free": "6abc40af0bfc7889547a6393d1f7168e39dd794373238cd2ee4492e265fb4dd9",
+       "signed": "54843b5a0e8a2aed74c70730c2ddbaa66230c2720e434dc0e0d8fb5de3770665",
+       "level": 0.06600674997424186,
+       "load": 1.7763568394002505e-15,
+       "water": -4.3021142204224816e-16,
+       "arcs": 0,
+       "parts": 316,
+       "changed": 0
+      },
+      "joint": {
+       "dx": "164b8f025f39643d7be5e9c47fe9c0bda9c1b1c9a756b19e25bfe9a040574181",
+       "movement": "e83b87db1e83b2ab13259fed8dc7e41d99eea18661df16436231bd3a44a6630b",
+       "rise": "f1b92bfa25919b139dde2cc87297b4a215dc3f681847c74bcd21ce990a7a33a5",
+       "winner": "plate_01",
+       "free": "6abc40af0bfc7889547a6393d1f7168e39dd794373238cd2ee4492e265fb4dd9",
+       "signed": "54843b5a0e8a2aed74c70730c2ddbaa66230c2720e434dc0e0d8fb5de3770665",
+       "level": 0.06600674997424186,
+       "load": 1.7763568394002505e-15,
+       "water": -4.3021142204224816e-16,
+       "arcs": 0,
+       "parts": 326,
+       "changed": 0
+      },
+      "noHot": {
+       "dx": "164b8f025f39643d7be5e9c47fe9c0bda9c1b1c9a756b19e25bfe9a040574181",
+       "movement": "e83b87db1e83b2ab13259fed8dc7e41d99eea18661df16436231bd3a44a6630b",
+       "rise": "29ebda569a35b2dcbc0cf2e1253f734742378b391ccf610d303fa23f1dbffb2a",
+       "winner": null,
+       "free": "4100c91dc9ca631ec20ab9f10cc414394e4613bd9c4ccc8653b521df83760777",
+       "signed": "452fda0e89973523e837e9cdb1e345fb9d6e877e9f5180fe85b4c8ab6538ea24",
+       "level": 0.0648658522276674,
+       "load": 1.7763568394002505e-15,
+       "water": 4.718447854656915e-16,
+       "arcs": 0,
+       "parts": 316,
+       "changed": 480
+      },
+      "noArcs": {
+       "dx": "164b8f025f39643d7be5e9c47fe9c0bda9c1b1c9a756b19e25bfe9a040574181",
+       "movement": "e83b87db1e83b2ab13259fed8dc7e41d99eea18661df16436231bd3a44a6630b",
+       "rise": "f1b92bfa25919b139dde2cc87297b4a215dc3f681847c74bcd21ce990a7a33a5",
+       "winner": "plate_01",
+       "free": "6abc40af0bfc7889547a6393d1f7168e39dd794373238cd2ee4492e265fb4dd9",
+       "signed": "54843b5a0e8a2aed74c70730c2ddbaa66230c2720e434dc0e0d8fb5de3770665",
+       "level": 0.06600674997424186,
+       "load": 1.7763568394002505e-15,
+       "water": -4.3021142204224816e-16,
+       "arcs": 0,
+       "parts": 316,
+       "changed": 0
+      },
+      "waterPlus": 0.1372290477551368,
+      "reverse": {
+       "level": 0.08336166823007478,
+       "error": -6.938893903907228e-17,
+       "load": 1.7763568394002505e-15,
+       "signed": "195b26cf76963307653696cff0ad1084fcf3112bca0d64bcc2f3e420a81f8d47",
+       "wet": 24699,
+       "changes": 4830
+      },
+      "exchange": {
+       "a": 68,
+       "delta": 0.027081604547261495,
+       "start": 2.335448276687345,
+       "end": 2.3354482766873446,
+       "before": [
+        {
+         "thickness": 1.4111234351374558,
+         "density": 0.8455095682801279
+        },
+        {
+         "thickness": 1.3569602260429328,
+         "density": 0.8418300612874128
+        }
+       ],
+       "after": [
+        {
+         "thickness": 1.3840418305901943,
+         "density": 0.8455095682801279
+        },
+        {
+         "thickness": 1.3840418305901943,
+         "density": 0.8419020583550615
+        }
+       ],
+       "level": 0.06600674997424186,
+       "error": -4.3021142204224816e-16,
+       "load": 1.7763568394002505e-15,
+       "signed": "659168e16bb2593be9b684b816aead6ed7b5c7ad20cee8178da199bc843a67e6",
+       "wet": 26161,
+       "changes": 0
+      }
+     }
+    },
+    "T": [
+     4.810000000000014,
+     7.056556722735312,
+     7.601763694545655,
+     12.030225825468511,
+     50.99775311204132
+    ],
+    "rho": [
+     2.462839879154078,
+     2.827413456873079,
+     2.894336217053823,
+     2.931363580389641,
+     2.9564469914040115
+    ],
+    "core": {
+     "total": 5113,
+     "n": 116,
+     "max": 793,
+     "innerMax": 255,
+     "inside": 105
+    },
+    "land": {
+     "total": 6607,
+     "n": 204,
+     "max": 1514,
+     "innerMax": 294,
+     "inside": 192
+    },
+    "dryPatch": 793,
+    "support": [
+     -0.19527323862215684,
+     -0.0016774299486791745,
+     3.3872591995554036e-05,
+     0.0038772283974737518,
+     0.23055412108012238
+    ],
+    "delta": {
+     "pre": {
+      "lost": 38,
+      "new": 45,
+      "iou": 0.9875094055680963,
+      "split": 2,
+      "merge": 3,
+      "gone": 3,
+      "born": 1
+     },
+     "bed": {
+      "lost": 46,
+      "new": 43,
+      "iou": 0.9843667662041103,
+      "split": 6,
+      "merge": 2,
+      "gone": 0,
+      "born": 2
+     },
+     "changed": {
+      "B": 6235,
+      "support": 25608,
+      "rise": 46,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-null",
+     "stream": "historical",
+     "seed": 2027808484,
+     "kinematics": "09509ca67beddde6c2adc09e777911b56d7253f341e9ef0508838cfd77f7f776",
+     "registry": "96df883e775e5fd300aa09785de44b0163224dd25e0c397bb9dd2c5a8455e0d6",
+     "q": "7a16750725203e9072bb9474ff3a0d62517bc1f867e5b54fb5756442e5e23a38",
+     "columns": "3b9237c3a690e4806ab369cdd1d5164a68aaecb7e31c93e64983477c1a6d3b42",
+     "delivery": "c64ce135652f247f81407e18037a1018e70e43fd3045e393dc548629355223c1",
+     "parts": 311,
+     "arcs": 0,
+     "winner": "plate_01",
+     "stock": 0.08580973353279074,
+     "bed": {
+      "level": 0.07455376649782505,
+      "error": -1.1102230246251565e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "ad82447691acbc79282346cde1ffd822284c5193609836cd5606d8f6808bc8cd",
+      "wet": 27112,
+      "changes": 1809
+     },
+     "pre": {
+      "dx": "8848e760e26ab4b64ffb6c0acddae2dee148b5b770ad91bdac4400598dc00bce",
+      "movement": "2e96b28097e882eb1962287bbf2b336fc1b56f49536f087b37dd5b3c1a196bfc",
+      "rise": "339956594fb6b3f183d6b0569263c74a4663d0e056c89395d7570b59e28703f9",
+      "winner": "plate_01",
+      "free": "b383802532bf9c99bf957147f084cbff22adb738ec1096c27c42107ac52a0199",
+      "signed": "2be3c84780b3cf0ea00c9d6b5b5e7204a88ba16cdb3d33e5a4eb1e61abd71418",
+      "level": 0.06601152609093344,
+      "load": 1.7763568394002505e-15,
+      "water": 4.579669976578771e-16
+     },
+     "doubleWater": {
+      "level": 0.13723981600142932,
+      "error": 1.7486012637846216e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "faf058a6b96df33bc9180c86e531632af73b301e0124f3f6c64a362fa6e23ff8",
+      "wet": 28648,
+      "changes": 2487
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.810000000000014,
+     7.056556722735312,
+     7.601893954253602,
+     12.03999999999993,
+     50.99945416007761
+    ],
+    "rho": [
+     2.462839879154078,
+     2.8273839811089263,
+     2.8943760274171493,
+     2.931363580389641,
+     2.9564469914040115
+    ],
+    "core": {
+     "total": 5113,
+     "n": 116,
+     "max": 793,
+     "innerMax": 255,
+     "inside": 105
+    },
+    "land": {
+     "total": 6607,
+     "n": 205,
+     "max": 1514,
+     "innerMax": 295,
+     "inside": 193
+    },
+    "dryPatch": 793,
+    "support": [
+     -0.19529493724466626,
+     -0.0016777019277450164,
+     3.3780779525482973e-05,
+     0.00387770295922691,
+     0.23055607073585624
+    ],
+    "delta": {
+     "pre": {
+      "lost": 39,
+      "new": 46,
+      "iou": 0.9872103520914836,
+      "split": 3,
+      "merge": 4,
+      "gone": 2,
+      "born": 1
+     },
+     "bed": {
+      "lost": 39,
+      "new": 45,
+      "iou": 0.9852502194907814,
+      "split": 4,
+      "merge": 3,
+      "gone": 0,
+      "born": 2
+     },
+     "changed": {
+      "B": 6210,
+      "support": 25559,
+      "rise": 46,
+      "q": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "1168653571",
+  "stream": "historical",
+  "organization": {
+   "pairs": 1367,
+   "cross": 0,
+   "eligible": 6403,
+   "edges": 10325,
+   "externalEdges": 0,
+   "realized": {
+    "J": 103,
+    "pairs": 1429,
+    "null": 182
+   },
+   "links": "eb595f88c4a6aae83d5c0e7957c7a9798a99722eac4c2cf96e93d81eac476912"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 1168653571,
+     "source": "2e9da4ad817b14bfd7c92a2538cca071768247bc865bd402e7510bff6709adc6",
+     "registry": "1691f706020fd9ac34b37ebf006f9ffc7cdce7851ca7e67659bda722487a8232",
+     "owners": 136,
+     "pieces": 17943,
+     "witnesses": 106320,
+     "profiles": 13591,
+     "zeroSediment": 189
+    },
+    "stock": [
+     15757.647980910726,
+     30865.94914778258,
+     7406.090975255132,
+     17464.606995885526,
+     1164.3745093646714,
+     2982.6998364872265,
+     62963.926631333015,
+     168474.6788262698,
+     92049.69901625498,
+     261007.9880262186,
+     189469.74135654268,
+     573051.6220475872
+    ],
+    "relative": 0.0,
+    "projection": 1.248681602527088e-14,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 1168653571,
+     "source": "ccbac5dc7b7c1f3aa35bb1a5d446bb8311469de8be212411109d1c2480cddaa4",
+     "registry": "dc76a36821b9d07885daa00b87a22f8436ebc8c144a1bc40073d7f3e6c5ca735",
+     "owners": 136,
+     "pieces": 17943,
+     "witnesses": 106320,
+     "profiles": 13591,
+     "zeroSediment": 189
+    },
+    "stock": [
+     15757.647980910728,
+     30865.94914778258,
+     7406.0909752551315,
+     17464.60699588553,
+     1164.3745093646714,
+     2982.6998364872265,
+     62963.92663133294,
+     168474.6788262697,
+     92049.69901625502,
+     261007.98802621855,
+     189469.74135654268,
+     573051.6220475871
+    ],
+    "relative": 1.1555755816795992e-15,
+    "projection": 9.549387270922976e-15,
+    "moved": 4166
+   },
+   "null": {
+    "root": {
+     "seed": 1168653571,
+     "source": "798e19ae894d9de6e77c97f362eeae28d29a12c1241b64e79df4768a1882ec60",
+     "registry": "0e70ff13f08a5476dfee74830c9bc772afe7f802c126a36d70e94ac1508adb38",
+     "owners": 136,
+     "pieces": 17943,
+     "witnesses": 106320,
+     "profiles": 13591,
+     "zeroSediment": 190
+    },
+    "stock": [
+     15757.647980910726,
+     30865.94914778258,
+     7406.09097525513,
+     17464.606995885537,
+     1164.3745093646717,
+     2982.6998364872265,
+     62963.92663133291,
+     168474.67882626964,
+     92049.69901625499,
+     261007.9880262185,
+     189469.74135654262,
+     573051.6220475872
+    ],
+    "relative": 1.617805814351439e-15,
+    "projection": 1.1251856198595742e-14,
+    "moved": 4164
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-J",
+     "stream": "historical",
+     "seed": 1168653571,
+     "kinematics": "0f76c3232559c51475dcb0d74c7009ead529f2f61c577cc9c1e9aefed2863ee5",
+     "registry": "1691f706020fd9ac34b37ebf006f9ffc7cdce7851ca7e67659bda722487a8232",
+     "q": "1d8a9df4ffa9e5edf9ee65840158d47912b0cc66a149c90872d45d3f34eb74be",
+     "columns": "160cd77ebf2b4b41c68be34989f41f92ad646e8ca537eba7e56559ce01d63880",
+     "delivery": "44f2097644b2ef8b217e420f016d21eda1ebb8a2413bb1faa2e4181b85f03dc5",
+     "parts": 315,
+     "arcs": 24,
+     "winner": "plate_06",
+     "stock": 0.08530077094596968,
+     "bed": {
+      "level": 0.06875921915846264,
+      "error": 5.412337245047638e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "54b572678e7dc803f5386abbef82f1ae7ae137f11306e1f31da1d3d59219057d",
+      "wet": 28956,
+      "changes": 1177
+     },
+     "pre": {
+      "dx": "3516898ed602ba777d609ac3afffa6de6acf104f25f4be6058f57353b5d5ddfb",
+      "movement": "df188d18005223de72bf9aa203b551a9c9f416a30097427703f2cd8e50102c74",
+      "rise": "0cd62a76734b70778da90fe9e0cf3a55508609757f1693adc068878ac96e3167",
+      "winner": "plate_06",
+      "free": "be1f8c35e0721ae6a0cde83c5ed07fad2e0e464b028affafb494abb1d5437da9",
+      "signed": "92cb28d8672b55d7b2bb480c0b6fc7c05d0d2b33a15ee5d1c6af80f2b92986de",
+      "level": 0.06303305884807472,
+      "load": 1.7763568394002505e-15,
+      "water": -6.522560269672795e-16
+     },
+     "doubleWater": {
+      "level": 0.12901988804962103,
+      "error": 2.7755575615628914e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "8c308684be9c4a19d430b1f4ac18b8b3398a2fdbb27fad4f9bb543afe36378d4",
+      "wet": 30371,
+      "changes": 2186
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.3430821301347144,
+     7.040000000000042,
+     7.418648850800798,
+     9.455246729480033,
+     51.62747972466595
+    ],
+    "rho": [
+     2.5452927834540136,
+     2.836682032782586,
+     2.901515691824005,
+     2.9330771950792114,
+     2.956531204644412
+    ],
+    "core": {
+     "total": 3206,
+     "n": 119,
+     "max": 589,
+     "innerMax": 589,
+     "inside": 111
+    },
+    "land": {
+     "total": 4583,
+     "n": 214,
+     "max": 639,
+     "innerMax": 639,
+     "inside": 198
+    },
+    "dryPatch": 587,
+    "support": [
+     -0.12329796388705398,
+     -0.0010964847807418097,
+     6.894631054389644e-06,
+     0.00031496574137275177,
+     0.2015628270911314
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-pairs",
+     "stream": "historical",
+     "seed": 1168653571,
+     "kinematics": "0f76c3232559c51475dcb0d74c7009ead529f2f61c577cc9c1e9aefed2863ee5",
+     "registry": "dc76a36821b9d07885daa00b87a22f8436ebc8c144a1bc40073d7f3e6c5ca735",
+     "q": "1d8a9df4ffa9e5edf9ee65840158d47912b0cc66a149c90872d45d3f34eb74be",
+     "columns": "11d893883a9d4fe5e7f763c93531b479305862dc6cd6359dd2b221f36a8d5bb1",
+     "delivery": "ae5b4a24dfaa5504124ee265990f9b454a91e90b06e1472d176b15a91b38f07c",
+     "parts": 316,
+     "arcs": 24,
+     "winner": "plate_06",
+     "stock": 0.08530077094596968,
+     "bed": {
+      "level": 0.06875982333897362,
+      "error": 1.3877787807814457e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "67762eab7f8c47be6ffed3bbe2ad6e0341874ed7c8e72191b49f86e9d465fef3",
+      "wet": 28965,
+      "changes": 1168
+     },
+     "pre": {
+      "dx": "f28cca3330efb09b6fdfe5d379970e94740a3ad9f76781d5c7bb2ce00b60f96e",
+      "movement": "4ba8ad53121d4b69a10c03c015103173d6f40f7704e70e59a73df4a3f7c370a5",
+      "rise": "8aae4d7086a979e8ceaca608f7bc6bd6d23f8ee67bfdf17b0be3d7d27353c6b7",
+      "winner": "plate_06",
+      "free": "4cedb7f6eda870ab89ea9f053d086e277e08b2371ec4f1c0fb79d26fc16ace69",
+      "signed": "30822fc66f04257d3d05233479178b6e9dabcf96e1b95417e027932e287fe222",
+      "level": 0.06302968944120378,
+      "load": 1.7763568394002505e-15,
+      "water": 3.469446951953614e-16
+     },
+     "doubleWater": {
+      "level": 0.12901638400596355,
+      "error": -9.992007221626409e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "bc407f0378ef2c229dedd6ba70738534af62d855f4292e04698565b51ba6e09c",
+      "wet": 30371,
+      "changes": 2186
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.3430821301347144,
+     7.040000000000042,
+     7.418615897652903,
+     9.455072066367908,
+     49.94416046697843
+    ],
+    "rho": [
+     2.5452927834540136,
+     2.836865910957644,
+     2.9015400667254374,
+     2.933092447111912,
+     2.956531204644412
+    ],
+    "core": {
+     "total": 3206,
+     "n": 119,
+     "max": 589,
+     "innerMax": 589,
+     "inside": 111
+    },
+    "land": {
+     "total": 4583,
+     "n": 211,
+     "max": 640,
+     "innerMax": 640,
+     "inside": 195
+    },
+    "dryPatch": 587,
+    "support": [
+     -0.12329777381654658,
+     -0.0010971092797613137,
+     6.93635861770403e-06,
+     0.00031433051558309166,
+     0.2015627694096299
+    ],
+    "delta": {
+     "pre": {
+      "lost": 23,
+      "new": 23,
+      "iou": 0.9900130264871906,
+      "split": 0,
+      "merge": 3,
+      "gone": 0,
+      "born": 3
+     },
+     "bed": {
+      "lost": 22,
+      "new": 13,
+      "iou": 0.9908496732026144,
+      "split": 0,
+      "merge": 1,
+      "gone": 0,
+      "born": 0
+     },
+     "changed": {
+      "B": 3912,
+      "support": 20439,
+      "rise": 30,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-null",
+     "stream": "historical",
+     "seed": 1168653571,
+     "kinematics": "0f76c3232559c51475dcb0d74c7009ead529f2f61c577cc9c1e9aefed2863ee5",
+     "registry": "0e70ff13f08a5476dfee74830c9bc772afe7f802c126a36d70e94ac1508adb38",
+     "q": "1d8a9df4ffa9e5edf9ee65840158d47912b0cc66a149c90872d45d3f34eb74be",
+     "columns": "7296a28e30f541d037a630388fc2a2e19c95add97d52ba0e5aa392a20960289d",
+     "delivery": "b7d4c324511af3df4a75d0577ec7cf55ea0fe3d0e6eeb6ec25d491b2ab252e59",
+     "parts": 316,
+     "arcs": 24,
+     "winner": "plate_06",
+     "stock": 0.08530077094596968,
+     "bed": {
+      "level": 0.06875544385190849,
+      "error": 2.498001805406602e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "ef1d257eb53c526f5e8758b774fdb6af50c6d65fac672558ed9e1a7c084468ec",
+      "wet": 28963,
+      "changes": 1173
+     },
+     "pre": {
+      "dx": "9d1947a62cc244dfd660ded141cf1eed478dda9356fab63a893b07cb0f9da1e5",
+      "movement": "a5009590500ab4e286717dfc78fbc61794f100b8dbe4f00e8636f06d0aa12333",
+      "rise": "eac21b483238d7c9099b67fe5bff9ef7f1d26ba39f8abbb7bd53efea965605f7",
+      "winner": "plate_06",
+      "free": "a182507962aa29b01c0a3ef3a7dfe6253bcb43cb5cd2f3486c704bd7627f33a2",
+      "signed": "bba2b9c5f7a251c763fed63ceb241347284878e53ddf4e629b3ff3f7854e2980",
+      "level": 0.06302665730776635,
+      "load": 1.7763568394002505e-15,
+      "water": 6.938893903907228e-17
+     },
+     "doubleWater": {
+      "level": 0.12901304999476973,
+      "error": -1.6653345369377348e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "ee549cb47da0030066e4961279f1bafb616fa6c4b78be3e3987b9e1e8a6878b8",
+      "wet": 30362,
+      "changes": 2170
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.3430821301347144,
+     7.040000000000042,
+     7.418615897652903,
+     9.445524017871993,
+     48.540080714209026
+    ],
+    "rho": [
+     2.5452927834540136,
+     2.8369332252776007,
+     2.9015282398822286,
+     2.933092447111912,
+     2.956531204644412
+    ],
+    "core": {
+     "total": 3206,
+     "n": 119,
+     "max": 589,
+     "innerMax": 589,
+     "inside": 111
+    },
+    "land": {
+     "total": 4576,
+     "n": 213,
+     "max": 638,
+     "innerMax": 638,
+     "inside": 197
+    },
+    "dryPatch": 587,
+    "support": [
+     -0.12329777381654658,
+     -0.0010970745965681143,
+     6.989557197523144e-06,
+     0.00031484952432948854,
+     0.20156293070112824
+    ],
+    "delta": {
+     "pre": {
+      "lost": 22,
+      "new": 15,
+      "iou": 0.9919530230535015,
+      "split": 1,
+      "merge": 1,
+      "gone": 1,
+      "born": 1
+     },
+     "bed": {
+      "lost": 17,
+      "new": 10,
+      "iou": 0.9929356357927787,
+      "split": 0,
+      "merge": 0,
+      "gone": 0,
+      "born": 0
+     },
+     "changed": {
+      "B": 3903,
+      "support": 20341,
+      "rise": 34,
+      "q": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "1541067307",
+  "stream": "historical",
+  "organization": {
+   "pairs": 2223,
+   "cross": 0,
+   "eligible": 10343,
+   "edges": 17346,
+   "externalEdges": 0,
+   "realized": {
+    "J": 144,
+    "pairs": 2307,
+    "null": 251
+   },
+   "links": "9cc8499b826cab028208e591ca26be3d16deb4b26e588dcd0d29350a8025766f"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 1541067307,
+     "source": "071ada6eb004f6740f447ca6e5a0bfb550a4be13882756d958dc67ef8f35846b",
+     "registry": "22eb7f032807c27c10f46653dcd12f03f1a69e54d94dbd2e19d8b5a74b80f49a",
+     "owners": 135,
+     "pieces": 21613,
+     "witnesses": 116137,
+     "profiles": 15569,
+     "zeroSediment": 182
+    },
+    "stock": [
+     15506.993068492717,
+     30641.933001191166,
+     9247.708689528083,
+     21956.13044061774,
+     1378.8461849198825,
+     3525.5750931586613,
+     90789.84659196112,
+     244780.27349096976,
+     119081.72717871245,
+     336958.04208973685,
+     205966.01606367822,
+     620647.4642969479
+    ],
+    "relative": 0.0,
+    "projection": 9.807812429263635e-15,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 1541067307,
+     "source": "f45ed1c1ef418f65bec3599eddea0e5b011968ef5e6b5c99dbb463e7faa8ccdd",
+     "registry": "ebbef935bbe9e5c5ed6cfe6705dc41349bd6a0f069a08fb71fe96862588cb3f2",
+     "owners": 135,
+     "pieces": 21613,
+     "witnesses": 116137,
+     "profiles": 15569,
+     "zeroSediment": 183
+    },
+    "stock": [
+     15506.993068492713,
+     30641.933001191166,
+     9247.708689528079,
+     21956.130440617733,
+     1378.8461849198832,
+     3525.5750931586617,
+     90789.846591961,
+     244780.27349096956,
+     119081.72717871232,
+     336958.0420897368,
+     205966.01606367817,
+     620647.464296948
+    ],
+    "relative": 1.2822504519711642e-15,
+    "projection": 1.2655326103126709e-14,
+    "moved": 6904
+   },
+   "null": {
+    "root": {
+     "seed": 1541067307,
+     "source": "7dd0373e7abb77a05c1cccaa600df278626b615873c2cfc18d56cae61ec50429",
+     "registry": "8612d051c6980bd38500389bfee46c7e760333680111cc287d0ac7684b384fa5",
+     "owners": 135,
+     "pieces": 21613,
+     "witnesses": 116137,
+     "profiles": 15569,
+     "zeroSediment": 184
+    },
+    "stock": [
+     15506.993068492713,
+     30641.933001191166,
+     9247.708689528075,
+     21956.130440617722,
+     1378.8461849198832,
+     3525.5750931586626,
+     90789.84659196106,
+     244780.2734909697,
+     119081.72717871236,
+     336958.04208973644,
+     205966.01606367817,
+     620647.4642969479
+    ],
+    "relative": 1.2092117578418295e-15,
+    "projection": 1.3221982495804034e-14,
+    "moved": 6901
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-J",
+     "stream": "historical",
+     "seed": 1541067307,
+     "kinematics": "1254d0dd4bf87da96148eb3343dc9a0c7de338881e5afee76fed46de479876ed",
+     "registry": "22eb7f032807c27c10f46653dcd12f03f1a69e54d94dbd2e19d8b5a74b80f49a",
+     "q": "89bbe262fb2007e8b687bf60d2674226dc5f8a344ce9fe0a53de15e9ee478c20",
+     "columns": "da0de2e370ffed7f85b94a3f915a60bb425559911110d47e1add066ef0ac1853",
+     "delivery": "c78d90441b07a59ec4c09279186128a9415c30d0b28eb7684c1ce84e6c85d564",
+     "parts": 329,
+     "arcs": 108,
+     "winner": "plate_05",
+     "stock": 0.08326990574289536,
+     "bed": {
+      "level": 0.07327308169818487,
+      "error": -5.412337245047638e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "90f78426919894ad17b0ec876ece1ce64da52d272c934da7e8ff067da1573e81",
+      "wet": 26772,
+      "changes": 2934
+     },
+     "pre": {
+      "dx": "65afe8d5fc53d23a21ae9eca12d006df106edfd37b26341c85548e80234fdd68",
+      "movement": "bb306743596006677a76c9c6e332a57fa224c07c54976834bd67d377b434dccf",
+      "rise": "f0f1f8f20348f749d6c17ad72dd272c97fb73d7a246ddf1e8883b793d56144d3",
+      "winner": "plate_05",
+      "free": "6294d0f2e0ee4a578cf6e7c38d1c550318d09b30e61702097eeb3977b66a7f9c",
+      "signed": "45409cace75fae743994f48e0227650e4f1d9b1ee932b3b92a51b9915237160c",
+      "level": 0.08146418021790718,
+      "load": 1.7763568394002505e-15,
+      "water": 0
+     },
+     "doubleWater": {
+      "level": 0.15390053328657305,
+      "error": -5.551115123125783e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "4d34ed29543735f5c115318d6106e766b00ddc72b6f9a9bbafc4127803377ccf",
+      "wet": 27974,
+      "changes": 3492
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.424234843921806,
+     7.0550047894771755,
+     7.633750053666503,
+     12.768080900298607,
+     49.58419544004506
+    ],
+    "rho": [
+     2.5320633561643837,
+     2.8275938398346065,
+     2.894276189487745,
+     2.931711397893504,
+     2.956531204644412
+    ],
+    "core": {
+     "total": 5522,
+     "n": 121,
+     "max": 723,
+     "innerMax": 586,
+     "inside": 107
+    },
+    "land": {
+     "total": 8286,
+     "n": 147,
+     "max": 1647,
+     "innerMax": 602,
+     "inside": 130
+    },
+    "dryPatch": 721,
+    "support": [
+     -0.20294062528543022,
+     2.9348851894948902e-05,
+     0.0034110419110940857,
+     0.011595237348410177,
+     0.33055189295918197
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-pairs",
+     "stream": "historical",
+     "seed": 1541067307,
+     "kinematics": "1254d0dd4bf87da96148eb3343dc9a0c7de338881e5afee76fed46de479876ed",
+     "registry": "ebbef935bbe9e5c5ed6cfe6705dc41349bd6a0f069a08fb71fe96862588cb3f2",
+     "q": "89bbe262fb2007e8b687bf60d2674226dc5f8a344ce9fe0a53de15e9ee478c20",
+     "columns": "cf2325b85e72b775f5dfb074dadc76f0f66727794f9baf62f02ac69b6f8339c1",
+     "delivery": "fff225de20faaaf045d6a3e65d5cb6711174d504a449509557e484594a684d94",
+     "parts": 326,
+     "arcs": 108,
+     "winner": "plate_05",
+     "stock": 0.08326990574289536,
+     "bed": {
+      "level": 0.07328300842299183,
+      "error": -1.8041124150158794e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "0586b3594c06906ce1a3da10de0abf01ffe71c5a2d1322a262932946cc868b63",
+      "wet": 26757,
+      "changes": 2936
+     },
+     "pre": {
+      "dx": "f05dbb447ee070a085603ba292eca66d9f415a240aae4bb6b0816d0175082797",
+      "movement": "8c01186c3bb39ced3ce32d2b17fe3577863f8d6d4f35c2282dc9010bb4aa50c3",
+      "rise": "ed303a5ebe3cc3f4e64e3647fe28bebb55dbe3ca8e88f486bbeb322a1e424869",
+      "winner": "plate_05",
+      "free": "0b2b0a3f75965f7dc6b01d0a05dc6d714930480efb1bdd9bb262710c5edf8469",
+      "signed": "ab859f3b7f539de102c069aae4c33d5618289501a53f31058c6f9ce4abc56d80",
+      "level": 0.08146759853484299,
+      "load": 1.7763568394002505e-15,
+      "water": 5.689893001203927e-16
+     },
+     "doubleWater": {
+      "level": 0.15390043601771652,
+      "error": -3.885780586188048e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "986f94c318cf75f3eb42fc6dae7291c27da20120354c723585f395865f98f231",
+      "wet": 28005,
+      "changes": 3528
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.403779540588321,
+     7.055036161063167,
+     7.633559025406415,
+     12.78390238530944,
+     50.99368032800953
+    ],
+    "rho": [
+     2.5320633561643837,
+     2.8277946027119647,
+     2.8942275431331215,
+     2.931707524003973,
+     2.956531204644412
+    ],
+    "core": {
+     "total": 5522,
+     "n": 121,
+     "max": 723,
+     "innerMax": 586,
+     "inside": 107
+    },
+    "land": {
+     "total": 8291,
+     "n": 150,
+     "max": 1649,
+     "innerMax": 603,
+     "inside": 133
+    },
+    "dryPatch": 721,
+    "support": [
+     -0.20299294920982644,
+     2.9217091675609597e-05,
+     0.003409628900181899,
+     0.011594763814634017,
+     0.330551911717481
+    ],
+    "delta": {
+     "pre": {
+      "lost": 36,
+      "new": 41,
+      "iou": 0.9907529722589168,
+      "split": 3,
+      "merge": 1,
+      "gone": 1,
+      "born": 2
+     },
+     "bed": {
+      "lost": 29,
+      "new": 44,
+      "iou": 0.9879139072847682,
+      "split": 1,
+      "merge": 1,
+      "gone": 0,
+      "born": 0
+     },
+     "changed": {
+      "B": 6786,
+      "support": 27033,
+      "rise": 10,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-null",
+     "stream": "historical",
+     "seed": 1541067307,
+     "kinematics": "1254d0dd4bf87da96148eb3343dc9a0c7de338881e5afee76fed46de479876ed",
+     "registry": "8612d051c6980bd38500389bfee46c7e760333680111cc287d0ac7684b384fa5",
+     "q": "89bbe262fb2007e8b687bf60d2674226dc5f8a344ce9fe0a53de15e9ee478c20",
+     "columns": "96c8e6f882049f3ea9f89f61315fd038ee9e478f2270a71ad9d00ea072a34dd8",
+     "delivery": "f364def0a6e76711e5c88a56ed3e4c37fc9147cedc4aa2221e991d6efd0ca5ba",
+     "parts": 336,
+     "arcs": 108,
+     "winner": "plate_05",
+     "stock": 0.08326990574289536,
+     "bed": {
+      "level": 0.0732799269744906,
+      "error": -9.43689570931383e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "3e8687c36907a7a5ca99227892bf5a80c0fc081be916355b603fc3462eac7b9d",
+      "wet": 26769,
+      "changes": 2936
+     },
+     "pre": {
+      "dx": "c13776090daa5ee1e773627fed75316c5145a37920fcbc96cfc18ab4094b0ad8",
+      "movement": "89e90e3d548a0804d154f3417457d8fdfb1ab8c2817230135c00c6fbc8cb1122",
+      "rise": "ed303a5ebe3cc3f4e64e3647fe28bebb55dbe3ca8e88f486bbeb322a1e424869",
+      "winner": "plate_05",
+      "free": "ebe5604d895758cb8f82655b66bc9a0ff730fcb1569aa770d9da48ebca43f00d",
+      "signed": "472f88108a10b1dc43975a0c0333882a07fe468f373f758c26c73a5d7f318a30",
+      "level": 0.08146569013911677,
+      "load": 1.7763568394002505e-15,
+      "water": -3.608224830031759e-16
+     },
+     "doubleWater": {
+      "level": 0.15390906391266554,
+      "error": 8.326672684688674e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "5f148b6972ec5c3a2005ed14502bd478e6acfd46e261369f24329546afdcdfbc",
+      "wet": 27974,
+      "changes": 3491
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.403779540588321,
+     7.055063874334904,
+     7.633730325961089,
+     12.776041630537424,
+     48.95268428790135
+    ],
+    "rho": [
+     2.5320633561643837,
+     2.8275501540677905,
+     2.8942521873727904,
+     2.931721762478567,
+     2.956531204644412
+    ],
+    "core": {
+     "total": 5522,
+     "n": 121,
+     "max": 723,
+     "innerMax": 586,
+     "inside": 107
+    },
+    "land": {
+     "total": 8285,
+     "n": 148,
+     "max": 1649,
+     "innerMax": 603,
+     "inside": 131
+    },
+    "dryPatch": 721,
+    "support": [
+     -0.20309396069647082,
+     2.9376829298322082e-05,
+     0.0034102158711141264,
+     0.011598330850205403,
+     0.330551911717481
+    ],
+    "delta": {
+     "pre": {
+      "lost": 33,
+      "new": 32,
+      "iou": 0.9921856215436403,
+      "split": 2,
+      "merge": 1,
+      "gone": 1,
+      "born": 1
+     },
+     "bed": {
+      "lost": 30,
+      "new": 33,
+      "iou": 0.989550505888207,
+      "split": 1,
+      "merge": 0,
+      "gone": 0,
+      "born": 0
+     },
+     "changed": {
+      "B": 6784,
+      "support": 26993,
+      "rise": 10,
+      "q": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "2027109451",
+  "stream": "historical",
+  "organization": {
+   "pairs": 1767,
+   "cross": 0,
+   "eligible": 8221,
+   "edges": 13692,
+   "externalEdges": 0,
+   "realized": {
+    "J": 141,
+    "pairs": 1841,
+    "null": 207
+   },
+   "links": "cf52d911f989f37e666cf19f4b91fc58e1db5e8c127f2da2c285f4fa69c3b734"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 2027109451,
+     "source": "9d6d454d4739f1e95fc0d9ea6eb860b57140b9211f6f28b745fa6bc69fe8fc09",
+     "registry": "2b4b2c017eacfc65552263e136c16fd52128b4088a2b794fc85e9a5a6494e9a9",
+     "owners": 130,
+     "pieces": 19800,
+     "witnesses": 112221,
+     "profiles": 14943,
+     "zeroSediment": 194
+    },
+    "stock": [
+     15154.930383608424,
+     29785.335744138392,
+     7095.790570851174,
+     16753.23604860696,
+     992.6630425470157,
+     2534.6745153219117,
+     77488.76003578892,
+     208074.26033884494,
+     106269.85259782684,
+     301097.95118421706,
+     198753.02432131083,
+     600516.0563606797
+    ],
+    "relative": 0.0,
+    "projection": 2.010968062186352e-14,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 2027109451,
+     "source": "f8852cdead92e0f47ccd8cedb01145bdeb85b1a94de7ea5fb538a58299d5ba99",
+     "registry": "4f6dba210a1f7bb1997866f29b0ea092bea190b37774c8fa241a930610ff5cc4",
+     "owners": 130,
+     "pieces": 19800,
+     "witnesses": 112221,
+     "profiles": 14943,
+     "zeroSediment": 195
+    },
+    "stock": [
+     15154.930383608427,
+     29785.335744138396,
+     7095.790570851175,
+     16753.236048606963,
+     992.6630425470153,
+     2534.6745153219117,
+     77488.76003578886,
+     208074.26033884488,
+     106269.85259782684,
+     301097.95118421764,
+     198753.02432131086,
+     600516.0563606792
+    ],
+    "relative": 1.9331802386743882e-15,
+    "projection": 1.8443132504029504e-14,
+    "moved": 5498
+   },
+   "null": {
+    "root": {
+     "seed": 2027109451,
+     "source": "95848a79c1632e586caa0b3df211e994851f123dcf88e9ca64bfc1c469834e5e",
+     "registry": "17f496cf48ac0db3c9bcd9722350d3c316e862e9e1f6ecf96b668f217fd02eb2",
+     "owners": 130,
+     "pieces": 19800,
+     "witnesses": 112221,
+     "profiles": 14943,
+     "zeroSediment": 195
+    },
+    "stock": [
+     15154.930383608427,
+     29785.3357441384,
+     7095.790570851174,
+     16753.23604860696,
+     992.6630425470157,
+     2534.6745153219117,
+     77488.76003578886,
+     208074.2603388449,
+     106269.8525978269,
+     301097.95118421793,
+     198753.02432131083,
+     600516.0563606793
+    ],
+    "relative": 2.8997703580115827e-15,
+    "projection": 1.9209570788850687e-14,
+    "moved": 5502
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-J",
+     "stream": "historical",
+     "seed": 2027109451,
+     "kinematics": "8e182e99e232f797d48968739e1073ae22e136ed4881be3c433813814da08d93",
+     "registry": "2b4b2c017eacfc65552263e136c16fd52128b4088a2b794fc85e9a5a6494e9a9",
+     "q": "1f773aaee3e10c647be662220e27ea2c60b8ee1caa11516636c7c9387c7e91c2",
+     "columns": "f5e6bdfa1a431031d33dd171b758a4426a1db6a93ae2b104a3191332c17d1b41",
+     "delivery": "1d6d7781622a0d538926459f249adf5befc682df28832ea8e433df64849da0d7",
+     "parts": 366,
+     "arcs": 53,
+     "winner": "plate_05",
+     "stock": 0.08385693710124462,
+     "bed": {
+      "level": 0.07053611307050382,
+      "error": -4.163336342344337e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "7c5c99fb635d7ef4f46f39a0c5479e28928a7fa1a727631926c53cbd5c034acf",
+      "wet": 27802,
+      "changes": 2559
+     },
+     "pre": {
+      "dx": "f25cf344294e5730ec35daca18040604bd599cc328b59e0f68ad01d418a38e8b",
+      "movement": "edb3363fefa4f0c0361b6baf73cff1176f74da4413708a1a93496efb26855292",
+      "rise": "6a07e47643e6665348151205bcf6459f2992420330623ff06dd4b023c7276d17",
+      "winner": "plate_05",
+      "free": "7af1c71e901e450efc19d8f0976d08bbb6f43816d2b802ee8c514b22dee8775d",
+      "signed": "409f34f59755dae20c80ac192c1a401efd389818fe87171633210d694d742861",
+      "level": 0.06466416745494628,
+      "load": 1.7763568394002505e-15,
+      "water": -7.216449660063518e-16
+     },
+     "doubleWater": {
+      "level": 0.13357364544446715,
+      "error": -1.1102230246251565e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "a392ab8c88d1174adc301e672405091c6d6697e391c3c45da50ce3f41a9b2e2a",
+      "wet": 29119,
+      "changes": 2866
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.144482433920824,
+     7.048193031870252,
+     7.471911688992342,
+     10.771008896160417,
+     50.3486996096132
+    ],
+    "rho": [
+     2.540900562851782,
+     2.834350710167651,
+     2.9008052995102265,
+     2.933541563098968,
+     2.956382978723404
+    ],
+    "core": {
+     "total": 4433,
+     "n": 106,
+     "max": 757,
+     "innerMax": 628,
+     "inside": 101
+    },
+    "land": {
+     "total": 6515,
+     "n": 198,
+     "max": 1084,
+     "innerMax": 624,
+     "inside": 187
+    },
+    "dryPatch": 756,
+    "support": [
+     -0.15643044545634674,
+     -0.0053089558816997034,
+     -6.612431194263912e-07,
+     0.001590515701638092,
+     0.3013568953505807
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-pairs",
+     "stream": "historical",
+     "seed": 2027109451,
+     "kinematics": "8e182e99e232f797d48968739e1073ae22e136ed4881be3c433813814da08d93",
+     "registry": "4f6dba210a1f7bb1997866f29b0ea092bea190b37774c8fa241a930610ff5cc4",
+     "q": "1f773aaee3e10c647be662220e27ea2c60b8ee1caa11516636c7c9387c7e91c2",
+     "columns": "df288255dd984cffa2b42a54dcdc227258f9a0c8ac1e7b0b7d732f9adbad4164",
+     "delivery": "31d7dfb4848946f869bde45fe7fd8e1086f8a7dadf0b56ee9b80d668a538b50a",
+     "parts": 364,
+     "arcs": 53,
+     "winner": "plate_05",
+     "stock": 0.08385693710124462,
+     "bed": {
+      "level": 0.07054657453890917,
+      "error": 2.7755575615628914e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "baf44a59b005510718d2ffff5d35e4b1b1ac21d50f57262a162b1069a349b14d",
+      "wet": 27802,
+      "changes": 2562
+     },
+     "pre": {
+      "dx": "8ec11676f38b1399f412cc682134da96a595f18656ace63394693ae35053da1d",
+      "movement": "2d83040332fa019a7466547c53cab9a8b3b922a1fe8fe5ea93db9644cd647d4c",
+      "rise": "7dee9fd90a56bce2f1f3f7fd4855b5e99b8644f66d5cd1fb7bc8ca13734fc584",
+      "winner": "plate_05",
+      "free": "ada61cfd298b5e1a8714af9eb016ceece1ef8d3209134c0620bf0f631f17447b",
+      "signed": "ea9f9583b82bf8c946b05ff06ead87da0b3446e63d37d9b0c290a8ae9941f7e2",
+      "level": 0.06467873441923741,
+      "load": 1.7763568394002505e-15,
+      "water": -4.163336342344337e-17
+     },
+     "doubleWater": {
+      "level": 0.13357058251353998,
+      "error": 7.494005416219807e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "a48f2cd08e50e20b38f5ea1cc39c6dabe3c5d228c35d73d29e69d13dce4ecb61",
+      "wet": 29127,
+      "changes": 2875
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.144482433920824,
+     7.048097293117762,
+     7.471911688992342,
+     10.77714225374503,
+     49.113605186353446
+    ],
+    "rho": [
+     2.540900562851782,
+     2.834843530478506,
+     2.900800664675805,
+     2.933538347653595,
+     2.956382978723404
+    ],
+    "core": {
+     "total": 4433,
+     "n": 106,
+     "max": 757,
+     "innerMax": 628,
+     "inside": 101
+    },
+    "land": {
+     "total": 6516,
+     "n": 198,
+     "max": 1084,
+     "innerMax": 624,
+     "inside": 187
+    },
+    "dryPatch": 755,
+    "support": [
+     -0.15642229109447936,
+     -0.005310675855235054,
+     -8.806607739927919e-07,
+     0.0015905318936440052,
+     0.3013568953505807
+    ],
+    "delta": {
+     "pre": {
+      "lost": 38,
+      "new": 39,
+      "iou": 0.9882514494964907,
+      "split": 4,
+      "merge": 2,
+      "gone": 4,
+      "born": 2
+     },
+     "bed": {
+      "lost": 35,
+      "new": 35,
+      "iou": 0.9860027994401119,
+      "split": 0,
+      "merge": 2,
+      "gone": 1,
+      "born": 1
+     },
+     "changed": {
+      "B": 5429,
+      "support": 22742,
+      "rise": 34,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-null",
+     "stream": "historical",
+     "seed": 2027109451,
+     "kinematics": "8e182e99e232f797d48968739e1073ae22e136ed4881be3c433813814da08d93",
+     "registry": "17f496cf48ac0db3c9bcd9722350d3c316e862e9e1f6ecf96b668f217fd02eb2",
+     "q": "1f773aaee3e10c647be662220e27ea2c60b8ee1caa11516636c7c9387c7e91c2",
+     "columns": "97aa5a73bf2e6e7c56e3f5097ac5292517adf15eac07f41d8c98d7bee30a97e7",
+     "delivery": "dc5f0365d06fc0120a73e56824c99d4901b11e01025efbad5f6dbf99122d3193",
+     "parts": 363,
+     "arcs": 53,
+     "winner": "plate_05",
+     "stock": 0.08385693710124462,
+     "bed": {
+      "level": 0.07054573064502828,
+      "error": 6.938893903907228e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "5b303ad9b3c026a6d0b2efdb8e7b9575e751dee17c947dc1e8569d12b32d0075",
+      "wet": 27804,
+      "changes": 2557
+     },
+     "pre": {
+      "dx": "1586d3fd3d183d8c7c5d124b75e466acc409941a00dd831339eeffb53480b50f",
+      "movement": "2eb1eca9fce00f8182b48b4e62a072192b05c30fdae27b5774443a09e33fbd77",
+      "rise": "84d4acc8523bc3e3606ab71824fcf305431b58f9a19f817aabd970066d9665fb",
+      "winner": "plate_05",
+      "free": "8ed7fdd93d1c16fdca0b386fb9a4206f9c996f13a91069063f78b5986dd1d0a2",
+      "signed": "d1d2031f3a281752274bbae4477ced9af7df0bcf59d2ff9d9a40160afe71eec3",
+      "level": 0.06467647974045625,
+      "load": 1.7763568394002505e-15,
+      "water": -3.191891195797325e-16
+     },
+     "doubleWater": {
+      "level": 0.1335689519072655,
+      "error": -3.608224830031759e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "414a0c4b0fac35fee4fe8b4cf7137bc6cb5ab59a989c82244e3448ae244b3d38",
+      "wet": 29116,
+      "changes": 2861
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     4.144482433920824,
+     7.048165789845343,
+     7.4717843928363,
+     10.778577366865306,
+     49.113605186353446
+    ],
+    "rho": [
+     2.540900562851782,
+     2.8346022727287408,
+     2.900792504741778,
+     2.933534498737552,
+     2.956382978723404
+    ],
+    "core": {
+     "total": 4433,
+     "n": 106,
+     "max": 757,
+     "innerMax": 628,
+     "inside": 101
+    },
+    "land": {
+     "total": 6513,
+     "n": 200,
+     "max": 1084,
+     "innerMax": 623,
+     "inside": 189
+    },
+    "dryPatch": 755,
+    "support": [
+     -0.156439302652126,
+     -0.00530850479885386,
+     -7.669401277804466e-07,
+     0.0015907140876211534,
+     0.3013568953505807
+    ],
+    "delta": {
+     "pre": {
+      "lost": 43,
+      "new": 41,
+      "iou": 0.9871873093349604,
+      "split": 5,
+      "merge": 2,
+      "gone": 4,
+      "born": 3
+     },
+     "bed": {
+      "lost": 30,
+      "new": 28,
+      "iou": 0.9883860632759311,
+      "split": 1,
+      "merge": 1,
+      "gone": 1,
+      "born": 1
+     },
+     "changed": {
+      "B": 5419,
+      "support": 22657,
+      "rise": 35,
+      "q": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "64847321",
+  "stream": "historical",
+  "organization": {
+   "pairs": 2048,
+   "cross": 0,
+   "eligible": 10014,
+   "edges": 16451,
+   "externalEdges": 0,
+   "realized": {
+    "J": 156,
+    "pairs": 2141,
+    "null": 263
+   },
+   "links": "2a690af097f9ae3ce49f7fa45b0c0f25ca41926eb4dcdce1a0d6816a595c8c1b"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 64847321,
+     "source": "f56298860274ecb52d5c975bacc9baa01275e91243d13408d6220470ebb2db54",
+     "registry": "adc8ab038cd80cb9827e4f2d06532eb0c56a9e16b2880ff4e84fb8dcc950b0e6",
+     "owners": 160,
+     "pieces": 22098,
+     "witnesses": 117297,
+     "profiles": 15415,
+     "zeroSediment": 189
+    },
+    "stock": [
+     15675.219691067146,
+     30907.0385755781,
+     8597.69578900169,
+     20349.277365115035,
+     1377.1687302130274,
+     3518.594476744602,
+     87627.8245491101,
+     236055.1333452383,
+     116070.4938876531,
+     328548.32196655235,
+     204595.6356138818,
+     616856.1900227298
+    ],
+    "relative": 0.0,
+    "projection": 2.3504052601490815e-14,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 64847321,
+     "source": "b47981679cbf0bc2926e57c5ad90d3cba350beea2d646a9d4a99712bcba96618",
+     "registry": "80571cb7b0cbe57ba03ace462f5442cc09d42c3125ecf3c9396205f81f59cbd7",
+     "owners": 160,
+     "pieces": 22098,
+     "witnesses": 117297,
+     "profiles": 15415,
+     "zeroSediment": 191
+    },
+    "stock": [
+     15675.219691067145,
+     30907.03857557811,
+     8597.695789001697,
+     20349.27736511502,
+     1377.1687302130279,
+     3518.5944767446026,
+     87627.82454911007,
+     236055.1333452387,
+     116070.4938876532,
+     328548.32196655223,
+     204595.63561388184,
+     616856.19002273
+    ],
+    "relative": 1.602802661292645e-15,
+    "projection": 2.3699919706503235e-14,
+    "moved": 6451
+   },
+   "null": {
+    "root": {
+     "seed": 64847321,
+     "source": "6956353f4c7f7ce9b973bea029e859f3e54744fcc74ca72b16a47d19b3eeb6c8",
+     "registry": "f371c3f79c68b119d53654d9e7a78a5490f93bb1a6666c55233658fd09e950c9",
+     "owners": 160,
+     "pieces": 22098,
+     "witnesses": 117297,
+     "profiles": 15415,
+     "zeroSediment": 192
+    },
+    "stock": [
+     15675.219691067146,
+     30907.03857557811,
+     8597.695789001695,
+     20349.27736511502,
+     1377.1687302130279,
+     3518.5944767446026,
+     87627.82454911004,
+     236055.1333452386,
+     116070.4938876531,
+     328548.321966552,
+     204595.63561388178,
+     616856.1900227303
+    ],
+    "relative": 1.2329251240712654e-15,
+    "projection": 2.2328849971416275e-14,
+    "moved": 6439
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-J",
+     "stream": "historical",
+     "seed": 64847321,
+     "kinematics": "5faaec8300c19024f5b7c259a3a6bc12f13fbfb966bd4dfbe5f561956b865170",
+     "registry": "adc8ab038cd80cb9827e4f2d06532eb0c56a9e16b2880ff4e84fb8dcc950b0e6",
+     "q": "abdc83f0e54cbeaeea0ba702c977e7b5ee5d74136ec7d78a24123ca708ecff78",
+     "columns": "445dd286a277201c31dd75aa3da58ded67cc94130afeb0d316c8a46e9ae4f82f",
+     "delivery": "eac67a45fff964c9fe76626f8a655abfa1aabe133233cbc2eef284ffd3752297",
+     "parts": 355,
+     "arcs": 17,
+     "winner": "plate_01",
+     "stock": 0.09538585459773984,
+     "bed": {
+      "level": 0.08349206623177523,
+      "error": -9.159339953157541e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "d6a6e30886a0d59e0a6f12e0e482f68c7648625b43e37fe3e88c4be121771bbc",
+      "wet": 27329,
+      "changes": 1419
+     },
+     "pre": {
+      "dx": "106b28d9831480aba19ce3fa939c27a9ea75fffc0a4ac614bfce100a3d58b95e",
+      "movement": "837545498e0d4bdaac038d8d35f8a8a6c1656013a3b4f0d48aca6dd9d9b8113e",
+      "rise": "62927da2a333d8f4d898f65b00214accf3b58e8064db85e53f3b6d07725ffbe7",
+      "winner": "plate_01",
+      "free": "a3bdf44dc7b1494463d597ba40ead5ffc668ab4e7dcc8451a6fa89b443d9ffcd",
+      "signed": "6f585063f6e079d7f211450d66385cd383236137345a0a67dbbdfc33ab3b2fee",
+      "level": 0.07695322021158736,
+      "load": 1.7763568394002505e-15,
+      "water": 4.0245584642661925e-16
+     },
+     "doubleWater": {
+      "level": 0.15437584927591838,
+      "error": 2.275957200481571e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "c0ff13c47f0b82f51fe4505ed17d62f1eeb672b3eb75d8c359399635f04533ff",
+      "wet": 29877,
+      "changes": 3453
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.400000000000032,
+     7.059976543042426,
+     7.661060533434504,
+     12.795923227947725,
+     52.48140205332285
+    ],
+    "rho": [
+     2.4559104477611937,
+     2.828068335859828,
+     2.89312767835084,
+     2.9312566964555375,
+     2.956523469779048
+    ],
+    "core": {
+     "total": 5242,
+     "n": 144,
+     "max": 632,
+     "innerMax": 632,
+     "inside": 132
+    },
+    "land": {
+     "total": 6344,
+     "n": 227,
+     "max": 1493,
+     "innerMax": 1493,
+     "inside": 218
+    },
+    "dryPatch": 632,
+    "support": [
+     -0.18756679410784335,
+     -0.0012313145937030909,
+     2.864550845479985e-05,
+     0.002427649125459952,
+     0.20174048735061997
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-pairs",
+     "stream": "historical",
+     "seed": 64847321,
+     "kinematics": "5faaec8300c19024f5b7c259a3a6bc12f13fbfb966bd4dfbe5f561956b865170",
+     "registry": "80571cb7b0cbe57ba03ace462f5442cc09d42c3125ecf3c9396205f81f59cbd7",
+     "q": "abdc83f0e54cbeaeea0ba702c977e7b5ee5d74136ec7d78a24123ca708ecff78",
+     "columns": "ba83f7440968f20f263ed7f42b7443020846968ef204a1f3148c1bfa86fba84f",
+     "delivery": "e3bcc032419dc0a354d70594347fbbf050e412c89c0d83f99cd25df97c3d2341",
+     "parts": 359,
+     "arcs": 17,
+     "winner": "plate_01",
+     "stock": 0.09538585459773984,
+     "bed": {
+      "level": 0.08349818556121316,
+      "error": 1.1102230246251565e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "a196530d8b382a9cf9fc235e172636a2f6c0e02f02f777302a9c1cb882ef8e1f",
+      "wet": 27331,
+      "changes": 1440
+     },
+     "pre": {
+      "dx": "fef4c193e860410c0dd83bca1ab0624f560febfed4f199e87131dabf4686e5ae",
+      "movement": "0a55074582a1ebdc66c9407c10e0e1e79268f51b89ebe6fff2211c1efe532417",
+      "rise": "d832d42a66cbaa10f14b3c74e223b24761d8c4b904b21ffd85d940f396cd6232",
+      "winner": "plate_01",
+      "free": "f2df263cf73369512941f86d8eebba39b6540c6205b77f86d565fdb1ff7d10e6",
+      "signed": "a295d80193a6f1179efeacff986a28d787576a8d14a2eb2a59bb1d2e8fa75302",
+      "level": 0.07695678395746598,
+      "load": 1.7763568394002505e-15,
+      "water": 4.996003610813204e-16
+     },
+     "doubleWater": {
+      "level": 0.15436853627823047,
+      "error": -8.326672684688674e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "1add4f0b346cb12ff84d313795a20e3fe49eb6673237149361f2346ec1e16747",
+      "wet": 29881,
+      "changes": 3462
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.400000000000032,
+     7.059976543042426,
+     7.661060533434504,
+     12.795923227947725,
+     51.449688594873436
+    ],
+    "rho": [
+     2.4559104477611937,
+     2.8283635643548988,
+     2.89317430152259,
+     2.9312599340306136,
+     2.956523469779048
+    ],
+    "core": {
+     "total": 5242,
+     "n": 144,
+     "max": 632,
+     "innerMax": 632,
+     "inside": 132
+    },
+    "land": {
+     "total": 6349,
+     "n": 230,
+     "max": 1497,
+     "innerMax": 1497,
+     "inside": 221
+    },
+    "dryPatch": 631,
+    "support": [
+     -0.18753327499539515,
+     -0.0012313145937030909,
+     2.8468105866347182e-05,
+     0.00242762080057244,
+     0.201740712636857
+    ],
+    "delta": {
+     "pre": {
+      "lost": 38,
+      "new": 43,
+      "iou": 0.9873179896665101,
+      "split": 4,
+      "merge": 2,
+      "gone": 2,
+      "born": 3
+     },
+     "bed": {
+      "lost": 42,
+      "new": 40,
+      "iou": 0.985033765285636,
+      "split": 2,
+      "merge": 2,
+      "gone": 1,
+      "born": 2
+     },
+     "changed": {
+      "B": 6475,
+      "support": 26940,
+      "rise": 24,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-null",
+     "stream": "historical",
+     "seed": 64847321,
+     "kinematics": "5faaec8300c19024f5b7c259a3a6bc12f13fbfb966bd4dfbe5f561956b865170",
+     "registry": "f371c3f79c68b119d53654d9e7a78a5490f93bb1a6666c55233658fd09e950c9",
+     "q": "abdc83f0e54cbeaeea0ba702c977e7b5ee5d74136ec7d78a24123ca708ecff78",
+     "columns": "a40d2932f8506fe282a7bb5d9aa4407c100b3b7221434608dd10a0de9b62319f",
+     "delivery": "a7e58299127f8112b032843083c7f3f315ee6753c859289a6c26faf5f686cd54",
+     "parts": 357,
+     "arcs": 17,
+     "winner": "plate_01",
+     "stock": 0.09538585459773984,
+     "bed": {
+      "level": 0.08349219731843747,
+      "error": -2.7755575615628914e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "8a94aadad8ec7f84d0be129929eff275982a943063f8745d2cd2c07b8d07e0c4",
+      "wet": 27335,
+      "changes": 1423
+     },
+     "pre": {
+      "dx": "1664928bcc1bdbfdba51e44f916f3eb5c151617d5987a612f86e1eee874aa248",
+      "movement": "fdb05c5dc86517ea632942e56ba482bc6b71c1f2feefd25c1269888fcbaf03ba",
+      "rise": "759d8e638c9a12950c1431b34da38e5483cc96d7158f4e65b5053944be8f0c01",
+      "winner": "plate_01",
+      "free": "a60ef64fdbc3d0f27cb8fedebcba2b6be8ca6850800dcbf34eb990f1b4a7c6f4",
+      "signed": "38637a531481c564d54c9cbe9f670ecff7eb41cad992bd29f187ec6e318b6d7f",
+      "level": 0.07695127884610817,
+      "load": 1.7763568394002505e-15,
+      "water": -7.355227538141662e-16
+     },
+     "doubleWater": {
+      "level": 0.15437002687025778,
+      "error": 1.8318679906315083e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "e45de2aa60a395736ed1d1dd8077ae1d5613b53c6027fd7a894915fda62dcb98",
+      "wet": 29857,
+      "changes": 3431
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.400000000000032,
+     7.059933486693151,
+     7.660776033243947,
+     12.806153575405713,
+     51.16403969570681
+    ],
+    "rho": [
+     2.4559104477611937,
+     2.828114209028866,
+     2.8931474921354914,
+     2.9312534640868955,
+     2.956523469779048
+    ],
+    "core": {
+     "total": 5242,
+     "n": 144,
+     "max": 632,
+     "innerMax": 632,
+     "inside": 132
+    },
+    "land": {
+     "total": 6342,
+     "n": 233,
+     "max": 1495,
+     "innerMax": 1495,
+     "inside": 224
+    },
+    "dryPatch": 630,
+    "support": [
+     -0.18752017571006566,
+     -0.0012313145937030909,
+     2.8633889632034837e-05,
+     0.0024267881868077733,
+     0.20174102800046
+    ],
+    "delta": {
+     "pre": {
+      "lost": 42,
+      "new": 40,
+      "iou": 0.9871553884711779,
+      "split": 5,
+      "merge": 2,
+      "gone": 2,
+      "born": 5
+     },
+     "bed": {
+      "lost": 40,
+      "new": 34,
+      "iou": 0.9864790791156587,
+      "split": 2,
+      "merge": 3,
+      "gone": 1,
+      "born": 2
+     },
+     "changed": {
+      "B": 6432,
+      "support": 26813,
+      "rise": 26,
+      "q": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "158928527",
+  "stream": "historical",
+  "organization": {
+   "pairs": 2036,
+   "cross": 0,
+   "eligible": 10055,
+   "edges": 16458,
+   "externalEdges": 0,
+   "realized": {
+    "J": 155,
+    "pairs": 2135,
+    "null": 278
+   },
+   "links": "09d5c34dd69ecb1e5111089276b0b18cbedf7b313a5883e08a8726ced88ad39e"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 158928527,
+     "source": "6cf4e0ee9dff5608e5798ba96b513805a2e4f73059980f0ee6bf387588152785",
+     "registry": "165bcaed2b86825597438056aa899fd43e7dca059cbe36f59e8fdd80894782b3",
+     "owners": 160,
+     "pieces": 22084,
+     "witnesses": 116761,
+     "profiles": 15663,
+     "zeroSediment": 181
+    },
+    "stock": [
+     15631.461870398623,
+     30910.50825718352,
+     8984.752346156547,
+     21299.17930256044,
+     1335.753570662144,
+     3415.3586491894957,
+     91251.32401257474,
+     245999.51644014954,
+     120390.42149833006,
+     340860.4096888669,
+     207089.50641477792,
+     624040.2310193308
+    ],
+    "relative": 0.0,
+    "projection": 2.3117763238193123e-14,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 158928527,
+     "source": "d2a1670128bdf87de7cc918caa35f07aa36cea37c3ccf45a5c7dc7206016431b",
+     "registry": "835ed4576d507e17b9926d40c13b5db3378a09668db3b2d6eac91b2cc63e4e75",
+     "owners": 160,
+     "pieces": 22084,
+     "witnesses": 116761,
+     "profiles": 15663,
+     "zeroSediment": 184
+    },
+    "stock": [
+     15631.46187039863,
+     30910.50825718352,
+     8984.75234615654,
+     21299.17930256047,
+     1335.7535706621438,
+     3415.3586491894957,
+     91251.32401257457,
+     245999.5164401493,
+     120390.42149833022,
+     340860.40968886693,
+     207089.50641477783,
+     624040.2310193307
+    ],
+    "relative": 1.913648756661751e-15,
+    "projection": 1.9358777345803986e-14,
+    "moved": 6458
+   },
+   "null": {
+    "root": {
+     "seed": 158928527,
+     "source": "f6f00fb686ff061883b5931550830b874d5f3394cf803a15783c28e47c8aa406",
+     "registry": "1139ddfd2a2c7ceabe76ae185ab96ac14f6bae7e9f88e50b67e7a994737384d3",
+     "owners": 160,
+     "pieces": 22084,
+     "witnesses": 116761,
+     "profiles": 15663,
+     "zeroSediment": 180
+    },
+    "stock": [
+     15631.461870398623,
+     30910.508257183512,
+     8984.752346156538,
+     21299.179302560457,
+     1335.7535706621434,
+     3415.3586491894966,
+     91251.3240125745,
+     245999.5164401493,
+     120390.42149833027,
+     340860.40968886676,
+     207089.50641477795,
+     624040.2310193308
+    ],
+    "relative": 2.551531675549001e-15,
+    "projection": 1.6955414253688396e-14,
+    "moved": 6458
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-J",
+     "stream": "historical",
+     "seed": 158928527,
+     "kinematics": "00bc6d4ec7accf5af72142bb5a8e8297f2c98750fd596f2f152d94c630b372d7",
+     "registry": "165bcaed2b86825597438056aa899fd43e7dca059cbe36f59e8fdd80894782b3",
+     "q": "60d5ff3e18bd6e95ca36f4ed7e2baf3728c72779db4e465cec6dfb4fe17b6dd6",
+     "columns": "56fd1c06d90183088efe495fda0ccf5c6503c70a843dec148035217b3cf562df",
+     "delivery": "92cacdebcd5690f937f9e21c6bd2a80c55e7f44ada13d0b42a00bc7a685fa088",
+     "parts": 407,
+     "arcs": 105,
+     "winner": "plate_03",
+     "stock": 0.0918480876518603,
+     "bed": {
+      "level": 0.08127724104328858,
+      "error": 1.249000902703301e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "af492a535c6f5fb071a3cfaf20a12c3120d4d1c6686369f6e49475c9ea28a5ef",
+      "wet": 26902,
+      "changes": 2132
+     },
+     "pre": {
+      "dx": "741ac3e15d85f50fec0f92e33b7a40b55cc1c7a9660ac21570d2b07946035fd0",
+      "movement": "5d01e1226fb8a44b5804211cb17b3550df56b67fbf50e096e44d519218285f81",
+      "rise": "dd090a6ee2e455bf82ddd5590715d7dce594f6ae60801da525b436dc64f51d3b",
+      "winner": "plate_03",
+      "free": "c5c33ca8d59428ef32d2a208dd15bb357de481109b6618d5996258df362ceb1b",
+      "signed": "7c9e5cf59a24db05ac7c9ebad98db3afacf73a06b5097ed0cd9af61bc9991cb2",
+      "level": 0.08345595257113593,
+      "load": 1.7763568394002505e-15,
+      "water": -1.1102230246251565e-16
+     },
+     "doubleWater": {
+      "level": 0.16029978698340616,
+      "error": 8.604228440844963e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "4c741ade2ab8127346ecb338ac683a71c326388e37e8f2887d775fc50b304733",
+      "wet": 29344,
+      "changes": 3884
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.119999999999997,
+     7.058459533526822,
+     7.658847678977207,
+     13.599526131016962,
+     49.63987635421212
+    ],
+    "rho": [
+     2.4559430819373467,
+     2.8273633960100577,
+     2.8932016262188105,
+     2.9311104981226586,
+     2.9565808297567955
+    ],
+    "core": {
+     "total": 5570,
+     "n": 137,
+     "max": 747,
+     "innerMax": 684,
+     "inside": 123
+    },
+    "land": {
+     "total": 7308,
+     "n": 158,
+     "max": 2112,
+     "innerMax": 271,
+     "inside": 143
+    },
+    "dryPatch": 737,
+    "support": [
+     -0.1300616384102246,
+     -0.00043217878605660703,
+     3.592592967845837e-05,
+     0.005543288673620049,
+     0.4199087329278433
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-pairs",
+     "stream": "historical",
+     "seed": 158928527,
+     "kinematics": "00bc6d4ec7accf5af72142bb5a8e8297f2c98750fd596f2f152d94c630b372d7",
+     "registry": "835ed4576d507e17b9926d40c13b5db3378a09668db3b2d6eac91b2cc63e4e75",
+     "q": "60d5ff3e18bd6e95ca36f4ed7e2baf3728c72779db4e465cec6dfb4fe17b6dd6",
+     "columns": "bcacb09393ef7b3fd9145b1733898fbc7ed77462ef81abc64656b75fd7f8b9be",
+     "delivery": "3839b37dbf4b799354f95f99a847addc36effa228b39fa848666de30cc061b3b",
+     "parts": 408,
+     "arcs": 105,
+     "winner": "plate_03",
+     "stock": 0.0918480876518603,
+     "bed": {
+      "level": 0.08128793180111467,
+      "error": -2.498001805406602e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "4b85a396d047e295e5faf0c69e51d09511186217bb09e21b7993705a5ed9ca01",
+      "wet": 26901,
+      "changes": 2118
+     },
+     "pre": {
+      "dx": "4f6a2f10719a80b6fa4b77d11d6392758f23628a84ea84c88069e6b5d989ab2d",
+      "movement": "03476ff424d4f5fb7622488879c5760a47024ee2ee5a5de6a7e72d0b7d127048",
+      "rise": "0ad9bc129908216286dbbe23a5acccab5cc959fe7bab6749103c143af4362585",
+      "winner": "plate_03",
+      "free": "24d210171823e62192e0c2af8f7eb7e16b1e1732bed3265d9cb9345646ba97d0",
+      "signed": "91de7ee181889c2b9a2df6b50e5bbf66f1eb33f05147d77982557c1344d4daf9",
+      "level": 0.08344683948475697,
+      "load": 1.7763568394002505e-15,
+      "water": -1.8041124150158794e-16
+     },
+     "doubleWater": {
+      "level": 0.16027856394324502,
+      "error": -2.1649348980190553e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "912398cf63bed5c9a897799a9afa3ae37f7f6f1887dc0d0e2fbbd5533a729335",
+      "wet": 29349,
+      "changes": 3898
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.119999999999997,
+     7.058444441588939,
+     7.65851893321573,
+     13.599526131016962,
+     51.51678206463229
+    ],
+    "rho": [
+     2.4559430819373467,
+     2.827497494283187,
+     2.893198982783573,
+     2.9311104981226586,
+     2.9565808297567955
+    ],
+    "core": {
+     "total": 5570,
+     "n": 137,
+     "max": 747,
+     "innerMax": 684,
+     "inside": 123
+    },
+    "land": {
+     "total": 7317,
+     "n": 156,
+     "max": 2109,
+     "innerMax": 272,
+     "inside": 141
+    },
+    "dryPatch": 737,
+    "support": [
+     -0.13007804953874985,
+     -0.0004353267216990128,
+     3.6130957856539414e-05,
+     0.005545530855040136,
+     0.4199087329278433
+    ],
+    "delta": {
+     "pre": {
+      "lost": 41,
+      "new": 50,
+      "iou": 0.9876325088339223,
+      "split": 1,
+      "merge": 4,
+      "gone": 1,
+      "born": 2
+     },
+     "bed": {
+      "lost": 41,
+      "new": 42,
+      "iou": 0.9859512525389302,
+      "split": 1,
+      "merge": 3,
+      "gone": 0,
+      "born": 2
+     },
+     "changed": {
+      "B": 6692,
+      "support": 26563,
+      "rise": 43,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-historical-null",
+     "stream": "historical",
+     "seed": 158928527,
+     "kinematics": "00bc6d4ec7accf5af72142bb5a8e8297f2c98750fd596f2f152d94c630b372d7",
+     "registry": "1139ddfd2a2c7ceabe76ae185ab96ac14f6bae7e9f88e50b67e7a994737384d3",
+     "q": "60d5ff3e18bd6e95ca36f4ed7e2baf3728c72779db4e465cec6dfb4fe17b6dd6",
+     "columns": "0d64cb24aad1e789144b8bb52d85b99334303fb05456027d4a97f1104097f8e4",
+     "delivery": "46c5b1ea363614414188960a913926eae809d4d39163b72dc3733a179a1f01eb",
+     "parts": 406,
+     "arcs": 105,
+     "winner": "plate_03",
+     "stock": 0.0918480876518603,
+     "bed": {
+      "level": 0.08128779212093659,
+      "error": 9.71445146547012e-17,
+      "load": 1.7763568394002505e-15,
+      "signed": "f5f7d18c439211d94c97979ca967f88d3102e6f1cd5df8584a9a6fb2131a363b",
+      "wet": 26900,
+      "changes": 2130
+     },
+     "pre": {
+      "dx": "456b210e26c95f302f54c960d589fcd2c1df8bbe5ac908a900f45ef8eb25206e",
+      "movement": "a8d3f582515461bfa34ab273262ebfb634abd1d0df2330134b86dbe3ef42b13f",
+      "rise": "e4dfeb06b693c0c462ea7bc39da5ab254b04b7bf7cee897e9dc4c903abe35d7c",
+      "winner": "plate_03",
+      "free": "a081df7ce8d2e15738196005724b2bb5d299f29ea1127d4275a61a01e337df3f",
+      "signed": "88ac6921d4f6dea8165f7320853525f4ddfc4e8cf38cfcb8447870ab7a289d96",
+      "level": 0.08345526816991886,
+      "load": 1.7763568394002505e-15,
+      "water": -1.3877787807814457e-16
+     },
+     "doubleWater": {
+      "level": 0.16029168683359937,
+      "error": 1.1379786002407855e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "14b4dce4ac850c2a7141874c78b03f4c9295301b9674e950ce65e8a9efd9b965",
+      "wet": 29327,
+      "changes": 3869
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.119999999999997,
+     7.058444441588939,
+     7.65966966099513,
+     13.578694193244598,
+     47.84962572423807
+    ],
+    "rho": [
+     2.4559430819373467,
+     2.8273605603170173,
+     2.8932740262468837,
+     2.931114317093094,
+     2.9565808297567955
+    ],
+    "core": {
+     "total": 5570,
+     "n": 137,
+     "max": 747,
+     "innerMax": 684,
+     "inside": 123
+    },
+    "land": {
+     "total": 7310,
+     "n": 156,
+     "max": 2108,
+     "innerMax": 272,
+     "inside": 141
+    },
+    "dryPatch": 737,
+    "support": [
+     -0.13007753933221924,
+     -0.0004316133986926804,
+     3.619800294332731e-05,
+     0.00554582206219624,
+     0.4199087329278433
+    ],
+    "delta": {
+     "pre": {
+      "lost": 41,
+      "new": 43,
+      "iou": 0.9885729832675827,
+      "split": 1,
+      "merge": 3,
+      "gone": 2,
+      "born": 2
+     },
+     "bed": {
+      "lost": 40,
+      "new": 42,
+      "iou": 0.9861205145565335,
+      "split": 1,
+      "merge": 3,
+      "gone": 0,
+      "born": 2
+     },
+     "changed": {
+      "B": 6683,
+      "support": 26518,
+      "rise": 44,
+      "q": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "seed": "2027808484",
+  "stream": "causal",
+  "organization": {
+   "pairs": 1283,
+   "cross": 0,
+   "eligible": 6111,
+   "edges": 9557,
+   "externalEdges": 0,
+   "realized": {
+    "J": 158,
+    "pairs": 1367,
+    "null": 251
+   },
+   "links": "45097007dff293b273bd4f37f11f44d4f0898cefd7ec9053e10e37b38f22cf74"
+  },
+  "results": {
+   "J": {
+    "root": {
+     "seed": 2027808484,
+     "source": "b9faf4590d2eb183b6e796a87a57562ef372b1900603e2c3f7abbb7c51191c49",
+     "registry": "8ba9f100b55408eae4bf8cbbe96a3b5f2c6026df209e553b9bab2ddc80fcbcf4",
+     "owners": 150,
+     "pieces": 17454,
+     "witnesses": 106404,
+     "profiles": 13371,
+     "zeroSediment": 227
+    },
+    "stock": [
+     15207.66665575901,
+     29871.453109862225,
+     7462.490527745775,
+     17604.293181914476,
+     995.803428376346,
+     2544.7045805902762,
+     71830.29579126484,
+     192756.29081991306,
+     100522.92644692512,
+     284652.91443488706,
+     194356.4200819884,
+     587187.9535742054
+    ],
+    "relative": 0.0,
+    "projection": 2.878376756160962e-14,
+    "moved": 0
+   },
+   "pairs": {
+    "root": {
+     "seed": 2027808484,
+     "source": "33dc01306eb644bcd44a98ee248f616eaeaf260e754da1d2fc8a3934296f6135",
+     "registry": "9a191bf2b5353de2f2fea738adaea1bc60521fc0aa151e995b1e1e31b7e2165f",
+     "owners": 150,
+     "pieces": 17454,
+     "witnesses": 106404,
+     "profiles": 13371,
+     "zeroSediment": 226
+    },
+    "stock": [
+     15207.666655759014,
+     29871.453109862217,
+     7462.4905277457765,
+     17604.29318191448,
+     995.803428376346,
+     2544.7045805902762,
+     71830.29579126489,
+     192756.2908199126,
+     100522.92644692506,
+     284652.91443488724,
+     194356.42008198836,
+     587187.9535742056
+    ],
+    "relative": 2.4158033199694318e-15,
+    "projection": 3.406079161457131e-14,
+    "moved": 3950
+   },
+   "null": {
+    "root": {
+     "seed": 2027808484,
+     "source": "4500549798c4ee08927fc0fa3a7315dee39c2d3b439d2b28d08f6d3f4b5f55a6",
+     "registry": "e2185914e0e5aa32bd0f1b36a1da58e7ac62b3f8ea0ef4fa8221882d3de673fe",
+     "owners": 150,
+     "pieces": 17454,
+     "witnesses": 106404,
+     "profiles": 13371,
+     "zeroSediment": 226
+    },
+    "stock": [
+     15207.66665575901,
+     29871.45310986222,
+     7462.490527745774,
+     17604.29318191448,
+     995.8034283763458,
+     2544.704580590276,
+     71830.2957912648,
+     192756.29081991277,
+     100522.92644692502,
+     284652.91443488735,
+     194356.42008198836,
+     587187.9535742055
+    ],
+    "relative": 1.5098770749808947e-15,
+    "projection": 3.370099452005121e-14,
+    "moved": 3944
+   }
+  },
+  "runs": {
+   "J": {
+    "input": {
+     "version": "worldgen-v1-06a2k-causal-J",
+     "stream": "causal",
+     "seed": 2027808484,
+     "kinematics": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+     "registry": "8ba9f100b55408eae4bf8cbbe96a3b5f2c6026df209e553b9bab2ddc80fcbcf4",
+     "q": "3ae191c930f3690544b10fa2c030b6395870c5ba03c5affebd1e7f33bf799c5a",
+     "columns": "1c1c8b745ffca9e600f2743b3216ce3e066f177ddd2523dbfead1849c49849f4",
+     "delivery": "cb4bf5ff037a739ca7f8794a4c36541613b19faed0a21da87be68fd54cdd0380",
+     "parts": 367,
+     "arcs": 0,
+     "winner": "plate_03",
+     "stock": 0.08860343512870011,
+     "bed": {
+      "level": 0.07306732855974478,
+      "error": -1.3877787807814457e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "3a1d3a16bdfbd587312430708e860d42ff2c4b1c56221607768fd89fa97d86a3",
+      "wet": 28329,
+      "changes": 2032
+     },
+     "pre": {
+      "dx": "4448ffedaac3d2ed2d4033e27ba10a8de18273a3f68fe6d73f64bd07d5d1173c",
+      "movement": "fbedbe44cd11b0b91772c445672699726429aabe741ab43085939f6bb9efb87f",
+      "rise": "71b89a72440169ace13041306cc931e8d82ba0dd9ea71ff03c17726b218ec224",
+      "winner": "plate_03",
+      "free": "f3f18adcaec96e2981045a28522461cbbd3f0609a03c5b86055d0140398eea5e",
+      "signed": "6ecb7ebf57b8006973913763f8acf2c75a9072c94431f45c9e31424ed5a2d7e5",
+      "level": 0.06648549038221187,
+      "load": 1.7763568394002505e-15,
+      "water": 6.522560269672795e-16
+     },
+     "doubleWater": {
+      "level": 0.13764104228883814,
+      "error": 5.273559366969494e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "8a151b9eb8a7cfd629033f48e5472f871e21ab40d0decc69464943269f699e8d",
+      "wet": 29548,
+      "changes": 2485
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.30538452469788,
+     7.038737365812343,
+     7.439268898982958,
+     10.044076575022054,
+     52.846227609739266
+    ],
+    "rho": [
+     2.4728303362001567,
+     2.833839001827738,
+     2.9026087353302907,
+     2.9342832872011404,
+     2.956497175141243
+    ],
+    "core": {
+     "total": 3948,
+     "n": 117,
+     "max": 308,
+     "innerMax": 308,
+     "inside": 108
+    },
+    "land": {
+     "total": 5705,
+     "n": 200,
+     "max": 1235,
+     "innerMax": 334,
+     "inside": 185
+    },
+    "dryPatch": 308,
+    "support": [
+     -0.2238536553021261,
+     -0.000178944130493245,
+     1.7788472367996633e-05,
+     0.00225736003874287,
+     0.2582093778160498
+    ]
+   },
+   "pairs": {
+    "input": {
+     "version": "worldgen-v1-06a2k-causal-pairs",
+     "stream": "causal",
+     "seed": 2027808484,
+     "kinematics": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+     "registry": "9a191bf2b5353de2f2fea738adaea1bc60521fc0aa151e995b1e1e31b7e2165f",
+     "q": "3ae191c930f3690544b10fa2c030b6395870c5ba03c5affebd1e7f33bf799c5a",
+     "columns": "9278d47c9a19d452adac0269d256f44159b63550fab66d9a8478d6f2937a4493",
+     "delivery": "c823f1f632376b7335f350197224a104a62519ccabf751e6f38b6ed1dc5ad12d",
+     "parts": 363,
+     "arcs": 0,
+     "winner": "plate_03",
+     "stock": 0.08860343512870011,
+     "bed": {
+      "level": 0.07305934813476092,
+      "error": -3.469446951953614e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "86cf9c8c28d4898d15d4e11ed1802ffea6b3e3435f333cb10df106199631c671",
+      "wet": 28340,
+      "changes": 2054
+     },
+     "pre": {
+      "dx": "806c1d71f655d4a08207620edede88073ad8e20eb820d9420cddc8bfb4d9d4e2",
+      "movement": "74fa83037d53dd044ad5e0ebc3f82f15476b481b60275363d7b2462e036b77a6",
+      "rise": "e2e51c34d9c59e4cab3eb32fe1fb5cf55da1134203cd40268b229f11cce5fc33",
+      "winner": "plate_03",
+      "free": "2c4bb9056bc049746e50e9b67b03357bc5ce8eb9db0814eeb70e1071ea6f15bf",
+      "signed": "fc8c80e7f6168ae6f52ffe2b68ea1dbf0fd5e541de49a500d3f99b38424b1657",
+      "level": 0.06646975595996465,
+      "load": 1.7763568394002505e-15,
+      "water": -1.6653345369377348e-16
+     },
+     "doubleWater": {
+      "level": 0.13763785435825288,
+      "error": 1.6653345369377348e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "5859508f3bc181287a1e82e63d000699ab2cf9a67d5160f4f9763e7bc9f2dbe9",
+      "wet": 29540,
+      "changes": 2488
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.30538452469788,
+     7.038760092757521,
+     7.439007414026804,
+     10.04521690120232,
+     52.247226652442144
+    ],
+    "rho": [
+     2.4728303362001567,
+     2.8340767534788642,
+     2.902610343336101,
+     2.9342807541351164,
+     2.956497175141243
+    ],
+    "core": {
+     "total": 3948,
+     "n": 117,
+     "max": 308,
+     "innerMax": 308,
+     "inside": 108
+    },
+    "land": {
+     "total": 5716,
+     "n": 199,
+     "max": 1237,
+     "innerMax": 335,
+     "inside": 184
+    },
+    "dryPatch": 308,
+    "support": [
+     -0.22416382115980382,
+     -0.00017933365225314066,
+     1.772126595919049e-05,
+     0.0022574824650622785,
+     0.25822073331928297
+    ],
+    "delta": {
+     "pre": {
+      "lost": 26,
+      "new": 37,
+      "iou": 0.9890282131661442,
+      "split": 0,
+      "merge": 3,
+      "gone": 2,
+      "born": 4
+     },
+     "bed": {
+      "lost": 32,
+      "new": 21,
+      "iou": 0.9881165919282511,
+      "split": 3,
+      "merge": 1,
+      "gone": 4,
+      "born": 0
+     },
+     "changed": {
+      "B": 4982,
+      "support": 23947,
+      "rise": 66,
+      "q": 0
+     }
+    }
+   },
+   "null": {
+    "input": {
+     "version": "worldgen-v1-06a2k-causal-null",
+     "stream": "causal",
+     "seed": 2027808484,
+     "kinematics": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+     "registry": "e2185914e0e5aa32bd0f1b36a1da58e7ac62b3f8ea0ef4fa8221882d3de673fe",
+     "q": "3ae191c930f3690544b10fa2c030b6395870c5ba03c5affebd1e7f33bf799c5a",
+     "columns": "5231dd9eb94f7050178db367dc56cf855121072f0d624291847c6246adf39b6e",
+     "delivery": "155ba5240ab26f6138c55eaf931d98421545da22a30c758c5f3e9377cdbfbd46",
+     "parts": 366,
+     "arcs": 0,
+     "winner": "plate_03",
+     "stock": 0.08860343512870011,
+     "bed": {
+      "level": 0.07306142048554023,
+      "error": -2.220446049250313e-16,
+      "load": 1.7763568394002505e-15,
+      "signed": "8f4bcf657f606eb32fd22646b758c1b5dcd0b148525fc3d6182b556ffb5713ab",
+      "wet": 28335,
+      "changes": 2048
+     },
+     "pre": {
+      "dx": "9efc4d5650874a9fc43d047ab4ff7351a155c7fcdc0e961da4ef722047a668f6",
+      "movement": "ab17dd9ae61401dca15b7b1d0e0cd763c44cbd9cf3c5096802923286cf08447e",
+      "rise": "848fb891a41ddc21cc6795d2cdadc69d8952a10d2736c143ad8a5437c9cfbada",
+      "winner": "plate_03",
+      "free": "e58654ca455370f79abcb59b25959850596f6d76ddcdf16e2228422776808c00",
+      "signed": "ec6422820b27109769e91862a7d83c51ed03b5cf8bcaca14867a12dabfb3760f",
+      "level": 0.06647478227984831,
+      "load": 1.7763568394002505e-15,
+      "water": -1.249000902703301e-16
+     },
+     "doubleWater": {
+      "level": 0.13764643912330016,
+      "error": -1.304512053934559e-15,
+      "load": 1.7763568394002505e-15,
+      "signed": "69c69da964e271cb488c489ba34606115f571984c063858c52633e2b28c301fc",
+      "wet": 29538,
+      "changes": 2475
+     },
+     "renamed": true,
+     "restored": true
+    },
+    "T": [
+     5.30538452469788,
+     7.038760092757521,
+     7.439007414026804,
+     10.050000000000061,
+     49.458392737316146
+    ],
+    "rho": [
+     2.4728303362001567,
+     2.833917174243101,
+     2.9025792352160025,
+     2.9342832872011404,
+     2.956497175141243
+    ],
+    "core": {
+     "total": 3948,
+     "n": 117,
+     "max": 308,
+     "innerMax": 308,
+     "inside": 108
+    },
+    "land": {
+     "total": 5705,
+     "n": 197,
+     "max": 1236,
+     "innerMax": 333,
+     "inside": 182
+    },
+    "dryPatch": 307,
+    "support": [
+     -0.2246460616527134,
+     -0.00017901135995039216,
+     1.779821664860126e-05,
+     0.0022575135769868637,
+     0.25822081686943293
+    ],
+    "delta": {
+     "pre": {
+      "lost": 29,
+      "new": 29,
+      "iou": 0.9898848971049878,
+      "split": 1,
+      "merge": 3,
+      "gone": 2,
+      "born": 1
+     },
+     "bed": {
+      "lost": 29,
+      "new": 23,
+      "iou": 0.9883460331689825,
+      "split": 2,
+      "merge": 2,
+      "gone": 2,
+      "born": 0
+     },
+     "changed": {
+      "B": 4975,
+      "support": 23915,
+      "rise": 60,
+      "q": 0
+     }
+    }
+   }
+  }
+ }
+]
