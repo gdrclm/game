@@ -1,0 +1,150 @@
+{
+ "history": [
+  {
+   "stocks": {
+    "vapor": 5.322261107238781,
+    "liquid": 0.0,
+    "snow": 24.67773889276122,
+    "land": 0.05,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "a7aa9a0c00d7a85cbc41346fc603f5fe6ce5f38912878a22ac2235ee844197eb"
+  },
+  {
+   "stocks": {
+    "vapor": 5.322261107238781,
+    "liquid": 0.0,
+    "snow": 24.67773889276122,
+    "land": 0.05,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "a7aa9a0c00d7a85cbc41346fc603f5fe6ce5f38912878a22ac2235ee844197eb"
+  },
+  {
+   "stocks": {
+    "vapor": 30.050000000000008,
+    "liquid": 0.0,
+    "snow": 0.0,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 24.677738892761216,
+   "hash": "429227e321e4e433b473c30330efc8edd7ba4aa2c33b2a08918c99b1d8e92397"
+  },
+  {
+   "stocks": {
+    "vapor": 13.629767242993298,
+    "liquid": 0.0,
+    "snow": 16.42023275700671,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "f63eeab08d1008dfe9f54c01e70e203dfb526b289cc2329f2a6868bad2edc2f6"
+  },
+  {
+   "stocks": {
+    "vapor": 5.3722611072387805,
+    "liquid": 0.0,
+    "snow": 24.677738892761226,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "a340735cbb3bda5ad7138b60dcb8ae48dc95a0924a5513afb0fe62dd51e5af72"
+  },
+  {
+   "stocks": {
+    "vapor": 5.3722611072387805,
+    "liquid": 0.0,
+    "snow": 24.677738892761226,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "a340735cbb3bda5ad7138b60dcb8ae48dc95a0924a5513afb0fe62dd51e5af72"
+  },
+  {
+   "stocks": {
+    "vapor": 30.050000000000015,
+    "liquid": 0.0,
+    "snow": 0.0,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 24.677738892761223,
+   "hash": "577c4e649ad12bbbf0f6b4e36645b5d10c2d12a2b660894656d68eed473e06a0"
+  },
+  {
+   "stocks": {
+    "vapor": 13.629767242993298,
+    "liquid": 0.0,
+    "snow": 16.420232757006715,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "5ccea738d057ccbcc8e222c06d38533e53ea36a114b7f5596bf9a4a6ad31436c"
+  },
+  {
+   "stocks": {
+    "vapor": 5.3722611072387805,
+    "liquid": 0.0,
+    "snow": 24.677738892761234,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "3578136e6aa45f6d5af1c3583aaf3e47a6ba0fd93cf23b88d213d40fbf9dcd79"
+  },
+  {
+   "stocks": {
+    "vapor": 5.3722611072387805,
+    "liquid": 0.0,
+    "snow": 24.677738892761234,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "3578136e6aa45f6d5af1c3583aaf3e47a6ba0fd93cf23b88d213d40fbf9dcd79"
+  },
+  {
+   "stocks": {
+    "vapor": 30.050000000000022,
+    "liquid": 0.0,
+    "snow": 0.0,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 24.67773889276123,
+   "hash": "a858c3c218637a1f97d28368115dc57f15816d5ceffac97902db32212c0cbe4e"
+  },
+  {
+   "stocks": {
+    "vapor": 13.629767242993298,
+    "liquid": 0.0,
+    "snow": 16.420232757006723,
+    "land": 0.0,
+    "stream": 0.0
+   },
+   "melt": 0.0,
+   "hash": "cad0b809ef442803bb52412ee55e8bb379cf26a19af4a7cacc11da7b2ea3e391"
+  }
+ ],
+ "returnByStep": [
+  0.5154446753950713,
+  0.5475036678735722,
+  0.5624866886878412,
+  0.5697290330556454
+ ],
+ "flat": [
+  0.0,
+  50.0
+ ],
+ "barrier": [
+  30.307222226758938,
+  19.692777773241062
+ ]
+}
