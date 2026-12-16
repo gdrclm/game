@@ -30,3 +30,5 @@
 Для измерения дальности влаги открыть [[code/js/worldgen/macro/climate-envelope-generator]].
 В `js/worldgen/macro/climate-envelope-generator.js` нужны materializeHumidityTransportFields и materializeRainShadowEffect.
 Сопоставить четыре реальные пробы, источники и затенение на фиксированных полях. Коэффициенты не подбирать.
+
+[Активный Goal: диагностика переноса влаги](../docs/context/06_A2_L_HUMIDITY_GOAL.md).
