@@ -2,7 +2,7 @@
 
 [Цель](../../06_A2_L_GOAL.md) · [Закреплённые опыты](PLAN.md) · [Отчёт](../../FOUNDATION_PROCEDURAL_ANCESTRY.md) · [Шесть картографических листов](atlas.pdf)
 
-Стенд запускается из корня этой ревизии в Linux, Bash, Node 22.23.5 и Python 3.12.14 с включёнными assert. Проверенная среда содержит NumPy 2.3.5, SciPy 1.17.0, Shapely 2.1.2, pyshp 2.3.1, Matplotlib 3.11.2, PyMuPDF и Pillow. Запускать в чистом каталоге данных, без заданного L_VOLATILITY. Для повторения нужны только два архива UCSD. Хеши сверяет [spatial.read](../bodies/spatial.py) по [реестру D](../earth/ledger.json). Карты провинций, тектонические полигоны Земли и датировки K4 не загружаются.
+Стенд запускается из корня этой ревизии в Linux, Bash, Node 22.23.5 и Python 3.12.14 с включёнными assert. Проверенная среда содержит NumPy 2.3.5, SciPy 1.17.0, Shapely 2.1.2, pyshp 2.3.1, Matplotlib 3.11.2, PyMuPDF 2.2 и Pillow 13.0.0. Запускать в чистом каталоге данных, без заданного L_VOLATILITY. Для повторения нужны только два архива UCSD. Хеши сверяет [spatial.read](../bodies/spatial.py) по [реестру D](../earth/ledger.json). Карты провинций, тектонические полигоны Земли и датировки K4 не загружаются.
 
 ```bash
 set -euo pipefail

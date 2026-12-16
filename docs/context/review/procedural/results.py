@@ -132,19 +132,21 @@ def compare(folder,x,y):
                 dtype='<f4') for case in (x,y)])
         assert stages['operators']['wave']['cells']>0
         assert all(stages['operators'][k]['cells']==0 for k in ('noWave','volcanic','fault','noLocal'))
-        for pkg,signal in [('pressureFieldPackage','pressureSignals'),('environmentalRhythmPackage','rhythmSignals')]:
-            def signals(record):
-                return {r['profileId']:r[signal] for r in record[pkg]['regionalProfiles']}
-            before,after = signals(u),signals(v)
-            assert all(len(signals(t))==len(t[pkg]["regionalProfiles"]) for t in (u,v))
-            changed = sorted(k for k in before.keys()&after.keys() if before[k]!=after[k])
-            stages[pkg] = dict(common=len(before.keys()&after.keys()),
-                added=sorted(after.keys()-before.keys()),removed=sorted(before.keys()-after.keys()),
-                changed=len(changed),example=None if not changed else
-                [changed[0],before[changed[0]],after[changed[0]]],
-                synthesis={k:[r['value'] if 'value' in r else r['summary']['mean']
-                              for r in (v1,v[pkg]['synthesized'][k])] for k,v1 in u[pkg]['synthesized'].items()})
-        assert any(stages[k]['changed'] for k in ('pressureFieldPackage','environmentalRhythmPackage'))
+    else:
+        u,v = load(folder,BASE,0,'phase'),load(folder,REPLAY,0,'phase')
+    for pkg,signal in [('pressureFieldPackage','pressureSignals'),('environmentalRhythmPackage','rhythmSignals')]:
+        def signals(record):
+            return {r['profileId']:r[signal] for r in record[pkg]['regionalProfiles']}
+        before,after = signals(u),signals(v)
+        assert all(len(signals(t))==len(t[pkg]["regionalProfiles"]) for t in (u,v))
+        changed = sorted(k for k in before.keys()&after.keys() if before[k]!=after[k])
+        stages[pkg] = dict(common=len(before.keys()&after.keys()),
+            added=sorted(after.keys()-before.keys()),removed=sorted(before.keys()-after.keys()),
+            changed=len(changed),example=None if not changed else
+            [changed[0],before[changed[0]],after[changed[0]]],
+            synthesis={k:[r['value'] if 'value' in r else r['summary']['mean']
+                          for r in (v1,v[pkg]['synthesized'][k])] for k,v1 in u[pkg]['synthesized'].items()})
+    assert any(stages[k]['changed'] for k in ('pressureFieldPackage','environmentalRhythmPackage'))
     return stages
 
 

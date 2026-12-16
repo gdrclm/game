@@ -2,7 +2,7 @@
 
 Сборка Phase 1, ограничения, пакет географии и его проверка.
 
-[[00_INDEX]] · [[geology]] · [[fields]] · [[provinces|Опыт 06-A2-K]]
+[[00_INDEX]] · [[procedural|Опыт 06-A2-L]] · [[geology]] · [[fields]] · [[provinces|Опыт 06-A2-K]]
 
 ## Код и ориентиры
 

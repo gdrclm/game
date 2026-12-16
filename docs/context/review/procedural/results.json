@@ -2703,6 +2703,126 @@
   "runoffPotentialByCell": {
    "cells": 1332,
    "maxAbs": 1.557733
+  },
+  "pressureFieldPackage": {
+   "common": 277,
+   "added": [
+    "chokepoints:chk_regional_passage_197683_197687",
+    "climateBands:climate_224",
+    "climateBands:climate_225",
+    "climateBands:climate_226",
+    "volcanicZones:volc_hotspot_seed_03"
+   ],
+   "removed": [
+    "chokepoints:chk_coastal_inlet_2429_5244",
+    "chokepoints:chk_island_chain_003"
+   ],
+   "changed": 275,
+   "example": [
+    "archipelagoRegions:arch_001",
+    {
+     "chokepointPressure": 0.505966,
+     "routeReliabilityInverse": 0.500739,
+     "climateExposurePressure": 0.452122,
+     "detourBurden": 0.424374
+    },
+    {
+     "routeReliabilityInverse": 0.54904,
+     "detourBurden": 0.472466,
+     "climateExposurePressure": 0.454418,
+     "chokepointPressure": 0.411815
+    }
+   ],
+   "synthesis": {
+    "survivabilityPressure": [
+     0.21313,
+     0.218394
+    ],
+    "mobilityPressure": [
+     0.181713,
+     0.182031
+    ],
+    "supplyPressure": [
+     0.223694,
+     0.227199
+    ],
+    "chokepointStress": [
+     0.398399,
+     0.307512
+    ],
+    "remotenessBurden": [
+     0.417648,
+     0.417626
+    ],
+    "ecologicalBurden": [
+     0.146433,
+     0.149118
+    ],
+    "catastropheSusceptibility": [
+     0.232478,
+     0.241347
+    ]
+   }
+  },
+  "environmentalRhythmPackage": {
+   "common": 277,
+   "added": [
+    "chokepoints:chk_regional_passage_197683_197687",
+    "climateBands:climate_224",
+    "climateBands:climate_225",
+    "climateBands:climate_226",
+    "volcanicZones:volc_hotspot_seed_03"
+   ],
+   "removed": [
+    "chokepoints:chk_coastal_inlet_2429_5244",
+    "chokepoints:chk_island_chain_003"
+   ],
+   "changed": 275,
+   "example": [
+    "archipelagoRegions:arch_001",
+    {
+     "predictability": 0.545415,
+     "temporalTrustworthiness": 0.524164,
+     "navigationWindowReliability": 0.453885,
+     "safeRouteIntervalStrength": 0.413902
+    },
+    {
+     "predictability": 0.546577,
+     "temporalTrustworthiness": 0.526875,
+     "navigationWindowReliability": 0.446778,
+     "recoveryTempo": 0.410341
+    }
+   ],
+   "synthesis": {
+    "seasonalityProfile": [
+     0.263144,
+     0.264459
+    ],
+    "stormRhythm": [
+     0.21953,
+     0.22445
+    ],
+    "navigationRhythm": [
+     0.610467,
+     0.626359
+    ],
+    "scarcityRhythm": [
+     0.215819,
+     0.220229
+    ],
+    "predictabilityProfile": [
+     0.630657,
+     0.63061
+    ],
+    "ruptureProfile": [
+     0.155657,
+     0.15875
+    ],
+    "recoveryProfile": [
+     0.298032,
+     0.298467
+    ]
+   }
   }
  },
  "axisDelta": {

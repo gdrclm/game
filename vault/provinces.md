@@ -1,10 +1,10 @@
 # 06-A2-K · наследование геологических тел
 
-**Активная цель:** [06-A2-L](../docs/context/06_A2_L_GOAL.md) — прямое процедурное происхождение; прежние операции реконструкции ниже архивные.
+Прямое процедурное происхождение и проверка наследования — [[procedural]]. Операции реконструкции K ниже архивные.
 
 [[geology]] · [[macro]] · [[00_INDEX]]
 
-Этап и следующая операция — `docs/context/06_A2_K_PROGRESS_LOG.md`.
+Журнал K — `docs/context/06_A2_K_PROGRESS_LOG.md`.
 Исследовательские файлы лежат в `docs/context/review/provinces/`.
 Порядок запуска и зависимости — `docs/context/review/provinces/README.md`.
 
@@ -25,10 +25,10 @@
 - `reconstruction-fetch.sh` загружает четыре источника из `reconstruction-inputs.json`. Для базовых файлов нужен `fetch.sh`.
 - `reconstruction.py` · `cells(folder)` восстанавливает целые квадраты 7, 26, 28, 30. `coverage` проверяет границы, `survey(folder, root)` сопоставляет профили и цепочки движения. Результат в `reconstruction.json`. Тесты в `reconstruction_test.py`.
 - [Выводы](../docs/context/FOUNDATION_PROVINCE_RECONSTRUCTION.md). Движение 7/28 неотличимо от 26/28 по группам. Ветвь 77021 → 5032 на 550 млн лет задана заранее.
-- [Продолжение](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · Johnson, источник [62], координаты и датировки образцов Kröner и Sassi. До независимых свидетельств генерацию не запускать.
+- [Архив реконструкции](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · Johnson, источник [62], координаты и датировки образцов Kröner и Sassi. Ограничение относится к реконструкции K4.
 
 ## K4 · первичные свидетельства
 
 - [Результат](../docs/context/FOUNDATION_PROVINCE_PRIMARY_EVIDENCE.md) · [реестр](../docs/context/review/provinces/primary-observations.json). Возраст и геопривязка проверены на стороне 28. Для 7 и 26 не хватило ID проб и координат. Goal выполнен, K4 частичный.
 - В `docs/context/review/provinces/` функция `primary-evidence.py::geolocate(folder)` привязывает координаты к полигону и профилю. `citation_paths(folder)` проверяет хеши и ссылки. `primary-checks.py` проверяет подмены, дубли и пограничный образец.
-- [Точка продолжения](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · при доступе к Kröner и Sassi (1996) сопоставить ID и координаты Mora / Qabri Bahar с пятью строками в `primary-reported.tsv`.
+- [Необязательное продолжение K4](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · при доступе к Kröner и Sassi (1996) сопоставить ID и координаты Mora / Qabri Bahar с пятью строками в `primary-reported.tsv`.

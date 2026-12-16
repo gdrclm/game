@@ -2,7 +2,7 @@
 
 Плиты, кора, рельеф, поднятие и независимый уровень воды.
 
-[[00_INDEX]] · [[climate]] · [[islands]] · [[provinces|Опыт 06-A2-K]]
+[[00_INDEX]] · [[procedural|Опыт 06-A2-L]] · [[climate]] · [[islands]] · [[provinces|Опыт 06-A2-K]]
 
 ## Код и ориентиры
 
