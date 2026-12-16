@@ -1,0 +1,140 @@
+[
+ {
+  "seed": 2027808484,
+  "sha256": "21a8bf8b5cc16dbe9aaa13f9c6c0bd58b4b4e55035a4c8ad47eae3a11561016d",
+  "calls": 3,
+  "status": "accepted",
+  "maxElevation": 0.386039,
+  "maxMountain": 0.521677,
+  "firstToLastLand": 23,
+  "firstToLastWet": 1342,
+  "stageToFinalLand": 0,
+  "firstToFinalLand": 23,
+  "inlandWater": 7,
+  "openWater": 24431,
+  "farExceptions": [
+   {
+    "cell": 3366,
+    "step": 4,
+    "donor": 3114,
+    "source": [
+     0.149102,
+     0,
+     0,
+     0.041449,
+     0.004621837394992
+    ],
+    "transfer": 0.0,
+    "wet": 0.003886,
+    "donorLand": true
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "sha256": "b35890528b8ac73600f516b041daa5a6aa8b03dea5fbb7114929d7eb76200407",
+  "calls": 2,
+  "status": "retryable_gameplay",
+  "maxElevation": 0.269234,
+  "maxMountain": 0.297409,
+  "firstToLastLand": 28,
+  "firstToLastWet": 1451,
+  "stageToFinalLand": 0,
+  "firstToFinalLand": 28,
+  "inlandWater": 41,
+  "openWater": 25306,
+  "farExceptions": []
+ },
+ {
+  "seed": 1541067307,
+  "sha256": "c7faec3f13b56301cb2a79921926780a16ece2de9d8bc68e867feafb55490f43",
+  "calls": 2,
+  "status": "geographic",
+  "maxElevation": 0.246914,
+  "maxMountain": 0.288057,
+  "firstToLastLand": 24,
+  "firstToLastWet": 1139,
+  "stageToFinalLand": 0,
+  "firstToFinalLand": 24,
+  "inlandWater": 26,
+  "openWater": 24739,
+  "farExceptions": [
+   {
+    "cell": 3841,
+    "step": 4,
+    "donor": 3589,
+    "source": [
+     0.230973,
+     0,
+     0,
+     0.027368,
+     0.0032847399826560005
+    ],
+    "transfer": 0.011685,
+    "wet": 0.021861,
+    "donorLand": true
+   },
+   {
+    "cell": 21642,
+    "step": 4,
+    "donor": 21382,
+    "source": [
+     0.790374,
+     0,
+     0,
+     0.03269,
+     0.00582532191024
+    ],
+    "transfer": 0.0,
+    "wet": 0.073404,
+    "donorLand": true
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "sha256": "541ee627b653cbc4b21d2b16015a9fbdaa888901bbbc5ee4df9915488654af5f",
+  "calls": 2,
+  "status": "geographic",
+  "maxElevation": 0.460788,
+  "maxMountain": 0.365209,
+  "firstToLastLand": 17,
+  "firstToLastWet": 928,
+  "stageToFinalLand": 0,
+  "firstToFinalLand": 17,
+  "inlandWater": 22,
+  "openWater": 23883,
+  "farExceptions": [
+   {
+    "cell": 2135,
+    "step": 4,
+    "donor": 1883,
+    "source": [
+     0.085948,
+     0,
+     0,
+     0.049854,
+     0.005231608565568001
+    ],
+    "transfer": 0.008001,
+    "wet": 0.002272,
+    "donorLand": true
+   },
+   {
+    "cell": 14093,
+    "step": 4,
+    "donor": 13841,
+    "source": [
+     0.861679,
+     0,
+     0,
+     0.039593,
+     0.0073490394912880015
+    ],
+    "transfer": 0.006246,
+    "wet": 0.089725,
+    "donorLand": true
+   }
+  ]
+ }
+]

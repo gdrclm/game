@@ -7,8 +7,8 @@ const {createHash}=require('node:crypto');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const signed=x=>Math.min(1,Math.max(0,x));
 const rounded=x=>Number(signed(x).toFixed(6));
-const modes=['original','noOcean','noShelf','noInvasion','noSupply','noFetch','noNoise',
-    'reverseFetch','reverseShadow','reverseBoth','minimumSpeed','extended','noMountain',
+const modes=['original','noOcean','noShelf','noInvasion','noSupply','noFetch','noLocal','noNoise',
+    'reverseFetch','reverseShadow','reverseBoth','minimumSpeed','minFetchSpeed','minShadowSpeed','extended','noMountain',
     'noElevation','noShadow','noBoost','noRelief'];
 
 function run(d,mode) {
@@ -36,9 +36,11 @@ function run(d,mode) {
     for(let i=0;i<n;i++){
         const x=i%w,y=Math.floor(i/w),[vx,vy,speed]=d.wind[i];
         assert(Math.abs(Math.hypot(vx,vy)-1)<1e-12 && speed>=0 && speed<=1);
-        const mag=mode==='minimumSpeed'?0:speed;
+        const fetchSpeed=(mode==='minimumSpeed'||mode==='minFetchSpeed')?0:speed;
+        const shadowSpeed=(mode==='minimumSpeed'||mode==='minShadowSpeed')?0:speed;
+        const local=mode==='noLocal'?0:src[i];
         const at=(u,v)=>Math.min(w-1,Math.max(0,u))+w*Math.min(h-1,Math.max(0,v));
-        let mass=.5*src[i], weight=.5, hit=src[i]>0?0:-1, edge=0;
+        let mass=.5*local, weight=.5, hit=src[i]>0?0:-1, edge=0;
         // Beyond four samples stop at the edge, never repeat a boundary source indefinitely.
         for(let j=1; ;j++){
             const u=Math.round(x-back*j*vx),v=Math.round(y-back*j*vy);
@@ -46,7 +48,7 @@ function run(d,mode) {
             if(j>4 && (mode!=='extended'||outside))break;
             if(outside)edge++;
             const idx=at(u,v);
-            const f=Math.pow(.68,j)*(.75+mag*.25);
+            const f=Math.pow(.68,j)*(.75+fetchSpeed*.25);
             if(baseline){
                 const k=4*i+j-1;
                 assert.equal(idx,d.samples[k],'address');
@@ -59,17 +61,17 @@ function run(d,mode) {
         }
         const noise=mode==='noNoise'?0:d.transport[i][2];
         const vapor=rounded(mass/weight+noise);
-        const before=rounded(vapor*.72+src[i]*.16+d.source[i][0]*.12);
+        const before=rounded(vapor*.72+local*.16+d.source[i][0]*.12);
         let wall=0,total=0;
         for(let j=1;j<=6;j++){
             const idx=at(Math.round(x-relief*j*vx),Math.round(y-relief*j*vy));
             if(baseline)assert.equal(idx,d.upwindSamples[6*i+j-1],'barrier address');
-            const f=Math.pow(.7,j)*(.72+mag*.28);
+            const f=Math.pow(.7,j)*(.72+shadowSpeed*.28);
             wall+=bar[idx]*f;
             total+=f;
         }
         const up=wall/total, nudge=up>0?d.shadow[i][2]:0;
-        const loss=mode==='noShadow'?0:rounded(up*(1-bar[i]*.45)*(.58+mag*.42)+nudge);
+        const loss=mode==='noShadow'?0:rounded(up*(1-bar[i]*.45)*(.58+shadowSpeed*.42)+nudge);
         const gain=mode==='noBoost'?0:rounded(bar[i]*vapor*.16);
         const after=rounded(before-loss*.38+gain);
         if(baseline){
