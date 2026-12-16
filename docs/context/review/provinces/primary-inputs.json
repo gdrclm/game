@@ -1,0 +1,110 @@
+[
+  {
+    "id": "johnson2014",
+    "doi": "10.2174/1874262901408010003",
+    "file": "pdf",
+    "url": "https://benthamopenarchives.com/contents/pdf/TOGEOJ/TOGEOJ-8-3.pdf",
+    "access": "full text and figures",
+    "rights": "CC BY-NC 3.0",
+    "note": "Synthesis and host of references 26, 61, 62.",
+    "capturedSha256": "48ac4bbbc235db4e1c2d027187fa6f854aeac65bfdb209c78dfa5693343dbbcf",
+    "verifiedPayload": "raw bytes",
+    "verifiedSha256": "48ac4bbbc235db4e1c2d027187fa6f854aeac65bfdb209c78dfa5693343dbbcf"
+  },
+  {
+    "id": "kroner1996",
+    "doi": "10.1016/0899-5362(95)00121-2",
+    "file": "kr-cross",
+    "url": "https://api.crossref.org/works/10.1016/0899-5362(95)00121-2",
+    "access": "bibliography and secondary reading",
+    "rights": "Crossref metadata. Publisher TDM terms only for article.",
+    "note": "Publisher and API 403. OpenAlex W1995396514 and Semantic Scholar found no OA PDF. Source sample table unavailable.",
+    "capturedSha256": "1ee0c6105a4383850b8bdd4e2269dd45d348dad8e9de47d0fd5d7a715f33bb61",
+    "verifiedPayload": "Crossref DOI and matching reference keys",
+    "verifiedSha256": "55445410e053a042145120b2d4b0ccd496d2241df897c741939f17087d1db636"
+  },
+  {
+    "id": "whitehouse2001",
+    "doi": "10.1016/S0301-9268(00)00120-0",
+    "file": "wh-cross",
+    "url": "https://api.crossref.org/works/10.1016/S0301-9268(00)00120-0",
+    "access": "bibliography",
+    "rights": "Crossref metadata. Publisher TDM terms only for article.",
+    "note": "Publisher and API 403. OpenAlex W2145047298 and Semantic Scholar found no OA PDF. Cannot distinguish new Yemen analyses from reused Somali records by sample.",
+    "capturedSha256": "67e77dbc2a24a59dcac90a9a8ad461cfd21b27de308fa3e2d1677cdff5dd9217",
+    "verifiedPayload": "Crossref DOI and matching reference keys",
+    "verifiedSha256": "dad896f45c904c2c137086024de44e7933f7cde9daae7001ea995d87b9128d1b"
+  },
+  {
+    "id": "collins2005",
+    "doi": "10.1016/j.earscirev.2005.02.004",
+    "file": "cp-cross",
+    "url": "https://api.crossref.org/works/10.1016/j.earscirev.2005.02.004",
+    "access": "bibliography",
+    "rights": "Crossref metadata. Publisher TDM terms only for article.",
+    "note": "Publisher API and repositories UWA and Adelaide 403. CiteSeerX archival PDF 404. Review cites both regional series.",
+    "capturedSha256": "d8d5f850d0521d9e21190393730720e957179af55bf232a734ca6838451b4bde",
+    "verifiedPayload": "Crossref DOI and matching reference keys",
+    "verifiedSha256": "e430972d46bfcfb507f29346eaaaa37a1fef1609b3525980218245ac25b4136a"
+  },
+  {
+    "id": "kroner2000",
+    "doi": "10.2475/ajs.300.4.251",
+    "file": "an.pdf",
+    "url": "https://ajsonline.org/article/61343.pdf",
+    "access": "full text and tables",
+    "rights": "Publisher metadata says no_license. Only extracted observations and citations are stored.",
+    "note": "VOR at publisher, pp. 251–288. Table 1 coordinates transcribed from raster. Age results transcribed from narrative with table and figure pointers.",
+    "capturedSha256": "35ffb9a47e599da687ccbd0c25e99fc3e88c88e7e93dad9adaaf638feeed872d",
+    "verifiedPayload": "raw bytes",
+    "verifiedSha256": "35ffb9a47e599da687ccbd0c25e99fc3e88c88e7e93dad9adaaf638feeed872d"
+  },
+  {
+    "id": "collins2003",
+    "doi": "10.1016/S0301-9268(03)00064-0",
+    "file": "structure",
+    "url": "https://api.figshare.com/v2/articles/31525270/versions/1",
+    "access": "repository abstract and separate Crossref bibliography",
+    "rights": "Curtin metadata, all rights reserved.",
+    "note": "No article file in repository record. Published interval and structural domains do not identify dated sample IDs.",
+    "capturedSha256": "1c58e866fc28f24c7a52242934dc2ac29d537ff4c622150ff3a8f77f9253a8c0",
+    "verifiedPayload": "Curtin pinned fields",
+    "verifiedSha256": "24415bcd637ba2a5c1a1510324933bd5ea0f6b7e5cd4739eb45544aa6d3a7b6b"
+  },
+  {
+    "id": "merdith2021",
+    "doi": "10.1016/j.earscirev.2020.103477",
+    "file": "me-cross",
+    "url": "https://api.crossref.org/works/10.1016/j.earscirev.2020.103477",
+    "access": "bibliography and prior versioned SM2 audit",
+    "rights": "Crossref metadata. SM2 download rights recorded in reconstruction-inputs.json.",
+    "note": "Citation overlap does not assign individual samples to the kinematic solution.",
+    "capturedSha256": "33e1a9c2b7950a514b457fee936cd974a068aaf897c59c4cf033c8465eff48fe",
+    "verifiedPayload": "Crossref DOI and matching reference keys",
+    "verifiedSha256": "3ad3a34e88d86ef50e1f1a3bcd4fbfe2d67b9f7eb438547ce354dc555a388267"
+  },
+  {
+    "id": "hasterok2022",
+    "doi": "10.1016/j.earscirev.2022.104069",
+    "file": "ha-cross",
+    "url": "https://api.crossref.org/works/10.1016/j.earscirev.2022.104069",
+    "access": "bibliography and prior versioned DBF audit",
+    "rights": "Crossref metadata. Map repository GPL-3.0 per sources.json.",
+    "note": "Rows and prov_ref checked directly against pinned files.",
+    "capturedSha256": "9758e8ba59ba3772d48cab0e5470f8663dca6427e5186db4f968c60d13192db1",
+    "verifiedPayload": "Crossref DOI and matching reference keys",
+    "verifiedSha256": "75e7dda21fa2e5146594607aa3c4c6590ea8e5e4c3512ae522dd002d9efdc5a7"
+  },
+  {
+    "id": "collins2003-crossref",
+    "doi": "10.1016/S0301-9268(03)00064-0",
+    "file": "an-structure",
+    "url": "https://api.crossref.org/works/10.1016/S0301-9268(03)00064-0",
+    "access": "bibliography",
+    "rights": "Crossref metadata.",
+    "note": "Sample-level usage cannot be resolved from reference list.",
+    "capturedSha256": "a5e1995296ac5285757602fd04663e2ae5a72f0d5c7268778b46e94b4d8f446e",
+    "verifiedPayload": "Crossref DOI and matching reference keys",
+    "verifiedSha256": "e52c3e8a841a3fe82a8509a310df2e6a35bd66b65ee26134db78cae16c1748ab"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "regionalIntervals": [
+    {
+      "primary": "kroner1996",
+      "report": "johnson2014 p25",
+      "unit": "Qabri Bahar migmatite",
+      "event": "xenocryst",
+      "ageRangeMa": [1700, 1800],
+      "sampleID": null,
+      "coordinates": null,
+      "method": null,
+      "uncertaintyConvention": null
+    },
+    {
+      "primary": "collins2003",
+      "report": "Curtin abstract v1",
+      "unit": "eastern Antananarivo and Beforona traverse",
+      "event": "D2/D3 deformation interval from published geochronology",
+      "ageRangeMa": [515, 630],
+      "sampleID": null,
+      "coordinates": null,
+      "method": null,
+      "uncertaintyConvention": null
+    }
+  ],
+  "structuralConstraints": [
+    {
+      "source": "collins2003",
+      "locator": "Curtin abstract v1",
+      "unit": "eastern Antananarivo and Beforona traverse",
+      "constraints": ["D2 east–west shortening", "D3 east-directed shear and east–west shortening", "D3 main mylonitic zone wider than 20 km"],
+      "datedSampleIDs": null,
+      "independentRelativeOrientation": null,
+      "deformationRestoration": null,
+      "materialBalance": null
+    },
+    {
+      "source": "kroner2000",
+      "locator": "pp266,269,271,276–278",
+      "unit": "sample-local, central Madagascar",
+      "constraints": ["Mad 108 cross-cuts deformed gneiss", "Mad 63 is post-granulite", "Mad 66 protolith predates shear", "Mad 99 predates the Betsileo shear zone", "Mad 104 foliation overprints emplacement"],
+      "datedSampleIDs": ["Mad 108", "Mad 63", "Mad 66", "Mad 99", "Mad 104"],
+      "independentRelativeOrientation": null,
+      "deformationRestoration": null,
+      "materialBalance": null
+    }
+  ]
+}

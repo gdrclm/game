@@ -1,0 +1,1651 @@
+{
+ "ageUnit": "Ma",
+ "primarySource": "kroner2000",
+ "methodLabels": {
+  "EV": "single zircon 207Pb/206Pb evaporation",
+  "SH": "SHRIMP II zircon U-Pb, estimate as reported"
+ },
+ "citationFields": [
+  "citing",
+  "cited",
+  "locator"
+ ],
+ "citations": [
+  [
+   "johnson2014",
+   "collins2005",
+   "p30 [26]"
+  ],
+  [
+   "johnson2014",
+   "whitehouse2001",
+   "p31 [61]"
+  ],
+  [
+   "johnson2014",
+   "kroner1996",
+   "p31 [62]"
+  ],
+  [
+   "kroner2000",
+   "kroner1996",
+   "p285 references"
+  ],
+  [
+   "whitehouse2001",
+   "kroner1996",
+   "10.1016/S0301-9268(00)00120-0_BIB13"
+  ],
+  [
+   "collins2005",
+   "kroner1996",
+   "10.1016/j.earscirev.2005.02.004_bib165"
+  ],
+  [
+   "collins2005",
+   "kroner2000",
+   "10.1016/j.earscirev.2005.02.004_bib169"
+  ],
+  [
+   "collins2005",
+   "whitehouse2001",
+   "10.1016/j.earscirev.2005.02.004_bib323"
+  ],
+  [
+   "collins2005",
+   "collins2003",
+   "10.1016/j.earscirev.2005.02.004_bib55"
+  ],
+  [
+   "merdith2021",
+   "collins2005",
+   "10.1016/j.earscirev.2020.103477_bb0335"
+  ],
+  [
+   "hasterok2022",
+   "collins2003",
+   "10.1016/j.earscirev.2022.104069_bib0360"
+  ],
+  [
+   "hasterok2022",
+   "collins2005",
+   "10.1016/j.earscirev.2022.104069_bib0365"
+  ],
+  [
+   "hasterok2022",
+   "johnson2014",
+   "10.1016/j.earscirev.2022.104069_bib1130"
+  ],
+  [
+   "hasterok2022",
+   "merdith2021",
+   "10.1016/j.earscirev.2022.104069_bib1445"
+  ],
+  [
+   "collins2003",
+   "kroner2000",
+   "10.1016/S0301-9268(03)00064-0_BIB31"
+  ],
+  [
+   "collins2003",
+   "kroner1996",
+   "10.1016/S0301-9268(03)00064-0_BIB33"
+  ],
+  [
+   "collins2003",
+   "whitehouse2001",
+   "10.1016/S0301-9268(03)00064-0_BIB62"
+  ]
+ ],
+ "samples": {
+  "Mad 50": {
+   "unit": "enderbitic quartz syenite gneiss",
+   "degreesMinutes": [
+    "18",
+    "53",
+    "47",
+    "43"
+   ],
+   "latLon": [
+    -18.883333333333333,
+    47.71666666666667
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 60": {
+   "unit": "granitic charnockite",
+   "degreesMinutes": [
+    "18",
+    "53.987",
+    "47",
+    "34.250"
+   ],
+   "latLon": [
+    -18.899783333333332,
+    47.57083333333333
+   ],
+   "printingHalfStep": [
+    8.333333333333334e-06,
+    8.333333333333334e-06
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 61": {
+   "unit": "retrogressed charnockitic gneiss",
+   "degreesMinutes": [
+    "18",
+    "53.987",
+    "47",
+    "34.250"
+   ],
+   "latLon": [
+    -18.899783333333332,
+    47.57083333333333
+   ],
+   "printingHalfStep": [
+    8.333333333333334e-06,
+    8.333333333333334e-06
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 62": {
+   "unit": "charnockite inclusion in Carion granite",
+   "degreesMinutes": [
+    "18",
+    "53",
+    "47",
+    "43"
+   ],
+   "latLon": [
+    -18.883333333333333,
+    47.71666666666667
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 63": {
+   "unit": "Carion granite",
+   "degreesMinutes": [
+    "18",
+    "54",
+    "47",
+    "45"
+   ],
+   "latLon": [
+    -18.9,
+    47.75
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 64": {
+   "unit": "enderbitic quartz diorite gneiss",
+   "degreesMinutes": [
+    "18",
+    "55",
+    "47",
+    "56"
+   ],
+   "latLon": [
+    -18.916666666666668,
+    47.93333333333333
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 65": {
+   "unit": "enderbitic quartz diorite gneiss",
+   "degreesMinutes": [
+    "18",
+    "57",
+    "48",
+    "16"
+   ],
+   "latLon": [
+    -18.95,
+    48.266666666666666
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 66": {
+   "unit": "granitic augen gneiss in ductile shear zone",
+   "degreesMinutes": [
+    "18",
+    "55",
+    "48",
+    "25"
+   ],
+   "latLon": [
+    -18.916666666666668,
+    48.416666666666664
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 67": {
+   "unit": "granitic augen gneiss",
+   "degreesMinutes": [
+    "18",
+    "57",
+    "48",
+    "26"
+   ],
+   "latLon": [
+    -18.95,
+    48.43333333333333
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 68": {
+   "unit": "granitic augen gneiss",
+   "degreesMinutes": [
+    "18",
+    "56",
+    "48",
+    "28"
+   ],
+   "latLon": [
+    -18.933333333333334,
+    48.46666666666667
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 69": {
+   "unit": "quartz monzodioritic orthogneiss",
+   "degreesMinutes": [
+    "18",
+    "58",
+    "48",
+    "34"
+   ],
+   "latLon": [
+    -18.966666666666665,
+    48.56666666666667
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 73": {
+   "unit": "granite gneiss intruded by Mad 74",
+   "degreesMinutes": [
+    "18",
+    "43",
+    "48",
+    "04"
+   ],
+   "latLon": [
+    -18.716666666666665,
+    48.06666666666667
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 74": {
+   "unit": "garnetiferous gneissic granite",
+   "degreesMinutes": [
+    "18",
+    "43",
+    "48",
+    "04"
+   ],
+   "latLon": [
+    -18.716666666666665,
+    48.06666666666667
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 76": {
+   "unit": "quartz syenite gneiss",
+   "degreesMinutes": [
+    "18",
+    "57",
+    "48",
+    "48.5"
+   ],
+   "latLon": [
+    -18.95,
+    48.80833333333333
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.0008333333333333334
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39108,
+   "priorProfile": null
+  },
+  "Mad 78": {
+   "unit": "charnockitic granodiorite",
+   "degreesMinutes": [
+    "18",
+    "47.688",
+    "47",
+    "27.490"
+   ],
+   "latLon": [
+    -18.7948,
+    47.45816666666666
+   ],
+   "printingHalfStep": [
+    8.333333333333334e-06,
+    8.333333333333334e-06
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 79": {
+   "unit": "weakly foliated granite with charnockite pods",
+   "degreesMinutes": [
+    "18",
+    "47",
+    "47",
+    "25"
+   ],
+   "latLon": [
+    -18.783333333333335,
+    47.416666666666664
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 80": {
+   "unit": "partly retrogressed charnockitic gneiss",
+   "degreesMinutes": [
+    "18",
+    "41.82",
+    "47",
+    "17.25"
+   ],
+   "latLon": [
+    -18.697,
+    47.2875
+   ],
+   "printingHalfStep": [
+    8.333333333333333e-05,
+    8.333333333333333e-05
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 88": {
+   "unit": "biotite augen gneiss",
+   "degreesMinutes": [
+    "19",
+    "21",
+    "46",
+    "45"
+   ],
+   "latLon": [
+    -19.35,
+    46.75
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39466,
+   "priorProfile": null
+  },
+  "Mad 89": {
+   "unit": "granodioritic gneiss",
+   "degreesMinutes": [
+    "19",
+    "40",
+    "46",
+    "55"
+   ],
+   "latLon": [
+    -19.666666666666668,
+    46.916666666666664
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39466,
+   "priorProfile": null
+  },
+  "Mad 99": {
+   "unit": "quartz monzonite beneath Betsileo shear zone",
+   "degreesMinutes": [
+    "20",
+    "05.7",
+    "47",
+    "02.2"
+   ],
+   "latLon": [
+    -20.095,
+    47.03666666666667
+   ],
+   "printingHalfStep": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39827,
+   "priorProfile": null
+  },
+  "Mad 102": {
+   "unit": "enderbite pluton",
+   "degreesMinutes": [
+    "20",
+    "26.4",
+    "47",
+    "11.6"
+   ],
+   "latLon": [
+    -20.44,
+    47.193333333333335
+   ],
+   "printingHalfStep": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ],
+   "provinceAtCoordinate": [
+    [
+     29,
+     "Itremo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 29,
+   "cell": 39827,
+   "priorProfile": null
+  },
+  "Mad 103": {
+   "unit": "quartz monzodioritic gneiss",
+   "degreesMinutes": [
+    "20",
+    "33",
+    "47",
+    "14"
+   ],
+   "latLon": [
+    -20.55,
+    47.233333333333334
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39827,
+   "priorProfile": null
+  },
+  "Mad 104": {
+   "unit": "leucocratic biotite gneiss",
+   "degreesMinutes": [
+    "20",
+    "37",
+    "47",
+    "12"
+   ],
+   "latLon": [
+    -20.616666666666667,
+    47.2
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     29,
+     "Itremo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": null,
+   "cell": 39827,
+   "priorProfile": null
+  },
+  "Mad 107": {
+   "unit": "retrogressed charnockitic gneiss",
+   "degreesMinutes": [
+    "18",
+    "55.0",
+    "47",
+    "33.8"
+   ],
+   "latLon": [
+    -18.916666666666668,
+    47.56333333333333
+   ],
+   "printingHalfStep": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 108": {
+   "unit": "cross-cutting granite dike",
+   "degreesMinutes": [
+    "18",
+    "55.0",
+    "47",
+    "33.8"
+   ],
+   "latLon": [
+    -18.916666666666668,
+    47.56333333333333
+   ],
+   "printingHalfStep": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "Mad 117": {
+   "unit": "granitic biotite gneiss",
+   "degreesMinutes": [
+    "18",
+    "46.2",
+    "47",
+    "28.8"
+   ],
+   "latLon": [
+    -18.77,
+    47.48
+   ],
+   "printingHalfStep": [
+    0.0008333333333333334,
+    0.0008333333333333334
+   ],
+   "provinceAtCoordinate": [
+    [
+     28,
+     "Antenanarivo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 28,
+   "cell": 39107,
+   "priorProfile": [
+    28,
+    77021,
+    "whole"
+   ]
+  },
+  "M-1": {
+   "unit": "undeformed adamellitic granite",
+   "degreesMinutes": [
+    "20",
+    "39",
+    "47",
+    "09"
+   ],
+   "latLon": [
+    -20.65,
+    47.15
+   ],
+   "printingHalfStep": [
+    0.008333333333333333,
+    0.008333333333333333
+   ],
+   "provinceAtCoordinate": [
+    [
+     29,
+     "Itremo Block"
+    ]
+   ],
+   "provinceUnderPrintPrecision": 29,
+   "cell": 39827,
+   "priorProfile": null
+  }
+ },
+ "primaryAges": [
+  {
+   "id": "kroner2000:Mad 50:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 50",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 739.5,
+   "errorMa": 0.9,
+   "locator": "p264 Fig4A"
+  },
+  {
+   "id": "kroner2000:Mad 50:EV:irregular grain",
+   "source": "kroner2000",
+   "sample": "Mad 50",
+   "estimate": "irregular grain",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1636.3,
+   "errorMa": 0.9,
+   "locator": "p264 Fig4B"
+  },
+  {
+   "id": "kroner2000:Mad 50:EV:metamorphic grains",
+   "source": "kroner2000",
+   "sample": "Mad 50",
+   "estimate": "metamorphic grains",
+   "method": "EV",
+   "event": "metamorphism",
+   "ma": 550.1,
+   "errorMa": 1.4,
+   "locator": "p264 Fig4C"
+  },
+  {
+   "id": "kroner2000:Mad 60:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 60",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 741.2,
+   "errorMa": 0.9,
+   "locator": "p266 Fig4D"
+  },
+  {
+   "id": "kroner2000:Mad 60:EV:rounded grain",
+   "source": "kroner2000",
+   "sample": "Mad 60",
+   "estimate": "rounded grain",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1057.1,
+   "errorMa": 1.2,
+   "locator": "p266 Fig4E"
+  },
+  {
+   "id": "kroner2000:Mad 61:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 61",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 742.6,
+   "errorMa": 0.9,
+   "locator": "p266 Fig4F"
+  },
+  {
+   "id": "kroner2000:Mad 62:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 62",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 788.5,
+   "errorMa": 0.9,
+   "locator": "p269 Fig7B"
+  },
+  {
+   "id": "kroner2000:Mad 62:EV:rounded grain",
+   "source": "kroner2000",
+   "sample": "Mad 62",
+   "estimate": "rounded grain",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1006.9,
+   "errorMa": 1.9,
+   "locator": "p269 Fig7C"
+  },
+  {
+   "id": "kroner2000:Mad 63:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 63",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "post_deformation_emplacement",
+   "ma": 537.6,
+   "errorMa": 1.0,
+   "locator": "p269 Fig7D"
+  },
+  {
+   "id": "kroner2000:Mad 64:SH:upper intercept",
+   "source": "kroner2000",
+   "sample": "Mad 64",
+   "estimate": "upper intercept",
+   "method": "SH",
+   "event": "protolith_emplacement",
+   "ma": 818.0,
+   "errorMa": 6.0,
+   "locator": "p269 Fig8A"
+  },
+  {
+   "id": "kroner2000:Mad 64:SH:concordant grain",
+   "source": "kroner2000",
+   "sample": "Mad 64",
+   "estimate": "concordant grain",
+   "method": "SH",
+   "event": "protolith_emplacement_estimate",
+   "ma": 805.0,
+   "errorMa": 9.0,
+   "locator": "p269 Fig8A"
+  },
+  {
+   "id": "kroner2000:Mad 65:SH:four older grains upper intercept",
+   "source": "kroner2000",
+   "sample": "Mad 65",
+   "estimate": "four older grains upper intercept",
+   "method": "SH",
+   "event": "protolith_emplacement_preferred",
+   "ma": 2508.0,
+   "errorMa": 13.0,
+   "locator": "p271 Fig8B"
+  },
+  {
+   "id": "kroner2000:Mad 65:EV:five older grains",
+   "source": "kroner2000",
+   "sample": "Mad 65",
+   "estimate": "five older grains",
+   "method": "EV",
+   "event": "protolith_emplacement_preferred",
+   "ma": 2510.0,
+   "errorMa": 0.3,
+   "locator": "p271 Fig8B"
+  },
+  {
+   "id": "kroner2000:Mad 65:SH:grain Mad 65-3",
+   "source": "kroner2000",
+   "sample": "Mad 65",
+   "estimate": "grain Mad 65-3",
+   "method": "SH",
+   "event": "thermal_growth_or_emplacement",
+   "ma": 713.0,
+   "errorMa": 7.0,
+   "locator": "p271 Table4"
+  },
+  {
+   "id": "kroner2000:Mad 65:SH:grain Mad 65-4",
+   "source": "kroner2000",
+   "sample": "Mad 65",
+   "estimate": "grain Mad 65-4",
+   "method": "SH",
+   "event": "metamorphic_growth_probable",
+   "ma": 555.0,
+   "errorMa": 8.0,
+   "locator": "p271 Table4"
+  },
+  {
+   "id": "kroner2000:Mad 66:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 66",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement_before_shearing",
+   "ma": 774.0,
+   "errorMa": 0.9,
+   "locator": "p271 Fig7E"
+  },
+  {
+   "id": "kroner2000:Mad 67:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 67",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 750.0,
+   "errorMa": 0.9,
+   "locator": "p271 Fig9A"
+  },
+  {
+   "id": "kroner2000:Mad 68:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 68",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 789.0,
+   "errorMa": 0.9,
+   "locator": "p271 Fig9B"
+  },
+  {
+   "id": "kroner2000:Mad 69:SH:upper intercept",
+   "source": "kroner2000",
+   "sample": "Mad 69",
+   "estimate": "upper intercept",
+   "method": "SH",
+   "event": "protolith_emplacement",
+   "ma": 2528.0,
+   "errorMa": 19.0,
+   "locator": "pp272–275 Fig8C"
+  },
+  {
+   "id": "kroner2000:Mad 73:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 73",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 792.2,
+   "errorMa": 0.9,
+   "locator": "p275 Fig9C"
+  },
+  {
+   "id": "kroner2000:Mad 74:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 74",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 791.1,
+   "errorMa": 0.9,
+   "locator": "p275 Fig9D"
+  },
+  {
+   "id": "kroner2000:Mad 76:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 76",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 788.8,
+   "errorMa": 0.9,
+   "locator": "p275 Fig9E"
+  },
+  {
+   "id": "kroner2000:Mad 78:SH:two concordant grains",
+   "source": "kroner2000",
+   "sample": "Mad 78",
+   "estimate": "two concordant grains",
+   "method": "SH",
+   "event": "protolith_emplacement_preferred",
+   "ma": 801.0,
+   "errorMa": 2.0,
+   "locator": "pp266–268 Fig6"
+  },
+  {
+   "id": "kroner2000:Mad 78:SH:upper intercept",
+   "source": "kroner2000",
+   "sample": "Mad 78",
+   "estimate": "upper intercept",
+   "method": "SH",
+   "event": "protolith_emplacement_estimate",
+   "ma": 791.0,
+   "errorMa": 40.0,
+   "locator": "p266 Fig6"
+  },
+  {
+   "id": "kroner2000:Mad 78:EV:six igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 78",
+   "estimate": "six igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement_possible_pb_loss",
+   "ma": 791.5,
+   "errorMa": 0.9,
+   "locator": "p266 Fig6A"
+  },
+  {
+   "id": "kroner2000:Mad 78:EV:older grain",
+   "source": "kroner2000",
+   "sample": "Mad 78",
+   "estimate": "older grain",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 2525.4,
+   "errorMa": 0.7,
+   "locator": "p267 Fig6B"
+  },
+  {
+   "id": "kroner2000:Mad 79:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 79",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 554.4,
+   "errorMa": 1.0,
+   "locator": "p268 Fig5B"
+  },
+  {
+   "id": "kroner2000:Mad 79:EV:rounded grain C",
+   "source": "kroner2000",
+   "sample": "Mad 79",
+   "estimate": "rounded grain C",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 751.0,
+   "errorMa": 1.3,
+   "locator": "p268 Fig5C"
+  },
+  {
+   "id": "kroner2000:Mad 79:EV:rounded grain D",
+   "source": "kroner2000",
+   "sample": "Mad 79",
+   "estimate": "rounded grain D",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1735.0,
+   "errorMa": 1.1,
+   "locator": "p268 Fig5D"
+  },
+  {
+   "id": "kroner2000:Mad 80:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 80",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 763.7,
+   "errorMa": 0.9,
+   "locator": "p269 Fig7A"
+  },
+  {
+   "id": "kroner2000:Mad 88:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 88",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 758.3,
+   "errorMa": 0.9,
+   "locator": "p275 Fig9F"
+  },
+  {
+   "id": "kroner2000:Mad 89:SH:upper intercept",
+   "source": "kroner2000",
+   "sample": "Mad 89",
+   "estimate": "upper intercept",
+   "method": "SH",
+   "event": "protolith_emplacement_preferred",
+   "ma": 2550.0,
+   "errorMa": 10.0,
+   "locator": "p275 Fig8D"
+  },
+  {
+   "id": "kroner2000:Mad 89:EV:three grains",
+   "source": "kroner2000",
+   "sample": "Mad 89",
+   "estimate": "three grains",
+   "method": "EV",
+   "event": "protolith_emplacement_estimate",
+   "ma": 2549.2,
+   "errorMa": 0.3,
+   "locator": "p275 Fig8D inset"
+  },
+  {
+   "id": "kroner2000:Mad 89:SH:oldest grain",
+   "source": "kroner2000",
+   "sample": "Mad 89",
+   "estimate": "oldest grain",
+   "method": "SH",
+   "event": "xenocryst",
+   "ma": 2762.0,
+   "errorMa": 8.0,
+   "locator": "p275 Fig8D"
+  },
+  {
+   "id": "kroner2000:Mad 99:SH:upper intercept",
+   "source": "kroner2000",
+   "sample": "Mad 99",
+   "estimate": "upper intercept",
+   "method": "SH",
+   "event": "protolith_emplacement_before_shearing",
+   "ma": 770.0,
+   "errorMa": 18.0,
+   "locator": "p276 Fig10A"
+  },
+  {
+   "id": "kroner2000:Mad 99:SH:grain 99-4",
+   "source": "kroner2000",
+   "sample": "Mad 99",
+   "estimate": "grain 99-4",
+   "method": "SH",
+   "event": "xenocryst",
+   "ma": 2502.0,
+   "errorMa": 5.0,
+   "locator": "p276 Table4"
+  },
+  {
+   "id": "kroner2000:Mad 99:SH:grain 99-6",
+   "source": "kroner2000",
+   "sample": "Mad 99",
+   "estimate": "grain 99-6",
+   "method": "SH",
+   "event": "xenocryst",
+   "ma": 2501.0,
+   "errorMa": 11.0,
+   "locator": "p276 Table4"
+  },
+  {
+   "id": "kroner2000:Mad 99:SH:grain 99-1",
+   "source": "kroner2000",
+   "sample": "Mad 99",
+   "estimate": "grain 99-1",
+   "method": "SH",
+   "event": "xenocryst",
+   "ma": 1185.0,
+   "errorMa": 38.0,
+   "locator": "p276 Table4"
+  },
+  {
+   "id": "kroner2000:Mad 102:EV:three grains",
+   "source": "kroner2000",
+   "sample": "Mad 102",
+   "estimate": "three grains",
+   "method": "EV",
+   "event": "emplacement_or_in_situ_transformation",
+   "ma": 554.4,
+   "errorMa": 1.0,
+   "locator": "p276 Fig11A"
+  },
+  {
+   "id": "kroner2000:Mad 102:EV:older grain",
+   "source": "kroner2000",
+   "sample": "Mad 102",
+   "estimate": "older grain",
+   "method": "EV",
+   "event": "older_grain_unresolved",
+   "ma": 666.2,
+   "errorMa": 2.3,
+   "locator": "p276 Fig11B"
+  },
+  {
+   "id": "kroner2000:Mad 103:SH:five analyses",
+   "source": "kroner2000",
+   "sample": "Mad 103",
+   "estimate": "five analyses",
+   "method": "SH",
+   "event": "protolith_emplacement",
+   "ma": 2514.0,
+   "errorMa": 6.0,
+   "locator": "p276 Fig10B"
+  },
+  {
+   "id": "kroner2000:Mad 103:EV:six other grains",
+   "source": "kroner2000",
+   "sample": "Mad 103",
+   "estimate": "six other grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 2514.4,
+   "errorMa": 0.2,
+   "locator": "p276 Fig10B inset"
+  },
+  {
+   "id": "kroner2000:Mad 104:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 104",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "emplacement_before_end_of_deformation",
+   "ma": 551.0,
+   "errorMa": 1.0,
+   "locator": "p278 text / Fig11C"
+  },
+  {
+   "id": "kroner2000:Mad 104:EV:older grain F",
+   "source": "kroner2000",
+   "sample": "Mad 104",
+   "estimate": "older grain F",
+   "method": "EV",
+   "event": "xenocryst_probable",
+   "ma": 1118.7,
+   "errorMa": 1.4,
+   "locator": "p278 text / Fig11D–E"
+  },
+  {
+   "id": "kroner2000:Mad 104:EV:older grain G",
+   "source": "kroner2000",
+   "sample": "Mad 104",
+   "estimate": "older grain G",
+   "method": "EV",
+   "event": "xenocryst_probable",
+   "ma": 2188.5,
+   "errorMa": 0.8,
+   "locator": "p278 text / Fig11D–E"
+  },
+  {
+   "id": "kroner2000:Mad 107:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 107",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 749.8,
+   "errorMa": 0.9,
+   "locator": "p266 Fig5A"
+  },
+  {
+   "id": "kroner2000:Mad 108:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 108",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "post_deformation_emplacement",
+   "ma": 517.8,
+   "errorMa": 1.0,
+   "locator": "p266 Fig5E"
+  },
+  {
+   "id": "kroner2000:Mad 117:EV:igneous grains",
+   "source": "kroner2000",
+   "sample": "Mad 117",
+   "estimate": "igneous grains",
+   "method": "EV",
+   "event": "protolith_emplacement",
+   "ma": 719.3,
+   "errorMa": 0.4,
+   "locator": "p268 Fig5F"
+  },
+  {
+   "id": "kroner2000:Mad 117:EV:older grain",
+   "source": "kroner2000",
+   "sample": "Mad 117",
+   "estimate": "older grain",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1056.6,
+   "errorMa": 1.2,
+   "locator": "p268 Fig5G"
+  },
+  {
+   "id": "kroner2000:M-1:EV:three grains",
+   "source": "kroner2000",
+   "sample": "M-1",
+   "estimate": "three grains",
+   "method": "EV",
+   "event": "emplacement",
+   "ma": 589.1,
+   "errorMa": 1.0,
+   "locator": "p276 text / Fig11F"
+  },
+  {
+   "id": "kroner2000:M-1:EV:fourth grain",
+   "source": "kroner2000",
+   "sample": "M-1",
+   "estimate": "fourth grain",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1056.7,
+   "errorMa": 1.5,
+   "locator": "p276 text / Fig11G"
+  }
+ ],
+ "reportedAges": [
+  {
+   "id": "KS1996:reported-1",
+   "primary": "kroner1996",
+   "citation": "johnson2014",
+   "unit": "Mora metasedimentary rocks",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1402.0,
+   "errorMa": 5.0,
+   "locator": "p25 Northern Somalia",
+   "sample": null,
+   "latLon": null,
+   "province": null,
+   "uncertaintyConvention": null
+  },
+  {
+   "id": "KS1996:reported-2",
+   "primary": "kroner1996",
+   "citation": "johnson2014",
+   "unit": "Mora metasedimentary rocks",
+   "method": "EV",
+   "event": "xenocryst",
+   "ma": 1422.0,
+   "errorMa": 5.0,
+   "locator": "p25 Northern Somalia",
+   "sample": null,
+   "latLon": null,
+   "province": null,
+   "uncertaintyConvention": null
+  },
+  {
+   "id": "KS1996:reported-3",
+   "primary": "kroner1996",
+   "citation": "johnson2014",
+   "unit": "orthogneiss in Mora metasedimentary rocks",
+   "method": "not specified individually",
+   "event": "emplacement",
+   "ma": 718.0,
+   "errorMa": 9.0,
+   "locator": "p25 Northern Somalia",
+   "sample": null,
+   "latLon": null,
+   "province": null,
+   "uncertaintyConvention": null
+  },
+  {
+   "id": "KS1996:reported-4",
+   "primary": "kroner1996",
+   "citation": "johnson2014",
+   "unit": "leucosome in Mora metasedimentary rocks",
+   "method": "not specified individually",
+   "event": "leucosome_formation",
+   "ma": 842.0,
+   "errorMa": 4.0,
+   "locator": "p25 Northern Somalia",
+   "sample": null,
+   "latLon": null,
+   "province": null,
+   "uncertaintyConvention": null
+  },
+  {
+   "id": "KS1996:reported-5",
+   "primary": "kroner1996",
+   "citation": "johnson2014",
+   "unit": "Qabri Bahar migmatite",
+   "method": "not specified individually",
+   "event": "thermal_event",
+   "ma": 808.0,
+   "errorMa": 6.0,
+   "locator": "p25 Northern Somalia",
+   "sample": null,
+   "latLon": null,
+   "province": null,
+   "uncertaintyConvention": null
+  }
+ ],
+ "regionalAndStructural": {
+  "regionalIntervals": [
+   {
+    "primary": "kroner1996",
+    "report": "johnson2014 p25",
+    "unit": "Qabri Bahar migmatite",
+    "event": "xenocryst",
+    "ageRangeMa": [
+     1700,
+     1800
+    ],
+    "sampleID": null,
+    "coordinates": null,
+    "method": null,
+    "uncertaintyConvention": null
+   },
+   {
+    "primary": "collins2003",
+    "report": "Curtin abstract v1",
+    "unit": "eastern Antananarivo and Beforona traverse",
+    "event": "D2/D3 deformation interval from published geochronology",
+    "ageRangeMa": [
+     515,
+     630
+    ],
+    "sampleID": null,
+    "coordinates": null,
+    "method": null,
+    "uncertaintyConvention": null
+   }
+  ],
+  "structuralConstraints": [
+   {
+    "source": "collins2003",
+    "locator": "Curtin abstract v1",
+    "unit": "eastern Antananarivo and Beforona traverse",
+    "constraints": [
+     "D2 east–west shortening",
+     "D3 east-directed shear and east–west shortening",
+     "D3 main mylonitic zone wider than 20 km"
+    ],
+    "datedSampleIDs": null,
+    "independentRelativeOrientation": null,
+    "deformationRestoration": null,
+    "materialBalance": null
+   },
+   {
+    "source": "kroner2000",
+    "locator": "pp266,269,271,276–278",
+    "unit": "sample-local, central Madagascar",
+    "constraints": [
+     "Mad 108 cross-cuts deformed gneiss",
+     "Mad 63 is post-granulite",
+     "Mad 66 protolith predates shear",
+     "Mad 99 predates the Betsileo shear zone",
+     "Mad 104 foliation overprints emplacement"
+    ],
+    "datedSampleIDs": [
+     "Mad 108",
+     "Mad 63",
+     "Mad 66",
+     "Mad 99",
+     "Mad 104"
+    ],
+    "independentRelativeOrientation": null,
+    "deformationRestoration": null,
+    "materialBalance": null
+   }
+  ]
+ },
+ "counts": {
+  "samplesByProvinceAtPrintPrecision": {
+   "28": 24,
+   "29": 2,
+   "None": 1
+  },
+  "sampleIDs": 27,
+  "primaryAgeEstimates": 51,
+  "uniquePrintedCoordinates": 23,
+  "reportedAgesWithoutSampleID": 5,
+  "samplesInWholePriorProfiles": 12,
+  "wholePriorProfileCells": [
+   39107
+  ]
+ },
+ "pairs": [
+  {
+   "rows": [
+    7,
+    28
+   ],
+   "locatedPrimarySamples": [
+    [],
+    [
+     "Mad 50",
+     "Mad 60",
+     "Mad 61",
+     "Mad 62",
+     "Mad 63",
+     "Mad 64",
+     "Mad 65",
+     "Mad 66",
+     "Mad 67",
+     "Mad 68",
+     "Mad 69",
+     "Mad 73",
+     "Mad 74",
+     "Mad 76",
+     "Mad 78",
+     "Mad 79",
+     "Mad 80",
+     "Mad 88",
+     "Mad 89",
+     "Mad 99",
+     "Mad 103",
+     "Mad 107",
+     "Mad 108",
+     "Mad 117"
+    ]
+   ],
+   "hasTwoSidedEvidence": false
+  },
+  {
+   "rows": [
+    26,
+    28
+   ],
+   "locatedPrimarySamples": [
+    [],
+    [
+     "Mad 50",
+     "Mad 60",
+     "Mad 61",
+     "Mad 62",
+     "Mad 63",
+     "Mad 64",
+     "Mad 65",
+     "Mad 66",
+     "Mad 67",
+     "Mad 68",
+     "Mad 69",
+     "Mad 73",
+     "Mad 74",
+     "Mad 76",
+     "Mad 78",
+     "Mad 79",
+     "Mad 80",
+     "Mad 88",
+     "Mad 89",
+     "Mad 99",
+     "Mad 103",
+     "Mad 107",
+     "Mad 108",
+     "Mad 117"
+    ]
+   ],
+   "hasTwoSidedEvidence": false
+  }
+ ]
+}

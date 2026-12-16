@@ -1,0 +1,52 @@
+sample	estimate	method	event	ma	errorMa	locator
+Mad 50	igneous grains	EV	protolith_emplacement	739.5	0.9	p264 Fig4A
+Mad 50	irregular grain	EV	xenocryst	1636.3	0.9	p264 Fig4B
+Mad 50	metamorphic grains	EV	metamorphism	550.1	1.4	p264 Fig4C
+Mad 60	igneous grains	EV	protolith_emplacement	741.2	0.9	p266 Fig4D
+Mad 60	rounded grain	EV	xenocryst	1057.1	1.2	p266 Fig4E
+Mad 61	igneous grains	EV	protolith_emplacement	742.6	0.9	p266 Fig4F
+Mad 62	igneous grains	EV	protolith_emplacement	788.5	0.9	p269 Fig7B
+Mad 62	rounded grain	EV	xenocryst	1006.9	1.9	p269 Fig7C
+Mad 63	igneous grains	EV	post_deformation_emplacement	537.6	1.0	p269 Fig7D
+Mad 64	upper intercept	SH	protolith_emplacement	818	6	p269 Fig8A
+Mad 64	concordant grain	SH	protolith_emplacement_estimate	805	9	p269 Fig8A
+Mad 65	four older grains upper intercept	SH	protolith_emplacement_preferred	2508	13	p271 Fig8B
+Mad 65	five older grains	EV	protolith_emplacement_preferred	2510	0.3	p271 Fig8B
+Mad 65	grain Mad 65-3	SH	thermal_growth_or_emplacement	713	7	p271 Table4
+Mad 65	grain Mad 65-4	SH	metamorphic_growth_probable	555	8	p271 Table4
+Mad 66	igneous grains	EV	protolith_emplacement_before_shearing	774.0	0.9	p271 Fig7E
+Mad 67	igneous grains	EV	protolith_emplacement	750.0	0.9	p271 Fig9A
+Mad 68	igneous grains	EV	protolith_emplacement	789.0	0.9	p271 Fig9B
+Mad 69	upper intercept	SH	protolith_emplacement	2528	19	pp272–275 Fig8C
+Mad 73	igneous grains	EV	protolith_emplacement	792.2	0.9	p275 Fig9C
+Mad 74	igneous grains	EV	protolith_emplacement	791.1	0.9	p275 Fig9D
+Mad 76	igneous grains	EV	protolith_emplacement	788.8	0.9	p275 Fig9E
+Mad 78	two concordant grains	SH	protolith_emplacement_preferred	801	2	pp266–268 Fig6
+Mad 78	upper intercept	SH	protolith_emplacement_estimate	791	40	p266 Fig6
+Mad 78	six igneous grains	EV	protolith_emplacement_possible_pb_loss	791.5	0.9	p266 Fig6A
+Mad 78	older grain	EV	xenocryst	2525.4	0.7	p267 Fig6B
+Mad 79	igneous grains	EV	protolith_emplacement	554.4	1.0	p268 Fig5B
+Mad 79	rounded grain C	EV	xenocryst	751.0	1.3	p268 Fig5C
+Mad 79	rounded grain D	EV	xenocryst	1735.0	1.1	p268 Fig5D
+Mad 80	igneous grains	EV	protolith_emplacement	763.7	0.9	p269 Fig7A
+Mad 88	igneous grains	EV	protolith_emplacement	758.3	0.9	p275 Fig9F
+Mad 89	upper intercept	SH	protolith_emplacement_preferred	2550	10	p275 Fig8D
+Mad 89	three grains	EV	protolith_emplacement_estimate	2549.2	0.3	p275 Fig8D inset
+Mad 89	oldest grain	SH	xenocryst	2762	8	p275 Fig8D
+Mad 99	upper intercept	SH	protolith_emplacement_before_shearing	770	18	p276 Fig10A
+Mad 99	grain 99-4	SH	xenocryst	2502	5	p276 Table4
+Mad 99	grain 99-6	SH	xenocryst	2501	11	p276 Table4
+Mad 99	grain 99-1	SH	xenocryst	1185	38	p276 Table4
+Mad 102	three grains	EV	emplacement_or_in_situ_transformation	554.4	1.0	p276 Fig11A
+Mad 102	older grain	EV	older_grain_unresolved	666.2	2.3	p276 Fig11B
+Mad 103	five analyses	SH	protolith_emplacement	2514	6	p276 Fig10B
+Mad 103	six other grains	EV	protolith_emplacement	2514.4	0.2	p276 Fig10B inset
+Mad 104	igneous grains	EV	emplacement_before_end_of_deformation	551.0	1.0	p278 text / Fig11C
+Mad 104	older grain F	EV	xenocryst_probable	1118.7	1.4	p278 text / Fig11D–E
+Mad 104	older grain G	EV	xenocryst_probable	2188.5	0.8	p278 text / Fig11D–E
+Mad 107	igneous grains	EV	protolith_emplacement	749.8	0.9	p266 Fig5A
+Mad 108	igneous grains	EV	post_deformation_emplacement	517.8	1.0	p266 Fig5E
+Mad 117	igneous grains	EV	protolith_emplacement	719.3	0.4	p268 Fig5F
+Mad 117	older grain	EV	xenocryst	1056.6	1.2	p268 Fig5G
+M-1	three grains	EV	emplacement	589.1	1.0	p276 text / Fig11F
+M-1	fourth grain	EV	xenocryst	1056.7	1.5	p276 text / Fig11G
