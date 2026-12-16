@@ -1,0 +1,3138 @@
+{
+ "pairs": [
+  {
+   "base": {
+    "version": "worldgen-v1-06a2l-causal-base",
+    "stream": "causal",
+    "seed": 2027808484,
+    "kinematics": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+    "registry": "43b5fa3e0569d30bc7c569d58d7224aac888b71a38328304b5265d5590e397b9",
+    "q": "7bf7a43e9099d71e643ff4905420b4b24287a96c2adf24ca5364056720a43eb4",
+    "columns": "cd3f73f452553c10f64493f6c563fd98a762c7a43c963bb8116065dfc77497cf",
+    "delivery": "14a32603a35b9bdd718e1a7bdca31b59e2acad2aec9ca22f46607aceb7c74bed",
+    "parts": 379,
+    "arcs": 0,
+    "winner": "plate_02",
+    "stock": 0.08860343512870011,
+    "bed": {
+     "level": 0.08217252480459324,
+     "error": -8.187894806610529e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "a5a783a3555310b9ff42ec2b5f77c8f11c34c20d0af59574b4063a949211570e",
+     "wet": 24254,
+     "changes": 1944
+    },
+    "pre": {
+     "dx": "a770697b77d32a0bfdbefe9199b6c16ac56b2e82f07755f004d5f8a8958caee0",
+     "movement": "526a8e47059f360079831403013d29d78c0090b62338ca6b87653716889835f6",
+     "rise": "0a85a0e6f97a645a42e16316f2dadef5963915e5506f8f35b600a644a294d44b",
+     "winner": "plate_02",
+     "free": "3208c99264ed5507de1bc22256c7e8ef929d0145a634d59d702009a3c4851657",
+     "signed": "fe967e6b0a39599bdeea3af34f10247b52e2c75383f99571c562a7646b2051fc",
+     "level": 0.07588472682782621,
+     "load": 1.7763568394002505e-15,
+     "water": 3.7470027081099033e-16
+    },
+    "doubleWater": {
+     "level": 0.15656287578310735,
+     "error": 7.771561172376096e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "fe2482b7317824c654f294992195db101fb46af9a48844cc9098a43410a4e1d1",
+     "wet": 27466,
+     "changes": 3596
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "slip": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "stream": "causal",
+    "seed": 2027808484,
+    "kinematics": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+    "registry": "38161dd62172b189affaa2fcee08162f68fcae441eb31555d6cd205e15d65daa",
+    "q": "cf85492afe0a6d22996129399662cc81198453f008190ae9cfe37a16bb20b3cf",
+    "columns": "d7375d6599a86dfa565ec154776c87b4089c79ee03a671a1a98e5e30fc49f1d8",
+    "delivery": "079b1d21000773106e8e34b4997e6191805c0989e71554e653fccf5f8431780a",
+    "parts": 376,
+    "arcs": 0,
+    "winner": "plate_02",
+    "stock": 0.08860343512870011,
+    "bed": {
+     "level": 0.08232679757735571,
+     "error": 4.718447854656915e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "2311f3203fe7547457295aac6abe93d6da02a63af7e72706f9aa35aecc522fda",
+     "wet": 24247,
+     "changes": 1949
+    },
+    "pre": {
+     "dx": "41f01679bae80b38ea07c7a0186f17b676e9ff041dde7f5b30274ae0818554e6",
+     "movement": "6a7e28e44be907a82b745034f0d0e3d1a67aa43b87da0e926fe824986fe1f8e3",
+     "rise": "0a85a0e6f97a645a42e16316f2dadef5963915e5506f8f35b600a644a294d44b",
+     "winner": "plate_02",
+     "free": "fa1e670b952d35b90cb5eb1a3a22c50e875da58ae9c155f231c5182a4c0f54b4",
+     "signed": "1b153c78b05bf26615aa27f02a0bcafa2f86811381db557057fd13f908c0cf96",
+     "level": 0.07602659697757767,
+     "load": 1.7763568394002505e-15,
+     "water": 4.163336342344337e-16
+    },
+    "doubleWater": {
+     "level": 0.15659994895504104,
+     "error": -6.661338147750939e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "b8ba1668d02105d595cbb8bbb40670c940f26168921f03304df0befa505677fa",
+     "wet": 27485,
+     "changes": 3615
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "change": {
+    "q": {
+     "cells": 574,
+     "maxAbs": 1.0
+    },
+    "B": {
+     "cells": 3072,
+     "maxAbs": 0.25796456172001864
+    },
+    "bed": {
+     "cells": 32768,
+     "maxAbs": 0.2967071201345996
+    },
+    "rise": {
+     "cells": 0,
+     "maxAbs": 0.0
+    },
+    "support": {
+     "cells": 6767,
+     "maxAbs": 0.003036558375948989
+    },
+    "pre": {
+     "cells": 32768,
+     "maxAbs": 0.2924805614307483
+    },
+    "shore": 562
+   },
+   "integrated": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "seed": 2027808484,
+    "ledger": "19197e6fd17803067c023fc926f1a6510c6a0d06e2292a5b924d41547192645e",
+    "faces": 789,
+    "segments": 376,
+    "arcs": 0,
+    "neutral": 7,
+    "exactChanges": 2,
+    "basins": [
+     "boundary_plate_01_plate_02",
+     "boundary_plate_05_plate_06",
+     "boundary_plate_03_plate_05",
+     "boundary_plate_02_plate_07",
+     "boundary_plate_03_plate_06"
+    ],
+    "winner": "plate_02",
+    "abrasion": 575,
+    "post": {
+     "level": 0.07551587801260673,
+     "load": 1.7763568394002505e-15,
+     "water": 2.0816681711721685e-16,
+     "signed": "7ff049f174edacf2aea66f9b434854a406cb880da3a81708ef7cce97fdb790cf",
+     "wet": 24415
+    },
+    "regional": {
+     "precisionRetry": [],
+     "grid": {
+      "originX": 60,
+      "originY": 0,
+      "subdivision": 8,
+      "width": 609,
+      "height": 553
+     },
+     "registry": "38161dd62172b189affaa2fcee08162f68fcae441eb31555d6cd205e15d65daa",
+     "hash": "1693c3fea2a8dc0ed9aeec851a868016c8a312115c4901deea9c0a3cdbe1acfc",
+     "intersections": "0e588874dc1ed628abd10855664c48e4640f5ece3bedf7a7210b52ffb89e28c5",
+     "maxPieceAreaError": 1.0125233984581428e-13,
+     "layerErrors": [
+      6.962819808289989e-17,
+      1.190999686010487e-16,
+      3.7072554300873297e-16,
+      3.5885293340924277e-16,
+      9.031856735669961e-17,
+      8.501951473162029e-17,
+      5.088406929333268e-16,
+      5.303983772897637e-16,
+      3.839153856875214e-16,
+      3.7667378483127545e-16,
+      2.957221111751218e-16,
+      3.2008658264391965e-16,
+      9.604793820226501e-16,
+      0
+     ],
+     "macro": 27524,
+     "fine": 5244,
+     "seam": 5390,
+     "flips": 2107,
+     "minRoot": 2.832338252083234,
+     "serializedWaterError": 1.5654728902081416e-10,
+     "signed": "083568a6c320ebbd2e82abbc4522be7f9ee7c0d27bcfcf66499c04d552a9f4d6"
+    },
+    "final": {
+     "level": 0.0759112369309449,
+     "load": 1.7763568394002505e-15,
+     "water": -1.1628337182045811e-12,
+     "signed": "e96c8f5e5720791ea81ed4b51c4f4e970397af1fb30e64396a7ceef2f683eac0",
+     "wet": 24438
+    },
+    "status": "accepted",
+    "strict": true,
+    "imported": {
+     "phase0": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+     "phase1": "699cfcd5f72ca8a3928811774df0cc97c120d643783ccc7e92b8d573474a2743",
+     "phase2": "e19127bb3cdffdd659688d92044bfd8043352ea70bb9892d8cfedf65a82dadaf",
+     "pressure": "44f2b331c8af5a54979ddfb7f3ec6164aabc66f2a1021daaa45ad0e40f52d4c6",
+     "rhythm": "6e79d44da8c9abab3d4083b15441b9cb378ca62524f704381c3e586ae7033ec6",
+     "report": "ac4732e34030df0be6b03e832e7825c1057b2ca36bc63bc499138ae6c810fd6b",
+     "status": "pass"
+    },
+    "geography": "a0e8823218f0778749c51a0ca4487ac6b53bdfa7e8e9ea9614fef68286a65cff",
+    "routes": 10,
+    "mountains": 1,
+    "rivers": 14,
+    "riverDigest": "c26c9e5386bb4d194b372a46708f990fb7035ecdd46365b7aca5fa5e14db8de6",
+    "volcanic": 6,
+    "waterLinks": 142,
+    "origins": {
+     "inherited": 2,
+     "volcanic_satellite": 69,
+     "fault_uplift": 0,
+     "fault_fragment": 0,
+     "erosional_fragment": 0,
+     "shelf_remnant": 0
+    },
+    "process": [
+     {
+      "processScale": 1,
+      "localScales": {},
+      "unresolvedMacroIslandIds": []
+     }
+    ],
+    "evidence": {
+     "version": "worldgen-v1-06a2l-causal-slip",
+     "replayHash": "047dba5ee9c5ab67d0b897bce1490bfd65fd8c60bf994c61c7f33c3bfdfa8c0b",
+     "streamVersion": "phase0-streams-v1",
+     "climate": "5e86c5537bc48ff5e26f950e3af891b6fd1806d3c6eb1db34f28af8031bd7e17",
+     "water": "84478fcc2a40f086518ff3276eede19ea9af7098d9fe67df326daed082c6ed46",
+     "drainage": "683bb8ba8aa0714a91beb786b314f4d8661c713b6bbbb36522501d0031d4b0f8",
+     "regional": "0e6ab8351e8974014e3d0c9ad881b21adb6c264ff8984734b1071e6e8f41ae09",
+     "weather": "d629bbc4814a7af260014c31c6d2e21e70e8ca506273896d252632217fffa19f"
+    },
+    "axes": {
+     "worldSeed": 2027808484,
+     "worldTone": "continental_iron_order",
+     "conflictPressure": 0.3007786563919922,
+     "dynastyPressure": 0.7367126926623168,
+     "maritimeDependence": 0.3932713674960865,
+     "environmentalVolatility": 0.38138498853064245,
+     "collapseIntensity": 0.251496319922357,
+     "religiousInertia": 0.6104189843518867,
+     "institutionalPlasticity": 0.35850600539396205,
+     "migrationPressure": 0.25924706817875104,
+     "centralizationBias": 0.8859460471252182,
+     "memoryPersistence": 0.3531580469508966,
+     "heroicAgencyBias": 0.7915007787984123,
+     "routeFragilityBias": 0.3831451715384092,
+     "culturalPermeability": 0.2755461112964367
+    },
+    "streams": {
+     "macroGeographySeed": 1690824539,
+     "pressureSeed": 951056157,
+     "rhythmSeed": 3190878255,
+     "religionSeed": 228345855,
+     "mentalSeed": 3551562092,
+     "civilizationSeed": 3777072734,
+     "dynastySeed": 1413388860,
+     "eventSeed": 2043336523,
+     "collapseSeed": 2757541372,
+     "archipelagoSeed": 2295656131,
+     "islandHistorySeed": 1065354642,
+     "settlementSeed": 2273782195,
+     "spatialSeed": 556046761,
+     "npcSeed": 3758150515
+    },
+    "admission": {
+     "eligible": true,
+     "continents": [
+      {
+       "anchorCell": 123,
+       "landCells": 965,
+       "continentalCells": 128,
+       "largestContinentalPatchCells": 128,
+       "meanContinentalAffinity": 0.132642
+      },
+      {
+       "anchorCell": 12865,
+       "landCells": 1428,
+       "continentalCells": 1410,
+       "largestContinentalPatchCells": 1410,
+       "meanContinentalAffinity": 0.993697
+      },
+      {
+       "anchorCell": 13999,
+       "landCells": 849,
+       "continentalCells": 849,
+       "largestContinentalPatchCells": 849,
+       "meanContinentalAffinity": 1
+      }
+     ],
+     "supportedBodyCount": 2,
+     "passages": [
+      "chk_island_chain_001",
+      "chk_island_chain_002",
+      "chk_regional_passage_197683_197687"
+     ],
+     "shaped": 63,
+     "landed": 63,
+     "connected": 63,
+     "reasons": []
+    },
+    "islands": 71,
+    "runoff": {
+     "landCellCount": 8330,
+     "reachCellCount": 23,
+     "landCellsByReceiver": {
+      "local_depression": 5250,
+      "inland_water": 32,
+      "ocean": 3048
+     }
+    },
+    "weatherRoutes": 10,
+    "seafloor": {
+     "land": 8330,
+     "inland_water": 7,
+     "shelf": 158,
+     "continental_slope": 12945,
+     "open_basin": 7775,
+     "deep_basin": 3417,
+     "submarine_ridge": 32,
+     "volcanic_flank": 104
+    },
+    "conditions": {
+     "cold": 2483,
+     "temperate": 1477,
+     "dry": 7946,
+     "arid": 7103,
+     "warmHumid": 33,
+     "tropicalHumid": 5,
+     "mountains": 130,
+     "incised": 1799,
+     "coldValley": 531,
+     "coldMoistValley": 0
+    },
+    "largestPatch": {
+     "cold": 618,
+     "temperate": 294,
+     "dry": 1324,
+     "arid": 1167,
+     "warmHumid": 7,
+     "tropicalHumid": 3,
+     "mountains": 71,
+     "incised": 36,
+     "coldValley": 13,
+     "coldMoistValley": 0
+    },
+    "largestPatch8": {
+     "cold": 618,
+     "temperate": 294,
+     "dry": 1326,
+     "arid": 1167,
+     "warmHumid": 7,
+     "tropicalHumid": 3,
+     "mountains": 71,
+     "incised": 50,
+     "coldValley": 21,
+     "coldMoistValley": 0
+    },
+    "wetnessByDistance": {
+     "near": {
+      "n": 6670,
+      "dry": 6286,
+      "wetness": [
+       0.0,
+       0.06649150000000001,
+       0.56736
+      ]
+     },
+     "far": {
+      "n": 1660,
+      "dry": 1660,
+      "wetness": [
+       0.0,
+       0.052261,
+       0.107015
+      ]
+     },
+     "coldValley": {
+      "n": 531,
+      "dry": 531,
+      "wetness": [
+       0.0,
+       0.013352,
+       0.331821
+      ]
+     }
+    },
+    "ranges": {
+     "signed": [
+      -0.3666511062319434,
+      -0.10936343210394428,
+      0.3567346452632192
+     ],
+     "depth": [
+      1.963682941660827e-05,
+      0.11858936212922978,
+      0.3666511062319434
+     ],
+     "runoff": [
+      0.0,
+      0.0,
+      2.723548
+     ],
+     "latitudeBandBaselineField": [
+      0.0,
+      0.535418,
+      0.997032
+     ],
+     "humidityTransportField": [
+      0.0,
+      0.3858375,
+      0.775076
+     ],
+     "temperatureColdLoadField": [
+      0.0,
+      0.5720514999999999,
+      1.0
+     ],
+     "stormCorridorField": [
+      0.027481,
+      0.41569449999999997,
+      0.590979
+     ],
+     "coastalDecayBurdenField": [
+      0.0,
+      0.0,
+      0.12001
+     ],
+     "seasonalityField": [
+      0.037637,
+      0.282137,
+      0.741242
+     ],
+     "wetnessField": [
+      0.0,
+      0.379433,
+      0.801245
+     ],
+     "climateStressField": [
+      0.0,
+      0.0,
+      0.528516
+     ]
+    }
+   }
+  },
+  {
+   "base": {
+    "version": "worldgen-v1-06a2l-causal-base",
+    "stream": "causal",
+    "seed": 1168653571,
+    "kinematics": "9ee9fba3112ca73f4546cd68d0b371c49707160673ce9b1ef41ff81f91d8ac0f",
+    "registry": "75d9a1f18067686bdf7ce2130aff3027e98bba2fe09af4827eba5db8fdbc64ca",
+    "q": "f78aca339b37924908466221199158f2f1032e6e501621c1a8a0f8f6ed4e652f",
+    "columns": "14f464297a592124cd49a1372a5361dec8e1bee3aebd64b654bbdfa29a889497",
+    "delivery": "04d5cd12f0153f8197603dcff8439d563ab57ca87c1cc05964996d93cf6ffa07",
+    "parts": 365,
+    "arcs": 53,
+    "winner": "plate_04",
+    "stock": 0.07896898749092135,
+    "bed": {
+     "level": 0.07114124492748308,
+     "error": -1.8041124150158794e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "e34438badb09599b998fe9417f41e782073610e9ab2d58cc2e236a2d898c3ea1",
+     "wet": 25483,
+     "changes": 1061
+    },
+    "pre": {
+     "dx": "5d406c7d06030ca1f20f1a72868455d72d950d7958864cacaa5ba6f4847fcdb8",
+     "movement": "11b37d655437fcd5c31f3825747f1ce970a0c2be62de8080918f6dc963428f50",
+     "rise": "10f4b14de2b597637a77aedddd97fc0c5b7d50ad255c217ae436845137fc80ae",
+     "winner": "plate_04",
+     "free": "1348ee86698c55907e8c9752e4cd5d1f23020593d67f2475b48c2c0dd19c64f2",
+     "signed": "cde0c9a1e69c39e0365fce7d4619ca8f51ac325f4395c87c203dc82369fb7360",
+     "level": 0.06753506245614105,
+     "load": 1.7763568394002505e-15,
+     "water": 2.220446049250313e-16
+    },
+    "doubleWater": {
+     "level": 0.13707963613357438,
+     "error": -6.38378239159465e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "2377192e05f5973f00b2599d24d55b4ca9f3548b70964b0a8b1fb2ccbbe55bb3",
+     "wet": 26923,
+     "changes": 2085
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "slip": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "stream": "causal",
+    "seed": 1168653571,
+    "kinematics": "9ee9fba3112ca73f4546cd68d0b371c49707160673ce9b1ef41ff81f91d8ac0f",
+    "registry": "fd64b4eaf0ca89c4401d0792ed797eda8f4a7afd8da80ebe73856e05cfc599a9",
+    "q": "4b8838ca1e790ffd06cadf984071848e53073167d0afdaa2d22a7f705d766166",
+    "columns": "f15cb39abda494dbbd23849980f24da1ee9333ae08cfb7c93ff6ef83175ff24e",
+    "delivery": "dc3397b77ceb33ca07de2de79dad2ff0b7e92ac98b3948e017648f84488dce6b",
+    "parts": 367,
+    "arcs": 53,
+    "winner": "plate_04",
+    "stock": 0.07896898749092135,
+    "bed": {
+     "level": 0.0712862894363651,
+     "error": 3.469446951953614e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "755e7b260401d9cda8b4b6f1c0f2948c5545601128fc8be2170155d2e5ddea37",
+     "wet": 25484,
+     "changes": 1063
+    },
+    "pre": {
+     "dx": "73b055c22d788dc5ac9d4d4c2a56fd7bf5b3164b7311ca31f98f6ff451aa4a4f",
+     "movement": "5a57a01ce8663d9220e7d6ab94ab0ef55ccf8ded5519cde0eb4d56eed780a679",
+     "rise": "10f4b14de2b597637a77aedddd97fc0c5b7d50ad255c217ae436845137fc80ae",
+     "winner": "plate_04",
+     "free": "d84ba48334e7d1ab22707d18faebd216ff2991ac1cb80028ee97c8c6c5f93e12",
+     "signed": "cf5eb769a7f384e3d6f3cae5891b5769b43a850046d4a18a047cf929ff08da59",
+     "level": 0.06745136998913173,
+     "load": 1.7763568394002505e-15,
+     "water": 8.326672684688674e-17
+    },
+    "doubleWater": {
+     "level": 0.13710139243715397,
+     "error": 5.551115123125783e-17,
+     "load": 1.7763568394002505e-15,
+     "signed": "0189b3461a730982a8934ae2c52088f482c8145aa169e2c6da91d034c1e0fe63",
+     "wet": 26863,
+     "changes": 2058
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "change": {
+    "q": {
+     "cells": 720,
+     "maxAbs": 1.0
+    },
+    "B": {
+     "cells": 3072,
+     "maxAbs": 0.21549143640781465
+    },
+    "bed": {
+     "cells": 32768,
+     "maxAbs": 0.25075122184491055
+    },
+    "rise": {
+     "cells": 0,
+     "maxAbs": 0.0
+    },
+    "support": {
+     "cells": 6058,
+     "maxAbs": 0.0018485187524253238
+    },
+    "pre": {
+     "cells": 32768,
+     "maxAbs": 0.25361337065498435
+    },
+    "shore": 679
+   },
+   "integrated": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "seed": 1168653571,
+    "ledger": "b56923eee8e2f8c94f20e6ae8e1dda62095657eb6d8d3fd9d34d364e0d5c9896",
+    "faces": 751,
+    "segments": 367,
+    "arcs": 53,
+    "neutral": 2,
+    "exactChanges": 0,
+    "basins": [
+     "boundary_plate_04_plate_06",
+     "boundary_plate_03_plate_06",
+     "boundary_plate_02_plate_08"
+    ],
+    "winner": "plate_04",
+    "abrasion": 542,
+    "post": {
+     "level": 0.06702091704745235,
+     "load": 1.7763568394002505e-15,
+     "water": -2.7755575615628914e-17,
+     "signed": "03e2608ea9aeb09d91e87a0ef1a1fca9ad59d07c9bc90406ded7123e389f902d",
+     "wet": 25319
+    },
+    "regional": {
+     "precisionRetry": [],
+     "grid": {
+      "originX": 0,
+      "originY": 0,
+      "subdivision": 8,
+      "width": 705,
+      "height": 377
+     },
+     "registry": "fd64b4eaf0ca89c4401d0792ed797eda8f4a7afd8da80ebe73856e05cfc599a9",
+     "hash": "7720ec51ca57860dddaef4effab67548f9d1efe4e249285cd24a97cd09977eb8",
+     "intersections": "7d54928a201e5649962629e190860e5eb203b234f6e59fe6f91cffaba120cfc9",
+     "maxPieceAreaError": 1.0125233984581428e-13,
+     "layerErrors": [
+      1.0592970957584242e-14,
+      1.0492001150960983e-14,
+      8.521067797509604e-15,
+      8.461086429959772e-15,
+      8.789452909897045e-15,
+      8.830763585629693e-15,
+      5.9345109953829e-15,
+      5.865401140842755e-15,
+      6.9799847537732055e-15,
+      7.004264074537737e-15,
+      8.5538433904061e-15,
+      8.604892629540978e-15,
+      5.033840879627151e-15,
+      0
+     ],
+     "macro": 28632,
+     "fine": 4136,
+     "seam": 4272,
+     "flips": 2312,
+     "minRoot": 2.859402299295124,
+     "serializedWaterError": -7.010496350101647e-11,
+     "signed": "5a999886bfe7a988059634096ebc3c35953c069e867d3a9084b943f4df1d53f6"
+    },
+    "final": {
+     "level": 0.06746924474510671,
+     "load": 1.7763568394002505e-15,
+     "water": -1.0529077609788828e-12,
+     "signed": "b7f59bb359be8806b720a08c1aa6edf362af6694481723c08a37a5c35c54fbf8",
+     "wet": 25347
+    },
+    "status": "retryable_gameplay",
+    "phase": "phase2",
+    "decision": {
+     "verified": true,
+     "predicates": [
+      {
+       "id": "phase2.design.tension_vs_relief",
+       "pressureStats": {
+        "count": 7,
+        "mean": 0.22212714285714283,
+        "min": 0.123554,
+        "max": 0.470918,
+        "spread": 0.347364,
+        "uniqueRoundedCount": 7
+       },
+       "resolvedRecoveryMean": 0.328369,
+       "tensionReliefDelta": -0.1062418571428572,
+       "overlyPunishing": false,
+       "overlySoft": true,
+       "limits": {
+        "highPressure": 0.55,
+        "minimumRecovery": 0.18,
+        "maximumSurplus": 0.08
+       },
+       "directRecovery": true,
+       "sources": [
+        "pressureFieldPackage.synthesized",
+        "environmentalRhythmPackage.synthesized.recoveryProfile",
+        "environmentalRhythmPackage.domains.recovery"
+       ]
+      }
+     ],
+     "phase": "phase2",
+     "status": "retryable_gameplay",
+     "responses": [
+      {
+       "triggerId": "relief_collapse",
+       "predicates": [
+        {
+         "id": "phase2.design.tension_vs_relief",
+         "pressureStats": {
+          "count": 7,
+          "mean": 0.22212714285714283,
+          "min": 0.123554,
+          "max": 0.470918,
+          "spread": 0.347364,
+          "uniqueRoundedCount": 7
+         },
+         "resolvedRecoveryMean": 0.328369,
+         "tensionReliefDelta": -0.1062418571428572,
+         "overlyPunishing": false,
+         "overlySoft": true,
+         "limits": {
+          "highPressure": 0.55,
+          "minimumRecovery": 0.18,
+          "maximumSurplus": 0.08
+         },
+         "directRecovery": true,
+         "sources": [
+          "pressureFieldPackage.synthesized",
+          "environmentalRhythmPackage.synthesized.recoveryProfile",
+          "environmentalRhythmPackage.domains.recovery"
+         ]
+        }
+       ]
+      }
+     ],
+     "causal": "phase2.causal.pressure_rhythm_source_replay",
+     "binding": "phase2-record-binding:phase2InputBundle:macroGeographyPackage:phase1-v1:2081892875:phase2-record-binding-layer-v1",
+     "inputId": "phase2InputBundle:macroGeographyPackage:phase1-v1:2081892875",
+     "pressureSeed": 3128848205,
+     "rhythmSeed": 3643857503
+    },
+    "strict": false,
+    "imported": null,
+    "geography": "aa02b0b629a5807de99d454ad859002d923e1d7bb719c78595c07e65718c38d7",
+    "routes": 10,
+    "mountains": 1,
+    "rivers": 15,
+    "riverDigest": "16ecd28d7fdb4f6d29a3e1a7edf53c8c9e6cddf2c6e605ea832a6f1703f5401a",
+    "volcanic": 31,
+    "waterLinks": 166,
+    "origins": {
+     "inherited": 3,
+     "volcanic_satellite": 80,
+     "fault_uplift": 0,
+     "fault_fragment": 0,
+     "erosional_fragment": 0,
+     "shelf_remnant": 1
+    },
+    "process": [
+     {
+      "processScale": 1,
+      "localScales": {},
+      "unresolvedMacroIslandIds": []
+     }
+    ],
+    "failures": [],
+    "checks": [
+     {
+      "checkId": "phase2.design.tension_vs_relief",
+      "details": [
+       "pressureMean=0.222",
+       "recoveryMean=0.328",
+       "tensionReliefDelta=-0.106"
+      ]
+     }
+    ],
+    "evidence": {
+     "version": "worldgen-v1-06a2l-causal-slip",
+     "replayHash": null,
+     "streamVersion": "phase0-streams-v1",
+     "climate": "8786dbdd4034c1fe0cdb833d7c9795b949c6deb2f082cd6ea27499156e3e4e4f",
+     "water": "022e6468835a564bbe41603564b207f17f7b3e3b3be893f5940b91e9ba6909a3",
+     "drainage": "498e298281d292a3845737240c051fd2bdb2a7593d9aaaf06f82e54c8be56a4b",
+     "regional": "c751163cfcb3920eb27ea821a5752331d2af15659d818a81dbb8b22a2ee869c7",
+     "weather": "f519687ea6c7eb5e9c5cab9f5e1f11630ed2221433d8c4bb772d3f80233407a5",
+     "error": "[worldgen/foundation] phase2: Phase 2 export blocked by validation.",
+     "phase": "phase2"
+    },
+    "axes": {
+     "worldSeed": 1168653571,
+     "worldTone": "continental_iron_order",
+     "conflictPressure": 0.7239534591922423,
+     "dynastyPressure": 0.3567968188681536,
+     "maritimeDependence": 0.3517959072109726,
+     "environmentalVolatility": 0.8144957431828453,
+     "collapseIntensity": 0.6276486917564438,
+     "religiousInertia": 0.39956029307925034,
+     "institutionalPlasticity": 0.3727776681052314,
+     "migrationPressure": 0.1413466010135388,
+     "centralizationBias": 0.714684266728649,
+     "memoryPersistence": 0.640668942179117,
+     "heroicAgencyBias": 0.8491778377387468,
+     "routeFragilityBias": 0.3846450940664443,
+     "culturalPermeability": 0.363949869233701
+    },
+    "streams": {
+     "macroGeographySeed": 2081892875,
+     "pressureSeed": 3128848205,
+     "rhythmSeed": 3643857503,
+     "religionSeed": 115691567,
+     "mentalSeed": 2374216732,
+     "civilizationSeed": 1162169742,
+     "dynastySeed": 3420508140,
+     "eventSeed": 453120763,
+     "collapseSeed": 3953013292,
+     "archipelagoSeed": 3596346227,
+     "islandHistorySeed": 2279854914,
+     "settlementSeed": 410890851,
+     "spatialSeed": 1729989465,
+     "npcSeed": 2466353827
+    },
+    "admission": {
+     "eligible": true,
+     "continents": [
+      {
+       "anchorCell": 1228,
+       "landCells": 1988,
+       "continentalCells": 1986,
+       "largestContinentalPatchCells": 1986,
+       "meanContinentalAffinity": 0.998994
+      },
+      {
+       "anchorCell": 19917,
+       "landCells": 1295,
+       "continentalCells": 1285,
+       "largestContinentalPatchCells": 1285,
+       "meanContinentalAffinity": 0.996139
+      }
+     ],
+     "supportedBodyCount": 2,
+     "passages": [
+      "chk_island_chain_001",
+      "chk_regional_passage_54723_58248",
+      "chk_regional_passage_55326_60261",
+      "chk_regional_passage_75806_70878",
+      "chk_regional_passage_78434_82670",
+      "chk_regional_passage_86383_86427"
+     ],
+     "shaped": 77,
+     "landed": 77,
+     "connected": 77,
+     "reasons": []
+    },
+    "islands": 84,
+    "runoff": {
+     "landCellCount": 7421,
+     "reachCellCount": 12,
+     "landCellsByReceiver": {
+      "local_depression": 4994,
+      "inland_water": 167,
+      "ocean": 2260
+     }
+    },
+    "weatherRoutes": 10,
+    "seafloor": {
+     "land": 7421,
+     "inland_water": 41,
+     "shelf": 262,
+     "continental_slope": 14059,
+     "open_basin": 8006,
+     "deep_basin": 2774,
+     "submarine_ridge": 18,
+     "volcanic_flank": 187
+    },
+    "conditions": {
+     "cold": 2466,
+     "temperate": 1271,
+     "dry": 7091,
+     "arid": 6220,
+     "warmHumid": 34,
+     "tropicalHumid": 8,
+     "mountains": 4,
+     "incised": 1718,
+     "coldValley": 610,
+     "coldMoistValley": 0
+    },
+    "largestPatch": {
+     "cold": 605,
+     "temperate": 479,
+     "dry": 1915,
+     "arid": 1775,
+     "warmHumid": 4,
+     "tropicalHumid": 2,
+     "mountains": 2,
+     "incised": 27,
+     "coldValley": 21,
+     "coldMoistValley": 0
+    },
+    "largestPatch8": {
+     "cold": 605,
+     "temperate": 479,
+     "dry": 1915,
+     "arid": 1775,
+     "warmHumid": 6,
+     "tropicalHumid": 3,
+     "mountains": 3,
+     "incised": 44,
+     "coldValley": 30,
+     "coldMoistValley": 0
+    },
+    "wetnessByDistance": {
+     "near": {
+      "n": 5896,
+      "dry": 5566,
+      "wetness": [
+       0.0,
+       0.0639425,
+       0.5458
+      ]
+     },
+     "far": {
+      "n": 1525,
+      "dry": 1525,
+      "wetness": [
+       0.0,
+       0.053073,
+       0.104464
+      ]
+     },
+     "coldValley": {
+      "n": 610,
+      "dry": 610,
+      "wetness": [
+       0.0,
+       0.020411,
+       0.33803
+      ]
+     }
+    },
+    "ranges": {
+     "signed": [
+      -0.34785686516436487,
+      -0.09581017889123605,
+      0.2510693328633947
+     ],
+     "depth": [
+      4.156969179155978e-05,
+      0.1049622663796411,
+      0.34785686516436487
+     ],
+     "runoff": [
+      0.0,
+      0.0,
+      2.8593159999999997
+     ],
+     "latitudeBandBaselineField": [
+      0.019991,
+      0.5634494999999999,
+      0.999601
+     ],
+     "humidityTransportField": [
+      0.0,
+      0.41748549999999995,
+      0.771177
+     ],
+     "temperatureColdLoadField": [
+      0.0,
+      0.5980835,
+      1.0
+     ],
+     "stormCorridorField": [
+      0.027774,
+      0.4903575,
+      0.638473
+     ],
+     "coastalDecayBurdenField": [
+      0.0,
+      0.0,
+      0.091652
+     ],
+     "seasonalityField": [
+      0.036682,
+      0.27839349999999996,
+      0.743055
+     ],
+     "wetnessField": [
+      0.0,
+      0.4174845,
+      0.796248
+     ],
+     "climateStressField": [
+      0.0,
+      0.0,
+      0.528085
+     ]
+    }
+   }
+  },
+  {
+   "base": {
+    "version": "worldgen-v1-06a2l-causal-base",
+    "stream": "causal",
+    "seed": 1541067307,
+    "kinematics": "2c2d68f481edf8f7336626f921e5c13bb42a3180dc55bdf6ab295a1e5a5bacd9",
+    "registry": "c831c1fcc298a2d36c487f11a7f73963bd18a157dac633c383648c2eac30957f",
+    "q": "f93814883bb49ea19c8611dfc5f5c48dd9a5ade3d58daf17a16a38443c3d4241",
+    "columns": "7a9072f90ef21fe7bdbecd7dcf1fcf78b1266dafac973151a453102051f87d82",
+    "delivery": "9a660ae0117e74e77dfa2539aca8487e5c6aa0d28ac26c2b9ed17715e243491f",
+    "parts": 382,
+    "arcs": 0,
+    "winner": "plate_07",
+    "stock": 0.09163236952332567,
+    "bed": {
+     "level": 0.08838526717183569,
+     "error": 4.0245584642661925e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "4ce2dbf91a12d1da5f7d5d347c586f7ac7ca362923d4edb0e88c6b7a6851cfbf",
+     "wet": 24891,
+     "changes": 786
+    },
+    "pre": {
+     "dx": "9ca2407834a96901bc8450dc5f4f3f3e4cc7241639ed42e74be1ac6630f5e97f",
+     "movement": "6ada9675fc64265a3b8679a09fa5ff51221ae16f537bd242336e12569662b471",
+     "rise": "c422298f1b067008df585251aeb1698cbc978db5172a31dc5b9b9c160a456263",
+     "winner": "plate_07",
+     "free": "b6e2a184d370f9686e2967f3c86c8bb2a15003ada3084fa0f2539164c5b96f56",
+     "signed": "a1fa17ed9d5844ed31a6f4d07a6e2ae654540c14b8ad5550e983fc46d4081802",
+     "level": 0.08151471839693197,
+     "load": 1.7763568394002505e-15,
+     "water": -4.3021142204224816e-16
+    },
+    "doubleWater": {
+     "level": 0.1629556487111863,
+     "error": 1.942890293094024e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "5aef3561411b5edc1d57b6d8f6f3718b8aa0f8ec14cd83086d91cc3b72868086",
+     "wet": 28529,
+     "changes": 4350
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "slip": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "stream": "causal",
+    "seed": 1541067307,
+    "kinematics": "2c2d68f481edf8f7336626f921e5c13bb42a3180dc55bdf6ab295a1e5a5bacd9",
+    "registry": "488ff2b0689ddc0748ec6f89656cc637e29c0c4bb6db0701d396c730beaa79f5",
+    "q": "75c1489034df01efbabf176b82e0e937a830280bb0f51cd3cf10e3bced526222",
+    "columns": "c04dbaf00ba81b06cfd59a1981b122a8b62c85162acd2af155840eae5440cb9f",
+    "delivery": "2d2343bab5870c471b9bcd2ce68f6485dad415838e82a11483261dc1485133f1",
+    "parts": 386,
+    "arcs": 0,
+    "winner": "plate_07",
+    "stock": 0.09163236952332567,
+    "bed": {
+     "level": 0.08853195133703988,
+     "error": 5.551115123125783e-17,
+     "load": 1.7763568394002505e-15,
+     "signed": "8360572bccd51577d074e87da1476a4f53459413597c4b1f6971ae762f02f0e4",
+     "wet": 24929,
+     "changes": 815
+    },
+    "pre": {
+     "dx": "d325e82e749832c2d2164c2597d44d9824a29fbdb62152938c5b137cd8aa4787",
+     "movement": "a33ca1944b8603f418a65838dfee8402576223f0c4aa97fed388158a172b49bc",
+     "rise": "e4a5b293baa05a66e28e93d46161705a0ed15e1af9e16fad45f9609cf1f3c54c",
+     "winner": "plate_07",
+     "free": "79654f60e472c8b7c964c32262f6bdbfd825c9b6d3002e38bec596424bf66777",
+     "signed": "6f0c77736e78724b7c47cd915c4336860aa537981ba78fbd51debfa6e478e535",
+     "level": 0.08156874545027303,
+     "load": 1.7763568394002505e-15,
+     "water": -3.469446951953614e-16
+    },
+    "doubleWater": {
+     "level": 0.16298938983384628,
+     "error": -1.1934897514720433e-15,
+     "load": 1.7763568394002505e-15,
+     "signed": "512180c4550f1ec85a9a64c24e52c603a59ecfb0f868958e0a68f8e903d7db09",
+     "wet": 28513,
+     "changes": 4315
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "change": {
+    "q": {
+     "cells": 609,
+     "maxAbs": 1.0
+    },
+    "B": {
+     "cells": 3072,
+     "maxAbs": 0.2287004724861189
+    },
+    "bed": {
+     "cells": 32768,
+     "maxAbs": 0.2694316895388462
+    },
+    "rise": {
+     "cells": 126,
+     "maxAbs": 5.551115123125783e-17
+    },
+    "support": {
+     "cells": 6587,
+     "maxAbs": 0.01149305910170062
+    },
+    "pre": {
+     "cells": 32768,
+     "maxAbs": 0.2693819828344878
+    },
+    "shore": 631
+   },
+   "integrated": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "seed": 1541067307,
+    "ledger": "37104e064fcfe8c9ec3db772e9fd866c0f73cc6c1ec876a45c5ce5c18e226c74",
+    "faces": 719,
+    "segments": 386,
+    "arcs": 0,
+    "neutral": 2,
+    "exactChanges": 1,
+    "basins": [
+     "boundary_plate_03_plate_04",
+     "boundary_plate_04_plate_08",
+     "boundary_plate_04_plate_07",
+     "boundary_plate_01_plate_05"
+    ],
+    "winner": "plate_07",
+    "abrasion": 567,
+    "post": {
+     "level": 0.08097406280307193,
+     "load": 1.7763568394002505e-15,
+     "water": 3.469446951953614e-16,
+     "signed": "ee8d6a023cd51725aa54234cee53915d3a4a8cdc2bed7784ce68b35cdc703e9f",
+     "wet": 24741
+    },
+    "regional": {
+     "precisionRetry": [],
+     "grid": {
+      "originX": 6,
+      "originY": 64,
+      "subdivision": 8,
+      "width": 865,
+      "height": 505
+     },
+     "registry": "488ff2b0689ddc0748ec6f89656cc637e29c0c4bb6db0701d396c730beaa79f5",
+     "hash": "3ca728eb29f1e20ed76b64cdf9c7c70caba67b9008a8ff2565606db7f24bc7e8",
+     "intersections": "cd4f98d56a937e73d6955f82a08a30c383f304cb064baf6d99f9e482347a04c9",
+     "maxPieceAreaError": 1.0169642905566434e-13,
+     "layerErrors": [
+      1.1170992432049209e-14,
+      1.1204420772220517e-14,
+      1.0810669910029747e-14,
+      1.0806695166597883e-14,
+      9.316766764927536e-15,
+      9.319701329097303e-15,
+      1.2555845451087605e-14,
+      1.258635855874477e-14,
+      1.2228463352853049e-14,
+      1.2234889759622876e-14,
+      1.1815043064042186e-14,
+      1.1797046781618122e-14,
+      1.328725297700474e-14,
+      0
+     ],
+     "macro": 25964,
+     "fine": 6804,
+     "seam": 6976,
+     "flips": 3742,
+     "minRoot": 2.6264080416152447,
+     "serializedWaterError": 2.167486329307522e-10,
+     "signed": "bd03edb95f4158f16bf5a81ac7ff9bb1b81a68e2075507c47078f48218b0ccf7"
+    },
+    "final": {
+     "level": 0.08173341332459036,
+     "load": 1.7763568394002505e-15,
+     "water": 6.44664877036405e-13,
+     "signed": "07b64b77174b7132b76f3272df0f856795877a87178e9bf4fc06b618d42ba8cd",
+     "wet": 24765
+    },
+    "status": "geographic",
+    "phase": "phase1",
+    "decision": {
+     "phase": "phase1",
+     "status": "geographic",
+     "verified": true,
+     "missing": [
+      "continents",
+      "mountainSystems"
+     ],
+     "phase2": "not_run"
+    },
+    "strict": false,
+    "imported": null,
+    "geography": "c025a3389827a13397eca7f78394f79c1aae534155418600a028b4f62aa71bc6",
+    "routes": 21,
+    "mountains": 0,
+    "rivers": 20,
+    "riverDigest": "5d1abfdc3b9e5a62800620d7520665824f558a048e0bd3c473612d3306c06fcf",
+    "volcanic": 5,
+    "waterLinks": 260,
+    "origins": {
+     "inherited": 6,
+     "volcanic_satellite": 128,
+     "fault_uplift": 0,
+     "fault_fragment": 0,
+     "erosional_fragment": 0,
+     "shelf_remnant": 0
+    },
+    "process": [
+     {
+      "processScale": 1,
+      "localScales": {},
+      "unresolvedMacroIslandIds": []
+     }
+    ],
+    "failures": [],
+    "checks": [],
+    "evidence": {
+     "version": "worldgen-v1-06a2l-causal-slip",
+     "replayHash": null,
+     "streamVersion": "phase0-streams-v1",
+     "climate": "5ae3ef9f5dc5f6b07b2256e808bd0fab1b442619cd49e68929aa9492b672404e",
+     "water": "36d68d031b6a092451fe1dc6dccf828ac032648399583ae97a30f216854297be",
+     "drainage": "934ad5e3d711e7c2f20cf8846bf80b9827f3d74bed88aa6230b03e69c036b383",
+     "regional": "70698ae12c2e5af7d5dfb5b14b156bfbfdca23dfd13845dceac837df144dcbbf",
+     "weather": "20bd72e0fe2a990882247fe2d09bc9e17327af7acf4b916ea7504f9cdaee94d4",
+     "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] \"mountainSystems\" must contain at least 1 item(s) for a semantically complete package.",
+     "phase": "phase1"
+    },
+    "axes": {
+     "worldSeed": 1541067307,
+     "worldTone": "heroic_shatterbelt_age",
+     "conflictPressure": 0.6683668523857474,
+     "dynastyPressure": 0.6017175647243858,
+     "maritimeDependence": 0.27194899338594364,
+     "environmentalVolatility": 0.917629717494469,
+     "collapseIntensity": 0.6444028203913734,
+     "religiousInertia": 0.846050265941762,
+     "institutionalPlasticity": 0.770212680819322,
+     "migrationPressure": 0.23243014362916803,
+     "centralizationBias": 0.267000510810899,
+     "memoryPersistence": 0.7559095035671428,
+     "heroicAgencyBias": 0.7457424204843089,
+     "routeFragilityBias": 0.8052681492908492,
+     "culturalPermeability": 0.6169528771026267
+    },
+    "streams": {
+     "macroGeographySeed": 805036950,
+     "pressureSeed": 1829331426,
+     "rhythmSeed": 1939313340,
+     "religionSeed": 3892939964,
+     "mentalSeed": 3262244675,
+     "civilizationSeed": 2552083117,
+     "dynastySeed": 3331302683,
+     "eventSeed": 472136686,
+     "collapseSeed": 4259870789,
+     "archipelagoSeed": 4150072702,
+     "islandHistorySeed": 1780604625,
+     "settlementSeed": 4208586998,
+     "spatialSeed": 2657319732,
+     "npcSeed": 1637683650
+    },
+    "admission": {
+     "eligible": false,
+     "continents": [
+      {
+       "anchorCell": 170,
+       "landCells": 2585,
+       "continentalCells": 2571,
+       "largestContinentalPatchCells": 2571,
+       "meanContinentalAffinity": 0.996325
+      }
+     ],
+     "supportedBodyCount": 1,
+     "passages": [
+      "chk_island_chain_001",
+      "chk_island_chain_002",
+      "chk_island_chain_003",
+      "chk_island_chain_004",
+      "chk_island_chain_005",
+      "chk_island_chain_006",
+      "chk_island_passage_23064_26684",
+      "chk_regional_passage_255658_293718",
+      "chk_regional_passage_316292_320622",
+      "chk_regional_passage_369250_374446"
+     ],
+     "shaped": 116,
+     "landed": 116,
+     "connected": 116,
+     "reasons": [
+      {
+       "code": "continent_count",
+       "actual": 1,
+       "required": 2,
+       "sources": [
+        "finalRelativeElevationField"
+       ]
+      },
+      {
+       "code": "mountain_system",
+       "actual": 0,
+       "required": 1,
+       "sources": [
+        "mountainSystems"
+       ]
+      }
+     ]
+    },
+    "islands": 134,
+    "runoff": {
+     "landCellCount": 8003,
+     "reachCellCount": 8,
+     "landCellsByReceiver": {
+      "local_depression": 5422,
+      "inland_water": 107,
+      "ocean": 2474
+     }
+    },
+    "weatherRoutes": 21,
+    "seafloor": {
+     "land": 8003,
+     "inland_water": 26,
+     "shelf": 106,
+     "continental_slope": 14415,
+     "open_basin": 5070,
+     "deep_basin": 4899,
+     "submarine_ridge": 18,
+     "volcanic_flank": 231
+    },
+    "conditions": {
+     "cold": 3253,
+     "temperate": 1579,
+     "dry": 7654,
+     "arid": 6742,
+     "warmHumid": 12,
+     "tropicalHumid": 3,
+     "mountains": 1,
+     "incised": 1999,
+     "coldValley": 821,
+     "coldMoistValley": 0
+    },
+    "largestPatch": {
+     "cold": 747,
+     "temperate": 440,
+     "dry": 1546,
+     "arid": 1366,
+     "warmHumid": 3,
+     "tropicalHumid": 2,
+     "mountains": 1,
+     "incised": 13,
+     "coldValley": 13,
+     "coldMoistValley": 0
+    },
+    "largestPatch8": {
+     "cold": 747,
+     "temperate": 440,
+     "dry": 1659,
+     "arid": 1366,
+     "warmHumid": 7,
+     "tropicalHumid": 3,
+     "mountains": 1,
+     "incised": 39,
+     "coldValley": 31,
+     "coldMoistValley": 0
+    },
+    "wetnessByDistance": {
+     "near": {
+      "n": 6560,
+      "dry": 6211,
+      "wetness": [
+       0.0,
+       0.0608345,
+       0.536577
+      ]
+     },
+     "far": {
+      "n": 1443,
+      "dry": 1443,
+      "wetness": [
+       0.0,
+       0.043782,
+       0.099652
+      ]
+     },
+     "coldValley": {
+      "n": 821,
+      "dry": 821,
+      "wetness": [
+       0.0,
+       0.010494,
+       0.327685
+      ]
+     }
+    },
+    "ranges": {
+     "signed": [
+      -0.31347141801276746,
+      -0.11237360809277838,
+      0.22673320501218033
+     ],
+     "depth": [
+      0.00023850461216372298,
+      0.12487136406701412,
+      0.31347141801276746
+     ],
+     "runoff": [
+      0.0,
+      0.0,
+      2.3066109999999997
+     ],
+     "latitudeBandBaselineField": [
+      0.0218,
+      0.564254,
+      0.998828
+     ],
+     "humidityTransportField": [
+      0.0,
+      0.42283550000000003,
+      0.759306
+     ],
+     "temperatureColdLoadField": [
+      0.0,
+      0.5925024999999999,
+      1.0
+     ],
+     "stormCorridorField": [
+      0.027449,
+      0.5006645000000001,
+      0.640575
+     ],
+     "coastalDecayBurdenField": [
+      0.0,
+      0.0,
+      0.09192
+     ],
+     "seasonalityField": [
+      0.044308,
+      0.2778165,
+      0.737601
+     ],
+     "wetnessField": [
+      0.0,
+      0.420765,
+      0.782558
+     ],
+     "climateStressField": [
+      0.0,
+      0.0,
+      0.527251
+     ]
+    }
+   }
+  },
+  {
+   "base": {
+    "version": "worldgen-v1-06a2l-causal-base",
+    "stream": "causal",
+    "seed": 2027109451,
+    "kinematics": "6715f5f9afa96d903d9b33aba076ceb895925be4807c4988ba16e1dd84a01aa5",
+    "registry": "1946392be9276e89954e11c31c870994e8d49f33389626c23ff78b675f5d4645",
+    "q": "4f5857dba336254f0a1d6e96664ee179633b1d782e39ae6a9764cfe20e8baa28",
+    "columns": "d618493f18e43c6fa2e75090248cae66886d14d0b7f54b2e2550ba6df956f657",
+    "delivery": "9fe040a2e66d863fd37c339000519586bc2f46509a5b8da16bb8bdc4ba277455",
+    "parts": 346,
+    "arcs": 26,
+    "winner": "plate_04",
+    "stock": 0.08387934658264501,
+    "bed": {
+     "level": 0.0798143561374313,
+     "error": 2.914335439641036e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "c4eaec101fe997b52fa7e7b741e3953ffe81c91e9f3c62a8a360db0bc5f1fc9b",
+     "wet": 23759,
+     "changes": 1084
+    },
+    "pre": {
+     "dx": "a77f2fea4f553522e460f1ee8a820d54b173e25c2dbbeb131511cca207f73555",
+     "movement": "e5e6051d76e811ab4f6bf06338f8c506ac5172b8e7a4ac383bab02570b41efbc",
+     "rise": "4608bc1e727fce838ae8c2ba9696d48bf42a9e338080794082aa75de7b3d3a64",
+     "winner": "plate_04",
+     "free": "e08653c2cee7bb06874260d441ab5cd3f54db99a1d410551ef802cc501a606a3",
+     "signed": "bfcb001c077150706d20ea4f3d5f8355b4b97e6830b3c088765e74c8da7f3a89",
+     "level": 0.07858400762690208,
+     "load": 1.7763568394002505e-15,
+     "water": -2.914335439641036e-16
+    },
+    "doubleWater": {
+     "level": 0.1558930468776531,
+     "error": -4.440892098500626e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "ba7df2f3c5e0ef58c0cb237370bff2ef656c28634221156fd3f843b5528a4358",
+     "wet": 27451,
+     "changes": 4024
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "slip": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "stream": "causal",
+    "seed": 2027109451,
+    "kinematics": "6715f5f9afa96d903d9b33aba076ceb895925be4807c4988ba16e1dd84a01aa5",
+    "registry": "42e6a8afd4ad969f04f4c01a8901a52550c038bceefc935b96ffc8d1e6de2d10",
+    "q": "708909c0ceee59526382f60eb856c23e1424e59049e081ecf00f8b661cec9edf",
+    "columns": "8dd7223f48a66d195c1adcf9fe97c8f39f95d68e983c2b42952c069d27b40e15",
+    "delivery": "dac3760c949747c295f24b0007902e6650d0d85fceff55fbb9b1b298bbc8348f",
+    "parts": 348,
+    "arcs": 26,
+    "winner": "plate_07",
+    "stock": 0.08387934658264501,
+    "bed": {
+     "level": 0.08000450212146837,
+     "error": 9.71445146547012e-17,
+     "load": 1.7763568394002505e-15,
+     "signed": "e516f58bab308c3ce37dfd4713adc8e2830c5314139aefd14cdf0cf6103c0149",
+     "wet": 23770,
+     "changes": 1103
+    },
+    "pre": {
+     "dx": "efe52c6031c0629bbd9db83d6a26ec1acf1fe86c6c4f623aed5c2060666d415b",
+     "movement": "7b9a7c956138513e1730aac6744e1460b69a0fa239a18cfcf3ee5bfebcc01b77",
+     "rise": "5b0342c732636c31330a48596d801d7fb3895b3df52cbc0c059165282bc73030",
+     "winner": "plate_07",
+     "free": "c637e25844989354a675562bd19a5afb323cee500d1c3af686feb9a27c826f69",
+     "signed": "9f073bea15b3947a3bd214a7b4fd83b5a21dbb33f7e808c97031d3dc096086cf",
+     "level": 0.07879141077722124,
+     "load": 1.7763568394002505e-15,
+     "water": 6.661338147750939e-16
+    },
+    "doubleWater": {
+     "level": 0.15600752467074894,
+     "error": -8.049116928532385e-16,
+     "load": 1.7763568394002505e-15,
+     "signed": "686d33964b5edeb114e34685c96f81e3296cc5fa4e39c7c25eed5b71572d8e55",
+     "wet": 27494,
+     "changes": 4109
+    },
+    "renamed": true,
+    "restored": true
+   },
+   "change": {
+    "q": {
+     "cells": 744,
+     "maxAbs": 1.0
+    },
+    "B": {
+     "cells": 3072,
+     "maxAbs": 0.23959636070266174
+    },
+    "bed": {
+     "cells": 32768,
+     "maxAbs": 0.27829004369442484
+    },
+    "rise": {
+     "cells": 1448,
+     "maxAbs": 0.20363237
+    },
+    "support": {
+     "cells": 8697,
+     "maxAbs": 0.20366045660128038
+    },
+    "pre": {
+     "cells": 32768,
+     "maxAbs": 0.3307703287468956
+    },
+    "shore": 1242
+   },
+   "integrated": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "seed": 2027109451,
+    "ledger": "48c837aec1133d4342ffc52d4457cd57dece10fe84b73b0a5267ec7fd4ddd326",
+    "faces": 726,
+    "segments": 348,
+    "arcs": 26,
+    "neutral": 5,
+    "exactChanges": 2,
+    "basins": [
+     "boundary_plate_04_plate_06",
+     "boundary_plate_03_plate_08"
+    ],
+    "winner": "plate_07",
+    "abrasion": 520,
+    "post": {
+     "level": 0.07831695113803258,
+     "load": 1.7763568394002505e-15,
+     "water": -8.881784197001252e-16,
+     "signed": "8915690bcea8d78098503c0e0d1e7ced17dadd4f5f6b1beb52524b99f83d1f2a",
+     "wet": 23888
+    },
+    "regional": {
+     "precisionRetry": [],
+     "grid": {
+      "originX": 136,
+      "originY": 0,
+      "subdivision": 8,
+      "width": 601,
+      "height": 481
+     },
+     "registry": "42e6a8afd4ad969f04f4c01a8901a52550c038bceefc935b96ffc8d1e6de2d10",
+     "hash": "ce378147cd29b30d08448eadafd9ee9468f934f423be3373ee119deebf313d9f",
+     "intersections": "60b9ce803fa1431dae25b1e239e896fb9d320caf376db490b707b898613216c9",
+     "maxPieceAreaError": 1.0125233984581428e-13,
+     "layerErrors": [
+      2.1733292972560174e-15,
+      2.222035873758532e-15,
+      2.8716875870437792e-15,
+      2.8812241723824865e-15,
+      4.021304187460118e-15,
+      4.007882588527029e-15,
+      4.317038219140349e-15,
+      4.3108177751325504e-15,
+      3.958631484474456e-15,
+      3.9625069283036575e-15,
+      3.829722909463021e-15,
+      3.849029318384257e-15,
+      4.594060710765375e-15,
+      0
+     ],
+     "macro": 28268,
+     "fine": 4500,
+     "seam": 4636,
+     "flips": 2217,
+     "minRoot": 2.913158114381581,
+     "serializedWaterError": 1.9266671591466888e-10,
+     "signed": "e37d07803ecfa4772630056658f4856b27e54668ac028c24569cc7c0dd28e5e6"
+    },
+    "final": {
+     "level": 0.07885756092925092,
+     "load": 1.7763568394002505e-15,
+     "water": 1.0740158762345686e-12,
+     "signed": "d08c8fa1f3b8a92cb9c784b73a6761cc7b34d4f9d7465bbeab2e898ec3c6184b",
+     "wet": 23905
+    },
+    "status": "geographic",
+    "phase": "phase1",
+    "decision": {
+     "phase": "phase1",
+     "status": "geographic",
+     "verified": true,
+     "missing": [
+      "continents"
+     ],
+     "phase2": "not_run"
+    },
+    "strict": false,
+    "imported": null,
+    "geography": "c34747cece0e6874e9cf60719b0bac90fb1c04e7e0397056a6db1f8f50851756",
+    "routes": 6,
+    "mountains": 1,
+    "rivers": 18,
+    "riverDigest": "7a17653a2ed5f1f56b58d683f5c4552eb752291e45235ce2103a3e34a4a694f2",
+    "volcanic": 31,
+    "waterLinks": 143,
+    "origins": {
+     "inherited": 3,
+     "volcanic_satellite": 72,
+     "fault_uplift": 0,
+     "fault_fragment": 0,
+     "erosional_fragment": 0,
+     "shelf_remnant": 0
+    },
+    "process": [
+     {
+      "processScale": 1,
+      "localScales": {},
+      "unresolvedMacroIslandIds": []
+     }
+    ],
+    "failures": [],
+    "checks": [],
+    "evidence": {
+     "version": "worldgen-v1-06a2l-causal-slip",
+     "replayHash": null,
+     "streamVersion": "phase0-streams-v1",
+     "climate": "1cae429b629f44fbc511675f8e1ff3fce46881f424af285fb390ea382ba3f22f",
+     "water": "54273538390b0977b924d80aa5fdc766d495657ca4ab50becc41d443613b09f7",
+     "drainage": "e4079b06670fadacc8d2b9b545fd6031e46996971cd832f63d12d24138a1560b",
+     "regional": "87b36f751910819e3d81e1db7762ac7c57fc1469be6ed2525fb01fbdc1c0b70a",
+     "weather": "2e935dea9308126e0a66432eaab33e6517bf7c9eeb9584ece6bf310fdee28911",
+     "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+     "phase": "phase1"
+    },
+    "axes": {
+     "worldSeed": 2027109451,
+     "worldTone": "ritual_basin_civilization",
+     "conflictPressure": 0.34752661614215696,
+     "dynastyPressure": 0.8950440766792322,
+     "maritimeDependence": 0.7067612427822149,
+     "environmentalVolatility": 0.7315848266447159,
+     "collapseIntensity": 0.3191066915458117,
+     "religiousInertia": 0.9070975897198785,
+     "institutionalPlasticity": 0.30460849123496686,
+     "migrationPressure": 0.2316681353038822,
+     "centralizationBias": 0.6017158183848693,
+     "memoryPersistence": 0.8600397555757957,
+     "heroicAgencyBias": 0.6997888491803423,
+     "routeFragilityBias": 0.33984396876231626,
+     "culturalPermeability": 0.15688668277160533
+    },
+    "streams": {
+     "macroGeographySeed": 1288484057,
+     "pressureSeed": 3439262431,
+     "rhythmSeed": 1197890809,
+     "religionSeed": 1457493661,
+     "mentalSeed": 9246802,
+     "civilizationSeed": 2332056512,
+     "dynastySeed": 1129075434,
+     "eventSeed": 555777997,
+     "collapseSeed": 1914934606,
+     "archipelagoSeed": 585237341,
+     "islandHistorySeed": 763724872,
+     "settlementSeed": 114018681,
+     "spatialSeed": 601774459,
+     "npcSeed": 1649946753
+    },
+    "admission": {
+     "eligible": false,
+     "continents": [
+      {
+       "anchorCell": 4534,
+       "landCells": 4832,
+       "continentalCells": 4321,
+       "largestContinentalPatchCells": 2388,
+       "meanContinentalAffinity": 0.897558
+      }
+     ],
+     "supportedBodyCount": 0,
+     "passages": [
+      "chk_island_chain_001",
+      "chk_island_chain_002",
+      "chk_island_chain_003",
+      "chk_island_passage_10650_cont_01",
+      "chk_regional_passage_86300_87504",
+      "chk_regional_passage_88690_76690"
+     ],
+     "shaped": 57,
+     "landed": 57,
+     "connected": 57,
+     "reasons": [
+      {
+       "code": "continent_count",
+       "actual": 1,
+       "required": 2,
+       "sources": [
+        "finalRelativeElevationField"
+       ]
+      },
+      {
+       "code": "connected_continental_support",
+       "actual": 0,
+       "required": 2,
+       "sources": [
+        "finalRelativeElevationField",
+        "continentalCrust.sources"
+       ]
+      }
+     ]
+    },
+    "islands": 75,
+    "runoff": {
+     "landCellCount": 8863,
+     "reachCellCount": 11,
+     "landCellsByReceiver": {
+      "local_depression": 6110,
+      "inland_water": 110,
+      "ocean": 2643
+     }
+    },
+    "weatherRoutes": 6,
+    "seafloor": {
+     "land": 8863,
+     "inland_water": 22,
+     "shelf": 111,
+     "continental_slope": 12760,
+     "open_basin": 8526,
+     "deep_basin": 2284,
+     "submarine_ridge": 0,
+     "volcanic_flank": 202
+    },
+    "conditions": {
+     "cold": 2625,
+     "temperate": 1275,
+     "dry": 8438,
+     "arid": 7504,
+     "warmHumid": 44,
+     "tropicalHumid": 14,
+     "mountains": 172,
+     "incised": 2104,
+     "coldValley": 767,
+     "coldMoistValley": 0
+    },
+    "largestPatch": {
+     "cold": 540,
+     "temperate": 309,
+     "dry": 4566,
+     "arid": 3693,
+     "warmHumid": 4,
+     "tropicalHumid": 1,
+     "mountains": 127,
+     "incised": 27,
+     "coldValley": 18,
+     "coldMoistValley": 0
+    },
+    "largestPatch8": {
+     "cold": 541,
+     "temperate": 310,
+     "dry": 4566,
+     "arid": 3696,
+     "warmHumid": 6,
+     "tropicalHumid": 2,
+     "mountains": 132,
+     "incised": 45,
+     "coldValley": 45,
+     "coldMoistValley": 0
+    },
+    "wetnessByDistance": {
+     "near": {
+      "n": 7050,
+      "dry": 6625,
+      "wetness": [
+       0.0,
+       0.061948500000000004,
+       0.559082
+      ]
+     },
+     "far": {
+      "n": 1813,
+      "dry": 1813,
+      "wetness": [
+       0.0,
+       0.047371,
+       0.104157
+      ]
+     },
+     "coldValley": {
+      "n": 767,
+      "dry": 767,
+      "wetness": [
+       0.0,
+       0.009369,
+       0.330549
+      ]
+     }
+    },
+    "ranges": {
+     "signed": [
+      -0.3130915644102237,
+      -0.1130967258563999,
+      0.4244514800656397
+     ],
+     "depth": [
+      0.00016865582231859189,
+      0.12196381652513166,
+      0.3130915644102237
+     ],
+     "runoff": [
+      0.0,
+      0.0,
+      2.343618
+     ],
+     "latitudeBandBaselineField": [
+      0.000846,
+      0.554921,
+      0.999423
+     ],
+     "humidityTransportField": [
+      0.0,
+      0.39238649999999997,
+      0.778117
+     ],
+     "temperatureColdLoadField": [
+      0.0,
+      0.5888994999999999,
+      1.0
+     ],
+     "stormCorridorField": [
+      0.027544,
+      0.447396,
+      0.624244
+     ],
+     "coastalDecayBurdenField": [
+      0.0,
+      0.0,
+      0.095351
+     ],
+     "seasonalityField": [
+      0.031035,
+      0.28343050000000003,
+      0.742198
+     ],
+     "wetnessField": [
+      0.0,
+      0.386075,
+      0.801684
+     ],
+     "climateStressField": [
+      0.0,
+      0.0,
+      0.525869
+     ]
+    }
+   }
+  }
+ ],
+ "baseFull": {
+  "version": "worldgen-v1-06a2l-causal-base",
+  "seed": 2027808484,
+  "ledger": "0b2ed3bf3a5056ad82fb91ab07942ac6a08c7189495fb689f06ea35f8225729b",
+  "faces": 789,
+  "segments": 379,
+  "arcs": 0,
+  "neutral": 6,
+  "exactChanges": 2,
+  "basins": [
+   "boundary_plate_01_plate_02",
+   "boundary_plate_05_plate_06",
+   "boundary_plate_03_plate_05",
+   "boundary_plate_02_plate_07",
+   "boundary_plate_03_plate_06"
+  ],
+  "winner": "plate_02",
+  "abrasion": 597,
+  "post": {
+   "level": 0.07535659385222698,
+   "load": 1.7763568394002505e-15,
+   "water": 1.3877787807814457e-16,
+   "signed": "36328e2eda253451e568cf54fe0cd0cf1045367b892650283123654f735b4b21",
+   "wet": 24440
+  },
+  "regional": {
+   "precisionRetry": [],
+   "grid": {
+    "originX": 60,
+    "originY": 0,
+    "subdivision": 8,
+    "width": 609,
+    "height": 553
+   },
+   "registry": "43b5fa3e0569d30bc7c569d58d7224aac888b71a38328304b5265d5590e397b9",
+   "hash": "30f65c4108ec4e2de388a06ed04369be94db70f016a5671771bb47d73c8ef728",
+   "intersections": "0e588874dc1ed628abd10855664c48e4640f5ece3bedf7a7210b52ffb89e28c5",
+   "maxPieceAreaError": 1.0125233984581428e-13,
+   "layerErrors": [
+    9.582942752350544e-17,
+    1.4642998576653054e-16,
+    4.82533790600757e-16,
+    4.714544302309964e-16,
+    1.1474872337008646e-16,
+    1.0194371376209687e-16,
+    5.302217403248847e-16,
+    5.520403773346662e-16,
+    4.0013448701825994e-16,
+    3.9253799601881887e-16,
+    2.910926719305701e-16,
+    3.1576110166039594e-16,
+    9.824561840596785e-16,
+    0
+   ],
+   "macro": 27524,
+   "fine": 5244,
+   "seam": 5390,
+   "flips": 2115,
+   "minRoot": 2.8323645134567497,
+   "serializedWaterError": -2.18875459423451e-10,
+   "signed": "80e23b60c0579ed12e61aefd025845def0f23fb73810fcf5698b358ae4da45cd"
+  },
+  "final": {
+   "level": 0.07575144950059226,
+   "load": 1.7763568394002505e-15,
+   "water": 9.193618089042843e-13,
+   "signed": "786509294d30f7971b4bc836f4f0c4536c01b9163f2878aba8d7460e42b436a3",
+   "wet": 24461
+  },
+  "status": "accepted",
+  "strict": true,
+  "imported": {
+   "phase0": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+   "phase1": "f4db25560321e7ff1c906bedce5e9466afbd5a4d561057f26cd73f50d3b7a0db",
+   "phase2": "0f1ad4aea7243e2c6728d0484e318d68f36dd16a2cbc782043a93b039d9e769e",
+   "pressure": "04edf43fd62e52d615062840629f4041e72d3885a92f72c5abfed4af6d6c63d3",
+   "rhythm": "59913293b163e08fa99aa2ecca733772b29c94420ecc437d37ff1088a4aab80e",
+   "report": "692c266eab946cc51e9f6b3ab7ba58ab9eb04dc321a06ab200b5eade69373455",
+   "status": "pass"
+  },
+  "geography": "a5a7f3e57e55339b0a627161133d13ba9446ffa1a9015469835768ddc967df57",
+  "routes": 10,
+  "mountains": 1,
+  "rivers": 14,
+  "riverDigest": "fb05982531a00cdcffca082d8e0b01263a7dff1015e49d923b753900d5a6991c",
+  "volcanic": 5,
+  "waterLinks": 144,
+  "origins": {
+   "inherited": 2,
+   "volcanic_satellite": 69,
+   "fault_uplift": 0,
+   "fault_fragment": 0,
+   "erosional_fragment": 0,
+   "shelf_remnant": 0
+  },
+  "process": [
+   {
+    "processScale": 1,
+    "localScales": {},
+    "unresolvedMacroIslandIds": []
+   }
+  ],
+  "evidence": {
+   "version": "worldgen-v1-06a2l-causal-base",
+   "replayHash": "a6d16f699fcf8d37363cfc6965386542b5d7d01ddbc8efa47c24a0daca198d4f",
+   "streamVersion": "phase0-streams-v1",
+   "climate": "45c3d31f77567f37a276189e9bf95ee11458c7ddce80ab12dce8c2706d62f087",
+   "water": "a77666fe4e9024829e14756a2835dbfb680c0fdc6c93d9664acc745da8d27ffa",
+   "drainage": "704abee0ae34e83d2e8ecbe1c4b66d90c3ab6e9d5bbd73a4e1b9b55e39888027",
+   "regional": "69a180c150cacaad8ea4683f451510645a2004d201140c016ddfbb1df705d31e",
+   "weather": "90bd5e978b03fe13e9c7389ce561d32c216a011f28ccc0026ed5d328e15066b7"
+  },
+  "axes": {
+   "worldSeed": 2027808484,
+   "worldTone": "continental_iron_order",
+   "conflictPressure": 0.3007786563919922,
+   "dynastyPressure": 0.7367126926623168,
+   "maritimeDependence": 0.3932713674960865,
+   "environmentalVolatility": 0.38138498853064245,
+   "collapseIntensity": 0.251496319922357,
+   "religiousInertia": 0.6104189843518867,
+   "institutionalPlasticity": 0.35850600539396205,
+   "migrationPressure": 0.25924706817875104,
+   "centralizationBias": 0.8859460471252182,
+   "memoryPersistence": 0.3531580469508966,
+   "heroicAgencyBias": 0.7915007787984123,
+   "routeFragilityBias": 0.3831451715384092,
+   "culturalPermeability": 0.2755461112964367
+  },
+  "streams": {
+   "macroGeographySeed": 1690824539,
+   "pressureSeed": 951056157,
+   "rhythmSeed": 3190878255,
+   "religionSeed": 228345855,
+   "mentalSeed": 3551562092,
+   "civilizationSeed": 3777072734,
+   "dynastySeed": 1413388860,
+   "eventSeed": 2043336523,
+   "collapseSeed": 2757541372,
+   "archipelagoSeed": 2295656131,
+   "islandHistorySeed": 1065354642,
+   "settlementSeed": 2273782195,
+   "spatialSeed": 556046761,
+   "npcSeed": 3758150515
+  },
+  "admission": {
+   "eligible": true,
+   "continents": [
+    {
+     "anchorCell": 123,
+     "landCells": 965,
+     "continentalCells": 128,
+     "largestContinentalPatchCells": 128,
+     "meanContinentalAffinity": 0.132642
+    },
+    {
+     "anchorCell": 12865,
+     "landCells": 1420,
+     "continentalCells": 1420,
+     "largestContinentalPatchCells": 1420,
+     "meanContinentalAffinity": 1
+    },
+    {
+     "anchorCell": 13999,
+     "landCells": 849,
+     "continentalCells": 849,
+     "largestContinentalPatchCells": 849,
+     "meanContinentalAffinity": 1
+    }
+   ],
+   "supportedBodyCount": 2,
+   "passages": [
+    "chk_coastal_inlet_2429_5244",
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_island_chain_003"
+   ],
+   "shaped": 64,
+   "landed": 64,
+   "connected": 64,
+   "reasons": []
+  },
+  "islands": 71,
+  "runoff": {
+   "landCellCount": 8307,
+   "reachCellCount": 23,
+   "landCellsByReceiver": {
+    "local_depression": 5392,
+    "inland_water": 32,
+    "ocean": 2883
+   }
+  },
+  "weatherRoutes": 10,
+  "seafloor": {
+   "land": 8307,
+   "inland_water": 7,
+   "shelf": 118,
+   "continental_slope": 12679,
+   "open_basin": 8089,
+   "deep_basin": 3423,
+   "submarine_ridge": 40,
+   "volcanic_flank": 105
+  },
+  "conditions": {
+   "cold": 2464,
+   "temperate": 1476,
+   "dry": 7915,
+   "arid": 7084,
+   "warmHumid": 32,
+   "tropicalHumid": 5,
+   "mountains": 130,
+   "incised": 1869,
+   "coldValley": 566,
+   "coldMoistValley": 0
+  },
+  "largestPatch": {
+   "cold": 618,
+   "temperate": 294,
+   "dry": 1313,
+   "arid": 1160,
+   "warmHumid": 7,
+   "tropicalHumid": 3,
+   "mountains": 71,
+   "incised": 36,
+   "coldValley": 13,
+   "coldMoistValley": 0
+  },
+  "largestPatch8": {
+   "cold": 618,
+   "temperate": 294,
+   "dry": 1315,
+   "arid": 1160,
+   "warmHumid": 7,
+   "tropicalHumid": 3,
+   "mountains": 71,
+   "incised": 50,
+   "coldValley": 21,
+   "coldMoistValley": 0
+  },
+  "wetnessByDistance": {
+   "near": {
+    "n": 6565,
+    "dry": 6173,
+    "wetness": [
+     0.0,
+     0.067065,
+     0.56736
+    ]
+   },
+   "far": {
+    "n": 1742,
+    "dry": 1742,
+    "wetness": [
+     0.0,
+     0.0474545,
+     0.107015
+    ]
+   },
+   "coldValley": {
+    "n": 566,
+    "dry": 566,
+    "wetness": [
+     0.0,
+     0.01406,
+     0.337356
+    ]
+   }
+  },
+  "ranges": {
+   "signed": [
+    -0.36642106743134956,
+    -0.10943563156983228,
+    0.35689443269357185
+   ],
+   "depth": [
+    2.7747003247632906e-05,
+    0.118553950522063,
+    0.36642106743134956
+   ],
+   "runoff": [
+    0.0,
+    0.0,
+    2.723548
+   ],
+   "latitudeBandBaselineField": [
+    0.0,
+    0.535418,
+    0.997032
+   ],
+   "humidityTransportField": [
+    0.0,
+    0.384488,
+    0.775076
+   ],
+   "temperatureColdLoadField": [
+    0.0,
+    0.5713159999999999,
+    1.0
+   ],
+   "stormCorridorField": [
+    0.027481,
+    0.41458300000000003,
+    0.590979
+   ],
+   "coastalDecayBurdenField": [
+    0.0,
+    0.0,
+    0.118746
+   ],
+   "seasonalityField": [
+    0.037637,
+    0.2823175,
+    0.741242
+   ],
+   "wetnessField": [
+    0.0,
+    0.378321,
+    0.801245
+   ],
+   "climateStressField": [
+    0.0,
+    0.0,
+    0.528515
+   ]
+  }
+ },
+ "axisFull": {
+  "version": "worldgen-v1-06a2l-causal-slip",
+  "seed": 2027808484,
+  "ledger": "19197e6fd17803067c023fc926f1a6510c6a0d06e2292a5b924d41547192645e",
+  "faces": 789,
+  "segments": 376,
+  "arcs": 0,
+  "neutral": 7,
+  "exactChanges": 2,
+  "basins": [
+   "boundary_plate_01_plate_02",
+   "boundary_plate_05_plate_06",
+   "boundary_plate_03_plate_05",
+   "boundary_plate_02_plate_07",
+   "boundary_plate_03_plate_06"
+  ],
+  "winner": "plate_02",
+  "abrasion": 575,
+  "post": {
+   "level": 0.07551587801260673,
+   "load": 1.7763568394002505e-15,
+   "water": 2.0816681711721685e-16,
+   "signed": "7ff049f174edacf2aea66f9b434854a406cb880da3a81708ef7cce97fdb790cf",
+   "wet": 24415
+  },
+  "regional": {
+   "precisionRetry": [],
+   "grid": {
+    "originX": 60,
+    "originY": 0,
+    "subdivision": 8,
+    "width": 609,
+    "height": 553
+   },
+   "registry": "38161dd62172b189affaa2fcee08162f68fcae441eb31555d6cd205e15d65daa",
+   "hash": "1693c3fea2a8dc0ed9aeec851a868016c8a312115c4901deea9c0a3cdbe1acfc",
+   "intersections": "0e588874dc1ed628abd10855664c48e4640f5ece3bedf7a7210b52ffb89e28c5",
+   "maxPieceAreaError": 1.0125233984581428e-13,
+   "layerErrors": [
+    6.962819808289989e-17,
+    1.190999686010487e-16,
+    3.7072554300873297e-16,
+    3.5885293340924277e-16,
+    9.031856735669961e-17,
+    8.501951473162029e-17,
+    5.088406929333268e-16,
+    5.303983772897637e-16,
+    3.839153856875214e-16,
+    3.7667378483127545e-16,
+    2.957221111751218e-16,
+    3.2008658264391965e-16,
+    9.604793820226501e-16,
+    0
+   ],
+   "macro": 27524,
+   "fine": 5244,
+   "seam": 5390,
+   "flips": 2110,
+   "minRoot": 2.832338252083234,
+   "serializedWaterError": 2.3681281935417076e-10,
+   "signed": "c4bf42c89403e9360b0b0175369d039522405877ae69a5612451a54a64ae8962"
+  },
+  "final": {
+   "level": 0.07591113853045711,
+   "load": 1.7763568394002505e-15,
+   "water": 7.106815136381783e-14,
+   "signed": "c85292ce5cee4f64d9fbc25b36e620d22812fd994a93836831fbd5014e3f5f01",
+   "wet": 24438
+  },
+  "status": "accepted",
+  "strict": true,
+  "imported": {
+   "phase0": "2655cb224aee478aed1eff082301d953f4e4f64b8fd255c09e532885bcebf45f",
+   "phase1": "0d90cc7de649a4ac7ccdd4d62074ceb518023f391ca0a16429890dad3abb1a00",
+   "phase2": "33e8d8c2bfc80915e2337857689657b10762dc424301def074c6d15bb006fddf",
+   "pressure": "3409d026ad6e73a7c533b0dc1b90fb8e6ad0d1230f609b3112cd2bf9112b4b1b",
+   "rhythm": "14513ca6b0310feaf2c21ba23aa5663b92c9c8c7e0c3d40a0bdb9f0f4143c86b",
+   "report": "9952a460f8e41ae1bc02bac8e2b3071985ff372029d5bd42f3c6d89d2badf002",
+   "status": "pass"
+  },
+  "geography": "8680c3f2743f5784f6053e4193126386f78864d4eaa00737be247bf589c7e373",
+  "routes": 10,
+  "mountains": 1,
+  "rivers": 14,
+  "riverDigest": "c26c9e5386bb4d194b372a46708f990fb7035ecdd46365b7aca5fa5e14db8de6",
+  "volcanic": 6,
+  "waterLinks": 142,
+  "origins": {
+   "inherited": 2,
+   "volcanic_satellite": 69,
+   "fault_uplift": 0,
+   "fault_fragment": 0,
+   "erosional_fragment": 0,
+   "shelf_remnant": 0
+  },
+  "process": [
+   {
+    "processScale": 1,
+    "localScales": {},
+    "unresolvedMacroIslandIds": []
+   }
+  ],
+  "evidence": {
+   "version": "worldgen-v1-06a2l-causal-slip",
+   "replayHash": "f124b62a5467e3eeb87d24782631215aefbe53e91c195ac3353320fc073242ef",
+   "streamVersion": "phase0-streams-v1",
+   "climate": "e1d8e016c6405a5844bf5f4b7b781887f773456ac8b439443d48c31f582b1799",
+   "water": "d0016aa7dd5fb8a82180bdc0e1630c154a2c3932bcc2f21bedfede1d93e8546e",
+   "drainage": "683bb8ba8aa0714a91beb786b314f4d8661c713b6bbbb36522501d0031d4b0f8",
+   "regional": "5a1a8157f346bf55fabcf0c86da85c720b7f49c0d52d7808bb4788969836dee1",
+   "weather": "97a3ff94e61cc5b467ed5afa2c54f917b4256890f532273d28bd506221c29c58"
+  },
+  "axes": {
+   "worldSeed": 2027808484,
+   "worldTone": "continental_iron_order",
+   "conflictPressure": 0.3007786563919922,
+   "dynastyPressure": 0.7367126926623168,
+   "maritimeDependence": 0.3932713674960865,
+   "environmentalVolatility": 0.4813849885306425,
+   "collapseIntensity": 0.251496319922357,
+   "religiousInertia": 0.6104189843518867,
+   "institutionalPlasticity": 0.35850600539396205,
+   "migrationPressure": 0.25924706817875104,
+   "centralizationBias": 0.8859460471252182,
+   "memoryPersistence": 0.3531580469508966,
+   "heroicAgencyBias": 0.7915007787984123,
+   "routeFragilityBias": 0.3831451715384092,
+   "culturalPermeability": 0.2755461112964367
+  },
+  "streams": {
+   "macroGeographySeed": 1690824539,
+   "pressureSeed": 951056157,
+   "rhythmSeed": 3190878255,
+   "religionSeed": 228345855,
+   "mentalSeed": 3551562092,
+   "civilizationSeed": 3777072734,
+   "dynastySeed": 1413388860,
+   "eventSeed": 2043336523,
+   "collapseSeed": 2757541372,
+   "archipelagoSeed": 2295656131,
+   "islandHistorySeed": 1065354642,
+   "settlementSeed": 2273782195,
+   "spatialSeed": 556046761,
+   "npcSeed": 3758150515
+  },
+  "admission": {
+   "eligible": true,
+   "continents": [
+    {
+     "anchorCell": 123,
+     "landCells": 965,
+     "continentalCells": 128,
+     "largestContinentalPatchCells": 128,
+     "meanContinentalAffinity": 0.132642
+    },
+    {
+     "anchorCell": 12865,
+     "landCells": 1428,
+     "continentalCells": 1410,
+     "largestContinentalPatchCells": 1410,
+     "meanContinentalAffinity": 0.993697
+    },
+    {
+     "anchorCell": 13999,
+     "landCells": 849,
+     "continentalCells": 849,
+     "largestContinentalPatchCells": 849,
+     "meanContinentalAffinity": 1
+    }
+   ],
+   "supportedBodyCount": 2,
+   "passages": [
+    "chk_coastal_inlet_18846_19601",
+    "chk_island_chain_001",
+    "chk_island_chain_002",
+    "chk_regional_passage_197683_197687",
+    "chk_regional_passage_223261_256201"
+   ],
+   "shaped": 63,
+   "landed": 63,
+   "connected": 63,
+   "reasons": []
+  },
+  "islands": 71,
+  "runoff": {
+   "landCellCount": 8330,
+   "reachCellCount": 23,
+   "landCellsByReceiver": {
+    "local_depression": 5250,
+    "inland_water": 32,
+    "ocean": 3048
+   }
+  },
+  "weatherRoutes": 10,
+  "seafloor": {
+   "land": 8330,
+   "inland_water": 7,
+   "shelf": 158,
+   "continental_slope": 12945,
+   "open_basin": 7775,
+   "deep_basin": 3417,
+   "submarine_ridge": 32,
+   "volcanic_flank": 104
+  },
+  "conditions": {
+   "cold": 2483,
+   "temperate": 1477,
+   "dry": 7946,
+   "arid": 7103,
+   "warmHumid": 33,
+   "tropicalHumid": 5,
+   "mountains": 130,
+   "incised": 1799,
+   "coldValley": 531,
+   "coldMoistValley": 0
+  },
+  "largestPatch": {
+   "cold": 618,
+   "temperate": 294,
+   "dry": 1324,
+   "arid": 1167,
+   "warmHumid": 7,
+   "tropicalHumid": 3,
+   "mountains": 71,
+   "incised": 36,
+   "coldValley": 13,
+   "coldMoistValley": 0
+  },
+  "largestPatch8": {
+   "cold": 618,
+   "temperate": 294,
+   "dry": 1326,
+   "arid": 1167,
+   "warmHumid": 7,
+   "tropicalHumid": 3,
+   "mountains": 71,
+   "incised": 50,
+   "coldValley": 21,
+   "coldMoistValley": 0
+  },
+  "wetnessByDistance": {
+   "near": {
+    "n": 6670,
+    "dry": 6286,
+    "wetness": [
+     0.0,
+     0.06649150000000001,
+     0.56736
+    ]
+   },
+   "far": {
+    "n": 1660,
+    "dry": 1660,
+    "wetness": [
+     0.0,
+     0.052261,
+     0.107015
+    ]
+   },
+   "coldValley": {
+    "n": 531,
+    "dry": 531,
+    "wetness": [
+     0.0,
+     0.013352,
+     0.331821
+    ]
+   }
+  },
+  "ranges": {
+   "signed": [
+    -0.36665096456917223,
+    -0.10936329044117307,
+    0.356734743663707
+   ],
+   "depth": [
+    1.9495166645400186e-05,
+    0.11858922046645858,
+    0.36665096456917223
+   ],
+   "runoff": [
+    0.0,
+    0.0,
+    2.723548
+   ],
+   "latitudeBandBaselineField": [
+    0.0,
+    0.535418,
+    0.997032
+   ],
+   "humidityTransportField": [
+    0.0,
+    0.3858375,
+    0.775076
+   ],
+   "temperatureColdLoadField": [
+    0.0,
+    0.5720514999999999,
+    1.0
+   ],
+   "stormCorridorField": [
+    0.027481,
+    0.4234575,
+    0.603503
+   ],
+   "coastalDecayBurdenField": [
+    0.0,
+    0.0,
+    0.12001
+   ],
+   "seasonalityField": [
+    0.038345,
+    0.282872,
+    0.741242
+   ],
+   "wetnessField": [
+    0.0,
+    0.379433,
+    0.801245
+   ],
+   "climateStressField": [
+    0.0,
+    0.0,
+    0.528525
+   ]
+  }
+ },
+ "replay": true,
+ "slipDelta": {
+  "q": {
+   "cells": 574,
+   "maxAbs": 1.0
+  },
+  "B": {
+   "cells": 3072,
+   "maxAbs": 0.25796456172001864
+  },
+  "rise": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "pre": {
+   "cells": 32768,
+   "maxAbs": 0.2924805614307483
+  },
+  "abrasion": {
+   "cells": 623,
+   "maxAbs": 0.1732490348716525
+  },
+  "post": {
+   "cells": 32768,
+   "maxAbs": 0.2922734352067773
+  },
+  "final": {
+   "cells": 32768,
+   "maxAbs": 0.2924477600701575
+  },
+  "shore": 509,
+  "latitudeBandBaselineField.values": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "prevailingWindField.xValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "prevailingWindField.yValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "prevailingWindField.magnitudeValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "humidityTransportField.values": {
+   "cells": 2880,
+   "maxAbs": 0.5302520000000001
+  },
+  "temperatureColdLoadField.values": {
+   "cells": 2685,
+   "maxAbs": 0.21303500000000003
+  },
+  "temperatureColdLoadField.coldLoadValues": {
+   "cells": 2673,
+   "maxAbs": 0.308364
+  },
+  "temperatureColdLoadField.elevationPenaltyValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "temperatureColdLoadField.maritimeModerationValues": {
+   "cells": 2162,
+   "maxAbs": 0.944477
+  },
+  "stormCorridorField.values": {
+   "cells": 4519,
+   "maxAbs": 0.439958
+  },
+  "stormCorridorField.basePotentialValues": {
+   "cells": 3299,
+   "maxAbs": 0.5122530000000001
+  },
+  "stormCorridorField.continuityValues": {
+   "cells": 4634,
+   "maxAbs": 0.465053
+  },
+  "stormCorridorField.maritimeExposureValues": {
+   "cells": 2161,
+   "maxAbs": 0.859051
+  },
+  "coastalDecayBurdenField.values": {
+   "cells": 1421,
+   "maxAbs": 0.12001
+  },
+  "coastalDecayBurdenField.shorelineExposureValues": {
+   "cells": 405,
+   "maxAbs": 0.28
+  },
+  "coastalDecayBurdenField.saltLoadValues": {
+   "cells": 511,
+   "maxAbs": 0.17279
+  },
+  "coastalDecayBurdenField.wetWearValues": {
+   "cells": 497,
+   "maxAbs": 0.269179
+  },
+  "coastalDecayBurdenField.freezeThawValues": {
+   "cells": 2257,
+   "maxAbs": 0.26384
+  },
+  "seasonalityField.values": {
+   "cells": 4424,
+   "maxAbs": 0.408889
+  },
+  "seasonalityField.predictabilityValues": {
+   "cells": 4361,
+   "maxAbs": 0.215152
+  },
+  "seasonalityField.continentalityValues": {
+   "cells": 509,
+   "maxAbs": 1.0
+  },
+  "seasonalityField.volatilityValues": {
+   "cells": 4713,
+   "maxAbs": 0.254348
+  },
+  "wetnessField.values": {
+   "cells": 3393,
+   "maxAbs": 0.49196199999999995
+  },
+  "climateStressField.values": {
+   "cells": 1549,
+   "maxAbs": 0.503933
+  },
+  "climateStressField.drynessStressValues": {
+   "cells": 1292,
+   "maxAbs": 0.996575
+  },
+  "climateStressField.coldStressValues": {
+   "cells": 1358,
+   "maxAbs": 0.812421
+  },
+  "climateStressField.heatStressValues": {
+   "cells": 3,
+   "maxAbs": 0.386594
+  },
+  "climateStressField.stormStressValues": {
+   "cells": 1380,
+   "maxAbs": 0.214201
+  },
+  "climateStressField.coastalDecayStressValues": {
+   "cells": 1421,
+   "maxAbs": 0.12001
+  },
+  "climateStressField.seasonalityStressValues": {
+   "cells": 1447,
+   "maxAbs": 0.586572
+  },
+  "climateStressField.biomeEnvelopeStressValues": {
+   "cells": 567,
+   "maxAbs": 0.92
+  },
+  "climateStressField.landCellMaskValues": {
+   "cells": 509,
+   "maxAbs": 1.0
+  },
+  "downstreamCellIndices": {
+   "cells": 735,
+   "maxAbs": 29638.0
+  },
+  "terminalLandCellIndices": {
+   "cells": 812,
+   "maxAbs": 29637.0
+  },
+  "contributingCells": {
+   "cells": 693,
+   "maxAbs": 13.0
+  },
+  "runoffPotentialByCell": {
+   "cells": 1332,
+   "maxAbs": 1.557733
+  }
+ },
+ "axisDelta": {
+  "q": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "B": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "rise": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "pre": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "abrasion": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "post": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "final": {
+   "cells": 32768,
+   "maxAbs": 1.4166277129135096e-07
+  },
+  "shore": 0,
+  "latitudeBandBaselineField.values": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "prevailingWindField.xValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "prevailingWindField.yValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "prevailingWindField.magnitudeValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "humidityTransportField.values": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "temperatureColdLoadField.values": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "temperatureColdLoadField.coldLoadValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "temperatureColdLoadField.elevationPenaltyValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "temperatureColdLoadField.maritimeModerationValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "stormCorridorField.values": {
+   "cells": 24474,
+   "maxAbs": 0.01252399999999998
+  },
+  "stormCorridorField.basePotentialValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "stormCorridorField.continuityValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "stormCorridorField.maritimeExposureValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "coastalDecayBurdenField.values": {
+   "cells": 34,
+   "maxAbs": 8.999999999995123e-06
+  },
+  "coastalDecayBurdenField.shorelineExposureValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "coastalDecayBurdenField.saltLoadValues": {
+   "cells": 31,
+   "maxAbs": 9.999999999996123e-06
+  },
+  "coastalDecayBurdenField.wetWearValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "coastalDecayBurdenField.freezeThawValues": {
+   "cells": 16,
+   "maxAbs": 1.000000000001e-06
+  },
+  "seasonalityField.values": {
+   "cells": 24474,
+   "maxAbs": 0.0011720000000000064
+  },
+  "seasonalityField.predictabilityValues": {
+   "cells": 24474,
+   "maxAbs": 0.001693
+  },
+  "seasonalityField.continentalityValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "seasonalityField.volatilityValues": {
+   "cells": 24474,
+   "maxAbs": 0.006512000000000018
+  },
+  "wetnessField.values": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "climateStressField.values": {
+   "cells": 36,
+   "maxAbs": 2.0999999999993246e-05
+  },
+  "climateStressField.drynessStressValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "climateStressField.coldStressValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "climateStressField.heatStressValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "climateStressField.stormStressValues": {
+   "cells": 36,
+   "maxAbs": 0.00010300000000001974
+  },
+  "climateStressField.coastalDecayStressValues": {
+   "cells": 34,
+   "maxAbs": 8.999999999995123e-06
+  },
+  "climateStressField.seasonalityStressValues": {
+   "cells": 36,
+   "maxAbs": 1.0999999999983245e-05
+  },
+  "climateStressField.biomeEnvelopeStressValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "climateStressField.landCellMaskValues": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "downstreamCellIndices": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "terminalLandCellIndices": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "contributingCells": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "runoffPotentialByCell": {
+   "cells": 0,
+   "maxAbs": 0.0
+  },
+  "routes": {
+   "common": 10,
+   "removed": [],
+   "added": [],
+   "changed": [
+    "macro_route_001",
+    "macro_route_002",
+    "macro_route_003",
+    "macro_route_004",
+    "macro_route_005",
+    "macro_route_006",
+    "macro_route_007",
+    "macro_route_008",
+    "macro_route_009"
+   ],
+   "commonPolylines": 1,
+   "before": 10,
+   "after": 10,
+   "first": [
+    [
+     [
+      20105,
+      21617,
+      28
+     ]
+    ],
+    [
+     [
+      19356,
+      21105,
+      48
+     ]
+    ]
+   ]
+  },
+  "fine": {
+   "cells": 336767,
+   "maxAbs": 0.00016099773347377777
+  },
+  "fineShore": 3,
+  "fineOpen": 3,
+  "operators": {
+   "wave": {
+    "cells": 18030,
+    "maxAbs": 0.00011192867532372475
+   },
+   "noWave": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "fault": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "volcanic": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "noLocal": {
+    "cells": 0,
+    "maxAbs": 0.0
+   }
+  },
+  "pressureFieldPackage": {
+   "common": 282,
+   "added": [
+    "chokepoints:chk_coastal_inlet_18846_19601",
+    "chokepoints:chk_regional_passage_223261_256201"
+   ],
+   "removed": [],
+   "changed": 234,
+   "example": [
+    "archipelagoRegions:arch_001",
+    {
+     "routeReliabilityInverse": 0.54904,
+     "detourBurden": 0.472466,
+     "climateExposurePressure": 0.454418,
+     "chokepointPressure": 0.411815
+    },
+    {
+     "routeReliabilityInverse": 0.508542,
+     "climateExposurePressure": 0.454418,
+     "chokepointPressure": 0.447431,
+     "detourBurden": 0.432763
+    }
+   ],
+   "synthesis": {
+    "survivabilityPressure": [
+     0.218394,
+     0.218398
+    ],
+    "mobilityPressure": [
+     0.182031,
+     0.185088
+    ],
+    "supplyPressure": [
+     0.227199,
+     0.228397
+    ],
+    "chokepointStress": [
+     0.307512,
+     0.350706
+    ],
+    "remotenessBurden": [
+     0.417626,
+     0.418652
+    ],
+    "ecologicalBurden": [
+     0.149118,
+     0.149118
+    ],
+    "catastropheSusceptibility": [
+     0.241347,
+     0.241361
+    ]
+   }
+  },
+  "environmentalRhythmPackage": {
+   "common": 282,
+   "added": [
+    "chokepoints:chk_coastal_inlet_18846_19601",
+    "chokepoints:chk_regional_passage_223261_256201"
+   ],
+   "removed": [],
+   "changed": 246,
+   "example": [
+    "archipelagoRegions:arch_001",
+    {
+     "predictability": 0.546577,
+     "temporalTrustworthiness": 0.526875,
+     "navigationWindowReliability": 0.446778,
+     "recoveryTempo": 0.410341
+    },
+    {
+     "predictability": 0.536341,
+     "temporalTrustworthiness": 0.505674,
+     "navigationWindowReliability": 0.443618,
+     "recoveryTempo": 0.408207
+    }
+   ],
+   "synthesis": {
+    "seasonalityProfile": [
+     0.264459,
+     0.26446
+    ],
+    "stormRhythm": [
+     0.22445,
+     0.225324
+    ],
+    "navigationRhythm": [
+     0.626359,
+     0.589942
+    ],
+    "scarcityRhythm": [
+     0.220229,
+     0.220229
+    ],
+    "predictabilityProfile": [
+     0.63061,
+     0.620983
+    ],
+    "ruptureProfile": [
+     0.15875,
+     0.160048
+    ],
+    "recoveryProfile": [
+     0.298467,
+     0.295878
+    ]
+   }
+  }
+ },
+ "prior": {
+  "input": {
+   "version": "worldgen-v1-06a2k-causal-pairs",
+   "stream": "causal",
+   "seed": 2027808484,
+   "kinematics": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+   "registry": "9a191bf2b5353de2f2fea738adaea1bc60521fc0aa151e995b1e1e31b7e2165f",
+   "q": "3ae191c930f3690544b10fa2c030b6395870c5ba03c5affebd1e7f33bf799c5a",
+   "columns": "9278d47c9a19d452adac0269d256f44159b63550fab66d9a8478d6f2937a4493",
+   "delivery": "c823f1f632376b7335f350197224a104a62519ccabf751e6f38b6ed1dc5ad12d",
+   "parts": 363,
+   "arcs": 0,
+   "winner": "plate_03",
+   "stock": 0.08860343512870011,
+   "bed": {
+    "level": 0.07305934813476092,
+    "error": -3.469446951953614e-16,
+    "load": 1.7763568394002505e-15,
+    "signed": "86cf9c8c28d4898d15d4e11ed1802ffea6b3e3435f333cb10df106199631c671",
+    "wet": 28340,
+    "changes": 2054
+   },
+   "pre": {
+    "dx": "806c1d71f655d4a08207620edede88073ad8e20eb820d9420cddc8bfb4d9d4e2",
+    "movement": "74fa83037d53dd044ad5e0ebc3f82f15476b481b60275363d7b2462e036b77a6",
+    "rise": "e2e51c34d9c59e4cab3eb32fe1fb5cf55da1134203cd40268b229f11cce5fc33",
+    "winner": "plate_03",
+    "free": "2c4bb9056bc049746e50e9b67b03357bc5ce8eb9db0814eeb70e1071ea6f15bf",
+    "signed": "fc8c80e7f6168ae6f52ffe2b68ea1dbf0fd5e541de49a500d3f99b38424b1657",
+    "level": 0.06646975595996465,
+    "load": 1.7763568394002505e-15,
+    "water": -1.6653345369377348e-16
+   },
+   "doubleWater": {
+    "level": 0.13763785435825288,
+    "error": 1.6653345369377348e-16,
+    "load": 1.7763568394002505e-15,
+    "signed": "5859508f3bc181287a1e82e63d000699ab2cf9a67d5160f4f9763e7bc9f2dbe9",
+    "wet": 29540,
+    "changes": 2488
+   },
+   "renamed": true,
+   "restored": true
+  },
+  "world": {
+   "strict": false,
+   "status": "geographic",
+   "admission": {
+    "extent": {
+     "detached": 190,
+     "clipped": 3,
+     "emergent": 190,
+     "dryArea": 1751.046875,
+     "openWaterArea": 8725.3125,
+     "detachedArea": 917.859375,
+     "marineIslandArea": 917.859375,
+     "envelopeArea": 10494
+    },
+    "shaped": 113,
+    "landed": 113,
+    "connected": 113,
+    "reasons": [
+     {
+      "code": "continent_count",
+      "actual": 1,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField"
+      ]
+     },
+     {
+      "code": "connected_continental_support",
+      "actual": 0,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField",
+       "continentalCrust.sources"
+      ]
+     }
+    ],
+    "eligible": false
+   },
+   "rivers": 14,
+   "routes": 28,
+   "waterLinks": 289,
+   "final": {
+    "level": 0.06573387918894322,
+    "load": 1.7763568394002505e-15,
+    "water": -9.489076191471213e-13,
+    "signed": "23b8d380d9d272040c3def10f4fbcc0507ac5ed3819fc8c5e83ffa26359161da",
+    "wet": 28854
+   },
+   "origins": {
+    "inherited": 7,
+    "volcanic_satellite": 130,
+    "fault_uplift": 0,
+    "fault_fragment": 0,
+    "erosional_fragment": 0,
+    "shelf_remnant": 1
+   }
+  }
+ }
+}
