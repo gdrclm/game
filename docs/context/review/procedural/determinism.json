@@ -1,0 +1,173 @@
+[
+ {
+  "seed": 2027808484,
+  "macro": 1690824539,
+  "rawParentsSHA256": "0ccfb2ad1c92e8836fc7f6a2fc4c55cfbe71ea375c3932636a2db2799496ccda",
+  "rawStocksSHA256": "a61615d10fd64cc9ac04ad1bf47871f09266a4626e78fe5f83b348f53421a18f",
+  "zeroLayers": [
+   2509,
+   27507,
+   32171,
+   0,
+   0,
+   0
+  ],
+  "repeat": true,
+  "holdout": null
+ },
+ {
+  "seed": 1168653571,
+  "macro": 2081892875,
+  "rawParentsSHA256": "195de970034a35cd389e645695e362fe280a15d36204bf58fbeea8ed473b16a7",
+  "rawStocksSHA256": "07374ea4535cdca489e4afbc0ce9ee8a3658d3edea233c014a432f07df27de8c",
+  "zeroLayers": [
+   2386,
+   27625,
+   32155,
+   0,
+   0,
+   0
+  ],
+  "repeat": true,
+  "holdout": null
+ },
+ {
+  "seed": 1541067307,
+  "macro": 805036950,
+  "rawParentsSHA256": "25bd43346f9ea3668ba14e04eeb0cca2a62a020d8dae67ecf4ccf58e1ec3be0b",
+  "rawStocksSHA256": "08fb07770ce2b986840e84921689c848aae2366f5a201152d707cba8732ee150",
+  "zeroLayers": [
+   2028,
+   25805,
+   31929,
+   0,
+   0,
+   0
+  ],
+  "repeat": true,
+  "holdout": null
+ },
+ {
+  "seed": 2027109451,
+  "macro": 1288484057,
+  "rawParentsSHA256": "e6cb7c87746ea1dd864b270b70d8bfa3147626a71a38814da3371a374987d81f",
+  "rawStocksSHA256": "a3626c839f1efdb3ee14b8156b69fb3f0854b1d24d904954f024f9dbc894de8a",
+  "zeroLayers": [
+   2438,
+   27017,
+   32069,
+   0,
+   0,
+   0
+  ],
+  "repeat": true,
+  "holdout": null
+ },
+ {
+  "seed": 2011419547,
+  "macro": 1764994414,
+  "rawParentsSHA256": "7a108c67087df59e517034bb7856eca6b80bc1fcb8ee9b880c596e5168078b36",
+  "rawStocksSHA256": "ed282a3a28c92773ae0f6be25fa408791940edb4779cff3bf4df4cecdf58098a",
+  "zeroLayers": [
+   2298,
+   27795,
+   32174,
+   0,
+   0,
+   0
+  ],
+  "repeat": true,
+  "holdout": {
+   "seed": 2011419547,
+   "addresses": {
+    "nucleation": "4b2d3a0a54458ca6226f089fc7969ae13b08ddb36bd11ea817397933f7b1fa05",
+    "lithology": "ca9d19dba2f999ac95713ab18cfe337fe67d6b37cb289938115875fc795b4931",
+    "parent": "a2db5212abe0e3d4182835ccca8d4e85817591f3ca55dde129321bd7588d5bf0",
+    "local": "84f3e31a6964981684efffb138509b846babc970b64dec5f466d5ba384ddd854",
+    "shearLocation": "fb167edcb88c8de056cedb5a2b7aa54af724e7b9eb72f98570e8fc3596d98dba",
+    "shearDirection": "4bfb81181fe960f31dfce581b1171d94b50eab485f280f75716d5e547d096162"
+   },
+   "scale": 12.477438522607645,
+   "coreProbability": 0.22664218758708177,
+   "parentHash": "5938a5baa1ea2d6d95c7159b0ad5679db95e4fc00a619454d827a9dfcb907794",
+   "reservoirs": 92,
+   "coreReservoirs": 35,
+   "stocks": [
+    15204.930000000872,
+    30125.574600001924,
+    8586.599999999997,
+    20398.813999999857,
+    1050.4399999999996,
+    2681.075799999992,
+    100338.32999999697,
+    271046.2868999759,
+    129107.54999999722,
+    365320.556600009,
+    214027.1600000023,
+    644039.881300004
+   ],
+   "relativeErrors": [
+    4.545999049961991e-15,
+    5.917263451880601e-15,
+    8.473618911074731e-16,
+    5.350279884543884e-16,
+    0.0,
+    1.6961376134403416e-16,
+    2.900569548719276e-16,
+    1.0737586848948008e-15,
+    1.127115744072842e-16,
+    1.5614644909690982e-14,
+    1.0878555957751676e-15,
+    5.422738181614566e-16
+   ],
+   "split": [
+    [
+     7070,
+     2
+    ],
+    [
+     17081,
+     2
+    ]
+   ],
+   "mixingCells": 155,
+   "slip": [
+    30,
+    12,
+    6.5
+   ],
+   "adjacent": [
+    0,
+    45,
+    5,
+    35
+   ],
+   "example": {
+    "cell": 7701,
+    "parcels": [
+     7694,
+     7695
+    ],
+    "roots": [
+     6137,
+     9247
+    ],
+    "area": [
+     0.5,
+     0.5
+    ],
+    "mass": [
+     0.5015435878656775,
+     0.49845641213432246
+    ]
+   },
+   "intervention": {
+    "root": 29117,
+    "sourceChanges": 618,
+    "destinationChanges": 618
+   },
+   "restored": "cfddb8c4c4ed7a94ffb6548058ee458197a03b79e946477cde5076498c9647fa",
+   "transfer": "900aa76a9bf3f32cadd67a4f0a4acede4ce3386e44066b99d792c1093af8fc80"
+  }
+ }
+]
