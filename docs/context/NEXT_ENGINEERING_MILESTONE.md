@@ -1,5 +1,7 @@
 # Phase 0–2 · граница после переключения Causal Streams
 
+Текущая операция — восстановление K5. Предложение ниже относится к состоянию до запуска K. [Журнал K](06_A2_K_PROGRESS_LOG.md)
+
 ## Выполнено 14 декабря 2026
 
 [Задание автора](CAUSAL_STREAMS_SWITCH_AND_CLIMATE_REUSE_CODEX_PROMPT.md) · [A. Основная версия](FOUNDATION_CAUSAL_STREAMS_SWITCH.md) · [B. Целостность климатических данных](FOUNDATION_CLIMATE_REUSE_INTEGRITY.md).
