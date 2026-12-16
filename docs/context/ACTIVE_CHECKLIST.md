@@ -1,5 +1,7 @@
 # Active checklist — WorldGen V1 Foundation Closure
 
+- [x] Сверить пути карты Obsidian с отслеживаемыми файлами js/ и проверить внутренние ссылки.
+
 ## Переход и наследование · 14 декабря 2026
 
 - [x] [Принцип](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) и [аудит](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) с источниками, потребителями и границами повторного расчёта.

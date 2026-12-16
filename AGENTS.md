@@ -1,5 +1,8 @@
 # Paths — repository agent instructions
 
+## Экономная навигация
+Сначала открой [индекс Obsidian](vault/00_INDEX.md). Следуй по ссылкам [[...]] только к связанным с задачей заметкам. Не начинай с массового поиска по src/ или js/. Открывай и изменяй код по указанным в заметках путям. При пробеле уточни путь по точке входа или импорту и дополни карту. После изменения логики, функций или структуры обнови соответствующие заметки. Обязательные документы и проверки ниже сохраняют силу.
+
 ## Start here
 Read [context index](docs/context/CONTEXT_MAP.md), [authorial vision](docs/context/PATHS_AUTHORIAL_VISION.md), [design decisions](docs/context/DESIGN_DECISIONS.md), [current state](docs/context/PROJECT_STATE.md), [active checklist](docs/context/ACTIVE_CHECKLIST.md), and [PLANS.md](PLANS.md). Follow the source documents linked for your scope. These files complement rather than replace the phase contracts, GDD and architecture. Do not infer that a roadmap claim means a runtime feature has passed tests.
 
