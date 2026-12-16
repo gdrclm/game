@@ -4,6 +4,9 @@
 Раздел — [[climate]]
 
 ## Точки входа
+- `generateClimateEnvelope(input = {})` — получает seed, границы мира и контекст физических стадий. Возвращает климатические outputs.fields и outputs.records вместе с промежуточными результатами.
+- `createClimateEnvelopePipeline(input = {})` — собирает климатический пакет. Правила повторного использования стадий находятся в [[code/js/worldgen/macro/macro-geography-generator|macro-geography-generator.js]].
+
 `worldgenMacro.getClimateEnvelopeGeneratorDescriptor`, `worldgenMacro.describeIsolatedInlandWater`, `worldgenMacro.generateClimateEnvelope`, `worldgenMacro.getClimateEnvelopeInputContract`, `worldgenMacro.getClimateEnvelopeOutputContract`, `worldgenMacro.getLatitudeBandBaselineFieldContract`, `worldgenMacro.getPrevailingWindFieldContract`, `worldgenMacro.getHumidityTransportFieldContract`, `worldgenMacro.getTemperatureColdLoadFieldContract`, `worldgenMacro.getStormCorridorFieldContract` и ещё 27
 
 ## Читает

@@ -4,6 +4,9 @@
 Раздел — [[physics]]
 
 ## Точки входа
+- `findPathResult(startX, startY, targetX, targetY, options = {})` — строит маршрут между клетками и возвращает объект с path, totalCost, reachedTarget и stoppedReason. options задаёт режим preview/exact и ограничения по шагам и стоимости.
+- `canTraverseWorldStep(fromX, fromY, toX, toY)` — возвращает boolean для одного соседнего шага. Исполнение использует эту проверку в [[code/js/movement|movement.js]].
+
 `pathfinding.invalidateCaches`, `pathfinding.findPathResult`, `pathfinding.canMoveTo`, `pathfinding.calculatePathCost`, `pathfinding.canTraverseWorldStep`, `pathfinding.getTileType`, `pathfinding.findPath`, `isTraversableTile`, `canTraverse`, `canMoveTo` и ещё 40
 
 ## Читает

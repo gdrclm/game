@@ -4,6 +4,9 @@
 Раздел — [[foundation]]
 
 ## Точки входа
+- `createSelector(assess, versions, size = domain, next = candidate)` — возвращает асинхронный selectWorld. В runtime assess и версии передаёт [[code/js/worldgen/foundation/index|foundation/index.js]].
+- `selectWorld(requestedSeed, { resume, signal, onAttempt, generationVersion, admissionVersion, retryPolicy } = {})` — возвращает результат поиска с identity, status, cursor, history, effectiveSeed и world. Для resume задаётся явная generationVersion.
+
 `worldgenSelection.createSelector`, `worldgenSelection.freeze`, `worldgenSelection.candidate`
 
 ## Читает

@@ -4,6 +4,9 @@
 Раздел — [[state]]
 
 ## Точки входа
+- `buildSaveSnapshot(state = window.Game.state)` — возвращает версионированный снимок состояния по доменам. Поля доменов и версия находятся в [[code/js/state/game-state-schema|game-state-schema.js]].
+- `loadFromSlot(slotId)` — возвращает копию записи слота со snapshot и metadata либо null. Для преобразования старых снимков см. hydrateStateFromSnapshot(snapshot) в этом файле.
+
 `saveLoad.applySnapshotToState`, `saveLoad.buildSaveSnapshot`, `saveLoad.clearStorage`, `saveLoad.loadFromSlot`, `saveLoad.resetRuntimeState`, `saveLoad.SAVE_SLOT_COUNT`, `saveLoad.SAVE_SLOT_PREFIX`, `saveLoad.STORAGE_KEY`, `saveLoad.buildSaveSlotMetadata`, `saveLoad.hydrateStateFromSnapshot` и ещё 18
 
 ## Читает

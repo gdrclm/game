@@ -4,6 +4,9 @@
 Раздел — [[macro]]
 
 ## Точки входа
+- `generateMacroGeographyEndToEnd(input = {})` — принимает исходные данные мира и переданные стадии, собирает пакет Phase 1 и пакет передачи в Phase 2.
+- `invalidateSuppliedClimate(input)` — при наличии climateEnvelope возвращает копию входа без климатической и следующих стадий, их алиасов и validationRebalance. Климат заново вычисляет [[code/js/worldgen/macro/climate-envelope-generator|climate-envelope-generator.js]].
+
 `worldgenMacro.generateMacroGeographyPackage`, `worldgenMacro.buildMacroGeographyHandoffPackage`, `worldgenMacro.buildDownstreamGeneratorIntegrationHook`, `worldgenMacro.generateMacroGeographyEndToEnd`, `worldgenMacro.getMacroGenerationScaffoldStatus`
 
 ## Читает · показано 10 из 14

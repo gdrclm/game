@@ -4,6 +4,9 @@
 Раздел — [[foundation]]
 
 ## Точки входа
+- `measureAdmission({ surface, regional, topology, geography: g, geographyAdmission }, admissionVersion = version)` — измеряет сушу, острова, высадки и связность по физическим входам. Возвращает запись допуска с eligible и reasons.
+- `consistent(row)` — возвращает boolean, проверяя, воспроизводится ли решение из сохранённых измерений. Потребитель — [[code/js/worldgen/foundation/retry|retry.js]].
+
 `worldgenAdmission.version`, `worldgenAdmission.assertVersion`, `worldgenAdmission.consistent`, `worldgenAdmission.measureAdmission`, `worldgenAdmission.historical`, `worldgenAdmission.measureIslands`, `worldgenAdmission.surveyExtent`, `worldgenAdmission.evaluate`
 
 ## Читает

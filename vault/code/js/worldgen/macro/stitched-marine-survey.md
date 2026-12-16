@@ -4,6 +4,9 @@
 Раздел — [[transport]]
 
 ## Точки входа
+- `surveyStitchedMarineGeometry(geography, surface, weather)` — проверяет геометрию маршрутов на объединённой сетке и возвращает weatherByRoute и контрольные суммы привязки к поверхности.
+- `validateStitchedMarineGeometry(geography)` — проверяет сохранённые маршруты и измерения. Возвращает массив ошибок.
+
 `worldgenMacro.surveyStitchedMarineGeometry`, `worldgenMacro.validateStitchedMarineGeometry`
 
 ## Читает
