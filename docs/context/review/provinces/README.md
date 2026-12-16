@@ -89,3 +89,20 @@ python "$K/reconstruction_test.py" -v
 ```
 
 [Выводы и ограничения](../../FOUNDATION_PROVINCE_RECONSTRUCTION.md). rows содержит адрес квадрата CRUST1.0, ID движения центра, статус покрытия квадрата и ID объекта GPML. Столбец coreArea воспроизводит единицы площади сетки K. Сценарий не передаёт поля в генератор.
+
+## K4 · первичные датировки
+
+[Результат и границы](../../FOUNDATION_PROVINCE_PRIMARY_EVIDENCE.md). Используются pyshp и Shapely из указанного выше стека. Первичные публикации целиком в Git не хранятся. primary-samples.tsv и primary-ages.tsv содержат транскрипцию координат и описанных авторами возрастов. primary-reported.tsv сохраняет непрямые числа с отдельными ID записи. Цитированные статьи и версия источника закреплены в primary-inputs.json. Для PDF проверяются исходные байты, для Crossref — DOI и ключи ссылок на проверяемые публикации, для Curtin — выбранные поля записи. SHA-256 полной полученной копии сохранён для аудита, изменяемые поля каталога не входят в проверку воспроизводимости. Геопривязка использует shapefile Hasterok из K4.
+
+```bash
+set -eo pipefail
+K=docs/context/review/provinces
+D=$(mktemp -d)
+bash "$K/fetch.sh" "$D"
+bash "$K/primary-fetch.sh" "$D"
+python "$K/primary-evidence.py" "$D" > "$D/primary-observations.json"
+cmp "$K/primary-observations.json" "$D/primary-observations.json"
+python "$K/primary-checks.py"
+```
+
+Сценарий проверяет существующие исходники и переводит таблицы в реестр. Для ручной сверки координат см. таблицу 1 на с. 255 PDF Kröner и др. (2000). Она растровая. Подпись рис. 11 и порядок панелей в тексте расходятся. При сверке возрастов M-1 и Mad 104 использовать идентификаторы образцов в тексте.

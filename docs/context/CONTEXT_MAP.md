@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Первичные датировки](FOUNDATION_PROVINCE_PRIMARY_EVIDENCE.md) · [Реестр K4](review/provinces/primary-observations.json)
+
 [Проверка реконструкции](FOUNDATION_PROVINCE_RECONSTRUCTION.md) · [Привязка профилей](review/provinces/reconstruction.json) · [Журнал K](06_A2_K_PROGRESS_LOG.md)
 
 [Источники K](FOUNDATION_GEOLOGICAL_SOURCE_SUFFICIENCY.md) · [Провинции](FOUNDATION_INHERITED_GEOLOGICAL_PROVINCES.md) · [Родство](FOUNDATION_COMMON_GEOLOGICAL_ANCESTRY.md) · [Команды](review/provinces/README.md).

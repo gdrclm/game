@@ -25,6 +25,8 @@
 - [Выводы](../docs/context/FOUNDATION_PROVINCE_RECONSTRUCTION.md). Движение 7/28 неотличимо от 26/28 по группам. Ветвь 77021 → 5032 на 550 млн лет задана заранее.
 - [Продолжение](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · Johnson, источник [62], координаты и датировки образцов Kröner и Sassi. До независимых свидетельств генерацию не запускать.
 
-## Активное задание Goal
+## K4 · первичные свидетельства
 
-[06-A2-K4 Goal](../docs/context/06_A2_K4_GOAL.md) — независимость первичных датировок, достаточность свидетельств и проверяемая граница исследования. K5–K10 не повторять без причины.
+- [Результат](../docs/context/FOUNDATION_PROVINCE_PRIMARY_EVIDENCE.md) · [реестр](../docs/context/review/provinces/primary-observations.json). Возраст и геопривязка проверены на стороне 28. Для 7 и 26 не хватило ID проб и координат. Goal выполнен, K4 частичный.
+- В `docs/context/review/provinces/` функция `primary-evidence.py::geolocate(folder)` привязывает координаты к полигону и профилю. `citation_paths(folder)` проверяет хеши и ссылки. `primary-checks.py` проверяет подмены, дубли и пограничный образец.
+- [Точка продолжения](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · при доступе к Kröner и Sassi (1996) сопоставить ID и координаты Mora / Qabri Bahar с пятью строками в `primary-reported.tsv`.
