@@ -1,0 +1,610 @@
+{
+ "assignedParents550Ma": {
+  "77021": 5032,
+  "77023": 77021
+ },
+ "chains": {
+  "702": [
+   702,
+   802,
+   701,
+   70,
+   0
+  ],
+  "709": [
+   709,
+   701,
+   70,
+   0
+  ],
+  "5032": [
+   5032,
+   709,
+   701,
+   70,
+   0
+  ],
+  "77021": [
+   77021,
+   702,
+   802,
+   701,
+   70,
+   0
+  ],
+  "77023": [
+   77023,
+   702,
+   802,
+   701,
+   70,
+   0
+  ]
+ },
+ "features": {
+  "GPlates-053bdb4c-a84a-4207-8f1b-dd5c41bc61ed": [
+   77023,
+   "Bemarivo Belt"
+  ],
+  "GPlates-09b23614-2048-4d4f-bb21-d8589774931c": [
+   709,
+   "EAO deformed crust?"
+  ],
+  "GPlates-3257db55-16d0-46fc-a180-785f4337fc09": [
+   709,
+   "Somalia plate, Africa"
+  ],
+  "GPlates-53af0a74-e335-45f1-877b-d23f3505c0ef": [
+   702,
+   "Madagascar"
+  ],
+  "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21": [
+   5032,
+   "Azania (Somalia)"
+  ],
+  "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee": [
+   77021,
+   "Central Madagascar"
+  ]
+ },
+ "identityCollapsed": {
+  "702": 702,
+  "709": 709,
+  "5032": 709,
+  "77021": 702,
+  "77023": 702
+ },
+ "modelDateMa": 200,
+ "polygons": 675,
+ "regions": {
+  "7": {
+   "centers": {
+    "5032": 43,
+    "709": 6
+   },
+   "coreArea": 38.767881158206755,
+   "name": "South Azania",
+   "profiles": 49,
+   "reference": "doi:10.2174/1874262901408010003",
+   "rows": [
+    [
+     29025,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29382,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29383,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29384,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29385,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29741,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29742,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29743,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29744,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29745,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30101,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30102,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30103,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30104,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30105,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30461,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30462,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30463,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30464,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30465,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30820,
+     709,
+     "mixed",
+     "GPlates-09b23614-2048-4d4f-bb21-d8589774931c"
+    ],
+    [
+     30821,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30822,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30823,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30824,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     30825,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31180,
+     709,
+     "mixed",
+     "GPlates-09b23614-2048-4d4f-bb21-d8589774931c"
+    ],
+    [
+     31181,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31182,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31183,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31184,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31185,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31540,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31541,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31542,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31543,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31544,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31900,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31901,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     31902,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     32259,
+     709,
+     "whole",
+     "GPlates-09b23614-2048-4d4f-bb21-d8589774931c"
+    ],
+    [
+     32260,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     32261,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     32619,
+     709,
+     "mixed",
+     "GPlates-09b23614-2048-4d4f-bb21-d8589774931c"
+    ],
+    [
+     32620,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     32621,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     32979,
+     709,
+     "mixed",
+     "GPlates-09b23614-2048-4d4f-bb21-d8589774931c"
+    ],
+    [
+     32980,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     33339,
+     709,
+     "mixed",
+     "GPlates-09b23614-2048-4d4f-bb21-d8589774931c"
+    ]
+   ],
+   "support": {
+    "mixed": 11,
+    "whole": 38
+   },
+   "whole": {
+    "5032": 37,
+    "709": 1
+   },
+   "wholeKinematicGroups": [
+    709
+   ]
+  },
+  "26": {
+   "centers": {
+    "5032": 3,
+    "709": 10
+   },
+   "coreArea": 10.198396435181106,
+   "name": "Mait Complex",
+   "profiles": 13,
+   "reference": "doi:10.2174/1874262901408010003",
+   "rows": [
+    [
+     28667,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     28668,
+     709,
+     "mixed",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     28669,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     28670,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     29027,
+     5032,
+     "mixed",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ],
+    [
+     29028,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     29029,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     29387,
+     709,
+     "mixed",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     29388,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     29389,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     29748,
+     709,
+     "whole",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     30108,
+     709,
+     "mixed",
+     "GPlates-3257db55-16d0-46fc-a180-785f4337fc09"
+    ],
+    [
+     30467,
+     5032,
+     "whole",
+     "GPlates-76ecad84-3261-49d5-90bf-fcf749591e21"
+    ]
+   ],
+   "support": {
+    "mixed": 5,
+    "whole": 8
+   },
+   "whole": {
+    "5032": 1,
+    "709": 7
+   },
+   "wholeKinematicGroups": [
+    709
+   ]
+  },
+  "28": {
+   "centers": {
+    "702": 4,
+    "77021": 6
+   },
+   "coreArea": 7.574303794631699,
+   "name": "Antenanarivo Block",
+   "profiles": 10,
+   "reference": "doi:10.1016/S0301-9268(03)00064-0",
+   "rows": [
+    [
+     38384,
+     702,
+     "whole",
+     "GPlates-53af0a74-e335-45f1-877b-d23f3505c0ef"
+    ],
+    [
+     38385,
+     702,
+     "whole",
+     "GPlates-53af0a74-e335-45f1-877b-d23f3505c0ef"
+    ],
+    [
+     38386,
+     702,
+     "mixed",
+     "GPlates-53af0a74-e335-45f1-877b-d23f3505c0ef"
+    ],
+    [
+     38387,
+     77021,
+     "mixed",
+     "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee"
+    ],
+    [
+     38745,
+     702,
+     "mixed",
+     "GPlates-53af0a74-e335-45f1-877b-d23f3505c0ef"
+    ],
+    [
+     38746,
+     77021,
+     "mixed",
+     "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee"
+    ],
+    [
+     38747,
+     77021,
+     "whole",
+     "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee"
+    ],
+    [
+     39106,
+     77021,
+     "whole",
+     "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee"
+    ],
+    [
+     39107,
+     77021,
+     "whole",
+     "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee"
+    ],
+    [
+     39467,
+     77021,
+     "whole",
+     "GPlates-92a5ffac-1ef6-4608-a236-aa9bdad82bee"
+    ]
+   ],
+   "support": {
+    "mixed": 4,
+    "whole": 6
+   },
+   "whole": {
+    "702": 2,
+    "77021": 4
+   },
+   "wholeKinematicGroups": [
+    702
+   ]
+  },
+  "30": {
+   "centers": {
+    "77023": 1
+   },
+   "coreArea": 0.7723618420418664,
+   "name": "Bemarivo Belt",
+   "profiles": 1,
+   "reference": "doi:10.1016/S0301-9268(03)00064-0",
+   "rows": [
+    [
+     37309,
+     77023,
+     "mixed",
+     "GPlates-053bdb4c-a84a-4207-8f1b-dd5c41bc61ed"
+    ]
+   ],
+   "support": {
+    "mixed": 1
+   },
+   "whole": {},
+   "wholeKinematicGroups": []
+  }
+ },
+ "rowFields": [
+  "CRUST1 zero-based index",
+  "plate ID",
+  "support",
+  "centre feature id"
+ ]
+}

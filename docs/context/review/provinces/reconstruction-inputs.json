@@ -1,0 +1,30 @@
+[
+  {
+    "file": "pdf",
+    "url": "https://benthamopenarchives.com/contents/pdf/TOGEOJ/TOGEOJ-8-3.pdf",
+    "doi": "10.2174/1874262901408010003",
+    "sha256": "48ac4bbbc235db4e1c2d027187fa6f854aeac65bfdb209c78dfa5693343dbbcf",
+    "rights": "Johnson 2014, CC BY-NC 3.0. Reference only."
+  },
+  {
+    "file": "cur1",
+    "url": "https://api.figshare.com/v2/articles/31525270/versions/1",
+    "doi": "10.1016/S0301-9268(03)00064-0",
+    "sha256": "24415bcd637ba2a5c1a1510324933bd5ea0f6b7e5cd4739eb45544aa6d3a7b6b",
+    "rights": "Curtin metadata only. All rights reserved. SHA-256 of selected fields as in reconstruction.py."
+  },
+  {
+    "file": "rot.zip",
+    "url": "https://www.earthbyte.org/webdav/ftp/Data_Collections/Merdith_etal_2021_ESR/SM2-Merdith_et_al_1_Ga_reconstruction_v1.2.2.zip",
+    "doi": "10.1016/j.earscirev.2020.103477",
+    "sha256": "06bab0189fb0b9be9a21b5b4048e2c8b39cb7da4a7f611876bb0f497498c766b",
+    "rights": "Merdith et al., SM2 1.2.2. No redistribution grant established. Local inspection only."
+  },
+  {
+    "file": "total",
+    "url": "https://www.earthbyte.org/webdav/ftp/Data_Collections/Muller_etal_2019_Tectonics/Muller_etal_2019_TotalStretchingFactors/README.txt",
+    "doi": "10.1029/2018TC005462",
+    "sha256": "4716a5ad4625f9c20dbf23e656969ca78a046f287c8b7e5160f051d84b434639",
+    "rights": "Müller et al., README only. No raw grid used or distributed."
+  }
+]
