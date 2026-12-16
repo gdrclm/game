@@ -1,0 +1,1158 @@
+[
+ {
+  "seed": 2027808484,
+  "passes": [
+   "7ff049f174edacf2aea66f9b434854a406cb880da3a81708ef7cce97fdb790cf",
+   "e96c8f5e5720791ea81ed4b51c4f4e970397af1fb30e64396a7ceef2f683eac0",
+   "e96c8f5e5720791ea81ed4b51c4f4e970397af1fb30e64396a7ceef2f683eac0"
+  ],
+  "before": {
+   "status": "accepted",
+   "strict": true,
+   "decision": null,
+   "imported": {
+    "phase0": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+    "phase1": "699cfcd5f72ca8a3928811774df0cc97c120d643783ccc7e92b8d573474a2743",
+    "phase2": "e19127bb3cdffdd659688d92044bfd8043352ea70bb9892d8cfedf65a82dadaf",
+    "pressure": "44f2b331c8af5a54979ddfb7f3ec6164aabc66f2a1021daaa45ad0e40f52d4c6",
+    "rhythm": "6e79d44da8c9abab3d4083b15441b9cb378ca62524f704381c3e586ae7033ec6",
+    "report": "ac4732e34030df0be6b03e832e7825c1057b2ca36bc63bc499138ae6c810fd6b",
+    "status": "pass"
+   },
+   "evidence": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "replayHash": "047dba5ee9c5ab67d0b897bce1490bfd65fd8c60bf994c61c7f33c3bfdfa8c0b",
+    "streamVersion": "phase0-streams-v1",
+    "climate": "5e86c5537bc48ff5e26f950e3af891b6fd1806d3c6eb1db34f28af8031bd7e17",
+    "water": "84478fcc2a40f086518ff3276eede19ea9af7098d9fe67df326daed082c6ed46",
+    "drainage": "683bb8ba8aa0714a91beb786b314f4d8661c713b6bbbb36522501d0031d4b0f8",
+    "regional": "0e6ab8351e8974014e3d0c9ad881b21adb6c264ff8984734b1071e6e8f41ae09",
+    "weather": "d629bbc4814a7af260014c31c6d2e21e70e8ca506273896d252632217fffa19f"
+   },
+   "admission": {
+    "eligible": true,
+    "reasons": [],
+    "connected": 63
+   },
+   "routes": 10,
+   "rivers": 14,
+   "phase": {
+    "design": {
+     "designValidation": true,
+     "tensionReliefDelta": -0.049916,
+     "pressureMean": 0.248551,
+     "recoveryMean": 0.298467
+    },
+    "pressureFieldPackage": {
+     "survivabilityPressure": 0.218394,
+     "mobilityPressure": 0.182031,
+     "supplyPressure": 0.227199,
+     "chokepointStress": 0.307512,
+     "remotenessBurden": 0.417626,
+     "ecologicalBurden": 0.149118,
+     "catastropheSusceptibility": 0.241347
+    },
+    "environmentalRhythmPackage": {
+     "seasonalityProfile": 0.264459,
+     "stormRhythm": 0.22445,
+     "navigationRhythm": 0.626359,
+     "scarcityRhythm": 0.220229,
+     "predictabilityProfile": 0.63061,
+     "ruptureProfile": 0.15875,
+     "recoveryProfile": 0.298467
+    }
+   }
+  },
+  "after": {
+   "status": "accepted",
+   "strict": true,
+   "decision": null,
+   "imported": {
+    "phase0": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+    "phase1": "ea3ceba0facb8a6d1aa5d94cd5f5e6b530ddf11a712a4c625c4f351b145dc5a1",
+    "phase2": "9885c16db66980b60e796065e73cba1d4a118c0f37bd6f19c34d3df73b2e4467",
+    "pressure": "91f6a32c5662f665af1257dce29cd6848eeefb1c31678cbee3e293a33f4399a3",
+    "rhythm": "4b17600a66f4fe96e88a96000532d2fa182bb581bcb1a9bbe31d6a9046d8bfcc",
+    "report": "adfb78c6893fb51a96438ce5f930d1874b44bcf26ed177443e05cbb6552eddbd",
+    "status": "pass"
+   },
+   "evidence": {
+    "version": "worldgen-v1-06a2l-water-d-causal-slip",
+    "replayHash": "4bf866af21ae7ac7116ce30896ac57f7444635c5d9c5818d7c5b959ed26203bd",
+    "streamVersion": "phase0-streams-v1",
+    "climate": "392d7225ba05f47353f3a9a9c9993ce73f64dc12970357dc75ecd8371e5732fb",
+    "water": "08cd2e36156ca3d2134c57ad99a66993e92c1b53339530bfd67bb3f49c9bfc1d",
+    "drainage": "07732703a1888c3fc111fc285da2ff32bf9790b15863a7578fdc94f71ab30371",
+    "regional": "e3c60bcaa4e87e856cac573be3d7ef47d160d39ed8a04b9d29a6ca4ad1789688",
+    "weather": "9c23b4a53f539aeebc4c2c6874fd3f3bd3f8402b5f3bf2a13cf35b4614798c3c"
+   },
+   "admission": {
+    "eligible": true,
+    "reasons": [],
+    "connected": 63
+   },
+   "routes": 10,
+   "rivers": 14,
+   "phase": {
+    "design": {
+     "designValidation": true,
+     "tensionReliefDelta": 0.002218,
+     "pressureMean": 0.255823,
+     "recoveryMean": 0.253605
+    },
+    "pressureFieldPackage": {
+     "survivabilityPressure": 0.226178,
+     "mobilityPressure": 0.184483,
+     "supplyPressure": 0.231717,
+     "chokepointStress": 0.331905,
+     "remotenessBurden": 0.417629,
+     "ecologicalBurden": 0.161541,
+     "catastropheSusceptibility": 0.239848
+    },
+    "environmentalRhythmPackage": {
+     "seasonalityProfile": 0.267489,
+     "stormRhythm": 0.236126,
+     "navigationRhythm": 0.616592,
+     "scarcityRhythm": 0.225156,
+     "predictabilityProfile": 0.613685,
+     "ruptureProfile": 0.147775,
+     "recoveryProfile": 0.253605
+    }
+   }
+  },
+  "weatherChanged": true,
+  "changes": {
+   "latitudeBandBaselineField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.xValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.yValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.magnitudeValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "humidityTransportField.values": {
+    "changed": 32500,
+    "maxAbs": 1.0
+   },
+   "temperatureColdLoadField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.coldLoadValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.elevationPenaltyValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.maritimeModerationValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "stormCorridorField.values": {
+    "changed": 32768,
+    "maxAbs": 0.222767
+   },
+   "stormCorridorField.basePotentialValues": {
+    "changed": 32655,
+    "maxAbs": 0.314663
+   },
+   "stormCorridorField.continuityValues": {
+    "changed": 32768,
+    "maxAbs": 0.283475
+   },
+   "stormCorridorField.maritimeExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.values": {
+    "changed": 2105,
+    "maxAbs": 0.06189
+   },
+   "coastalDecayBurdenField.shorelineExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.saltLoadValues": {
+    "changed": 2112,
+    "maxAbs": 0.006756999999999999
+   },
+   "coastalDecayBurdenField.wetWearValues": {
+    "changed": 1987,
+    "maxAbs": 0.35284699999999997
+   },
+   "coastalDecayBurdenField.freezeThawValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.values": {
+    "changed": 32768,
+    "maxAbs": 0.03951
+   },
+   "seasonalityField.predictabilityValues": {
+    "changed": 32767,
+    "maxAbs": 0.05707000000000001
+   },
+   "seasonalityField.continentalityValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.volatilityValues": {
+    "changed": 32768,
+    "maxAbs": 0.21950000000000003
+   },
+   "wetnessField.values": {
+    "changed": 32104,
+    "maxAbs": 1.0
+   },
+   "climateStressField.values": {
+    "changed": 8330,
+    "maxAbs": 0.21516300000000002
+   },
+   "climateStressField.drynessStressValues": {
+    "changed": 7666,
+    "maxAbs": 1.0
+   },
+   "climateStressField.coldStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.heatStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.stormStressValues": {
+    "changed": 8330,
+    "maxAbs": 0.112363
+   },
+   "climateStressField.coastalDecayStressValues": {
+    "changed": 2105,
+    "maxAbs": 0.06189
+   },
+   "climateStressField.seasonalityStressValues": {
+    "changed": 8330,
+    "maxAbs": 0.04016199999999992
+   },
+   "climateStressField.biomeEnvelopeStressValues": {
+    "changed": 2407,
+    "maxAbs": 0.56
+   },
+   "climateStressField.landCellMaskValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "downstreamCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "terminalLandCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "contributingCells": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "runoffPotentialByCell": {
+    "changed": 7883,
+    "maxAbs": 15.0
+   },
+   "classificationIndices": {
+    "changed": 7525,
+    "maxAbs": 37.0
+   }
+  },
+  "coldWet": {
+   "total": 1171,
+   "atAllFourEnds": 1082,
+   "atSomeEnd": 1171,
+   "lateDry": 122,
+   "medianAnnualP": 11.343634012598255,
+   "medianColumnFraction": 0.274992
+  },
+  "pressureFieldPackage": {
+   "common": 281,
+   "added": 625,
+   "removed": 1,
+   "changed": 281,
+   "climateBandCounts": [
+    228,
+    851
+   ]
+  },
+  "environmentalRhythmPackage": {
+   "common": 281,
+   "added": 625,
+   "removed": 1,
+   "changed": 281,
+   "climateBandCounts": [
+    228,
+    851
+   ]
+  }
+ },
+ {
+  "seed": 1168653571,
+  "passes": [
+   "03e2608ea9aeb09d91e87a0ef1a1fca9ad59d07c9bc90406ded7123e389f902d",
+   "b7f59bb359be8806b720a08c1aa6edf362af6694481723c08a37a5c35c54fbf8",
+   "b7f59bb359be8806b720a08c1aa6edf362af6694481723c08a37a5c35c54fbf8"
+  ],
+  "before": {
+   "status": "retryable_gameplay",
+   "strict": false,
+   "decision": {
+    "verified": true,
+    "predicates": [
+     {
+      "id": "phase2.design.tension_vs_relief",
+      "pressureStats": {
+       "count": 7,
+       "mean": 0.22212714285714283,
+       "min": 0.123554,
+       "max": 0.470918,
+       "spread": 0.347364,
+       "uniqueRoundedCount": 7
+      },
+      "resolvedRecoveryMean": 0.328369,
+      "tensionReliefDelta": -0.1062418571428572,
+      "overlyPunishing": false,
+      "overlySoft": true,
+      "limits": {
+       "highPressure": 0.55,
+       "minimumRecovery": 0.18,
+       "maximumSurplus": 0.08
+      },
+      "directRecovery": true,
+      "sources": [
+       "pressureFieldPackage.synthesized",
+       "environmentalRhythmPackage.synthesized.recoveryProfile",
+       "environmentalRhythmPackage.domains.recovery"
+      ]
+     }
+    ],
+    "phase": "phase2",
+    "status": "retryable_gameplay",
+    "responses": [
+     {
+      "triggerId": "relief_collapse",
+      "predicates": [
+       {
+        "id": "phase2.design.tension_vs_relief",
+        "pressureStats": {
+         "count": 7,
+         "mean": 0.22212714285714283,
+         "min": 0.123554,
+         "max": 0.470918,
+         "spread": 0.347364,
+         "uniqueRoundedCount": 7
+        },
+        "resolvedRecoveryMean": 0.328369,
+        "tensionReliefDelta": -0.1062418571428572,
+        "overlyPunishing": false,
+        "overlySoft": true,
+        "limits": {
+         "highPressure": 0.55,
+         "minimumRecovery": 0.18,
+         "maximumSurplus": 0.08
+        },
+        "directRecovery": true,
+        "sources": [
+         "pressureFieldPackage.synthesized",
+         "environmentalRhythmPackage.synthesized.recoveryProfile",
+         "environmentalRhythmPackage.domains.recovery"
+        ]
+       }
+      ]
+     }
+    ],
+    "causal": "phase2.causal.pressure_rhythm_source_replay",
+    "binding": "phase2-record-binding:phase2InputBundle:macroGeographyPackage:phase1-v1:2081892875:phase2-record-binding-layer-v1",
+    "inputId": "phase2InputBundle:macroGeographyPackage:phase1-v1:2081892875",
+    "pressureSeed": 3128848205,
+    "rhythmSeed": 3643857503
+   },
+   "imported": null,
+   "evidence": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "replayHash": null,
+    "streamVersion": "phase0-streams-v1",
+    "climate": "8786dbdd4034c1fe0cdb833d7c9795b949c6deb2f082cd6ea27499156e3e4e4f",
+    "water": "022e6468835a564bbe41603564b207f17f7b3e3b3be893f5940b91e9ba6909a3",
+    "drainage": "498e298281d292a3845737240c051fd2bdb2a7593d9aaaf06f82e54c8be56a4b",
+    "regional": "c751163cfcb3920eb27ea821a5752331d2af15659d818a81dbb8b22a2ee869c7",
+    "weather": "f519687ea6c7eb5e9c5cab9f5e1f11630ed2221433d8c4bb772d3f80233407a5",
+    "error": "[worldgen/foundation] phase2: Phase 2 export blocked by validation.",
+    "phase": "phase2"
+   },
+   "admission": {
+    "eligible": true,
+    "reasons": [],
+    "connected": 77
+   },
+   "routes": 10,
+   "rivers": 15
+  },
+  "after": {
+   "status": "accepted",
+   "strict": true,
+   "decision": null,
+   "imported": {
+    "phase0": "bb3b6a0121793b6b922c47681e097ab29134e8e66de20a23ab79c3aa26e9c8d2",
+    "phase1": "9245f730b92657a38fec3c9002a7c1d71a88aa8893b84ca8d0f7c5c591d3859f",
+    "phase2": "c6cb538776d2648b9c9c63aa9cbb687055cafd43f73d0c256dade0c660de771c",
+    "pressure": "1aaafec945f31efd0cf0b23706a8a1e369ed5fa3d5f0a632a8204b2f271587b1",
+    "rhythm": "8249583d5ff1a28476623907c1abf0eb65ac98e45de9db07544874a069c330c1",
+    "report": "3e052397a0922564a659a24b8af08920e78f219fd27389434ec578c27f799de0",
+    "status": "pass"
+   },
+   "evidence": {
+    "version": "worldgen-v1-06a2l-water-d-causal-slip",
+    "replayHash": "c7e964af3a5506dbadfc179de2ffff5f40eb9f18faab9c774884b0caa2f64a7c",
+    "streamVersion": "phase0-streams-v1",
+    "climate": "47affec554a0f4595c084e91f34e2d4fa37392197aea710610e22cefd57ca616",
+    "water": "b1d28dde7a93f385a57de68264d2e1ab65be2471e4306e323869c38c73ee5547",
+    "drainage": "b66602c0647adc4d8e3e4f0c8fc16f8f443c759fe681fdb6e6ffd52d0046a976",
+    "regional": "5becbab76bc92d0b2a1cb0deb817410eda8eb92b5d71c42f725201c5b301a520",
+    "weather": "d12ffd62a7c191f9d262d4f1460092896cdad28c808ede02849e8e6a7805dbbc"
+   },
+   "admission": {
+    "eligible": true,
+    "reasons": [],
+    "connected": 77
+   },
+   "routes": 10,
+   "rivers": 15,
+   "phase": {
+    "design": {
+     "designValidation": true,
+     "tensionReliefDelta": -0.059085,
+     "pressureMean": 0.225757,
+     "recoveryMean": 0.284842
+    },
+    "pressureFieldPackage": {
+     "survivabilityPressure": 0.19851,
+     "mobilityPressure": 0.184032,
+     "supplyPressure": 0.235516,
+     "chokepointStress": 0.212414,
+     "remotenessBurden": 0.42516,
+     "ecologicalBurden": 0.152781,
+     "catastropheSusceptibility": 0.16653
+    },
+    "environmentalRhythmPackage": {
+     "seasonalityProfile": 0.266728,
+     "stormRhythm": 0.23972,
+     "navigationRhythm": 0.595554,
+     "scarcityRhythm": 0.222916,
+     "predictabilityProfile": 0.607625,
+     "ruptureProfile": 0.145773,
+     "recoveryProfile": 0.284842
+    }
+   }
+  },
+  "weatherChanged": true,
+  "changes": {
+   "latitudeBandBaselineField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.xValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.yValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.magnitudeValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "humidityTransportField.values": {
+    "changed": 32768,
+    "maxAbs": 1.0
+   },
+   "temperatureColdLoadField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.coldLoadValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.elevationPenaltyValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.maritimeModerationValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "stormCorridorField.values": {
+    "changed": 32768,
+    "maxAbs": 0.24153100000000005
+   },
+   "stormCorridorField.basePotentialValues": {
+    "changed": 32768,
+    "maxAbs": 0.326579
+   },
+   "stormCorridorField.continuityValues": {
+    "changed": 32768,
+    "maxAbs": 0.28018899999999997
+   },
+   "stormCorridorField.maritimeExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.values": {
+    "changed": 2074,
+    "maxAbs": 0.053646999999999986
+   },
+   "coastalDecayBurdenField.shorelineExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.saltLoadValues": {
+    "changed": 2080,
+    "maxAbs": 0.005834000000000006
+   },
+   "coastalDecayBurdenField.wetWearValues": {
+    "changed": 2020,
+    "maxAbs": 0.309504
+   },
+   "coastalDecayBurdenField.freezeThawValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.values": {
+    "changed": 32768,
+    "maxAbs": 0.041159999999999995
+   },
+   "seasonalityField.predictabilityValues": {
+    "changed": 32768,
+    "maxAbs": 0.059453000000000034
+   },
+   "seasonalityField.continentalityValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.volatilityValues": {
+    "changed": 32768,
+    "maxAbs": 0.228664
+   },
+   "wetnessField.values": {
+    "changed": 32538,
+    "maxAbs": 1.0
+   },
+   "climateStressField.values": {
+    "changed": 7421,
+    "maxAbs": 0.19527299999999997
+   },
+   "climateStressField.drynessStressValues": {
+    "changed": 7191,
+    "maxAbs": 1.0
+   },
+   "climateStressField.coldStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.heatStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.stormStressValues": {
+    "changed": 7421,
+    "maxAbs": 0.111787
+   },
+   "climateStressField.coastalDecayStressValues": {
+    "changed": 2074,
+    "maxAbs": 0.053646999999999986
+   },
+   "climateStressField.seasonalityStressValues": {
+    "changed": 7421,
+    "maxAbs": 0.039773999999999976
+   },
+   "climateStressField.biomeEnvelopeStressValues": {
+    "changed": 2175,
+    "maxAbs": 0.56
+   },
+   "climateStressField.landCellMaskValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "downstreamCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "terminalLandCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "contributingCells": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "runoffPotentialByCell": {
+    "changed": 7230,
+    "maxAbs": 17.80488
+   },
+   "classificationIndices": {
+    "changed": 6758,
+    "maxAbs": 38.0
+   }
+  },
+  "coldWet": {
+   "total": 1256,
+   "atAllFourEnds": 1084,
+   "atSomeEnd": 1256,
+   "lateDry": 104,
+   "medianAnnualP": 7.101061605635279,
+   "medianColumnFraction": 0.26649
+  }
+ },
+ {
+  "seed": 1541067307,
+  "passes": [
+   "ee8d6a023cd51725aa54234cee53915d3a4a8cdc2bed7784ce68b35cdc703e9f",
+   "07b64b77174b7132b76f3272df0f856795877a87178e9bf4fc06b618d42ba8cd"
+  ],
+  "before": {
+   "status": "geographic",
+   "strict": false,
+   "decision": {
+    "phase": "phase1",
+    "status": "geographic",
+    "verified": true,
+    "missing": [
+     "continents",
+     "mountainSystems"
+    ],
+    "phase2": "not_run"
+   },
+   "imported": null,
+   "evidence": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "replayHash": null,
+    "streamVersion": "phase0-streams-v1",
+    "climate": "5ae3ef9f5dc5f6b07b2256e808bd0fab1b442619cd49e68929aa9492b672404e",
+    "water": "36d68d031b6a092451fe1dc6dccf828ac032648399583ae97a30f216854297be",
+    "drainage": "934ad5e3d711e7c2f20cf8846bf80b9827f3d74bed88aa6230b03e69c036b383",
+    "regional": "70698ae12c2e5af7d5dfb5b14b156bfbfdca23dfd13845dceac837df144dcbbf",
+    "weather": "20bd72e0fe2a990882247fe2d09bc9e17327af7acf4b916ea7504f9cdaee94d4",
+    "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] \"mountainSystems\" must contain at least 1 item(s) for a semantically complete package.",
+    "phase": "phase1"
+   },
+   "admission": {
+    "eligible": false,
+    "reasons": [
+     {
+      "code": "continent_count",
+      "actual": 1,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField"
+      ]
+     },
+     {
+      "code": "mountain_system",
+      "actual": 0,
+      "required": 1,
+      "sources": [
+       "mountainSystems"
+      ]
+     }
+    ],
+    "connected": 116
+   },
+   "routes": 21,
+   "rivers": 20
+  },
+  "after": {
+   "status": "geographic",
+   "strict": false,
+   "decision": {
+    "phase": "phase1",
+    "status": "geographic",
+    "verified": true,
+    "missing": [
+     "continents",
+     "mountainSystems"
+    ],
+    "phase2": "not_run"
+   },
+   "imported": null,
+   "evidence": {
+    "version": "worldgen-v1-06a2l-water-d-causal-slip",
+    "replayHash": null,
+    "streamVersion": "phase0-streams-v1",
+    "climate": "3f2ea0bc1b25aa3960ead80acc101072ec3027b5a9f483adf65850f2886e04d5",
+    "water": "2ca177f91a38802e8e582dba18a395eb71ad9f31b39a5a1bdc52d110effddf69",
+    "drainage": "6bbec4636e23f2634f0205257ea60271b801893b58547e36fced8ba299d67949",
+    "regional": "ccd938a7c7baef831ea90a88cfd3ff27f54a7b720bbc1eccd9c19c9632a65ac7",
+    "weather": "be45acb4bffc0d123460a7553b71acaa714f731fe00cfe39c1b7af1a1b51d25b",
+    "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package. [macroGeographyPackage] \"mountainSystems\" must contain at least 1 item(s) for a semantically complete package.",
+    "phase": "phase1"
+   },
+   "admission": {
+    "eligible": false,
+    "reasons": [
+     {
+      "code": "continent_count",
+      "actual": 1,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField"
+      ]
+     },
+     {
+      "code": "mountain_system",
+      "actual": 0,
+      "required": 1,
+      "sources": [
+       "mountainSystems"
+      ]
+     }
+    ],
+    "connected": 116
+   },
+   "routes": 21,
+   "rivers": 20
+  },
+  "weatherChanged": true,
+  "changes": {
+   "latitudeBandBaselineField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.xValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.yValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.magnitudeValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "humidityTransportField.values": {
+    "changed": 32586,
+    "maxAbs": 1.0
+   },
+   "temperatureColdLoadField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.coldLoadValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.elevationPenaltyValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.maritimeModerationValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "stormCorridorField.values": {
+    "changed": 32768,
+    "maxAbs": 0.25282399999999994
+   },
+   "stormCorridorField.basePotentialValues": {
+    "changed": 32738,
+    "maxAbs": 0.31349399999999994
+   },
+   "stormCorridorField.continuityValues": {
+    "changed": 32768,
+    "maxAbs": 0.28484699999999996
+   },
+   "stormCorridorField.maritimeExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.values": {
+    "changed": 2293,
+    "maxAbs": 0.05272099999999999
+   },
+   "coastalDecayBurdenField.shorelineExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.saltLoadValues": {
+    "changed": 2300,
+    "maxAbs": 0.006589999999999999
+   },
+   "coastalDecayBurdenField.wetWearValues": {
+    "changed": 2221,
+    "maxAbs": 0.30638
+   },
+   "coastalDecayBurdenField.freezeThawValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.values": {
+    "changed": 32766,
+    "maxAbs": 0.042067
+   },
+   "seasonalityField.predictabilityValues": {
+    "changed": 32766,
+    "maxAbs": 0.06076300000000001
+   },
+   "seasonalityField.continentalityValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.volatilityValues": {
+    "changed": 32768,
+    "maxAbs": 0.23370700000000003
+   },
+   "wetnessField.values": {
+    "changed": 32352,
+    "maxAbs": 1.0
+   },
+   "climateStressField.values": {
+    "changed": 8001,
+    "maxAbs": 0.18824799999999997
+   },
+   "climateStressField.drynessStressValues": {
+    "changed": 7587,
+    "maxAbs": 1.0
+   },
+   "climateStressField.coldStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.heatStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.stormStressValues": {
+    "changed": 8003,
+    "maxAbs": 0.110987
+   },
+   "climateStressField.coastalDecayStressValues": {
+    "changed": 2293,
+    "maxAbs": 0.05272099999999999
+   },
+   "climateStressField.seasonalityStressValues": {
+    "changed": 8001,
+    "maxAbs": 0.03909600000000002
+   },
+   "climateStressField.biomeEnvelopeStressValues": {
+    "changed": 1955,
+    "maxAbs": 0.56
+   },
+   "climateStressField.landCellMaskValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "downstreamCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "terminalLandCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "contributingCells": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "runoffPotentialByCell": {
+    "changed": 7657,
+    "maxAbs": 12.016402
+   },
+   "classificationIndices": {
+    "changed": 7167,
+    "maxAbs": 19.0
+   }
+  },
+  "coldWet": {
+   "total": 1574,
+   "atAllFourEnds": 1450,
+   "atSomeEnd": 1574,
+   "lateDry": 197,
+   "medianAnnualP": 5.634248351082832,
+   "medianColumnFraction": 0.26151199999999997
+  }
+ },
+ {
+  "seed": 2027109451,
+  "passes": [
+   "8915690bcea8d78098503c0e0d1e7ced17dadd4f5f6b1beb52524b99f83d1f2a",
+   "d08c8fa1f3b8a92cb9c784b73a6761cc7b34d4f9d7465bbeab2e898ec3c6184b"
+  ],
+  "before": {
+   "status": "geographic",
+   "strict": false,
+   "decision": {
+    "phase": "phase1",
+    "status": "geographic",
+    "verified": true,
+    "missing": [
+     "continents"
+    ],
+    "phase2": "not_run"
+   },
+   "imported": null,
+   "evidence": {
+    "version": "worldgen-v1-06a2l-causal-slip",
+    "replayHash": null,
+    "streamVersion": "phase0-streams-v1",
+    "climate": "1cae429b629f44fbc511675f8e1ff3fce46881f424af285fb390ea382ba3f22f",
+    "water": "54273538390b0977b924d80aa5fdc766d495657ca4ab50becc41d443613b09f7",
+    "drainage": "e4079b06670fadacc8d2b9b545fd6031e46996971cd832f63d12d24138a1560b",
+    "regional": "87b36f751910819e3d81e1db7762ac7c57fc1469be6ed2525fb01fbdc1c0b70a",
+    "weather": "2e935dea9308126e0a66432eaab33e6517bf7c9eeb9584ece6bf310fdee28911",
+    "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "phase": "phase1"
+   },
+   "admission": {
+    "eligible": false,
+    "reasons": [
+     {
+      "code": "continent_count",
+      "actual": 1,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField"
+      ]
+     },
+     {
+      "code": "connected_continental_support",
+      "actual": 0,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField",
+       "continentalCrust.sources"
+      ]
+     }
+    ],
+    "connected": 57
+   },
+   "routes": 6,
+   "rivers": 18
+  },
+  "after": {
+   "status": "geographic",
+   "strict": false,
+   "decision": {
+    "phase": "phase1",
+    "status": "geographic",
+    "verified": true,
+    "missing": [
+     "continents"
+    ],
+    "phase2": "not_run"
+   },
+   "imported": null,
+   "evidence": {
+    "version": "worldgen-v1-06a2l-water-d-causal-slip",
+    "replayHash": null,
+    "streamVersion": "phase0-streams-v1",
+    "climate": "2bdb6993f4a0890cc9fff2c6aeaba0edce4633f127d0cccf8f2d08d203bf6fcf",
+    "water": "8a4263d68c53acb40871502a0e4e8b9488e611d9a846646564e7206519a4a4a4",
+    "drainage": "261792ae0f07a824933d17960768f2474b1ecee469c54e000d00ec5b3a7fc24e",
+    "regional": "66fbcb33217650488cee99e8aa2871923c0de111abd5a39aad32ea54fc9f27a3",
+    "weather": "333eaa30528f46ef118948e1c8060a9e4bed0fb65d94ecab94f9190b3091e68f",
+    "error": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package.",
+    "phase": "phase1"
+   },
+   "admission": {
+    "eligible": false,
+    "reasons": [
+     {
+      "code": "continent_count",
+      "actual": 1,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField"
+      ]
+     },
+     {
+      "code": "connected_continental_support",
+      "actual": 0,
+      "required": 2,
+      "sources": [
+       "finalRelativeElevationField",
+       "continentalCrust.sources"
+      ]
+     }
+    ],
+    "connected": 57
+   },
+   "routes": 6,
+   "rivers": 18
+  },
+  "weatherChanged": true,
+  "changes": {
+   "latitudeBandBaselineField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.xValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.yValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "prevailingWindField.magnitudeValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "humidityTransportField.values": {
+    "changed": 32753,
+    "maxAbs": 1.0
+   },
+   "temperatureColdLoadField.values": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.coldLoadValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.elevationPenaltyValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField.maritimeModerationValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "stormCorridorField.values": {
+    "changed": 32768,
+    "maxAbs": 0.25562100000000004
+   },
+   "stormCorridorField.basePotentialValues": {
+    "changed": 32767,
+    "maxAbs": 0.320126
+   },
+   "stormCorridorField.continuityValues": {
+    "changed": 32768,
+    "maxAbs": 0.305264
+   },
+   "stormCorridorField.maritimeExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.values": {
+    "changed": 2318,
+    "maxAbs": 0.062066
+   },
+   "coastalDecayBurdenField.shorelineExposureValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "coastalDecayBurdenField.saltLoadValues": {
+    "changed": 2327,
+    "maxAbs": 0.009803000000000006
+   },
+   "coastalDecayBurdenField.wetWearValues": {
+    "changed": 2267,
+    "maxAbs": 0.314616
+   },
+   "coastalDecayBurdenField.freezeThawValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.values": {
+    "changed": 32765,
+    "maxAbs": 0.042795
+   },
+   "seasonalityField.predictabilityValues": {
+    "changed": 32766,
+    "maxAbs": 0.06181500000000001
+   },
+   "seasonalityField.continentalityValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "seasonalityField.volatilityValues": {
+    "changed": 32768,
+    "maxAbs": 0.237748
+   },
+   "wetnessField.values": {
+    "changed": 32226,
+    "maxAbs": 1.0
+   },
+   "climateStressField.values": {
+    "changed": 8863,
+    "maxAbs": 0.211214
+   },
+   "climateStressField.drynessStressValues": {
+    "changed": 8321,
+    "maxAbs": 1.0
+   },
+   "climateStressField.coldStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.heatStressValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "climateStressField.stormStressValues": {
+    "changed": 8863,
+    "maxAbs": 0.112798
+   },
+   "climateStressField.coastalDecayStressValues": {
+    "changed": 2318,
+    "maxAbs": 0.062066
+   },
+   "climateStressField.seasonalityStressValues": {
+    "changed": 8860,
+    "maxAbs": 0.03987600000000002
+   },
+   "climateStressField.biomeEnvelopeStressValues": {
+    "changed": 2253,
+    "maxAbs": 0.56
+   },
+   "climateStressField.landCellMaskValues": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "downstreamCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "terminalLandCellIndices": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "contributingCells": {
+    "changed": 0,
+    "maxAbs": 0.0
+   },
+   "runoffPotentialByCell": {
+    "changed": 8428,
+    "maxAbs": 12.569768
+   },
+   "classificationIndices": {
+    "changed": 8425,
+    "maxAbs": 34.0
+   }
+  },
+  "coldWet": {
+   "total": 1053,
+   "atAllFourEnds": 994,
+   "atSomeEnd": 1053,
+   "lateDry": 108,
+   "medianAnnualP": 5.470577825616701,
+   "medianColumnFraction": 0.255705
+  }
+ }
+]
