@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Диагностика переноса влаги](FOUNDATION_HUMIDITY_TRANSPORT.md) · [Карта](review/humidity/coverage.png) · [Журнал показаний](review/humidity/journal.json) · [Повтор](review/humidity/README.md)
+
 [Результаты 06-A2-L](FOUNDATION_PROCEDURAL_ANCESTRY.md) · [Журналы и запуск](review/procedural/README.md) · [Атлас](review/procedural/atlas.pdf) · [Карта Obsidian](../../vault/procedural.md)
 
 [Первичные датировки](FOUNDATION_PROVINCE_PRIMARY_EVIDENCE.md) · [Реестр K4](review/provinces/primary-observations.json)

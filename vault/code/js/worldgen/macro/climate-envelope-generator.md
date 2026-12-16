@@ -9,6 +9,12 @@
 
 `worldgenMacro.getClimateEnvelopeGeneratorDescriptor`, `worldgenMacro.describeIsolatedInlandWater`, `worldgenMacro.generateClimateEnvelope`, `worldgenMacro.getClimateEnvelopeInputContract`, `worldgenMacro.getClimateEnvelopeOutputContract`, `worldgenMacro.getLatitudeBandBaselineFieldContract`, `worldgenMacro.getPrevailingWindFieldContract`, `worldgenMacro.getHumidityTransportFieldContract`, `worldgenMacro.getTemperatureColdLoadFieldContract`, `worldgenMacro.getStormCorridorFieldContract` и ещё 27
 
+## Внутренние функции для [[procedural|опыта 06-A2-L]]
+
+- `materializeHumidityTransportFields(input,baseFields)` читает теплоту, ветер, океаническую связность, шельф и морское проникновение. Возвращает перенос и влажность до тени. Четыре пробы читают мощности источников.
+- `materializeRainShadowEffect(input,baseFields)` читает шесть наветренных барьеров, вводит тень и местную прибавку. Возвращает rainShadowEffect и скорректированный wetnessField.
+- [Повтор и отрицательные контроли](../../../../../docs/context/review/humidity/README.md). Измерения хранятся вне игровых пакетов.
+
 ## Читает
 - [[code/js/worldgen/macro/shared|worldgen/macro/shared.js]] · `worldgenMacro.phaseVersion`, `worldgenMacro.normalizeSeed`, `worldgenMacro.phaseId` и ещё 2
 - [[code/js/worldgen/macro/deterministic-rng|worldgen/macro/deterministic-rng.js]] · `worldgenMacro.buildMacroSubSeedNamespace`, `worldgenMacro.deriveMacroSubSeed`

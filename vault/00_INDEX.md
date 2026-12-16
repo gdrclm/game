@@ -12,7 +12,7 @@
 - Устаревший пересчёт климата — [[code/js/worldgen/macro/macro-geography-generator|сброс зависимых стадий]]. Ветер, дождевые тени и климатические поля — [[code/js/worldgen/macro/climate-envelope-generator|климатическая стадия]].
 - Вместимость сумки и расход ингредиентов при крафте — [[code/js/crafting/crafting-runtime|выполнение крафта]].
 - Погодное воздействие вдоль измеренного морского маршрута — [[code/js/worldgen/macro/stitched-marine-survey|расчёт по водному пути]].
-- [[procedural|06-A2-L]] — процедурное происхождение, наследование, материальный баланс и климат.
+- [[procedural|06-A2-L]] — процедурное происхождение, баланс и диагностика переноса влаги.
 - [[provinces|Исследование 06-A2-K]] — архив в `docs/context/06_A2_K_PROGRESS_LOG.md`, журналы и программы в `docs/context/review/provinces/`.
 
 ## Разделы

@@ -25,10 +25,14 @@
 - `docs/context/review/procedural/results.py` · full, compare и summary собирают результаты, включая отказы и новые ID.
 - `docs/context/review/procedural/atlas.py` · шесть листов из фактических полей. [Команды запуска](../docs/context/review/procedural/README.md).
 
-## Следующая операция
+## Диагностика переноса влаги
 
-Для измерения дальности влаги открыть [[code/js/worldgen/macro/climate-envelope-generator]].
-В `js/worldgen/macro/climate-envelope-generator.js` нужны materializeHumidityTransportFields и materializeRainShadowEffect.
-Сопоставить четыре реальные пробы, источники и затенение на фиксированных полях. Коэффициенты не подбирать.
+[Отчёт](../docs/context/FOUNDATION_HUMIDITY_TRANSPORT.md) · [Карта](../docs/context/review/humidity/coverage.png) · [Воспроизведение](../docs/context/review/humidity/README.md)
 
-[Активный Goal: диагностика переноса влаги](../docs/context/06_A2_L_HUMIDITY_GOAL.md).
+Владелец — [[code/js/worldgen/macro/climate-envelope-generator]].
+- `docs/context/review/humidity/trace.cjs` подключается через Node -r в отдельном процессе. Читает четыре пробы влаги и шесть проб тени.
+- `docs/context/review/humidity/replay.cjs` · run(d,mode) повторяет арифметику и возвращает влажность, перенос, первый источник и обрезку края.
+- `docs/context/review/humidity/audit.py` · possible(source) отделяет угловой промах от ограничения дальности. read и report формируют группы и разности.
+- `docs/context/review/humidity/test.sh` проверяет сохранённые показания без генерации. Журнал и обе CSV сверяются побайтно.
+
+[Следующий шаг](../docs/context/NEXT_ENGINEERING_MILESTONE.md) — только после отдельного решения проверить передачу единичной порции между соседями.
