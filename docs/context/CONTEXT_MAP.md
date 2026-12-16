@@ -2,7 +2,7 @@
 
 [Источники K](FOUNDATION_GEOLOGICAL_SOURCE_SUFFICIENCY.md) · [Провинции](FOUNDATION_INHERITED_GEOLOGICAL_PROVINCES.md) · [Родство](FOUNDATION_COMMON_GEOLOGICAL_ANCESTRY.md) · [Команды](review/provinces/README.md).
 
-Геологические провинции и границы доказательств. [Журнал K](06_A2_K_PROGRESS_LOG.md)
+[Журнал K](06_A2_K_PROGRESS_LOG.md) · [Эксперимент](FOUNDATION_GEOGRAPHIC_CONTINUITY_EXPERIMENT.md) · [Атлас](review/provinces/atlas.pdf)
 
 [Причинная эволюция географии](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md) · [Решение о переходе](FOUNDATION_CAUSAL_STREAMS_ADOPTION.md) · [Аудит носителей](PHYSICAL_GEOGRAPHY_EVOLUTION_READINESS_AUDIT.md) · [Команды и журналы](review/streams-adoption/README.md). [Основная версия новых миров](FOUNDATION_CAUSAL_STREAMS_SWITCH.md) — worldgen-v1-causal-streams. C3 доступна явно. [Исправление климатической стадии](FOUNDATION_CLIMATE_REUSE_INTEGRITY.md) · [Выполненное задание](CAUSAL_STREAMS_SWITCH_AND_CLIMATE_REUSE_CODEX_PROMPT.md) · [Следующая граница](NEXT_ENGINEERING_MILESTONE.md).
 

@@ -45,6 +45,8 @@ for variant in historical-null causal-J causal-pairs; do
 done
 python "$K/study.py" "$D"
 python "$K/verify.py" "$D"
+python "$K/checkpoint.py" "$D" > "$D/checkpoint.json"
+cmp "$K/checkpoint.json" "$D/checkpoint.json"
 cmp "$D/comparison.json" "$K/comparison.json"
 cmp "$D/footprints.json.gz" "$K/footprints.json.gz"
 python "$K/atlas.py" "$D"

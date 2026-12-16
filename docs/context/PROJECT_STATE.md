@@ -1,6 +1,6 @@
 # Project state · Paths WorldGen V1
 
-06-A2-K · восстановлены K5 и 21 состояние до абразии. [Проверка родства](FOUNDATION_COMMON_GEOLOGICAL_ANCESTRY.md) · [Журнал K](06_A2_K_PROGRESS_LOG.md)
+06-A2-K · K5–K10 проверены в пределах внутридонорского эксперимента. Общность предшественника разных тел остаётся открытой. Рабочая версия Causal Streams и историческая C3 сохранены. [Журнал K](06_A2_K_PROGRESS_LOG.md) · [Итоги](FOUNDATION_GEOGRAPHIC_CONTINUITY_EXPERIMENT.md)
 
 Карта Obsidian содержит по одной карточке на каждый файл js/ с точками входа и статическими связями. [Индекс](../../vault/00_INDEX.md). Для восьми задач проверен прямой маршрут от индекса к функции. [Проверка навигации](../../vault/NAVIGATION_CHECK.md). Источником действующих контрактов остаётся [CONTEXT_MAP](CONTEXT_MAP.md).
 

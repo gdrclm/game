@@ -14,3 +14,6 @@
 - `atlas.py` строит атлас, `preview.py` проверяет границы страниц и собирает листы визуальной проверки.
 
 Для изменения геологической гипотезы начни с `docs/context/FOUNDATION_INHERITED_GEOLOGICAL_PROVINCES.md`. Смежность современной карты сама по себе недостаточна для установления общего предшественника.
+
+[Итог K](../docs/context/FOUNDATION_GEOGRAPHIC_CONTINUITY_EXPERIMENT.md) · [28 страниц](../docs/context/review/provinces/atlas.pdf)
+Для сверки девяти сборок используй `checkpoint.py` и `checkpoint.json`. Для продолжения K4 открой `audit.json` → `reciprocal` и источники записей 7 и 28 по [плану](../docs/context/NEXT_ENGINEERING_MILESTONE.md).
