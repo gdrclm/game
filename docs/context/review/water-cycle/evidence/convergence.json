@@ -1,0 +1,58 @@
+[
+ {
+  "seed": 2027808484,
+  "peakYX": [
+   63,
+   0
+  ],
+  "fixedCapacityExcess": 772.5207128296985,
+  "carriedCapacityExcess": 0.0,
+  "atPeak": 0.8534988255808256,
+  "wetCells": 15648,
+  "maxRow": 107,
+  "thirdYearMaxRow": 63,
+  "shareAtPositiveConvergence": 0.8266076231518341
+ },
+ {
+  "seed": 1168653571,
+  "peakYX": [
+   63,
+   0
+  ],
+  "fixedCapacityExcess": 743.9978768751068,
+  "carriedCapacityExcess": 0.0,
+  "atPeak": 0.8040904919658383,
+  "wetCells": 16412,
+  "maxRow": 63,
+  "thirdYearMaxRow": 63,
+  "shareAtPositiveConvergence": 0.862434071431248
+ },
+ {
+  "seed": 1541067307,
+  "peakYX": [
+   64,
+   0
+  ],
+  "fixedCapacityExcess": 768.9553793151696,
+  "carriedCapacityExcess": 0.0,
+  "atPeak": 0.82843902689902,
+  "wetCells": 16004,
+  "maxRow": 20,
+  "thirdYearMaxRow": 64,
+  "shareAtPositiveConvergence": 0.8683507623704574
+ },
+ {
+  "seed": 2027109451,
+  "peakYX": [
+   64,
+   140
+  ],
+  "fixedCapacityExcess": 689.3048321269844,
+  "carriedCapacityExcess": 0.0,
+  "atPeak": 0.19958953517318867,
+  "wetCells": 15873,
+  "maxRow": 64,
+  "thirdYearMaxRow": 64,
+  "shareAtPositiveConvergence": 0.8114844370681462
+ }
+]
