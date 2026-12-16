@@ -106,3 +106,37 @@ with PdfPages(D/'atlas.pdf',metadata={'CreationDate':None,'Title':'Paths • 06-
         ax.set_title(f'{title}  ·  окно {w} × {h}, шаг ⅛',size=10,weight='bold')
         ax.imshow(data,cmap=relief,vmin=-.35,vmax=.35,interpolation='nearest')
     done('±0,35 V от воды. Ядро под водой голубое, на суше зелёное. Пути золотые, сток синий. Белые точки — без вклада пика. Нижняя пара в одном масштабе.')
+    # J's archived picture is a visual reference only. Its statistics come
+    # directly from the signed historical ledger, never from image pixels.
+    import pymupdf
+    from matplotlib.patches import Rectangle
+    def draw(ax,z,fine,grid,title):
+        ax.set_title(title,loc='left',size=11,weight='bold')
+        ax.imshow(z,cmap=relief,vmin=-.35,vmax=.35,interpolation='nearest')
+        x,y=grid['originX'],grid['originY']
+        dx,dy=(grid['width']-1)/8,(grid['height']-1)/8
+        ax.imshow(fine,cmap=relief,vmin=-.35,vmax=.35,interpolation='nearest',
+            extent=(x-.0625,x+dx+.0625,y+dy+.0625,y-.0625))
+        ax.add_patch(Rectangle((x,y),dx,dy,fill=False,color='#ea8355',lw=.8))
+        ax.set_xlim(-.5,255.5)
+        ax.set_ylim(127.5,-.5)
+    page('Итоговые поверхности в одном масштабе','Слева J, справа K. Оранжевый контур показывает область регионального уточнения. Высота относительно воды от −0,35 до +0,35 V.')
+    if stream=='historical':
+        with pymupdf.open(Path(__file__).parent.parent/'inheritance/atlas.pdf') as archive:
+            old=archive[4*list(keys).index(seed)+2]
+            assert seed in old.get_text()
+            pix=old.get_pixmap(clip=pymupdf.Rect(560,133,915,310),matrix=pymupdf.Matrix(2,2))
+            axes[0].imshow(np.frombuffer(pix.samples,dtype=np.uint8).reshape(pix.height,pix.width,3))
+            axes[0].set_title('J  ·  архив 06-A2-J, панель 14',loc='left',size=11,weight='bold')
+    else:
+        original=D/'causal-J'/'i'
+        saved=read(original/(seed+'-maps.json'))
+        draw(axes[0],macro(saved['final']),np.fromfile(original/(seed+'.f32'),'<f4').reshape(saved['projection']['height'],-1),
+             saved['projection'],'J  ·  повтор с адресацией Causal Streams')
+    draw(axes[1],z,fine,grid,'K  ·  с перенесёнными парами')
+    panel(2,'Доля ядра  ·  0 → 1',f['q'],'YlGn',0,1)
+    panel(3,'Совместное воздействие на макросетке  ·  ±0,35 V',f['support'],'BrBG',-.35,.35)
+    panel(4,'Вклад цепи горячей точки  ·  0 → 0,35 V',f['rise'],'inferno',0,.35)
+    panel(5,'Разность высот K − J перед абразией  ·  ±0,05 V',
+          macro(f['pre'])-macro(j['pre']),'BrBG',-.05,.05)
+    done('Зелёный слева — ядро. Справа коричневый ниже нуля, бирюзовый выше. Вклад горячей точки уже входит в совместное воздействие.')

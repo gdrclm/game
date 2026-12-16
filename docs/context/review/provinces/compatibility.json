@@ -1,0 +1,15 @@
+{
+  "base": "837c6bc3171a0c82c6db57bc209c2f0ae144a63e",
+  "node": "22.23.5",
+  "commands": "README.md#k9",
+  "exitCode": 0,
+  "refsVerified": 6,
+  "causalStreams": {"roots":4,"isolatedChanges":26,"restorations":2},
+  "fixtureSummariesFromVerify": {
+    "legacy":{"runs":6,"strict":6,"eligible":4,"both":4},
+    "c3":{"runs":6,"strict":4,"eligible":4,"both":3},
+    "causal":{"runs":6,"strict":2,"eligible":2,"both":2}
+  },
+  "freshByteComparisons":["causal-streams/addresses.json","streams-adoption/versions.json","causal-streams/compatibility.json","climate-reuse/recomputed.json"],
+  "selectionTest": "Admission and finite-domain selection checks passed."
+}
