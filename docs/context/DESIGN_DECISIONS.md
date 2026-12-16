@@ -1,5 +1,7 @@
 # Design decisions and rejected shortcuts
 
+**REJECTED · K4.** Совпадение групп движения и заданный родитель в дереве вращений недостаточны для назначения общего происхождения материала. **OPEN.** Независимые геологические свидетельства. [Проверка реконструкции](FOUNDATION_PROVINCE_RECONSTRUCTION.md).
+
 **AUTHOR · 06-A2-K.** Принцип [Geographic Inheritance Progression](PATHS_CAUSAL_GEOGRAPHIC_EVOLUTION.md). **WORKING.** Перенос соседних многослойных профилей внутри владельца служит исследовательским вмешательством. **REJECTED.** Автоматическое объединение по соседству, одному полигону или сходству формы. [Основания](FOUNDATION_INHERITED_GEOLOGICAL_PROVINCES.md).
 
 Labels: AUTHOR = explicit author direction in available discussion; CONTRACT = repository specification; WORKING = agent's provisional implementation or workflow; OPEN = needs further evidence/author decision. No claim that this captures all prior chat decisions.

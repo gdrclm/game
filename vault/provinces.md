@@ -16,4 +16,11 @@
 Для изменения геологической гипотезы начни с `docs/context/FOUNDATION_INHERITED_GEOLOGICAL_PROVINCES.md`. Смежность современной карты сама по себе недостаточна для установления общего предшественника.
 
 [Итог K](../docs/context/FOUNDATION_GEOGRAPHIC_CONTINUITY_EXPERIMENT.md) · [28 страниц](../docs/context/review/provinces/atlas.pdf)
-Для сверки девяти сборок используй `checkpoint.py` и `checkpoint.json`. Для продолжения K4 открой `audit.json` → `reciprocal` и источники записей 7 и 28 по [плану](../docs/context/NEXT_ENGINEERING_MILESTONE.md).
+Для сверки девяти сборок используй `checkpoint.py` и `checkpoint.json`.
+
+## K4 · проверка реконструкции
+
+- `reconstruction-fetch.sh` загружает четыре источника из `reconstruction-inputs.json`. Для базовых файлов нужен `fetch.sh`.
+- `reconstruction.py` · `cells(folder)` восстанавливает целые квадраты 7, 26, 28, 30. `coverage` проверяет границы, `survey(folder, root)` сопоставляет профили и цепочки движения. Результат в `reconstruction.json`. Тесты в `reconstruction_test.py`.
+- [Выводы](../docs/context/FOUNDATION_PROVINCE_RECONSTRUCTION.md). Движение 7/28 неотличимо от 26/28 по группам. Ветвь 77021 → 5032 на 550 млн лет задана заранее.
+- [Продолжение](../docs/context/NEXT_ENGINEERING_MILESTONE.md) · Johnson, источник [62], координаты и датировки образцов Kröner и Sassi. До независимых свидетельств генерацию не запускать.
