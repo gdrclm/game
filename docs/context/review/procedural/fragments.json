@@ -1,0 +1,167 @@
+[
+ {
+  "seed": 2027808484,
+  "macro": 1690824539,
+  "swapDetected": true,
+  "split": [
+   {
+    "source": 26284,
+    "type": "G1",
+    "profiles": 32,
+    "pieceAreas": [
+     15.0,
+     18.0
+    ],
+    "changedArea": [
+     15.0,
+     18.0
+    ],
+    "outside": 0,
+    "restored": true
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "macro": 2081892875,
+  "swapDetected": true,
+  "split": [
+   {
+    "source": 25329,
+    "type": "A1",
+    "profiles": 391,
+    "pieceAreas": [
+     390.0,
+     5.0
+    ],
+    "changedArea": [
+     390.0,
+     5.0
+    ],
+    "outside": 0,
+    "restored": true
+   },
+   {
+    "source": 29230,
+    "type": "A1",
+    "profiles": 117,
+    "pieceAreas": [
+     21.0,
+     87.0,
+     9.0
+    ],
+    "changedArea": [
+     21.0,
+     87.0,
+     9.0
+    ],
+    "outside": 0,
+    "restored": true
+   },
+   {
+    "source": 32326,
+    "type": "A1",
+    "profiles": 477,
+    "pieceAreas": [
+     2.0,
+     485.0
+    ],
+    "changedArea": [
+     2.0,
+     485.0
+    ],
+    "outside": 0,
+    "restored": true
+   },
+   {
+    "source": 32602,
+    "type": "A1",
+    "profiles": 45,
+    "pieceAreas": [
+     6.0,
+     39.0
+    ],
+    "changedArea": [
+     6.0,
+     39.0
+    ],
+    "outside": 0,
+    "restored": true
+   }
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "macro": 805036950,
+  "swapDetected": true,
+  "split": [
+   {
+    "source": 24628,
+    "type": "A1",
+    "profiles": 125,
+    "pieceAreas": [
+     124.0,
+     3.0
+    ],
+    "changedArea": [
+     124.0,
+     3.0
+    ],
+    "outside": 0,
+    "restored": true
+   },
+   {
+    "source": 25876,
+    "type": "A1",
+    "profiles": 340,
+    "pieceAreas": [
+     343.0,
+     6.0
+    ],
+    "changedArea": [
+     343.0,
+     6.0
+    ],
+    "outside": 0,
+    "restored": true
+   },
+   {
+    "source": 29807,
+    "type": "A1",
+    "profiles": 22,
+    "pieceAreas": [
+     14.0,
+     8.0
+    ],
+    "changedArea": [
+     14.0,
+     8.0
+    ],
+    "outside": 0,
+    "restored": true
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "macro": 1288484057,
+  "swapDetected": true,
+  "split": [
+   {
+    "source": 29885,
+    "type": "H1",
+    "profiles": 518,
+    "pieceAreas": [
+     3.0,
+     583.0
+    ],
+    "changedArea": [
+     3.0,
+     583.0
+    ],
+    "outside": 0,
+    "restored": true
+   }
+  ]
+ }
+]

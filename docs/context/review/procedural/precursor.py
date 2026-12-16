@@ -136,6 +136,7 @@ def generate(folder, i):
     # Count 4-connected components with the same periodicity as the source.
     def pieces(mask):
         labels, n = nd.label(mask)
+        remap = np.arange(n+1)
         merges = 0
         for a,b in zip(labels[:,0].copy(),labels[:,-1].copy()):
             if not (a and b):
@@ -147,7 +148,6 @@ def generate(folder, i):
         return n-merges
     split = []
     for root in np.unique(ancestry):
-        remap = np.arange(2*N+1)
         n = pieces(ancestry == root)
         if n>1:
             split.append([int(root),n])
@@ -173,7 +173,7 @@ def generate(folder, i):
     return dict(parent=parent,roots=roots,codes=codes,layer=layer,base=base,slip=moved), proof
 
 
-def polygons(parcel_ids):
+def polygons():
     row, col = np.indices((128,512))
     x, y = (col.ravel()/2-128)*S, (64-row.ravel())*S
     return sh.box(x,y-S,x+S/2,y)
@@ -195,7 +195,7 @@ def build(folder, i):
             (dest/sub).mkdir(exist_ok=True,parents=True)
         ids = state[kind].ravel()
         parts = []
-        for pos,(j,poly) in enumerate(zip(ids,polygons(ids),strict=True)):
+        for j,poly in zip(ids,polygons(),strict=True):
             owner = prefix+'/'+str(roots[j]) if codes[j]!='A1' else prefix+'/A1'
             role = 'core' if codes[j]!='A1' else 'background'
             parts.append([owner,int(j),role,None,digest(poly.wkb)])

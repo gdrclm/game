@@ -17,7 +17,7 @@ ids = state[kind].ravel()
 assert np.array_equal(ids, [r[1] for r in src['pieces']])
 parent_hash = digest(state['parent'].astype('<i4').tobytes())
 assert src['source'] == digest(dump([VERSION,parent_hash,src['pieces'],src['profiles']]))
-geom = [SimpleNamespace(polygon=g) for g in polygons(ids)]
+geom = [SimpleNamespace(polygon=g) for g in polygons()]
 path = HERE.parent/'segmented/project.py'
 code = path.read_text()
 for old, new in [

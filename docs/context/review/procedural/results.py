@@ -67,15 +67,18 @@ def full(folder,case,i):
         mask = mask.reshape(128,256)
         cc,count = label(mask)
         out['largestPatch'][key] = int(max(np.bincount(cc.ravel())[1:],default=0))
+        assert cc.shape==(128,256) and mask.sum()==out['conditions'][key]
         diag,_ = label(mask,structure=np.ones((3,3)))
         out['largestPatch8'][key] = int(max(np.bincount(diag.ravel())[1:],default=0))
     # Eight-neighbor distance >4 is beyond the current four upwind samples.
     land = np.array(m['final'])>0
     inland = distance_transform_cdt(land.reshape(128,256),metric='chessboard').ravel()>4
+    vapor = np.array(n["fields"]["humidityTransportField"]["values"])
     wet = np.array(n['fields']['wetnessField']['values'])
     out['wetnessByDistance'] = {}
     for key,mask in [('near',land&~inland), ('far',inland), ('coldValley',masks['coldValley'])]:
         out['wetnessByDistance'][key] = dict(n=int(mask.sum()),dry=int((mask&masks['dry']).sum()),
+            maxTransport=float(vapor[mask].max()) if mask.any() else None,
             wetness=np.percentile(wet[mask],[0,50,100]).tolist() if mask.any() else [])
     z = np.asarray(m['final'])
     out['ranges'] = {}
@@ -102,6 +105,9 @@ def compare(folder,x,y):
     if y==AXIS:
         assert all(stages[k]['cells']==0 for k in ['q','B','rise','pre','latitudeBandBaselineField.values'])
         assert stages['stormCorridorField.values']['cells']>0
+        assert all(stages[k]['cells']==0 for k in ('post','wetnessField.values',
+            'temperatureColdLoadField.values','runoffPotentialByCell'))
+        assert stages['seasonalityField.values']['cells']>0
         u,v = pair('phase')
         fields = [t['g'] for t in pair('capture')]
         def route(g):
@@ -132,7 +138,9 @@ def compare(folder,x,y):
             before,after = signals(u),signals(v)
             assert all(len(signals(t))==len(t[pkg]["regionalProfiles"]) for t in (u,v))
             changed = sorted(k for k in before.keys()&after.keys() if before[k]!=after[k])
-            stages[pkg] = dict(common=len(before.keys()&after.keys()),added=sorted(after.keys()-before.keys()),removed=sorted(before.keys()-after.keys()),changed=len(changed),example=None if not changed else
+            stages[pkg] = dict(common=len(before.keys()&after.keys()),
+                added=sorted(after.keys()-before.keys()),removed=sorted(before.keys()-after.keys()),
+                changed=len(changed),example=None if not changed else
                 [changed[0],before[changed[0]],after[changed[0]]],
                 synthesis={k:[r['value'] if 'value' in r else r['summary']['mean']
                               for r in (v1,v[pkg]['synthesized'][k])] for k,v1 in u[pkg]['synthesized'].items()})
@@ -149,6 +157,12 @@ def summary(folder):
         x,y = get('field')
         change = {k:delta(x[k],y[k]) for k in ('q','B','bed','rise','support','pre')}
         assert change['bed']['cells']>0
+        for row in (a,b):
+            assert row['renamed'] and row['restored']
+            assert row['doubleWater']['level'] > row['pre']['level']
+            for v in ('pre','bed','doubleWater'):
+                assert abs(row[v].get('error',row[v].get('water')))<1e-10
+                assert row[v]['load']<1e-10
         change['shore'] = int(np.count_nonzero((np.array(x['pre'])>0)!=(np.array(y['pre'])>0)))
         pairs.append(dict(base=a,slip=b,change=change,integrated=full(folder,SLIP,i)))
     for name in ['natural','result','evidence','maps','proof']:
