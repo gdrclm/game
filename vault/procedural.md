@@ -35,4 +35,4 @@
 - `docs/context/review/humidity/audit.py` · possible(source) отделяет угловой промах от ограничения дальности. read и report формируют группы и разности.
 - `docs/context/review/humidity/test.sh` проверяет сохранённые показания без генерации. Журнал и обе CSV сверяются побайтно.
 
-[Активный Goal B → C → D](../docs/context/06_A2_L_WATER_CYCLE_GOAL.md) — утверждён. Начать с передачи единичной порции между соседями; далее [[climate]].
+[[water_cycle|Лаборатория B → C → D]] · [Результат](../docs/context/FOUNDATION_WATER_CYCLE.md). Четыре входа L, 12 сезонов, два строгих экспорта. В игру не перенесено.

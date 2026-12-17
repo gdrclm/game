@@ -5,6 +5,7 @@
 
 ## Куда идти по задаче
 
+- Перенос пара, осадки, снег и возврат стока — [[climate]] → [[procedural]] → [[water_cycle]].
 - Запрет диагонального шага, лимиты маршрута — [[code/js/pathfinding|правила шага и поиск пути]].
 - Маршрут игрока — [[code/js/input|планирование по вводу]] → [[code/js/pathfinding|поиск и проверка шага]] → [[code/js/movement|исполнение движения]].
 - Сохранения — [[code/js/state/save-load|чтение и запись]] и [[code/js/state/game-state-schema|схема]].

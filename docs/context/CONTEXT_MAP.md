@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Водный цикл B → C → D](FOUNDATION_WATER_CYCLE.md) · [Код и повтор](review/water-cycle/README.md) · [Шкала](review/water-cycle/SCALE.md) · [Карты запасов](review/water-cycle/water.png) · [Проекция](review/water-cycle/projection.png) · [Передача до Phase 2](review/water-cycle/evidence/integration.json)
+
 [Диагностика переноса влаги](FOUNDATION_HUMIDITY_TRANSPORT.md) · [Карта](review/humidity/coverage.png) · [Журнал показаний](review/humidity/journal.json) · [Повтор](review/humidity/README.md)
 
 [Результаты 06-A2-L](FOUNDATION_PROCEDURAL_ANCESTRY.md) · [Журналы и запуск](review/procedural/README.md) · [Атлас](review/procedural/atlas.pdf) · [Карта Obsidian](../../vault/procedural.md)
