@@ -38,21 +38,24 @@ def project(a,u,v,dx,wrap=False):
     if wrap:
         x[:,0]=x[:,-1]=(fx[:,0]+fx[:,-1])/2
     rawx,rawy=x.copy(),y.copy()
-    rhs=divergence(x,y)
     # Graph Laplacian B Bᵀ. Each independent interior edge occurs exactly once.
     def eig(n,k=1):
         return 4*np.sin(np.pi*k*np.arange(n)/(2*n))**2
     lam=eig(h)[:,None]+eig(w,2 if wrap else 1)
     lam[0,0]=1
     fwd,back=(fft.fft,fft.ifft) if wrap else (fft.dct,fft.idct)
-    modes=fwd(fft.dct(rhs,axis=0,norm='ortho'),axis=1,norm='ortho')
-    modes[0,0]=0
-    phi=fft.idct(back(modes/lam,axis=1,norm='ortho').real,axis=0,norm='ortho')
-    x[:,1:-1]+=np.diff(phi,axis=1)
-    y[1:-1]+=np.diff(phi,axis=0)
-    if wrap:
-        x[:,0]+=phi[:,0]-phi[:,-1]
-        x[:,-1]=x[:,0]
+    # One residual solve restores local precision lost to cancellation
+    # when differencing long-wave potentials on the 256-column grid.
+    for _ in range(2):
+        rhs=divergence(x,y)
+        modes=fwd(fft.dct(rhs,axis=0,norm='ortho'),axis=1,norm='ortho')
+        modes[0,0]=0
+        phi=fft.idct(back(modes/lam,axis=1,norm='ortho').real,axis=0,norm='ortho')
+        x[:,1:-1]+=np.diff(phi,axis=1)
+        y[1:-1]+=np.diff(phi,axis=0)
+        if wrap:
+            x[:,0]+=phi[:,0]-phi[:,-1]
+            x[:,-1]=x[:,0]
     assert not y[[0,-1]].any() and np.array_equal(x[:,0],x[:,-1])
     if not wrap:
         assert not x[:,0].any()

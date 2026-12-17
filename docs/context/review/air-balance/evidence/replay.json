@@ -1,0 +1,226 @@
+[
+ {
+  "seed": 2027808484,
+  "maskHash": "e36bac1f93fafe16f0ccc6a7aebba9d7d1b177f39a45cbe7e3f455c0aaf6572c",
+  "noDemand": 2106,
+  "noDemandWithPrecip": 1939,
+  "noDemandBelow1": 56,
+  "coldMeanP": 750.9930129868868,
+  "coldMeanRH": 0.8069517235219554,
+  "exposure": [
+   {
+    "season": 0,
+    "filmPerGridArea": 40.71696607038057,
+    "openPerGridArea": 1936116.0874331566,
+    "filmHash": "eb2a2bb44aa55200700855db7edfd1a74ee82f977718eef61753cfa8598c8fc8",
+    "openHash": "22a73cde788fc5020fab6aa1d47f016934cd992ad9343b4ebec968c4631c0e70"
+   },
+   {
+    "season": 1,
+    "filmPerGridArea": 47.55610044449254,
+    "openPerGridArea": 1684994.3746131242,
+    "filmHash": "8d663ab56a4769d83c52e976fcf4fbcffa755bc50ac4f5d88c8d23de2753d5db",
+    "openHash": "7b54696f015a5d3c3992ce4bb4850496370aaead7dcf171fb20a7cdf5cfe0f24"
+   },
+   {
+    "season": 2,
+    "filmPerGridArea": 51.97096512645025,
+    "openPerGridArea": 2078512.348469689,
+    "filmHash": "27514c66dc921226d344cdd1d4d4cf858db8f8fa1f0266212b808163f100066a",
+    "openHash": "d29ec165b5dc54d8d16ff59bd8bc19c6d0138a07ebe46ddcd19e48c2bd36b9ba"
+   },
+   {
+    "season": 3,
+    "filmPerGridArea": 57.8080752655402,
+    "openPerGridArea": 1684956.469592343,
+    "filmHash": "4cedbffb01ea55b2d22a54284c5aea362d2544a204660c5f421bcb194527927a",
+    "openHash": "6ca203443c4d09a05a458a3054434fd4fe92ff53ebc3e1a1833b5d36c0efc62a"
+   }
+  ],
+  "receiver": {
+   "shift": {
+    "mean": 11.126646351790633,
+    "top328Mean": 5.632748064101812,
+    "sha": "c660ee7f7d7c7161c250ead1393c629f6f0962c6da2c6837bcc5bd479a7687c4"
+   },
+   "fixed": {
+    "mean": 230.54076898618987,
+    "top328Mean": 14190.60031302782,
+    "sha": "b016905c9743ffdd887327570678f9b5ae97cff84f9793cfc35a20fd66ced18a"
+   },
+   "noHeight": {
+    "mean": 2.069598989227912,
+    "top328Mean": 0.0,
+    "sha": "55eb3e48f116db7616e81f732e106bc9ac55904775bb1aac86653f6b4c9cdaaf"
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "maskHash": "b8f35dfd54af95c784fa4b2a813b1609fd8ce2343c7cfedc99fa387b501e6607",
+  "noDemand": 1871,
+  "noDemandWithPrecip": 1810,
+  "noDemandBelow1": 30,
+  "coldMeanP": 603.342488729165,
+  "coldMeanRH": 0.8247766843857126,
+  "exposure": [
+   {
+    "season": 0,
+    "filmPerGridArea": 24.0271709228703,
+    "openPerGridArea": 1875726.446625162,
+    "filmHash": "72dd7e62a69fa476fb2606fcbf8106d45563d2830cc417adf5d0c0ff306818c8",
+    "openHash": "bb341ed2c0a2dc4bdccc43afa741e19773302197509b25aa20d293ac8da0f787"
+   },
+   {
+    "season": 1,
+    "filmPerGridArea": 23.47374289640164,
+    "openPerGridArea": 1650252.0674033281,
+    "filmHash": "d596a92c3d8f09a2f4013b4b568a113c3d4066c834667912a068c8757d8ad1b3",
+    "openHash": "6e7c4a4c81b66ebd2c6d9cbca350be295204a75f30a4e5af5c3a525cfe702a76"
+   },
+   {
+    "season": 2,
+    "filmPerGridArea": 20.194534106603797,
+    "openPerGridArea": 1849972.582089377,
+    "filmHash": "2224cf51cc2deea1670fa8ddf1193e191c643c46424124a0c0a19df540a8907a",
+    "openHash": "bc0ff10f65d414ab9a3f5d1fe8ddbc6a3382faa95a6f48facb1ba559ddbb3ee8"
+   },
+   {
+    "season": 3,
+    "filmPerGridArea": 26.67802247304526,
+    "openPerGridArea": 1650222.8347414108,
+    "filmHash": "f7e80d3fa5295f377396607e6ded95fd6894aec8f74a3bd0260760b81c8c5243",
+    "openHash": "be8e0a6f721f19ba1f938ec28662fb89684412698e6979680389edaa07aa7266"
+   }
+  ],
+  "receiver": {
+   "shift": {
+    "mean": 12.03510270390793,
+    "top328Mean": 6.60073095993535,
+    "sha": "a26cdbcca1652d21560a06f473ac5ec5564a8ef120a713824ebed74f92f15c69"
+   },
+   "fixed": {
+    "mean": 203.28889113890807,
+    "top328Mean": 13613.224675544529,
+    "sha": "b142ef56ac76b616717668a5b6d39e6430869e81a4248e254b3f93323f079c25"
+   },
+   "noHeight": {
+    "mean": 22.782938096071817,
+    "top328Mean": 27.133940345551842,
+    "sha": "1d3f7276de695112437ab3f398d8ae4a27594541ec75fba507e3d221ae3446e0"
+   }
+  }
+ },
+ {
+  "seed": 1541067307,
+  "maskHash": "88e5ec1ec1df46632ef1e6621df380c5adc652c28c93260e9dc60625797e2bd7",
+  "noDemand": 2097,
+  "noDemandWithPrecip": 2094,
+  "noDemandBelow1": 19,
+  "coldMeanP": 371.1007835759442,
+  "coldMeanRH": 0.7869185486142999,
+  "exposure": [
+   {
+    "season": 0,
+    "filmPerGridArea": 37.06065492048319,
+    "openPerGridArea": 2177044.355079879,
+    "filmHash": "87dd0604a687ce8ac077ef998a72749020be87231aa5cfee7f94f412051a9c81",
+    "openHash": "fd827d122384de5367c000522f8a08dbcb6aa44b766534a98bd0a22099db2d3b"
+   },
+   {
+    "season": 1,
+    "filmPerGridArea": 43.5190616274988,
+    "openPerGridArea": 2043466.4252547629,
+    "filmHash": "e79bb2f97d50d4b0ff6dd4ff5fe369c1373959bdbb423ab2d72b78a03dcbdc0d",
+    "openHash": "119e8556fd0808ddadbdbfba7cc6f69c3480efe0a7c5790b1fba0fd881938cf6"
+   },
+   {
+    "season": 2,
+    "filmPerGridArea": 38.68526822598396,
+    "openPerGridArea": 2337134.1352587594,
+    "filmHash": "be0955c7ce060a9b23533ec2f4e17ded1d483514587746817c89364856180704",
+    "openHash": "45ab6567c3e9a4774a3f81ece1f3edc677247f540cebbe5a6284a2f73526bf82"
+   },
+   {
+    "season": 3,
+    "filmPerGridArea": 50.84088432878512,
+    "openPerGridArea": 2043442.807457955,
+    "filmHash": "c37d8462a7e276974c5b283f2938acb015616a1c0b825f3d0035d7f76cbfafec",
+    "openHash": "4799e11c7160825121e2b9f7cb26d2962ffba757df68ee02c975424733ce39a1"
+   }
+  ],
+  "receiver": {
+   "shift": {
+    "mean": 10.22275270129578,
+    "top328Mean": 9.47487141957323,
+    "sha": "31bf035a1d058561bddde85089ddc00dbe3bc5803dac3e3b639bd3ce24e1ab6a"
+   },
+   "fixed": {
+    "mean": 191.10614519209534,
+    "top328Mean": 12313.5527251297,
+    "sha": "afb4f48af893c7b5a4260bdd4aaa63c765ccec163a356cf13c488e53bdf5e555"
+   },
+   "noHeight": {
+    "mean": 9.903997744115674,
+    "top328Mean": 0.0,
+    "sha": "1cfc1c7cca437fc87b3b36c006ffd8c1bd5b52e7ad7ca528e907199df03a6c31"
+   }
+  }
+ },
+ {
+  "seed": 2027109451,
+  "maskHash": "7b0f2a18b7966c142462c333e6c55372a97eb8494bd1be0649b8319111cc1efc",
+  "noDemand": 1907,
+  "noDemandWithPrecip": 1716,
+  "noDemandBelow1": 23,
+  "coldMeanP": 609.111062220232,
+  "coldMeanRH": 0.7701381581050668,
+  "exposure": [
+   {
+    "season": 0,
+    "filmPerGridArea": 54.74731280474363,
+    "openPerGridArea": 1894895.8461918875,
+    "filmHash": "330f683c920ff47cdf16982e6d0fc4b80638d837e9e9af380b6172e176279641",
+    "openHash": "8eebb4213a6d5a6bed20c85e2681e6f49bf98bd3ba775619f9970ddb4c4f80fd"
+   },
+   {
+    "season": 1,
+    "filmPerGridArea": 62.086322356475435,
+    "openPerGridArea": 1707583.6356004574,
+    "filmHash": "825e4deb41652abdeab053d75066ed82572043164a1be2896884b13d0415ccf2",
+    "openHash": "6977173587c17abef6c2da1b9f94715247fcec0f6b16b1489da581b3e8191b2d"
+   },
+   {
+    "season": 2,
+    "filmPerGridArea": 65.16517176626502,
+    "openPerGridArea": 2061180.240659474,
+    "filmHash": "8fb55b970adbf5dae0ea0ab2335f908761c5bd0aa81cc9c07da25af81c953974",
+    "openHash": "451433e17c95a49459092ced76a4f1f60a91415ef251ca1981a9a514c5531c3c"
+   },
+   {
+    "season": 3,
+    "filmPerGridArea": 73.95543971214116,
+    "openPerGridArea": 1707547.587621573,
+    "filmHash": "4436b588df101c944235e33d76a5b8088c3b44077c33085c6e65944b29d9998e",
+    "openHash": "8a6218081d6e3e68294d3f920e9803e193a7d4ed29c31a89b408c852b7701299"
+   }
+  ],
+  "receiver": {
+   "shift": {
+    "mean": 10.6076895342939,
+    "top328Mean": 6.743218838506449,
+    "sha": "d352cab73cf10bdc36fbf2493c09818cabf0022bc42015fd50facfd996be2a4a"
+   },
+   "fixed": {
+    "mean": 226.32956594617195,
+    "top328Mean": 14174.309347665489,
+    "sha": "ffbfaaad2a7bb6dcb152a96d0b43cb7969dfa0ab7e9314383a9ae57e8e09979c"
+   },
+   "noHeight": {
+    "mean": 7.716611099656943,
+    "top328Mean": 0.0,
+    "sha": "1541c9ac63bbc748ad11f5df75656d4bc328b6f8e57165dd021aa318bed38ba1"
+   }
+  }
+ }
+]
