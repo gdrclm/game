@@ -1,5 +1,7 @@
 # 06-A2-L · причинный водный цикл
 
+**Активный Goal:** [вертикальный обмен и физический интерфейс](../docs/context/06_A2_L_VERTICAL_EXCHANGE_GOAL.md). Начать с `review/air-balance/evidence/diagnose.json` (первый вход) и раздела «Проверка оставшегося механизма» FOUNDATION_AIR_BALANCE.md.
+
 [Баланс воздуха](../docs/context/FOUNDATION_AIR_BALANCE.md) проверен изолированно. [Команды](../docs/context/review/air-balance/README.md) · [Карты](../docs/context/review/air-balance/rain.png).
 
 ## Согласованный перенос и холод
