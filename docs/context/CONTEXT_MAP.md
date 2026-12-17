@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Баланс воздуха и холодное хранение](FOUNDATION_AIR_BALANCE.md) · [Код и воспроизведение](review/air-balance/README.md) · [Осадки](review/air-balance/rain.png) · [Холод](review/air-balance/cold.png) · [Ограниченное вмешательство](review/air-balance/evidence/integration.json)
+
 [Водный цикл B → C → D](FOUNDATION_WATER_CYCLE.md) · [Код и повтор](review/water-cycle/README.md) · [Шкала](review/water-cycle/SCALE.md) · [Карты запасов](review/water-cycle/water.png) · [Проекция](review/water-cycle/projection.png) · [Передача до Phase 2](review/water-cycle/evidence/integration.json)
 
 [Диагностика переноса влаги](FOUNDATION_HUMIDITY_TRANSPORT.md) · [Карта](review/humidity/coverage.png) · [Журнал показаний](review/humidity/journal.json) · [Повтор](review/humidity/README.md)
