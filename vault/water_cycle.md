@@ -1,5 +1,7 @@
 # 06-A2-L · причинный водный цикл
 
+**Активный Goal:** [баланс воздуха и холодные запасы](../docs/context/06_A2_L_AIR_BALANCE_GOAL.md). Начать с `docs/context/review/water-cycle/convergence.py`.
+
 [[00_INDEX]] · [[climate]] · [[procedural]] · [[phase2]]
 [Цель](../docs/context/06_A2_L_WATER_CYCLE_GOAL.md) · [Результат](../docs/context/FOUNDATION_WATER_CYCLE.md) · [Повтор](../docs/context/review/water-cycle/README.md)
 
