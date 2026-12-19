@@ -1,0 +1,138 @@
+[
+ {
+  "seed": 2027808484,
+  "regional": {
+   "originX": 60,
+   "originY": 0,
+   "subdivision": 8,
+   "width": 609,
+   "height": 553
+  },
+  "equalAreaKm2": 15565.93237029383,
+  "geographicNorthSouthOverDX": 1.2533141373155001,
+  "geographicPolarEastWestOverDX": 0.0153800924201012,
+  "areaInCells": 32768.0,
+  "crossSeamDrainage": 0,
+  "drainageEdges": 7220,
+  "marineSteps": 3694,
+  "fineSteps": 3512,
+  "shoreMismatch": 3,
+  "edgeTemperatureJumpK": 15.342806983471007,
+  "wallAndCylinderKgPerSec": [
+   {
+    "net": 0.0,
+    "gross": 0.0,
+    "northSouth": 0,
+    "relativeBudget": 0.0
+   },
+   {
+    "net": -94565750001.91432,
+    "gross": 520535548881.9567,
+    "northSouth": 0,
+    "relativeBudget": 0.0
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "regional": {
+   "originX": 0,
+   "originY": 0,
+   "subdivision": 8,
+   "width": 705,
+   "height": 377
+  },
+  "equalAreaKm2": 15565.93237029383,
+  "geographicNorthSouthOverDX": 1.2533141373155001,
+  "geographicPolarEastWestOverDX": 0.0153800924201012,
+  "areaInCells": 32768.0,
+  "crossSeamDrainage": 0,
+  "drainageEdges": 6387,
+  "marineSteps": 4015,
+  "fineSteps": 3078,
+  "shoreMismatch": 4,
+  "edgeTemperatureJumpK": 20.159392508364647,
+  "wallAndCylinderKgPerSec": [
+   {
+    "net": 0.0,
+    "gross": 0.0,
+    "northSouth": 0,
+    "relativeBudget": 1.873037757500719e-16
+   },
+   {
+    "net": -98748685371.41669,
+    "gross": 559524109317.8033,
+    "northSouth": 0,
+    "relativeBudget": 1.873037757500719e-16
+   }
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "regional": {
+   "originX": 6,
+   "originY": 64,
+   "subdivision": 8,
+   "width": 865,
+   "height": 505
+  },
+  "equalAreaKm2": 15565.93237029383,
+  "geographicNorthSouthOverDX": 1.2533141373155001,
+  "geographicPolarEastWestOverDX": 0.0153800924201012,
+  "areaInCells": 32768.0,
+  "crossSeamDrainage": 0,
+  "drainageEdges": 6863,
+  "marineSteps": 8220,
+  "fineSteps": 7250,
+  "shoreMismatch": 2,
+  "edgeTemperatureJumpK": 7.480983589674736,
+  "wallAndCylinderKgPerSec": [
+   {
+    "net": 0.0,
+    "gross": 0.0,
+    "northSouth": 0,
+    "relativeBudget": 0.0
+   },
+   {
+    "net": -98338240646.09349,
+    "gross": 500807195916.5228,
+    "northSouth": 0,
+    "relativeBudget": 0.0
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "regional": {
+   "originX": 136,
+   "originY": 0,
+   "subdivision": 8,
+   "width": 601,
+   "height": 481
+  },
+  "equalAreaKm2": 15565.93237029383,
+  "geographicNorthSouthOverDX": 1.2533141373155001,
+  "geographicPolarEastWestOverDX": 0.0153800924201012,
+  "areaInCells": 32768.0,
+  "crossSeamDrainage": 0,
+  "drainageEdges": 7584,
+  "marineSteps": 1430,
+  "fineSteps": 1430,
+  "shoreMismatch": 6,
+  "edgeTemperatureJumpK": 14.10170274925639,
+  "wallAndCylinderKgPerSec": [
+   {
+    "net": 0.0,
+    "gross": 0.0,
+    "northSouth": 0,
+    "relativeBudget": -2.0779423147133583e-16
+   },
+   {
+    "net": -92884604505.17728,
+    "gross": 529388811483.9681,
+    "northSouth": 0,
+    "relativeBudget": -2.0779423147133583e-16
+   }
+  ]
+ }
+]
