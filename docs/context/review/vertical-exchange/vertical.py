@@ -47,6 +47,9 @@ class Layers(State):
     # 'vapor' inherited from State here denotes only the lower box.
     upper: np.ndarray
 
+    def clone(self):
+        return Layers(*(v.copy() for v in vars(self).values()))
+
     @classmethod
     def split(cls,s,b):
         return cls(s.vapor*b,s.liquid.copy(),s.snow.copy(),s.land.copy(),s.stream.copy(),s.vapor*(1-b))
@@ -105,6 +108,7 @@ def integrate(s,g,c,b,n,tau):
     src=g.donor
     decay=-np.expm1(-dt/g.tau)
     p,e,solid,melt,rh,ret,run=[np.zeros_like(s.vapor) for _ in range(7)]
+    occupancy=np.zeros_like(s.vapor)
     worst=0.
     for _ in range(n):
         demand=np.maximum(c.capacity-(s.vapor+s.upper),0)*frac
@@ -119,6 +123,7 @@ def integrate(s,g,c,b,n,tau):
         s.snow+=snow
         released=np.minimum(thaw,s.snow)
         s.snow-=released
+        occupancy+=s.snow>0
         fluid=fall-snow+released
         s.liquid+=area*fluid
         s.land+=(1-area)*fluid
@@ -143,4 +148,5 @@ def integrate(s,g,c,b,n,tau):
         run.ravel()[src]+=send
         worst=max(worst,abs(s.check(total)))
     return dict(precip=p,rain=p-solid,snowfall=solid,evap=e,melt=melt,rh=rh/n,
+                snowDays=occupancy/n*90,
                 returned=ret,runoff=run,demand=c.potential*warm*90*DAY),worst
