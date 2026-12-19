@@ -1,0 +1,67 @@
+{
+ "version": "06a2l.physical-climate.v1",
+ "checkpoint": {
+  "identity": {
+   "model": "pressure-fractions.v1",
+   "width": 2,
+   "height": 1,
+   "dx": 3,
+   "steps": 360,
+   "seed": 1,
+   "tau": 1000,
+   "year": 3,
+   "boundary": "wall",
+   "streams": "d5a08b6893ecd1aa8b2a2b00f57d6192d9b4bcb8e9938e5e106653d3ec720f5d",
+   "terrain": "84088805e145b555f349c164a7cfdcf13981e0affcba4393aaa78ae40f320f4e",
+   "source": "41cf6794ba4200b839c53531555f0f3998df4cbb01a4d5cb0b94e3ca5e23947d",
+   "flux": "a2e10207c7be30e1d07b0b7e353ecc1a1364f39057e1acedd3f76c5d2ceed180",
+   "start": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa",
+   "end": "361e48d0308f20e32dba5fb56328baf18d72ef0ccb43b84f5c262d2a6a1fc6c8"
+  },
+  "sha256": "292d1d8ab9f0e94a06af238b84891c60958daa0f3679d1c9da2f0f5a874cddc8"
+ },
+ "interventions": {
+  "saturation": [
+   "atmosphere",
+   "storms"
+  ],
+  "rain": [
+   "dryness",
+   "rhythm",
+   "storms"
+  ],
+  "snowfall": [
+   "rhythm",
+   "storms"
+  ],
+  "snow": [
+   "rhythm"
+  ],
+  "film": [
+   "dryness",
+   "hydrology"
+  ],
+  "open": [
+   "hydrology"
+  ],
+  "melt": [
+   "hydrology",
+   "rhythm"
+  ],
+  "runoff": [
+   "hydrology"
+  ],
+  "demand": [
+   "dryness"
+  ],
+  "evap": [
+   "dryness"
+  ],
+  "snowDays": [
+   "rhythm"
+  ],
+  "wetFraction": [
+   "hydrology"
+  ]
+ }
+}
