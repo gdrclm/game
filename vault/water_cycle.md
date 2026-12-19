@@ -1,6 +1,16 @@
 # 06-A2-L · причинный водный цикл
 
-**Активный Goal:** [вертикальный обмен и физический интерфейс](../docs/context/06_A2_L_VERTICAL_EXCHANGE_GOAL.md). Начать с `review/air-balance/evidence/diagnose.json` (первый вход) и раздела «Проверка оставшегося механизма» FOUNDATION_AIR_BALANCE.md.
+[Вертикальный обмен A–D](../docs/context/FOUNDATION_VERTICAL_EXCHANGE.md) проверен на четырёх входах L. [Запуск](../docs/context/review/vertical-exchange/README.md) · [решения до внедрения](../docs/context/AUTHOR_REVIEW_QUEUE.md). Основная версия неизменна.
+
+## Два слоя и физические наблюдения
+
+- Каталог `docs/context/review/vertical-exchange/`. Быстрые тесты — `bash docs/context/review/vertical-exchange/check.sh`.
+- `pin.py` · section восстанавливает поперечник 2027808484. `local.py` · measured сравнивает времена на фиксированном потоке.
+- `vertical.py` · lower_fraction делит вместимость. Exchange.advance переносит два запаса пара. integrate наследует шесть запасов.
+- `topology.py` · inspect проверяет грани, дренаж и морские пути. Шов X остаётся опытом.
+- `worlds_lab.py` · run считает 12 сезонов. `publish.py` выпускает проверенные байты. `check_seasons.py` сверяет повтор.
+- `interface.cjs` · validate, aggregate и inputs разделяют 12 полей, пропуски и покрытие. [Семантика](../docs/context/review/vertical-exchange/C.md).
+- `handoff.cjs` · coverage и attach доставляют наблюдения к вызовам [[phase2]]. `audit.py` проверяет прежние пакеты. Новых игровых баллов нет.
 
 [Баланс воздуха](../docs/context/FOUNDATION_AIR_BALANCE.md) проверен изолированно. [Команды](../docs/context/review/air-balance/README.md) · [Карты](../docs/context/review/air-balance/rain.png).
 
@@ -10,7 +20,7 @@
 - `docs/context/review/air-balance/controls.py` · slab, plane, ridge и storage проверяют границы применимости. Быстрый запуск — `bash docs/context/review/air-balance/check.sh`.
 - `docs/context/review/air-balance/experiment.py` · run считает четыре режима. [Диагностика](../docs/context/review/air-balance/diagnose.py) измеряет внутренние пики.
 - `docs/context/review/air-balance/partial.cjs` меняет два поля только при положительном спросе. [Сопоставление](../docs/context/review/air-balance/compare.py) проверяет передачу до [[phase2]].
-- Граница продолжения — физическое обоснование времени вертикального обмена и решение о потребителях холода. Не выводить доступность жидкости из массы снега.
+- Снег не является доступной жидкостью. Рост запаса при конечном времени обмена сохраняется.
 
 [[00_INDEX]] · [[climate]] · [[procedural]] · [[phase2]]
 [Цель](../docs/context/06_A2_L_WATER_CYCLE_GOAL.md) · [Результат](../docs/context/FOUNDATION_WATER_CYCLE.md) · [Повтор](../docs/context/review/water-cycle/README.md)

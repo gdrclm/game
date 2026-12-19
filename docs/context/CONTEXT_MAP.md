@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Вертикальный обмен A–D](FOUNDATION_VERTICAL_EXCHANGE.md) · [Код и проверка](review/vertical-exchange/README.md) · [Топология](review/vertical-exchange/B.md) · [Наблюдения](review/vertical-exchange/C.md) · [Решения](AUTHOR_REVIEW_QUEUE.md)
+
 [Баланс воздуха и холодное хранение](FOUNDATION_AIR_BALANCE.md) · [Код и воспроизведение](review/air-balance/README.md) · [Осадки](review/air-balance/rain.png) · [Холод](review/air-balance/cold.png) · [Ограниченное вмешательство](review/air-balance/evidence/integration.json)
 
 [Водный цикл B → C → D](FOUNDATION_WATER_CYCLE.md) · [Код и повтор](review/water-cycle/README.md) · [Шкала](review/water-cycle/SCALE.md) · [Карты запасов](review/water-cycle/water.png) · [Проекция](review/water-cycle/projection.png) · [Передача до Phase 2](review/water-cycle/evidence/integration.json)
