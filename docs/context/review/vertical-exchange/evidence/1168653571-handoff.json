@@ -1,0 +1,511 @@
+{
+ "checkpoint": {
+  "identity": {
+   "model": "pressure-fractions.v1",
+   "width": 256,
+   "height": 128,
+   "dx": 124763.50576307894,
+   "year": 3,
+   "tau": 1000,
+   "steps": 657,
+   "boundary": "wall",
+   "seed": 1168653571,
+   "source": "8691b169f31cfafaa10aaeeef1496edb9222b3b446fe2d80316eb8e21fd7be2d",
+   "terrain": "b7f59bb359be8806b720a08c1aa6edf362af6694481723c08a37a5c35c54fbf8",
+   "flux": "a1cea43e2fdc4b594babf61e9b10d4f070274f2b6918824e3ca7669ce338dfd5",
+   "start": "8dfd37df42966066490667229219311da22ab54135491891fbd6e58605661a4c",
+   "end": "0723a2c8113a2c720dc5f3da44b07901851fd54c0fa290072ec5eaedc2919a4b",
+   "streams": "ce65a2c02f64b0a5cfde4048ac1117424e11056ccccf00d54ea1748ae6ab4c26"
+  },
+  "sha256": "0e5d5e1347049924bf239fb0bfb4e12de58500838c11821e30416dcaafe1ee7c"
+ },
+ "builds": 2,
+ "visits": {
+  "atmosphere": 119616,
+  "dryness": 119616,
+  "hydrology": 3600,
+  "rhythm": 89712,
+  "storms": 89712
+ },
+ "archive": {
+  "phase0": "bb3b6a0121793b6b922c47681e097ab29134e8e66de20a23ab79c3aa26e9c8d2",
+  "phase1": "e9fbe33c89d1c09f786d38426ab86a480f283892ecd016f7b484c088e43fbc77",
+  "phase2": "d5be5f074ae7980a07537f70f8eac311678869f56aeea584dedf16543f3dd32a",
+  "pressure": "bded7130d1a9fa11a58948973dddd8f7ca314063944de531915bb0108aefcbb4",
+  "rhythm": "747399a0b7b729aabaf597f6432bb09723141eabd95b0d9026e74963a1922a4f",
+  "report": "3719c68a4a050cc493895c97468e23a3f163f4fc7e69dd1ed7b4365db17d28d6",
+  "status": "pass"
+ },
+ "channels": {
+  "atmosphere": {
+   "count": 623,
+   "unmeasured": 3,
+   "records": "923b00735020b2de277f6a60343c01cbdf1c274b298e69283a8ac49f95de49a0",
+   "digest": "d8ace5e401f05774816fc3c0913e2fe0ec9e539eb283b328619b3be7da11a3af",
+   "example": {
+    "membership": "3ab04b6bb15ffbf5a45163e3c39f2aa3a0d7d6446863c1cbe0f62d16f6a2105d",
+    "cells": 22,
+    "periods": [
+     {
+      "saturation": {
+       "value": 0.5126144387345264,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "saturation": {
+       "value": 0.1856822103555813,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "saturation": {
+       "value": 0.7660874937897458,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "saturation": {
+       "value": 0.5536910018160189,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     }
+    ],
+    "score": null,
+    "reason": "no approved score transfer"
+   }
+  },
+  "dryness": {
+   "count": 623,
+   "unmeasured": 3,
+   "records": "923b00735020b2de277f6a60343c01cbdf1c274b298e69283a8ac49f95de49a0",
+   "digest": "f638d68219115768994cc9cae8a839d51b40572b8f223ec8124f37286c3955ea",
+   "example": {
+    "membership": "3ab04b6bb15ffbf5a45163e3c39f2aa3a0d7d6446863c1cbe0f62d16f6a2105d",
+    "cells": 22,
+    "periods": [
+     {
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "demand": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "evap": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "film": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "demand": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "evap": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "film": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "demand": {
+       "value": 352.93023902731755,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "evap": {
+       "value": 8.694835556152793,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "film": {
+       "value": 193.0894066542416,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "demand": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "evap": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "film": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     }
+    ],
+    "score": null,
+    "reason": "no approved score transfer"
+   }
+  },
+  "hydrology": {
+   "count": 15,
+   "unmeasured": 0,
+   "records": "c932e5addea0b277a5efeed96d7a124a74786354716d87596a3fb9df4d1831be",
+   "digest": "a9b25512f1cbc7d72a8e9913b4a66a89277b251f132e4dd79d8f29701259526d",
+   "example": {
+    "membership": "b24ae5ae0c640b51de80bac0b38b6c563b9bb7a2347ace130e3647f8ca021b7d",
+    "cells": 1988,
+    "periods": [
+     {
+      "film": {
+       "value": 93.33368336981508,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "open": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "runoff": {
+       "value": 126.85738981305566,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "wetFraction": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      }
+     },
+     {
+      "film": {
+       "value": 105.72131672132079,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "open": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 1.2074752329614036,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "runoff": {
+       "value": 139.92449242198197,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "wetFraction": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      }
+     },
+     {
+      "film": {
+       "value": 123.68257535850157,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "open": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 5.8874430559339,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "runoff": {
+       "value": 218.3001183076933,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "wetFraction": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      }
+     },
+     {
+      "film": {
+       "value": 130.037709277409,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "open": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 0.3539101810676094,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "runoff": {
+       "value": 144.2773821735697,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      },
+      "wetFraction": {
+       "value": 0,
+       "validArea": 30945073552144.137,
+       "status": "observed"
+      }
+     }
+    ],
+    "score": null,
+    "reason": "no approved score transfer"
+   }
+  },
+  "rhythm": {
+   "count": 623,
+   "unmeasured": 3,
+   "records": "923b00735020b2de277f6a60343c01cbdf1c274b298e69283a8ac49f95de49a0",
+   "digest": "f601fe745f9238554544fa7b9173ff138d7294942db800d2e8d08d9b438fbd24",
+   "example": {
+    "membership": "3ab04b6bb15ffbf5a45163e3c39f2aa3a0d7d6446863c1cbe0f62d16f6a2105d",
+    "cells": 22,
+    "periods": [
+     {
+      "snow": {
+       "value": 10.12859947735112,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowDays": {
+       "value": 90,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "snow": {
+       "value": 10.12859947735112,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowDays": {
+       "value": 90,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "snow": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowDays": {
+       "value": 0.5977584059775839,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 10.12859947735112,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "snow": {
+       "value": 10.12859947735112,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowDays": {
+       "value": 90,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 10.12859947735112,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "melt": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     }
+    ],
+    "score": null,
+    "reason": "no approved score transfer"
+   }
+  },
+  "storms": {
+   "count": 623,
+   "unmeasured": 3,
+   "records": "923b00735020b2de277f6a60343c01cbdf1c274b298e69283a8ac49f95de49a0",
+   "digest": "8d15e7696603360a520ce2e3231240e698fe6cef3bf8d0210a45197afc4e6355",
+   "example": {
+    "membership": "3ab04b6bb15ffbf5a45163e3c39f2aa3a0d7d6446863c1cbe0f62d16f6a2105d",
+    "cells": 22,
+    "periods": [
+     {
+      "saturation": {
+       "value": 0.5126144387345264,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "saturation": {
+       "value": 0.1856822103555813,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "saturation": {
+       "value": 0.7660874937897458,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     },
+     {
+      "saturation": {
+       "value": 0.5536910018160189,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "rain": {
+       "value": 0,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      },
+      "snowfall": {
+       "value": 10.12859947735112,
+       "validArea": 342450512146.4643,
+       "status": "observed"
+      }
+     }
+    ],
+    "score": null,
+    "reason": "event cadence unmeasured"
+   }
+  }
+ }
+}

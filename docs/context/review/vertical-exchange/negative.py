@@ -3,9 +3,21 @@ import numpy as np
 from vertical import Exchange,Layers,columns,lower_fraction,integrate,State
 from carrier import project
 from cycle import Terrain
+from publish import round_endpoint
 
 
 def test():
+    unit=np.nextafter(1.,np.inf)
+    values=[1.,unit,0.]
+    packet=dict(seasons=[dict(data=dict(saturation=values))])
+    assert round_endpoint(packet)==1 and values==[1.,1.,0.]
+    values[1]=np.nextafter(unit,np.inf)
+    try:
+        round_endpoint(packet)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('excess beyond rounding')
     z=np.zeros((1,2))
     t=np.ones_like(z)
     a,cols=columns(z,z,t)

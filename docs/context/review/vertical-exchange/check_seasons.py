@@ -2,7 +2,9 @@
 import sys,json
 import numpy as np
 from pathlib import Path
-from pin import BASE,HERE,PAIRS
+from pin import BASE,PAIRS
+from publish import round_endpoint
+from worlds_lab import sha,wire
 
 
 def read(p):
@@ -44,8 +46,12 @@ def check(t,i):
     with np.load(t/'repeat-v'/(seed+'.npz')) as a,np.load(t/'wall-v'/(seed+'.npz')) as b:
         assert a.files==b.files and all(np.array_equal(a[k],b[k]) for k in a)
         assert np.allclose(a['rain']+a['snowfall'],a['precip'])
-    old=read(t/'obs'/(seed+'.json'))
-    out['oneUlp']=sum(x>1 for s in old['seasons'] for x in s['data']['saturation'])
+    raw=(t/'obs'/(seed+'.json')).read_bytes()
+    assert raw==(t/'obs2'/(seed+'.json')).read_bytes()
+    assert sha(raw)==main['checkpoint']['sha256']
+    old=json.loads(raw)
+    out['oneUlp']=round_endpoint(old)
+    assert wire(old)==(t/'published'/(seed+'.json')).read_bytes()
     out['checkpoint']=read(t/'published'/(seed+'-pin.json'))
     return out
 

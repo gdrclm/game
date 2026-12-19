@@ -1,0 +1,108 @@
+[
+ {
+  "seed": 2027808484,
+  "original": "accepted",
+  "eligible": true,
+  "reasons": [],
+  "controlStatus": "accepted",
+  "gameplayMapping": "unapproved",
+  "verticalStrict": "not_run",
+  "historicalReplay": "0ffaaff6eca85e92db0bdc298a15eeca03b9edff5dd9209499203c521d9feef8",
+  "channelDigests": {
+   "atmosphere": "fdbe45debfb3cc1f639aa9cdbf7be39f93e526e0138b35d5f41fead1e75680d8",
+   "dryness": "ce132177c35407f95005c170f061184ad8f83a25d4b1a7aa5d6521a9957a766d",
+   "hydrology": "0412522838fdc0bd0ac02e23f93004c577c81551f9a74df7623cfdd20d774f74",
+   "rhythm": "f417f1b020133576b21a1a6e7552f36055d3048e9e2eafdb220ec5f33ab1454a",
+   "storms": "25a6f3257c66ef3107951af5e3ee2843387a732025cbfe0df001a5812ae5f651"
+  }
+ },
+ {
+  "seed": 1168653571,
+  "original": "retryable_gameplay",
+  "eligible": true,
+  "reasons": [],
+  "controlStatus": "accepted",
+  "gameplayMapping": "unapproved",
+  "verticalStrict": "not_run",
+  "historicalReplay": "b9bb4fa00720c593b8a827259ecad7bbf50a9d76b4c4be65964f42ca030c3ae7",
+  "channelDigests": {
+   "atmosphere": "d8ace5e401f05774816fc3c0913e2fe0ec9e539eb283b328619b3be7da11a3af",
+   "dryness": "f638d68219115768994cc9cae8a839d51b40572b8f223ec8124f37286c3955ea",
+   "hydrology": "a9b25512f1cbc7d72a8e9913b4a66a89277b251f132e4dd79d8f29701259526d",
+   "rhythm": "f601fe745f9238554544fa7b9173ff138d7294942db800d2e8d08d9b438fbd24",
+   "storms": "8d15e7696603360a520ce2e3231240e698fe6cef3bf8d0210a45197afc4e6355"
+  }
+ },
+ {
+  "seed": 1541067307,
+  "original": "geographic",
+  "eligible": false,
+  "reasons": [
+   {
+    "code": "continent_count",
+    "actual": 1,
+    "required": 2,
+    "sources": [
+     "finalRelativeElevationField"
+    ]
+   },
+   {
+    "code": "mountain_system",
+    "actual": 0,
+    "required": 1,
+    "sources": [
+     "mountainSystems"
+    ]
+   }
+  ],
+  "controlStatus": "geographic",
+  "gameplayMapping": "unapproved",
+  "verticalStrict": "not_run",
+  "decision": {
+   "phase": "phase1",
+   "status": "geographic",
+   "verified": true,
+   "missing": [
+    "continents",
+    "mountainSystems"
+   ],
+   "phase2": "not_run"
+  }
+ },
+ {
+  "seed": 2027109451,
+  "original": "geographic",
+  "eligible": false,
+  "reasons": [
+   {
+    "code": "continent_count",
+    "actual": 1,
+    "required": 2,
+    "sources": [
+     "finalRelativeElevationField"
+    ]
+   },
+   {
+    "code": "connected_continental_support",
+    "actual": 0,
+    "required": 2,
+    "sources": [
+     "finalRelativeElevationField",
+     "continentalCrust.sources"
+    ]
+   }
+  ],
+  "controlStatus": "geographic",
+  "gameplayMapping": "unapproved",
+  "verticalStrict": "not_run",
+  "decision": {
+   "phase": "phase1",
+   "status": "geographic",
+   "verified": true,
+   "missing": [
+    "continents"
+   ],
+   "phase2": "not_run"
+  }
+ }
+]
