@@ -1,0 +1,56 @@
+{
+ "version": "06a2m.physical-climate.atlas-1",
+ "synthetic": true,
+ "controls": {
+  "saturation": [
+   "atmosphere",
+   "storms"
+  ],
+  "rain": [
+   "dryness",
+   "rhythm",
+   "storms"
+  ],
+  "snowfall": [
+   "rhythm",
+   "storms"
+  ],
+  "snow": [
+   "rhythm"
+  ],
+  "film": [
+   "dryness",
+   "hydrology"
+  ],
+  "open": [
+   "hydrology"
+  ],
+  "melt": [
+   "hydrology",
+   "rhythm"
+  ],
+  "runoff": [
+   "hydrology"
+  ],
+  "demand": [
+   "dryness"
+  ],
+  "evap": [
+   "dryness"
+  ],
+  "snowDays": [
+   "rhythm"
+  ],
+  "wetFraction": [
+   "dryness",
+   "hydrology"
+  ]
+ },
+ "fixture": "e43ecc26c7d337fd2db2398a820422e4ee74d496976fd094a3b6a2e4cced29b9",
+ "visits": {
+  "inferClimateSignals": 2,
+  "inferHydrologySignals": 1,
+  "inferSeasonalitySignals": 2,
+  "inferStormCadenceSignals": 2
+ }
+}
