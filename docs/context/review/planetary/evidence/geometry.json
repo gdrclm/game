@@ -1,0 +1,48 @@
+{
+ "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+ "cells": 32768,
+ "faces": 65536,
+ "sharedFaces": 512,
+ "areaM2": 15565932370.29383,
+ "faceLengthM": [
+  78183.93279695461,
+  212474.78333152586
+ ],
+ "lengthChange8": 0.0012054099193319345,
+ "centroidDistanceM": [
+  78790.00953144568,
+  211310.41464272645
+ ],
+ "rotationAbsolute": 5.3290705182007514e-14,
+ "uniformRatioError": 1.7763568394002505e-15,
+ "transfer": [
+  {
+   "where": "north",
+   "donor": 194,
+   "receiver": 61,
+   "fraction": 0.13976451346223784,
+   "routeM": 198324.0474924455
+  },
+  {
+   "where": "south",
+   "donor": 32578,
+   "receiver": 32701,
+   "fraction": 0.12764291237617448,
+   "routeM": 198324.0474924455
+  },
+  {
+   "where": "outer",
+   "donor": 4351,
+   "receiver": 4096,
+   "fraction": 0.23471631720778138,
+   "routeM": 198324.0474924455
+  }
+ ],
+ "projection": {
+  "divergence": 3.414905996574925e-15,
+  "flux": "f8c58a91dc6dc97d134c37d075c6df9237aac15f13dd7568d6349e63551375c1",
+  "grossSeam": 918966183298.5305,
+  "correction": 15240633506.992699,
+  "retained": 722423561075.834
+ }
+}
