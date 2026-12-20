@@ -1,5 +1,7 @@
 # 06-A2-L · причинный водный цикл
 
+**Активный Goal:** [06-A2-M](../docs/context/06_A2_M_PLANETARY_PRECIPITATION_GOAL.md) · общая планетарная топология, конденсат, холодный баланс и раздельные потребители. Начать с A; прежний шов X только контроль.
+
 [Вертикальный обмен A–D](../docs/context/FOUNDATION_VERTICAL_EXCHANGE.md) проверен на четырёх входах L. [Запуск](../docs/context/review/vertical-exchange/README.md) · [решения до внедрения](../docs/context/AUTHOR_REVIEW_QUEUE.md). Основная версия неизменна.
 
 ## Два слоя и физические наблюдения
