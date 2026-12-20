@@ -1,0 +1,44 @@
+{
+ "joined": [
+  {
+   "anchorCell": 8192,
+   "landCells": 820,
+   "continentalCells": 410,
+   "largestContinentalPatchCells": 410
+  }
+ ],
+ "fragmented": {
+  "anchorCell": 8192,
+  "landCells": 820,
+  "continentalCells": 410,
+  "largestContinentalPatchCells": 200
+ },
+ "passage": {
+  "id": "b",
+  "link": "c",
+  "terminals": [
+   16385,
+   16638
+  ],
+  "km": 590.4952200059432,
+  "blockedKm": null,
+  "longerOrCut": true,
+  "blockedWetVertices": 1,
+  "referenceAnchorSpanKm": 198.32404749244552,
+  "dryAtBothAnchors": true
+ },
+ "corner": {
+  "id": "b",
+  "link": "c",
+  "terminals": [
+   1,
+   254
+  ],
+  "km": 198.32404749244552,
+  "blockedKm": 198.32404749244552,
+  "longerOrCut": false,
+  "blockedWetVertices": 1,
+  "referenceAnchorSpanKm": 198.32404749244552,
+  "dryAtBothAnchors": true
+ }
+}

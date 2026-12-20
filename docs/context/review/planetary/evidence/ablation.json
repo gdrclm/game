@@ -1,0 +1,56 @@
+{
+ "seed": 2027808484,
+ "initial": "b44c16b3bd1612a441023a4e5da45b8615291152ca1f53f3fd3eb1f6dc44dea0",
+ "n": 13,
+ "seconds": 6646.153846153846,
+ "experiments": {
+  "L": {
+   "hash": "11126f13b0fe0335769f50d5e9748d1edc63198517a08f8d42440a2b48ad1117",
+   "peak": 100.9191332136268,
+   "oldPeakCell": 100.9191332136268,
+   "mean": 1.6999431144521329,
+   "cloud": 0.0,
+   "falling": 0.0,
+   "error": 1.7846948850724673e-16
+  },
+  "faces": {
+   "hash": "10339caf4d3430b6e80bca1af6615bb595a63c798571f39f53a1a30dd928806a",
+   "peak": 100.20915375052324,
+   "oldPeakCell": 4.833401491119181,
+   "mean": 1.6913224062537577,
+   "cloud": 0.0,
+   "falling": 0.0,
+   "error": 1.7846948850724673e-16,
+   "changeFromPrevious": 0.11306550894952155
+  },
+  "latitude": {
+   "hash": "d05144282c56313c10a336b92a1b3e81cf1be742047b9202f88fad6c69d9a7e0",
+   "peak": 100.22911397242729,
+   "oldPeakCell": 3.137216398281206,
+   "mean": 0.460365925955289,
+   "cloud": 0.0,
+   "falling": 0.0,
+   "error": 0.0,
+   "changeFromPrevious": 0.7368250586646474
+  },
+  "delay": {
+   "hash": "15252f20cddd7accc747dbe6381867f5073d9b658ef2fab0c3fec75cd4dc2fa2",
+   "peak": 93.4342352268267,
+   "oldPeakCell": 2.9934984853234488,
+   "mean": 0.45471339812450995,
+   "cloud": 0.0043481003875154006,
+   "falling": 0.0013044274432638368,
+   "error": 1.7846948850724673e-16,
+   "changeFromPrevious": 0.07207486238389611
+  },
+  "restored": {
+   "hash": "11126f13b0fe0335769f50d5e9748d1edc63198517a08f8d42440a2b48ad1117",
+   "peak": 100.9191332136268,
+   "oldPeakCell": 100.9191332136268,
+   "mean": 1.6999431144521329,
+   "cloud": 0.0,
+   "falling": 0.0,
+   "error": 1.7846948850724673e-16
+  }
+ }
+}
