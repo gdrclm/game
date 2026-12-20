@@ -1,0 +1,312 @@
+{
+ "seed": 2027808484,
+ "control": {
+  "eligible": true,
+  "reasons": []
+ },
+ "criteria": "geography-admission-v2 / inherited structures, M metric",
+ "geographicOnly": true,
+ "eligible": true,
+ "reasons": [],
+ "inheritedOwners": [
+  "mountain_system",
+  "archipelago",
+  "measured_maritime_chokepoint"
+ ],
+ "changedDetourCount": 3,
+ "strictExport": null,
+ "tests": [
+  {
+   "code": "continent_count",
+   "actual": 4,
+   "required": 2
+  },
+  {
+   "code": "connected_continental_support",
+   "actual": 3,
+   "required": 2
+  },
+  {
+   "code": "mountain_system",
+   "actual": 1,
+   "required": 1
+  },
+  {
+   "code": "measured_maritime_chokepoint",
+   "actual": 3,
+   "required": 1
+  },
+  {
+   "code": "archipelago",
+   "actual": 1,
+   "required": 1
+  }
+ ],
+ "minimumLandKm2": 12748498.61127065,
+ "minimumShapeKm2": 3891.4830925734577,
+ "continents": [
+  {
+   "anchorCell": 0,
+   "landCells": 945,
+   "continentalCells": 944,
+   "largestContinentalPatchCells": 944,
+   "km2": 14709806.08992767,
+   "supported": true
+  },
+  {
+   "anchorCell": 123,
+   "landCells": 965,
+   "continentalCells": 128,
+   "largestContinentalPatchCells": 128,
+   "km2": 15021124.737333547,
+   "supported": false
+  },
+  {
+   "anchorCell": 12865,
+   "landCells": 1428,
+   "continentalCells": 1410,
+   "largestContinentalPatchCells": 1410,
+   "km2": 22228151.42477959,
+   "supported": true
+  },
+  {
+   "anchorCell": 13999,
+   "landCells": 849,
+   "continentalCells": 849,
+   "largestContinentalPatchCells": 849,
+   "km2": 13215476.582379462,
+   "supported": true
+  }
+ ],
+ "distinctParents": 2,
+ "regional": {
+  "sourceBodies": 71,
+  "shoreEdges": 4394,
+  "shaped": 63,
+  "inheritedPorts": 71,
+  "inheritedOnLargestSea": 71,
+  "connectedOnLargestSea": 63,
+  "transitOnLargestSea": 8
+ },
+ "measuredWaterKm2": 379262726.11374277,
+ "unresolvedWaterKm2": 0.0,
+ "largestWaterKm2": 379064990.1291014,
+ "drainage": {
+  "edges": 7232,
+  "totalKm": 874014.7323931886,
+  "acrossCharts": 76,
+  "addedAdjacency": 49,
+  "example": [
+   [
+    0,
+    255
+   ],
+   [
+    5,
+    250
+   ],
+   [
+    8,
+    247
+   ]
+  ]
+ },
+ "transport": {
+  "legs": [
+   {
+    "id": "macro_route_001",
+    "endpoints": [
+     20104,
+     21618
+    ],
+    "oldPathKm": 4620.475935948121,
+    "newKm": 4578.50123381512,
+    "addedEdges": 0,
+    "vertices": 29,
+    "digest": "8e985d5427db2207e3df32f16b28fa72127d909a3236ac44bc2afe1308b614a1"
+   },
+   {
+    "id": "macro_route_002",
+    "endpoints": [
+     20104,
+     218480
+    ],
+    "oldPathKm": 4095.4541238014876,
+    "newKm": 4067.332519775996,
+    "addedEdges": 0,
+    "vertices": 262,
+    "digest": "15396964ccc2cd74cbc8ca3910789ac7d4c6e06fbe02a5bc69cf4a2a5fe16440"
+   },
+   {
+    "id": "macro_route_003",
+    "endpoints": [
+     20104,
+     228016
+    ],
+    "oldPathKm": 9078.762090242059,
+    "newKm": 8749.077686123663,
+    "addedEdges": 0,
+    "vertices": 426,
+    "digest": "74a485e27838345b31ae36fc5e67e06ea065ce5b4f0ce458648583a6699b78ad"
+   },
+   {
+    "id": "macro_route_004",
+    "endpoints": [
+     20104,
+     130632
+    ],
+    "oldPathKm": 10888.33508205698,
+    "newKm": 10652.028740518184,
+    "addedEdges": 0,
+    "vertices": 588,
+    "digest": "c99f0374d230ab4f205e83bb8a7e633b24ac375db6a9682080f75d22e1014f80"
+   },
+   {
+    "id": "macro_route_005",
+    "endpoints": [
+     21618,
+     218480
+    ],
+    "oldPathKm": 7287.593444379912,
+    "newKm": 7017.445234455916,
+    "addedEdges": 0,
+    "vertices": 317,
+    "digest": "105e672bc18991f5ffc1fc312f1e938cf85d61280b7be05b84342c7a9a09b37c"
+   },
+   {
+    "id": "macro_route_006",
+    "endpoints": [
+     21618,
+     228016
+    ],
+    "oldPathKm": 5540.933269598018,
+    "newKm": 5421.998779092538,
+    "addedEdges": 0,
+    "vertices": 312,
+    "digest": "68d10a537eb7a8b06404f5bdad6196c50708e32745f301c01b823166d670f4a7"
+   },
+   {
+    "id": "macro_route_007",
+    "endpoints": [
+     21618,
+     130632
+    ],
+    "oldPathKm": 7350.506261412939,
+    "newKm": 7324.949833487085,
+    "addedEdges": 0,
+    "vertices": 474,
+    "digest": "c888a3948d44aa32ef90b5e0a31b0420959028bf5b28df09f017cca68bbf8dc9"
+   },
+   {
+    "id": "macro_route_008",
+    "endpoints": [
+     218480,
+     228016
+    ],
+    "oldPathKm": 9053.566165290036,
+    "newKm": 8968.300628958645,
+    "addedEdges": 0,
+    "vertices": 607,
+    "digest": "12da01ea383846e772f480c49fa2056d57dfca23cc76a57b3b532e12502015c4"
+   },
+   {
+    "id": "macro_route_009",
+    "endpoints": [
+     218480,
+     130632
+    ],
+    "oldPathKm": 10902.35373125301,
+    "newKm": 10637.429005110604,
+    "addedEdges": 1,
+    "vertices": 326,
+    "digest": "f69c3d94e7d28b64d3e81219cc392d7b73e1954481143c30138be05bb526cf1a"
+   },
+   {
+    "id": "macro_route_010",
+    "endpoints": [
+     228016,
+     130632
+    ],
+    "oldPathKm": 4130.574100155331,
+    "newKm": 4063.380756948553,
+    "addedEdges": 0,
+    "vertices": 263,
+    "digest": "ff82dd523e965787dd60cc24636f3318e5792bd5d7b82a2826190bc4edcd91ff"
+   }
+  ],
+  "closures": [
+   {
+    "id": "island_passage_4213_7277",
+    "link": "chk_island_chain_001",
+    "terminals": [
+     130632,
+     228016
+    ],
+    "km": 4063.3807569485516,
+    "blockedKm": 4851.179769039088,
+    "longerOrCut": true,
+    "blockedWetVertices": 148,
+    "referenceAnchorSpanKm": 668.536847701288,
+    "dryAtBothAnchors": true
+   },
+   {
+    "id": "island_passage_7277_cont_02",
+    "link": "chk_island_chain_002",
+    "terminals": [
+     130632,
+     228016
+    ],
+    "km": 4063.3807569485516,
+    "blockedKm": 16132.508705201,
+    "longerOrCut": true,
+    "blockedWetVertices": 232,
+    "referenceAnchorSpanKm": 1158.7906314760053,
+    "dryAtBothAnchors": true
+   },
+   {
+    "id": "regional_passage_197683_197687",
+    "link": "chk_regional_passage_197683_197687",
+    "terminals": [
+     21618,
+     228016
+    ],
+    "km": 5421.998779092538,
+    "blockedKm": 5518.534068373573,
+    "longerOrCut": true,
+    "blockedWetVertices": 3,
+    "referenceAnchorSpanKm": 84.02070210255856,
+    "dryAtBothAnchors": true
+   }
+  ],
+  "waterSeams": [
+   {
+    "edge": [
+     32512,
+     32767
+    ],
+    "km": 198.32404749244552,
+    "zUnit": -0.707021132286137
+   },
+   {
+    "edge": [
+     32792,
+     192
+    ],
+    "km": 198.32404749244552,
+    "zUnit": 0.9998597541438183
+   }
+  ]
+ },
+ "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+ "terrain": "e96c8f5e5720791ea81ed4b51c4f4e970397af1fb30e64396a7ceef2f683eac0",
+ "legacyStatus": "accepted",
+ "previousImport": {
+  "phase0": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+  "phase1": "699cfcd5f72ca8a3928811774df0cc97c120d643783ccc7e92b8d573474a2743",
+  "phase2": "e19127bb3cdffdd659688d92044bfd8043352ea70bb9892d8cfedf65a82dadaf",
+  "pressure": "44f2b331c8af5a54979ddfb7f3ec6164aabc66f2a1021daaa45ad0e40f52d4c6",
+  "rhythm": "6e79d44da8c9abab3d4083b15441b9cb378ca62524f704381c3e586ae7033ec6",
+  "report": "ac4732e34030df0be6b03e832e7825c1057b2ca36bc63bc499138ae6c810fd6b",
+  "status": "pass"
+ }
+}
