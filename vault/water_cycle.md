@@ -1,8 +1,16 @@
-# 06-A2-L · причинный водный цикл
+# 06-A2-L / M · причинный водный цикл
 
 20 декабря 2026 · AUTHOR: выполнить все три утверждённых направления C/B/B в одном экспериментальном проходе 06-A2-M. Не ждать окончательной приёмки отдельного направления для начала остальных. Получить совместную экспериментальную версию, остаточные дефекты и калибровку перенести на следующую итерацию. Не отменяет материальный баланс, честность результатов и запрет на внедрение. [Goal](../docs/context/06_A2_M_PLANETARY_PRECIPITATION_GOAL.md).
 
-**Активный Goal:** [06-A2-M](../docs/context/06_A2_M_PLANETARY_PRECIPITATION_GOAL.md) · общая планетарная топология, конденсат, холодный баланс и раздельные потребители. Вести три направления в одном проходе; прежний шов X только контроль.
+[Первый опыт 06-A2-M](../docs/context/FOUNDATION_PLANETARY_PRECIPITATION.md) завершён. [Атлас](../docs/context/review/planetary/atlas.pdf) · [версия и команды](../docs/context/review/planetary/README.md). Внедрение открыто.
+
+## Планета M
+
+- `docs/context/review/planetary/check.sh` · общий запуск четырёх корней. Пути ниже относительно этой папки.
+- `sphere.py` · Planet, project, drainage и Flow.advance. `geography.py` · measure сверяет связность и проходы.
+- `cloud.py` · Transfer.advance и integrate наследуют взвесь и падающие частицы. `ablation.py` · один день на первом входе.
+- `planet_run.py` · inputs и run. `bind.py` связывает расчёт с `consumers.py` и `consumers.cjs` до [[phase2]].
+- `compare.py`, `storage.py`, `atlas.py` · сверка, холод и карты. [Ограничения](../docs/context/AUTHOR_REVIEW_QUEUE.md) включают происхождение плит и замкнутые впадины.
 
 [Вертикальный обмен A–D](../docs/context/FOUNDATION_VERTICAL_EXCHANGE.md) проверен на четырёх входах L. [Запуск](../docs/context/review/vertical-exchange/README.md) · [решения до внедрения](../docs/context/AUTHOR_REVIEW_QUEUE.md). Основная версия неизменна.
 

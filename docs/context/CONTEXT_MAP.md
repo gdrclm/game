@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Планетарный опыт 06-A2-M](FOUNDATION_PLANETARY_PRECIPITATION.md) · [запуск](review/planetary/README.md) · [владельцы](review/planetary/TOPOLOGY.md) · [климат](review/planetary/CONSUMERS.md) · [конденсат](review/planetary/CLOUD.md) · [сравнение](review/planetary/atlas.pdf)
+
 [Вертикальный обмен A–D](FOUNDATION_VERTICAL_EXCHANGE.md) · [Код и проверка](review/vertical-exchange/README.md) · [Топология](review/vertical-exchange/B.md) · [Наблюдения](review/vertical-exchange/C.md) · [Решения](AUTHOR_REVIEW_QUEUE.md)
 
 [Баланс воздуха и холодное хранение](FOUNDATION_AIR_BALANCE.md) · [Код и воспроизведение](review/air-balance/README.md) · [Осадки](review/air-balance/rain.png) · [Холод](review/air-balance/cold.png) · [Ограниченное вмешательство](review/air-balance/evidence/integration.json)
