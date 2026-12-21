@@ -1,0 +1,66 @@
+[
+ {
+  "seed": 2027808484,
+  "W": {
+   "model": "referenceBasinInventoryV1",
+   "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+   "draw": 2537359295,
+   "curvature": 1.5907749979735293,
+   "referenceDepth": 0.2,
+   "equivalentDepth": 0.08860343512870011
+  },
+  "streams": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+  "profile": "10555d42b0f5595f900494e34939df43f28fa2c1ff0f1234e097c5236585bd16",
+  "windSeed": 3657941811,
+  "plates": 8,
+  "forest": "26fcf553366de7229ebe4b8f3db24f29584cc9b44897e4c7b392d1bf7a953955"
+ },
+ {
+  "seed": 1168653571,
+  "W": {
+   "model": "referenceBasinInventoryV1",
+   "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+   "draw": 1309699006,
+   "curvature": 1.3049380626308122,
+   "referenceDepth": 0.2,
+   "equivalentDepth": 0.07896898749092135
+  },
+  "streams": "ce65a2c02f64b0a5cfde4048ac1117424e11056ccccf00d54ea1748ae6ab4c26",
+  "profile": "bb3b6a0121793b6b922c47681e097ab29134e8e66de20a23ab79c3aa26e9c8d2",
+  "windSeed": 3526071354,
+  "plates": 8,
+  "forest": "65e7c2956b753bd7138424313fa3c3cd64f3af148d391ea28d4f13649165b650"
+ },
+ {
+  "seed": 1541067307,
+  "W": {
+   "model": "referenceBasinInventoryV1",
+   "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+   "draw": 2968419909,
+   "curvature": 1.6911391182083495,
+   "referenceDepth": 0.2,
+   "equivalentDepth": 0.09163236952332567
+  },
+  "streams": "8234b2715d7876d6f87ec47e19250adb9864a1ec2acfd20a3b0b5f8e4434bd31",
+  "profile": "9fd426da799984a9d14a2bc5ca85c1d08f3dad3c98f5393557375e3455f9b3fb",
+  "windSeed": 681121929,
+  "plates": 8,
+  "forest": "d5dbf1c98dfe91b2d3760726ad28787180ea7692237f784b56a9346ce794a318"
+ },
+ {
+  "seed": 2027109451,
+  "W": {
+   "model": "referenceBasinInventoryV1",
+   "namespace": "macro.hydrosphere.referenceBasinInventoryV1",
+   "draw": 1909941818,
+   "curvature": 1.44469298292992,
+   "referenceDepth": 0.2,
+   "equivalentDepth": 0.08387934658264501
+  },
+  "streams": "ac47b14bdc533af7489cba260ae43b6627325e858fec7332669a24e6a185d014",
+  "profile": "db65dc6b7fc8b0c78e3ead3dfe04b181ca800bdc892cbbfb14bcad9f0970ea33",
+  "windSeed": 2183853428,
+  "plates": 8,
+  "forest": "7975f39de871586f6c57b8d0989ab753104738f4443f9c3a55a713d7bf6752aa"
+ }
+]
