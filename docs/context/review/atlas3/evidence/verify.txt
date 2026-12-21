@@ -1,0 +1,10 @@
+Verified intervention controls, ancestry, operator and resolution trials
+joint 2027808484 [(57, 35), (44, 8)]
+repeat 2027808484 [(57, 35), (44, 8)]
+joint 1168653571 [(16, 1), (20, 3)]
+repeat 1168653571 [(16, 1), (20, 3)]
+joint 1541067307 [(10, 4), (6, 0)]
+repeat 1541067307 [(10, 4), (6, 0)]
+joint 2027109451 [(27, 2), (17, 2)]
+repeat 2027109451 [(27, 2), (17, 2)]
+worldgen-v1-06a2m-atlas-3 verified
