@@ -131,6 +131,10 @@ def run(p,d,dest,seed,mode='joint',reference=None):
         assert masks['lakeM3']<=masks['capacityM3']*(1+1e-10)
         log.append(dict(year=k//4+1,season=j,start=before,end=signature(state,g,clock),
                 worst=worst/total,basins=masks,source=season_signature(obs),**check))
+        if mode=='repeat' and k in (0,2):
+            # Minimally restartable pre-transition evidence. Never used to drive a new root.
+            save(str(tag)+f'-before-{k+1}.npz',**vars(state),active=g.active,
+                 number=clock.number,elapsed=np.stack(clock.run),continuing=np.stack(clock.open))
         arrays.append(obs)
         if j==3:
             print(seed,mode,'year',k//4+1,round(time.monotonic()-start,1),flush=True)

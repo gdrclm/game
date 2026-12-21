@@ -13,7 +13,11 @@ def kahan(total,error,value):
     total[:]=nxt
 
 
-def integrate(s,g,c,b,n,basins,forcing,air,clock,snowExchange=True,fast=False,compensate=True):
+def integrate(s,g,c,b,n,basins,forcing,air,clock,snowExchange=True,fast=False,compensate=True,steps=None):
+    if steps is None:
+        steps=n
+    if not isinstance(steps,int) or not 1<=steps<=n:
+        raise ValueError("invalid number of integration steps")
     dt=90*DAY/n
     if dt>g.flow.limit:
         raise ValueError('CFL')
@@ -37,7 +41,7 @@ def integrate(s,g,c,b,n,basins,forcing,air,clock,snowExchange=True,fast=False,co
     wet=s.lake>0
     inundated=wet.copy()
     worst=0.
-    for _ in range(n):
+    for _ in range(steps):
         covered=(s.snow>0) if snowExchange else np.zeros_like(warm)
         sublimating,energy,ts=ice.request(s.vapor,s.snow) if snowExchange else (np.zeros_like(s.snow),ice.heat,None)
         if snowExchange:
@@ -127,7 +131,7 @@ def integrate(s,g,c,b,n,basins,forcing,air,clock,snowExchange=True,fast=False,co
         sums['runoffSquared'].ravel()[src]+=send*send
         sums['streamDays'].ravel()[src]+=(send>0)*warm.ravel()[src]*(dt/DAY)
         worst=max(worst,abs(s.check(total)))
-    sums['saturation']/=n
+    sums['saturation']/=steps
     terminal=np.zeros_like(s.snow)
     terminal.ravel()[src]=sums['runoff'].ravel()[src]*g.water.ravel()[g.receiver]
     assert np.isclose(terminal.sum()+sums['spill'].sum(),sums['returned'].sum(),atol=1e-9,rtol=1e-10)
