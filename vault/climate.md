@@ -1,5 +1,7 @@
 # climate
 
+[[water_cycle|Atlas-4]] · `docs/context/review/atlas4/exchange4.py` — profile, Overturn, Snow и Clock. `climate_controls.py:checks` — локальные профили и отрицательные контроли. `proof4.py:events` независимо восстанавливает превышения из битовых рядов. У начала сезона возможен артефакт скачка, наблюдение не даёт частоты штормов.
+
 [[water_cycle|Atlas-3]] · Лаборатория `docs/context/review/atlas3/`. `convective.py` · onset и Moist.advance. `experiments.py` · strip и climate. `episodes.py` проверяет длительность активности, не число штормов.
 
 [[water_cycle|Atlas-2]] · Лаборатория `docs/context/review/atlas2/`. `weather.py` · atmosphere, transfer, integrate. `weather_check.py` проверяет профиль. `band.py` сравнивает сетки в одной полосе.
