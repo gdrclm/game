@@ -4,6 +4,8 @@
 
 [[00_INDEX]] · [[islands]] · [[macro]]
 
+Atlas-4 в `docs/context/review/atlas4/`. Полная сеть и высадки — `tiles.py` (surface, coverage). Разрезы — `sills.py` (inspect, partition). Стратегический опыт — `routes4.py` (graph, survey), `network.cjs`. Обратная проверка — `check_routes.py`. Область и ограничения — NETWORK.md и CHECKPOINT.md §4. Сезонная погода пока без игровой цены.
+
 ## Код и ориентиры
 
 - [[code/js/worldgen/macro/chokepoint-analyzer|worldgen/macro/chokepoint-analyzer.js]] · `js/worldgen/macro/chokepoint-analyzer.js` · getChokepointOutputContract / analyzeChokepoints

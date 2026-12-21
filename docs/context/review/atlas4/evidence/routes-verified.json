@@ -1,0 +1,134 @@
+[
+ {
+  "seed": 2027808484,
+  "identity": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+  "routeHash": "71d49a1d64de0b38bab9548ed8d47ef55e1d5f261040475434bd3868f63404bb",
+  "linked": {
+   "lines": 124,
+   "closures": 17,
+   "testedEdges": 94,
+   "removedLanes": 24,
+   "measured": 1,
+   "losses": 0,
+   "alternatePort": 7,
+   "priced": 17,
+   "distOnly": 0,
+   "validatedPhysicalRecords": 124,
+   "weighting": "arc length",
+   "gameWeather": null
+  },
+  "expanded": {
+   "lines": 1275,
+   "closures": 131,
+   "testedEdges": 1243,
+   "removedLanes": 120,
+   "measured": 2,
+   "losses": 9,
+   "alternatePort": 96,
+   "priced": 405,
+   "distOnly": 13,
+   "validatedPhysicalRecords": 1275,
+   "weighting": "arc length",
+   "gameWeather": null
+  }
+ },
+ {
+  "seed": 1168653571,
+  "identity": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+  "routeHash": "d6f69b718ffb692217a4c857892c12732874a95f7ed3555a325e5f89ee106c0f",
+  "linked": {
+   "lines": 31,
+   "closures": 2,
+   "testedEdges": 4,
+   "removedLanes": 0,
+   "measured": 0,
+   "losses": 0,
+   "alternatePort": 0,
+   "priced": 2,
+   "distOnly": 0,
+   "validatedPhysicalRecords": 31,
+   "weighting": "arc length",
+   "gameWeather": null
+  },
+  "expanded": {
+   "lines": 826,
+   "closures": 160,
+   "testedEdges": 746,
+   "removedLanes": 39,
+   "measured": 0,
+   "losses": 27,
+   "alternatePort": 13,
+   "priced": 306,
+   "distOnly": 50,
+   "validatedPhysicalRecords": 826,
+   "weighting": "arc length",
+   "gameWeather": null
+  }
+ },
+ {
+  "seed": 1541067307,
+  "identity": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+  "routeHash": "d3839fd7809a9984707f871ab6846752475081828f251c94e49f3b564e81bc0f",
+  "linked": {
+   "lines": 366,
+   "closures": 62,
+   "testedEdges": 342,
+   "removedLanes": 66,
+   "measured": 1,
+   "losses": 0,
+   "alternatePort": 67,
+   "priced": 68,
+   "distOnly": 0,
+   "validatedPhysicalRecords": 366,
+   "weighting": "arc length",
+   "gameWeather": null
+  },
+  "expanded": {
+   "lines": 1005,
+   "closures": 84,
+   "testedEdges": 918,
+   "removedLanes": 102,
+   "measured": 1,
+   "losses": 0,
+   "alternatePort": 113,
+   "priced": 284,
+   "distOnly": 0,
+   "validatedPhysicalRecords": 1005,
+   "weighting": "arc length",
+   "gameWeather": null
+  }
+ },
+ {
+  "seed": 2027109451,
+  "identity": "6c7f5b8927e0b840265034347f44a5b2b3bb3ca70d575a8a6c4749b13e722271",
+  "routeHash": "1a5d3ad601171b2c6256ccdd5ae0c31870fbecfab12e1e190f570104560915f3",
+  "linked": {
+   "lines": 96,
+   "closures": 3,
+   "testedEdges": 42,
+   "removedLanes": 0,
+   "measured": 0,
+   "losses": 0,
+   "alternatePort": 3,
+   "priced": 3,
+   "distOnly": 0,
+   "validatedPhysicalRecords": 96,
+   "weighting": "arc length",
+   "gameWeather": null
+  },
+  "expanded": {
+   "lines": 1270,
+   "closures": 151,
+   "testedEdges": 1118,
+   "removedLanes": 0,
+   "measured": 0,
+   "losses": 0,
+   "alternatePort": 23,
+   "priced": 405,
+   "distOnly": 20,
+   "validatedPhysicalRecords": 1270,
+   "weighting": "arc length",
+   "gameWeather": null
+  }
+ }
+]

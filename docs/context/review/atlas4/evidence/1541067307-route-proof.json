@@ -1,0 +1,561 @@
+{
+ "seed": 1541067307,
+ "identity": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+ "cuts": "937465cef27f4609785c1a7f2191b39f8f0792a911beadcce2a4b83b2a3695e8",
+ "linked": {
+  "physical": 90,
+  "lanes": 66,
+  "ports": 12,
+  "endpoints": 4,
+  "used": 6,
+  "measures": {
+   "detours": 56,
+   "significant": 58,
+   "permitted": 6,
+   "disconnections": 6,
+   "inactive": 86,
+   "accessLost": 3,
+   "surveyed": 62
+  },
+  "priceEffects": 68,
+  "example": [
+   {
+    "id": "pass_29830_29833_29831",
+    "route": "route_access_1785_access_21132",
+    "before": 2.07,
+    "after": 2.08,
+    "km": 24409.777996277593,
+    "alternativeKm": 23249.107669747435,
+    "otherPath": true
+   },
+   {
+    "id": "pass_30086_30089_30087",
+    "route": "route_access_1785_access_21132",
+    "before": 2.07,
+    "after": 2.08,
+    "km": 24409.777996277593,
+    "alternativeKm": 23249.107669747435,
+    "otherPath": true
+   },
+   {
+    "id": "pass_30342_30345_30343",
+    "route": "route_access_1785_access_21132",
+    "before": 2.07,
+    "after": 2.08,
+    "km": 24409.777996277593,
+    "alternativeKm": 23249.107669747435,
+    "otherPath": true
+   }
+  ],
+  "alternativePort": 67,
+  "lost": 0,
+  "seasonAccess": {
+   "4": 3,
+   "1": 2,
+   "3": 1
+  },
+  "routes": 6,
+  "support": [
+   {
+    "id": "sea_water_337223_water_1533304",
+    "km": 7396.298381865627,
+    "seasons": 4,
+    "meanWind": 3.9323674072732193,
+    "meanRain": 8.972628712078738
+   },
+   {
+    "id": "sea_water_337223_water_599871",
+    "km": 2911.7125664464993,
+    "seasons": 4,
+    "meanWind": 3.9544409068672395,
+    "meanRain": 4.735680001733029
+   },
+   {
+    "id": "sea_water_23296_water_278655",
+    "km": 9912.272606053477,
+    "seasons": 1,
+    "meanWind": 3.7295295643914765,
+    "meanRain": 1.387919260622
+   },
+   {
+    "id": "sea_water_1213376_water_1892927",
+    "km": 16620.992823154567,
+    "seasons": 1,
+    "meanWind": 3.800487446286635,
+    "meanRain": 7.257973329361544
+   },
+   {
+    "id": "sea_water_278655_water_455871",
+    "km": 8664.996571134147,
+    "seasons": 3,
+    "meanWind": 3.980000000000001,
+    "meanRain": 3.360833603435329
+   },
+   {
+    "id": "sea_water_1533304_water_599871",
+    "km": 6512.135993992945,
+    "seasons": 4,
+    "meanWind": 3.92,
+    "meanRain": 8.182555695525572
+   }
+  ],
+  "records": [
+   [
+    "chk_pass_4098_4348_4097",
+    "pass_4098_4348_4097"
+   ]
+  ],
+  "score": {
+   "scoreKey": "chokeValue",
+   "label": "choke usefulness",
+   "rawScore": 0.36905177304964537,
+   "score": 0.3691,
+   "band": "weak",
+   "componentScores": {
+    "chokepoint_count": 0.3333,
+    "chokepoint_type_diversity": 0.3333,
+    "control_trade_strength": 0.2712,
+    "structural_resilience": 0.8486,
+    "disputed_region_support": 0
+   },
+   "dominantDriverIds": [
+    "structural_resilience",
+    "chokepoint_count",
+    "chokepoint_type_diversity"
+   ],
+   "minimum": 0.3,
+   "passes": true,
+   "strict": null,
+   "scope": "conditional length-only intervention, no weather or disputed-region inference"
+  },
+  "missing": {
+   "separateApproaches": [],
+   "unselected": []
+  },
+  "missingStormRemainsNull": true,
+  "restored": true,
+  "doublingBlocked": true,
+  "astar": 408,
+  "settled": 33558903,
+  "evidence": "c466c492bf137c8d5eb4cdb07b06c10572ada37f45c0dda1509b2c3f9ab21779"
+ },
+ "expanded": {
+  "physical": 189,
+  "lanes": 153,
+  "ports": 18,
+  "endpoints": 10,
+  "used": 45,
+  "measures": {
+   "detours": 78,
+   "significant": 64,
+   "permitted": 6,
+   "disconnections": 6,
+   "inactive": 62,
+   "accessLost": 5,
+   "surveyed": 84
+  },
+  "priceEffects": 284,
+  "example": [
+   {
+    "id": "pass_29830_29833_29831",
+    "route": "route_access_1785_access_21132",
+    "before": 2.07,
+    "after": 2.08,
+    "km": 24409.777996277593,
+    "alternativeKm": 23249.107669747435,
+    "otherPath": true
+   },
+   {
+    "id": "pass_29830_29833_29831",
+    "route": "route_access_21132_access_31940",
+    "before": 1.832,
+    "after": 1.835,
+    "km": 11028.59066063272,
+    "alternativeKm": 11647.937396770609,
+    "otherPath": true
+   },
+   {
+    "id": "pass_30086_30089_30087",
+    "route": "route_access_1785_access_21132",
+    "before": 2.07,
+    "after": 2.08,
+    "km": 24409.777996277593,
+    "alternativeKm": 23249.107669747435,
+    "otherPath": true
+   }
+  ],
+  "alternativePort": 113,
+  "lost": 0,
+  "seasonAccess": {
+   "4": 27,
+   "1": 13,
+   "3": 5
+  },
+  "routes": 45,
+  "support": [
+   {
+    "id": "sea_water_337223_water_1533304",
+    "km": 7396.298381865627,
+    "seasons": 4,
+    "meanWind": 3.9323674072732193,
+    "meanRain": 8.972628712078738
+   },
+   {
+    "id": "sea_water_337223_water_599871",
+    "km": 2911.7125664464993,
+    "seasons": 4,
+    "meanWind": 3.9544409068672395,
+    "meanRain": 4.735680001733029
+   },
+   {
+    "id": "sea_water_337223_water_2044344",
+    "km": 15694.429442337192,
+    "seasons": 1,
+    "meanWind": 3.864709975138316,
+    "meanRain": 3.986496691849297
+   },
+   {
+    "id": "sea_water_337223_water_1209792",
+    "km": 13101.754134787489,
+    "seasons": 3,
+    "meanWind": 3.9610885485021283,
+    "meanRain": 11.899804525772335
+   },
+   {
+    "id": "sea_water_337223_water_928824",
+    "km": 11794.462600343255,
+    "seasons": 4,
+    "meanWind": 3.928502466345709,
+    "meanRain": 9.919887815927437
+   },
+   {
+    "id": "sea_water_23296_water_278655",
+    "km": 9912.272606053477,
+    "seasons": 1,
+    "meanWind": 3.7295295643914765,
+    "meanRain": 1.387919260622
+   },
+   {
+    "id": "sea_water_23296_water_857464",
+    "km": 11007.396969759831,
+    "seasons": 3,
+    "meanWind": 3.9453267322794097,
+    "meanRain": 19.5075135931959
+   },
+   {
+    "id": "sea_water_23296_water_1350463",
+    "km": 10091.880638990813,
+    "seasons": 3,
+    "meanWind": 3.947624325546341,
+    "meanRain": 9.351288993600283
+   },
+   {
+    "id": "sea_water_23296_water_416952",
+    "km": 4030.894533224208,
+    "seasons": 3,
+    "meanWind": 3.9800000000000004,
+    "meanRain": 0.9792169086539635
+   },
+   {
+    "id": "sea_water_1213376_water_1892927",
+    "km": 16620.992823154567,
+    "seasons": 1,
+    "meanWind": 3.800487446286635,
+    "meanRain": 7.257973329361544
+   },
+   {
+    "id": "sea_water_1213376_water_857464",
+    "km": 11299.845441500533,
+    "seasons": 4,
+    "meanWind": 3.9200000000000004,
+    "meanRain": 47.033081468492355
+   },
+   {
+    "id": "sea_water_1213376_water_1350463",
+    "km": 14251.673959396678,
+    "seasons": 4,
+    "meanWind": 3.9332299734959593,
+    "meanRain": 25.05785497100369
+   },
+   {
+    "id": "sea_water_983232_water_2044344",
+    "km": 11068.993528119408,
+    "seasons": 1,
+    "meanWind": 3.8647379974668863,
+    "meanRain": 11.44884726621903
+   },
+   {
+    "id": "sea_water_983232_water_1209792",
+    "km": 8431.358240904705,
+    "seasons": 4,
+    "meanWind": 3.9199999999999995,
+    "meanRain": 22.177987335088176
+   },
+   {
+    "id": "sea_water_983232_water_928824",
+    "km": 12907.019945955099,
+    "seasons": 4,
+    "meanWind": 3.920000000000001,
+    "meanRain": 41.70434705784244
+   },
+   {
+    "id": "sea_water_278655_water_455871",
+    "km": 8664.996571134147,
+    "seasons": 3,
+    "meanWind": 3.980000000000001,
+    "meanRain": 3.360833603435329
+   },
+   {
+    "id": "sea_water_278655_water_416952",
+    "km": 13174.186801164684,
+    "seasons": 1,
+    "meanWind": 3.8216029189042415,
+    "meanRain": 1.7233436160218552
+   },
+   {
+    "id": "sea_water_1892927_water_2044344",
+    "km": 8616.390665301085,
+    "seasons": 1,
+    "meanWind": 3.7253403967852767,
+    "meanRain": 1.4144438135087718
+   },
+   {
+    "id": "sea_water_1499655_water_857464",
+    "km": 11463.270639836293,
+    "seasons": 4,
+    "meanWind": 3.9199999999999995,
+    "meanRain": 17.77738606158736
+   },
+   {
+    "id": "sea_water_1499655_water_1350463",
+    "km": 5864.984016656542,
+    "seasons": 4,
+    "meanWind": 3.920000000000001,
+    "meanRain": 11.652640649588395
+   },
+   {
+    "id": "sea_water_1499655_water_416952",
+    "km": 9148.709276008047,
+    "seasons": 4,
+    "meanWind": 3.933712035943639,
+    "meanRain": 0.19470813203563436
+   },
+   {
+    "id": "sea_water_1533304_water_599871",
+    "km": 6512.135993992945,
+    "seasons": 4,
+    "meanWind": 3.92,
+    "meanRain": 8.182555695525572
+   },
+   {
+    "id": "sea_water_1533304_water_1209792",
+    "km": 10148.563132517684,
+    "seasons": 4,
+    "meanWind": 3.964120744967445,
+    "meanRain": 26.87611062821848
+   },
+   {
+    "id": "sea_water_1533304_water_928824",
+    "km": 6835.687116405586,
+    "seasons": 4,
+    "meanWind": 3.9199999999999986,
+    "meanRain": 26.605649470754706
+   },
+   {
+    "id": "sea_water_667143_water_2044344",
+    "km": 13694.34844049296,
+    "seasons": 1,
+    "meanWind": 3.8615257089137813,
+    "meanRain": 25.067890414638484
+   },
+   {
+    "id": "sea_water_667143_water_1209792",
+    "km": 6773.031261344264,
+    "seasons": 4,
+    "meanWind": 3.93902707039561,
+    "meanRain": 27.448284133502668
+   },
+   {
+    "id": "sea_water_667143_water_928824",
+    "km": 3126.8471229088323,
+    "seasons": 4,
+    "meanWind": 3.9288331369579192,
+    "meanRain": 45.7317678452017
+   },
+   {
+    "id": "sea_water_599871_water_857464",
+    "km": 13780.075588636822,
+    "seasons": 4,
+    "meanWind": 3.9200000000000004,
+    "meanRain": 15.232879610832605
+   },
+   {
+    "id": "sea_water_599871_water_1350463",
+    "km": 12437.647328277235,
+    "seasons": 4,
+    "meanWind": 3.9200000000000013,
+    "meanRain": 5.238231567570186
+   },
+   {
+    "id": "sea_water_599871_water_416952",
+    "km": 8457.014546693548,
+    "seasons": 4,
+    "meanWind": 3.93922983993181,
+    "meanRain": 1.3671565273121336
+   },
+   {
+    "id": "sea_water_857464_water_2044344",
+    "km": 13729.831527117673,
+    "seasons": 1,
+    "meanWind": 3.8238207629263856,
+    "meanRain": 17.319471908877333
+   },
+   {
+    "id": "sea_water_857464_water_1209792",
+    "km": 21328.2890972254,
+    "seasons": 4,
+    "meanWind": 3.9199999999999995,
+    "meanRain": 39.03836519454592
+   },
+   {
+    "id": "sea_water_857464_water_1350463",
+    "km": 6353.712797999586,
+    "seasons": 4,
+    "meanWind": 3.9200000000000004,
+    "meanRain": 53.207643304316974
+   },
+   {
+    "id": "sea_water_857464_water_928824",
+    "km": 18908.20769557261,
+    "seasons": 4,
+    "meanWind": 3.9200000000000013,
+    "meanRain": 20.730024515865225
+   },
+   {
+    "id": "sea_water_857464_water_416952",
+    "km": 7189.035562820825,
+    "seasons": 4,
+    "meanWind": 3.92691048351282,
+    "meanRain": 29.452860603004535
+   },
+   {
+    "id": "sea_water_2044344_water_1209792",
+    "km": 9416.861980127502,
+    "seasons": 1,
+    "meanWind": 3.839753225735237,
+    "meanRain": 16.965475808879848
+   },
+   {
+    "id": "sea_water_2044344_water_1350463",
+    "km": 10886.825309953862,
+    "seasons": 1,
+    "meanWind": 3.7997127751162743,
+    "meanRain": 4.807087632753822
+   },
+   {
+    "id": "sea_water_2044344_water_928824",
+    "km": 12086.937564864222,
+    "seasons": 1,
+    "meanWind": 3.8514981047156134,
+    "meanRain": 23.864378863678574
+   },
+   {
+    "id": "sea_water_2044344_water_416952",
+    "km": 15674.702363688202,
+    "seasons": 1,
+    "meanWind": 3.8386668951674943,
+    "meanRain": 5.463842501065045
+   },
+   {
+    "id": "sea_water_1209792_water_1350463",
+    "km": 17172.91411104092,
+    "seasons": 4,
+    "meanWind": 3.920000000000001,
+    "meanRain": 35.62813643072061
+   },
+   {
+    "id": "sea_water_1209792_water_928824",
+    "km": 6832.219560974411,
+    "seasons": 4,
+    "meanWind": 3.9199999999999986,
+    "meanRain": 46.118635368308226
+   },
+   {
+    "id": "sea_water_1209792_water_416952",
+    "km": 19460.75576469029,
+    "seasons": 1,
+    "meanWind": 3.8167596286885126,
+    "meanRain": 7.472895713583321
+   },
+   {
+    "id": "sea_water_1350463_water_928824",
+    "km": 13309.921072392828,
+    "seasons": 4,
+    "meanWind": 3.9200000000000013,
+    "meanRain": 19.273079919400516
+   },
+   {
+    "id": "sea_water_1350463_water_416952",
+    "km": 6273.519232051814,
+    "seasons": 4,
+    "meanWind": 3.9279189542412043,
+    "meanRain": 14.566434763721254
+   },
+   {
+    "id": "sea_water_928824_water_416952",
+    "km": 16593.646331744276,
+    "seasons": 4,
+    "meanWind": 3.927559967708279,
+    "meanRain": 11.447872618432594
+   }
+  ],
+  "records": [
+   [
+    "chk_pass_4098_4348_4097",
+    "pass_4098_4348_4097"
+   ]
+  ],
+  "score": {
+   "scoreKey": "chokeValue",
+   "label": "choke usefulness",
+   "rawScore": 0.36931985815602836,
+   "score": 0.3693,
+   "band": "weak",
+   "componentScores": {
+    "chokepoint_count": 0.3333,
+    "chokepoint_type_diversity": 0.3333,
+    "control_trade_strength": 0.2724,
+    "structural_resilience": 0.8484,
+    "disputed_region_support": 0
+   },
+   "dominantDriverIds": [
+    "structural_resilience",
+    "chokepoint_count",
+    "chokepoint_type_diversity"
+   ],
+   "minimum": 0.3,
+   "passes": true,
+   "strict": null,
+   "scope": "conditional length-only intervention, no weather or disputed-region inference"
+  },
+  "missing": {
+   "separateApproaches": [],
+   "unselected": [
+    8505,
+    8834,
+    9248,
+    15085,
+    19541,
+    26404,
+    26880,
+    27002
+   ]
+  },
+  "missingStormRemainsNull": true,
+  "restored": true,
+  "doublingBlocked": true,
+  "astar": 1071,
+  "settled": 65410729,
+  "evidence": "32611d1a4ca881d4a64f909c1ea4a287d59705351fa71d534ce7bb7c4d29a8c3"
+ }
+}

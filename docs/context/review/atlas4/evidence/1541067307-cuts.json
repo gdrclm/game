@@ -1,0 +1,248 @@
+{
+ "allWetCells": 25019,
+ "articulation": {
+  "total": 6,
+  "mainSea": 6,
+  "secondary": 0,
+  "splitPairs": 6,
+  "bodyPairs": 0,
+  "dryPairs": 0,
+  "one": 3,
+  "spread": 3,
+  "large": 1
+ },
+ "portCuts": [
+  {
+   "sea": 0,
+   "block": [
+    4110
+   ],
+   "removed": 0,
+   "splitPairs": 388416,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    2167
+   ],
+   "testKm": 7890.781922793768,
+   "afterKm": null,
+   "terminals": [
+    4800,
+    262976
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    12681
+   ],
+   "removed": 8,
+   "splitPairs": 646400,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 40,
+   "spread": 48,
+   "large": 0,
+   "witness": [
+    0,
+    6816
+   ],
+   "testKm": 9764.798172665354,
+   "afterKm": null,
+   "terminals": [
+    4800,
+    827968
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    12937
+   ],
+   "removed": 16,
+   "splitPairs": 388032,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 40,
+   "spread": 48,
+   "large": 0,
+   "witness": [
+    0,
+    6912
+   ],
+   "testKm": 9852.669125665054,
+   "afterKm": null,
+   "terminals": [
+    4800,
+    844352
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    18960
+   ],
+   "removed": 0,
+   "splitPairs": 388416,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 40,
+   "spread": 48,
+   "large": 25,
+   "witness": [
+    0,
+    9671
+   ],
+   "testKm": 13914.528422806916,
+   "afterKm": null,
+   "terminals": [
+    4800,
+    1213376
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    31610
+   ],
+   "removed": 0,
+   "splitPairs": 388416,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    15272
+   ],
+   "testKm": 15426.919374638788,
+   "afterKm": null,
+   "terminals": [
+    4800,
+    2023104
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    31995
+   ],
+   "removed": 0,
+   "splitPairs": 388416,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    15544
+   ],
+   "testKm": 18488.00330042688,
+   "afterKm": null,
+   "terminals": [
+    4800,
+    2047744
+   ]
+  }
+ ],
+ "components": 1,
+ "transects": 151,
+ "kinds": {
+  "coastal_inlet": 26,
+  "unresolved": 125
+ },
+ "multiCell": 143,
+ "allCuts": 21,
+ "multiPortNoSingle": {
+  "total": 18,
+  "mainSea": 18,
+  "secondary": 0,
+  "splitPairs": 18,
+  "bodyPairs": 0,
+  "dryPairs": 0,
+  "one": 0,
+  "spread": 6,
+  "large": 6
+ },
+ "probes": 18,
+ "allPortContacts": 16208,
+ "one": 41,
+ "spread": 49,
+ "linksToAncestry": [],
+ "seed": 1541067307,
+ "identity": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+ "previous": {
+  "atlas2": {
+   "all": [
+    30203,
+    32544,
+    32545,
+    32546
+   ],
+   "limited": 0
+  },
+  "atlas3": {
+   "all": [],
+   "limited": 0
+  }
+ },
+ "coverage": {
+  "totalNodes": 419840,
+  "land": {
+   "components": 57,
+   "servedComponents": 44,
+   "terminals": 15633,
+   "reachable": 172468,
+   "edges": 335715,
+   "directFrontiers": 27990,
+   "frontierHash": "a5b3aeab270d55a1ab26c8fd0050f3bc69750a6d45e3e25bbd8f8e029ce52f66",
+   "forest": "33cd3905497d9cd3840dfe0074b587e413fc7fc8aaa8b4ed2b354fec8b4a069a",
+   "maxAccessKm": 1762.5348916528958
+  },
+  "water": {
+   "components": 1,
+   "servedComponents": 1,
+   "terminals": 15791,
+   "reachable": 234620,
+   "edges": 469982,
+   "directFrontiers": 30806,
+   "frontierHash": "b0dcc438a9fbaaa516a6ac081ff270541ce42953ae0ea999cb735ec79cd1f6e7",
+   "forest": "2531e8cbf90537856bc92baf2cdc27fec52d17fe86064028e829ba493d65414f",
+   "maxAccessKm": 4120.522654404969
+  },
+  "tokenHash": "a8a8f29d78048750668326a9c0c03e27524a414c5b4fea17aae757becb84e031",
+  "physical": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "landfalls": 16208,
+  "blockedByLake": 0,
+  "shoreHash": "851bf09f0e21dc4a056acafccd0570fd73fc4962a25315a6bb0e7a462421a443",
+  "ocean": 0,
+  "openCoast": 16208,
+  "external": 0,
+  "maritimeAccessBySeason": [
+   14000,
+   13728,
+   13384,
+   13728
+  ],
+  "perennialEndpoints": 11176,
+  "closedAllYear": 0,
+  "lowSupports": 768,
+  "lowIslands": 23,
+  "islandBodies": 37
+ },
+ "controls": {
+  "invalid": 11,
+  "foreignSea": false,
+  "detour": true,
+  "multi": true,
+  "dryAlternative": true
+ },
+ "sections": "7e3140270a142d99609323bed3b006f98c9678ebb66031060926aede38c21692",
+ "certificate": "90ce3532282357fce3ba86e1b3abfbf2e175dd86e0a6c7b1150eb92fd44de2f6"
+}
