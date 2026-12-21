@@ -4,6 +4,8 @@
 
 [[00_INDEX]] · [[map]] · [[ui_controls]]
 
+Atlas-4 в `docs/context/review/atlas4/`. Проверка изометрии и масштаба без изменения физики — `view4.cjs` и `handoff4.py`. Ограничения в HANDOFF.md.
+
 ## Код и ориентиры
 
 - [[code/js/effects-system|effects-system.js]] · `js/effects-system.js` · getActiveEffects / clearAllEffects

@@ -4,6 +4,8 @@
 
 [[00_INDEX]] · [[map]] · [[physics]]
 
+Atlas-4 в `docs/context/review/atlas4/`. Проверка getChunk без запуска generateChunk — `view4.cjs`. Обмен ссылками на гранях — `patches4.cjs`. Ограничения в HANDOFF.md.
+
 ## Код и ориентиры
 
 - [[code/js/world-system|world-system.js]] · `js/world-system.js` · world

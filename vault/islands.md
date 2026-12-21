@@ -4,6 +4,8 @@
 
 [[00_INDEX]] · [[climate]] · [[transport]]
 
+Atlas-4 в `docs/context/review/atlas4/`. Проверка signed по полному контуру — `regional4.py` и `regional4.cjs`. Интерьер по запросу — `sampling4.py`. Двойные грани — `patches4.py`. Ограничения в HANDOFF.md.
+
 ## Код и ориентиры
 
 - [[code/js/worldgen/macro/archipelago-significance-generator|worldgen/macro/archipelago-significance-generator.js]] · `js/worldgen/macro/archipelago-significance-generator.js` · getArchipelagoSignificanceOutputContract / generateArchipelagoSignificance

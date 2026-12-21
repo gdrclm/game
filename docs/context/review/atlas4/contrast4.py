@@ -64,7 +64,7 @@ def control(p,y,x):
         a=read(y/mode/f'{seed}.json')
         trial=unpack(y/mode/f'{seed}-trial.npz')
         assert a['mode']==mode and a['seed']==seed and len(a['years'])==3 and len(a['seasons'])==12
-        assert all(m[key]==a[key] for key in ('version','seed','W','streams','mesh','profile','area'))
+        assert all(m[key]==a[key] for key in ('version','seed','W','streams','mesh','profile','area','heatAccumulator'))
         z=old['z'] if mode in ('old','climate') else f['z']
         assert np.array_equal(trial['z'],z) and digest(z)==a['support']
         assert (a['levels']=={'old':[3],'geometry':[3],'off':[],'oneLevel':[3],

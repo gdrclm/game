@@ -1,0 +1,80 @@
+[
+ {
+  "seed": 2027808484,
+  "pieces": {
+   "127": {
+    "manifest": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+    "windows": 2,
+    "views": 128,
+    "ghost": 64,
+    "shore": 48,
+    "twice": 1,
+    "checksum": "e4e59e9e23b902585d52aacdab868a3582573552c1f3a62199ea6420486f8fa1",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   }
+  },
+  "detailedSurface": "14c0f7106c653e196fbcda5321dcdb42a57d6e1e63bd61ccc738a92053a9ef47"
+ },
+ {
+  "seed": 1168653571,
+  "pieces": {
+   "0": {
+    "manifest": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+    "windows": 680,
+    "views": 43520,
+    "ghost": 21760,
+    "shore": 1328,
+    "twice": 2,
+    "checksum": "c4ea51e99eae9c3caf0b208a685d6ad839a4848ed546311f10e53ddcb117ffb8",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   },
+   "30334": {
+    "manifest": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+    "windows": 91,
+    "views": 5824,
+    "ghost": 2912,
+    "shore": 320,
+    "twice": 2,
+    "checksum": "b5a96f31b157831c2ecab26f261cc80bfe26b649047a9a2de19fab306d71be93",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   }
+  },
+  "detailedSurface": "f664655e597696e11e64fd24724978b3938f338909d2cf376a1bc21b1635ac1b"
+ },
+ {
+  "seed": 1541067307,
+  "pieces": {
+   "26880": {
+    "manifest": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+    "windows": 396,
+    "views": 25344,
+    "ghost": 12672,
+    "shore": 784,
+    "twice": 2,
+    "checksum": "27103c74eaaecb2a9f35501793027aaea61cd05c53c70359d0b6a5ddcf5da0e3",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   },
+   "27002": {
+    "manifest": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+    "windows": 257,
+    "views": 16448,
+    "ghost": 8224,
+    "shore": 560,
+    "twice": 2,
+    "checksum": "a34f9fb1d3ec0af4c9107d1412914ad2188fac2abee360702064e312edfca8b8",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   }
+  },
+  "detailedSurface": "4433d79f90df87a61a4b9e14d3060870bf140740a4581cfc29a97e3fd6e1aa59"
+ },
+ {
+  "seed": 2027109451,
+  "pieces": {},
+  "detailedSurface": "724e75a0a6a08136988904ce0f60be9c4a70aa666c07d0e0f68c64d40ee21553"
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+  "certified": {
+   "checked": 51,
+   "area": 7168,
+   "faces": 2256,
+   "negative": 204
+  },
+  "unavailable": {
+   "127": "curvature",
+   "1665": "mixed",
+   "3099": "mixed",
+   "6949": "mixed",
+   "8605": "mixed",
+   "8631": "mixed",
+   "8665": "mixed",
+   "15106": "mixed",
+   "16072": "mixed",
+   "16279": "mixed",
+   "18293": "mixed",
+   "18717": "mixed",
+   "20652": "mixed",
+   "29767": "mixed",
+   "29900": "mixed"
+  },
+  "causes": {
+   "curvature": 1,
+   "mixed": 14
+  },
+  "retained": 66,
+  "acrossSeam": 2,
+  "surface": "729a5700b7e8f7f5a7ec212f234d50b00f7ed99709dda8fbbe1cb2131bf7c8e7",
+  "phase2Export": null
+ },
+ {
+  "seed": 1168653571,
+  "origin": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+  "certified": {
+   "checked": 163,
+   "area": 18688,
+   "faces": 6544,
+   "negative": 652
+  },
+  "unavailable": {
+   "0": "mixed",
+   "428": "mixed",
+   "2379": "mixed",
+   "3183": "mixed",
+   "12040": "mixed",
+   "14203": "mixed",
+   "15678": "mixed",
+   "24213": "mixed",
+   "25194": "mixed",
+   "30334": "mixed"
+  },
+  "causes": {
+   "mixed": 10
+  },
+  "retained": 173,
+  "acrossSeam": 13,
+  "surface": "7e2890f762bfcc4163f9b926591a7ed9de4176de20838da77ee4407be8e5450b",
+  "phase2Export": null
+ },
+ {
+  "seed": 1541067307,
+  "origin": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+  "certified": {
+   "checked": 26,
+   "area": 4864,
+   "faces": 1232,
+   "negative": 104
+  },
+  "unavailable": {
+   "2381": "mixed",
+   "8505": "mixed",
+   "8834": "mixed",
+   "9248": "mixed",
+   "14768": "mixed",
+   "15085": "mixed",
+   "19541": "mixed",
+   "20845": "mixed",
+   "26404": "mixed",
+   "26880": "mixed",
+   "27002": "mixed"
+  },
+  "causes": {
+   "mixed": 11
+  },
+  "retained": 37,
+  "acrossSeam": 0,
+  "surface": "c1efc2fb3d5ce7b7588545a70c152dd2e1ba2c21560a23527a85e79afcea87fe",
+  "phase2Export": null
+ },
+ {
+  "seed": 2027109451,
+  "origin": "6c7f5b8927e0b840265034347f44a5b2b3bb3ca70d575a8a6c4749b13e722271",
+  "certified": {
+   "checked": 100,
+   "area": 7872,
+   "faces": 3504,
+   "negative": 400
+  },
+  "unavailable": {
+   "20": "mixed",
+   "90": "mixed",
+   "2068": "mixed",
+   "2403": "mixed",
+   "5977": "mixed",
+   "8973": "mixed",
+   "10496": "mixed",
+   "11368": "mixed",
+   "14574": "mixed",
+   "15400": "mixed",
+   "15874": "mixed",
+   "17013": "mixed",
+   "20252": "mixed",
+   "26797": "mixed"
+  },
+  "causes": {
+   "mixed": 14
+  },
+  "retained": 114,
+  "acrossSeam": 0,
+  "surface": "eeec9105012a97c5fdde7cf4eed7b65f08cbf6ac79fbcc5f06e5320e376a015f",
+  "phase2Export": null
+ }
+]

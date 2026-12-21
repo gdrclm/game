@@ -1,0 +1,264 @@
+{
+ "canonical": "worldgen-v1-causal-streams",
+ "loadersEqual": true,
+ "modules": 109,
+ "moduleSources": "aa18dca5661bd3216809a8317a0d6dea54bd19cfe7e4fdd8fc12e12831ba7d9f",
+ "policy": "measured-suitability-v1",
+ "fixtures": [
+  {
+   "seed": 2027808484,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "exported": true,
+   "admissionVersion": "geography-admission-v2",
+   "admitted": true,
+   "streamHash": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+   "phases": [
+    "c7c3154fd668143f6274f53ad9f17277454ea93d7c1ee7fdf004a9f21bf84497",
+    "0538e8d64ed302e55d4ea436af585c3ad66f73d00e138a228f89ca56aa4d96e8",
+    "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921"
+   ],
+   "hash": "6e33b54d300f416b2850b5c5dc7fb94c2ad7c933e5f4a11b6858834cff964b27",
+   "bytes": 2978273,
+   "imported": true,
+   "phase2Replay": true,
+   "wrongVersionRejected": true,
+   "brokenLinkRejected": true,
+   "emptyClimateRejected": true,
+   "collections": {
+    "plates": 8,
+    "continents": 2,
+    "seaRegions": 1,
+    "mountainSystems": 1,
+    "volcanicZones": 6,
+    "riverBasins": 3,
+    "climateBands": 97,
+    "reliefRegions": 5,
+    "archipelagoRegions": 1,
+    "coastalOpportunityMap": 8,
+    "chokepoints": 4,
+    "macroRoutes": 6,
+    "isolatedZones": 1,
+    "strategicRegions": 8,
+    "marineRouteGeometry": 6
+   }
+  },
+  {
+   "seed": 1168653571,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "exported": false,
+   "phase": "phase2",
+   "kind": "retryable_gameplay",
+   "decision": {
+    "verified": true,
+    "predicates": [
+     {
+      "id": "phase2.design.tension_vs_relief",
+      "pressureStats": {
+       "count": 7,
+       "mean": 0.20771142857142857,
+       "min": 0.001922,
+       "max": 0.467428,
+       "spread": 0.46550600000000003,
+       "uniqueRoundedCount": 7
+      },
+      "resolvedRecoveryMean": 0.290099,
+      "tensionReliefDelta": -0.08238757142857142,
+      "overlyPunishing": false,
+      "overlySoft": true,
+      "limits": {
+       "highPressure": 0.55,
+       "minimumRecovery": 0.18,
+       "maximumSurplus": 0.08
+      },
+      "directRecovery": true,
+      "sources": [
+       "pressureFieldPackage.synthesized",
+       "environmentalRhythmPackage.synthesized.recoveryProfile",
+       "environmentalRhythmPackage.domains.recovery"
+      ]
+     }
+    ],
+    "phase": "phase2",
+    "status": "retryable_gameplay",
+    "responses": [
+     {
+      "triggerId": "relief_collapse",
+      "predicates": [
+       {
+        "id": "phase2.design.tension_vs_relief",
+        "pressureStats": {
+         "count": 7,
+         "mean": 0.20771142857142857,
+         "min": 0.001922,
+         "max": 0.467428,
+         "spread": 0.46550600000000003,
+         "uniqueRoundedCount": 7
+        },
+        "resolvedRecoveryMean": 0.290099,
+        "tensionReliefDelta": -0.08238757142857142,
+        "overlyPunishing": false,
+        "overlySoft": true,
+        "limits": {
+         "highPressure": 0.55,
+         "minimumRecovery": 0.18,
+         "maximumSurplus": 0.08
+        },
+        "directRecovery": true,
+        "sources": [
+         "pressureFieldPackage.synthesized",
+         "environmentalRhythmPackage.synthesized.recoveryProfile",
+         "environmentalRhythmPackage.domains.recovery"
+        ]
+       }
+      ]
+     }
+    ],
+    "causal": "phase2.causal.pressure_rhythm_source_replay",
+    "binding": "phase2-record-binding:phase2InputBundle:macroGeographyPackage:phase1-v1:2081892875:phase2-record-binding-layer-v1",
+    "inputId": "phase2InputBundle:macroGeographyPackage:phase1-v1:2081892875",
+    "pressureSeed": 3128848205,
+    "rhythmSeed": 3643857503
+   },
+   "reason": "[worldgen/foundation] phase2: Phase 2 export blocked by validation."
+  },
+  {
+   "seed": 1541067307,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "exported": false,
+   "phase": "phase1",
+   "kind": "geographic",
+   "decision": {
+    "phase": "phase1",
+    "status": "geographic",
+    "verified": true,
+    "missing": [
+     "continents"
+    ],
+    "phase2": "not_run"
+   },
+   "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package."
+  },
+  {
+   "seed": 2027109451,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "exported": false,
+   "phase": "phase1",
+   "kind": "geographic",
+   "decision": {
+    "phase": "phase1",
+    "status": "geographic",
+    "verified": true,
+    "missing": [
+     "continents"
+    ],
+    "phase2": "not_run"
+   },
+   "reason": "[worldgen/foundation] phase1: [macroGeographyPackage] \"continents\" must contain at least 2 item(s) for a semantically complete package."
+  },
+  {
+   "seed": 3224355349,
+   "generationVersion": "worldgen-v1-legacy",
+   "exported": true,
+   "admissionVersion": "geography-admission-v2",
+   "admitted": true,
+   "streamHash": "f5bb460b03a5406424d645a17bfedfd320ba35470469ccf98eacddbd947e0dc9",
+   "phases": [
+    "7e11f6c5d0e4fe525eb462dfb7ff314af2705740aaa11116cc33104e56fee55b",
+    "e2bcad15cb8c0e5903a16239a652b135cb3d6deadd99f4b239bbc915c10e0df6",
+    "fd1d11f9c1e99b6995ab089ab5cf18b893326a99db160f099e6376e79a55abd3"
+   ],
+   "hash": "ef9e02f4fe48a4e34332252beda1ec597f4fba71de65dbc648a54764751e996a",
+   "bytes": 5888946,
+   "imported": true,
+   "phase2Replay": true,
+   "wrongVersionRejected": true,
+   "brokenLinkRejected": true,
+   "emptyClimateRejected": true,
+   "collections": {
+    "plates": 8,
+    "continents": 2,
+    "seaRegions": 2,
+    "mountainSystems": 6,
+    "volcanicZones": 12,
+    "riverBasins": 6,
+    "climateBands": 172,
+    "reliefRegions": 5,
+    "archipelagoRegions": 1,
+    "coastalOpportunityMap": 9,
+    "chokepoints": 4,
+    "macroRoutes": 10,
+    "isolatedZones": 1,
+    "strategicRegions": 11,
+    "marineRouteGeometry": 10
+   }
+  },
+  {
+   "seed": 3224355349,
+   "generationVersion": "worldgen-v1-c3",
+   "exported": false,
+   "phase": "phase1",
+   "kind": "retryable_gameplay",
+   "decision": {
+    "phase": "phase1",
+    "verified": true,
+    "predicates": [
+     {
+      "id": "chokeValue",
+      "actual": 0.28812853676745054,
+      "compared": 0.2881,
+      "minimum": 0.3,
+      "sources": [
+       "chokepointRecords",
+       "strategicRegionCandidates",
+       "coastalAccessTopology"
+      ],
+      "geographic": false
+     }
+    ],
+    "scores": {
+     "diversity": 0.5579,
+     "routeRichness": 0.8001,
+     "chokeValue": 0.2881,
+     "archipelagoSignificance": 0.686,
+     "centerPeripheryContrast": 0.5725,
+     "historyPotential": 0.5983
+    },
+    "meanScore": 0.5838166666666668,
+    "macroSeed": 1388725553,
+    "reportedFailures": [
+     "choke usefulness score 0.29 is below the minimum threshold."
+    ],
+    "sourceCounts": {
+     "continentSummaryCount": 2,
+     "seaIdentityCount": 2,
+     "coastalProfileCount": 1,
+     "exceptionalCoastalNodeCount": 0,
+     "routeCount": 6,
+     "corridorCount": 5,
+     "chokepointCount": 1,
+     "isolatedZoneCount": 1,
+     "peripheryClusterCount": 2,
+     "archipelagoMacrozoneCount": 1,
+     "strategicCandidateCount": 8
+    },
+    "endpointIds": [
+     "land_node_regseg_002",
+     "land_node_regseg_001",
+     "land_terminal_coastal_access_29288",
+     "land_terminal_coastal_access_5729"
+    ],
+    "references": [
+     [
+      "chk_island_chain_001",
+      "island_passage_5216_cont_01"
+     ]
+    ],
+    "dependencies": 14,
+    "status": "retryable_gameplay",
+    "missing": [],
+    "phase2": "not_run"
+   },
+   "reason": "[worldgen/foundation] phase1: Invalid Phase 1 handoff."
+  }
+ ]
+}
