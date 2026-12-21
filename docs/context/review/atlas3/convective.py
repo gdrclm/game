@@ -39,6 +39,8 @@ class Moist(Exchange):
         lo,hi,taken,j=super().advance(flow,x,y,supply)
         moved=np.maximum(lo-self.trigger,0)*self.part
         active=moved>0
+        if hasattr(self.g,'history'):
+            self.g.history.append(np.packbits(active))
         self.count+=active & ~self.g.active
         self.duration+=active
         self.g.active=active

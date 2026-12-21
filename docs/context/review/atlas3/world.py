@@ -65,6 +65,9 @@ def run(d,t,i,mode):
             assert not rows or before==rows[-1]['end']
             if year==3 and k==0:
                 identity['start']=before
+                if mode in ('joint','repeat'):
+                    g.history=[]
+                    initialActive=np.packbits(g.active)
             prev=state.stocks()
             r,worst=integrate(state,g,col,b[k],n,basin,thermal[k],
                 fall=300. if mode=='warmFall' else 1000.)
@@ -101,6 +104,8 @@ def run(d,t,i,mode):
         years=years,seasons=rows,initial=rows[0]['start'])
     dest=t/mode
     dest.mkdir(exist_ok=True)
+    if hasattr(g,'history'):
+        np.savez_compressed(dest/f'{seed}-events.npz',initial=initialActive,active=np.stack(g.history))
     np.savez_compressed(dest/f'{seed}.npz',**packet,**extra,identity=json.dumps(identity,allow_nan=False),
         seed=seed,area=p.area,z=z.ravel(),down=down.ravel(),neighbors=p.neighbors,
         fineIds=reg['ids'],fineZ=reg['z'],basins=basin.labels,**{k:geo[k] for k in geo if k not in ('report','z')})
