@@ -1,5 +1,7 @@
 # phase2
 
+[[water_cycle|Atlas-2]] · Лаборатория `docs/context/review/atlas2/`. `observations.py` проверяет передачу. `observations.cjs` и `observations.owners.cjs` · диагностические вызовы и строгий отказ. Оценки без физического основания остаются null.
+
 Приём физической среды, давление, ритмы, восстановление и экспорт. Исторические события здесь не моделируются.
 
 [[00_INDEX]] · [[macro]] · [[foundation]]

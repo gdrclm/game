@@ -1,5 +1,7 @@
 # climate
 
+[[water_cycle|Atlas-2]] · Лаборатория `docs/context/review/atlas2/`. `weather.py` · atmosphere, transfer, integrate. `weather_check.py` проверяет профиль. `band.py` сравнивает сетки в одной полосе.
+
 [[water_cycle|Лаборатория B → C → D]] · [Результат](../docs/context/FOUNDATION_WATER_CYCLE.md). Четыре входа L, 12 сезонов, два строгих экспорта. В игру не перенесено.
 
 Гидрология, сток, климат, морская обработка и источники воды.

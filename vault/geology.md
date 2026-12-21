@@ -1,5 +1,7 @@
 # geology
 
+[[water_cycle|Atlas-2]] · Лаборатория `docs/context/review/atlas2/`. `geology.py` · build, transfer и solve. `region.py` · refine сохраняет знак и объём при 8×8. Контроль стыка 81/174 в `geology_check.py`.
+
 Плиты, кора, рельеф, поднятие и независимый уровень воды.
 
 [[00_INDEX]] · [[procedural|Опыт 06-A2-L]] · [[climate]] · [[islands]] · [[provinces|Опыт 06-A2-K]]

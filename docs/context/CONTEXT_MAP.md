@@ -1,5 +1,7 @@
 # Context map — read before work
 
+[Atlas-2 · 06-A2-M](FOUNDATION_ATLAS_2.md) · [задание](06_A2_M_ATLAS_2_GOAL.md) · [повтор](review/atlas2/README.md) · [атлас](review/atlas2/atlas.pdf) · [числа](review/atlas2/evidence/comparison.json)
+
 [Планетарный опыт 06-A2-M](FOUNDATION_PLANETARY_PRECIPITATION.md) · [запуск](review/planetary/README.md) · [владельцы](review/planetary/TOPOLOGY.md) · [климат](review/planetary/CONSUMERS.md) · [конденсат](review/planetary/CLOUD.md) · [сравнение](review/planetary/atlas.pdf)
 
 [Вертикальный обмен A–D](FOUNDATION_VERTICAL_EXCHANGE.md) · [Код и проверка](review/vertical-exchange/README.md) · [Топология](review/vertical-exchange/B.md) · [Наблюдения](review/vertical-exchange/C.md) · [Решения](AUTHOR_REVIEW_QUEUE.md)
