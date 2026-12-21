@@ -38,6 +38,12 @@ def run(d,t,i,mode):
     source=geo['report']
     if mode=='half':
         n*=2
+    if mode=='wind':
+        reference=atmosphere(p,z,raw['fields']['prevailingWindField'])[-1]
+        assert reference>=n, 'need a common stable step'
+        n=reference
+    if mode in ('half','wind'):
+        flow['maxCFL']=float(90*DAY/n*f.rate.max())
     print(seed,mode,n,flush=True)
     state=State.initial(np.maximum(-z,0)*KGM)
     total=source['W']*KGM*N

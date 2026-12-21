@@ -3,8 +3,8 @@ import json
 from pathlib import Path
 import numpy as np
 from scipy.sparse import csr_matrix
-from sphere import Planet
-from strategy import N, SHAPE, LIMIT, evaluate, measure, paths, platforms
+from sphere import Planet,arc,xyz
+from strategy import coast,continents,N, SHAPE, LIMIT, evaluate, measure, paths, platforms
 from region import refine
 
 
@@ -95,5 +95,19 @@ def surface(p):
     return dict(seamBodies=2,landings=[2,1,2],badRegion='rejected',equalSaddle='excluded')
 
 
+def corner(p):
+    z=np.full(SHAPE,-.05)
+    z[0,2]=.02
+    land=continents(z.ravel(),np.zeros(N),p.i,p.j)[1:]
+    reg=refine(p,dict(z=z,bed=z,owners=z*0,uplift=z*0))
+    # Top and left faces of subcell zero both meet coarse parent 255.
+    assert 0 in reg['ids'] and 255 not in reg['ids']
+    graph,parents,keys,*_=coast(p,z.ravel(),(z<=0).ravel(),reg,*land)
+    u,v=[np.flatnonzero(keys==k).item() for k in (0,-256)]
+    expected=arc(xyz(np.array([-3.5/8]),np.array([-3.5/8])),p.xyz[[255]])[0]/1000
+    assert np.isclose(graph[u,v],expected) and graph[u,v]==graph[v,u]
+    return dict(faces=2,moves=1,km=float(expected))
+
+
 if __name__=='__main__':
-    print(json.dumps(dict(archive=baseline(),closure=alternative(),surface=surface(Planet())),indent=1))
+    print(json.dumps(dict(corner=corner(Planet()),archive=baseline(),closure=alternative(),surface=surface(Planet())),indent=1))

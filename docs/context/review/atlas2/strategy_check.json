@@ -1,4 +1,9 @@
 {
+ "corner": {
+  "faces": 2,
+  "moves": 1,
+  "km": 111.59931516185816
+ },
  "archive": {
   "legs": [
    10,
