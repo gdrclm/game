@@ -1,0 +1,850 @@
+{
+ "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+ "stepM": 30000.0,
+ "synthetic": {
+  "polarFaces": [
+   192,
+   65280
+  ],
+  "gap": [
+   -0.9999749004870498,
+   0.9999749004870498
+  ],
+  "strain": [
+   0.07533949964429199,
+   -0.07533949964429199
+  ],
+  "opening": 256,
+  "closing": 256,
+  "maxReversalError": 2.220446049250313e-16,
+  "shearOnlyFaces": 512,
+  "failedClosed": [
+   "CFL",
+   "negativeW",
+   "nanW"
+  ]
+ },
+ "worlds": [
+  {
+   "report": {
+    "seed": 2027808484,
+    "W": 0.08860343512870011,
+    "levelV": 0.08299491427813815,
+    "waterErrorV": -1.3877787807814457e-17,
+    "source": "4bcc0a4d89c41d1b45d9bf7134e9696c24a0fadd66fc2c96dc4b7888592705a9",
+    "motion": "8f9b2049d42ad4fccae51aea0c0815b9b61f44d3250037e77660a69fe544e0d3",
+    "stockError": 1.3912582689677823e-13,
+    "contacts": 1249,
+    "opening": 566,
+    "closing": 683,
+    "cfl": 0.47726759951961484,
+    "wet": 24342,
+    "z": "c7f76b6e5bc9d0ddd7afa44c03af2c17b8a4b33ccc5082615f00946f1d28040a"
+   },
+   "phase0": "183f9836711c51c470fde15dab8d6188ac21a338f38c84ee7fe1410954862e25",
+   "axisUnchanged": true,
+   "exactRestoration": true,
+   "rotationError": 4.440892098500626e-16,
+   "lineage": {
+    "rootError": 1.4840012132214606e-14,
+    "fragments": 196600,
+    "roots": 96,
+    "routes": "642583f6c97f046c10ef2035b69a5efa14df750e43d86a5da237fb2f5191e920",
+    "weights": "81c276c98f670a590f7759781f2c354b1caa57388b1c66caed274b598a90c8be",
+    "damagedRejected": true
+   },
+   "jumps": {
+    "joined": {
+     "atlas1": {
+      "faces": 382,
+      "plateChanges": 367,
+      "meanJumpKm": 1.5624759306082225,
+      "maxKm": 12.825218119367637,
+      "maxPair": [
+       81,
+       174
+      ],
+      "meanCrustContrast": 0.10732984293193717,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.5296074842894256,
+       6.273718764425835,
+       7.210352093958515
+      ],
+      "meanAbsoluteSlope": 0.00787839876386014
+     },
+     "noMotion": {
+      "faces": 382,
+      "plateChanges": 20,
+      "meanJumpKm": 1.0713520196423174,
+      "maxKm": 7.797264175758817,
+      "maxPair": [
+       81,
+       174
+      ],
+      "meanCrustContrast": 0.10732984293193717,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.23834051724137933,
+       6.329636026884153,
+       7.104371361387557
+      ],
+      "meanAbsoluteSlope": 0.005402027808469
+     },
+     "atlas2": {
+      "faces": 382,
+      "plateChanges": 20,
+      "meanJumpKm": 1.0220322591585589,
+      "maxKm": 7.654361259790344,
+      "maxPair": [
+       81,
+       174
+      ],
+      "meanCrustContrast": 0.10421111050463006,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.2381508901004888,
+       6.060506368038702,
+       6.753983001257571
+      ],
+      "meanAbsoluteSlope": 0.00515334510403984
+     }
+    },
+    "old": {
+     "atlas1": {
+      "faces": 65154,
+      "plateChanges": 789,
+      "meanJumpKm": 0.6560563326736452,
+      "maxKm": 9.52192512978811,
+      "maxPair": [
+       16998,
+       16999
+      ],
+      "meanCrustContrast": 0.03138717500076741,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.26186332416349534,
+       2.5298363758665543,
+       6.538021202046637
+      ],
+      "meanAbsoluteSlope": 0.005409143536895707
+     },
+     "noMotion": {
+      "faces": 65154,
+      "plateChanges": 1229,
+      "meanJumpKm": 0.6335061051603683,
+      "maxKm": 8.699362048977891,
+      "maxPair": [
+       14880,
+       15136
+      ],
+      "meanCrustContrast": 0.03138717500076741,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.18295258620689686,
+       2.747428879310344,
+       6.60096883454469
+      ],
+      "meanAbsoluteSlope": 0.005203788565032476
+     },
+     "atlas2": {
+      "faces": 65154,
+      "plateChanges": 1229,
+      "meanJumpKm": 0.5488680342639758,
+      "maxKm": 8.000114434171685,
+      "maxPair": [
+       14880,
+       15136
+      ],
+      "meanCrustContrast": 0.031411820656422416,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.1806127625408468,
+       2.30004108699656,
+       5.959195146574578
+      ],
+      "meanAbsoluteSlope": 0.0045086457654549515
+     }
+    }
+   },
+   "absoluteShearMean": 0.40420374873038656,
+   "strainRange": [
+    -0.3119984214618263,
+    0.2239764060129681
+   ],
+   "upliftRangeKm": [
+    -2.0883132529189155,
+    0.7092615991425165
+   ],
+   "changedLand": {
+    "atlas1": 2220,
+    "quiet": 133,
+    "reversed": 91
+   },
+   "witness": {
+    "face": 246,
+    "distanceKm": 198.32404749244552,
+    "lengthKm": 78.1839327969553,
+    "legacyLocalContact": false,
+    "legacyPairSpan": false,
+    "adjacent": {
+     "pair": [
+      173,
+      174
+     ],
+     "legacyPlates": [
+      "plate_06",
+      "plate_05"
+     ],
+     "legacyType": "divergence",
+     "legacySpan": [
+      {
+       "x": 187.7446247464503,
+       "y": 45.42332657200811
+      },
+      {
+       "x": 173.36409736308318,
+       "y": -0.4574036511156194
+      }
+     ],
+     "currentPlates": [
+      "plate_05",
+      "plate_05"
+     ]
+    },
+    "gap": 0.0,
+    "shear": 0.0,
+    "jumpKm": 7.654361259790344,
+    "cells": [
+     {
+      "cell": 81,
+      "xyz": [
+       0.01556396484375,
+       0.21473615816421115,
+       0.9765480763255937
+      ],
+      "latLonDeg": [
+       77.56690383651545,
+       85.85448080060675
+      ],
+      "legacy": {
+       "owner": "plate_02",
+       "q": 1,
+       "freeBedKm": 6.270066268508406,
+       "supportKm": -0.004911567905049981,
+       "loadedKm": 3.9221396123685985,
+       "finalKm": 3.925694819895772
+      },
+      "current": {
+       "owner": "plate_05",
+       "motionSeed": 438205577,
+       "q": 0.9783569549163007,
+       "bedKm": 6.120706265424686,
+       "upliftKm": 0.0,
+       "loadedKm": 3.5629390611687985,
+       "donors": [
+        {
+         "slot": 162,
+         "profile": 81,
+         "parent": 81,
+         "root": 81,
+         "code": "I1",
+         "fraction": 0.4862154584621854
+        },
+        {
+         "slot": 163,
+         "profile": 81,
+         "parent": 81,
+         "root": 81,
+         "code": "I1",
+         "fraction": 0.4862154584621854
+        },
+        {
+         "slot": 164,
+         "profile": 82,
+         "parent": 81,
+         "root": 81,
+         "code": "I1",
+         "fraction": 0.002963018995964947
+        },
+        {
+         "slot": 165,
+         "profile": 82,
+         "parent": 81,
+         "root": 81,
+         "code": "I1",
+         "fraction": 0.002963018995964947
+        },
+        {
+         "slot": 348,
+         "profile": 174,
+         "parent": 430,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.010821522541849668
+        },
+        {
+         "slot": 349,
+         "profile": 174,
+         "parent": 430,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.010821522541849668
+        }
+       ]
+      }
+     },
+     {
+      "cell": 174,
+      "xyz": [
+       -0.01556396484375,
+       0.21473615816421115,
+       0.9765480763255937
+      ],
+      "latLonDeg": [
+       77.56690383651545,
+       94.14551919939325
+      ],
+      "legacy": {
+       "owner": "plate_05",
+       "q": 0,
+       "freeBedKm": -0.28598163568321405,
+       "supportKm": -3.5562632904279825,
+       "loadedKm": -8.904641572377365,
+       "finalKm": -8.899523299471864
+      },
+      "current": {
+       "owner": "plate_05",
+       "motionSeed": 438205577,
+       "q": 0.0,
+       "bedKm": -0.2841787540680595,
+       "upliftKm": 0.0,
+       "loadedKm": -4.091422198621545,
+       "donors": [
+        {
+         "slot": 348,
+         "profile": 174,
+         "parent": 430,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.4865767813603532
+        },
+        {
+         "slot": 349,
+         "profile": 174,
+         "parent": 430,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.4865767813603532
+        },
+        {
+         "slot": 350,
+         "profile": 175,
+         "parent": 431,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.0024607863812834293
+        },
+        {
+         "slot": 351,
+         "profile": 175,
+         "parent": 431,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.0024607863812834293
+        },
+        {
+         "slot": 860,
+         "profile": 430,
+         "parent": 686,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.010962432258363358
+        },
+        {
+         "slot": 861,
+         "profile": 430,
+         "parent": 686,
+         "root": 7589,
+         "code": "A1",
+         "fraction": 0.010962432258363358
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "report": {
+    "seed": 1168653571,
+    "W": 0.07896898749092135,
+    "levelV": 0.07169648893890188,
+    "waterErrorV": 0.0,
+    "source": "301a34bd7e3e52ced41b789bfb3fbf238ec556627530f44b112d9d0f94b26767",
+    "motion": "9ee9fba3112ca73f4546cd68d0b371c49707160673ce9b1ef41ff81f91d8ac0f",
+    "stockError": 1.204741127778327e-13,
+    "contacts": 1174,
+    "opening": 501,
+    "closing": 673,
+    "cfl": 0.4742213173457761,
+    "wet": 25596,
+    "z": "f5776382c9bdb20e38cd92ba152b00ec1d1ee444192279d9cd708ad6307a3580"
+   },
+   "phase0": "ce65a2c02f64b0a5cfde4048ac1117424e11056ccccf00d54ea1748ae6ab4c26",
+   "axisUnchanged": true,
+   "exactRestoration": true,
+   "rotationError": 3.3306690738754696e-16,
+   "lineage": {
+    "rootError": 1.2892404873101099e-14,
+    "fragments": 196600,
+    "roots": 93,
+    "routes": "03e73a983b300069fc93894560a94b2e8f1667aa6d030b26108524e3cac162e2",
+    "weights": "11332771d1815c5cceeb668db11ea28ec9e7dd8ad74f8724aefad05a2a60ef2c",
+    "damagedRejected": true
+   },
+   "jumps": {
+    "joined": {
+     "atlas1": {
+      "faces": 382,
+      "plateChanges": 356,
+      "meanJumpKm": 1.9057512590241448,
+      "maxKm": 8.274809563063986,
+      "maxPair": [
+       32567,
+       32712
+      ],
+      "meanCrustContrast": 0.2094240837696335,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.7184500092720512,
+       6.587955149868593,
+       7.247997293870918
+      ],
+      "meanAbsoluteSlope": 0.009609279777817857
+     },
+     "noMotion": {
+      "faces": 382,
+      "plateChanges": 56,
+      "meanJumpKm": 1.7458279479261574,
+      "maxKm": 7.682495058755102,
+      "maxPair": [
+       32567,
+       32712
+      ],
+      "meanCrustContrast": 0.2094240837696335,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.4822629310344816,
+       6.454792601600446,
+       7.043436569698732
+      ],
+      "meanAbsoluteSlope": 0.008802906001566243
+     },
+     "atlas2": {
+      "faces": 382,
+      "plateChanges": 56,
+      "meanJumpKm": 1.666537731524352,
+      "maxKm": 7.261346706920229,
+      "maxPair": [
+       32567,
+       32712
+      ],
+      "meanCrustContrast": 0.20652938019580513,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.444261658509541,
+       6.179172576502721,
+       6.880272087541438
+      ],
+      "meanAbsoluteSlope": 0.008403104679415307
+     }
+    },
+    "old": {
+     "atlas1": {
+      "faces": 65154,
+      "plateChanges": 751,
+      "meanJumpKm": 0.6608523179133321,
+      "maxKm": 9.040610049013964,
+      "maxPair": [
+       10184,
+       10440
+      ],
+      "meanCrustContrast": 0.02652177916935261,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.3202279836849525,
+       2.4782044711188846,
+       6.063790907657425
+      ],
+      "meanAbsoluteSlope": 0.005426068386729333
+     },
+     "noMotion": {
+      "faces": 65154,
+      "plateChanges": 1118,
+      "meanJumpKm": 0.6623981890966752,
+      "maxKm": 8.363447464288866,
+      "maxPair": [
+       6834,
+       6835
+      ],
+      "meanCrustContrast": 0.02652177916935261,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.27302395209580665,
+       2.6806983419797934,
+       6.205086394187689
+      ],
+      "meanAbsoluteSlope": 0.005417963936430416
+     },
+     "atlas2": {
+      "faces": 65154,
+      "plateChanges": 1118,
+      "meanJumpKm": 0.5865482844213422,
+      "maxKm": 8.128273816137707,
+      "maxPair": [
+       6834,
+       6835
+      ],
+      "meanCrustContrast": 0.026541202491586785,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.24770585885901164,
+       2.2942388179043447,
+       5.653496581100415
+      ],
+      "meanAbsoluteSlope": 0.004784306250855645
+     }
+    }
+   },
+   "absoluteShearMean": 0.24902114793369026,
+   "strainRange": [
+    -0.19996446921236222,
+    0.1802058656456338
+   ],
+   "upliftRangeKm": [
+    -1.0730143975825113,
+    0.9645190191936827
+   ],
+   "changedLand": {
+    "atlas1": 1221,
+    "quiet": 140,
+    "reversed": 91
+   }
+  },
+  {
+   "report": {
+    "seed": 1541067307,
+    "W": 0.09163236952332567,
+    "levelV": 0.08909479500909001,
+    "waterErrorV": -1.3877787807814457e-17,
+    "source": "85bb535d9f3ee426335055e47e71948d1d0ed4d4a9835c12d0bc84d111ab2666",
+    "motion": "2c2d68f481edf8f7336626f921e5c13bb42a3180dc55bdf6ab295a1e5a5bacd9",
+    "stockError": 1.0671700457051973e-13,
+    "contacts": 1158,
+    "opening": 604,
+    "closing": 554,
+    "cfl": 0.40943425432368696,
+    "wet": 25028,
+    "z": "fd909aa273acb418766731d40a60cfc55817ab7fee67fc4ab52dc08e3df783d3"
+   },
+   "phase0": "8234b2715d7876d6f87ec47e19250adb9864a1ec2acfd20a3b0b5f8e4434bd31",
+   "axisUnchanged": true,
+   "exactRestoration": true,
+   "rotationError": 3.3306690738754696e-16,
+   "lineage": {
+    "rootError": 1.61516967404237e-14,
+    "fragments": 196600,
+    "roots": 118,
+    "routes": "169d9ebd8e918e7259d079d23f9f90f5c6345145217e2f9d65b0adf27c2119b1",
+    "weights": "4bfd8912f7d392ec4f41244d510e415faf12422fe6d9f3725eb733e71e970067",
+    "damagedRejected": true
+   },
+   "jumps": {
+    "joined": {
+     "atlas1": {
+      "faces": 382,
+      "plateChanges": 380,
+      "meanJumpKm": 2.2877101638202824,
+      "maxKm": 9.105165229781278,
+      "maxPair": [
+       5,
+       250
+      ],
+      "meanCrustContrast": 0.225130890052356,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       1.0990291147028248,
+       6.915512067886679,
+       7.516346962273592
+      ],
+      "meanAbsoluteSlope": 0.011535213166257234
+     },
+     "noMotion": {
+      "faces": 382,
+      "plateChanges": 5,
+      "meanJumpKm": 2.0135240303323334,
+      "maxKm": 9.192957115191408,
+      "maxPair": [
+       5,
+       250
+      ],
+      "meanCrustContrast": 0.225130890052356,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.7114117024571536,
+       7.003618404681393,
+       7.6088876231410225
+      ],
+      "meanAbsoluteSlope": 0.010152697344526673
+     },
+     "atlas2": {
+      "faces": 382,
+      "plateChanges": 5,
+      "meanJumpKm": 1.8810825070401593,
+      "maxKm": 7.754889323011291,
+      "maxPair": [
+       6,
+       249
+      ],
+      "meanCrustContrast": 0.21542088243676313,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.6811337849533234,
+       6.78316854931353,
+       7.243431677638549
+      ],
+      "meanAbsoluteSlope": 0.009484893692036075
+     }
+    },
+    "old": {
+     "atlas1": {
+      "faces": 65154,
+      "plateChanges": 719,
+      "meanJumpKm": 0.8214344317258442,
+      "maxKm": 9.313557345190299,
+      "maxPair": [
+       15688,
+       15944
+      ],
+      "meanCrustContrast": 0.03243085612548731,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.42579105889923735,
+       2.9406617555248964,
+       6.610663054150107
+      ],
+      "meanAbsoluteSlope": 0.006716972982817154
+     },
+     "noMotion": {
+      "faces": 65154,
+      "plateChanges": 1153,
+      "meanJumpKm": 0.8205052367836257,
+      "maxKm": 8.944364042715662,
+      "maxPair": [
+       12242,
+       12243
+      ],
+      "meanCrustContrast": 0.03243085612548731,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.401056034482759,
+       3.10990948275862,
+       6.737211861732806
+      ],
+      "meanAbsoluteSlope": 0.006685578575162416
+     },
+     "atlas2": {
+      "faces": 65154,
+      "plateChanges": 1153,
+      "meanJumpKm": 0.6967230364543772,
+      "maxKm": 8.513171156076046,
+      "maxPair": [
+       12242,
+       12243
+      ],
+      "meanCrustContrast": 0.03244175232487684,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.33707612128383785,
+       2.577108713420699,
+       5.912628281347947
+      ],
+      "meanAbsoluteSlope": 0.005643544639275887
+     }
+    }
+   },
+   "absoluteShearMean": 0.4544860993094058,
+   "strainRange": [
+    -0.2550550070831413,
+    0.1716118169426979
+   ],
+   "upliftRangeKm": [
+    -0.5388971574535236,
+    1.0518224578113315
+   ],
+   "changedLand": {
+    "atlas1": 947,
+    "quiet": 123,
+    "reversed": 62
+   }
+  },
+  {
+   "report": {
+    "seed": 2027109451,
+    "W": 0.08387934658264501,
+    "levelV": 0.0805385681337617,
+    "waterErrorV": 0.0,
+    "source": "9c0256d6e2ee50f9cd0eb1523b2adb70ece9d70fdfe8c1c702e3d68cab3b40ff",
+    "motion": "6715f5f9afa96d903d9b33aba076ceb895925be4807c4988ba16e1dd84a01aa5",
+    "stockError": 1.1257164071899735e-13,
+    "contacts": 1188,
+    "opening": 484,
+    "closing": 704,
+    "cfl": 0.26819145009817835,
+    "wet": 23821,
+    "z": "95f7b1e11a3425356e478622dab2950ff3009cd1d3acaf7c4562f29d0d426321"
+   },
+   "phase0": "ac47b14bdc533af7489cba260ae43b6627325e858fec7332669a24e6a185d014",
+   "axisUnchanged": true,
+   "exactRestoration": true,
+   "rotationError": 3.3306690738754696e-16,
+   "lineage": {
+    "rootError": 1.0720184101891115e-14,
+    "fragments": 196600,
+    "roots": 109,
+    "routes": "08eb812fbe5be09fe208da611663902be83286bc83d14e187f0d5d1e62bd3f97",
+    "weights": "91ae6569d3f610d86c157daf01f606016ff0d8cabf20e21a25ae3a91d8a367ed",
+    "damagedRejected": true
+   },
+   "jumps": {
+    "joined": {
+     "atlas1": {
+      "faces": 382,
+      "plateChanges": 379,
+      "meanJumpKm": 2.1598260175322292,
+      "maxKm": 7.846389193761717,
+      "maxPair": [
+       7,
+       248
+      ],
+      "meanCrustContrast": 0.299738219895288,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.5707953121522045,
+       6.666249192119499,
+       7.148558711781417
+      ],
+      "meanAbsoluteSlope": 0.010890388961099139
+     },
+     "noMotion": {
+      "faces": 382,
+      "plateChanges": 34,
+      "meanJumpKm": 2.060317675856903,
+      "maxKm": 8.268255500335243,
+      "maxPair": [
+       32630,
+       32649
+      ],
+      "meanCrustContrast": 0.299738219895288,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.5153448275862057,
+       6.692874886562791,
+       7.165620085819449
+      ],
+      "meanAbsoluteSlope": 0.010388642738523092
+     },
+     "atlas2": {
+      "faces": 382,
+      "plateChanges": 34,
+      "meanJumpKm": 1.9772232986006226,
+      "maxKm": 7.842368058646846,
+      "maxPair": [
+       32630,
+       32649
+      ],
+      "meanCrustContrast": 0.29190271548178903,
+      "lengthKm": 29866.26232843695,
+      "p50p95p99Km": [
+       0.5384339791673363,
+       6.282556797671289,
+       6.929067531319244
+      ],
+      "meanAbsoluteSlope": 0.009969659875340828
+     }
+    },
+    "old": {
+     "atlas1": {
+      "faces": 65154,
+      "plateChanges": 726,
+      "meanJumpKm": 0.6547831658182482,
+      "maxKm": 8.977351641572819,
+      "maxPair": [
+       21690,
+       21691
+      ],
+      "meanCrustContrast": 0.03308315682843724,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.2554237743267921,
+       2.591855774631188,
+       6.525807420600826
+      ],
+      "meanAbsoluteSlope": 0.005412624408190999
+     },
+     "noMotion": {
+      "faces": 65154,
+      "plateChanges": 1154,
+      "meanJumpKm": 0.6366683726860738,
+      "maxKm": 8.306738620302207,
+      "maxPair": [
+       29461,
+       29717
+      ],
+      "meanCrustContrast": 0.03308315682843724,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.19512453541193517,
+       2.7327779139995854,
+       6.588265277332974
+      ],
+      "meanAbsoluteSlope": 0.005248020778863917
+     },
+     "atlas2": {
+      "faces": 65154,
+      "plateChanges": 1154,
+      "meanJumpKm": 0.5695958113664208,
+      "maxKm": 7.92769620167233,
+      "maxPair": [
+       15484,
+       15485
+      ],
+      "meanCrustContrast": 0.03311961011707792,
+      "lengthKm": 8793378.485481873,
+      "p50p95p99Km": [
+       0.19249158019149232,
+       2.3706475751690133,
+       5.910221911685927
+      ],
+      "meanAbsoluteSlope": 0.004678707981078279
+     }
+    }
+   },
+   "absoluteShearMean": 0.33154600138085183,
+   "strainRange": [
+    -0.18472385322948237,
+    0.12450086250745884
+   ],
+   "upliftRangeKm": [
+    -0.7413798803708218,
+    0.871073395620519
+   ],
+   "changedLand": {
+    "atlas1": 1400,
+    "quiet": 87,
+    "reversed": 68
+   }
+  }
+ ]
+}
