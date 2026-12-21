@@ -1,6 +1,7 @@
 # geology
 
 [[water_cycle|Atlas-4]] · `docs/context/review/atlas4/` · `seeds.py` и `core.cjs` дают исходные данные для произвольного uint32. `crust.py` → `processes.py` · перенос, питание и берег. [Проверка](../docs/context/review/atlas4/CHECKPOINT.md).
+- `docs/context/review/atlas4/kinship.py` · split, submarine, discharge и mountain_systems. Регрессия 20995 в `check_identity.py`. Отделять перенос растровых средних от деформации.
 
 [[water_cycle|Atlas-3]] · Лаборатория `docs/context/review/atlas3/`. `heritage.py` · birth и build. `ancestors.py` проверяет бюджет и вращение. `identity.py` · split и ranges. Не назначать родство по соседству.
 

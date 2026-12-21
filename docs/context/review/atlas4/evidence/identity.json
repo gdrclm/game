@@ -1,0 +1,147 @@
+{
+ "version": "worldgen-v1-06a2m-atlas-4",
+ "controls": {
+  "localSill": true,
+  "remoteSill": true,
+  "noForcingRejected": true,
+  "brokenBridgeRejected": true,
+  "neighborRejected": true,
+  "bypassRejected": true,
+  "foreignSpillDetected": true,
+  "openingNotRange": true,
+  "preexistingPeakRejected": true,
+  "restored": true
+ },
+ "worlds": [
+  {
+   "seed": 2027808484,
+   "islands": 66,
+   "atLeastSeven": 16,
+   "supported": 3,
+   "A": 0,
+   "rigidOnly": 0,
+   "B": 0,
+   "localB": 0,
+   "localLargeB": 0,
+   "ranges": 21,
+   "sensitivity": [
+    {
+     "steps": 2,
+     "A": [],
+     "B": [],
+     "mountains": 20,
+     "islands": 70,
+     "flips": 7
+    },
+    {
+     "steps": 4,
+     "A": [],
+     "B": [],
+     "mountains": 20,
+     "islands": 71,
+     "flips": 10
+    }
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "islands": 173,
+   "atLeastSeven": 15,
+   "supported": 2,
+   "A": 2,
+   "rigidOnly": 2,
+   "B": 11,
+   "localB": 0,
+   "localLargeB": 0,
+   "ranges": 13,
+   "sensitivity": [
+    {
+     "steps": 2,
+     "A": [
+      "A/20995/14904",
+      "A/20995/17144"
+     ],
+     "B": [
+      "B/20995/44/16145/16403"
+     ],
+     "mountains": 13,
+     "islands": 178,
+     "flips": 6
+    },
+    {
+     "steps": 4,
+     "A": [
+      "A/20995/14904",
+      "A/20995/17144"
+     ],
+     "B": [
+      "B/20995/44/16145/16403"
+     ],
+     "mountains": 13,
+     "islands": 179,
+     "flips": 9
+    }
+   ]
+  },
+  {
+   "seed": 1541067307,
+   "islands": 37,
+   "atLeastSeven": 14,
+   "supported": 4,
+   "A": 0,
+   "rigidOnly": 0,
+   "B": 0,
+   "localB": 0,
+   "localLargeB": 0,
+   "ranges": 11,
+   "sensitivity": [
+    {
+     "steps": 2,
+     "A": [],
+     "B": [],
+     "mountains": 11,
+     "islands": 40,
+     "flips": 3
+    },
+    {
+     "steps": 4,
+     "A": [],
+     "B": [],
+     "mountains": 11,
+     "islands": 45,
+     "flips": 8
+    }
+   ]
+  },
+  {
+   "seed": 2027109451,
+   "islands": 114,
+   "atLeastSeven": 15,
+   "supported": 3,
+   "A": 0,
+   "rigidOnly": 0,
+   "B": 0,
+   "localB": 0,
+   "localLargeB": 0,
+   "ranges": 21,
+   "sensitivity": [
+    {
+     "steps": 2,
+     "A": [],
+     "B": [],
+     "mountains": 20,
+     "islands": 115,
+     "flips": 1
+    },
+    {
+     "steps": 4,
+     "A": [],
+     "B": [],
+     "mountains": 20,
+     "islands": 115,
+     "flips": 1
+    }
+   ]
+  }
+ ]
+}
