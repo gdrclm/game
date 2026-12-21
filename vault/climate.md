@@ -1,5 +1,7 @@
 # climate
 
+[[water_cycle|Atlas-3]] · Лаборатория `docs/context/review/atlas3/`. `convective.py` · onset и Moist.advance. `experiments.py` · strip и climate. `episodes.py` проверяет длительность активности, не число штормов.
+
 [[water_cycle|Atlas-2]] · Лаборатория `docs/context/review/atlas2/`. `weather.py` · atmosphere, transfer, integrate. `weather_check.py` проверяет профиль. `band.py` сравнивает сетки в одной полосе.
 
 [[water_cycle|Лаборатория B → C → D]] · [Результат](../docs/context/FOUNDATION_WATER_CYCLE.md). Четыре входа L, 12 сезонов, два строгих экспорта. В игру не перенесено.

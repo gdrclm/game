@@ -2,12 +2,14 @@
 
 21 декабря 2026 · AUTHOR: утверждены пять направлений Atlas-3 в едином экспериментальном Goal: сферическое происхождение предков с сохранением наследования, физическая идентичность гор и островов, ограниченная влажная конвекция и достаточность климата, стратегическая сеть, причинная интерпретация пяти игровых оценок. Внедрение не утверждено. [Активный Goal](../docs/context/06_A2_M_ATLAS_3_GOAL.md).
 
+[Atlas-3 · совместный результат](../docs/context/FOUNDATION_ATLAS_3.md) · [команды](../docs/context/review/atlas3/README.md) · [карты](../docs/context/review/atlas3/atlas.pdf). Строгий вход закрыт.
+- `docs/context/review/atlas3/check.sh` · общий повтор. В этом каталоге `world.py` связывает [[geology]], [[climate]] и прежние Basins.route. `links.py` проверяет сеть, `intake.py` — [[phase2]]. `contrast.py` сравнивает корни.
+- [Контроль Atlas-2](../docs/context/FOUNDATION_ATLAS_2.md) · `docs/context/review/atlas2/check.sh` и `basin.py`. [Решения и границы опытов](../docs/context/AUTHOR_REVIEW_QUEUE.md).
+
 20 декабря 2026 · AUTHOR: утверждены все четыре направления доработки Atlas-2 в одном Goal: планетарная геология, гидрология впадин, уточнение климата, причинные потребители и стратегические маршруты. Atlas-1 сохраняется как контроль. [Активный Goal](../docs/context/06_A2_M_ATLAS_2_GOAL.md). Внедрение не утверждено.
 
-[Atlas-2 · результат](../docs/context/FOUNDATION_ATLAS_2.md) · [Команды](../docs/context/review/atlas2/README.md) · [Карты](../docs/context/review/atlas2/atlas.pdf). Изолированная лаборатория, без строгого экспорта.
-- `docs/context/review/atlas2/check.sh` · общий повтор. В этом каталоге `joint.py` связывает [[geology]], `basin.py` (Basins.route), [[climate]], `strategy_run.py` (пути) и [[phase2]].
-
 20 декабря 2026 · AUTHOR: выполнить все три утверждённых направления C/B/B в одном экспериментальном проходе 06-A2-M. Не ждать окончательной приёмки отдельного направления для начала остальных. Получить совместную экспериментальную версию, остаточные дефекты и калибровку перенести на следующую итерацию. Не отменяет материальный баланс, честность результатов и запрет на внедрение. [Goal](../docs/context/06_A2_M_PLANETARY_PRECIPITATION_GOAL.md).
+
 [Первый опыт 06-A2-M](../docs/context/FOUNDATION_PLANETARY_PRECIPITATION.md) завершён. [Атлас](../docs/context/review/planetary/atlas.pdf) · [версия и команды](../docs/context/review/planetary/README.md). Внедрение открыто.
 
 ## Планета M
