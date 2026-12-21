@@ -1,0 +1,458 @@
+{
+ "atlas1": [
+  {
+   "seed": 2027808484,
+   "closedFilmShare": 0.9918288024690695,
+   "peakCell": 12898,
+   "peakFilmKgM2": 73996.54194095773,
+   "peakCatchmentM2": 202357120813.8198,
+   "peakAfterKgM2": 73996.54194095773,
+   "peakOutlet": {
+    "node": 411,
+    "edge": [
+     12898,
+     12899
+    ],
+    "path": [
+     12898,
+     12899,
+     12900
+    ],
+    "saddleV": 0.06250198634682996,
+    "receiver": 12900,
+    "directOcean": true,
+    "capacityM3": 3723780411959.0483,
+    "passedKg": 0.0
+   },
+   "peakCurve": {
+    "levelV": [
+     0.054992752427215325,
+     0.06224876000227195,
+     0.06250198634682996
+    ],
+    "areaM2": [
+     15565932370.29383,
+     31131864740.58766,
+     31131864740.58766
+    ],
+    "volumeM3": [
+     0.0,
+     3480826691214.267,
+     3723780411959.049
+    ]
+   },
+   "snapshotRepartition": {
+    "leaves": 1098,
+    "merges": 385,
+    "roots": 713,
+    "capacityM3": 1.1607011098898118e+16,
+    "oceanReturnKg": 21188635914596.88,
+    "internalTransfersKg": 194761331757286.34,
+    "lakeKg": 4.392903328758591e+16,
+    "lakeM3": 43067679693711.68,
+    "wetM2": 13416556810303.531,
+    "peakCell": 12898,
+    "maxKgM2": 73996.54194095773
+   },
+   "pressureTest": {
+    "leaves": 1098,
+    "merges": 385,
+    "roots": 713,
+    "capacityM3": 1.1607011098898118e+16,
+    "oceanReturnKg": 1.707955459126175e+22,
+    "internalTransfersKg": 1.9193605291759404e+22,
+    "lakeKg": 1.1839151320876083e+19,
+    "lakeM3": 1.160701109889812e+16,
+    "wetM2": 34150378727534.914,
+    "peakCell": 21868,
+    "maxKgM2": 2322988.8791073915
+   },
+   "relativeResidual": 0.0,
+   "curveWorst": 4.99127956208232e-16,
+   "zeroFeedRoundoffShare": 4.672667109783028e-17,
+   "checkedPaths": 1483
+  },
+  {
+   "seed": 1168653571,
+   "closedFilmShare": 0.9888327445802165,
+   "peakCell": 13407,
+   "peakFilmKgM2": 40396.154239009724,
+   "peakCatchmentM2": 202357120813.8198,
+   "peakAfterKgM2": 40396.154239009724,
+   "peakOutlet": {
+    "node": 402,
+    "edge": [
+     13919,
+     13920
+    ],
+    "path": [
+     13407,
+     13663,
+     13919,
+     13920
+    ],
+    "saddleV": 0.09384290049838381,
+    "receiver": 13920,
+    "directOcean": false,
+    "capacityM3": 14928374583403.393,
+    "passedKg": 0.0
+   },
+   "peakCurve": {
+    "levelV": [
+     0.07310149042209349,
+     0.08861668607008472,
+     0.09208026262801544,
+     0.09214840949233519,
+     0.09214849493537777,
+     0.09384290049838381
+    ],
+    "areaM2": [
+     15565932370.29383,
+     31131864740.58766,
+     46697797110.88149,
+     62263729481.17532,
+     77829661851.46915,
+     77829661851.46915
+    ],
+    "volumeM3": [
+     0.0,
+     7442895638173.016,
+     10765965413169.834,
+     10864038942638.914,
+     10864202896394.549,
+     14928374583403.393
+    ]
+   },
+   "snapshotRepartition": {
+    "leaves": 1023,
+    "merges": 300,
+    "roots": 723,
+    "capacityM3": 1.0203395879661694e+16,
+    "oceanReturnKg": 0.0,
+    "internalTransfersKg": 2021933853058.7263,
+    "lakeKg": 2.825163494986151e+16,
+    "lakeM3": 27697681323393.64,
+    "wetM2": 11892372330904.486,
+    "peakCell": 13407,
+    "maxKgM2": 40396.154239009724
+   },
+   "pressureTest": {
+    "leaves": 1023,
+    "merges": 300,
+    "roots": 723,
+    "capacityM3": 1.0203395879661694e+16,
+    "oceanReturnKg": 1.5913541351013333e+22,
+    "internalTransfersKg": 2.20106158634427e+22,
+    "lakeKg": 1.040746379725493e+19,
+    "lakeM3": 1.0203395879661696e+16,
+    "wetM2": 30773848296070.902,
+    "peakCell": 25941,
+    "maxKgM2": 2057330.166700906
+   },
+   "relativeResidual": 1.1932581867057674e-16,
+   "curveWorst": 4.6725048542083e-16,
+   "zeroFeedRoundoffShare": 3.4768924207980174e-17,
+   "checkedPaths": 1323
+  },
+  {
+   "seed": 1541067307,
+   "closedFilmShare": 0.9882420980231189,
+   "peakCell": 24705,
+   "peakFilmKgM2": 51196.94050619269,
+   "peakCatchmentM2": 93395594221.76299,
+   "peakAfterKgM2": 51196.94050619269,
+   "peakOutlet": {
+    "node": 851,
+    "edge": [
+     24705,
+     24961
+    ],
+    "path": [
+     24705,
+     24961,
+     25217
+    ],
+    "saddleV": 0.04443796058355304,
+    "receiver": 25217,
+    "directOcean": false,
+    "capacityM3": 984964591885.4142,
+    "passedKg": 0.0
+   },
+   "peakCurve": {
+    "levelV": [
+     0.042384738411382794,
+     0.04443796058355304
+    ],
+    "areaM2": [
+     15565932370.29383,
+     15565932370.29383
+    ],
+    "volumeM3": [
+     0.0,
+     984964591885.4141
+    ]
+   },
+   "snapshotRepartition": {
+    "leaves": 1119,
+    "merges": 376,
+    "roots": 743,
+    "capacityM3": 1.2164991080333466e+16,
+    "oceanReturnKg": 123280606880103.7,
+    "internalTransfersKg": 467285614853127.8,
+    "lakeKg": 5.05590149990097e+16,
+    "lakeM3": 49567661763734.99,
+    "wetM2": 12515009625716.24,
+    "peakCell": 23420,
+    "maxKgM2": 58204.792397879806
+   },
+   "pressureTest": {
+    "leaves": 1119,
+    "merges": 376,
+    "roots": 743,
+    "capacityM3": 1.2164991080333466e+16,
+    "oceanReturnKg": 1.7405870031456858e+22,
+    "internalTransfersKg": 1.900616873689749e+22,
+    "lakeKg": 1.2408290901940136e+19,
+    "lakeM3": 1.2164991080333466e+16,
+    "wetM2": 35365798345307.586,
+    "peakCell": 23751,
+    "maxKgM2": 1936160.683762428
+   },
+   "relativeResidual": -2.1817750223413761e-16,
+   "curveWorst": 4.3544685424722665e-16,
+   "zeroFeedRoundoffShare": 2.90803148667534e-17,
+   "checkedPaths": 1495
+  },
+  {
+   "seed": 2027109451,
+   "closedFilmShare": 0.9888019758829848,
+   "peakCell": 20148,
+   "peakFilmKgM2": 108652.27582713072,
+   "peakCatchmentM2": 77829661851.46915,
+   "peakAfterKgM2": 108652.27582713072,
+   "peakOutlet": {
+    "node": 753,
+    "edge": [
+     20148,
+     20149
+    ],
+    "path": [
+     20148,
+     20149,
+     20150
+    ],
+    "saddleV": 0.03452274628902602,
+    "receiver": 20150,
+    "directOcean": true,
+    "capacityM3": 4701071140309.227,
+    "passedKg": 0.0
+   },
+   "peakCurve": {
+    "levelV": [
+     0.024723060515798284,
+     0.03452274628902602
+    ],
+    "areaM2": [
+     15565932370.29383,
+     15565932370.29383
+    ],
+    "volumeM3": [
+     0.0,
+     4701071140309.227
+    ]
+   },
+   "snapshotRepartition": {
+    "leaves": 1248,
+    "merges": 408,
+    "roots": 840,
+    "capacityM3": 1.3476879090535398e+16,
+    "oceanReturnKg": 1379048902571046.5,
+    "internalTransfersKg": 0.0,
+    "lakeKg": 4.7046881469036856e+16,
+    "lakeM3": 46124393597094.95,
+    "wetM2": 13775850147710.041,
+    "peakCell": 20148,
+    "maxKgM2": 108652.27582713072
+   },
+   "pressureTest": {
+    "leaves": 1248,
+    "merges": 408,
+    "roots": 840,
+    "capacityM3": 1.3476879090535398e+16,
+    "oceanReturnKg": 1.9412537181454354e+22,
+    "internalTransfersKg": 2.8354102192815286e+22,
+    "lakeKg": 1.3746416672346106e+19,
+    "lakeM3": 1.3476879090535398e+16,
+    "wetM2": 38961528722845.46,
+    "peakCell": 11274,
+    "maxKgM2": 1971202.9078797135
+   },
+   "relativeResidual": 0.0,
+   "curveWorst": 5.150431334168421e-16,
+   "zeroFeedRoundoffShare": 4.2521605594991046e-17,
+   "checkedPaths": 1656
+  }
+ ],
+ "fixtures": {
+  "merged": {
+   "node": 3,
+   "edge": [
+    2,
+    3
+   ],
+   "path": [
+    2,
+    3,
+    4
+   ],
+   "saddleV": 1.2724780094512814e-07,
+   "receiver": 4,
+   "directOcean": true,
+   "capacityM3": 7.000000000000002,
+   "passedKg": 3059.9999999999977
+  },
+  "splitByEvaporation": true,
+  "evaporation": {
+   "takenKg": 2040.0,
+   "remainingWetM2": 510.0,
+   "residual": 0.0
+  },
+  "cascade": {
+   "leaves": 3,
+   "merges": 0,
+   "roots": 3,
+   "capacityM3": 9.0,
+   "oceanReturnKg": 2039.9999999999998,
+   "internalTransfersKg": 11220.0,
+   "lakeKg": 9180.0,
+   "lakeM3": 9.0,
+   "wetM2": 3060.0,
+   "peakCell": 6,
+   "maxKgM2": 3.9999999999999996
+  },
+  "equalSaddles": {
+   "node": 1,
+   "edge": [
+    2,
+    1
+   ],
+   "path": [
+    2,
+    1,
+    0
+   ],
+   "saddleV": 9.543585070884609e-08,
+   "receiver": 0,
+   "directOcean": true,
+   "capacityM3": 1.9999999999999998,
+   "passedKg": 2040.0
+  },
+  "seam": {
+   "node": 1,
+   "edge": [
+    16640,
+    16895
+   ],
+   "path": [
+    16640,
+    16895,
+    17151
+   ],
+   "saddleV": 6.362390047256407e-08,
+   "receiver": 17151,
+   "directOcean": true,
+   "capacityM3": 15260718.01009199,
+   "passedKg": 15565932370.29383
+  },
+  "emptySourceKg": 0.0,
+  "invalidTerrainRejected": true,
+  "nonlocalRejected": true
+ },
+ "exactFixtureReplay": true,
+ "atlas2": [
+  {
+   "seed": 2027808484,
+   "terrain": "c7f76b6e5bc9d0ddd7afa44c03af2c17b8a4b33ccc5082615f00946f1d28040a",
+   "pressureTest": {
+    "leaves": 1117,
+    "merges": 424,
+    "roots": 693,
+    "capacityM3": 1.2008125937002834e+16,
+    "oceanReturnKg": 1.7374898169162464e+22,
+    "internalTransfersKg": 2.3643183844976616e+22,
+    "lakeKg": 1.224828845574289e+19,
+    "lakeM3": 1.2008125937002834e+16,
+    "wetM2": 39397374829213.69,
+    "peakCell": 13255,
+    "maxKgM2": 1711070.7414277631
+   },
+   "relativeResidual": -2.1856815129811996e-16,
+   "curveWorst": 4.293105939581298e-16,
+   "zeroFeedRoundoffShare": 5.087570963185469e-17,
+   "checkedPaths": 1541
+  },
+  {
+   "seed": 1168653571,
+   "terrain": "f5776382c9bdb20e38cd92ba152b00ec1d1ee444192279d9cd708ad6307a3580",
+   "pressureTest": {
+    "leaves": 968,
+    "merges": 369,
+    "roots": 599,
+    "capacityM3": 9605890254867044.0,
+    "oceanReturnKg": 1.5058024526384464e+22,
+    "internalTransfersKg": 1.8665563776797756e+22,
+    "lakeKg": 9.798008059964385e+18,
+    "lakeM3": 9605890254867044.0,
+    "wetM2": 32812985436579.395,
+    "peakCell": 25941,
+    "maxKgM2": 1992471.5176643215
+   },
+   "relativeResidual": 1.2610569473140497e-16,
+   "curveWorst": 4.632040203007914e-16,
+   "zeroFeedRoundoffShare": 5.3912075186079524e-17,
+   "checkedPaths": 1337
+  },
+  {
+   "seed": 1541067307,
+   "terrain": "fd909aa273acb418766731d40a60cfc55817ab7fee67fc4ab52dc08e3df783d3",
+   "pressureTest": {
+    "leaves": 1014,
+    "merges": 360,
+    "roots": 654,
+    "capacityM3": 9638078313554602.0,
+    "oceanReturnKg": 1.5774024583598119e+22,
+    "internalTransfersKg": 1.8930724360917336e+22,
+    "lakeKg": 9.830839879825695e+18,
+    "lakeM3": 9638078313554602.0,
+    "wetM2": 34198353417535.547,
+    "peakCell": 22268,
+    "maxKgM2": 1535839.1631010422
+   },
+   "relativeResidual": 1.2038492357001973e-16,
+   "curveWorst": 4.493190796434891e-16,
+   "zeroFeedRoundoffShare": 3.4823859898939547e-17,
+   "checkedPaths": 1374
+  },
+  {
+   "seed": 2027109451,
+   "terrain": "95f7b1e11a3425356e478622dab2950ff3009cd1d3acaf7c4562f29d0d426321",
+   "pressureTest": {
+    "leaves": 1238,
+    "merges": 441,
+    "roots": 797,
+    "capacityM3": 1.251609821218401e+16,
+    "oceanReturnKg": 1.9257857854247335e+22,
+    "internalTransfersKg": 2.334827277052245e+22,
+    "lakeKg": 1.276642017642769e+19,
+    "lakeM3": 1.251609821218401e+16,
+    "wetM2": 41358682307870.71,
+    "peakCell": 11274,
+    "maxKgM2": 1782161.6339754518
+   },
+   "relativeResidual": 0.0,
+   "curveWorst": 4.54884408816666e-16,
+   "zeroFeedRoundoffShare": 3.793445614503841e-17,
+   "checkedPaths": 1679
+  }
+ ]
+}

@@ -1,0 +1,3812 @@
+{
+ "criteria": "geography-admission-v2 / partial Atlas-2 measurement",
+ "eligible": null,
+ "reasons": [],
+ "unknown": [
+  "mountain_system",
+  "archipelago",
+  "measured_maritime_chokepoint"
+ ],
+ "experimentalFailures": [],
+ "tests": [
+  {
+   "code": "continent_count",
+   "actual": 3,
+   "required": 2
+  },
+  {
+   "code": "connected_continental_support",
+   "actual": 3,
+   "required": 2
+  },
+  {
+   "code": "mountain_system",
+   "actual": 2,
+   "required": 1
+  },
+  {
+   "code": "measured_maritime_chokepoint",
+   "actual": 6,
+   "required": 1
+  },
+  {
+   "code": "archipelago",
+   "actual": 4,
+   "required": 1
+  }
+ ],
+ "continents": [
+  {
+   "anchorCell": 0,
+   "landCells": 946,
+   "continentalCells": 946,
+   "largestContinentalPatchCells": 946,
+   "supported": true,
+   "km2": 14725372.022297965
+  },
+  {
+   "anchorCell": 7520,
+   "landCells": 2487,
+   "continentalCells": 2481,
+   "largestContinentalPatchCells": 2481,
+   "supported": true,
+   "km2": 38712473.804920755
+  },
+  {
+   "anchorCell": 13739,
+   "landCells": 874,
+   "continentalCells": 874,
+   "largestContinentalPatchCells": 874,
+   "supported": true,
+   "km2": 13604624.89163681
+  }
+ ],
+ "mountains": [
+  {
+   "summit": 12817,
+   "peakKm": 0.15982239500776058,
+   "upliftKm": 0.21628682967927684,
+   "cells": [
+    12817
+   ],
+   "owners": [
+    7
+   ]
+  },
+  {
+   "summit": 13333,
+   "peakKm": 0.06027197883116364,
+   "upliftKm": 0.202549238118442,
+   "cells": [
+    13333
+   ],
+   "owners": [
+    6
+   ]
+  }
+ ],
+ "archipelagos": [
+  {
+   "parentAnchors": [
+    25514,
+    26288
+   ],
+   "mainlandJoinKm": -3.302596340798248,
+   "joinCell": 24738
+  },
+  {
+   "parentAnchors": [
+    9671,
+    15317,
+    17104,
+    18125,
+    22994,
+    25367
+   ],
+   "mainlandJoinKm": -3.3451308614503024,
+   "joinCell": 16064
+  },
+  {
+   "parentAnchors": [
+    31,
+    9729,
+    12318,
+    19464
+   ],
+   "mainlandJoinKm": -3.802450683138465,
+   "joinCell": 8199
+  },
+  {
+   "parentAnchors": [
+    2204,
+    2230
+   ],
+   "mainlandJoinKm": -3.974444414226429,
+   "joinCell": 1733
+  }
+ ],
+ "water": [
+  {
+   "anchor": 15,
+   "cells": 24265,
+   "km2": 377707348.9651798,
+   "open": true
+  },
+  {
+   "anchor": 14285,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 14795,
+   "cells": 2,
+   "km2": 31131.86474058766,
+   "open": false
+  },
+  {
+   "anchor": 15308,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 15565,
+   "cells": 3,
+   "km2": 46697.79711088149,
+   "open": false
+  },
+  {
+   "anchor": 16083,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 16596,
+   "cells": 5,
+   "km2": 77829.66185146915,
+   "open": false
+  },
+  {
+   "anchor": 16848,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 16850,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 16858,
+   "cells": 7,
+   "km2": 108961.52659205682,
+   "open": false
+  },
+  {
+   "anchor": 17103,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 17105,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 17108,
+   "cells": 15,
+   "km2": 233488.98555440747,
+   "open": false
+  },
+  {
+   "anchor": 17615,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 17624,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 17885,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 18126,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 18128,
+   "cells": 6,
+   "km2": 93395.59422176298,
+   "open": false
+  },
+  {
+   "anchor": 18135,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 18388,
+   "cells": 15,
+   "km2": 233488.98555440747,
+   "open": false
+  },
+  {
+   "anchor": 18648,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 19154,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 19409,
+   "cells": 2,
+   "km2": 31131.86474058766,
+   "open": false
+  },
+  {
+   "anchor": 19411,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 19669,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 19920,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  },
+  {
+   "anchor": 19923,
+   "cells": 2,
+   "km2": 31131.86474058766,
+   "open": false
+  },
+  {
+   "anchor": 19926,
+   "cells": 2,
+   "km2": 31131.86474058766,
+   "open": false
+  },
+  {
+   "anchor": 20437,
+   "cells": 1,
+   "km2": 15565.93237029383,
+   "open": false
+  }
+ ],
+ "regional": {
+  "islands": [
+   {
+    "anchor": 31,
+    "cells": 425,
+    "port": {
+     "land": 297671,
+     "water": 297728,
+     "edges": 944
+    },
+    "shapeWitness": 1993,
+    "areaFineCells": 27200
+   },
+   {
+    "anchor": 80,
+    "cells": 3,
+    "port": {
+     "land": 5255,
+     "water": 5312,
+     "edges": 64
+    },
+    "shapeWitness": 5129,
+    "areaFineCells": 192
+   },
+   {
+    "anchor": 194,
+    "cells": 1,
+    "port": {
+     "land": 12423,
+     "water": 3904,
+     "edges": 32
+    },
+    "shapeWitness": 12425,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 211,
+    "cells": 1,
+    "port": {
+     "land": 13511,
+     "water": 2816,
+     "edges": 32
+    },
+    "shapeWitness": 13513,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 1990,
+    "cells": 1,
+    "port": {
+     "land": 127360,
+     "water": 111032,
+     "edges": 32
+    },
+    "shapeWitness": 127369,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 2204,
+    "cells": 49,
+    "port": {
+     "land": 239679,
+     "water": 239736,
+     "edges": 240
+    },
+    "shapeWitness": 141065,
+    "areaFineCells": 3136
+   },
+   {
+    "anchor": 2230,
+    "cells": 157,
+    "port": {
+     "land": 307071,
+     "water": 307128,
+     "edges": 448
+    },
+    "shapeWitness": 142729,
+    "areaFineCells": 10048
+   },
+   {
+    "anchor": 4667,
+    "cells": 1,
+    "port": {
+     "land": 298688,
+     "water": 282360,
+     "edges": 32
+    },
+    "shapeWitness": 298697,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 6660,
+    "cells": 1,
+    "port": {
+     "land": 426240,
+     "water": 409912,
+     "edges": 32
+    },
+    "shapeWitness": 426249,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 6706,
+    "cells": 1,
+    "port": {
+     "land": 429184,
+     "water": 412856,
+     "edges": 32
+    },
+    "shapeWitness": 429193,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 6900,
+    "cells": 1,
+    "port": {
+     "land": 441600,
+     "water": 425272,
+     "edges": 32
+    },
+    "shapeWitness": 441609,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 7706,
+    "cells": 1,
+    "port": {
+     "land": 493184,
+     "water": 476856,
+     "edges": 32
+    },
+    "shapeWitness": 493193,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 8730,
+    "cells": 1,
+    "port": {
+     "land": 558720,
+     "water": 542392,
+     "edges": 32
+    },
+    "shapeWitness": 558729,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 9181,
+    "cells": 1,
+    "port": {
+     "land": 587584,
+     "water": 571256,
+     "edges": 32
+    },
+    "shapeWitness": 587593,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 9235,
+    "cells": 1,
+    "port": {
+     "land": 591040,
+     "water": 574712,
+     "edges": 32
+    },
+    "shapeWitness": 591049,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 9464,
+    "cells": 1,
+    "port": {
+     "land": 605696,
+     "water": 589368,
+     "edges": 32
+    },
+    "shapeWitness": 605705,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 9486,
+    "cells": 1,
+    "port": {
+     "land": 607104,
+     "water": 590776,
+     "edges": 32
+    },
+    "shapeWitness": 607113,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 9494,
+    "cells": 1,
+    "port": {
+     "land": 607616,
+     "water": 591288,
+     "edges": 32
+    },
+    "shapeWitness": 607625,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 9671,
+    "cells": 342,
+    "port": {
+     "land": 931000,
+     "water": 930943,
+     "edges": 824
+    },
+    "shapeWitness": 618953,
+    "areaFineCells": 21888
+   },
+   {
+    "anchor": 9729,
+    "cells": 530,
+    "port": {
+     "land": 1015103,
+     "water": 1015160,
+     "edges": 928
+    },
+    "shapeWitness": 622665,
+    "areaFineCells": 33920
+   },
+   {
+    "anchor": 10133,
+    "cells": 217,
+    "port": {
+     "land": 747463,
+     "water": 731135,
+     "edges": 560
+    },
+    "shapeWitness": 648521,
+    "areaFineCells": 13888
+   },
+   {
+    "anchor": 10264,
+    "cells": 1,
+    "port": {
+     "land": 656896,
+     "water": 640568,
+     "edges": 32
+    },
+    "shapeWitness": 656905,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 10513,
+    "cells": 1,
+    "port": {
+     "land": 672832,
+     "water": 656504,
+     "edges": 32
+    },
+    "shapeWitness": 672841,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 10518,
+    "cells": 1,
+    "port": {
+     "land": 673152,
+     "water": 656824,
+     "edges": 32
+    },
+    "shapeWitness": 673161,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 10768,
+    "cells": 1,
+    "port": {
+     "land": 689152,
+     "water": 672824,
+     "edges": 32
+    },
+    "shapeWitness": 689161,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 11023,
+    "cells": 1,
+    "port": {
+     "land": 705472,
+     "water": 689144,
+     "edges": 32
+    },
+    "shapeWitness": 705481,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 11025,
+    "cells": 2,
+    "port": {
+     "land": 705600,
+     "water": 689272,
+     "edges": 48
+    },
+    "shapeWitness": 705609,
+    "areaFineCells": 128
+   },
+   {
+    "anchor": 11027,
+    "cells": 1,
+    "port": {
+     "land": 705728,
+     "water": 689400,
+     "edges": 32
+    },
+    "shapeWitness": 705737,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 12318,
+    "cells": 263,
+    "port": {
+     "land": 1050175,
+     "water": 1066503,
+     "edges": 704
+    },
+    "shapeWitness": 788361,
+    "areaFineCells": 16832
+   },
+   {
+    "anchor": 12817,
+    "cells": 1,
+    "port": {
+     "land": 820288,
+     "water": 803960,
+     "edges": 32
+    },
+    "shapeWitness": 820297,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 12821,
+    "cells": 1,
+    "port": {
+     "land": 820544,
+     "water": 804216,
+     "edges": 32
+    },
+    "shapeWitness": 820553,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 13076,
+    "cells": 1,
+    "port": {
+     "land": 836864,
+     "water": 820536,
+     "edges": 32
+    },
+    "shapeWitness": 836873,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 13173,
+    "cells": 129,
+    "port": {
+     "land": 1023352,
+     "water": 1023295,
+     "edges": 432
+    },
+    "shapeWitness": 843081,
+    "areaFineCells": 8256
+   },
+   {
+    "anchor": 13333,
+    "cells": 1,
+    "port": {
+     "land": 853312,
+     "water": 836984,
+     "edges": 32
+    },
+    "shapeWitness": 853321,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 14592,
+    "cells": 1,
+    "port": {
+     "land": 933888,
+     "water": 917560,
+     "edges": 32
+    },
+    "shapeWitness": 933897,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 14799,
+    "cells": 2,
+    "port": {
+     "land": 947192,
+     "water": 947135,
+     "edges": 48
+    },
+    "shapeWitness": 947145,
+    "areaFineCells": 128
+   },
+   {
+    "anchor": 14804,
+    "cells": 2,
+    "port": {
+     "land": 963903,
+     "water": 963960,
+     "edges": 48
+    },
+    "shapeWitness": 947465,
+    "areaFineCells": 128
+   },
+   {
+    "anchor": 15312,
+    "cells": 2,
+    "port": {
+     "land": 980024,
+     "water": 979967,
+     "edges": 48
+    },
+    "shapeWitness": 979977,
+    "areaFineCells": 128
+   },
+   {
+    "anchor": 15317,
+    "cells": 71,
+    "port": {
+     "land": 1210040,
+     "water": 1209983,
+     "edges": 480
+    },
+    "shapeWitness": 980297,
+    "areaFineCells": 4544
+   },
+   {
+    "anchor": 15567,
+    "cells": 4,
+    "port": {
+     "land": 1012743,
+     "water": 996415,
+     "edges": 56
+    },
+    "shapeWitness": 996297,
+    "areaFineCells": 256
+   },
+   {
+    "anchor": 16082,
+    "cells": 1,
+    "port": {
+     "land": 1029248,
+     "water": 1012920,
+     "edges": 24
+    },
+    "shapeWitness": 1029257,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 16359,
+    "cells": 1,
+    "port": {
+     "land": 1046976,
+     "water": 1030648,
+     "edges": 32
+    },
+    "shapeWitness": 1046985,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 16393,
+    "cells": 1,
+    "port": {
+     "land": 1049152,
+     "water": 1032824,
+     "edges": 32
+    },
+    "shapeWitness": 1049161,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 16602,
+    "cells": 3,
+    "port": {
+     "land": 1079039,
+     "water": 1079096,
+     "edges": 40
+    },
+    "shapeWitness": 1062537,
+    "areaFineCells": 192
+   },
+   {
+    "anchor": 17104,
+    "cells": 11,
+    "port": {
+     "land": 1143736,
+     "water": 1143679,
+     "edges": 32
+    },
+    "shapeWitness": 1094665,
+    "areaFineCells": 704
+   },
+   {
+    "anchor": 17116,
+    "cells": 6,
+    "port": {
+     "land": 1111871,
+     "water": 1111928,
+     "edges": 64
+    },
+    "shapeWitness": 1095433,
+    "areaFineCells": 384
+   },
+   {
+    "anchor": 17370,
+    "cells": 3,
+    "port": {
+     "land": 1128127,
+     "water": 1144455,
+     "edges": 16
+    },
+    "shapeWitness": 1111689,
+    "areaFineCells": 192
+   },
+   {
+    "anchor": 17609,
+    "cells": 1,
+    "port": {
+     "land": 1126976,
+     "water": 1110648,
+     "edges": 32
+    },
+    "shapeWitness": 1126985,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 17611,
+    "cells": 1,
+    "port": {
+     "land": 1127104,
+     "water": 1110776,
+     "edges": 32
+    },
+    "shapeWitness": 1127113,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 17886,
+    "cells": 1,
+    "port": {
+     "land": 1144704,
+     "water": 1128376,
+     "edges": 24
+    },
+    "shapeWitness": 1144713,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 18122,
+    "cells": 5,
+    "port": {
+     "land": 1159879,
+     "water": 1143551,
+     "edges": 80
+    },
+    "shapeWitness": 1159817,
+    "areaFineCells": 320
+   },
+   {
+    "anchor": 18125,
+    "cells": 65,
+    "port": {
+     "land": 1192768,
+     "water": 1192711,
+     "edges": 432
+    },
+    "shapeWitness": 1160009,
+    "areaFineCells": 4160
+   },
+   {
+    "anchor": 18129,
+    "cells": 1,
+    "port": null,
+    "shapeWitness": 1160265,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 18141,
+    "cells": 2,
+    "port": {
+     "land": 1177471,
+     "water": 1177528,
+     "edges": 40
+    },
+    "shapeWitness": 1161033,
+    "areaFineCells": 128
+   },
+   {
+    "anchor": 18386,
+    "cells": 5,
+    "port": null,
+    "shapeWitness": 1176713,
+    "areaFineCells": 320
+   },
+   {
+    "anchor": 18395,
+    "cells": 1,
+    "port": {
+     "land": 1177280,
+     "water": 1160952,
+     "edges": 32
+    },
+    "shapeWitness": 1177289,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 18645,
+    "cells": 1,
+    "port": null,
+    "shapeWitness": 1193289,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 18654,
+    "cells": 3,
+    "port": {
+     "land": 1210367,
+     "water": 1210424,
+     "edges": 64
+    },
+    "shapeWitness": 1193865,
+    "areaFineCells": 192
+   },
+   {
+    "anchor": 19155,
+    "cells": 1,
+    "port": null,
+    "shapeWitness": 1225929,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 19165,
+    "cells": 1,
+    "port": {
+     "land": 1226560,
+     "water": 1210232,
+     "edges": 32
+    },
+    "shapeWitness": 1226569,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 19418,
+    "cells": 6,
+    "port": {
+     "land": 1259335,
+     "water": 1243007,
+     "edges": 112
+    },
+    "shapeWitness": 1242761,
+    "areaFineCells": 384
+   },
+   {
+    "anchor": 19464,
+    "cells": 466,
+    "port": {
+     "land": 1492024,
+     "water": 1508352,
+     "edges": 896
+    },
+    "shapeWitness": 1245705,
+    "areaFineCells": 29824
+   },
+   {
+    "anchor": 20339,
+    "cells": 1,
+    "port": {
+     "land": 1301696,
+     "water": 1285368,
+     "edges": 32
+    },
+    "shapeWitness": 1301705,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 20697,
+    "cells": 1,
+    "port": {
+     "land": 1324608,
+     "water": 1308280,
+     "edges": 32
+    },
+    "shapeWitness": 1324617,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 21981,
+    "cells": 1,
+    "port": {
+     "land": 1406784,
+     "water": 1390456,
+     "edges": 32
+    },
+    "shapeWitness": 1406793,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 22994,
+    "cells": 371,
+    "port": {
+     "land": 1504064,
+     "water": 1487736,
+     "edges": 816
+    },
+    "shapeWitness": 1471625,
+    "areaFineCells": 23744
+   },
+   {
+    "anchor": 23128,
+    "cells": 146,
+    "port": {
+     "land": 1709688,
+     "water": 1709631,
+     "edges": 560
+    },
+    "shapeWitness": 1480201,
+    "areaFineCells": 9344
+   },
+   {
+    "anchor": 23789,
+    "cells": 1,
+    "port": {
+     "land": 1522496,
+     "water": 1506168,
+     "edges": 32
+    },
+    "shapeWitness": 1522505,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 24497,
+    "cells": 1,
+    "port": {
+     "land": 1567808,
+     "water": 1551480,
+     "edges": 32
+    },
+    "shapeWitness": 1567817,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 25367,
+    "cells": 381,
+    "port": {
+     "land": 1804096,
+     "water": 1804039,
+     "edges": 1136
+    },
+    "shapeWitness": 1623497,
+    "areaFineCells": 24384
+   },
+   {
+    "anchor": 25514,
+    "cells": 15,
+    "port": {
+     "land": 1649415,
+     "water": 1633087,
+     "edges": 160
+    },
+    "shapeWitness": 1632905,
+    "areaFineCells": 960
+   },
+   {
+    "anchor": 26288,
+    "cells": 17,
+    "port": {
+     "land": 1715583,
+     "water": 1715640,
+     "edges": 144
+    },
+    "shapeWitness": 1682441,
+    "areaFineCells": 1088
+   },
+   {
+    "anchor": 28028,
+    "cells": 252,
+    "port": {
+     "land": 1843335,
+     "water": 1827007,
+     "edges": 688
+    },
+    "shapeWitness": 1793801,
+    "areaFineCells": 16128
+   },
+   {
+    "anchor": 29378,
+    "cells": 1,
+    "port": {
+     "land": 1880192,
+     "water": 1863864,
+     "edges": 32
+    },
+    "shapeWitness": 1880201,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 29632,
+    "cells": 1,
+    "port": {
+     "land": 1896448,
+     "water": 1880120,
+     "edges": 32
+    },
+    "shapeWitness": 1896457,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 29641,
+    "cells": 1,
+    "port": {
+     "land": 1897024,
+     "water": 1880696,
+     "edges": 32
+    },
+    "shapeWitness": 1897033,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 30354,
+    "cells": 116,
+    "port": {
+     "land": 1958976,
+     "water": 1942648,
+     "edges": 384
+    },
+    "shapeWitness": 1942665,
+    "areaFineCells": 7424
+   },
+   {
+    "anchor": 30420,
+    "cells": 1,
+    "port": {
+     "land": 1946880,
+     "water": 1930552,
+     "edges": 32
+    },
+    "shapeWitness": 1946889,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 30656,
+    "cells": 1,
+    "port": {
+     "land": 1961984,
+     "water": 1945656,
+     "edges": 32
+    },
+    "shapeWitness": 1961993,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 30914,
+    "cells": 1,
+    "port": {
+     "land": 1978496,
+     "water": 1962168,
+     "edges": 32
+    },
+    "shapeWitness": 1978505,
+    "areaFineCells": 64
+   },
+   {
+    "anchor": 32465,
+    "cells": 1,
+    "port": {
+     "land": 2077760,
+     "water": 2061432,
+     "edges": 32
+    },
+    "shapeWitness": 2077769,
+    "areaFineCells": 64
+   }
+  ],
+  "ports": [
+   {
+    "anchor": 0,
+    "cells": 946,
+    "port": {
+     "land": 423352,
+     "water": 423295,
+     "edges": 1424
+    }
+   },
+   {
+    "anchor": 31,
+    "cells": 425,
+    "port": {
+     "land": 297671,
+     "water": 297728,
+     "edges": 944
+    }
+   },
+   {
+    "anchor": 80,
+    "cells": 3,
+    "port": {
+     "land": 5255,
+     "water": 5312,
+     "edges": 64
+    }
+   },
+   {
+    "anchor": 194,
+    "cells": 1,
+    "port": {
+     "land": 12423,
+     "water": 3904,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 211,
+    "cells": 1,
+    "port": {
+     "land": 13511,
+     "water": 2816,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 1990,
+    "cells": 1,
+    "port": {
+     "land": 127360,
+     "water": 111032,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 2204,
+    "cells": 49,
+    "port": {
+     "land": 239679,
+     "water": 239736,
+     "edges": 240
+    }
+   },
+   {
+    "anchor": 2230,
+    "cells": 157,
+    "port": {
+     "land": 307071,
+     "water": 307128,
+     "edges": 448
+    }
+   },
+   {
+    "anchor": 4667,
+    "cells": 1,
+    "port": {
+     "land": 298688,
+     "water": 282360,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 6660,
+    "cells": 1,
+    "port": {
+     "land": 426240,
+     "water": 409912,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 6706,
+    "cells": 1,
+    "port": {
+     "land": 429184,
+     "water": 412856,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 6900,
+    "cells": 1,
+    "port": {
+     "land": 441600,
+     "water": 425272,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 7520,
+    "cells": 2487,
+    "port": {
+     "land": 1707768,
+     "water": 1707711,
+     "edges": 3360
+    }
+   },
+   {
+    "anchor": 7706,
+    "cells": 1,
+    "port": {
+     "land": 493184,
+     "water": 476856,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 8730,
+    "cells": 1,
+    "port": {
+     "land": 558720,
+     "water": 542392,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 9181,
+    "cells": 1,
+    "port": {
+     "land": 587584,
+     "water": 571256,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 9235,
+    "cells": 1,
+    "port": {
+     "land": 591040,
+     "water": 574712,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 9464,
+    "cells": 1,
+    "port": {
+     "land": 605696,
+     "water": 589368,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 9486,
+    "cells": 1,
+    "port": {
+     "land": 607104,
+     "water": 590776,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 9494,
+    "cells": 1,
+    "port": {
+     "land": 607616,
+     "water": 591288,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 9671,
+    "cells": 342,
+    "port": {
+     "land": 931000,
+     "water": 930943,
+     "edges": 824
+    }
+   },
+   {
+    "anchor": 9729,
+    "cells": 530,
+    "port": {
+     "land": 1015103,
+     "water": 1015160,
+     "edges": 928
+    }
+   },
+   {
+    "anchor": 10133,
+    "cells": 217,
+    "port": {
+     "land": 747463,
+     "water": 731135,
+     "edges": 560
+    }
+   },
+   {
+    "anchor": 10264,
+    "cells": 1,
+    "port": {
+     "land": 656896,
+     "water": 640568,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 10513,
+    "cells": 1,
+    "port": {
+     "land": 672832,
+     "water": 656504,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 10518,
+    "cells": 1,
+    "port": {
+     "land": 673152,
+     "water": 656824,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 10768,
+    "cells": 1,
+    "port": {
+     "land": 689152,
+     "water": 672824,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 11023,
+    "cells": 1,
+    "port": {
+     "land": 705472,
+     "water": 689144,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 11025,
+    "cells": 2,
+    "port": {
+     "land": 705600,
+     "water": 689272,
+     "edges": 48
+    }
+   },
+   {
+    "anchor": 11027,
+    "cells": 1,
+    "port": {
+     "land": 705728,
+     "water": 689400,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 12318,
+    "cells": 263,
+    "port": {
+     "land": 1050175,
+     "water": 1066503,
+     "edges": 704
+    }
+   },
+   {
+    "anchor": 12817,
+    "cells": 1,
+    "port": {
+     "land": 820288,
+     "water": 803960,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 12821,
+    "cells": 1,
+    "port": {
+     "land": 820544,
+     "water": 804216,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 13076,
+    "cells": 1,
+    "port": {
+     "land": 836864,
+     "water": 820536,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 13173,
+    "cells": 129,
+    "port": {
+     "land": 1023352,
+     "water": 1023295,
+     "edges": 432
+    }
+   },
+   {
+    "anchor": 13333,
+    "cells": 1,
+    "port": {
+     "land": 853312,
+     "water": 836984,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 13739,
+    "cells": 874,
+    "port": {
+     "land": 879623,
+     "water": 863295,
+     "edges": 1536
+    }
+   },
+   {
+    "anchor": 14592,
+    "cells": 1,
+    "port": {
+     "land": 933888,
+     "water": 917560,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 14799,
+    "cells": 2,
+    "port": {
+     "land": 947192,
+     "water": 947135,
+     "edges": 48
+    }
+   },
+   {
+    "anchor": 14804,
+    "cells": 2,
+    "port": {
+     "land": 963903,
+     "water": 963960,
+     "edges": 48
+    }
+   },
+   {
+    "anchor": 15312,
+    "cells": 2,
+    "port": {
+     "land": 980024,
+     "water": 979967,
+     "edges": 48
+    }
+   },
+   {
+    "anchor": 15317,
+    "cells": 71,
+    "port": {
+     "land": 1210040,
+     "water": 1209983,
+     "edges": 480
+    }
+   },
+   {
+    "anchor": 15567,
+    "cells": 4,
+    "port": {
+     "land": 1012743,
+     "water": 996415,
+     "edges": 56
+    }
+   },
+   {
+    "anchor": 16082,
+    "cells": 1,
+    "port": {
+     "land": 1029248,
+     "water": 1012920,
+     "edges": 24
+    }
+   },
+   {
+    "anchor": 16359,
+    "cells": 1,
+    "port": {
+     "land": 1046976,
+     "water": 1030648,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 16393,
+    "cells": 1,
+    "port": {
+     "land": 1049152,
+     "water": 1032824,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 16602,
+    "cells": 3,
+    "port": {
+     "land": 1079039,
+     "water": 1079096,
+     "edges": 40
+    }
+   },
+   {
+    "anchor": 17104,
+    "cells": 11,
+    "port": {
+     "land": 1143736,
+     "water": 1143679,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 17116,
+    "cells": 6,
+    "port": {
+     "land": 1111871,
+     "water": 1111928,
+     "edges": 64
+    }
+   },
+   {
+    "anchor": 17370,
+    "cells": 3,
+    "port": {
+     "land": 1128127,
+     "water": 1144455,
+     "edges": 16
+    }
+   },
+   {
+    "anchor": 17609,
+    "cells": 1,
+    "port": {
+     "land": 1126976,
+     "water": 1110648,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 17611,
+    "cells": 1,
+    "port": {
+     "land": 1127104,
+     "water": 1110776,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 17886,
+    "cells": 1,
+    "port": {
+     "land": 1144704,
+     "water": 1128376,
+     "edges": 24
+    }
+   },
+   {
+    "anchor": 18122,
+    "cells": 5,
+    "port": {
+     "land": 1159879,
+     "water": 1143551,
+     "edges": 80
+    }
+   },
+   {
+    "anchor": 18125,
+    "cells": 65,
+    "port": {
+     "land": 1192768,
+     "water": 1192711,
+     "edges": 432
+    }
+   },
+   {
+    "anchor": 18141,
+    "cells": 2,
+    "port": {
+     "land": 1177471,
+     "water": 1177528,
+     "edges": 40
+    }
+   },
+   {
+    "anchor": 18395,
+    "cells": 1,
+    "port": {
+     "land": 1177280,
+     "water": 1160952,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 18654,
+    "cells": 3,
+    "port": {
+     "land": 1210367,
+     "water": 1210424,
+     "edges": 64
+    }
+   },
+   {
+    "anchor": 19165,
+    "cells": 1,
+    "port": {
+     "land": 1226560,
+     "water": 1210232,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 19418,
+    "cells": 6,
+    "port": {
+     "land": 1259335,
+     "water": 1243007,
+     "edges": 112
+    }
+   },
+   {
+    "anchor": 19464,
+    "cells": 466,
+    "port": {
+     "land": 1492024,
+     "water": 1508352,
+     "edges": 896
+    }
+   },
+   {
+    "anchor": 20339,
+    "cells": 1,
+    "port": {
+     "land": 1301696,
+     "water": 1285368,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 20697,
+    "cells": 1,
+    "port": {
+     "land": 1324608,
+     "water": 1308280,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 21981,
+    "cells": 1,
+    "port": {
+     "land": 1406784,
+     "water": 1390456,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 22994,
+    "cells": 371,
+    "port": {
+     "land": 1504064,
+     "water": 1487736,
+     "edges": 816
+    }
+   },
+   {
+    "anchor": 23128,
+    "cells": 146,
+    "port": {
+     "land": 1709688,
+     "water": 1709631,
+     "edges": 560
+    }
+   },
+   {
+    "anchor": 23789,
+    "cells": 1,
+    "port": {
+     "land": 1522496,
+     "water": 1506168,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 24497,
+    "cells": 1,
+    "port": {
+     "land": 1567808,
+     "water": 1551480,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 25367,
+    "cells": 381,
+    "port": {
+     "land": 1804096,
+     "water": 1804039,
+     "edges": 1136
+    }
+   },
+   {
+    "anchor": 25514,
+    "cells": 15,
+    "port": {
+     "land": 1649415,
+     "water": 1633087,
+     "edges": 160
+    }
+   },
+   {
+    "anchor": 26288,
+    "cells": 17,
+    "port": {
+     "land": 1715583,
+     "water": 1715640,
+     "edges": 144
+    }
+   },
+   {
+    "anchor": 28028,
+    "cells": 252,
+    "port": {
+     "land": 1843335,
+     "water": 1827007,
+     "edges": 688
+    }
+   },
+   {
+    "anchor": 29378,
+    "cells": 1,
+    "port": {
+     "land": 1880192,
+     "water": 1863864,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 29632,
+    "cells": 1,
+    "port": {
+     "land": 1896448,
+     "water": 1880120,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 29641,
+    "cells": 1,
+    "port": {
+     "land": 1897024,
+     "water": 1880696,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 30354,
+    "cells": 116,
+    "port": {
+     "land": 1958976,
+     "water": 1942648,
+     "edges": 384
+    }
+   },
+   {
+    "anchor": 30420,
+    "cells": 1,
+    "port": {
+     "land": 1946880,
+     "water": 1930552,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 30656,
+    "cells": 1,
+    "port": {
+     "land": 1961984,
+     "water": 1945656,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 30914,
+    "cells": 1,
+    "port": {
+     "land": 1978496,
+     "water": 1962168,
+     "edges": 32
+    }
+   },
+   {
+    "anchor": 32465,
+    "cells": 1,
+    "port": {
+     "land": 2077760,
+     "water": 2061432,
+     "edges": 32
+    }
+   }
+  ],
+  "shaped": 81,
+  "landed": 77,
+  "seaNodes": 251632,
+  "seaEdges": 503631
+ },
+ "transport": {
+  "legs": [
+   {
+    "id": "lane_0",
+    "terminals": [
+     239736,
+     1209983
+    ],
+    "bodies": [
+     2204,
+     15317
+    ],
+    "km": 13670.861712861222,
+    "count": 315,
+    "digest": "d9a13157403211767c21cf237c0011f5a5af01ec4c7234f5d56303c2b6cae5b6",
+    "cost": 0.417
+   },
+   {
+    "id": "lane_1",
+    "terminals": [
+     239736,
+     1066503
+    ],
+    "bodies": [
+     2204,
+     12318
+    ],
+    "km": 17879.4915975798,
+    "count": 284,
+    "digest": "bf6d4bf71e3c140c35f1846972a3bfbb1e36e20a0c3102b311e0c1fecddd1d7a",
+    "cost": 0.52
+   },
+   {
+    "id": "lane_2",
+    "terminals": [
+     239736,
+     1508352
+    ],
+    "bodies": [
+     2204,
+     19464
+    ],
+    "km": 21644.67855425923,
+    "count": 702,
+    "digest": "c5cb2b509a1b22100e790a5835649073b863e0c4eaf910c2687c0e11b1ee579b",
+    "cost": 0.614
+   },
+   {
+    "id": "lane_3",
+    "terminals": [
+     239736,
+     930943
+    ],
+    "bodies": [
+     2204,
+     9671
+    ],
+    "km": 11894.288001102492,
+    "count": 258,
+    "digest": "dd48e3f2952bbeed431f2a2378875333b631a2fde14e74b2473b9b9df60fd492",
+    "cost": 0.373
+   },
+   {
+    "id": "lane_4",
+    "terminals": [
+     423295,
+     863295
+    ],
+    "bodies": [
+     0,
+     13739
+    ],
+    "km": 6845.761275757622,
+    "count": 93,
+    "digest": "ad6b4b1d417dff2b8c7ec2d7c5aead7de4d1380a304f45917f9a38ef6bb0d92d",
+    "cost": 0.249
+   },
+   {
+    "id": "lane_5",
+    "terminals": [
+     423295,
+     1707711
+    ],
+    "bodies": [
+     0,
+     7520
+    ],
+    "km": 20324.643782598785,
+    "count": 363,
+    "digest": "f2bfb507189d444ab9382780801281529aa530887b20df3ed2ca2eef2457285a",
+    "cost": 0.581
+   },
+   {
+    "id": "lane_6",
+    "terminals": [
+     423295,
+     1804039
+    ],
+    "bodies": [
+     0,
+     25367
+    ],
+    "km": 18234.676705090777,
+    "count": 305,
+    "digest": "4222a2567507e579518da5cfd38a7d7aa1f11c4e6750d8e79471c51e186a22d5",
+    "cost": 0.529
+   },
+   {
+    "id": "lane_7",
+    "terminals": [
+     423295,
+     1715640
+    ],
+    "bodies": [
+     0,
+     26288
+    ],
+    "km": 13583.330217920016,
+    "count": 223,
+    "digest": "49673f214ad71ffc824453f86754a19e03a26f80845386137af31c5057a44ea0",
+    "cost": 0.415
+   },
+   {
+    "id": "lane_8",
+    "terminals": [
+     423295,
+     239736
+    ],
+    "bodies": [
+     0,
+     2204
+    ],
+    "km": 6292.3826027317145,
+    "count": 106,
+    "digest": "b8813723375f97e3fcdbde0460518d4e9af2783833028988b594dff6cda11725",
+    "cost": 0.235
+   },
+   {
+    "id": "lane_9",
+    "terminals": [
+     423295,
+     1209983
+    ],
+    "bodies": [
+     0,
+     15317
+    ],
+    "km": 7466.49471165726,
+    "count": 238,
+    "digest": "17ba4effaf2d1bf7a70dd9327c500640c86819b31a19973a2aebd8cdf38cc88b",
+    "cost": 0.264
+   },
+   {
+    "id": "lane_10",
+    "terminals": [
+     423295,
+     1066503
+    ],
+    "bodies": [
+     0,
+     12318
+    ],
+    "km": 14880.853687572879,
+    "count": 562,
+    "digest": "bf143b1058206a4a5c869d0060266f4d1a690dbe2f91b67475e7fc630a326600",
+    "cost": 0.447
+   },
+   {
+    "id": "lane_11",
+    "terminals": [
+     423295,
+     1508352
+    ],
+    "bodies": [
+     0,
+     19464
+    ],
+    "km": 16138.292787488255,
+    "count": 448,
+    "digest": "356275f0dcd85929b5a471e79a6f1b13183ae5fd84886730ab378bb4c332f1a8",
+    "cost": 0.478
+   },
+   {
+    "id": "lane_12",
+    "terminals": [
+     423295,
+     930943
+    ],
+    "bodies": [
+     0,
+     9671
+    ],
+    "km": 10145.351888148778,
+    "count": 296,
+    "digest": "3dd2d4b8829d8d234407e8d8d6de6b9eef91aaf5be57fabac9af5cacd10f2b35",
+    "cost": 0.33
+   },
+   {
+    "id": "lane_13",
+    "terminals": [
+     863295,
+     1707711
+    ],
+    "bodies": [
+     13739,
+     7520
+    ],
+    "km": 16554.472550079216,
+    "count": 219,
+    "digest": "f6a1b30ffed8c77d455ea8000faf5032cf82191805e72269db893e6956325385",
+    "cost": 0.488
+   },
+   {
+    "id": "lane_14",
+    "terminals": [
+     863295,
+     1804039
+    ],
+    "bodies": [
+     13739,
+     25367
+    ],
+    "km": 18400.227498177093,
+    "count": 309,
+    "digest": "c7448016591a19933b3932f63544f73a6f0deb0599175ceb48fe77597808fbe6",
+    "cost": 0.533
+   },
+   {
+    "id": "lane_15",
+    "terminals": [
+     863295,
+     1715640
+    ],
+    "bodies": [
+     13739,
+     26288
+    ],
+    "km": 7833.451905682141,
+    "count": 229,
+    "digest": "f403b82fcbf753cb97858fa79f58fcf22d9682db83b45d6a39d751c6990175b9",
+    "cost": 0.273
+   },
+   {
+    "id": "lane_16",
+    "terminals": [
+     863295,
+     239736
+    ],
+    "bodies": [
+     13739,
+     2204
+    ],
+    "km": 7363.34074744423,
+    "count": 75,
+    "digest": "bc52e23bd00dbaad90f9741dcd0d2a0afb0a8b96e85f5463499f12caa3c3734c",
+    "cost": 0.262
+   },
+   {
+    "id": "lane_17",
+    "terminals": [
+     863295,
+     1209983
+    ],
+    "bodies": [
+     13739,
+     15317
+    ],
+    "km": 9072.82153857503,
+    "count": 281,
+    "digest": "f82791f975e374b45ba54b9c01147bc77a954e31bae8a87d9f2a05e683e19114",
+    "cost": 0.303
+   },
+   {
+    "id": "lane_18",
+    "terminals": [
+     863295,
+     1066503
+    ],
+    "bodies": [
+     13739,
+     12318
+    ],
+    "km": 19166.084413734934,
+    "count": 297,
+    "digest": "296b4404583b77621a1d2ac8c3db1e4d5b9dd59ef8dcef55ef32f13ec435171d",
+    "cost": 0.552
+   },
+   {
+    "id": "lane_19",
+    "terminals": [
+     863295,
+     1508352
+    ],
+    "bodies": [
+     13739,
+     19464
+    ],
+    "km": 17756.919963545286,
+    "count": 381,
+    "digest": "52eeeb325680208f8134c98b45bc01bb00ba07d6ba06cc9017001b740bdf237c",
+    "cost": 0.517
+   },
+   {
+    "id": "lane_20",
+    "terminals": [
+     863295,
+     930943
+    ],
+    "bodies": [
+     13739,
+     9671
+    ],
+    "km": 5632.132724543525,
+    "count": 212,
+    "digest": "24f3163cc8abcdd415018f85603cbcb920f6208ce35efbfac4840b6d5be5935d",
+    "cost": 0.219
+   },
+   {
+    "id": "lane_21",
+    "terminals": [
+     1066503,
+     1508352
+    ],
+    "bodies": [
+     12318,
+     19464
+    ],
+    "km": 4415.2712009676425,
+    "count": 194,
+    "digest": "bc057db115bd9e2b1a94121760fccace1b2a62d6519212eb56a962b102e9d99c",
+    "cost": 0.189
+   },
+   {
+    "id": "lane_22",
+    "terminals": [
+     1066503,
+     930943
+    ],
+    "bodies": [
+     12318,
+     9671
+    ],
+    "km": 17609.47083992117,
+    "count": 413,
+    "digest": "56a3c9698e6178a4dafd3dea376d597224445dafa567d2aff26a2fa1b063f25f",
+    "cost": 0.514
+   },
+   {
+    "id": "lane_23",
+    "terminals": [
+     1209983,
+     1066503
+    ],
+    "bodies": [
+     15317,
+     12318
+    ],
+    "km": 11405.365249415949,
+    "count": 160,
+    "digest": "b32049609724f9af21f1873d840b39a2ab09a8de79e595756c937c1e5940b749",
+    "cost": 0.361
+   },
+   {
+    "id": "lane_24",
+    "terminals": [
+     1209983,
+     1508352
+    ],
+    "bodies": [
+     15317,
+     19464
+    ],
+    "km": 11053.053147764755,
+    "count": 333,
+    "digest": "ea9bc68d7df253df6329ba47e544c1020cf44f133d345ecc038225aaa8d20f20",
+    "cost": 0.353
+   },
+   {
+    "id": "lane_25",
+    "terminals": [
+     1209983,
+     930943
+    ],
+    "bodies": [
+     15317,
+     9671
+    ],
+    "km": 7516.207964761287,
+    "count": 397,
+    "digest": "4f8388924fe098f23adf7632337730191cb1c316e0fbcce0a90e90e1b2292357",
+    "cost": 0.265
+   },
+   {
+    "id": "lane_26",
+    "terminals": [
+     1508352,
+     930943
+    ],
+    "bodies": [
+     19464,
+     9671
+    ],
+    "km": 16200.306389731524,
+    "count": 497,
+    "digest": "45f14f82b14778cabfc7c0e1d83743c96262496f43ed63c35348e7e7abbfea26",
+    "cost": 0.479
+   },
+   {
+    "id": "lane_27",
+    "terminals": [
+     1707711,
+     1804039
+    ],
+    "bodies": [
+     7520,
+     25367
+    ],
+    "km": 6918.234843406659,
+    "count": 301,
+    "digest": "9e8576fe5a6859457d422bda1ade88bb4dc7d2c94d1c68f24c0097c22a1e902c",
+    "cost": 0.25
+   },
+   {
+    "id": "lane_28",
+    "terminals": [
+     1707711,
+     1715640
+    ],
+    "bodies": [
+     7520,
+     26288
+    ],
+    "km": 8993.243194217215,
+    "count": 140,
+    "digest": "a180f9d0294fee28e23b4cff376457ff9718b3b459fae56f27fe4a655ef42bf8",
+    "cost": 0.302
+   },
+   {
+    "id": "lane_29",
+    "terminals": [
+     1707711,
+     239736
+    ],
+    "bodies": [
+     7520,
+     2204
+    ],
+    "km": 21683.1178998051,
+    "count": 514,
+    "digest": "4e8f7b12c0dbb19457f679b3fc4b037fe3675876f40bed0d7470cfced8032d2b",
+    "cost": 0.614
+   },
+   {
+    "id": "lane_30",
+    "terminals": [
+     1707711,
+     1209983
+    ],
+    "bodies": [
+     7520,
+     15317
+    ],
+    "km": 14522.407321402956,
+    "count": 385,
+    "digest": "075b6919b38d2dbdc506ad7d5b6984799af15e47e1e0af7346c9746c8fc71dd4",
+    "cost": 0.438
+   },
+   {
+    "id": "lane_31",
+    "terminals": [
+     1707711,
+     1066503
+    ],
+    "bodies": [
+     7520,
+     12318
+    ],
+    "km": 7527.315818904617,
+    "count": 249,
+    "digest": "a99c2a31c2553b80483e52068b27508472b15ec2d93f296abe4db0f6f0642199",
+    "cost": 0.265
+   },
+   {
+    "id": "lane_32",
+    "terminals": [
+     1707711,
+     1508352
+    ],
+    "bodies": [
+     7520,
+     19464
+    ],
+    "km": 6418.552915162318,
+    "count": 230,
+    "digest": "ddc38844707103321f861cc06dea8c5034a0eba6db332993779d98f1abb45ecf",
+    "cost": 0.238
+   },
+   {
+    "id": "lane_33",
+    "terminals": [
+     1707711,
+     930943
+    ],
+    "bodies": [
+     7520,
+     9671
+    ],
+    "km": 16175.559412432916,
+    "count": 369,
+    "digest": "810dda357521573fa4f2df21b0e0f58aec47703d2adaf47ea9bb028104ccb0b6",
+    "cost": 0.479
+   },
+   {
+    "id": "lane_34",
+    "terminals": [
+     1715640,
+     239736
+    ],
+    "bodies": [
+     26288,
+     2204
+    ],
+    "km": 14789.338621135099,
+    "count": 268,
+    "digest": "0616171e19a6e859bea1e0bda22529171d34e7b456d313a0f50778af0b0a55f2",
+    "cost": 0.444
+   },
+   {
+    "id": "lane_35",
+    "terminals": [
+     1715640,
+     1209983
+    ],
+    "bodies": [
+     26288,
+     15317
+    ],
+    "km": 8028.2135588698,
+    "count": 290,
+    "digest": "faa1588acc278880cb5eb188072dd291b1a7cf05f92cf0eaa3237b8e264d752f",
+    "cost": 0.278
+   },
+   {
+    "id": "lane_36",
+    "terminals": [
+     1715640,
+     1066503
+    ],
+    "bodies": [
+     26288,
+     12318
+    ],
+    "km": 15834.425653170603,
+    "count": 333,
+    "digest": "060c06bc75ccd5c6072b729f75da9dc7ca128f808daee9d9479bc2d869689930",
+    "cost": 0.47
+   },
+   {
+    "id": "lane_37",
+    "terminals": [
+     1715640,
+     1508352
+    ],
+    "bodies": [
+     26288,
+     19464
+    ],
+    "km": 12825.812259661778,
+    "count": 196,
+    "digest": "8efba894360348f0e198e354256c755cf17ae534d35195efd3538f2a9ca407e4",
+    "cost": 0.397
+   },
+   {
+    "id": "lane_38",
+    "terminals": [
+     1715640,
+     930943
+    ],
+    "bodies": [
+     26288,
+     9671
+    ],
+    "km": 9621.784821201414,
+    "count": 239,
+    "digest": "36c7ead498ff6e21d6115240e303099a0fb38fae5a5f34aa1ce81a519839e732",
+    "cost": 0.317
+   },
+   {
+    "id": "lane_39",
+    "terminals": [
+     1804039,
+     1715640
+    ],
+    "bodies": [
+     25367,
+     26288
+    ],
+    "km": 10981.433202593087,
+    "count": 237,
+    "digest": "4ac04917a5cfcb479b990bbcf82b07264589d69b68889237bf24e2ea71c15134",
+    "cost": 0.351
+   },
+   {
+    "id": "lane_40",
+    "terminals": [
+     1804039,
+     239736
+    ],
+    "bodies": [
+     25367,
+     2204
+    ],
+    "km": 22947.407654560084,
+    "count": 706,
+    "digest": "bb21b9e5f1933b36bc7f8b1ffeb286349c4467c16965947ace16222b98d3f584",
+    "cost": 0.646
+   },
+   {
+    "id": "lane_41",
+    "terminals": [
+     1804039,
+     1209983
+    ],
+    "bodies": [
+     25367,
+     15317
+    ],
+    "km": 12817.305177310524,
+    "count": 233,
+    "digest": "2e474c40064d53bfeef8c1b71ff1c8370adcf11cabc8d345acd24775ce548d5b",
+    "cost": 0.396
+   },
+   {
+    "id": "lane_42",
+    "terminals": [
+     1804039,
+     1066503
+    ],
+    "bodies": [
+     25367,
+     12318
+    ],
+    "km": 5718.000301268548,
+    "count": 198,
+    "digest": "4b1d1b53478961a3b191be24269d2854e2f06a195e23e530bdbffb4a86d48c33",
+    "cost": 0.221
+   },
+   {
+    "id": "lane_43",
+    "terminals": [
+     1804039,
+     1508352
+    ],
+    "bodies": [
+     25367,
+     19464
+    ],
+    "km": 3083.1030189445873,
+    "count": 59,
+    "digest": "61666a66e5e9bac29cdfcaabe1ecce9a2684f0670c0d5153190d2c5fecc558ff",
+    "cost": 0.156
+   },
+   {
+    "id": "lane_44",
+    "terminals": [
+     1804039,
+     930943
+    ],
+    "bodies": [
+     25367,
+     9671
+    ],
+    "km": 17274.130709470668,
+    "count": 474,
+    "digest": "1d0ed09e2ca364730cde6c072c6b14fad89fe462a8d4f8158cc087a82777c42f",
+    "cost": 0.505
+   }
+  ],
+  "closures": [
+   {
+    "id": "passage_16844_16076",
+    "banks": [
+     9671,
+     15317
+    ],
+    "shoreCells": [
+     16844,
+     16076
+    ],
+    "type": "island_chain_lock",
+    "widthKm": 218.98514059633717,
+    "restrictedCells": [
+     16588,
+     16332
+    ],
+    "blockedVertices": 128,
+    "cell": 16588,
+    "routeId": "lane_38",
+    "km": 11894.288001102492,
+    "blockedKm": null,
+    "changes": [
+     {
+      "id": "lane_38",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_8",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_16",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_43",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_41",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_44",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_23",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_34",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     },
+     {
+      "id": "lane_29",
+      "km": null,
+      "count": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+     }
+    ]
+   },
+   {
+    "id": "passage_19730_17170",
+    "banks": [
+     12318,
+     19464
+    ],
+    "shoreCells": [
+     19730,
+     17170
+    ],
+    "type": "island_chain_lock",
+    "widthKm": 860.2338422629783,
+    "restrictedCells": [
+     19474,
+     19218,
+     18962,
+     18706,
+     18450,
+     18194,
+     17938,
+     17682,
+     17426
+    ],
+    "blockedVertices": 261,
+    "cell": 19474,
+    "routeId": "lane_39",
+    "km": 11405.365249415949,
+    "blockedKm": 15207.70300348835,
+    "changes": [
+     {
+      "id": "lane_37",
+      "km": 21956.946493806277,
+      "count": 405,
+      "digest": "7d1233c4e80b185fc1b7ce6c09966d2433b5b279865f9a9296783718f2c97001"
+     },
+     {
+      "id": "lane_6",
+      "km": 16509.96933880939,
+      "count": 501,
+      "digest": "6b1b5ecc1c16ac443bfdf254dbfb589b48eeac3d919e4d78175828c77be47df6"
+     },
+     {
+      "id": "lane_14",
+      "km": 21911.569819268916,
+      "count": 397,
+      "digest": "33a1b4cbe98843b6182e7b314768624dd273d21fd240747ba57b3e59c91903cf"
+     },
+     {
+      "id": "lane_43",
+      "km": 20354.95624545516,
+      "count": 513,
+      "digest": "6ac1e96b3d3cd6316403698f1ec3bfd114a4431204b1c6bbf928748ddbf92ddc"
+     },
+     {
+      "id": "lane_39",
+      "km": 15207.70300348835,
+      "count": 349,
+      "digest": "ae1a5863cf3f7cf597dd93d0b73e0453324ff0e607fccd0e646b5fd433ee895a"
+     },
+     {
+      "id": "lane_25",
+      "km": 23259.675594107153,
+      "count": 409,
+      "digest": "95e647bd1dc33ebf82c7a91458df64a609cad50adb3c1ae588be9feff64940f4"
+     }
+    ]
+   },
+   {
+    "id": "passage_22998_20694",
+    "banks": [
+     18125,
+     22994
+    ],
+    "shoreCells": [
+     22998,
+     20694
+    ],
+    "type": "island_chain_lock",
+    "widthKm": 1032.7093062376691,
+    "restrictedCells": [
+     22742,
+     22486,
+     22230,
+     21974,
+     21718,
+     21462,
+     21206,
+     20950
+    ],
+    "blockedVertices": 260,
+    "cell": 22742,
+    "routeId": "lane_41",
+    "km": 7516.207964761287,
+    "blockedKm": 14853.225645523264,
+    "changes": [
+     {
+      "id": "lane_13",
+      "km": 11553.635033132094,
+      "count": 302,
+      "digest": "7056d247f9864705a73085dcf7fca4b7074e2eca36c5e6bfe1f14ef8cfeb35b7"
+     },
+     {
+      "id": "lane_14",
+      "km": 19428.89541142128,
+      "count": 345,
+      "digest": "5324b589fc289e954cbaf0c46f76f11518d9aa422e18a552b7ba0b4102dfbff7"
+     },
+     {
+      "id": "lane_15",
+      "km": 20244.60655524578,
+      "count": 268,
+      "digest": "a93b585ccf4aeb303368f912d17b683c0c0038f55670d7aa1b88063e350fdf0c"
+     },
+     {
+      "id": "lane_43",
+      "km": 22127.123160048202,
+      "count": 570,
+      "digest": "a2cfd22a93d6f6ee6f942f2a942ab8fe4625ea3e94b8c4b1ac6d13f65b713216"
+     },
+     {
+      "id": "lane_41",
+      "km": 14853.225645523264,
+      "count": 505,
+      "digest": "a4eedf3155327bdadabf6ca74c217c4f0b3fb4501a2b6ef2ae819e8a6683533a"
+     },
+     {
+      "id": "lane_44",
+      "km": 19118.509766539362,
+      "count": 433,
+      "digest": "33ec3e7c8ed850275c8fa717724802aeb65d2f06234ebd138c0c9f8f95e72d7a"
+     },
+     {
+      "id": "lane_20",
+      "km": 14907.272254818532,
+      "count": 291,
+      "digest": "186e796ced1886dcddb3f84c8b5a988fe2bd110fd46892d5d1846703b1967752"
+     },
+     {
+      "id": "lane_31",
+      "km": 11064.463107661328,
+      "count": 324,
+      "digest": "34a2edba73b8ccc38dd9dd98e758c3425f4879a171dae38e437843ddbc9d00be"
+     }
+    ]
+   },
+   {
+    "id": "passage_28220_28208",
+    "banks": [
+     7520,
+     25367
+    ],
+    "shoreCells": [
+     28220,
+     28208
+    ],
+    "type": "island_chain_lock",
+    "widthKm": 1043.4670172800184,
+    "restrictedCells": [
+     28219,
+     28218,
+     28217,
+     28216,
+     28215,
+     28214,
+     28213,
+     28212,
+     28211,
+     28210,
+     28209
+    ],
+    "blockedVertices": 263,
+    "cell": 28219,
+    "routeId": "lane_18",
+    "km": 8993.243194217215,
+    "blockedKm": 17034.66019530875,
+    "changes": [
+     {
+      "id": "lane_1",
+      "km": 21371.243096056336,
+      "count": 406,
+      "digest": "249370b69e15e652de8e7ce8d79f72ff29e8ff8516f979ac3d88506244195098"
+     },
+     {
+      "id": "lane_9",
+      "km": 23641.370691134845,
+      "count": 478,
+      "digest": "c18eb8a295705fe597ca20aae4e791196f3c8f5ec4950d66876cb7cdc1c0f249"
+     },
+     {
+      "id": "lane_18",
+      "km": 17034.66019530875,
+      "count": 436,
+      "digest": "6a5d5aeacd5a6232057690afeed748e60bf4208589e0209b73ed6164877ec6ab"
+     },
+     {
+      "id": "lane_19",
+      "km": 22578.321721131353,
+      "count": 327,
+      "digest": "9be49aac3fd19fae3423a46c2bb2eeae129c415d2860723384e618e7cebeebd2"
+     },
+     {
+      "id": "lane_20",
+      "km": 16937.503875354367,
+      "count": 430,
+      "digest": "15402dd9af2d07acab3fd61f173759ccc5b7b17dc68647e0f6b58c6aba9e3895"
+     },
+     {
+      "id": "lane_23",
+      "km": 22084.7571173212,
+      "count": 594,
+      "digest": "c433d604287d14d37bd1ce18ec7dcd88552cf92a49962bad9cc8f4b23ccd54b7"
+     }
+    ]
+   },
+   {
+    "id": "passage_19464_14088",
+    "banks": [
+     9729,
+     19464
+    ],
+    "shoreCells": [
+     19464,
+     14088
+    ],
+    "type": "island_chain_lock",
+    "widthKm": 1746.8359217053235,
+    "restrictedCells": [
+     19208,
+     18952,
+     18696,
+     18440,
+     18184,
+     17928,
+     17672,
+     17416,
+     17160,
+     16904,
+     16648,
+     16392,
+     16136,
+     15880,
+     15624,
+     15368,
+     15112,
+     14856,
+     14600,
+     14344
+    ],
+    "blockedVertices": 461,
+    "cell": 19208,
+    "routeId": "lane_39",
+    "km": 11405.365249415949,
+    "blockedKm": 15207.70300348835,
+    "changes": [
+     {
+      "id": "lane_14",
+      "km": 19508.66048435351,
+      "count": 599,
+      "digest": "414529d5a12a615cc333700889d1bd7f2fcd4d15000e27e6decf08aa4e5a1d8c"
+     },
+     {
+      "id": "lane_43",
+      "km": 20354.95624545516,
+      "count": 513,
+      "digest": "6ac1e96b3d3cd6316403698f1ec3bfd114a4431204b1c6bbf928748ddbf92ddc"
+     },
+     {
+      "id": "lane_39",
+      "km": 15207.70300348835,
+      "count": 349,
+      "digest": "ae1a5863cf3f7cf597dd93d0b73e0453324ff0e607fccd0e646b5fd433ee895a"
+     }
+    ]
+   },
+   {
+    "id": "passage_13760_13744",
+    "banks": [
+     9671,
+     13739
+    ],
+    "shoreCells": [
+     13760,
+     13744
+    ],
+    "type": "island_chain_lock",
+    "widthKm": 1913.5273604100346,
+    "restrictedCells": [
+     13759,
+     13758,
+     13757,
+     13756,
+     13755,
+     13754,
+     13753,
+     13752,
+     13751,
+     13750,
+     13749,
+     13748,
+     13747,
+     13746,
+     13745
+    ],
+    "blockedVertices": 393,
+    "cell": 13759,
+    "routeId": "lane_16",
+    "km": 5632.132724543525,
+    "blockedKm": 18056.4467541967,
+    "changes": [
+     {
+      "id": "lane_38",
+      "km": 20173.67343392586,
+      "count": 617,
+      "digest": "a8f8c1c645395e482e37500948cf68231b94d7825c217b5f9ad8ffcebff17372"
+     },
+     {
+      "id": "lane_3",
+      "km": 14441.27538054071,
+      "count": 419,
+      "digest": "26dbfc383274dc013c12b822934a2f63693a817f2602454bde7c759433f18401"
+     },
+     {
+      "id": "lane_8",
+      "km": 13969.30643272187,
+      "count": 540,
+      "digest": "4d631ce7139632457ccfb442da0a1245e5bb13fa781c9e06b8100c9cbbdfc5d7"
+     },
+     {
+      "id": "lane_9",
+      "km": 21657.87396410015,
+      "count": 561,
+      "digest": "e5ad7859bc6f27a1449810e1cb632d4da7c6822d521b54f7027e117c04741513"
+     },
+     {
+      "id": "lane_10",
+      "km": 22321.817026565594,
+      "count": 369,
+      "digest": "9e07cd96c3e5cfd614cb9cd790090ab3ce8e8ec20f938f53fd772a4505c09b35"
+     },
+     {
+      "id": "lane_11",
+      "km": 16684.24237444076,
+      "count": 413,
+      "digest": "9c0815735238ce2109d5de5c7710242ebdd968e6ff0bf71d7a0751ccbe0e84a9"
+     },
+     {
+      "id": "lane_13",
+      "km": 11553.635033132094,
+      "count": 302,
+      "digest": "7056d247f9864705a73085dcf7fca4b7074e2eca36c5e6bfe1f14ef8cfeb35b7"
+     },
+     {
+      "id": "lane_14",
+      "km": 19428.89541142128,
+      "count": 345,
+      "digest": "5324b589fc289e954cbaf0c46f76f11518d9aa422e18a552b7ba0b4102dfbff7"
+     },
+     {
+      "id": "lane_15",
+      "km": 20414.484950061727,
+      "count": 469,
+      "digest": "03647d37924f3351be1c26c8da32bb19c35242037e61cc3252d4eb4c2d2f6421"
+     },
+     {
+      "id": "lane_16",
+      "km": 18056.4467541967,
+      "count": 604,
+      "digest": "4641c74b94981d154ae78b4850f68aea27816c3435bb7baf65bdc86d47b2ed07"
+     },
+     {
+      "id": "lane_30",
+      "km": 16781.15703319063,
+      "count": 345,
+      "digest": "136466b6cc538b92b3e9fc65377541f49176fa6b8e4638c6755a12d43ef5ed80"
+     }
+    ]
+   }
+  ],
+  "survey": [
+   {
+    "shore": [
+     16844,
+     16076
+    ],
+    "examined": 9,
+    "qualified": 9
+   },
+   {
+    "shore": [
+     19730,
+     17170
+    ],
+    "examined": 6,
+    "qualified": 4
+   },
+   {
+    "shore": [
+     14098,
+     14091
+    ],
+    "examined": 3,
+    "qualified": 0
+   },
+   {
+    "shore": [
+     22998,
+     20694
+    ],
+    "examined": 8,
+    "qualified": 6
+   },
+   {
+    "shore": [
+     28220,
+     28208
+    ],
+    "examined": 6,
+    "qualified": 5
+   },
+   {
+    "shore": [
+     1311,
+     1297
+    ],
+    "examined": 2,
+    "qualified": 0
+   },
+   {
+    "shore": [
+     2739,
+     2720
+    ],
+    "examined": 3,
+    "qualified": 0
+   },
+   {
+    "shore": [
+     19464,
+     14088
+    ],
+    "examined": 3,
+    "qualified": 2
+   },
+   {
+    "shore": [
+     10741,
+     5365
+    ],
+    "examined": 1,
+    "qualified": 0
+   },
+   {
+    "shore": [
+     13760,
+     13744
+    ],
+    "examined": 11,
+    "qualified": 9
+   }
+  ]
+ },
+ "corridors": [
+  {
+   "corridorId": "corridor_passage_16844_16076",
+   "sourcePassageId": "passage_16844_16076",
+   "affectedRouteCount": 9,
+   "blockedRouteCount": 0,
+   "alternativeRouteCount": 9,
+   "severeDetourCount": 8,
+   "blockedRouteRatio": 0,
+   "alternativeRouteRatio": 1,
+   "severeDetourRatio": 0.889,
+   "meanAlternativeDetourPenalty": 0.659,
+   "routeDependenceScore": 0.132,
+   "alternativeSupportScore": 0.815,
+   "structureFragilityScore": 0.596,
+   "mandatoryCorridor": false,
+   "redundantCorridor": false,
+   "brittleCorridor": true,
+   "corridorDependenceClass": "brittle",
+   "dependenceSampleRows": [
+    {
+     "routeId": "lane_8",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.681,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_9",
+      "lane_0"
+     ]
+    },
+    {
+     "routeId": "lane_16",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.592,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_20",
+      "lane_3"
+     ]
+    },
+    {
+     "routeId": "lane_23",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.542,
+     "relativeDetourPenalty": 0.501,
+     "alternativeEdgePathIds": [
+      "lane_24",
+      "lane_21"
+     ]
+    },
+    {
+     "routeId": "lane_29",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.785,
+     "relativeDetourPenalty": 0.279,
+     "alternativeEdgePathIds": [
+      "lane_31",
+      "lane_1"
+     ]
+    },
+    {
+     "routeId": "lane_34",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.695,
+     "relativeDetourPenalty": 0.565,
+     "alternativeEdgePathIds": [
+      "lane_35",
+      "lane_0"
+     ]
+    },
+    {
+     "routeId": "lane_38",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.492,
+     "relativeDetourPenalty": 0.552,
+     "alternativeEdgePathIds": [
+      "lane_15",
+      "lane_20"
+     ]
+    },
+    {
+     "routeId": "lane_41",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.629,
+     "relativeDetourPenalty": 0.588,
+     "alternativeEdgePathIds": [
+      "lane_39",
+      "lane_35"
+     ]
+    },
+    {
+     "routeId": "lane_43",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.41,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_42",
+      "lane_21"
+     ]
+    },
+    {
+     "routeId": "lane_44",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.729,
+     "relativeDetourPenalty": 0.444,
+     "alternativeEdgePathIds": [
+      "lane_27",
+      "lane_33"
+     ]
+    }
+   ]
+  },
+  {
+   "corridorId": "corridor_passage_19730_17170",
+   "sourcePassageId": "passage_19730_17170",
+   "affectedRouteCount": 6,
+   "blockedRouteCount": 0,
+   "alternativeRouteCount": 6,
+   "severeDetourCount": 2,
+   "blockedRouteRatio": 0,
+   "alternativeRouteRatio": 1,
+   "severeDetourRatio": 0.333,
+   "meanAlternativeDetourPenalty": 0.465,
+   "routeDependenceScore": 0.093,
+   "alternativeSupportScore": 0.87,
+   "structureFragilityScore": 0.604,
+   "mandatoryCorridor": false,
+   "redundantCorridor": false,
+   "brittleCorridor": false,
+   "corridorDependenceClass": "mixed",
+   "dependenceSampleRows": [
+    {
+     "routeId": "lane_6",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.486,
+     "relativeDetourPenalty": 0,
+     "alternativeEdgePathIds": [
+      "lane_6"
+     ]
+    },
+    {
+     "routeId": "lane_14",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.62,
+     "relativeDetourPenalty": 0.163,
+     "alternativeEdgePathIds": [
+      "lane_14"
+     ]
+    },
+    {
+     "routeId": "lane_25",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.522,
+     "relativeDetourPenalty": 0.97,
+     "alternativeEdgePathIds": [
+      "lane_17",
+      "lane_20"
+     ]
+    },
+    {
+     "routeId": "lane_37",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.54,
+     "relativeDetourPenalty": 0.36,
+     "alternativeEdgePathIds": [
+      "lane_28",
+      "lane_32"
+     ]
+    },
+    {
+     "routeId": "lane_39",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.455,
+     "relativeDetourPenalty": 0.296,
+     "alternativeEdgePathIds": [
+      "lane_39"
+     ]
+    },
+    {
+     "routeId": "lane_43",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.41,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_42",
+      "lane_21"
+     ]
+    }
+   ]
+  },
+  {
+   "corridorId": "corridor_passage_22998_20694",
+   "sourcePassageId": "passage_22998_20694",
+   "affectedRouteCount": 8,
+   "blockedRouteCount": 0,
+   "alternativeRouteCount": 8,
+   "severeDetourCount": 3,
+   "blockedRouteRatio": 0,
+   "alternativeRouteRatio": 1,
+   "severeDetourRatio": 0.375,
+   "meanAlternativeDetourPenalty": 0.449,
+   "routeDependenceScore": 0.09,
+   "alternativeSupportScore": 0.874,
+   "structureFragilityScore": 0.615,
+   "mandatoryCorridor": false,
+   "redundantCorridor": false,
+   "brittleCorridor": false,
+   "corridorDependenceClass": "mixed",
+   "dependenceSampleRows": [
+    {
+     "routeId": "lane_13",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.365,
+     "relativeDetourPenalty": 0,
+     "alternativeEdgePathIds": [
+      "lane_13"
+     ]
+    },
+    {
+     "routeId": "lane_14",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.558,
+     "relativeDetourPenalty": 0.047,
+     "alternativeEdgePathIds": [
+      "lane_14"
+     ]
+    },
+    {
+     "routeId": "lane_15",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.579,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_15"
+     ]
+    },
+    {
+     "routeId": "lane_20",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.447,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_20"
+     ]
+    },
+    {
+     "routeId": "lane_31",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.353,
+     "relativeDetourPenalty": 0.332,
+     "alternativeEdgePathIds": [
+      "lane_31"
+     ]
+    },
+    {
+     "routeId": "lane_41",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.446,
+     "relativeDetourPenalty": 0.126,
+     "alternativeEdgePathIds": [
+      "lane_41"
+     ]
+    },
+    {
+     "routeId": "lane_43",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.41,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_42",
+      "lane_21"
+     ]
+    },
+    {
+     "routeId": "lane_44",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.551,
+     "relativeDetourPenalty": 0.091,
+     "alternativeEdgePathIds": [
+      "lane_44"
+     ]
+    }
+   ]
+  },
+  {
+   "corridorId": "corridor_passage_28220_28208",
+   "sourcePassageId": "passage_28220_28208",
+   "affectedRouteCount": 6,
+   "blockedRouteCount": 0,
+   "alternativeRouteCount": 6,
+   "severeDetourCount": 3,
+   "blockedRouteRatio": 0,
+   "alternativeRouteRatio": 1,
+   "severeDetourRatio": 0.5,
+   "meanAlternativeDetourPenalty": 0.483,
+   "routeDependenceScore": 0.097,
+   "alternativeSupportScore": 0.865,
+   "structureFragilityScore": 0.652,
+   "mandatoryCorridor": false,
+   "redundantCorridor": false,
+   "brittleCorridor": true,
+   "corridorDependenceClass": "brittle",
+   "dependenceSampleRows": [
+    {
+     "routeId": "lane_1",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.607,
+     "relativeDetourPenalty": 0.167,
+     "alternativeEdgePathIds": [
+      "lane_1"
+     ]
+    },
+    {
+     "routeId": "lane_9",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.552,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_4",
+      "lane_17"
+     ]
+    },
+    {
+     "routeId": "lane_18",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.5,
+     "relativeDetourPenalty": 0,
+     "alternativeEdgePathIds": [
+      "lane_18"
+     ]
+    },
+    {
+     "routeId": "lane_19",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.636,
+     "relativeDetourPenalty": 0.23,
+     "alternativeEdgePathIds": [
+      "lane_19"
+     ]
+    },
+    {
+     "routeId": "lane_20",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.498,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_20"
+     ]
+    },
+    {
+     "routeId": "lane_23",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.542,
+     "relativeDetourPenalty": 0.501,
+     "alternativeEdgePathIds": [
+      "lane_24",
+      "lane_21"
+     ]
+    }
+   ]
+  },
+  {
+   "corridorId": "corridor_passage_19464_14088",
+   "sourcePassageId": "passage_19464_14088",
+   "affectedRouteCount": 3,
+   "blockedRouteCount": 0,
+   "alternativeRouteCount": 3,
+   "severeDetourCount": 1,
+   "blockedRouteRatio": 0,
+   "alternativeRouteRatio": 1,
+   "severeDetourRatio": 0.333,
+   "meanAlternativeDetourPenalty": 0.45,
+   "routeDependenceScore": 0.09,
+   "alternativeSupportScore": 0.874,
+   "structureFragilityScore": 0.604,
+   "mandatoryCorridor": false,
+   "redundantCorridor": false,
+   "brittleCorridor": false,
+   "corridorDependenceClass": "mixed",
+   "dependenceSampleRows": [
+    {
+     "routeId": "lane_14",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.561,
+     "relativeDetourPenalty": 0.053,
+     "alternativeEdgePathIds": [
+      "lane_14"
+     ]
+    },
+    {
+     "routeId": "lane_39",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.455,
+     "relativeDetourPenalty": 0.296,
+     "alternativeEdgePathIds": [
+      "lane_39"
+     ]
+    },
+    {
+     "routeId": "lane_43",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.41,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_42",
+      "lane_21"
+     ]
+    }
+   ]
+  },
+  {
+   "corridorId": "corridor_passage_13760_13744",
+   "sourcePassageId": "passage_13760_13744",
+   "affectedRouteCount": 11,
+   "blockedRouteCount": 0,
+   "alternativeRouteCount": 11,
+   "severeDetourCount": 6,
+   "blockedRouteRatio": 0,
+   "alternativeRouteRatio": 1,
+   "severeDetourRatio": 0.545,
+   "meanAlternativeDetourPenalty": 0.482,
+   "routeDependenceScore": 0.096,
+   "alternativeSupportScore": 0.865,
+   "structureFragilityScore": 0.583,
+   "mandatoryCorridor": false,
+   "redundantCorridor": false,
+   "brittleCorridor": true,
+   "corridorDependenceClass": "brittle",
+   "dependenceSampleRows": [
+    {
+     "routeId": "lane_3",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.436,
+     "relativeDetourPenalty": 0.169,
+     "alternativeEdgePathIds": [
+      "lane_3"
+     ]
+    },
+    {
+     "routeId": "lane_8",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.425,
+     "relativeDetourPenalty": 0.809,
+     "alternativeEdgePathIds": [
+      "lane_8"
+     ]
+    },
+    {
+     "routeId": "lane_9",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.552,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_4",
+      "lane_17"
+     ]
+    },
+    {
+     "routeId": "lane_10",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.63,
+     "relativeDetourPenalty": 0.409,
+     "alternativeEdgePathIds": [
+      "lane_10"
+     ]
+    },
+    {
+     "routeId": "lane_11",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.491,
+     "relativeDetourPenalty": 0.027,
+     "alternativeEdgePathIds": [
+      "lane_11"
+     ]
+    },
+    {
+     "routeId": "lane_13",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.365,
+     "relativeDetourPenalty": 0,
+     "alternativeEdgePathIds": [
+      "lane_13"
+     ]
+    },
+    {
+     "routeId": "lane_14",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.558,
+     "relativeDetourPenalty": 0.047,
+     "alternativeEdgePathIds": [
+      "lane_14"
+     ]
+    },
+    {
+     "routeId": "lane_15",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.581,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_17",
+      "lane_35"
+     ]
+    },
+    {
+     "routeId": "lane_16",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.525,
+     "relativeDetourPenalty": 1,
+     "alternativeEdgePathIds": [
+      "lane_16"
+     ]
+    },
+    {
+     "routeId": "lane_30",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.494,
+     "relativeDetourPenalty": 0.128,
+     "alternativeEdgePathIds": [
+      "lane_30"
+     ]
+    },
+    {
+     "routeId": "lane_38",
+     "blockedWithoutCorridor": false,
+     "alternativeRouteCost": 0.543,
+     "relativeDetourPenalty": 0.713,
+     "alternativeEdgePathIds": [
+      "lane_35",
+      "lane_25"
+     ]
+    }
+   ]
+  }
+ ],
+ "chokepoints": [
+  {
+   "chokepointId": "chk_passage_13760_13744",
+   "type": "island_chain_lock",
+   "controlValue": 0.3123,
+   "tradeDependency": 0.096,
+   "bypassDifficulty": 1,
+   "collapseSensitivity": 0.548,
+   "adjacentRegions": [
+    "sea_15"
+   ]
+  },
+  {
+   "chokepointId": "chk_passage_16844_16076",
+   "type": "island_chain_lock",
+   "controlValue": 0.7684,
+   "tradeDependency": 0.132,
+   "bypassDifficulty": 1,
+   "collapseSensitivity": 0.566,
+   "adjacentRegions": [
+    "sea_15"
+   ]
+  },
+  {
+   "chokepointId": "chk_passage_19464_14088",
+   "type": "island_chain_lock",
+   "controlValue": 0.1886,
+   "tradeDependency": 0.09,
+   "bypassDifficulty": 0.3333814981740382,
+   "collapseSensitivity": 0.2117,
+   "adjacentRegions": [
+    "sea_15"
+   ]
+  },
+  {
+   "chokepointId": "chk_passage_19730_17170",
+   "type": "island_chain_lock",
+   "controlValue": 0.424,
+   "tradeDependency": 0.093,
+   "bypassDifficulty": 0.3333814981740382,
+   "collapseSensitivity": 0.2132,
+   "adjacentRegions": [
+    "sea_15"
+   ]
+  },
+  {
+   "chokepointId": "chk_passage_22998_20694",
+   "type": "island_chain_lock",
+   "controlValue": 0.5385,
+   "tradeDependency": 0.09,
+   "bypassDifficulty": 0.9761594829680843,
+   "collapseSensitivity": 0.5331,
+   "adjacentRegions": [
+    "sea_15"
+   ]
+  },
+  {
+   "chokepointId": "chk_passage_28220_28208",
+   "type": "island_chain_lock",
+   "controlValue": 0.5165,
+   "tradeDependency": 0.097,
+   "bypassDifficulty": 0.8941620756194252,
+   "collapseSensitivity": 0.4956,
+   "adjacentRegions": [
+    "sea_15"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "sourceReferenceId": "passage_13760_13744",
+   "chokepointId": "chk_passage_13760_13744"
+  },
+  {
+   "sourceReferenceId": "passage_16844_16076",
+   "chokepointId": "chk_passage_16844_16076"
+  },
+  {
+   "sourceReferenceId": "passage_19464_14088",
+   "chokepointId": "chk_passage_19464_14088"
+  },
+  {
+   "sourceReferenceId": "passage_19730_17170",
+   "chokepointId": "chk_passage_19730_17170"
+  },
+  {
+   "sourceReferenceId": "passage_22998_20694",
+   "chokepointId": "chk_passage_22998_20694"
+  },
+  {
+   "sourceReferenceId": "passage_28220_28208",
+   "chokepointId": "chk_passage_28220_28208"
+  }
+ ],
+ "usefulness": {
+  "scoreKey": "chokeValue",
+  "label": "choke usefulness",
+  "rawScore": 0.46740334001613154,
+  "score": 0.4674,
+  "band": "thin",
+  "componentScores": {
+   "chokepoint_count": 1,
+   "chokepoint_type_diversity": 0.3333,
+   "control_trade_strength": 0.2789,
+   "structural_resilience": 0.7009,
+   "disputed_region_support": 0
+  },
+  "dominantDriverIds": [
+   "chokepoint_count",
+   "structural_resilience",
+   "chokepoint_type_diversity"
+  ],
+  "minimum": 0.3,
+  "passes": true,
+  "scope": "isolated marine lanes, neutral non-geometric drivers, no disputed-region input",
+  "strictPhase1": null
+ },
+ "identity": {
+  "version": "worldgen-v1-06a2m-atlas-2",
+  "seed": 2027808484,
+  "streams": {
+   "macroGeographySeed": 1690824539,
+   "pressureSeed": 951056157,
+   "rhythmSeed": 3190878255,
+   "religionSeed": 228345855,
+   "mentalSeed": 3551562092,
+   "civilizationSeed": 3777072734,
+   "dynastySeed": 1413388860,
+   "eventSeed": 2043336523,
+   "collapseSeed": 2757541372,
+   "archipelagoSeed": 2295656131,
+   "islandHistorySeed": 1065354642,
+   "settlementSeed": 2273782195,
+   "spatialSeed": 556046761,
+   "npcSeed": 3758150515
+  },
+  "source": "4bcc0a4d89c41d1b45d9bf7134e9696c24a0fadd66fc2c96dc4b7888592705a9",
+  "terrain": "c7f76b6e5bc9d0ddd7afa44c03af2c17b8a4b33ccc5082615f00946f1d28040a",
+  "flux": "4cfbdfbdd64ca86909ab92e47d328853e4eaf8efc83a3d73445fd4c76c3df71d",
+  "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "steps": 742,
+  "year": 3,
+  "days": 90,
+  "start": "e482764e54880831aa595e57ec8e18dbcfde6db551fb020f9ea3969ea801899c",
+  "end": "a00ab50aae1fba7025555238ec9864cdb83f20d5fd5404ed1e7ab91b1ae09f3d"
+ },
+ "seed": 2027808484,
+ "regionalHash": "e135ef721a79618826cf6e250c2ad49715accff9839c3710e18909d1b3aebdff",
+ "observationHash": "3f3748b53b9d370b2c266f1274493d8feae492de50c1eded29e6bcad32e9f6bd",
+ "lakeCells": 1129,
+ "maskHash": "baf2ba01ca8679ed2c9b0cbbea6247ee02b9331ad25bbbc5e2e275d67e82c27f"
+}

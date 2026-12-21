@@ -1,0 +1,288 @@
+[
+ {
+  "seed": 2027808484,
+  "checkpoint": "a00ab50aae1fba7025555238ec9864cdb83f20d5fd5404ed1e7ab91b1ae09f3d",
+  "year3": [
+   {
+    "season": 0,
+    "spillKg": 16744398636948.975,
+    "directKg": 3.027045808615454e+16,
+    "activeLakes": 1117,
+    "wetCells": 1127,
+    "maxColumnErrorKgM2": 2.4147084332071245e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 1,
+    "spillKg": 151723160904615.4,
+    "directKg": 2.4116310920229084e+16,
+    "activeLakes": 1117,
+    "wetCells": 1128,
+    "maxColumnErrorKgM2": 2.4147084332071245e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 2,
+    "spillKg": 204284299967336.0,
+    "directKg": 2.6292578776536096e+16,
+    "activeLakes": 1117,
+    "wetCells": 1129,
+    "maxColumnErrorKgM2": 2.4147084332071245e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 3,
+    "spillKg": 226013335193641.06,
+    "directKg": 2.394567097634189e+16,
+    "activeLakes": 1117,
+    "wetCells": 1129,
+    "maxColumnErrorKgM2": 2.4147084332071245e-10,
+    "zeroSupplyChange": 0.0
+   }
+  ],
+  "year3Spill": [
+   {
+    "receiver": 17256,
+    "kg": 523942459448405.56,
+    "possiblePaths": [
+     [
+      17510,
+      17511,
+      17512,
+      17256
+     ]
+    ]
+   },
+   {
+    "receiver": 20043,
+    "kg": 58078336617186.92,
+    "possiblePaths": [
+     [
+      20041,
+      20042,
+      20043
+     ]
+    ]
+   },
+   {
+    "receiver": 27932,
+    "kg": 16744398636948.975,
+    "possiblePaths": [
+     [
+      27678,
+      27934,
+      27933,
+      27932
+     ]
+    ]
+   }
+  ],
+  "lastLakeM3": 46717418487354.23,
+  "peakCell": 17510,
+  "peakDepthM": 62.1112819184845,
+  "capacityFilled": 0.0038904837218100207,
+  "totalSpillKg": 598765194702541.5,
+  "totalInternalKg": 77962659348262.5
+ },
+ {
+  "seed": 1168653571,
+  "checkpoint": "83f9b77f1a4e1cd99af9e026f6ce52cbe0f60e4da2d8ffbcd05d3c9d52bb87a7",
+  "year3": [
+   {
+    "season": 0,
+    "spillKg": 12625749849213.674,
+    "directKg": 2.7890024940777108e+16,
+    "activeLakes": 931,
+    "wetCells": 932,
+    "maxColumnErrorKgM2": 2.381469643882028e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 1,
+    "spillKg": 30979370012782.746,
+    "directKg": 2.2509459932985524e+16,
+    "activeLakes": 931,
+    "wetCells": 932,
+    "maxColumnErrorKgM2": 2.381469643882028e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 2,
+    "spillKg": 33208849684624.68,
+    "directKg": 2.4059270648586116e+16,
+    "activeLakes": 931,
+    "wetCells": 932,
+    "maxColumnErrorKgM2": 3.0948399398766924e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 3,
+    "spillKg": 35413932573769.05,
+    "directKg": 2.229907130825296e+16,
+    "activeLakes": 931,
+    "wetCells": 932,
+    "maxColumnErrorKgM2": 3.0948399398766924e-10,
+    "zeroSupplyChange": 0.0
+   }
+  ],
+  "year3Spill": [
+   {
+    "receiver": 12875,
+    "kg": 108238105309809.25,
+    "possiblePaths": [
+     [
+      12107,
+      12363,
+      12619,
+      12875
+     ]
+    ]
+   },
+   {
+    "receiver": 14180,
+    "kg": 3989796810580.8916,
+    "possiblePaths": [
+     [
+      13922,
+      14178,
+      14179,
+      14180
+     ],
+     [
+      14435,
+      14436,
+      14180
+     ]
+    ]
+   }
+  ],
+  "lastLakeM3": 37714021633838.81,
+  "peakCell": 11233,
+  "peakDepthM": 48.937995879711394,
+  "capacityFilled": 0.003926134968565786,
+  "totalSpillKg": 112227902120390.14,
+  "totalInternalKg": 0.0
+ },
+ {
+  "seed": 1541067307,
+  "checkpoint": "5d0257f37d8cc4637750a18463d46f28b265a7cf659bfe774b9ba157951fa227",
+  "year3": [
+   {
+    "season": 0,
+    "spillKg": 14552668128760.678,
+    "directKg": 2.4635054410226732e+16,
+    "activeLakes": 979,
+    "wetCells": 985,
+    "maxColumnErrorKgM2": 2.1827872842550278e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 1,
+    "spillKg": 7650199441788.884,
+    "directKg": 2.051942764709333e+16,
+    "activeLakes": 979,
+    "wetCells": 985,
+    "maxColumnErrorKgM2": 2.2009771782904863e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 2,
+    "spillKg": 3030541751530.8438,
+    "directKg": 2.4206675195554956e+16,
+    "activeLakes": 979,
+    "wetCells": 985,
+    "maxColumnErrorKgM2": 2.1827872842550278e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 3,
+    "spillKg": 58712358180373.73,
+    "directKg": 2.0445783716751396e+16,
+    "activeLakes": 979,
+    "wetCells": 985,
+    "maxColumnErrorKgM2": 2.1827872842550278e-10,
+    "zeroSupplyChange": 2.955420973819137e-19
+   }
+  ],
+  "year3Spill": [
+   {
+    "receiver": 24387,
+    "kg": 69212279987004.95,
+    "possiblePaths": [
+     [
+      24132,
+      24388,
+      24387
+     ]
+    ]
+   },
+   {
+    "receiver": 27690,
+    "kg": 14733487515449.176,
+    "possiblePaths": [
+     [
+      27693,
+      27692,
+      27691,
+      27690
+     ]
+    ]
+   }
+  ],
+  "lastLakeM3": 46962995452703.84,
+  "peakCell": 23109,
+  "peakDepthM": 55.859636594390594,
+  "capacityFilled": 0.0048726513652267165,
+  "totalSpillKg": 92313728996980.84,
+  "totalInternalKg": 11719437028480.531
+ },
+ {
+  "seed": 2027109451,
+  "checkpoint": "a70213f3b5eb548d07a00ee347c745880adbdb843ec86c7f4d6259103d999f7c",
+  "year3": [
+   {
+    "season": 0,
+    "spillKg": 0.0,
+    "directKg": 3.042152614981579e+16,
+    "activeLakes": 1211,
+    "wetCells": 1212,
+    "maxColumnErrorKgM2": 2.1827872842550278e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 1,
+    "spillKg": 0.0,
+    "directKg": 2.487264362859831e+16,
+    "activeLakes": 1211,
+    "wetCells": 1212,
+    "maxColumnErrorKgM2": 2.1761997835278296e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 2,
+    "spillKg": 0.0,
+    "directKg": 2.6950644742760224e+16,
+    "activeLakes": 1211,
+    "wetCells": 1212,
+    "maxColumnErrorKgM2": 2.1761997835278296e-10,
+    "zeroSupplyChange": 0.0
+   },
+   {
+    "season": 3,
+    "spillKg": 0.0,
+    "directKg": 2.463800025826348e+16,
+    "activeLakes": 1211,
+    "wetCells": 1213,
+    "maxColumnErrorKgM2": 2.1827872842550278e-10,
+    "zeroSupplyChange": 0.0
+   }
+  ],
+  "year3Spill": [],
+  "lastLakeM3": 53639306710335.53,
+  "peakCell": 16349,
+  "peakDepthM": 87.10728102358846,
+  "capacityFilled": 0.004285625264438995,
+  "totalSpillKg": 0.0,
+  "totalInternalKg": 37501518986299.266
+ }
+]

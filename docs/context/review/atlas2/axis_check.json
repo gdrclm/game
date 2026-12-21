@@ -1,0 +1,98 @@
+{
+ "seed": 2027808484,
+ "axis": "environmentalVolatility",
+ "values": [
+  0.38138498853064245,
+  0.4813849885306425
+ ],
+ "equalStreams": 14,
+ "legacyL": {
+  "changes": {
+   "stormCorridorField": {
+    "cells": 24474,
+    "maxAbs": 0.01252399999999998
+   },
+   "seasonalityField": {
+    "cells": 24474,
+    "maxAbs": 0.0011720000000000064
+   },
+   "wetnessField": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "temperatureColdLoadField": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "B": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "q": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "pre": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "post": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "rise": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "abrasion": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "final": {
+    "cells": 32768,
+    "maxAbs": 1.4166277129135096e-07
+   }
+  },
+  "operators": {
+   "wave": {
+    "cells": 18030,
+    "maxAbs": 0.00011192867532372475
+   },
+   "noWave": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "fault": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "volcanic": {
+    "cells": 0,
+    "maxAbs": 0.0
+   },
+   "noLocal": {
+    "cells": 0,
+    "maxAbs": 0.0
+   }
+  },
+  "phase2StormRhythmMean": [
+   0.22445,
+   0.225324
+  ],
+  "localWaterChanged": true,
+  "drainageUnchanged": true,
+  "importedBoth": true
+ },
+ "atlas2Geology": {
+  "identical": [
+   "bed",
+   "uplift",
+   "q",
+   "owners",
+   "z"
+  ],
+  "z": "c7f76b6e5bc9d0ddd7afa44c03af2c17b8a4b33ccc5082615f00946f1d28040a",
+  "W": 0.08860343512870011
+ },
+ "atlas2StormRhythm": null
+}

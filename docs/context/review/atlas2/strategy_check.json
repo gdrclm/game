@@ -1,0 +1,40 @@
+{
+ "archive": {
+  "legs": [
+   10,
+   10,
+   21,
+   6
+  ],
+  "newAdjacency": [
+   1,
+   6,
+   6,
+   0
+  ],
+  "lost": [
+   [
+    "island_passage_5644_4138",
+    18707.07
+   ],
+   [
+    "regional_passage_86383_86427",
+    16213.97
+   ]
+  ]
+ },
+ "closure": {
+  "detour": 0.2752,
+  "cut": 0.503
+ },
+ "surface": {
+  "seamBodies": 2,
+  "landings": [
+   2,
+   1,
+   2
+  ],
+  "badRegion": "rejected",
+  "equalSaddle": "excluded"
+ }
+}

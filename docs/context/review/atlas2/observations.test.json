@@ -1,0 +1,91 @@
+{
+ "version": "06a2m.physical-climate.atlas-2",
+ "synthetic": true,
+ "controls": {
+  "saturation": [
+   "atmosphere",
+   "storms"
+  ],
+  "rain": [
+   "dryness",
+   "rhythm",
+   "storms"
+  ],
+  "snowfall": [
+   "rhythm",
+   "storms"
+  ],
+  "snow": [
+   "rhythm"
+  ],
+  "film": [
+   "dryness",
+   "hydrology"
+  ],
+  "open": [
+   "hydrology"
+  ],
+  "melt": [
+   "hydrology",
+   "rhythm"
+  ],
+  "runoff": [
+   "hydrology"
+  ],
+  "demand": [
+   "dryness"
+  ],
+  "evap": [
+   "dryness"
+  ],
+  "snowDays": [
+   "rhythm"
+  ],
+  "wetFraction": [
+   "dryness",
+   "hydrology"
+  ],
+  "lake": [
+   "hydrology"
+  ],
+  "inundated": [
+   "dryness",
+   "hydrology"
+  ],
+  "terminal": [
+   "hydrology"
+  ],
+  "spill": [
+   "hydrology"
+  ]
+ },
+ "isolated": {
+  "saturation": [
+   "atmosphere",
+   "storms"
+  ],
+  "demand": [
+   "dryness"
+  ],
+  "spill": [
+   "hydrology"
+  ],
+  "snow": [
+   "rhythm"
+  ],
+  "rain": [
+   "dryness",
+   "rhythm",
+   "storms"
+  ]
+ },
+ "rejected": 20,
+ "fixture": "63d4bd5041a029a55a179bfae30bcb7dc9843dfe69c3d058951a7e2a88f24cfe",
+ "visits": {
+  "inferClimateSignals": 2,
+  "inferHydrologySignals": 1,
+  "inferSeasonalitySignals": 2,
+  "inferStormCadenceSignals": 2
+ },
+ "strict": "blocked_at_intake"
+}
