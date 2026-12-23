@@ -1,0 +1,494 @@
+[
+ {
+  "seed": 1383485514,
+  "identity": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+  "physicalReplay": true,
+  "maxError": 4.994003872676742e-16,
+  "maxChannelError": 7.928084855279849e-10,
+  "clock": {
+   "rain": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 7.62
+   },
+   "gale": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 17.2
+   },
+   "storm": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 24.5
+   }
+  },
+  "gridMax": 0.9986025831823722,
+  "years": [
+   {
+    "year": 1,
+    "mean": 286.121489671089,
+    "peak": 39016.5548728928,
+    "peakCell": 20656,
+    "peakRate": 7.111731204358137,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 4.995397036637761,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 34.5056732827788,
+    "snowfall": 38.152060421700426,
+    "melt": 1.3288831205727454,
+    "sublimation": 2.317504018348902,
+    "wet": 6908,
+    "almostDry": 998,
+    "hash": "5973cabd74efdbcfa4ebc26502db787b3e3bafedbbc5bc300b295aa606a612fb"
+   },
+   {
+    "year": 2,
+    "mean": 297.5601093624911,
+    "peak": 39884.75082240924,
+    "peakCell": 20656,
+    "peakRate": 7.111731230616492,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 4.995397071368167,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 65.39370230639051,
+    "snowfall": 41.02931060105598,
+    "melt": 6.673252713459924,
+    "sublimation": 3.468028863984471,
+    "wet": 6908,
+    "almostDry": 997,
+    "hash": "b8c0b88fee7dc263674e05855aa3106b04fcfeb3c7f4e50644cf4ce8a1dc677c"
+   },
+   {
+    "year": 3,
+    "mean": 297.58307349686197,
+    "peak": 39884.751411040816,
+    "peakCell": 20656,
+    "peakRate": 7.111731230617784,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 4.995397071368179,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 96.27844559725024,
+    "snowfall": 41.02997707854632,
+    "melt": 6.677181670386547,
+    "sublimation": 3.4680521173001635,
+    "wet": 6908,
+    "almostDry": 995,
+    "hash": "b27bf08b910f074a6125837d15a468fc59f55e55006aa187ae577b2e48dd93a6"
+   }
+  ],
+  "almostDry": 0.14403590040532716,
+  "zonalRain": [
+   139.2680860160366,
+   150.81226030300473,
+   150.03597605236288,
+   135.9535157234071,
+   114.39082330583958
+  ],
+  "landSnowGrowing": 1818,
+  "landSnowSeasonal": 941,
+  "neverThaw": 1099,
+  "repeatAmplitude": 0.005741521848578432,
+  "convectionShare": 0.14640572630693657,
+  "hydro": {
+   "oceanReturnKg": 86633646587022.83,
+   "cascadeKg": 300311269651371.25,
+   "final": {
+    "leaves": 910,
+    "merges": 302,
+    "roots": 608,
+    "capacityM3": 9954445669032916.0,
+    "oceanReturnKg": 44484374456276.09,
+    "internalTransfersKg": 134471938566321.72,
+    "lakeKg": 4.732359998313092e+16,
+    "lakeM3": 46395686257971.49,
+    "wetM2": 12779630476011.234,
+    "peakCell": 19693,
+    "maxKgM2": 70332.43007945076
+   }
+  }
+ },
+ {
+  "seed": 2221710166,
+  "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+  "physicalReplay": true,
+  "maxError": 5.570172800230139e-16,
+  "maxChannelError": 7.274665314582762e-10,
+  "clock": {
+   "rain": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 7.62
+   },
+   "gale": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 17.2
+   },
+   "storm": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 24.5
+   }
+  },
+  "gridMax": 0.9985619801342014,
+  "years": [
+   {
+    "year": 1,
+    "mean": 300.0264881401282,
+    "peak": 53270.26807375373,
+    "peakCell": 12724,
+    "peakRate": 7.05170712442761,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.671463487862021,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 45.49593257907527,
+    "snowfall": 52.252070792365366,
+    "melt": 4.056328441921313,
+    "sublimation": 2.699809771368812,
+    "wet": 6976,
+    "almostDry": 708,
+    "hash": "3bc19a3a7a3a6fda74de1902212492cae815b72ad4ba856b5f40402f658d43d4"
+   },
+   {
+    "year": 2,
+    "mean": 310.24045763799006,
+    "peak": 54328.63043395945,
+    "peakCell": 12724,
+    "peakRate": 7.051706784037337,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.671464136052996,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 89.09311409159122,
+    "snowfall": 55.057370312437186,
+    "melt": 7.954487646137587,
+    "sublimation": 3.505701153783689,
+    "wet": 6976,
+    "almostDry": 707,
+    "hash": "bc90cd1b962250d4b9b90d2748a11d220585505dd24b8d326ce19762c7d01e6e"
+   },
+   {
+    "year": 3,
+    "mean": 310.2521466461005,
+    "peak": 54328.63050340343,
+    "peakCell": 12724,
+    "peakRate": 7.051706784106503,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.671464136783815,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 132.69359773868794,
+    "snowfall": 55.06287531024807,
+    "melt": 7.956495626662685,
+    "sublimation": 3.5058960364885747,
+    "wet": 6976,
+    "almostDry": 707,
+    "hash": "7d808eb858ad48b14fcaf92a45ee59a0c81a4f0a277a17cfa17197e8ffbde9f6"
+   }
+  ],
+  "almostDry": 0.10134747706422019,
+  "zonalRain": [
+   165.55369073736907,
+   169.63040184774604,
+   183.13196517997739,
+   171.71174680545042,
+   135.4819110681902
+  ],
+  "landSnowGrowing": 2115,
+  "landSnowSeasonal": 1334,
+  "neverThaw": 1448,
+  "repeatAmplitude": 0.0029305073805188297,
+  "convectionShare": 0.1484747443738671,
+  "hydro": {
+   "oceanReturnKg": 42355135420504.97,
+   "cascadeKg": 0.0,
+   "final": {
+    "leaves": 1046,
+    "merges": 359,
+    "roots": 687,
+    "capacityM3": 1.217893280503239e+16,
+    "oceanReturnKg": 21616930636615.156,
+    "internalTransfersKg": 0.0,
+    "lakeKg": 4.2785529670156344e+16,
+    "lakeM3": 41946597715839.555,
+    "wetM2": 14834333548890.021,
+    "peakCell": 13124,
+    "maxKgM2": 72346.99774367147
+   }
+  }
+ },
+ {
+  "seed": 2652135416,
+  "identity": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+  "physicalReplay": true,
+  "maxError": 3.7036442487910604e-16,
+  "maxChannelError": 1.0156453456033887e-09,
+  "clock": {
+   "rain": {
+    "onsets": 468,
+    "seasonBoundaryOnsets": 468,
+    "hours": 1335.3764861294583,
+    "maxHours": 2.85336856010568,
+    "left": 0,
+    "right": 0,
+    "threshold": 7.62
+   },
+   "gale": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 17.2
+   },
+   "storm": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 24.5
+   }
+  },
+  "gridMax": 0.9988599761127079,
+  "years": [
+   {
+    "year": 1,
+    "mean": 304.46303098754356,
+    "peak": 35292.865388121005,
+    "peakCell": 11092,
+    "peakRate": 8.017089408042331,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.201737526134199,
+    "warmStormHours": 0.0,
+    "heavyCells": 156,
+    "snowMean": 44.87841040313994,
+    "snowfall": 51.066603884796024,
+    "melt": 3.0833865577695003,
+    "sublimation": 3.1048069238865863,
+    "wet": 6223,
+    "almostDry": 986,
+    "hash": "30da8d75749c37012c349f0f6905a0e8f3aee6dbfe5eb52f19ebc8a598721d26"
+   },
+   {
+    "year": 2,
+    "mean": 315.1515414139037,
+    "peak": 36072.98766957762,
+    "peakCell": 11092,
+    "peakRate": 8.017101667394577,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.201752829884449,
+    "warmStormHours": 0.0,
+    "heavyCells": 156,
+    "snowMean": 86.77888505043413,
+    "snowfall": 54.10962514633195,
+    "melt": 7.905340431346054,
+    "sublimation": 4.30381006769132,
+    "wet": 6223,
+    "almostDry": 986,
+    "hash": "3c5eed65bacfe1d580457d18217015dc785030ac73b4d9344b4c5efb487d6d4f"
+   },
+   {
+    "year": 3,
+    "mean": 315.17394233150264,
+    "peak": 36072.98767937484,
+    "peakCell": 11092,
+    "peakRate": 8.017102215556996,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.201752830092622,
+    "warmStormHours": 0.0,
+    "heavyCells": 156,
+    "snowMean": 128.67853493575527,
+    "snowfall": 54.114476920514946,
+    "melt": 7.911098489655953,
+    "sublimation": 4.3037285455377745,
+    "wet": 6223,
+    "almostDry": 986,
+    "hash": "ea0f8ae87060c8e95d24e06ea254c99afabe805529c193cde6afebad9eb9d883"
+   }
+  ],
+  "almostDry": 0.15844448015426643,
+  "zonalRain": [
+   165.70908029457445,
+   135.8213584078652,
+   141.8698857200955,
+   129.19392345591825,
+   109.97838552036997
+  ],
+  "landSnowGrowing": 1818,
+  "landSnowSeasonal": 1361,
+  "neverThaw": 916,
+  "repeatAmplitude": 0.005602288076690876,
+  "convectionShare": 0.12179531077404265,
+  "hydro": {
+   "oceanReturnKg": 382921200688054.0,
+   "cascadeKg": 529211847741706.25,
+   "final": {
+    "leaves": 1132,
+    "merges": 432,
+    "roots": 700,
+    "capacityM3": 1.2109647033937118e+16,
+    "oceanReturnKg": 116277054057662.52,
+    "internalTransfersKg": 157774097787499.7,
+    "lakeKg": 4.867213782821956e+16,
+    "lakeM3": 47717782184528.98,
+    "wetM2": 16920168486509.395,
+    "peakCell": 21065,
+    "maxKgM2": 52841.10801186176
+   }
+  }
+ },
+ {
+  "seed": 32621092,
+  "identity": "af468c030a509e713265295aa0c7ea957e8b44a725b0232bf86059ff461453b7",
+  "physicalReplay": true,
+  "maxError": 6.404348879532303e-16,
+  "maxChannelError": 7.938814050589826e-10,
+  "clock": {
+   "rain": {
+    "onsets": 171,
+    "seasonBoundaryOnsets": 171,
+    "hours": 515.1464435146444,
+    "maxHours": 3.01255230125523,
+    "left": 0,
+    "right": 0,
+    "threshold": 7.62
+   },
+   "gale": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 17.2
+   },
+   "storm": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 24.5
+   }
+  },
+  "gridMax": 0.999320562044849,
+  "years": [
+   {
+    "year": 1,
+    "mean": 279.1811798822127,
+    "peak": 46846.393887805265,
+    "peakCell": 11310,
+    "peakRate": 7.747950824171938,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.433528467632023,
+    "warmStormHours": 0.0,
+    "heavyCells": 57,
+    "snowMean": 50.47428769898509,
+    "snowfall": 55.970801493792166,
+    "melt": 2.691427574814475,
+    "sublimation": 2.8050862199926314,
+    "wet": 6511,
+    "almostDry": 751,
+    "hash": "22812847a195a36c70d57c2760ef0539ca0309f77535f8ed4f3c51823647fd7b"
+   },
+   {
+    "year": 2,
+    "mean": 289.2667810332452,
+    "peak": 47881.01719686937,
+    "peakCell": 11310,
+    "peakRate": 7.747951615006748,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.433528467543412,
+    "warmStormHours": 0.0,
+    "heavyCells": 57,
+    "snowMean": 99.19291993728956,
+    "snowfall": 58.542938066870406,
+    "melt": 6.213552322758924,
+    "sublimation": 3.6107535058070312,
+    "wet": 6511,
+    "almostDry": 751,
+    "hash": "9601c65475ec37fae21eb6e7aa998125e0c7d43bf2ba4622fced61c97fdce30a"
+   },
+   {
+    "year": 3,
+    "mean": 289.25053217148513,
+    "peak": 47881.01719687977,
+    "peakCell": 11310,
+    "peakRate": 7.747951615591253,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 5.433528467543412,
+    "warmStormHours": 0.0,
+    "heavyCells": 57,
+    "snowMean": 147.9077735118524,
+    "snowfall": 58.54333633606239,
+    "melt": 6.217593550679599,
+    "sublimation": 3.6108892108204014,
+    "wet": 6511,
+    "almostDry": 751,
+    "hash": "c00e1cd497835e93810f7e9bf1d21e17b9952866b34c0cb4f06ec75db19b9b07"
+   }
+  ],
+  "almostDry": 0.11534326524343419,
+  "zonalRain": [
+   173.38648707976182,
+   170.28304708846338,
+   156.78838553591424,
+   134.62782703837837,
+   124.0458852957963
+  ],
+  "landSnowGrowing": 1763,
+  "landSnowSeasonal": 748,
+  "neverThaw": 1351,
+  "repeatAmplitude": 0.004695754913933243,
+  "convectionShare": 0.15728742776422644,
+  "hydro": {
+   "oceanReturnKg": 0.0,
+   "cascadeKg": 0.0,
+   "final": {
+    "leaves": 756,
+    "merges": 322,
+    "roots": 434,
+    "capacityM3": 9611273002534590.0,
+    "oceanReturnKg": 0.0,
+    "internalTransfersKg": 0.0,
+    "lakeKg": 1.95067007338371e+16,
+    "lakeM3": 19124216405722.65,
+    "wetM2": 10335779093875.104,
+    "peakCell": 20410,
+    "maxKgM2": 61714.76446688157
+   }
+  }
+ }
+]

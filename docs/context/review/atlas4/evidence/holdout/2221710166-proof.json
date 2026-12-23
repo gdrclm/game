@@ -1,0 +1,73 @@
+{
+ "seed": 2221710166,
+ "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+ "clock": {
+  "rain": {
+   "onsets": 0,
+   "seasonBoundaryOnsets": 0,
+   "hours": 0.0,
+   "maxHours": 0.0,
+   "left": 0,
+   "right": 0,
+   "threshold": 7.62
+  },
+  "gale": {
+   "onsets": 0,
+   "seasonBoundaryOnsets": 0,
+   "hours": 0.0,
+   "maxHours": 0.0,
+   "left": 0,
+   "right": 0,
+   "threshold": 17.2
+  },
+  "storm": {
+   "onsets": 0,
+   "seasonBoundaryOnsets": 0,
+   "hours": 0.0,
+   "maxHours": 0.0,
+   "left": 0,
+   "right": 0,
+   "threshold": 24.5
+  }
+ },
+ "verified": [
+  "abrasion",
+  "basins",
+  "bed",
+  "before",
+  "down",
+  "feedZone",
+  "fineIds",
+  "fineZ",
+  "gap",
+  "igneous",
+  "major",
+  "meltDebit",
+  "meltStock",
+  "moved",
+  "noCompression",
+  "noOpening",
+  "opening",
+  "owners",
+  "parent",
+  "q",
+  "quiet",
+  "reliefOnly",
+  "roots",
+  "share",
+  "shear",
+  "strain",
+  "uplift",
+  "z"
+ ],
+ "gridFlow": 3.9968028886505635e-15,
+ "maxCFL": 0.9985619801342014,
+ "worst": 5.570172800230139e-16,
+ "absChannel": 7.274665314582762e-10,
+ "temperatures": true,
+ "regional": true,
+ "clockSource": true,
+ "continuity": 12,
+ "negative": 13,
+ "replay": true
+}

@@ -1,0 +1,442 @@
+{
+ "allWetCells": 24538,
+ "articulation": {
+  "total": 9,
+  "mainSea": 9,
+  "secondary": 0,
+  "splitPairs": 9,
+  "bodyPairs": 0,
+  "dryPairs": 0,
+  "one": 0,
+  "spread": 0,
+  "large": 0
+ },
+ "portCuts": [
+  {
+   "sea": 0,
+   "block": [
+    4653
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    1335
+   ],
+   "testKm": 6145.902093785941,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    297728
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    5712
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    1839
+   ],
+   "testKm": 4092.3711046254202,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    365504
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    10267
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    3528
+   ],
+   "testKm": 11629.140308807344,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    657152
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    14539
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    5480
+   ],
+   "testKm": 19007.827609121214,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    914112
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    15054
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    5912
+   ],
+   "testKm": 19087.98170937577,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    963520
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    15589
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    6424
+   ],
+   "testKm": 12773.25033378029,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    1014080
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    18344
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    7632
+   ],
+   "testKm": 12849.811508242816,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    1157632
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    23581
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    11360
+   ],
+   "testKm": 16609.20368159987,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    1525568
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    25371
+   ],
+   "removed": 0,
+   "splitPairs": 384192,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    11608
+   ],
+   "testKm": 18919.220373256576,
+   "afterKm": null,
+   "terminals": [
+    5248,
+    1607360
+   ]
+  }
+ ],
+ "components": 2,
+ "transects": 189,
+ "kinds": {
+  "unresolved": 108,
+  "coastal_inlet": 74,
+  "narrow_strait": 6,
+  "island_chain_lock": 1
+ },
+ "multiCell": 174,
+ "allCuts": 65,
+ "multiPortNoSingle": {
+  "total": 58,
+  "mainSea": 58,
+  "secondary": 0,
+  "splitPairs": 58,
+  "bodyPairs": 3,
+  "dryPairs": 3,
+  "one": 7,
+  "spread": 18,
+  "large": 17
+ },
+ "probes": 28,
+ "allPortContacts": 16064,
+ "one": 51,
+ "spread": 59,
+ "linksToAncestry": [
+  {
+   "mode": "B",
+   "id": "B/20930/129/18102/21431",
+   "anchors": [
+    18102,
+    21431
+   ],
+   "supported": false,
+   "available": [
+    48,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/18102/21168",
+   "anchors": [
+    18102,
+    21168
+   ],
+   "supported": false,
+   "available": [
+    48,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/18880/21168",
+   "anchors": [
+    18880,
+    21168
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/20664/21431",
+   "anchors": [
+    20664,
+    21431
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/20664/21168",
+   "anchors": [
+    20664,
+    21168
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/21168/21431",
+   "anchors": [
+    21168,
+    21431
+   ],
+   "supported": true,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 1
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/21168/23480",
+   "anchors": [
+    21168,
+    23480
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/20930/129/21431/23480",
+   "anchors": [
+    21431,
+    23480
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  }
+ ],
+ "seed": 2652135416,
+ "identity": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+ "previous": null,
+ "coverage": {
+  "totalNodes": 395711,
+  "land": {
+   "components": 59,
+   "servedComponents": 52,
+   "terminals": 15382,
+   "reachable": 161171,
+   "edges": 313654,
+   "directFrontiers": 27975,
+   "frontierHash": "4c47c28e12217a1671cf0a807e43e29011f9cb483edc9c5b37624d8e7c9c5c84",
+   "forest": "23f819d58893384efb9b720f94d8e86db959d470209b14a3ee07d4c5b62656dd",
+   "maxAccessKm": 2162.972504179575
+  },
+  "water": {
+   "components": 2,
+   "servedComponents": 2,
+   "terminals": 15574,
+   "reachable": 223429,
+   "edges": 447678,
+   "directFrontiers": 30625,
+   "frontierHash": "34cca100c7cdb968b9e9544a6421909ff606bd00c050a3ddf7f5846259a87c77",
+   "forest": "c6dc3b156baa5017d0067b5cb58fbb9cc299be615cdc7b9f74a9e72a1ee8bc9d",
+   "maxAccessKm": 5306.37204977604
+  },
+  "tokenHash": "4714c06ec3d09b364cd57bec30a0a1186fb0a37ffb00f6b16cdd0647b5447bce",
+  "physical": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "landfalls": 16064,
+  "blockedByLake": 0,
+  "shoreHash": "92d00d9bca58fded1764385af39603dc7c9c056d85f10a9481b99a77a4c477da",
+  "ocean": 0,
+  "openCoast": 16032,
+  "external": 32,
+  "maritimeAccessBySeason": [
+   14480,
+   14312,
+   13536,
+   14312
+  ],
+  "perennialEndpoints": 11952,
+  "closedAllYear": 0,
+  "lowSupports": 1184,
+  "lowIslands": 36,
+  "islandBodies": 46
+ },
+ "controls": {
+  "invalid": 11,
+  "foreignSea": true,
+  "detour": true,
+  "multi": true,
+  "dryAlternative": true
+ },
+ "sections": "378a111a68389498e1ac9fbbcf2b5b03aad1000de55be8e7bd80913371f27b87",
+ "certificate": "9b910adb59bc7361a4af14e17b8d9a1a28b82a91976da56df97bb7bb342371fc"
+}

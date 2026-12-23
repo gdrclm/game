@@ -1,0 +1,189 @@
+[
+ {
+  "seed": 2027808484,
+  "identity": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+  "reference": "2dec7b708bee48e8108cabf9b20196ebb4148dc9c14d57b049e10c36e174879e",
+  "curvature": {
+   "0": {
+    "boundary": "97638b10cf20e8f6d85b9ceae1f22aafcfbd28c7bd62e22b332b474d46249975",
+    "centre": [
+     -0.0031132883200993564,
+     -0.7053520024582107,
+     0.708850379180281
+    ],
+    "areaM2": 77829661851.46915,
+    "cover": [
+     {
+      "parts": 4,
+      "boxM2": 123643757378.55418,
+      "fill": 0.629466974326749
+     },
+     {
+      "parts": 16,
+      "boxM2": 123643757378.55418,
+      "fill": 0.629466974326749
+     },
+     {
+      "parts": 64,
+      "boxM2": 123643757378.55418,
+      "fill": 0.629466974326749
+     },
+     {
+      "parts": 256,
+      "boxM2": 123643757378.55418,
+      "fill": 0.629466974326749
+     }
+    ],
+    "ratio": 0.629466974326749
+   }
+  },
+  "access": 510245,
+  "signals": 3623,
+  "discharge": 2768,
+  "lines": 1399,
+  "strict": false
+ },
+ {
+  "seed": 1168653571,
+  "identity": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+  "reference": "29e201d4303ac60a992eea4b796a1ad67f9eaa6fa15c2c071f7798a2c62af323",
+  "curvature": {},
+  "access": 472445,
+  "signals": 2898,
+  "discharge": 2402,
+  "lines": 857,
+  "strict": false
+ },
+ {
+  "seed": 1541067307,
+  "identity": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+  "reference": "26aaa6048b9dc5cc0f101181b3772e2e3357fcc4abea59ae56bcb6cbf4dbdbe3",
+  "curvature": {
+   "32384": {
+    "boundary": "f6634e4489fe7910993d654f3d16b04f20e5436b17e62c563253513f1620b958",
+    "centre": [
+     -0.0031132883200993564,
+     0.7053520024582107,
+     -0.7088503791802812
+    ],
+    "areaM2": 77829661851.46915,
+    "cover": [
+     {
+      "parts": 4,
+      "boxM2": 123643757378.55434,
+      "fill": 0.6294669743267483
+     },
+     {
+      "parts": 16,
+      "boxM2": 123643757378.55434,
+      "fill": 0.6294669743267483
+     },
+     {
+      "parts": 64,
+      "boxM2": 123643757378.55434,
+      "fill": 0.6294669743267483
+     },
+     {
+      "parts": 256,
+      "boxM2": 123643757378.55434,
+      "fill": 0.6294669743267483
+     }
+    ],
+    "ratio": 0.6294669743267483
+   }
+  },
+  "access": 419840,
+  "signals": 2942,
+  "discharge": 2391,
+  "lines": 1371,
+  "strict": false
+ },
+ {
+  "seed": 2027109451,
+  "identity": "6c7f5b8927e0b840265034347f44a5b2b3bb3ca70d575a8a6c4749b13e722271",
+  "reference": "1c5113fafd65e979b70387c60cc2037dd857da30088807f8eb2762fb580fff85",
+  "curvature": {},
+  "access": 511883,
+  "signals": 3493,
+  "discharge": 2849,
+  "lines": 1366,
+  "strict": false
+ },
+ {
+  "seed": 1383485514,
+  "identity": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+  "reference": "59d61dd6c1fcac84a265489573174b830d5e410a428419bacdea5c2ebe9f03cc",
+  "curvature": {},
+  "access": 387773,
+  "signals": 2515,
+  "discharge": 2106,
+  "lines": 381,
+  "strict": false
+ },
+ {
+  "seed": 2221710166,
+  "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+  "reference": "f29d6dfe6e406cf0efb833e3692dfc0caefc5685d76ea19aa38291d7261d7f8f",
+  "curvature": {
+   "32256": {
+    "boundary": "27fa95a8fdb2a927376b50b8b84f80fdc9286ae38df9a325689bbf4805165021",
+    "centre": [
+     0.003113288320099356,
+     -0.7053520024582106,
+     -0.7088503791802812
+    ],
+    "areaM2": 77829661851.46915,
+    "cover": [
+     {
+      "parts": 4,
+      "boxM2": 123643757378.55432,
+      "fill": 0.6294669743267483
+     },
+     {
+      "parts": 16,
+      "boxM2": 123643757378.55432,
+      "fill": 0.6294669743267483
+     },
+     {
+      "parts": 64,
+      "boxM2": 123643757378.55432,
+      "fill": 0.6294669743267483
+     },
+     {
+      "parts": 256,
+      "boxM2": 123643757378.55432,
+      "fill": 0.6294669743267483
+     }
+    ],
+    "ratio": 0.6294669743267483
+   }
+  },
+  "access": 435653,
+  "signals": 3124,
+  "discharge": 2323,
+  "lines": 1006,
+  "strict": false
+ },
+ {
+  "seed": 2652135416,
+  "identity": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+  "reference": "c3eb47a070f15ef16c1f9dbc004b086fa33931f8a375dc4408c81236b87e6dd1",
+  "curvature": {},
+  "access": 395711,
+  "signals": 2952,
+  "discharge": 2322,
+  "lines": 1263,
+  "strict": false
+ },
+ {
+  "seed": 32621092,
+  "identity": "af468c030a509e713265295aa0c7ea957e8b44a725b0232bf86059ff461453b7",
+  "reference": "47c1b56b5d7937a979c18634844a4566f1ebe86a645ad56059780e3af3db8d68",
+  "curvature": {},
+  "access": 503063,
+  "signals": 2681,
+  "discharge": 2080,
+  "lines": 1270,
+  "strict": false
+ }
+]

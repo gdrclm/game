@@ -1,0 +1,847 @@
+{
+ "allWetCells": 25319,
+ "articulation": {
+  "total": 6,
+  "mainSea": 6,
+  "secondary": 0,
+  "splitPairs": 6,
+  "bodyPairs": 0,
+  "dryPairs": 0,
+  "one": 1,
+  "spread": 1,
+  "large": 1
+ },
+ "portCuts": [
+  {
+   "sea": 0,
+   "block": [
+    4684
+   ],
+   "removed": 8,
+   "splitPairs": 424320,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    2360
+   ],
+   "testKm": 4666.272455484395,
+   "afterKm": null,
+   "terminals": [
+    3584,
+    283392
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    6612
+   ],
+   "removed": 0,
+   "splitPairs": 424512,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    3536
+   ],
+   "testKm": 6017.712158902073,
+   "afterKm": null,
+   "terminals": [
+    3584,
+    406784
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    14618
+   ],
+   "removed": 0,
+   "splitPairs": 424512,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    7824
+   ],
+   "testKm": 10902.493685131585,
+   "afterKm": null,
+   "terminals": [
+    3584,
+    935616
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    16499
+   ],
+   "removed": 0,
+   "splitPairs": 424512,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    8775
+   ],
+   "testKm": 13328.597510469866,
+   "afterKm": null,
+   "terminals": [
+    3584,
+    1055872
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    22497
+   ],
+   "removed": 0,
+   "splitPairs": 424512,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 93,
+   "spread": 99,
+   "large": 22,
+   "witness": [
+    0,
+    11487
+   ],
+   "testKm": 13154.112857399608,
+   "afterKm": null,
+   "terminals": [
+    3584,
+    1439744
+   ]
+  },
+  {
+   "sea": 0,
+   "block": [
+    27398
+   ],
+   "removed": 0,
+   "splitPairs": 424512,
+   "bodyPairs": 0,
+   "dryPairs": 0,
+   "one": 0,
+   "spread": 0,
+   "large": 0,
+   "witness": [
+    0,
+    14520
+   ],
+   "testKm": 13809.926753518595,
+   "afterKm": null,
+   "terminals": [
+    3584,
+    1769856
+   ]
+  }
+ ],
+ "components": 10,
+ "transects": 250,
+ "kinds": {
+  "coastal_inlet": 41,
+  "unresolved": 209
+ },
+ "multiCell": 226,
+ "allCuts": 38,
+ "multiPortNoSingle": {
+  "total": 37,
+  "mainSea": 37,
+  "secondary": 0,
+  "splitPairs": 37,
+  "bodyPairs": 1,
+  "dryPairs": 1,
+  "one": 4,
+  "spread": 5,
+  "large": 4
+ },
+ "probes": 24,
+ "allPortContacts": 18000,
+ "one": 103,
+ "spread": 109,
+ "linksToAncestry": [
+  {
+   "mode": "A",
+   "id": "A/25265/20243",
+   "anchors": [
+    26288,
+    26800
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/11661",
+   "anchors": [
+    10903,
+    11661
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/14223",
+   "anchors": [
+    10903,
+    14223
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/16519",
+   "anchors": [
+    10903,
+    16519
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/16782",
+   "anchors": [
+    10903,
+    16782
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/17028",
+   "anchors": [
+    10903,
+    17028
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/16281",
+   "anchors": [
+    10903,
+    16281
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/17052",
+   "anchors": [
+    10903,
+    17052
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/10903/17821",
+   "anchors": [
+    10903,
+    17821
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/11661/13204",
+   "anchors": [
+    11661,
+    13204
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/11661/12181",
+   "anchors": [
+    11661,
+    12181
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/11661/12690",
+   "anchors": [
+    11661,
+    12690
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/15511",
+   "anchors": [
+    12181,
+    15511
+   ],
+   "supported": false,
+   "available": [
+    32,
+    48
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/14223",
+   "anchors": [
+    12181,
+    14223
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/16519",
+   "anchors": [
+    12181,
+    16519
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/16782",
+   "anchors": [
+    12181,
+    16782
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/17028",
+   "anchors": [
+    12181,
+    17028
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/16281",
+   "anchors": [
+    12181,
+    16281
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/17052",
+   "anchors": [
+    12181,
+    17052
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12181/17821",
+   "anchors": [
+    12181,
+    17821
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/15511",
+   "anchors": [
+    12690,
+    15511
+   ],
+   "supported": false,
+   "available": [
+    32,
+    48
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/14223",
+   "anchors": [
+    12690,
+    14223
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/16519",
+   "anchors": [
+    12690,
+    16519
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/16782",
+   "anchors": [
+    12690,
+    16782
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/17028",
+   "anchors": [
+    12690,
+    17028
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/16281",
+   "anchors": [
+    12690,
+    16281
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/17052",
+   "anchors": [
+    12690,
+    17052
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/12690/17821",
+   "anchors": [
+    12690,
+    17821
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/14223",
+   "anchors": [
+    13204,
+    14223
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/15511",
+   "anchors": [
+    13204,
+    15511
+   ],
+   "supported": false,
+   "available": [
+    32,
+    48
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/16519",
+   "anchors": [
+    13204,
+    16519
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/16782",
+   "anchors": [
+    13204,
+    16782
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/17028",
+   "anchors": [
+    13204,
+    17028
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/16281",
+   "anchors": [
+    13204,
+    16281
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/17052",
+   "anchors": [
+    13204,
+    17052
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  },
+  {
+   "mode": "B",
+   "id": "B/15512/49/13204/17821",
+   "anchors": [
+    13204,
+    17821
+   ],
+   "supported": false,
+   "available": [
+    32,
+    32
+   ],
+   "sharedSeas": [
+    0
+   ],
+   "sampled": 0
+  }
+ ],
+ "seed": 2221710166,
+ "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+ "previous": null,
+ "coverage": {
+  "totalNodes": 435653,
+  "land": {
+   "components": 106,
+   "servedComponents": 96,
+   "terminals": 17139,
+   "reachable": 169026,
+   "edges": 328345,
+   "directFrontiers": 31073,
+   "frontierHash": "1e97f43662cc5c63d6164da26c6b9534ade6b3ecd427a4ecbf6beb68e40a620c",
+   "forest": "7f8880787f315d09fd71107451782195b8c439a6df18f1b12c0e569e66ec7516",
+   "maxAccessKm": 2598.257996764454
+  },
+  "water": {
+   "components": 10,
+   "servedComponents": 10,
+   "terminals": 17465,
+   "reachable": 254702,
+   "edges": 511302,
+   "directFrontiers": 34291,
+   "frontierHash": "28666df0add6f1f7f40f434a4b63632a0e768f265a0bbf22b290c78ef02d51a2",
+   "forest": "3619100fe5f4b3ef216c9fbfffe9abfa31dbb1a4cc5fd0af2cb231500b68d3c7",
+   "maxAccessKm": 4418.156312286848
+  },
+  "tokenHash": "8b21afec2a5018ba4bf3da7f45d6a56fa33741f174e864f9070e71b21ddd3e24",
+  "physical": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "landfalls": 18000,
+  "blockedByLake": 0,
+  "shoreHash": "8ddc5c7ce8381c3a521f91bf08eec5278f746e86be4b54a09d522893f165aab0",
+  "ocean": 0,
+  "openCoast": 17712,
+  "external": 288,
+  "maritimeAccessBySeason": [
+   14976,
+   14624,
+   14848,
+   14624
+  ],
+  "perennialEndpoints": 11824,
+  "closedAllYear": 0,
+  "lowSupports": 2560,
+  "lowIslands": 77,
+  "islandBodies": 91
+ },
+ "controls": {
+  "invalid": 11,
+  "foreignSea": true,
+  "detour": true,
+  "multi": true,
+  "dryAlternative": true
+ },
+ "sections": "ac9fd40ae42d0f3b742002b47b7eb9dd433afe0264e87bf2abda2da4a6c7b812",
+ "certificate": "fc107ca26032596b86415a4a7ea47c44a7331252f3f1c17842b7a7fbc25cfe7d"
+}

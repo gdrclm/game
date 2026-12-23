@@ -1,0 +1,33 @@
+{
+ "seed": 1383485514,
+ "identity": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+ "routeHash": "bbe267776ac44d710eb1ca298464aeaf5f90184bf219341e4e2baa0f05c1d197",
+ "linked": {
+  "lines": 27,
+  "closures": 0,
+  "testedEdges": 0,
+  "removedLanes": 0,
+  "measured": 0,
+  "losses": 0,
+  "alternatePort": 0,
+  "priced": 0,
+  "distOnly": 0,
+  "validatedPhysicalRecords": 27,
+  "weighting": "arc length",
+  "gameWeather": null
+ },
+ "expanded": {
+  "lines": 354,
+  "closures": 37,
+  "testedEdges": 235,
+  "removedLanes": 0,
+  "measured": 0,
+  "losses": 0,
+  "alternatePort": 7,
+  "priced": 76,
+  "distOnly": 3,
+  "validatedPhysicalRecords": 354,
+  "weighting": "arc length",
+  "gameWeather": null
+ }
+}

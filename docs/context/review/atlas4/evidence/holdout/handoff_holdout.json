@@ -1,0 +1,550 @@
+{
+ "columns": {
+  "snow": [
+   "kg/m2",
+   "end"
+  ],
+  "film": [
+   "kg/m2",
+   "end"
+  ],
+  "lake": [
+   "kg/m2",
+   "end"
+  ],
+  "open": [
+   "kg/m2",
+   "end"
+  ],
+  "airDeficit": [
+   "kg/m2",
+   "sum"
+  ],
+  "condensation": [
+   "kg/m2",
+   "sum"
+  ],
+  "convective": [
+   "kg/m2",
+   "sum"
+  ],
+  "conversion": [
+   "kg/m2",
+   "sum"
+  ],
+  "demand": [
+   "kg/m2",
+   "sum"
+  ],
+  "evap": [
+   "kg/m2",
+   "sum"
+  ],
+  "filmEvap": [
+   "kg/m2",
+   "sum"
+  ],
+  "lakeEvap": [
+   "kg/m2",
+   "sum"
+  ],
+  "melt": [
+   "kg/m2",
+   "sum"
+  ],
+  "precip": [
+   "kg/m2",
+   "sum"
+  ],
+  "rain": [
+   "kg/m2",
+   "sum"
+  ],
+  "returned": [
+   "kg/m2",
+   "sum"
+  ],
+  "runoff": [
+   "kg/m2",
+   "sum"
+  ],
+  "snowfall": [
+   "kg/m2",
+   "sum"
+  ],
+  "spill": [
+   "kg/m2",
+   "sum"
+  ],
+  "sublimation": [
+   "kg/m2",
+   "sum"
+  ],
+  "terminal": [
+   "kg/m2",
+   "sum"
+  ],
+  "runoffSquared": [
+   "(kg/m2)^2",
+   "sum"
+  ],
+  "availableEnergy": [
+   "J/m2",
+   "sum"
+  ],
+  "heatUsed": [
+   "J/m2",
+   "sum"
+  ],
+  "sensible": [
+   "J/m2",
+   "sum"
+  ],
+  "windSpeed": [
+   "m/s",
+   "forcing"
+  ],
+  "temperature": [
+   "K",
+   "forcing"
+  ],
+  "saturation": [
+   "fraction",
+   "mean"
+  ],
+  "maxRate": [
+   "kg/m2/h",
+   "max"
+  ],
+  "fallSpeedBound": [
+   "m/s",
+   "upper bound at peak"
+  ],
+  "wetFraction": [
+   "indicator",
+   "end"
+  ],
+  "inundated": [
+   "indicator",
+   "any lake"
+  ],
+  "lakeDays": [
+   "day",
+   "sum"
+  ],
+  "streamDays": [
+   "day",
+   "sum"
+  ],
+  "snowDays": [
+   "day",
+   "sum"
+  ],
+  "activeSeconds": [
+   "s",
+   "sum"
+  ],
+  "starts": [
+   "count",
+   "sum"
+  ],
+  "rain_onsets": [
+   "count",
+   "sum"
+  ],
+  "rain_hours": [
+   "hour",
+   "sum"
+  ],
+  "rain_longest": [
+   "hour",
+   "max with carry"
+  ],
+  "gale_onsets": [
+   "count",
+   "sum"
+  ],
+  "gale_hours": [
+   "hour",
+   "sum"
+  ],
+  "gale_longest": [
+   "hour",
+   "max with carry"
+  ],
+  "storm_onsets": [
+   "count",
+   "sum"
+  ],
+  "storm_hours": [
+   "hour",
+   "sum"
+  ],
+  "storm_longest": [
+   "hour",
+   "max with carry"
+  ]
+ },
+ "worlds": [
+  {
+   "size": 387773,
+   "version": "worldgen-v1-06a2m-atlas-4",
+   "seed": 1383485514,
+   "hash": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+   "subdivision": 8,
+   "width": 256,
+   "height": 128,
+   "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+   "macroAreaM2": 15565932370.29383,
+   "kmPerV": 30.81836069718833,
+   "periodDays": 90,
+   "periods": 12,
+   "wire": {
+    "reports": [
+     {
+      "zoom": 0.7,
+      "origin": [
+       1024,
+       512
+      ],
+      "offset": [
+       31.25,
+       -67.75
+      ],
+      "negative": 258243,
+      "border": 71278,
+      "stored": 390,
+      "maxError": 1.1368683772161603e-13,
+      "keys": 387773
+     },
+     {
+      "zoom": 1,
+      "origin": [
+       1,
+       1
+      ],
+      "offset": [
+       -300,
+       242
+      ],
+      "negative": 558,
+      "border": 69755,
+      "stored": 390,
+      "maxError": 0,
+      "keys": 387773
+     },
+     {
+      "zoom": 1.4,
+      "origin": [
+       2047,
+       1023
+      ],
+      "offset": [
+       -102.875,
+       900.25
+      ],
+      "negative": 387773,
+      "border": 71009,
+      "stored": 390,
+      "maxError": 2.2737367544323206e-13,
+      "keys": 387773
+     }
+    ],
+    "chunkSize": 21,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "unchanged": true,
+    "wire": "c0c005d888b72742de2adf2c42a0a453db9d62c149e3d4c57f3684a9ef23fbff",
+    "invalidRejected": 3,
+    "runtimeIntegrated": false
+   },
+   "elevationErrorV": 2.498001805406602e-16,
+   "regionalCells": 360640,
+   "macroOnly": 27133,
+   "landfalls": 15296,
+   "edges": 789213,
+   "mixed": 31247,
+   "macroFaces": 512,
+   "folded": 1031,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 15296,
+   "waterAcrossFold": 615,
+   "accessAcrossFold": 32,
+   "foldHash": "9b048ace8bb898e23973d381d34743c996579e396f76e141e4acc0d035a5a615",
+   "geometry": "17199720d724693cbd3549e73ecb968232a5c0acccc72a8c67b1e89974868eba",
+   "parentSignature": "406bcf4f4a0ddd1cebd8bb01c3e35f7cad2b5fea0ebc9acf4b19b3730c3fd3e5",
+   "timeline": "06634b6bdbd03cd3b32012cee130f7db895d5f7b02524ac102f99acdc05b9a42",
+   "columns": "2ec772a975436e0c0359e598c3fec433fb6134b280fe2f7fd9d2c0373a95e9e9"
+  },
+  {
+   "size": 435653,
+   "version": "worldgen-v1-06a2m-atlas-4",
+   "seed": 2221710166,
+   "hash": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+   "subdivision": 8,
+   "width": 256,
+   "height": 128,
+   "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+   "macroAreaM2": 15565932370.29383,
+   "kmPerV": 30.81836069718833,
+   "periodDays": 90,
+   "periods": 12,
+   "wire": {
+    "reports": [
+     {
+      "zoom": 0.7,
+      "origin": [
+       1024,
+       512
+      ],
+      "offset": [
+       31.25,
+       -67.75
+      ],
+      "negative": 330756,
+      "border": 80264,
+      "stored": 438,
+      "maxError": 1.1368683772161603e-13,
+      "keys": 435653
+     },
+     {
+      "zoom": 1,
+      "origin": [
+       1,
+       1
+      ],
+      "offset": [
+       -300,
+       242
+      ],
+      "negative": 747,
+      "border": 79268,
+      "stored": 438,
+      "maxError": 0,
+      "keys": 435653
+     },
+     {
+      "zoom": 1.4,
+      "origin": [
+       2047,
+       1023
+      ],
+      "offset": [
+       -102.875,
+       900.25
+      ],
+      "negative": 435653,
+      "border": 78500,
+      "stored": 438,
+      "maxError": 2.2737367544323206e-13,
+      "keys": 435653
+     }
+    ],
+    "chunkSize": 21,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "unchanged": true,
+    "wire": "90841d1ee54aeb304b0f8e2809c7faec3119a3a144f69cdf32a84b299b5a85e5",
+    "invalidRejected": 3,
+    "runtimeIntegrated": false
+   },
+   "elevationErrorV": 2.220446049250313e-16,
+   "regionalCells": 409280,
+   "macroOnly": 26373,
+   "landfalls": 18000,
+   "edges": 887976,
+   "mixed": 38112,
+   "macroFaces": 512,
+   "folded": 989,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 18000,
+   "waterAcrossFold": 553,
+   "accessAcrossFold": 64,
+   "foldHash": "7fb4b45bda90d33b046e6fe158db7981968caa59b1a34c5e091924532c2c816f",
+   "geometry": "e70e1c718863f33aa8e0e5f43e50ad8c1f457356f81521ea987a56eb454fc9f3",
+   "parentSignature": "875005e01a7160f9945611e4f9bc4abf1f1eda8bbad782afbdd71c14d4235f0b",
+   "timeline": "7f87fda894b762827fc2cc7c4ad1e6cf650411169f9228cf2cb39319358fc0f2",
+   "columns": "2ec772a975436e0c0359e598c3fec433fb6134b280fe2f7fd9d2c0373a95e9e9"
+  },
+  {
+   "size": 395711,
+   "version": "worldgen-v1-06a2m-atlas-4",
+   "seed": 2652135416,
+   "hash": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+   "subdivision": 8,
+   "width": 256,
+   "height": 128,
+   "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+   "macroAreaM2": 15565932370.29383,
+   "kmPerV": 30.81836069718833,
+   "periodDays": 90,
+   "periods": 12,
+   "wire": {
+    "reports": [
+     {
+      "zoom": 0.7,
+      "origin": [
+       1024,
+       512
+      ],
+      "offset": [
+       31.25,
+       -67.75
+      ],
+      "negative": 297114,
+      "border": 72773,
+      "stored": 398,
+      "maxError": 1.1368683772161603e-13,
+      "keys": 395711
+     },
+     {
+      "zoom": 1,
+      "origin": [
+       1,
+       1
+      ],
+      "offset": [
+       -300,
+       242
+      ],
+      "negative": 656,
+      "border": 72254,
+      "stored": 398,
+      "maxError": 0,
+      "keys": 395711
+     },
+     {
+      "zoom": 1.4,
+      "origin": [
+       2047,
+       1023
+      ],
+      "offset": [
+       -102.875,
+       900.25
+      ],
+      "negative": 395711,
+      "border": 71759,
+      "stored": 398,
+      "maxError": 2.2737367544323206e-13,
+      "keys": 395711
+     }
+    ],
+    "chunkSize": 21,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "unchanged": true,
+    "wire": "a077d1cc5ca77b2d26aef61d4f14c77d5172f57d7584c0aca7ae8e3b476c7068",
+    "invalidRejected": 3,
+    "runtimeIntegrated": false
+   },
+   "elevationErrorV": 2.7755575615628914e-16,
+   "regionalCells": 368704,
+   "macroOnly": 27007,
+   "landfalls": 16064,
+   "edges": 805950,
+   "mixed": 33216,
+   "macroFaces": 512,
+   "folded": 716,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 16064,
+   "waterAcrossFold": 431,
+   "accessAcrossFold": 72,
+   "foldHash": "4ab8ac8657751e13a89e40a38b190c980ef33d751156acf25441ba9412d2cfae",
+   "geometry": "5fb47ce9adc16e529a4665b1ded829b11bbbd57c1b5aded57c44362fda89acd7",
+   "parentSignature": "ff98c6c8a2adaaa910b953f19c92f07c1f2daf29db30046e86cdbf5536f4e499",
+   "timeline": "e6d75471741bcbb16540b26514e0ca0470bf41d2e9f8993eee8af6337ad5c502",
+   "columns": "2ec772a975436e0c0359e598c3fec433fb6134b280fe2f7fd9d2c0373a95e9e9"
+  },
+  {
+   "size": 503063,
+   "version": "worldgen-v1-06a2m-atlas-4",
+   "seed": 32621092,
+   "hash": "af468c030a509e713265295aa0c7ea957e8b44a725b0232bf86059ff461453b7",
+   "subdivision": 8,
+   "width": 256,
+   "height": 128,
+   "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+   "macroAreaM2": 15565932370.29383,
+   "kmPerV": 30.81836069718833,
+   "periodDays": 90,
+   "periods": 12,
+   "wire": {
+    "reports": [
+     {
+      "zoom": 0.7,
+      "origin": [
+       1024,
+       512
+      ],
+      "offset": [
+       31.25,
+       -67.75
+      ],
+      "negative": 376368,
+      "border": 91739,
+      "stored": 506,
+      "maxError": 1.1368683772161603e-13,
+      "keys": 503063
+     },
+     {
+      "zoom": 1,
+      "origin": [
+       1,
+       1
+      ],
+      "offset": [
+       -300,
+       242
+      ],
+      "negative": 1118,
+      "border": 91376,
+      "stored": 506,
+      "maxError": 0,
+      "keys": 503063
+     },
+     {
+      "zoom": 1.4,
+      "origin": [
+       2047,
+       1023
+      ],
+      "offset": [
+       -102.875,
+       900.25
+      ],
+      "negative": 503063,
+      "border": 91610,
+      "stored": 506,
+      "maxError": 2.2737367544323206e-13,
+      "keys": 503063
+     }
+    ],
+    "chunkSize": 21,
+    "tileWidth": 64,
+    "tileHeight": 32,
+    "unchanged": true,
+    "wire": "4dfc47f252a8695cd0e3c0dafe8beddbf749e542b13592d031f1dd810efdf0a0",
+    "invalidRejected": 3,
+    "runtimeIntegrated": false
+   },
+   "elevationErrorV": 2.498001805406602e-16,
+   "regionalCells": 477760,
+   "macroOnly": 25303,
+   "landfalls": 23440,
+   "edges": 1025708,
+   "mixed": 44768,
+   "macroFaces": 512,
+   "folded": 1290,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 23440,
+   "waterAcrossFold": 751,
+   "accessAcrossFold": 184,
+   "foldHash": "6eeaf70262e22a9dc99e637cd07fe55beafd22b597f979d1e01305d2c378eff7",
+   "geometry": "ac4efe46bd4ae4ce28d8dcae43251d9053361700200136bfc212497a7fdab2ea",
+   "parentSignature": "a5270638bbce555e0a8465af5cd173cf748729c7f0e20d82871217a6da289d49",
+   "timeline": "b9ca35afef91026f1b519f6bbe7dd2cc041ee972f2532020d53eb8667d9f3e8a",
+   "columns": "2ec772a975436e0c0359e598c3fec433fb6134b280fe2f7fd9d2c0373a95e9e9"
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "referenceStorm": {
+  "source": "6e33b54d300f416b2850b5c5dc7fb94c2ad7c933e5f4a11b6858834cff964b27",
+  "changed": 38,
+  "rows": 97,
+  "owner": "2bb4bbb524cd1d926bb026b8feb30900f2a1ddb34ae78c47594b9020d4a3d97d",
+  "negative": true,
+  "restored": true
+ },
+ "minimumLand": 819,
+ "roots": [
+  {
+   "seed": 2027808484,
+   "identity": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+   "records": {
+    "coldPressure": {
+     "rows": 3623,
+     "signature": "1d130985f61d86fb7fd7e4baabca70e64280675375b7c4c3e77576ea5dd3f451",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 3623,
+     "signature": "173ab2a317f2f352314c73b9c0dfcb34d94d2fb8d9c289745236dba6299f5d86",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 3623,
+     "signature": "3acc2f270f560e7292d82a74ae3516260b014b462220af4797426f35539256fd",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 3623,
+     "signature": "ed7f7020e7b28e7d19bf3b2dd03e8bb22f50bafc0ac6f6c8744a80cf81bd7aaa",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 3623,
+     "signature": "cb32757f490cb2c97e10f23b56d865f3535146803b580d193caa514457cc9d69",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 3623,
+     "signature": "f57000550f507e96fe4ada97f39735c2ad5f2a48047aa802b5d570f68bcd5015",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 3623,
+     "signature": "93273eb4530514eaab43fe8246e02d9d3d54446f7e3756d8edbf8dcacd1dde77",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2768,
+     "signature": "ce40c98949b604a6a79221b8d7a0056924a2d37da01960ec8226dbfa8719105a",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2768,
+     "signature": "b094be12fb50c91a0c94dadff5f9d1948f078df5fc82a15c7ccca7809a88344b",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2768,
+     "signature": "dd2824dede3272abd329a1a18ade373ba549d36d740550d210f7881ca1613c3d",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2768,
+     "signature": "483986c88dafbe599a55cd0234dd7abc4769310b77f1b5b0dec1c32f9b7b2e20",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1391,
+    "sameNumbersDifferentNames": 2180
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 260,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 1168653571,
+   "identity": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+   "records": {
+    "coldPressure": {
+     "rows": 2898,
+     "signature": "02114155621fa100425cdb2f3ae77549f8c8fd546d3dfc9e3ed9dd79d5eec644",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 2898,
+     "signature": "9a648936edd79b2e07a0e5c69b775dc20abd8500ce2e22e00dbdf141df88f21a",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 2898,
+     "signature": "ba46f1bf645d0647a5f83cbfc3cf537b1a775e5d7f8f183139521618487f9429",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 2898,
+     "signature": "19da77eccf3a333eac989efb32308b6e3d4c540aa34cdd5d8ecbb3e6f5162b7c",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 2898,
+     "signature": "ecc1bde3023b6dd83648a81afea1fb82eb09009a04b18bf4855a0e9cad645f98",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 2898,
+     "signature": "4415cf4d8a41b731dc418cf2a2fe9550e5142ae70127bb390fa2974b2101841a",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 2898,
+     "signature": "3ae78c8fb9bb6cb7b0df525cf18594e5593b8e140195252e947a4e545eb66ea4",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2402,
+     "signature": "9e40335d0c92348a9354479915212f17634d7e1a092d9c204d4ad9d481cb9a48",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2402,
+     "signature": "addc65394748e9f2b0813c98c965d831c439d9e0ff48e903f7d4dccb67158f15",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2402,
+     "signature": "92bb39e9e9bf37916b00bb74daa02a4db397696adbd1b4eb7e2353452e5d8f5f",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2402,
+     "signature": "ff29f1160ad7e9828a80cec1008f5f77960620cafbb1049b24ae2d19d45f2437",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1236,
+    "sameNumbersDifferentNames": 1604
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 73,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 1541067307,
+   "identity": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+   "records": {
+    "coldPressure": {
+     "rows": 2942,
+     "signature": "f9fa00c75e73a8f6914072cd58acc2f8e0de003a509651bd44873cf6ba3b0c27",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 2942,
+     "signature": "6067296bfc879eb894fc9bfeeeccaa197985f181323060ba80a6849eadbb22be",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 2942,
+     "signature": "78cd47959b58619d31f6ef17c85373e16413b56725baba7665a2fd3eeb0f0c7b",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 2942,
+     "signature": "547e6314b484a805897b3b34c91ee0b48d1bdc832b475511690a6d6649dd30b6",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 2942,
+     "signature": "324711a616ed4612a2dfc8734cda53a0336d656c7b5f91855ae4dfc757accb98",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 2942,
+     "signature": "bfc98b8921304d591a850aca84eb1f8d0a5a4202e6e9f43cbca4a99058025e1a",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 2942,
+     "signature": "6371d8ea21187de592fb5823ebe59de8bcdd2957f6d495a5a4b5f26f6aa310a5",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2391,
+     "signature": "c420d57573f804ae2a21520e07906ced4a11608b50c39c766e032d82dec8e672",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2391,
+     "signature": "e5384105f708ed571bd0bde850858beb659f2b3629446fee10349e459d1fd64d",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2391,
+     "signature": "35ca52c9e7570f9ae610c81f6bd29be6847bf01e5b7b571e9824be59c4cf2695",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2391,
+     "signature": "2279c3329864a92ac53a7b25d3a23bccbb9bf63b60d4dad74456ba737cbee3ca",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1191,
+    "sameNumbersDifferentNames": 1719
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 112,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 2027109451,
+   "identity": "6c7f5b8927e0b840265034347f44a5b2b3bb3ca70d575a8a6c4749b13e722271",
+   "records": {
+    "coldPressure": {
+     "rows": 3493,
+     "signature": "2cbf03926e33e8b0d41e18b69ec3be6a99c59d6edef52b8117f80d79f3516fcc",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 3493,
+     "signature": "f27c93a5d1ca6c3931aea488ec538e6ad9b60be6ac01f6c069d47a0c1ce87334",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 3493,
+     "signature": "68192a0abf56cac51d94066dc39fa5c747f49fc4ebcb3af66dada4d1765bb14a",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 3493,
+     "signature": "3db25a70fefbbac0224b47ac77ef78c1a0692babfee75393e77c7eba36fbe8c7",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 3493,
+     "signature": "ac8d94d4bb4d86dc1dd836b495c00901e2f234eacf460e485f30830309cc3c3b",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 3493,
+     "signature": "b219fccda1483f02c0f63e517fa0e0985532e456efeb5ba1022f33c40cbd935f",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 3493,
+     "signature": "69277285685181f5ea12fb53e5c7efc6a502a15f2e638c5ba1cf55923c36e55e",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2849,
+     "signature": "db77039139ddfdf8c80a0dc19a5f8decd7a607937567b9a536220ccdcbb7da4f",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2849,
+     "signature": "280d75caafe76b3e00c91e289b73a3b210e0e89cbca6d10712d016ded2cdb12e",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2849,
+     "signature": "2b15b8717626c3c61477797f1fd7a719c27cf5ec901fecf23e8339fa77bfe09d",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2849,
+     "signature": "4afbcc28e3052fbb6fbe40b4aaf244be8b62ffcefdce205013ff72cac21d9089",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1481,
+    "sameNumbersDifferentNames": 1966
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 122,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 1383485514,
+   "identity": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+   "records": {
+    "coldPressure": {
+     "rows": 2515,
+     "signature": "1cba515d1b2d7a43928fcb4fb2599c4a32a00639b2f00dcfceb440c58f477d70",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 2515,
+     "signature": "9b4a423b4ddbef96fe4edd23a66dbc268357ad541e23c63e7eed0618e7285c28",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 2515,
+     "signature": "6e3fa940f75620403741f57c2e5095c042dab75e32ebb5736f9b2466ccc5f687",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 2515,
+     "signature": "592634c8f7caa35a5745eeb8bdca610c5377aeefb7bdf0ef04e3930f8f5b419e",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 2515,
+     "signature": "1c2c438a8c81d354eea0803c4770ef5178da1bcdd9fd51046cbc72d423c25f3d",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 2515,
+     "signature": "2918028db98aa7655085cac64603c8fc1cf6a043b2a86f2e327dc11008fba107",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 2515,
+     "signature": "669cfedf174d1b7f7db30888b2346f712e99802cf60c73e45f9a5055e8c7e050",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2106,
+     "signature": "39f08326a86490dd6624961950e68ca9a560d1eb86d4830eff141e28bd250a4d",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2106,
+     "signature": "7a9f01d5ac084eead7645edebbf4f18afbbf5dbcf9440490268c8349999a2b21",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2106,
+     "signature": "6e4cb7f799b64f16b139734dca8e86acdb66fbe20e48f9664593ea148083e5a2",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2106,
+     "signature": "6204cb9fc4d74bdc72c1fedd37cbdfb45a1bbb6e38cdd36843cb7d75d40a7092",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1071,
+    "sameNumbersDifferentNames": 1387
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 114,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 2221710166,
+   "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+   "records": {
+    "coldPressure": {
+     "rows": 3124,
+     "signature": "ae28c1334b63e9d3129e360f05c91c4b78848dc93fa063b39f847d1e5092389e",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 3124,
+     "signature": "5331be7c952c57513ea4cbf84277fe3d2a0a431dd427582984448a5978d5c4ad",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 3124,
+     "signature": "3f317f9f37b32249bd514ed48fa1796461b8a92e2629f6a86ff306aa77aa909a",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 3124,
+     "signature": "222eab4e323aba411f92f041b928572bd7c90fa9aa52bc2c10a8e98dc0e96094",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 3124,
+     "signature": "0536fd43033056cec84598f4b1e33d98bd141e25a768de3b3afac3ddce133b89",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 3124,
+     "signature": "51eef1ba54e97d5b293900b94ddd25cbd2cb461925d8bfb0c2ce06cfaddaf4b7",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 3124,
+     "signature": "39e27169e4b1bd3340daee9a0c67839a7ce3d1ebe0326c0917d706c4af55b50e",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2323,
+     "signature": "eaf84071c1351aa5120339ece09519f28b2f913b182dd9ed8afa5d187bbbd6ee",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2323,
+     "signature": "1a513effa1eeb02d1d4b539ac020709254b3394b0e910f35f40c3c9b40eb2441",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2323,
+     "signature": "b112eeffadda1af76a8ada155a9bca08d64816e2c9eadf36ccca9f7fee2f5af6",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2323,
+     "signature": "64089008a2e6924bb3e7a58e943ce9bd9c87fcfc76041d931e23cc8d1bc4d21f",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1277,
+    "sameNumbersDifferentNames": 1777
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 125,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 2652135416,
+   "identity": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+   "records": {
+    "coldPressure": {
+     "rows": 2952,
+     "signature": "54068a443a70045eda92c2ba1375d89ec93d08c156b967ba296141402c99b196",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 2952,
+     "signature": "f11b128cd16762f4cad70ed3b56fc566bd7fe6c06d454d666399198b487ddde3",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 2952,
+     "signature": "e8341964c47e61655e453398535de3af14a52c4b5805537ada4c4588afb9cca9",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 2952,
+     "signature": "33fcec6809ea087c0f02f09afa4f586681007146a8ba86e4b23440ab4aa6a474",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 2952,
+     "signature": "12cb1c6e5436c426da7575432cc74868bea298be4a2eabbfeb321c284e842a2c",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 2952,
+     "signature": "2133fa8f2ee6cf66efd2a2a498f4462c9f30681e8f6a707217121399845dbd95",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 2952,
+     "signature": "74519732826d533db8ac4fdcd9ad94a5a60a0b882a267a865829b8341a8fd176",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2322,
+     "signature": "475da87bf90c63fcf70f09f13c0ce1cabad16a4722dac6e923b6d307bc6eabb8",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2322,
+     "signature": "8ec78107fa366f29e969206a1cc5d6a22e4304de0e02a988a658aeeb6e412d66",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2322,
+     "signature": "fe480a5b8a2c29074bf4f204249f53b09e2c9482fd25deab392232aa7e36cde8",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2322,
+     "signature": "6a31fce04df03a65fd6decbdb88e2ee159934a6571569a2666b6674e71d32143",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1290,
+    "sameNumbersDifferentNames": 1607
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 98,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  },
+  {
+   "seed": 32621092,
+   "identity": "af468c030a509e713265295aa0c7ea957e8b44a725b0232bf86059ff461453b7",
+   "records": {
+    "coldPressure": {
+     "rows": 2681,
+     "signature": "5eb95e1fd8feda54cc61e44c3bfe276a4a5113e995324897fe04afb0b5357487",
+     "owner": "pressure"
+    },
+    "heatPressure": {
+     "rows": 2681,
+     "signature": "a1ad511c7fe69cb431f6c6fd0b1949fa7f69cce77ac8903bb8331c50f7d081a6",
+     "owner": "pressure"
+    },
+    "humidityPressure": {
+     "rows": 2681,
+     "signature": "9921c5fe660ceaa48c19b86bd83fc0afefb5a59630d5107fb0b5b2746fb5e4a2",
+     "owner": "pressure"
+    },
+    "climateExposurePressure": {
+     "rows": 2681,
+     "signature": "ebd389b4f17d2d3a87cbf85a57ae52431c26dc26c44b7f3827dbeaed1a649042",
+     "owner": "pressure"
+    },
+    "seasonalityStrength": {
+     "rows": 2681,
+     "signature": "5350960cc12ffdd1b49b6cd7039c99a8ee9593ef95dacab5e7772abfebd6941b",
+     "owner": "rhythm"
+    },
+    "annualSwingStrength": {
+     "rows": 2681,
+     "signature": "ebe3e6dbcf83b5cad740a3a8f09d99c175e7c81602c77215a77fa2d23ca05f08",
+     "owner": "rhythm"
+    },
+    "environmentalCycleClarity": {
+     "rows": 2681,
+     "signature": "b9eff3519328fb86605a182bed146ffe2d44f34e9ce12ac960dd24fe20c814e9",
+     "owner": "rhythm"
+    },
+    "waterReliabilityInverse": {
+     "rows": 2080,
+     "signature": "658a59133c9978b7c10226b04ddbac614ad0dca79878e991892484dccd7b33f9",
+     "owner": "pressure"
+    },
+    "waterStress": {
+     "rows": 2080,
+     "signature": "28ca5f011881651337e131d301b17cd056492f4cce79489ad65cad99c74028f6",
+     "owner": "pressure"
+    },
+    "droughtPressure": {
+     "rows": 2080,
+     "signature": "3544252e0d86cd6b95ad4868f7f6b59b0dd692b7aa34e298bc557246c5c77012",
+     "owner": "pressure"
+    },
+    "floodInstability": {
+     "rows": 2080,
+     "signature": "41f1405d94219cc3d50d09eb5b5e7bd14091c0d24efe3932715e983ac249016f",
+     "owner": "pressure"
+    }
+   },
+   "reversing": {
+    "drierWhenWetter": 0,
+    "humidityLost": 1198,
+    "sameNumbersDifferentNames": 1445
+   },
+   "publicReplay": true,
+   "negative": 4,
+   "links": {
+    "brokenBefore": 0,
+    "unrelatedIssues": 97,
+    "brokenAfter": 2,
+    "restored": true
+   }
+  }
+ ]
+}

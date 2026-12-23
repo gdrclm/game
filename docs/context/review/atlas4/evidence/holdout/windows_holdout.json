@@ -1,0 +1,57 @@
+[
+ {
+  "seed": 1383485514,
+  "pieces": {},
+  "detailedSurface": "d93a44dcb5d69f87f935daa403dc71a61ba8755dbd5c57dc4af22523d0b1133c"
+ },
+ {
+  "seed": 2221710166,
+  "pieces": {
+   "119": {
+    "manifest": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+    "windows": 92,
+    "views": 5888,
+    "ghost": 2944,
+    "shore": 336,
+    "twice": 2,
+    "checksum": "1b921088cf144244e289d231b7334c1d3071fb5c46dc57e081f256a47c713d46",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   },
+   "28060": {
+    "manifest": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+    "windows": 557,
+    "views": 35648,
+    "ghost": 17824,
+    "shore": 1040,
+    "twice": 2,
+    "checksum": "59e8339ef68413277624e85467ce4f8681ecdcc013ee1ac5d925efe6a12eab94",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   }
+  },
+  "detailedSurface": "29247df0fee7d3ae5002fb158996fbef6ffb03efbb6f40289f451155e7ef26bd"
+ },
+ {
+  "seed": 2652135416,
+  "pieces": {
+   "24981": {
+    "manifest": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+    "windows": 496,
+    "views": 31744,
+    "ghost": 15872,
+    "shore": 1248,
+    "twice": 2,
+    "checksum": "6538f831627ede5c8800d80acae729f620e0f8bfccbf7895c476ec42b7d4442c",
+    "alteredGhostRejected": true,
+    "flatComponent": false
+   }
+  },
+  "detailedSurface": "5968c27a7b002ffc02ac9ab9565272349b05472352ec06dd537b5ae5eefa6375"
+ },
+ {
+  "seed": 32621092,
+  "pieces": {},
+  "detailedSurface": "9f1facff3dc0dd5c00f6b18217ef9a3c6c71808b8e904c9e1681ed21db79c254"
+ }
+]

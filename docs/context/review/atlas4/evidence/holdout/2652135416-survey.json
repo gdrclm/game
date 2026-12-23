@@ -1,0 +1,15 @@
+{
+ "seed": 2652135416,
+ "identity": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+ "source": "9b910adb59bc7361a4af14e17b8d9a1a28b82a91976da56df97bb7bb342371fc",
+ "land": 4,
+ "supported": 4,
+ "mountains": 16,
+ "islands": 46,
+ "atLeastSeven": 10,
+ "a": 0,
+ "b": 8,
+ "correctedA": 0,
+ "localB": 1,
+ "transport": "3d393dd1764000a6b5253ca004fbc4fbbca5f19d5ba9063d0b905f62d43672c1"
+}

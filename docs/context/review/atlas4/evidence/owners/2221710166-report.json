@@ -1,0 +1,516 @@
+{
+ "seed": 2221710166,
+ "provenance": "d032f183b98e9446296971b46410c5d2c399810325960b591b38d98f01baeaa4",
+ "signature": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+ "feet": "f79dfc7fc8773392ecb3fcc46d68e5762750fe0952979d9bb8aea63f15f0eaa2",
+ "sources": {
+  "version": "atlas4-band-experiment-1",
+  "refsK": [
+   257.2,
+   299.7,
+   30.0
+  ],
+  "shortwaveUnavailable": true,
+  "colder": 136,
+  "hotter": 0,
+  "excessSwing": 0,
+  "local": {
+   "known": 30908,
+   "missing": 1860,
+   "min": 0.0,
+   "mean": 0.1517023473414179,
+   "max": 0.7806859040342266
+  },
+  "saturation": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.21095065892247924,
+   "mean": 0.8006049707044736,
+   "max": 1.0
+  },
+  "annualLiquidDeficit": {
+   "known": 4638,
+   "missing": 1858,
+   "min": 0.5119444546681173,
+   "mean": 0.9818224869366433,
+   "max": 1.0
+  },
+  "precipConcentration": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.0,
+   "mean": 0.39814684561621055,
+   "max": 1.0
+  },
+  "repeat": [
+   {
+    "known": 32768,
+    "missing": 0,
+    "min": 0.0,
+    "mean": 0.9031791116055268,
+    "max": 1.0
+   },
+   {
+    "known": 32768,
+    "missing": 0,
+    "min": 0.383379106022528,
+    "mean": 0.9998870113188156,
+    "max": 1.0
+   }
+  ],
+  "noActiveLiquid": 1860,
+  "bias": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.27613329513712553,
+   "mean": 0.6812254667345196,
+   "max": 0.839743936766312
+  },
+  "withoutTransport": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.0015083089244442016,
+   "mean": 0.10478988782729863,
+   "max": 0.2378541719163829
+  },
+  "withoutLocal": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.1784458324962126,
+   "mean": 0.6583308566191458,
+   "max": 0.839743936766312
+  },
+  "withoutLatitude": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.2246194780705459,
+   "mean": 0.5993301890225947,
+   "max": 0.72
+  },
+  "temporal": "bf8cad74d0a5dbf59c0206a52cc735236a4c90176ae833c755eed935a6338d7f",
+  "spatial": "69f6c52aa73a7b60e5e4da9c233311cc3e9187a053285c533decad4617d1a91b",
+  "classification": "05dc66a17b551684cd3cd5c29c698473eb1410cb2a1f3f23816d6e93b0abd1a0",
+  "alternatives": {
+   "2": 3124
+  },
+  "records": 3124,
+  "sensitive": 0
+ },
+ "access": {
+  "rateQuantilesKgS": [
+   6.030908836308e-65,
+   2.2569494744335276e-06,
+   41.32571444863054,
+   6318.406063799386,
+   710760.4416656744,
+   3347950.4281207584,
+   26609059.08029741
+  ],
+  "alwaysDry": 6496,
+  "land": 7449,
+  "seasonalDry": [
+   6498,
+   6498,
+   6496,
+   6496
+  ],
+  "streamCells": [
+   3963,
+   3592,
+   3981,
+   3590
+  ],
+  "warmLakeCells": [
+   746,
+   668,
+   763,
+   670
+  ],
+  "perennialStream": 2894,
+  "perennialLake": 556,
+  "seasonalAccess": [
+   5729,
+   6441,
+   5399,
+   6439
+  ],
+  "reachableEveryPeriod": 4630,
+  "allDaysReachable": 4630,
+  "distancesKm": [
+   {
+    "known": 5729,
+    "missing": 769,
+    "min": 0.0,
+    "mean": 489.55655428409744,
+    "max": 7347.800466494557
+   },
+   {
+    "known": 6441,
+    "missing": 57,
+    "min": 0.0,
+    "mean": 700.4305077639917,
+    "max": 5760.099428403409
+   },
+   {
+    "known": 5399,
+    "missing": 1097,
+    "min": 0.0,
+    "mean": 211.93038335128435,
+    "max": 4878.533046816353
+   },
+   {
+    "known": 6439,
+    "missing": 57,
+    "min": 0.0,
+    "mean": 700.648066548823,
+    "max": 5760.099428403409
+   }
+  ],
+  "accessToPermanentKm": {
+   "known": 4630,
+   "missing": 1866,
+   "min": 0.0,
+   "mean": 778.517731040439,
+   "max": 7347.800466494557
+  },
+  "dutyWeightedByFlow": 0.876626106934889,
+  "observedKgSecond": {
+   "known": 5052,
+   "missing": 0,
+   "min": 1.6947962321584567e-149,
+   "mean": 838204.4952897849,
+   "max": 27188311.773071956
+  },
+  "dischargeDuty": {
+   "known": 5052,
+   "missing": 0,
+   "min": 0.005961600443822391,
+   "mean": 0.5486479611784449,
+   "max": 1.000000000000039
+  },
+  "vanishingFlow": 0,
+  "directKg": 8.916479620117899e+16,
+  "spillKg": 21616930636615.156,
+  "spatial": "ec6b19d3a46caacc683b484be13673b2682a0a43b1f06cbbb4e0799636ad227d",
+  "potability": null
+ },
+ "network": {
+  "coast": 18000,
+  "ports": 9,
+  "fronts": 34291,
+  "surveyed": 3,
+  "provisionalChokes": 0,
+  "physicalEvidence": "5cc01f3597e7f3e6695b7ab82fe2a2b2d23b6d511d4c8e7daec0b927d4ba4f5b",
+  "eligibleGroups": 0,
+  "operationalCost": null
+ },
+ "drainageChart": {
+  "native": 2308,
+  "unfold": 14,
+  "spherical_rim": 1
+ },
+ "interpreted": {
+  "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+  "seed": 2221710166,
+  "version": "worldgen-v1-06a2m-atlas-4",
+  "linked": 15705,
+  "records": {
+   "plates": {
+    "rows": 8,
+    "rejected": 8,
+    "errors": [
+     "[plateRecord] \"upliftBias\" must be a number in the 0..1 range.",
+     "[plateRecord] \"fractureBias\" must be a number in the 0..1 range.",
+     "[plateRecord] \"compressionBias\" must be a number in the 0..1 range.",
+     "[plateRecord] \"arcFormationBias\" must be a number in the 0..1 range."
+    ]
+   },
+   "continents": {
+    "rows": 3,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 3124,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 14,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 73,
+    "rejected": 73,
+    "errors": [
+     "[volcanicZoneRecord] \"activityBias\" must be a number in the 0..1 range."
+    ]
+   },
+   "riverBasins": {
+    "rows": 2323,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 10,
+    "rejected": 10,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 127,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "sky": {
+   "summary": {
+    "coldSignal": {
+     "n": 3124,
+     "min": 0,
+     "max": 1,
+     "mean": 0.20503602048655536
+    },
+    "heatSignal": {
+     "n": 3124,
+     "min": 0,
+     "max": 1,
+     "mean": 0.13743516165172848
+    },
+    "humiditySignal": {
+     "n": 3124,
+     "min": 0,
+     "max": 0.652177,
+     "mean": 0.45822562067861705
+    },
+    "drynessSignal": {
+     "n": 3124,
+     "min": 0.159312,
+     "max": 0.700838,
+     "mean": 0.28399327912932204
+    },
+    "climateExposureSignal": {
+     "n": 3124,
+     "min": 0.151035,
+     "max": 0.752153,
+     "mean": 0.3726292077464783
+    },
+    "seasonalityStrength": {
+     "n": 3124,
+     "min": 0,
+     "max": 0.68383,
+     "mean": 0.1458891206786173
+    },
+    "annualSwingStrength": {
+     "n": 3124,
+     "min": 0,
+     "max": 0.540388,
+     "mean": 0.13640479737515993
+    },
+    "environmentalCycleClarity": {
+     "n": 3124,
+     "min": 0.022601,
+     "max": 0.738256,
+     "mean": 0.23473402400768212
+    }
+   },
+   "changes": {
+    "moisture": 3048,
+    "dry": 3124,
+    "season": 1926,
+    "temperature": 3086,
+    "localDeficitUnsupported": 1753,
+    "stormUnknown": 3124,
+    "distinctType": 3124,
+    "subhumid": 571,
+    "ambiguousStable": 0,
+    "area": 32768
+   },
+   "source": "05dc66a17b551684cd3cd5c29c698473eb1410cb2a1f3f23816d6e93b0abd1a0",
+   "edge": [
+    [
+     {
+      "name": "arid_temperate",
+      "h": 0.15999999,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0,
+      "drynessSignal": 0.583811,
+      "climateExposureSignal": 0.231023,
+      "seasonalityStrength": 0.101673,
+      "annualSwingStrength": 0.060951,
+      "environmentalCycleClarity": 0.261983
+     },
+     {
+      "name": "dry_temperate",
+      "h": 0.16,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0,
+      "drynessSignal": 0.779337,
+      "climateExposureSignal": 0.268047,
+      "seasonalityStrength": 0.181824,
+      "annualSwingStrength": 0.163398,
+      "environmentalCycleClarity": 0.342522
+     }
+    ],
+    [
+     {
+      "name": "dry_temperate",
+      "h": 0.33999999000000003,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0,
+      "drynessSignal": 0.660136,
+      "climateExposureSignal": 0.24562,
+      "seasonalityStrength": 0.182632,
+      "annualSwingStrength": 0.163898,
+      "environmentalCycleClarity": 0.375344
+     },
+     {
+      "name": "subhumid_temperate",
+      "h": 0.34,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0,
+      "drynessSignal": 0.480548,
+      "climateExposureSignal": 0.210943,
+      "seasonalityStrength": 0.102138,
+      "annualSwingStrength": 0.061153,
+      "environmentalCycleClarity": 0.294715
+     }
+    ],
+    [
+     {
+      "name": "subhumid_temperate",
+      "h": 0.51999999,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0.303921,
+      "drynessSignal": 0.374853,
+      "climateExposureSignal": 0.237584,
+      "seasonalityStrength": 0.1025,
+      "annualSwingStrength": 0.06131,
+      "environmentalCycleClarity": 0.319955
+     },
+     {
+      "name": "humid_temperate",
+      "h": 0.52,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0.303921,
+      "drynessSignal": 0.374853,
+      "climateExposureSignal": 0.237584,
+      "seasonalityStrength": 0.1025,
+      "annualSwingStrength": 0.06131,
+      "environmentalCycleClarity": 0.319955
+     }
+    ],
+    [
+     {
+      "name": "humid_temperate",
+      "h": 0.7199999899999999,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0.626464,
+      "drynessSignal": 0.246193,
+      "climateExposureSignal": 0.262074,
+      "seasonalityStrength": 0.101983,
+      "annualSwingStrength": 0.061085,
+      "environmentalCycleClarity": 0.283842
+     },
+     {
+      "name": "wet_temperate",
+      "h": 0.72,
+      "coldSignal": 0,
+      "heatSignal": 0,
+      "humiditySignal": 0.461678,
+      "drynessSignal": 0.246193,
+      "climateExposureSignal": 0.237114,
+      "seasonalityStrength": 0.101983,
+      "annualSwingStrength": 0.061085,
+      "environmentalCycleClarity": 0.283842
+     }
+    ]
+   ],
+   "hash": "b2577553ac36cc819806cc0be394324e5be6a66645f9c03745a1900755a86ac2"
+  },
+  "rivers": {
+   "observed": 2323,
+   "clipped": 0,
+   "branches": 59,
+   "continuityChanged": 1696,
+   "observationsUnread": 1935,
+   "inverse": {
+    "n": 2323,
+    "min": 0.511594,
+    "max": 1,
+    "mean": 0.7823278235040988
+   },
+   "pressure": {
+    "n": 2323,
+    "min": 0.415859,
+    "max": 0.895679,
+    "mean": 0.6199769349978574
+   },
+   "hash": "528b0128c2bad4055e58f5e83c53778059b63b110bb78d6f78616e3c67e86606"
+  },
+  "storm": {
+   "score": null,
+   "thresholds": [
+    0.16,
+    0.14
+   ],
+   "missing": "physical storm cadence and sea interpretation"
+  },
+  "strict": {
+   "valid": false,
+   "macroErrors": 5,
+   "examples": [
+    "[macroGeographyPackage] Missing required key \"validationReport\".",
+    "[macroGeographyPackage] \"archipelagoRegions\" must contain at least 1 item(s) for a semantically complete package.",
+    "[macroGeographyPackage] \"chokepoints\" must contain at least 1 item(s) for a semantically complete package.",
+    "[macroGeographyPackage] \"macroRoutes\" must contain at least 1 item(s) for a semantically complete package.",
+    "[macroGeographyPackage] \"strategicRegions\" must contain at least 1 item(s) for a semantically complete package."
+   ],
+   "intake": false,
+   "issues": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 6
+   },
+   "first": {
+    "name": "Error",
+    "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, insufficient_required_root_records:macroGeographyPackage.archipelagoRegions, insufficient_required_root_records:macroGeographyPackage.coastalOpportunityMap, insufficient_required_root_records:macroGeographyPackage.chokepoints, insufficient_required_root_records:macroGeographyPackage.macroRoutes, insufficient_required_root_records:macroGeographyPackage.isolatedZones, insufficient_required_root_records:macroGeographyPackage.strategicRegions"
+   },
+   "export": false,
+   "import": false,
+   "handoff": null
+  },
+  "source": "d032f183b98e9446296971b46410c5d2c399810325960b591b38d98f01baeaa4"
+ },
+ "typed": "18a95148ec5f91da9205b355dd5f59c9e4b433d0882092722e8788881288e458",
+ "response": "c6c38a82b1e2021d3b93358587856f8ef794bd329ce5c7b0b6f51c718dd22018"
+}

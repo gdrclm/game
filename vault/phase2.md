@@ -1,5 +1,7 @@
 # phase2
 
+[[climate|Atlas-4]] · В `docs/context/review/atlas4/` начинать с `assay4.py:packet` и `probe`, `owners4.cjs` связывает типы, `contract4.cjs:active` сверяет с публичными моделями. Строгий вход 0/8. Источники и пропуски в [OWNERS.md](../docs/context/review/atlas4/OWNERS.md), целостность в `verify4.py:verify`.
+
 [[water_cycle|Atlas-3]] · Лаборатория `docs/context/review/atlas3/`. `intake.py` проверяет подачу. `regions.cjs` связывает области. `observations.cjs` и `observations.owners.cjs` вызывают владельцев и проверяют строгий отказ. [Интерпретация](../docs/context/review/atlas3/INTERPRETATION.md).
 
 [[water_cycle|Atlas-2]] · Лаборатория `docs/context/review/atlas2/`. `observations.py` проверяет передачу. `observations.cjs` и `observations.owners.cjs` · диагностические вызовы и строгий отказ. Оценки без физического основания остаются null.

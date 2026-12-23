@@ -1,0 +1,724 @@
+[
+ {
+  "seed": 1383485514,
+  "identity": "a7e288a47bee15abe08337311e0e63fb9630ba064ec66e3dd3fc17265a31f456",
+  "cases": [
+   {
+    "mode": "observed",
+    "steps": 1,
+    "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+    "surface": "0985df55f9e9148bb35d353d0a83b0ea3dcfe371151c55d641c2fded0aeb78ef",
+    "peakError": 7.431008588718867e-14,
+    "continents": 2,
+    "islands": 43,
+    "ranges": 19,
+    "A": 1,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "observed",
+    "steps": 2,
+    "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+    "surface": "745cdeae59047ee376e11bb29e9167b9cf0fb7aaf5798ae4b958b5cb70d54b74",
+    "peakError": 8.084371537638202e-14,
+    "continents": 2,
+    "islands": 44,
+    "ranges": 19,
+    "A": 1,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "observed",
+    "steps": 4,
+    "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+    "surface": "5a07e83d56551abce6a5cc623bc5faf6895e1b87966bc2cc4a7366f7cf3668c9",
+    "peakError": 7.83692647263318e-14,
+    "continents": 2,
+    "islands": 44,
+    "ranges": 19,
+    "A": 1,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "observed",
+    "steps": 8,
+    "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+    "surface": "37e17ed834602ddab7262a322ae8e3a9742f09c8bebe8ccfcb83daf665579304",
+    "peakError": 7.537940879114996e-14,
+    "continents": 2,
+    "islands": 46,
+    "ranges": 19,
+    "A": 1,
+    "distinguished": [],
+    "B": 1,
+    "local": []
+   },
+   {
+    "mode": "rigid",
+    "steps": 1,
+    "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+    "surface": "c2242cdbfdf53f8ba0f1efbfbcf6179f2eb78e2cff52c6c1058b5b8c18723edf",
+    "peakError": 7.369808368800163e-14,
+    "continents": 2,
+    "islands": 76,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "still",
+    "steps": 1,
+    "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+    "surface": "81aa1782bb0af872f4093bbdf29bef92f2fc1c62131fec18e28cf5788ea9f4fc",
+    "peakError": 5.953848733625915e-15,
+    "continents": 2,
+    "islands": 99,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   }
+  ],
+  "restored": true
+ },
+ {
+  "seed": 2221710166,
+  "identity": "fc107ca26032596b86415a4a7ea47c44a7331252f3f1c17842b7a7fbc25cfe7d",
+  "cases": [
+   {
+    "mode": "observed",
+    "steps": 1,
+    "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+    "surface": "2a9bb7de9b3d0d1974b204e8c20edea98bfbcfd245a3d038ecd819d558c6135b",
+    "peakError": 1.4511212872376882e-13,
+    "continents": 3,
+    "islands": 91,
+    "ranges": 14,
+    "A": 1,
+    "distinguished": [],
+    "B": 35,
+    "local": []
+   },
+   {
+    "mode": "observed",
+    "steps": 2,
+    "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+    "surface": "19af53605aaa3e575d836f875b677704d0b841596bd6c36270c7bde8fa9174b8",
+    "peakError": 1.5191908469760486e-13,
+    "continents": 3,
+    "islands": 93,
+    "ranges": 14,
+    "A": 1,
+    "distinguished": [],
+    "B": 30,
+    "local": []
+   },
+   {
+    "mode": "observed",
+    "steps": 4,
+    "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+    "surface": "1be96985af1ad442c6fd195591a306905d726ee6695ba44df6c10c54e2cc86a6",
+    "peakError": 1.6206812073347158e-13,
+    "continents": 3,
+    "islands": 94,
+    "ranges": 14,
+    "A": 1,
+    "distinguished": [],
+    "B": 33,
+    "local": [
+     {
+      "root": 15512,
+      "anchors": [
+       12181,
+       13204
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999999999999998,
+       0.9990237793266388
+      ],
+      "gate": [
+       12948
+      ],
+      "sill": -2.7550706554256714,
+      "change": 0.00019612781512224253,
+      "lengthKm": 552.1342620670277
+     }
+    ]
+   },
+   {
+    "mode": "observed",
+    "steps": 8,
+    "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+    "surface": "caa8e3cad686daf4ff25a9631ea503e4222be72cdb66555296ff5256165ef1e7",
+    "peakError": 1.4595512777249639e-13,
+    "continents": 3,
+    "islands": 95,
+    "ranges": 14,
+    "A": 1,
+    "distinguished": [],
+    "B": 52,
+    "local": [
+     {
+      "root": 15512,
+      "anchors": [
+       12181,
+       13204
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999999999521227,
+       0.99888994292286
+      ],
+      "gate": [
+       12948
+      ],
+      "sill": -2.763596568193776,
+      "change": 0.00032892481425394815,
+      "lengthKm": 552.1342620670277
+     }
+    ]
+   },
+   {
+    "mode": "rigid",
+    "steps": 1,
+    "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+    "surface": "38d6d600ccfab7b29fef7acf595bc384ed969c0ac8f6ab55ac9f850f4a2180b9",
+    "peakError": 1.424659239265458e-13,
+    "continents": 3,
+    "islands": 136,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "still",
+    "steps": 1,
+    "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+    "surface": "56e649dfc434d90e0a27ffd1fda21ec581d8d0af876c2c945aac6a8675ea0fd9",
+    "peakError": 6.137823252507136e-15,
+    "continents": 3,
+    "islands": 159,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   }
+  ],
+  "restored": true
+ },
+ {
+  "seed": 2652135416,
+  "identity": "9b910adb59bc7361a4af14e17b8d9a1a28b82a91976da56df97bb7bb342371fc",
+  "cases": [
+   {
+    "mode": "observed",
+    "steps": 1,
+    "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+    "surface": "fdd55c49798adc0da8e2f771324a5d4acd6b6b30790a8bc66b4818317cbcd796",
+    "peakError": 1.3862411116780775e-13,
+    "continents": 4,
+    "islands": 46,
+    "ranges": 16,
+    "A": 0,
+    "distinguished": [],
+    "B": 8,
+    "local": [
+     {
+      "root": 20930,
+      "anchors": [
+       21168,
+       21431
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       1.0,
+       0.9999999999999999
+      ],
+      "gate": [
+       21173,
+       21429
+      ],
+      "sill": -2.7197147330143077,
+      "change": 0.06098418477101989,
+      "lengthKm": 1244.7464066852624
+     }
+    ]
+   },
+   {
+    "mode": "observed",
+    "steps": 2,
+    "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+    "surface": "7f4548b96f8632c472f8e4df35ec69afe9edbc1564f8f04773c09089f3ff1785",
+    "peakError": 1.4036759368923364e-13,
+    "continents": 4,
+    "islands": 46,
+    "ranges": 16,
+    "A": 0,
+    "distinguished": [],
+    "B": 12,
+    "local": [
+     {
+      "root": 20930,
+      "anchors": [
+       21168,
+       21431
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       1.0,
+       0.9999999999999999
+      ],
+      "gate": [
+       20916,
+       21173,
+       21429
+      ],
+      "sill": -2.7244816835973635,
+      "change": 0.09879156129868925,
+      "lengthKm": 1244.7464066852624
+     }
+    ]
+   },
+   {
+    "mode": "observed",
+    "steps": 4,
+    "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+    "surface": "49ec1af07209f5397ec512083ab94874461e5c652ae95d0b9ebe807ed4ee7592",
+    "peakError": 1.451438203276106e-13,
+    "continents": 4,
+    "islands": 46,
+    "ranges": 16,
+    "A": 0,
+    "distinguished": [],
+    "B": 18,
+    "local": [
+     {
+      "root": 20930,
+      "anchors": [
+       21168,
+       21431
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999999999999998,
+       0.9999999999999999
+      ],
+      "gate": [
+       20916,
+       21173,
+       21429
+      ],
+      "sill": -2.725931883278798,
+      "change": 0.11212184488661835,
+      "lengthKm": 1244.7464066852624
+     }
+    ]
+   },
+   {
+    "mode": "observed",
+    "steps": 8,
+    "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+    "surface": "3b089d89f8762bfca6ec713584c363ad3bf7bfae88ea69210a82138f69744ee0",
+    "peakError": 1.610751258734679e-13,
+    "continents": 4,
+    "islands": 46,
+    "ranges": 16,
+    "A": 0,
+    "distinguished": [],
+    "B": 29,
+    "local": [
+     {
+      "root": 20930,
+      "anchors": [
+       21168,
+       21431
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.99999999770859,
+       1.0
+      ],
+      "gate": [
+       20916,
+       21173,
+       21429
+      ],
+      "sill": -2.7264950995620914,
+      "change": 0.11787132849721997,
+      "lengthKm": 1244.7464066852624
+     }
+    ]
+   },
+   {
+    "mode": "rigid",
+    "steps": 1,
+    "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+    "surface": "974245cb4acd164cb8af4fd09500c86c06239933fc00b189fde1ad961fdd9a8d",
+    "peakError": 1.4756444588377052e-13,
+    "continents": 4,
+    "islands": 55,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "still",
+    "steps": 1,
+    "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+    "surface": "3b14106c85f8ab9fdfb72564338ba6cf93698fcdb8ffc82109ebd41df6c63359",
+    "peakError": 6.291144766532677e-15,
+    "continents": 4,
+    "islands": 103,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   }
+  ],
+  "restored": true
+ },
+ {
+  "seed": 32621092,
+  "identity": "96168e9aab2841bc94a2346d98f1745538fd859e3b622fe6531308711ecac7c0",
+  "cases": [
+   {
+    "mode": "observed",
+    "steps": 1,
+    "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+    "surface": "9dda3476f644089bb1fc4ba1b08015554022e821e0770579a2e56ac1fd8fd53c",
+    "peakError": 1.2420522126869481e-13,
+    "continents": 1,
+    "islands": 348,
+    "ranges": 16,
+    "A": 2,
+    "distinguished": [],
+    "B": 66,
+    "local": []
+   },
+   {
+    "mode": "observed",
+    "steps": 2,
+    "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+    "surface": "f0d96a187d7968e17d4b48ef915aa5d4dd83f6e4e75c257de3da0fc1aec66b64",
+    "peakError": 1.2000358351185298e-13,
+    "continents": 1,
+    "islands": 355,
+    "ranges": 14,
+    "A": 2,
+    "distinguished": [],
+    "B": 95,
+    "local": [
+     {
+      "root": 9229,
+      "anchors": [
+       12554,
+       13066
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9558746320135605,
+       0.9789278085133585
+      ],
+      "gate": [
+       12811
+      ],
+      "sill": -1.969782760361795,
+      "change": 0.0017254502567150194,
+      "lengthKm": 1058.0234470035323
+     }
+    ]
+   },
+   {
+    "mode": "observed",
+    "steps": 4,
+    "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+    "surface": "6919b3d35670cda8181d73e2eb287c3cf5674e77bbdbf911430bf80f27ab2327",
+    "peakError": 1.2116325661605456e-13,
+    "continents": 1,
+    "islands": 355,
+    "ranges": 13,
+    "A": 2,
+    "distinguished": [],
+    "B": 171,
+    "local": [
+     {
+      "root": 16506,
+      "anchors": [
+       24959,
+       26748
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999987210513195,
+       0.9917706548393993
+      ],
+      "gate": [
+       26751
+      ],
+      "sill": -2.7515808238298445,
+      "change": 1.3513758362986935e-08,
+      "lengthKm": 1954.749004390543
+     },
+     {
+      "root": 9229,
+      "anchors": [
+       11269,
+       12038
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       1.0,
+       0.9999999997698065
+      ],
+      "gate": [
+       11526
+      ],
+      "sill": -1.8027744386887499,
+      "change": 1.8309003491236496e-09,
+      "lengthKm": 441.7608464615407
+     },
+     {
+      "root": 9229,
+      "anchors": [
+       12554,
+       13066
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9563647592218754,
+       0.9791987024634348
+      ],
+      "gate": [
+       12811,
+       13068
+      ],
+      "sill": -1.9608707404662926,
+      "change": 0.0029033549259834613,
+      "lengthKm": 1058.0234470035323
+     },
+     {
+      "root": 25086,
+      "anchors": [
+       21507,
+       25863
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       1.0,
+       0.9999999999999997
+      ],
+      "gate": [
+       22787
+      ],
+      "sill": -2.840774804179323,
+      "change": 3.46286480226622e-06,
+      "lengthKm": 2561.5706957037123
+     }
+    ]
+   },
+   {
+    "mode": "observed",
+    "steps": 8,
+    "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+    "surface": "3c0ac656d542caa02fc7df9ffda19190ebd7d3ef0194e9dbf124f5b09106b535",
+    "peakError": 1.2677008508307334e-13,
+    "continents": 1,
+    "islands": 358,
+    "ranges": 13,
+    "A": 2,
+    "distinguished": [],
+    "B": 228,
+    "local": [
+     {
+      "root": 16506,
+      "anchors": [
+       24959,
+       26748
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999978042122287,
+       0.9916225874163863
+      ],
+      "gate": [
+       26751
+      ],
+      "sill": -2.7535956826657237,
+      "change": 6.08461520515913e-08,
+      "lengthKm": 1954.749004390543
+     },
+     {
+      "root": 9229,
+      "anchors": [
+       9228,
+       9486
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999972159054937,
+       0.9999999997806412
+      ],
+      "gate": [
+       9229
+      ],
+      "sill": -1.4874181026320654,
+      "change": 1.130232254945765e-07,
+      "lengthKm": 446.2933650619068
+     },
+     {
+      "root": 9229,
+      "anchors": [
+       11269,
+       12038
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9999999999982317,
+       0.9999999990052705
+      ],
+      "gate": [
+       11526
+      ],
+      "sill": -1.8001177184098793,
+      "change": 7.942669528020016e-09,
+      "lengthKm": 441.7608464615407
+     },
+     {
+      "root": 9229,
+      "anchors": [
+       12554,
+       13066
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       0.9566040703172984,
+       0.9793299332781609
+      ],
+      "gate": [
+       12811,
+       13068
+      ],
+      "sill": -1.956760932899414,
+      "change": 0.0033947825523563484,
+      "lengthKm": 1058.0234470035323
+     },
+     {
+      "root": 25086,
+      "anchors": [
+       21507,
+       25863
+      ],
+      "sizes": [
+       1,
+       1
+      ],
+      "weights": [
+       1.0000000000000004,
+       1.0000000000000002
+      ],
+      "gate": [
+       22787
+      ],
+      "sill": -2.8413091400915262,
+      "change": 5.97013440729389e-06,
+      "lengthKm": 2561.5706957037123
+     }
+    ]
+   },
+   {
+    "mode": "rigid",
+    "steps": 1,
+    "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+    "surface": "41cbcf7da7656c7d0bb76e55d4e7e481e697aadd31eae6b3657332c77daf43a0",
+    "peakError": 1.3003218254788175e-13,
+    "continents": 1,
+    "islands": 270,
+    "ranges": 0,
+    "A": 3,
+    "distinguished": [
+     "A/16592/12833",
+     "A/16592/13999",
+     "A/16592/16421"
+    ],
+    "B": 0,
+    "local": []
+   },
+   {
+    "mode": "still",
+    "steps": 1,
+    "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+    "surface": "4add0e9f1a495c49ab55e728ddd1f06669189e04a59f19c516d0797a0d96a625",
+    "peakError": 1.094088230296595e-14,
+    "continents": 1,
+    "islands": 566,
+    "ranges": 0,
+    "A": 0,
+    "distinguished": [],
+    "B": 0,
+    "local": []
+   }
+  ],
+  "restored": true
+ }
+]

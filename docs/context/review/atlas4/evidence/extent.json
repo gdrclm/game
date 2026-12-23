@@ -1,0 +1,314 @@
+{
+ "controls": [
+  "16",
+  "15",
+  "line"
+ ],
+ "worlds": [
+  {
+   "seed": 2027808484,
+   "identity": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 3,
+   "supported": 3,
+   "ranges": 21,
+   "islands": {
+    "total": 66,
+    "areaMacro": 4514,
+    "shaped": 66,
+    "squares": 66,
+    "interior": 66,
+    "withAnyLandfall": 66,
+    "openAccess": 66,
+    "secondaryOnly": 0,
+    "straddles": 14,
+    "openWarmAtLeastOnce": 66,
+    "openAllSeasons": 50,
+    "sevenWithOpenContact": 16,
+    "connectedInPrincipalSea": 66,
+    "physicalRecordDigest": "aaa92fcab7ffb716eafb55224f36723d8e09e02be8c088e9416d67dac1becee3",
+    "waterForest": "b008301952e1ebd00d1821d514812c8d8b66afebfb4a7c986cefc72eb8348aeb"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 1,
+   "provisionalScore": 0.35655177304964536,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "identity": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 2,
+   "supported": 2,
+   "ranges": 13,
+   "islands": {
+    "total": 173,
+    "areaMacro": 3947,
+    "shaped": 173,
+    "squares": 173,
+    "interior": 173,
+    "withAnyLandfall": 173,
+    "openAccess": 173,
+    "secondaryOnly": 0,
+    "straddles": 7,
+    "openWarmAtLeastOnce": 173,
+    "openAllSeasons": 126,
+    "sevenWithOpenContact": 15,
+    "connectedInPrincipalSea": 173,
+    "physicalRecordDigest": "b92b5ba021deddef12561272c04b733dfe9dd1e52dabe0ca469308a32415d5ce",
+    "waterForest": "2452fda08ea2a76f6f4a0bf373b27f43be752516e5e838c61de146920ad45067"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 0,
+   "provisionalScore": 0,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 1541067307,
+   "identity": "96954f7fdda9a4894e2537154eb183e9b5eb030146883f3b9aa1ce1589dff41e",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 4,
+   "supported": 4,
+   "ranges": 11,
+   "islands": {
+    "total": 37,
+    "areaMacro": 3675,
+    "shaped": 37,
+    "squares": 37,
+    "interior": 37,
+    "withAnyLandfall": 37,
+    "openAccess": 37,
+    "secondaryOnly": 0,
+    "straddles": 0,
+    "openWarmAtLeastOnce": 37,
+    "openAllSeasons": 28,
+    "sevenWithOpenContact": 14,
+    "connectedInPrincipalSea": 37,
+    "physicalRecordDigest": "00aacf274a132ebc1de938f289bc469fe7a96e16d4b964f58b4ef1c465bc4c30",
+    "waterForest": "2531e8cbf90537856bc92baf2cdc27fec52d17fe86064028e829ba493d65414f"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 1,
+   "provisionalScore": 0.36905177304964537,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 2027109451,
+   "identity": "6c7f5b8927e0b840265034347f44a5b2b3bb3ca70d575a8a6c4749b13e722271",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 3,
+   "supported": 3,
+   "ranges": 21,
+   "islands": {
+    "total": 114,
+    "areaMacro": 4105,
+    "shaped": 114,
+    "squares": 114,
+    "interior": 114,
+    "withAnyLandfall": 114,
+    "openAccess": 114,
+    "secondaryOnly": 0,
+    "straddles": 1,
+    "openWarmAtLeastOnce": 114,
+    "openAllSeasons": 58,
+    "sevenWithOpenContact": 15,
+    "connectedInPrincipalSea": 114,
+    "physicalRecordDigest": "4522026240e97ddef9336778b7a495dfac7decd80d21d4df1505a04de0b92cda",
+    "waterForest": "2bea250bdd9abd7fd3ac79d8b6cb86323a266df0a9f6d034d6c19d87a5e960da"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 0,
+   "provisionalScore": 0,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 1383485514,
+   "identity": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 2,
+   "supported": 2,
+   "ranges": 19,
+   "islands": {
+    "total": 43,
+    "areaMacro": 2706,
+    "shaped": 43,
+    "squares": 43,
+    "interior": 43,
+    "withAnyLandfall": 43,
+    "openAccess": 43,
+    "secondaryOnly": 0,
+    "straddles": 2,
+    "openWarmAtLeastOnce": 43,
+    "openAllSeasons": 19,
+    "sevenWithOpenContact": 11,
+    "connectedInPrincipalSea": 43,
+    "physicalRecordDigest": "7f0771508129dc0ad7ca8f0f01b15413696f7a1ee909c7605213c9ba1e1575c7",
+    "waterForest": "e7b0cf29c789bf1367c725036adf56ce1b284539ab5d1cb29e68f0742ddcb095"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 0,
+   "provisionalScore": 0,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 2221710166,
+   "identity": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 3,
+   "supported": 3,
+   "ranges": 14,
+   "islands": {
+    "total": 91,
+    "areaMacro": 3955,
+    "shaped": 91,
+    "squares": 91,
+    "interior": 91,
+    "withAnyLandfall": 91,
+    "openAccess": 91,
+    "secondaryOnly": 0,
+    "straddles": 2,
+    "openWarmAtLeastOnce": 91,
+    "openAllSeasons": 59,
+    "sevenWithOpenContact": 14,
+    "connectedInPrincipalSea": 91,
+    "physicalRecordDigest": "967d139278eacbb72bdb31f368e62c7b4eb053cb8d5b81014ca174346d297d8d",
+    "waterForest": "3619100fe5f4b3ef216c9fbfffe9abfa31dbb1a4cc5fd0af2cb231500b68d3c7"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 0,
+   "provisionalScore": 0,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 2652135416,
+   "identity": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 4,
+   "supported": 4,
+   "ranges": 16,
+   "islands": {
+    "total": 46,
+    "areaMacro": 2275,
+    "shaped": 46,
+    "squares": 46,
+    "interior": 46,
+    "withAnyLandfall": 46,
+    "openAccess": 46,
+    "secondaryOnly": 0,
+    "straddles": 1,
+    "openWarmAtLeastOnce": 46,
+    "openAllSeasons": 40,
+    "sevenWithOpenContact": 10,
+    "connectedInPrincipalSea": 46,
+    "physicalRecordDigest": "f4d5736538224280c422e566a8ed157ef8d81195addea09a674b633619814066",
+    "waterForest": "c6dc3b156baa5017d0067b5cb58fbb9cc299be615cdc7b9f74a9e72a1ee8bc9d"
+   },
+   "localized": [
+    {
+     "id": "B/20930/129/21168/21431",
+     "anchors": [
+      21168,
+      21431
+     ],
+     "cells": [
+      1,
+      1
+     ],
+     "bothOpen": true,
+     "bothShaped": true,
+     "passSizeTest": false
+    }
+   ],
+   "chokesInLengthAssay": 4,
+   "provisionalScore": 0.4950600177304964,
+   "geographicFailures": [],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  },
+  {
+   "seed": 32621092,
+   "identity": "af468c030a509e713265295aa0c7ea957e8b44a725b0232bf86059ff461453b7",
+   "minimumAreaMacro": 0.25,
+   "minimumLand": 819,
+   "subdivision": 8,
+   "continents": 1,
+   "supported": 1,
+   "ranges": 16,
+   "islands": {
+    "total": 348,
+    "areaMacro": 3673,
+    "shaped": 348,
+    "squares": 348,
+    "interior": 348,
+    "withAnyLandfall": 348,
+    "openAccess": 348,
+    "secondaryOnly": 0,
+    "straddles": 10,
+    "openWarmAtLeastOnce": 348,
+    "openAllSeasons": 276,
+    "sevenWithOpenContact": 11,
+    "connectedInPrincipalSea": 348,
+    "physicalRecordDigest": "15c4602a29ec0dc145ca89ad458754d93be14572ee328d640e425956ef0c6e7c",
+    "waterForest": "d4cd3f895aa5fca2f02724ab0f5f2035e66f2e37cd08d5719ec94e6920316c58"
+   },
+   "localized": [],
+   "chokesInLengthAssay": 0,
+   "provisionalScore": 0,
+   "geographicFailures": [
+    "continent_count"
+   ],
+   "v2Admission": null,
+   "unknown": [
+    "archipelago",
+    "measured_maritime_chokepoint"
+   ]
+  }
+ ]
+}

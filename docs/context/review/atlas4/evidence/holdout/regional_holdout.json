@@ -1,0 +1,211 @@
+[
+ {
+  "seed": 1383485514,
+  "origin": "7f98560c6f5bc51e35e6d255b5d01a5c7d90bbba59f4b51179140da819ee97e2",
+  "certified": {
+   "checked": 43,
+   "area": 173184,
+   "faces": 8160,
+   "negative": 172
+  },
+  "unavailable": {},
+  "causes": {},
+  "retained": 43,
+  "acrossSeam": 0,
+  "surface": "fdefa8fb48dd62768ef6f72ce5122950dab58b2a100247460bca91202e3fd054",
+  "phase2Export": null,
+  "physical": 43,
+  "physicalHash": "94ad8584ae3463c7673cb994c0fca17b88ba6822669593491dd80c0a40aea792",
+  "curvature": {},
+  "reconstructedParents": 1464,
+  "mixedElevation": "d93a44dcb5d69f87f935daa403dc71a61ba8755dbd5c57dc4af22523d0b1133c"
+ },
+ {
+  "seed": 2221710166,
+  "origin": "46cb195c9ce4b9d9d855bde684020e117d6b5d01286a8b23ca4822f844b50f3e",
+  "certified": {
+   "checked": 89,
+   "area": 211584,
+   "faces": 10960,
+   "negative": 356
+  },
+  "unavailable": {
+   "119": "curvature",
+   "28060": "curvature"
+  },
+  "causes": {
+   "curvature": 2
+  },
+  "retained": 91,
+  "acrossSeam": 4,
+  "surface": "78330a3f2bf5df618aa15cb1ec5f0d7c4b3be3cd8b7e50c60d32746e350c134b",
+  "phase2Export": null,
+  "physical": 91,
+  "physicalHash": "582b7fdde8f20402f7c8c361e030102cdc657c0dcf314afc85026ea6be0a2f0c",
+  "curvature": {
+   "119": {
+    "cells": 5888,
+    "shore": 336,
+    "meanSlope": 0.14045914982425056,
+    "elevation": {
+     "min": 0.011319098632926926,
+     "mean": 0.10791120021352599,
+     "max": 0.1467642735538829
+    },
+    "depth": {
+     "min": 3.469446951953614e-17,
+     "mean": 0.0853694055485246,
+     "max": 0.11335231255658977
+    },
+    "km": 5166.057912120523,
+    "m2": 1432065778067.0325,
+    "doubled": [
+     {
+      "cell": 8135,
+      "faces": [
+       8192,
+       8134,
+       8143,
+       8192
+      ]
+     },
+     {
+      "cell": 8192,
+      "faces": [
+       8193,
+       8135,
+       8200,
+       8135
+      ]
+     }
+    ],
+    "geom": "f9c29d4d627e214c693408aaef4f2c59ad5c12f7010286ff555db51830be499c"
+   },
+   "28060": {
+    "cells": 35648,
+    "shore": 1040,
+    "meanSlope": 0.08061760024048382,
+    "elevation": {
+     "min": 1.734723475976807e-17,
+     "mean": 0.10776673909425367,
+     "max": 0.16277997539685127
+    },
+    "depth": {
+     "min": 1.0408340855860843e-17,
+     "mean": 0.07599693351208488,
+     "max": 0.11359012519145938
+    },
+    "km": 15479.149669165708,
+    "m2": 8670224330253.664,
+    "doubled": [
+     {
+      "cell": 2088959,
+      "faces": [
+       2089016,
+       2088958,
+       2089016,
+       2088951
+      ]
+     },
+     {
+      "cell": 2089016,
+      "faces": [
+       2089017,
+       2088959,
+       2088959,
+       2089008
+      ]
+     }
+    ],
+    "geom": "b00202c8bc50da7a2ae33bf9c60c5ac1d1fffe79d6f46ece16e5525a6d68b7f1"
+   }
+  },
+  "reconstructedParents": 2214,
+  "mixedElevation": "29247df0fee7d3ae5002fb158996fbef6ffb03efbb6f40289f451155e7ef26bd"
+ },
+ {
+  "seed": 2652135416,
+  "origin": "c0613fa89b89b3bb9d76064f9f338297aa47ac7853403cf4185a86abe6f1345c",
+  "certified": {
+   "checked": 45,
+   "area": 113856,
+   "faces": 5760,
+   "negative": 180
+  },
+  "unavailable": {
+   "24981": "curvature"
+  },
+  "causes": {
+   "curvature": 1
+  },
+  "retained": 46,
+  "acrossSeam": 1,
+  "surface": "9f18973861f9b2772a47c0c61a1ce83f5dc1776113352b40f384ae0d0e7ab622",
+  "phase2Export": null,
+  "physical": 46,
+  "physicalHash": "0d920ba7620457428328bdf71b52c247de0bea9aad83973b002f00a4fa5090ed",
+  "curvature": {
+   "24981": {
+    "cells": 31744,
+    "shore": 1248,
+    "meanSlope": 0.08974117517032494,
+    "elevation": {
+     "min": 1.214306433183765e-17,
+     "mean": 0.0941551590877797,
+     "max": 0.16063621322584826
+    },
+    "depth": {
+     "min": 1.214306433183765e-17,
+     "mean": 0.07622942577632955,
+     "max": 0.11658621757308195
+    },
+    "km": 20076.91546678243,
+    "m2": 7720702455665.74,
+    "doubled": [
+     {
+      "cell": 2088959,
+      "faces": [
+       2089016,
+       2088958,
+       2089016,
+       2088951
+      ]
+     },
+     {
+      "cell": 2089016,
+      "faces": [
+       2089017,
+       2088959,
+       2088959,
+       2089008
+      ]
+     }
+    ],
+    "geom": "93678a4cbfd5ed4f9a603e86af26891f8f38d85121ad8e85fb7a602eabf24e79"
+   }
+  },
+  "reconstructedParents": 1298,
+  "mixedElevation": "5968c27a7b002ffc02ac9ab9565272349b05472352ec06dd537b5ae5eefa6375"
+ },
+ {
+  "seed": 32621092,
+  "origin": "af468c030a509e713265295aa0c7ea957e8b44a725b0232bf86059ff461453b7",
+  "certified": {
+   "checked": 348,
+   "area": 235072,
+   "faces": 20192,
+   "negative": 1392
+  },
+  "unavailable": {},
+  "causes": {},
+  "retained": 348,
+  "acrossSeam": 6,
+  "surface": "2a5d5e9e9e3e4e7d75ea1be24d7432a2b1b6143189c7a4f361edb42d4dfd0612",
+  "phase2Export": null,
+  "physical": 348,
+  "physicalHash": "4a58879a206112326004ddd9f776b147fd577b52fa0f91f6ac55a27c372335f3",
+  "curvature": {},
+  "reconstructedParents": 1872,
+  "mixedElevation": "9f1facff3dc0dd5c00f6b18217ef9a3c6c71808b8e904c9e1681ed21db79c254"
+ }
+]
