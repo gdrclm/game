@@ -1,5 +1,7 @@
 # climate
 
+Связь с [[phase2]] · `docs/context/review/atlas5/verify5.py:compare` проверяет баланс, происхождение и эпизоды. `measure5.py:payload` сохраняет серии каждого реального покрытия. Числа и доли проверяются раздельно.
+
 [Atlas-5](../docs/context/review/atlas5/PLAN.md) · `docs/context/review/atlas5/calendar5.py:weights` и `Schedule.step` вычисляют календарь при неизменном давлении. `checks5.py:restore_span` возвращает исходное состояние. Переход к [[water_cycle]].
 
 Связь с [[phase2]] в Atlas-4 — `docs/context/review/atlas4/bands4.py` и `bands4.cjs`. Обратные скачки при смене имени проверяет `contract4.cjs`. Влажность, дефицит и шторм имеют разные опоры.

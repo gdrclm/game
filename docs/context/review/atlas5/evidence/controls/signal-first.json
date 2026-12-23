@@ -1,0 +1,348 @@
+{
+ "signature": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+ "seed": 1168653571,
+ "stats": {
+  "label": 1713,
+  "temporal": 2893,
+  "arid": 0,
+  "wet": 0,
+  "heating": 2893,
+  "drying": 2893,
+  "shift": 1884,
+  "missing": 0,
+  "onlyTrace": 240,
+  "return": 2893
+ },
+ "legacy": {
+  "coldPressure": "0cc8a27c3b352876e0ab306e783c58d25d665bdee88cd633b3babda730dd3d4a",
+  "heatPressure": "021022406bbdabff0f3a49062ebd6f005200a2492ac0195180c34e94555eb737",
+  "humidityPressure": "2cc89d5c327c272b4c9fb408aae4d5ea71e79681da2b9f7d65c292425e674c20",
+  "climateExposurePressure": "04ec8a72dedf98116d0d5b27a54d869c3ce6f318dbfb16760df52695bd29cbd9",
+  "seasonalityStrength": "1e6cd63b0312246777eb90238bc32b432be3d5ee9dca000f0919b9ea67d76907",
+  "annualSwingStrength": "f8ef87fa34222157bf884b8f25b58094dfb287c304754ffcbed44b2c2c16be3d",
+  "environmentalCycleClarity": "9fd61176a9c5d9bf4d8bde384bb0b0d0f28dfd2a760952dff8134c8603bc4e99"
+ },
+ "fields": [
+  "coldSignal",
+  "heatSignal",
+  "humiditySignal",
+  "drynessSignal",
+  "climateExposureSignal",
+  "seasonalityStrength",
+  "annualSwingStrength",
+  "environmentalCycleClarity"
+ ],
+ "hash": "fc8ddfbff7c576bb200eecfdb5b34bd7b022d720211edc8ce94f90da2b1fe242",
+ "origin": "11e5b284c4d352e4f8ede1a51e6fa0df4d0d3c3ab885e33f2931ce9138d5ab0d",
+ "owner": "atlas5-observed-climate-1",
+ "version": "worldgen-v1-06a2m-atlas-5",
+ "effects": {
+  "names": {
+   "coldSignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "heatSignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "humiditySignal": {
+    "nonzero": 13338,
+    "mae": 0.06940507476806641,
+    "max": 0.24848599999999998
+   },
+   "drynessSignal": {
+    "nonzero": 16,
+    "mae": 8.829006958007812e-05,
+    "max": 0.18748699999999996
+   },
+   "climateExposureSignal": {
+    "nonzero": 13354,
+    "mae": 0.01007582012939453,
+    "max": 0.041324000000000013
+   },
+   "seasonalityStrength": {
+    "nonzero": 8421,
+    "mae": 0.029567318664550785,
+    "max": 0.24721599999999994
+   },
+   "annualSwingStrength": {
+    "nonzero": 8421,
+    "mae": 0.005869400177001953,
+    "max": 0.16394700000000006
+   },
+   "environmentalCycleClarity": {
+    "nonzero": 8421,
+    "mae": 0.029553176116943358,
+    "max": 0.23675899999999994
+   }
+  },
+  "time": {
+   "coldSignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "heatSignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "humiditySignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "drynessSignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "climateExposureSignal": {
+    "nonzero": 0,
+    "mae": 0.0,
+    "max": 0.0
+   },
+   "seasonalityStrength": {
+    "nonzero": 19690,
+    "mae": 0.0012728193664550786,
+    "max": 0.014448000000000016
+   },
+   "annualSwingStrength": {
+    "nonzero": 29213,
+    "mae": 0.0012718815002441413,
+    "max": 0.014195999999999986
+   },
+   "environmentalCycleClarity": {
+    "nonzero": 32768,
+    "mae": 0.07259462655639648,
+    "max": 0.178177
+   }
+  }
+ },
+ "spatial": "f45b68401fd12914f43eaded5f8c3a918fb098dffd1705a78d61ba82209bdb4a",
+ "contrastSource": {
+  "version": "atlas4-band-experiment-1",
+  "refsK": [
+   257.2,
+   299.7,
+   30.0
+  ],
+  "shortwaveUnavailable": true,
+  "colder": 109,
+  "hotter": 0,
+  "excessSwing": 0,
+  "local": {
+   "known": 31366,
+   "missing": 1402,
+   "min": 0.0,
+   "mean": 0.14795902357973334,
+   "max": 0.7705369524135398
+  },
+  "saturation": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.21520827409806115,
+   "mean": 0.7936447502572901,
+   "max": 1.0
+  },
+  "annualLiquidDeficit": {
+   "known": 4832,
+   "missing": 1394,
+   "min": 0.5607044659670297,
+   "mean": 0.9816130710137465,
+   "max": 1.0
+  },
+  "precipConcentration": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.0,
+   "mean": 0.44328551207140726,
+   "max": 1.0
+  },
+  "repeat": [
+   {
+    "known": 32768,
+    "missing": 0,
+    "min": 0.45152893533246385,
+    "mean": 0.9755058203517555,
+    "max": 1.0
+   },
+   {
+    "known": 32768,
+    "missing": 0,
+    "min": 0.32160306195164834,
+    "mean": 0.9996077409170292,
+    "max": 1.0
+   }
+  ],
+  "noActiveLiquid": 1402,
+  "bias": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.23850448353834608,
+   "mean": 0.6759800581198394,
+   "max": 0.839751371188567
+  },
+  "withoutTransport": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.004204346089246913,
+   "mean": 0.1045558379345905,
+   "max": 0.2344357620932727
+  },
+  "withoutLocal": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.2070150844183587,
+   "mean": 0.6533194978971738,
+   "max": 0.839751371188567
+  },
+  "withoutLatitude": {
+   "known": 32768,
+   "missing": 0,
+   "min": 0.1911085513568914,
+   "mean": 0.5940847804079145,
+   "max": 0.72
+  },
+  "temporal": "deb2314bf3789fe1b1cd275ab7b4295ef121c941b34400c88847a30d2c874b47",
+  "spatial": "90e25bd1da20bab739e3d7d25331473c011614b4100811297ce1e9041ee57803",
+  "classification": "05dc66a17b551684cd3cd5c29c698473eb1410cb2a1f3f23816d6e93b0abd1a0",
+  "alternatives": {
+   "2": 2893
+  },
+  "records": 2893,
+  "sensitive": 0
+ },
+ "calendar": {
+  "raw": {
+   "coldSignal": {
+    "mae": 0.0038310449829101565,
+    "max": 0.22114299999999998,
+    "different": 4088
+   },
+   "heatSignal": {
+    "mae": 0.001146263275146485,
+    "max": 0.180764,
+    "different": 4757
+   },
+   "humiditySignal": {
+    "mae": 0.016034238220214835,
+    "max": 0.326696,
+    "different": 29902
+   },
+   "drynessSignal": {
+    "mae": 0.00799302020263672,
+    "max": 0.25355599999999995,
+    "different": 30325
+   },
+   "climateExposureSignal": {
+    "mae": 0.00305592376708984,
+    "max": 0.1557550000000001,
+    "different": 24240
+   },
+   "seasonalityStrength": {
+    "mae": 0.0023020814819335973,
+    "max": 0.16112500000000007,
+    "different": 18013
+   },
+   "annualSwingStrength": {
+    "mae": 0.0022203404541015622,
+    "max": 0.174856,
+    "different": 19648
+   },
+   "environmentalCycleClarity": {
+    "mae": 0.003386714843750002,
+    "max": 0.133625,
+    "different": 25387
+   }
+  },
+  "before": {
+   "coldSignal": {
+    "mae": 0.0038310449829101565,
+    "max": 0.22114299999999998,
+    "different": 4088
+   },
+   "heatSignal": {
+    "mae": 0.001146263275146485,
+    "max": 0.180764,
+    "different": 4757
+   },
+   "humiditySignal": {
+    "mae": 0.017408063476562492,
+    "max": 0.376426,
+    "different": 27053
+   },
+   "drynessSignal": {
+    "mae": 0.007679490600585939,
+    "max": 0.121332,
+    "different": 30325
+   },
+   "climateExposureSignal": {
+    "mae": 0.002976630340576169,
+    "max": 0.16022800000000004,
+    "different": 24344
+   },
+   "seasonalityStrength": {
+    "mae": 0.002134049804687501,
+    "max": 0.08052500000000001,
+    "different": 18013
+   },
+   "annualSwingStrength": {
+    "mae": 0.002112296936035156,
+    "max": 0.09090799999999999,
+    "different": 19639
+   },
+   "environmentalCycleClarity": {
+    "mae": 0.0031670671997070326,
+    "max": 0.101527,
+    "different": 25387
+   }
+  },
+  "value": {
+   "coldSignal": {
+    "mae": 0.0038310449829101565,
+    "max": 0.22114299999999998,
+    "different": 4088
+   },
+   "heatSignal": {
+    "mae": 0.001146263275146485,
+    "max": 0.180764,
+    "different": 4757
+   },
+   "humiditySignal": {
+    "mae": 0.017408063476562492,
+    "max": 0.376426,
+    "different": 27053
+   },
+   "drynessSignal": {
+    "mae": 0.007679490600585939,
+    "max": 0.121332,
+    "different": 30325
+   },
+   "climateExposureSignal": {
+    "mae": 0.002976630340576169,
+    "max": 0.16022800000000004,
+    "different": 24344
+   },
+   "seasonalityStrength": {
+    "mae": 0.0026334190063476565,
+    "max": 0.08161100000000002,
+    "different": 19678
+   },
+   "annualSwingStrength": {
+    "mae": 0.002595169555664064,
+    "max": 0.08407700000000001,
+    "different": 24007
+   },
+   "environmentalCycleClarity": {
+    "mae": 0.020437373779296872,
+    "max": 0.16049,
+    "different": 23784
+   }
+  }
+ },
+ "control": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d"
+}

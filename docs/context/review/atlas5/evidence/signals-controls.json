@@ -1,0 +1,126 @@
+{
+ "transitions": 20160,
+ "edge": [
+  [
+   {
+    "h": 0.15999999,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0,
+    "drynessSignal": 0.583811,
+    "climateExposureSignal": 0.150595,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   },
+   {
+    "h": 0.16,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0,
+    "drynessSignal": 0.583811,
+    "climateExposureSignal": 0.150595,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   }
+  ],
+  [
+   {
+    "h": 0.33999999000000003,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0,
+    "drynessSignal": 0.480548,
+    "climateExposureSignal": 0.128379,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   },
+   {
+    "h": 0.34,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0,
+    "drynessSignal": 0.480548,
+    "climateExposureSignal": 0.128379,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   }
+  ],
+  [
+   {
+    "h": 0.51999999,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0.095114,
+    "drynessSignal": 0.374853,
+    "climateExposureSignal": 0.121856,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   },
+   {
+    "h": 0.52,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0.095114,
+    "drynessSignal": 0.374853,
+    "climateExposureSignal": 0.121856,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   }
+  ],
+  [
+   {
+    "h": 0.7199999899999999,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0.461678,
+    "drynessSignal": 0.246193,
+    "climateExposureSignal": 0.157274,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   },
+   {
+    "h": 0.72,
+    "coldSignal": 0,
+    "heatSignal": 0,
+    "humiditySignal": 0.461678,
+    "drynessSignal": 0.246193,
+    "climateExposureSignal": 0.157274,
+    "seasonalityStrength": 0.162417,
+    "annualSwingStrength": 0.101602,
+    "environmentalCycleClarity": 0.27438
+   }
+  ]
+ ],
+ "invalid": 28,
+ "rejectedSources": 5,
+ "aligned": {
+  "coldSignal": 0,
+  "heatSignal": 0,
+  "humiditySignal": 0.461678,
+  "drynessSignal": 0.246193,
+  "climateExposureSignal": 0.157274,
+  "seasonalityStrength": 0.162417,
+  "annualSwingStrength": 0.101602,
+  "environmentalCycleClarity": 0.27438
+ },
+ "shifted": {
+  "coldSignal": 0,
+  "heatSignal": 0,
+  "humiditySignal": 0.461678,
+  "drynessSignal": 0.246193,
+  "climateExposureSignal": 0.157274,
+  "seasonalityStrength": 0.158744,
+  "annualSwingStrength": 0.099926,
+  "environmentalCycleClarity": 0.098922
+ },
+ "restored": true,
+ "pressure": "coarseClimateContrastCalibration",
+ "timing": "coarseSeasonalityCycleReadabilityCalibration"
+}

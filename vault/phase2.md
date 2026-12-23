@@ -1,5 +1,7 @@
 # phase2
 
+[[climate|Atlas-5]] · В `docs/context/review/atlas5/` использовать `measure5.py:evaluate` для адресов и `signals5.cjs:project` для передачи. `observed5.cjs:createObservedOwner` — изолированное чтение. [Измерения](../docs/context/review/atlas5/OWNER_PLAN.md).
+
 [[climate|Atlas-4]] · В `docs/context/review/atlas4/` начинать с `assay4.py:packet` и `probe`, `owners4.cjs` связывает типы, `contract4.cjs:active` сверяет с публичными моделями. Строгий вход 0/8. Источники и пропуски в [OWNERS.md](../docs/context/review/atlas4/OWNERS.md), целостность в `verify4.py:verify`.
 
 [[water_cycle|Atlas-3]] · Лаборатория `docs/context/review/atlas3/`. `intake.py` проверяет подачу. `regions.cjs` связывает области. `observations.cjs` и `observations.owners.cjs` вызывают владельцев и проверяют строгий отказ. [Интерпретация](../docs/context/review/atlas3/INTERPRETATION.md).
