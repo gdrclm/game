@@ -1,5 +1,7 @@
 # geology
 
+Случаи A/20995 и B/20930 — [карты, с. 5](../docs/context/review/atlas4/atlas.pdf). Следующая проверка — материальные координаты жёсткого переноса.
+
 [[water_cycle|Atlas-4]] · `docs/context/review/atlas4/` · `seeds.py` и `core.cjs` дают исходные данные для произвольного uint32. `crust.py` → `processes.py` · перенос, питание и берег. [Проверка](../docs/context/review/atlas4/CHECKPOINT.md).
 - `docs/context/review/atlas4/kinship.py` · split, submarine, discharge и mountain_systems. Регрессия 20995 в `check_identity.py`. Отделять перенос растровых средних от деформации.
 

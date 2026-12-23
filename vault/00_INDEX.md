@@ -1,5 +1,7 @@
 # Paths · карта проекта
 
+Phase 2 · [Активный журнал](../docs/context/review/atlas5/CHECKPOINT.md) → [[climate]] → [[water_cycle]] → [[phase2]]. [Сравнение Atlas-4](../docs/context/FOUNDATION_ATLAS_4.md).
+
 Открой папку vault как хранилище. Пути указаны от корня репозитория.
 Актуальные решения и контракты собраны в `docs/context/CONTEXT_MAP.md`.
 

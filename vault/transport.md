@@ -1,5 +1,7 @@
 # transport
 
+[Сводка](../docs/context/FOUNDATION_ATLAS_4.md) · условная сеть с. 9, 13 [атласа](../docs/context/review/atlas4/atlas.pdf). Данные связей в `docs/context/review/atlas4/evidence/extent.json` и по каждому корню в `*-route-proof.json`.
+
 Измеренные маршруты, проходы, доступность побережья и стратегические связи.
 
 [[00_INDEX]] · [[islands]] · [[macro]]

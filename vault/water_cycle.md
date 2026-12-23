@@ -1,5 +1,7 @@
 # 06-A2-L / M · причинный водный цикл
 
+[Совместная сверка](../docs/context/review/atlas4/README.md) · `docs/context/review/atlas4/check.sh`, `verify4.py:verify` и `atlas4.py:render`. [План следующего опыта](../docs/context/review/atlas5/PLAN.md).
+
 Физический доступ к потоку и озеру измеряет `docs/context/review/atlas4/fresh4.py`, границы водосбора — `terrain4.py` и `curved4.py:lambert`. Проверки потока и интерпретации в [[phase2]].
 
 [Atlas-4](../docs/context/review/atlas4/CHECKPOINT.md) · `docs/context/review/atlas4/simulation.py:run` получает проверенные источники [[geology]] без старого мира. `hydro4.py:integrate` связывает девять запасов, Basins и [[climate]]. `proof4.py:prove` сверяет подписи, события и поток W. `roundoff.py:compare` воспроизводит отказ сумм тепла. [Пределы измерений](../docs/context/review/atlas4/ATMOSPHERE.md).
