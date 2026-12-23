@@ -1,0 +1,29 @@
+[
+ {
+  "seed": 1168653571,
+  "snapshot": "8984f6dfb49c7dec6b6be99d19d600349d4dd02eee9b988e779a5b3740d60811",
+  "source": "76800e32988142158381f1035f64ae243fdf395040fba3ddba04a602938d1b5d",
+  "end": "ee84107b9f7f10eee4f28cd3fa5e95a9ac252f3f98df828b8803a9d49d9d3b18",
+  "unchangedPhysical": true,
+  "steps": 20,
+  "equalKeys": 45,
+  "rounding": {
+   "temperature": 2.842170943040401e-14
+  },
+  "invalid": 3
+ },
+ {
+  "seed": 2027808484,
+  "snapshot": "7d4301af9411e7254e6d1d21ef997ba8e3d673a59306d3094a1a4cff6e4c5812",
+  "source": "30d26ca4c708619d6c698c2179bc5d1a8eabbea2af2d6bd1f6f8d0a43445f8e2",
+  "end": "91785bd5ec234ebfd059c175925e86cbf98d2d521ea5f40d447b4f7a9b985301",
+  "unchangedPhysical": true,
+  "steps": 20,
+  "equalKeys": 44,
+  "rounding": {
+   "activeSeconds": 5.820766091346741e-11,
+   "temperature": 2.842170943040401e-14
+  },
+  "invalid": 3
+ }
+]

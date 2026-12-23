@@ -1,5 +1,7 @@
 # climate
 
+[Atlas-5](../docs/context/review/atlas5/PLAN.md) · `docs/context/review/atlas5/calendar5.py:weights` и `Schedule.step` вычисляют календарь при неизменном давлении. `checks5.py:restore_span` возвращает исходное состояние. Переход к [[water_cycle]].
+
 Связь с [[phase2]] в Atlas-4 — `docs/context/review/atlas4/bands4.py` и `bands4.cjs`. Обратные скачки при смене имени проверяет `contract4.cjs`. Влажность, дефицит и шторм имеют разные опоры.
 
 [[water_cycle|Atlas-4]] · `docs/context/review/atlas4/exchange4.py` — profile, Overturn, Snow и Clock. `climate_controls.py:checks` — локальные профили и отрицательные контроли. `proof4.py:events` независимо восстанавливает превышения из битовых рядов. Временной артефакт подтверждён, см. `phaseclock.py:restore`, `window` и [сравнение](../docs/context/review/atlas4/evidence/phaseclock.json). Наблюдение не даёт частоты штормов.
