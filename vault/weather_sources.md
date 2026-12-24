@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Границы переноса](../docs/context/review/phase2-lab/ATMOSPHERIC_SUPPORT.md) · `docs/context/review/phase2-lab/column_support.py:layers,survey` считает диапазон массы пара. `precipitation.py:world` проверяет пространственную концентрацию и баланс.
+
 [W2](../docs/context/review/phase2-lab/REANALYSIS.md) · `docs/context/review/phase2-lab/arco.py:field` и `ice.py:centres` → `blocks.py:make` → `wind2.py:evaluate,coherence`. W1 в `wind_analogues.py`. Оба метода исключены из экспорта. [[phase2]]
 
 [Постановка и разделение](../docs/context/review/phase2-lab/WEATHER.md) · [[climate]] · [[phase2]] · [[water_cycle]]

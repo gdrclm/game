@@ -1,0 +1,78 @@
+{
+ "lab": {
+  "bits": [
+   "open",
+   "otherBody",
+   "otherMainland",
+   "nearestGroup",
+   "localGroup",
+   "dryCore",
+   "coreToCore",
+   "toMainlandCore"
+  ],
+  "detached": [
+   [
+    255,
+    123,
+    99,
+    99,
+    255
+   ],
+   [
+    33,
+    33,
+    99,
+    99,
+    33
+   ],
+   [
+    31,
+    123,
+    99,
+    99,
+    255
+   ],
+   [
+    33,
+    0,
+    99,
+    99,
+    33
+   ],
+   [
+    33,
+    0,
+    99,
+    99,
+    33
+   ],
+   [
+    255,
+    123,
+    0,
+    33,
+    255
+   ],
+   [
+    255,
+    123,
+    99,
+    99,
+    255
+   ]
+  ],
+  "invalid": 7
+ },
+ "seed": 2027808484,
+ "negative": [
+  "ledger",
+  "groups",
+  "origin",
+  "seconds",
+  "signals",
+  "contacts",
+  "link",
+  "root"
+ ],
+ "restored": "91d355f66a453c6f446c61f661cb75f8f9fe57e9867f75892d152567580db128"
+}

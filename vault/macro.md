@@ -1,5 +1,7 @@
 # macro
 
+[Доступ по времени](../docs/context/review/phase2-lab/COAST_ACCESS.md) · `docs/context/review/phase2-lab/approach_run.py:calculate` → `approach.cpp:approach` → `approach_verify.py:inspect`. Высадка, иное тело и конкретная линия хранятся отдельно.
+
 [Берега](../docs/context/review/phase2-lab/SHORES.md) · `docs/context/review/phase2-lab/shore_source.py:measured` → `shores.py:Mesh.distance,clusters` → `shore_join.py:ports,verify_ports,shape` → `locality.py:analysis`. Различать географию, пересечение A/B, доступ и роль. [[phase2]]
 
 Сборка Phase 1, ограничения, пакет географии и его проверка.

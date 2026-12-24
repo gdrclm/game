@@ -1,0 +1,842 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "ledger": "6fccc46132b07724cf1551161a952603a0c55187847b89209cc5355c4560b6de",
+  "record": "2ff3477298e87433cc8afed791f22623634ec44b177aa4484d90b8d3fca6fa20",
+  "seconds": 12018.54714064915,
+  "steps": 2588,
+  "checks": 9,
+  "ports": 23263,
+  "macro": 2907,
+  "shorelines": 182,
+  "coastEver": {
+   "open": 182,
+   "otherBody": 101,
+   "otherMainland": 75,
+   "nearestGroup": 92,
+   "localGroup": 70,
+   "dryCore": 182,
+   "coreToCore": 101,
+   "toMainlandCore": 75
+  },
+  "counts": {
+   "open": {
+    "steps": 50882151,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169869314.00309122
+   },
+   "otherBody": {
+    "steps": 44041903,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147033246.49149925
+   },
+   "otherMainland": {
+    "steps": 42955371,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143405875.36321485
+   },
+   "nearestGroup": {
+    "steps": 31910303,
+    "ever": 14143,
+    "always": 10120,
+    "hours": 106532078.02163833
+   },
+   "localGroup": {
+    "steps": 28734943,
+    "ever": 12783,
+    "always": 9064,
+    "hours": 95931185.28593509
+   },
+   "dryCore": {
+    "steps": 50882151,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169869314.00309122
+   },
+   "coreToCore": {
+    "steps": 44041903,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147033246.49149925
+   },
+   "toMainlandCore": {
+    "steps": 42955371,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143405875.36321485
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 6840248,
+    "ever": 4000,
+    "always": 2192,
+    "hours": 22836067.511591963
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "ledger": "b3e58e16d5f89b7700bec36ca0424c8d3b4c6e38578a5e950c7f3dd3ffcfcebd",
+  "record": "cf70a0300655e761addfc51e025be778e4c2e7906ad4062763960d30a47a9edf",
+  "seconds": 10368.0,
+  "steps": 3000,
+  "checks": 9,
+  "ports": 20704,
+  "macro": 2588,
+  "shorelines": 189,
+  "coastEver": {
+   "open": 189,
+   "otherBody": 184,
+   "otherMainland": 179,
+   "nearestGroup": 172,
+   "localGroup": 110,
+   "dryCore": 189,
+   "coreToCore": 184,
+   "toMainlandCore": 179
+  },
+  "counts": {
+   "open": {
+    "steps": 53183472,
+    "ever": 20704,
+    "always": 14176,
+    "hours": 153168399.35999998
+   },
+   "otherBody": {
+    "steps": 52623008,
+    "ever": 20544,
+    "always": 13936,
+    "hours": 151554263.04
+   },
+   "otherMainland": {
+    "steps": 52382272,
+    "ever": 20464,
+    "always": 13856,
+    "hours": 150860943.35999998
+   },
+   "nearestGroup": {
+    "steps": 37381984,
+    "ever": 15200,
+    "always": 9432,
+    "hours": 107660113.92
+   },
+   "localGroup": {
+    "steps": 29977440,
+    "ever": 12384,
+    "always": 7384,
+    "hours": 86335027.2
+   },
+   "dryCore": {
+    "steps": 53183472,
+    "ever": 20704,
+    "always": 14176,
+    "hours": 153168399.35999998
+   },
+   "coreToCore": {
+    "steps": 52623008,
+    "ever": 20544,
+    "always": 13936,
+    "hours": 151554263.04
+   },
+   "toMainlandCore": {
+    "steps": 52382272,
+    "ever": 20464,
+    "always": 13856,
+    "hours": 150860943.35999998
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 560464,
+    "ever": 392,
+    "always": 160,
+    "hours": 1614136.3199999998
+   }
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "ledger": "9ce450afc1060ddf6a5cbeda1b2b80e504d33af8c55269339f1c41351acfe25f",
+  "record": "a69d62017e19a22484f773e55cb5ad64cafd470e0dbd3c004270dda8d85950d6",
+  "seconds": 11605.970149253732,
+  "steps": 2680,
+  "checks": 8,
+  "ports": 16208,
+  "macro": 2026,
+  "shorelines": 44,
+  "coastEver": {
+   "open": 44,
+   "otherBody": 44,
+   "otherMainland": 44,
+   "nearestGroup": 35,
+   "localGroup": 13,
+   "dryCore": 44,
+   "coreToCore": 44,
+   "toMainlandCore": 44
+  },
+  "counts": {
+   "open": {
+    "steps": 37270928,
+    "ever": 16208,
+    "always": 11176,
+    "hours": 120157021.6119403
+   },
+   "otherBody": {
+    "steps": 37258016,
+    "ever": 16208,
+    "always": 11176,
+    "hours": 120115394.86567163
+   },
+   "otherMainland": {
+    "steps": 37258016,
+    "ever": 16208,
+    "always": 11176,
+    "hours": 120115394.86567163
+   },
+   "nearestGroup": {
+    "steps": 17420624,
+    "ever": 7376,
+    "always": 5440,
+    "hours": 56162011.70149254
+   },
+   "localGroup": {
+    "steps": 11329424,
+    "ever": 4960,
+    "always": 3344,
+    "hours": 36524710.20895522
+   },
+   "dryCore": {
+    "steps": 37270928,
+    "ever": 16208,
+    "always": 11176,
+    "hours": 120157021.6119403
+   },
+   "coreToCore": {
+    "steps": 37258016,
+    "ever": 16208,
+    "always": 11176,
+    "hours": 120115394.86567163
+   },
+   "toMainlandCore": {
+    "steps": 37258016,
+    "ever": 16208,
+    "always": 11176,
+    "hours": 120115394.86567163
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 12912,
+    "ever": 360,
+    "always": 0,
+    "hours": 41626.746268656716
+   }
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "ledger": "5d0a7ac29840b9e216c81433686f23f6826f850265037dea8eb1d7927c3e628c",
+  "record": "d58583def6862e0a10b3486eaebbb284b767b9c9e98cfce00da1c9087666327a",
+  "seconds": 11799.69650986343,
+  "steps": 2636,
+  "checks": 9,
+  "ports": 21856,
+  "macro": 2732,
+  "shorelines": 132,
+  "coastEver": {
+   "open": 132,
+   "otherBody": 120,
+   "otherMainland": 120,
+   "nearestGroup": 101,
+   "localGroup": 61,
+   "dryCore": 132,
+   "coreToCore": 120,
+   "toMainlandCore": 120
+  },
+  "counts": {
+   "open": {
+    "steps": 47580608,
+    "ever": 21856,
+    "always": 13664,
+    "hours": 155954648.37632778
+   },
+   "otherBody": {
+    "steps": 45855456,
+    "ever": 21120,
+    "always": 13120,
+    "hours": 150300128.92261004
+   },
+   "otherMainland": {
+    "steps": 45854784,
+    "ever": 21120,
+    "always": 13120,
+    "hours": 150297926.31259486
+   },
+   "nearestGroup": {
+    "steps": 25647152,
+    "ever": 12080,
+    "always": 7040,
+    "hours": 84063502.76176025
+   },
+   "localGroup": {
+    "steps": 23365224,
+    "ever": 10752,
+    "always": 6664,
+    "hours": 76584042.24582702
+   },
+   "dryCore": {
+    "steps": 47580608,
+    "ever": 21856,
+    "always": 13664,
+    "hours": 155954648.37632778
+   },
+   "coreToCore": {
+    "steps": 45855456,
+    "ever": 21120,
+    "always": 13120,
+    "hours": 150300128.92261004
+   },
+   "toMainlandCore": {
+    "steps": 45854784,
+    "ever": 21120,
+    "always": 13120,
+    "hours": 150297926.31259486
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 1725152,
+    "ever": 1368,
+    "always": 544,
+    "hours": 5654519.453717755
+   }
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "ledger": "b9001681ec3a8c0749d7dd29cb7ad84a64a430e00391a7bf1bee0e229abfb27d",
+  "record": "85515cef65687c5ae8574ffee0b867ee9832fa1504cb928b1b6db229a3905d82",
+  "seconds": 11889.908256880733,
+  "steps": 2616,
+  "checks": 9,
+  "ports": 15296,
+  "macro": 1912,
+  "shorelines": 49,
+  "coastEver": {
+   "open": 49,
+   "otherBody": 46,
+   "otherMainland": 46,
+   "nearestGroup": 40,
+   "localGroup": 15,
+   "dryCore": 49,
+   "coreToCore": 46,
+   "toMainlandCore": 46
+  },
+  "counts": {
+   "open": {
+    "steps": 33774768,
+    "ever": 15296,
+    "always": 10136,
+    "hours": 111549692.4770642
+   },
+   "otherBody": {
+    "steps": 33497744,
+    "ever": 15200,
+    "always": 10016,
+    "hours": 110634750.82568806
+   },
+   "otherMainland": {
+    "steps": 33497744,
+    "ever": 15200,
+    "always": 10016,
+    "hours": 110634750.82568806
+   },
+   "nearestGroup": {
+    "steps": 16586080,
+    "ever": 7552,
+    "always": 4960,
+    "hours": 54779713.76146789
+   },
+   "localGroup": {
+    "steps": 12844656,
+    "ever": 5648,
+    "always": 4048,
+    "hours": 42422717.06422018
+   },
+   "dryCore": {
+    "steps": 33774768,
+    "ever": 15296,
+    "always": 10136,
+    "hours": 111549692.4770642
+   },
+   "coreToCore": {
+    "steps": 33497744,
+    "ever": 15200,
+    "always": 10016,
+    "hours": 110634750.82568806
+   },
+   "toMainlandCore": {
+    "steps": 33497744,
+    "ever": 15200,
+    "always": 10016,
+    "hours": 110634750.82568806
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 277024,
+    "ever": 352,
+    "always": 96,
+    "hours": 914941.6513761467
+   }
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "ledger": "824a8a5fb545598051e066846af311b3450fd0be6af8ccf827d79177d3a7e084",
+  "record": "c98fe8bba32d4048edc7a561b3977bbebd2772ae5b0cdc584808fb8b5587e301",
+  "seconds": 12000.0,
+  "steps": 2592,
+  "checks": 9,
+  "ports": 18000,
+  "macro": 2250,
+  "shorelines": 105,
+  "coastEver": {
+   "open": 105,
+   "otherBody": 96,
+   "otherMainland": 96,
+   "nearestGroup": 88,
+   "localGroup": 39,
+   "dryCore": 105,
+   "coreToCore": 96,
+   "toMainlandCore": 96
+  },
+  "counts": {
+   "open": {
+    "steps": 39181568,
+    "ever": 18000,
+    "always": 11824,
+    "hours": 130605226.66666667
+   },
+   "otherBody": {
+    "steps": 38433552,
+    "ever": 17712,
+    "always": 11520,
+    "hours": 128111840.0
+   },
+   "otherMainland": {
+    "steps": 38433520,
+    "ever": 17712,
+    "always": 11520,
+    "hours": 128111733.33333334
+   },
+   "nearestGroup": {
+    "steps": 23947008,
+    "ever": 11536,
+    "always": 6656,
+    "hours": 79823360.0
+   },
+   "localGroup": {
+    "steps": 17405344,
+    "ever": 8912,
+    "always": 4272,
+    "hours": 58017813.333333336
+   },
+   "dryCore": {
+    "steps": 39181568,
+    "ever": 18000,
+    "always": 11824,
+    "hours": 130605226.66666667
+   },
+   "coreToCore": {
+    "steps": 38433552,
+    "ever": 17712,
+    "always": 11520,
+    "hours": 128111840.0
+   },
+   "toMainlandCore": {
+    "steps": 38433520,
+    "ever": 17712,
+    "always": 11520,
+    "hours": 128111733.33333334
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 748016,
+    "ever": 464,
+    "always": 224,
+    "hours": 2493386.666666667
+   }
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "ledger": "06349f4d99571dc37d4dbb8db33fcc4dd3854b089fb799f6141edd62e58bd814",
+  "record": "7d5b8ef61733833f9750e3fe0f15c4babd163c9e2f01b42f56a70e603a948fe6",
+  "seconds": 10272.126816380449,
+  "steps": 3028,
+  "checks": 9,
+  "ports": 16064,
+  "macro": 2008,
+  "shorelines": 53,
+  "coastEver": {
+   "open": 53,
+   "otherBody": 52,
+   "otherMainland": 52,
+   "nearestGroup": 39,
+   "localGroup": 17,
+   "dryCore": 53,
+   "coreToCore": 52,
+   "toMainlandCore": 52
+  },
+  "counts": {
+   "open": {
+    "steps": 42909696,
+    "ever": 16064,
+    "always": 11952,
+    "hours": 122437177.49009247
+   },
+   "otherBody": {
+    "steps": 42775344,
+    "ever": 16032,
+    "always": 11920,
+    "hours": 122053821.71730515
+   },
+   "otherMainland": {
+    "steps": 42775344,
+    "ever": 16032,
+    "always": 11920,
+    "hours": 122053821.71730515
+   },
+   "nearestGroup": {
+    "steps": 13705608,
+    "ever": 5296,
+    "always": 3736,
+    "hours": 39107150.96433289
+   },
+   "localGroup": {
+    "steps": 9304736,
+    "ever": 3200,
+    "always": 2912,
+    "hours": 26549841.162483487
+   },
+   "dryCore": {
+    "steps": 42909696,
+    "ever": 16064,
+    "always": 11952,
+    "hours": 122437177.49009247
+   },
+   "coreToCore": {
+    "steps": 42775344,
+    "ever": 16032,
+    "always": 11920,
+    "hours": 122053821.71730515
+   },
+   "toMainlandCore": {
+    "steps": 42775344,
+    "ever": 16032,
+    "always": 11920,
+    "hours": 122053821.71730515
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 134352,
+    "ever": 728,
+    "always": 32,
+    "hours": 383355.77278731833
+   }
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "ledger": "e2046a7fa3de56a8477e16ebc1d532325f7fa70d3db49287666c0f5599c9006c",
+  "record": "ae744e1453ae53ad5b1b351b75bfff161ce480ac4fc7fe53d07823525984f225",
+  "seconds": 10845.188284518828,
+  "steps": 2868,
+  "checks": 9,
+  "ports": 23440,
+  "macro": 2930,
+  "shorelines": 364,
+  "coastEver": {
+   "open": 364,
+   "otherBody": 363,
+   "otherMainland": 350,
+   "nearestGroup": 350,
+   "localGroup": 213,
+   "dryCore": 364,
+   "coreToCore": 363,
+   "toMainlandCore": 350
+  },
+  "counts": {
+   "open": {
+    "steps": 58000248,
+    "ever": 23440,
+    "always": 16600,
+    "hours": 174728780.58577406
+   },
+   "otherBody": {
+    "steps": 57903384,
+    "ever": 23408,
+    "always": 16568,
+    "hours": 174436972.71966526
+   },
+   "otherMainland": {
+    "steps": 48833120,
+    "ever": 20064,
+    "always": 13648,
+    "hours": 147112328.0334728
+   },
+   "nearestGroup": {
+    "steps": 47531160,
+    "ever": 19872,
+    "always": 12952,
+    "hours": 143190105.43933055
+   },
+   "localGroup": {
+    "steps": 36209576,
+    "ever": 15312,
+    "always": 9720,
+    "hours": 109083241.50627615
+   },
+   "dryCore": {
+    "steps": 58000248,
+    "ever": 23440,
+    "always": 16600,
+    "hours": 174728780.58577406
+   },
+   "coreToCore": {
+    "steps": 57903384,
+    "ever": 23408,
+    "always": 16568,
+    "hours": 174436972.71966526
+   },
+   "toMainlandCore": {
+    "steps": 48833120,
+    "ever": 20064,
+    "always": 13648,
+    "hours": 147112328.0334728
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 96864,
+    "ever": 200,
+    "always": 32,
+    "hours": 291807.8661087866
+   }
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "ledger": "29b02e7c8d42381310711ded465699200789bae725bb793419b828552edd1f6b",
+  "record": "010734ddf27e2c4aa237dae5b5a012c4f1443ebb92ed1cd5f1adc077a929a12e",
+  "seconds": 11520.0,
+  "steps": 2700,
+  "checks": 9,
+  "ports": 20208,
+  "macro": 2526,
+  "shorelines": 88,
+  "coastEver": {
+   "open": 88,
+   "otherBody": 88,
+   "otherMainland": 88,
+   "nearestGroup": 67,
+   "localGroup": 31,
+   "dryCore": 88,
+   "coreToCore": 88,
+   "toMainlandCore": 88
+  },
+  "counts": {
+   "open": {
+    "steps": 46267000,
+    "ever": 20208,
+    "always": 13400,
+    "hours": 148054400.0
+   },
+   "otherBody": {
+    "steps": 45981128,
+    "ever": 20208,
+    "always": 13128,
+    "hours": 147139609.6
+   },
+   "otherMainland": {
+    "steps": 45107296,
+    "ever": 20208,
+    "always": 12592,
+    "hours": 144343347.20000002
+   },
+   "nearestGroup": {
+    "steps": 9590928,
+    "ever": 4256,
+    "always": 2624,
+    "hours": 30690969.6
+   },
+   "localGroup": {
+    "steps": 7096144,
+    "ever": 3072,
+    "always": 2000,
+    "hours": 22707660.8
+   },
+   "dryCore": {
+    "steps": 46267000,
+    "ever": 20208,
+    "always": 13400,
+    "hours": 148054400.0
+   },
+   "coreToCore": {
+    "steps": 45981128,
+    "ever": 20208,
+    "always": 13128,
+    "hours": 147139609.6
+   },
+   "toMainlandCore": {
+    "steps": 45107296,
+    "ever": 20208,
+    "always": 12592,
+    "hours": 144343347.20000002
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 285872,
+    "ever": 1360,
+    "always": 0,
+    "hours": 914790.4
+   }
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "ledger": "d98b4d979d57fe2b3d1957251db5ef717d850d63ae28ea2db42d07d9ff901635",
+  "record": "e02352bdb35fe984c1e3d3818c9c548d6dadec6aa3d7fd8989e4821cf84e84dc",
+  "seconds": 10550.881953867029,
+  "steps": 2948,
+  "checks": 9,
+  "ports": 18560,
+  "macro": 2320,
+  "shorelines": 174,
+  "coastEver": {
+   "open": 174,
+   "otherBody": 174,
+   "otherMainland": 171,
+   "nearestGroup": 167,
+   "localGroup": 83,
+   "dryCore": 174,
+   "coreToCore": 174,
+   "toMainlandCore": 171
+  },
+  "counts": {
+   "open": {
+    "steps": 45420912,
+    "ever": 18560,
+    "always": 11824,
+    "hours": 133119633.54138398
+   },
+   "otherBody": {
+    "steps": 45349248,
+    "ever": 18560,
+    "always": 11760,
+    "hours": 132909600.65128902
+   },
+   "otherMainland": {
+    "steps": 45254912,
+    "ever": 18528,
+    "always": 11728,
+    "hours": 132633120.65128902
+   },
+   "nearestGroup": {
+    "steps": 34348264,
+    "ever": 13792,
+    "always": 9080,
+    "hours": 100667910.7734057
+   },
+   "localGroup": {
+    "steps": 26525448,
+    "ever": 10832,
+    "always": 6776,
+    "hours": 77740797.39484397
+   },
+   "dryCore": {
+    "steps": 45420912,
+    "ever": 18560,
+    "always": 11824,
+    "hours": 133119633.54138398
+   },
+   "coreToCore": {
+    "steps": 45349248,
+    "ever": 18560,
+    "always": 11760,
+    "hours": 132909600.65128902
+   },
+   "toMainlandCore": {
+    "steps": 45254912,
+    "ever": 18528,
+    "always": 11728,
+    "hours": 132633120.65128902
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 71664,
+    "ever": 344,
+    "always": 0,
+    "hours": 210032.89009497964
+   }
+  }
+ }
+]
