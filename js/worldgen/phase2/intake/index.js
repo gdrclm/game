@@ -651,6 +651,27 @@
         });
     }
 
+    function validateSourceReport(root, path, issues) {
+        // Each caller reports absent root keys with its own contract code.
+        if (!hasOwn(root, 'validationReport')) return;
+        const report = root.validationReport;
+        const location = `${path}.validationReport`;
+        const owner = game.systems.worldgenMacro;
+        if (report?.isValid === false) {
+            addIssue(issues, 'error', 'failed_macro_validation_report', `${location}.isValid`,
+                'Phase 1 reports failure. Phase 2 intake must stop.');
+        } else if (typeof owner?.validateMacroReportForDownstream !== 'function'
+            || typeof owner.validateValidationReport !== 'function') {
+            addIssue(issues, 'error', 'missing_macro_report_validator', location,
+                'Phase 2 intake requires the Phase 1 validation owner.');
+        } else {
+            const validation = owner.validateMacroReportForDownstream(report);
+            if (!validation.isValid) {
+                addIssue(issues, 'error', 'invalid_validation_report', location, validation.errors.join(' '));
+            }
+        }
+    }
+
     function validatePhase2MacroGeographyPackageIntake(input) {
         const macroGeographyPackage = resolveMacroGeographyPackage(input);
         const issues = [];
@@ -731,25 +752,7 @@
             }
         }
 
-        if (hasOwn(macroGeographyPackage, 'validationReport')) {
-            if (!isPlainObject(macroGeographyPackage.validationReport)) {
-                addIssue(
-                    issues,
-                    'error',
-                    'invalid_validation_report',
-                    'macroGeographyPackage.validationReport',
-                    'MacroGeographyPackage.validationReport must be an object.'
-                );
-            } else if (macroGeographyPackage.validationReport.isValid === false) {
-                addIssue(
-                    issues,
-                    'error',
-                    'failed_macro_validation_report',
-                    'macroGeographyPackage.validationReport.isValid',
-                    'MacroGeographyPackage.validationReport reports failure; Phase 2 intake must stop.'
-                );
-            }
-        }
+        validateSourceReport(macroGeographyPackage, 'macroGeographyPackage', issues);
 
         REQUIRED_RECORD_COLLECTION_KEYS.forEach((recordKey) => {
             const path = `macroGeographyPackage.${recordKey}`;
@@ -1089,6 +1092,7 @@
                     );
                 }
             });
+            validateSourceReport(bundleCandidate.rootSupport, 'phase2InputBundle.rootSupport', issues);
             const { replenishmentReference, reliefWaterAccess } = bundleCandidate.rootSupport;
             if (replenishmentReference !== undefined && (!Number.isFinite(replenishmentReference)
                 || replenishmentReference < 0 || !isPlainObject(reliefWaterAccess)

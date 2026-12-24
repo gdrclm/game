@@ -1,0 +1,26 @@
+[
+ {
+  "seed": 2027808484,
+  "generationVersion": "worldgen-v1-causal-streams",
+  "bytes": 2978273,
+  "hash": "6e33b54d300f416b2850b5c5dc7fb94c2ad7c933e5f4a11b6858834cff964b27",
+  "phases": [
+   "c7c3154fd668143f6274f53ad9f17277454ea93d7c1ee7fdf004a9f21bf84497",
+   "0538e8d64ed302e55d4ea436af585c3ad66f73d00e138a228f89ca56aa4d96e8",
+   "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921"
+  ],
+  "strictReplay": true
+ },
+ {
+  "seed": 3224355349,
+  "generationVersion": "worldgen-v1-legacy",
+  "bytes": 5888946,
+  "hash": "ef9e02f4fe48a4e34332252beda1ec597f4fba71de65dbc648a54764751e996a",
+  "phases": [
+   "7e11f6c5d0e4fe525eb462dfb7ff314af2705740aaa11116cc33104e56fee55b",
+   "e2bcad15cb8c0e5903a16239a652b135cb3d6deadd99f4b239bbc915c10e0df6",
+   "fd1d11f9c1e99b6995ab089ab5cf18b893326a99db160f099e6376e79a55abd3"
+  ],
+  "strictReplay": true
+ }
+]

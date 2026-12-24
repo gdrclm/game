@@ -1,0 +1,1572 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "clock": "3c99633441446e65d7706770bb64f1df4e3e89626a93c833b8ed8980315ae29e",
+  "states": 649,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24722,
+    "active": 13605,
+    "localCondensation": 17480,
+    "evaporation": 31600,
+    "saturation": {
+     "low": 0.2861592994368006,
+     "mean": 0.78797897726808,
+     "median": 0.8228927619017905,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 524.41386070834,
+     "mean": 948.0301456873588,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 24314,
+    "possible": 18509,
+    "active": 10609,
+    "localCondensation": 13724,
+    "evaporation": 24314,
+    "saturation": {
+     "low": 0.2861592994368006,
+     "mean": 0.7783390221443814,
+     "median": 0.8233791401827937,
+     "peak": 0.9837033538371468
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.393353073524,
+     "median": 1013.1713301755804,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9050259932549154,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 8454,
+    "possible": 6213,
+    "active": 2996,
+    "localCondensation": 3756,
+    "evaporation": 7286,
+    "saturation": {
+     "low": 0.32225203210033515,
+     "mean": 0.8157038257276975,
+     "median": 0.820962201719103,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 524.41386070834,
+     "mean": 760.0432726820093,
+     "median": 757.4638245893083,
+     "peak": 1013.9752240502492
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9069919564703106,
+     "median": 3.920000000000001,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 7521,
+    "possible": 5037,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 7521,
+    "saturation": {
+     "low": 0.2861592994368006,
+     "mean": 0.6309227542974554,
+     "median": 0.633480615693016,
+     "peak": 0.9047180154881954
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.5336482608702,
+     "median": 1013.6592788251194,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8858276824890314,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 5585,
+    "possible": 3103,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 5585,
+    "saturation": {
+     "low": 0.2861592994368006,
+     "mean": 0.6402741377721888,
+     "median": 0.6443224008100074,
+     "peak": 0.9047180154881954
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.5552483887444,
+     "median": 1014.1562937884341,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8692752014324086,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 13415,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.979987894193703,
+    "mean": -0.15754897430761003,
+    "median": -0.23351884172939946,
+    "peak": 3.9799941921233186
+   },
+   "after": {
+    "low": -5.218751741521373,
+    "mean": -0.1767535293918485,
+    "median": -0.08161980219145647,
+    "peak": 5.270299811253248
+   },
+   "faces": 65536,
+   "reversed": 8026,
+   "reversedTransportShare": 0.01840436071948657,
+   "projectedChange": 0.6194337767745133,
+   "grossSeam": 1335261098222.1372,
+   "divergence": 1.139478604355672e-14
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "clock": "47c47606c12503722992f9ef2fc486f00e7fe2296b3a8f173237d936d0289381",
+  "states": 752,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24704,
+    "active": 14716,
+    "localCondensation": 19162,
+    "evaporation": 31295,
+    "saturation": {
+     "low": 0.21520827409806115,
+     "mean": 0.7936447502572901,
+     "median": 0.8404352665309819,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 519.9878425220653,
+     "mean": 951.1719681923555,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 25582,
+    "possible": 19632,
+    "active": 12148,
+    "localCondensation": 15856,
+    "evaporation": 25582,
+    "saturation": {
+     "low": 0.21520827409806115,
+     "mean": 0.7870747837061549,
+     "median": 0.8430282782837124,
+     "peak": 0.9839771773436321
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.458602472354,
+     "median": 1013.284812148846,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9061637870377615,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 7186,
+    "possible": 5072,
+    "active": 2568,
+    "localCondensation": 3306,
+    "evaporation": 5713,
+    "saturation": {
+     "low": 0.265428543551238,
+     "mean": 0.8170336848956347,
+     "median": 0.8314214392554029,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 519.9878425220653,
+     "mean": 729.4329369996306,
+     "median": 725.6610960577297,
+     "peak": 1012.8677224953342
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9032883384358485,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 7076,
+    "possible": 4841,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 7076,
+    "saturation": {
+     "low": 0.21520827409806115,
+     "mean": 0.6210753898359203,
+     "median": 0.6205402850463568,
+     "peak": 0.9052450934647921
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.5740383119457,
+     "median": 1013.6023726250197,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8958959864330134,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 5131,
+    "possible": 2912,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 5131,
+    "saturation": {
+     "low": 0.21520827409806115,
+     "mean": 0.6307310401846785,
+     "median": 0.6265509737745388,
+     "peak": 0.9052450934647921
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.6620565516916,
+     "median": 1014.2858490740892,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8828988501266815,
+     "median": 3.9800000000000004,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 12166,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.979974633041256,
+    "mean": -0.17462534832977045,
+    "median": -0.23237800618608728,
+    "peak": 3.9799911335272875
+   },
+   "after": {
+    "low": -5.226038813948091,
+    "mean": -0.17806851540511884,
+    "median": -0.0946494936174088,
+    "peak": 5.512812234882995
+   },
+   "faces": 65536,
+   "reversed": 7855,
+   "reversedTransportShare": 0.018911693948011662,
+   "projectedChange": 0.6126412161531122,
+   "grossSeam": 1368188018396.122,
+   "divergence": 3.273308157026279e-15
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "clock": "ee6e8989e0ae8e34995bfa74cf70a3dc6e2af8e818f3f868256906e521e87124",
+  "states": 672,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24707,
+    "active": 15313,
+    "localCondensation": 20092,
+    "evaporation": 31952,
+    "saturation": {
+     "low": 0.29076730624724667,
+     "mean": 0.8181160275740081,
+     "median": 0.8579082275117065,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 576.4837999149972,
+     "mean": 955.5223495011586,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 25019,
+    "possible": 19314,
+    "active": 12364,
+    "localCondensation": 16494,
+    "evaporation": 25019,
+    "saturation": {
+     "low": 0.29076730624724667,
+     "mean": 0.8109145155019011,
+     "median": 0.8615246600472133,
+     "peak": 0.9848019593212778
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.409930868495,
+     "median": 1013.1914038498345,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9068069067508695,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 7749,
+    "possible": 5393,
+    "active": 2949,
+    "localCondensation": 3598,
+    "evaporation": 6933,
+    "saturation": {
+     "low": 0.36783626070809705,
+     "mean": 0.8413673671703489,
+     "median": 0.8457457204682706,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 576.4837999149972,
+     "mean": 768.6221819660711,
+     "median": 762.0479615905471,
+     "peak": 1014.4797632980906
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9014208284940004,
+     "median": 3.979999999999999,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 6032,
+    "possible": 4350,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 6032,
+    "saturation": {
+     "low": 0.3208830032987263,
+     "mean": 0.6428004704063095,
+     "median": 0.6469240342583211,
+     "peak": 0.9051028476577253
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.6349835594606,
+     "median": 1013.6775694618248,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.8983534482758624,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 4217,
+    "possible": 2535,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 4217,
+    "saturation": {
+     "low": 0.3208830032987263,
+     "mean": 0.6486444280006711,
+     "median": 0.6508631537247517,
+     "peak": 0.9051028476577253
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.7335241965094,
+     "median": 1014.3892158659222,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.8840711406212955,
+     "median": 3.9800000000000004,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 12613,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.9799778490981192,
+    "mean": -0.1590318835451218,
+    "median": -0.23259003057486766,
+    "peak": 3.9799943719969435
+   },
+   "after": {
+    "low": -6.03024208064373,
+    "mean": -0.18169268364788546,
+    "median": -0.07664922896175783,
+    "peak": 5.321306631372214
+   },
+   "faces": 65536,
+   "reversed": 7788,
+   "reversedTransportShare": 0.018358360798795253,
+   "projectedChange": 0.6164451791166945,
+   "grossSeam": 1338865253203.8367,
+   "divergence": 7.282609028468788e-15
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "clock": "c1638cde59577f6a7f131b49524477b56c5ce022d2827797882c17ffec8fdde9",
+  "states": 661,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24719,
+    "active": 13812,
+    "localCondensation": 17415,
+    "evaporation": 31318,
+    "saturation": {
+     "low": 0.25456578984975664,
+     "mean": 0.7908847825416979,
+     "median": 0.8233944154646069,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 534.2879027080093,
+     "mean": 941.8835067174698,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 23811,
+    "possible": 18600,
+    "active": 10463,
+    "localCondensation": 13190,
+    "evaporation": 23811,
+    "saturation": {
+     "low": 0.25456578984975664,
+     "mean": 0.7753091451139508,
+     "median": 0.8187872006874769,
+     "peak": 0.9841096067490874
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4684644380332,
+     "median": 1013.3023591383138,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.909539792532864,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 8957,
+    "possible": 6119,
+    "active": 3349,
+    "localCondensation": 4225,
+    "evaporation": 7507,
+    "saturation": {
+     "low": 0.3746957376772959,
+     "mean": 0.8322905548753016,
+     "median": 0.8341114045838449,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 534.2879027080093,
+     "mean": 751.5843632225121,
+     "median": 747.0013950761721,
+     "peak": 1012.5717128390406
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.8948822150273537,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 7496,
+    "possible": 5257,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 7496,
+    "saturation": {
+     "low": 0.3149724148483187,
+     "mean": 0.6382132055595363,
+     "median": 0.6401160283436937,
+     "peak": 0.9066042859673109
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.6650350527577,
+     "median": 1013.6781019444412,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.908239327641409,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 5386,
+    "possible": 3148,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 5386,
+    "saturation": {
+     "low": 0.3149724148483187,
+     "mean": 0.6487786977701505,
+     "median": 0.652352645161482,
+     "peak": 0.9066042859673109
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.7762792581253,
+     "median": 1014.3747800546108,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.899053471964353,
+     "median": 3.9800000000000004,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 13892,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.979966313066999,
+    "mean": -0.17330238519722038,
+    "median": -0.26564727816784406,
+    "peak": 3.979997747330956
+   },
+   "after": {
+    "low": -5.570298583674703,
+    "mean": -0.15919970717550921,
+    "median": -0.11401116822166457,
+    "peak": 5.403090317549055
+   },
+   "faces": 65536,
+   "reversed": 7836,
+   "reversedTransportShare": 0.01894886472455692,
+   "projectedChange": 0.6178542157897866,
+   "grossSeam": 1329369110886.7212,
+   "divergence": 4.692461670952132e-15
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "clock": "1d660211027977052ac1f9ea2d961c49da672fc2f432bec50b725eeb6ff0382f",
+  "states": 656,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24689,
+    "active": 16376,
+    "localCondensation": 21620,
+    "evaporation": 31387,
+    "saturation": {
+     "low": 0.24652192966512837,
+     "mean": 0.8278257364023569,
+     "median": 0.8949646977137469,
+     "peak": 1.0000000000000002
+    },
+    "pressureHpa": {
+     "low": 516.3722927668907,
+     "mean": 959.334287154755,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 26320,
+    "possible": 20248,
+    "active": 13854,
+    "localCondensation": 18480,
+    "evaporation": 26320,
+    "saturation": {
+     "low": 0.24652192966512837,
+     "mean": 0.8276495464484367,
+     "median": 0.9042432548822485,
+     "peak": 0.9836335508569926
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4476780002761,
+     "median": 1013.2381512642407,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9050368541033444,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 6448,
+    "possible": 4441,
+    "active": 2522,
+    "localCondensation": 3140,
+    "evaporation": 5067,
+    "saturation": {
+     "low": 0.37428147027431935,
+     "mean": 0.8285449236832475,
+     "median": 0.8327563458930962,
+     "peak": 1.0000000000000002
+    },
+    "pressureHpa": {
+     "low": 516.3722927668907,
+     "mean": 738.4496024379254,
+     "median": 737.9222201750878,
+     "peak": 1012.4927762444313
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.907559243176179,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 5342,
+    "possible": 3872,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 5342,
+    "saturation": {
+     "low": 0.24652192966512837,
+     "mean": 0.6229823228561998,
+     "median": 0.6276994261754669,
+     "peak": 0.943285298214928
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.5203992615739,
+     "median": 1013.3842048018723,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8976102583302135,
+     "median": 3.9799999999999995,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 3433,
+    "possible": 1976,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 3433,
+    "saturation": {
+     "low": 0.24652192966512837,
+     "mean": 0.6248119294421736,
+     "median": 0.6239665470325811,
+     "peak": 0.943285298214928
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.6280209318239,
+     "median": 1014.2269437907648,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.879924264491699,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 11377,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.9799616198869665,
+    "mean": -0.17574583659462711,
+    "median": -0.2933797022038573,
+    "peak": 3.9799978599532144
+   },
+   "after": {
+    "low": -5.666491778107763,
+    "mean": -0.17314330121048563,
+    "median": -0.07994896277102995,
+    "peak": 5.530750848709772
+   },
+   "faces": 65536,
+   "reversed": 7858,
+   "reversedTransportShare": 0.01855593042766652,
+   "projectedChange": 0.6055624837672853,
+   "grossSeam": 1379567141543.7832,
+   "divergence": 2.8437726455828104e-15
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "clock": "e7d0e896ef46d33aa1d571156a3fe8edcf4eefcff0394f5d83d5c5ca25b6f521",
+  "states": 650,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24546,
+    "active": 15143,
+    "localCondensation": 19163,
+    "evaporation": 30858,
+    "saturation": {
+     "low": 0.210962093129019,
+     "mean": 0.8004197675981815,
+     "median": 0.8568788814532992,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 497.55550100726464,
+     "mean": 946.9641149317845,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.980000000000002
+    }
+   },
+   "sea": {
+    "addresses": 25319,
+    "possible": 19988,
+    "active": 12873,
+    "localCondensation": 15982,
+    "evaporation": 25319,
+    "saturation": {
+     "low": 0.210962093129019,
+     "mean": 0.7966488821392763,
+     "median": 0.8658807015780815,
+     "peak": 0.9799265767113043
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4919985374777,
+     "median": 1013.2705663536698,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.911268691496505,
+     "median": 3.9200000000000004,
+     "peak": 3.980000000000002
+    }
+   },
+   "land": {
+    "addresses": 7449,
+    "possible": 4558,
+    "active": 2270,
+    "localCondensation": 3181,
+    "evaporation": 5539,
+    "saturation": {
+     "low": 0.31195188177750716,
+     "mean": 0.813236930832712,
+     "median": 0.8218332124844071,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 497.55550100726464,
+     "mean": 720.8371871545598,
+     "median": 717.3966466211756,
+     "peak": 1014.5029544246693
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.8860383944153587,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 6804,
+    "possible": 4381,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 6804,
+    "saturation": {
+     "low": 0.25389116838581366,
+     "mean": 0.618842607540194,
+     "median": 0.6221468331840909,
+     "peak": 0.8999999410943293
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4603385103851,
+     "median": 1013.5200642216241,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8902613168724285,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 4911,
+    "possible": 2500,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 4911,
+    "saturation": {
+     "low": 0.25821588131741985,
+     "mean": 0.6287846174621906,
+     "median": 0.6309975371847022,
+     "peak": 0.8999999410943293
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4526293552032,
+     "median": 1013.9534333007628,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8735956017104467,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 12355,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.979862122258205,
+    "mean": -0.16834587770525705,
+    "median": -0.24663422402311955,
+    "peak": 3.9799970876697106
+   },
+   "after": {
+    "low": -5.491192736116285,
+    "mean": -0.19169969454394717,
+    "median": -0.1042540740080907,
+    "peak": 5.643603356928662
+   },
+   "faces": 65536,
+   "reversed": 7597,
+   "reversedTransportShare": 0.01863246963341103,
+   "projectedChange": 0.6220928220290386,
+   "grossSeam": 1318753989907.417,
+   "divergence": 6.778604654006145e-15
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "clock": "78721b2bf9e3d89fb349eb5a8ee8260e2ea696d4d995b52a083a9571f7c1ba3a",
+  "states": 759,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24392,
+    "active": 13758,
+    "localCondensation": 19474,
+    "evaporation": 31451,
+    "saturation": {
+     "low": 0.24151812295659236,
+     "mean": 0.8020304237293254,
+     "median": 0.8498629355993307,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 526.1368991961731,
+     "mean": 940.787287520679,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.980000000000002
+    }
+   },
+   "sea": {
+    "addresses": 24538,
+    "possible": 18233,
+    "active": 10796,
+    "localCondensation": 15839,
+    "evaporation": 24538,
+    "saturation": {
+     "low": 0.24151812295659236,
+     "mean": 0.7990189330459646,
+     "median": 0.8570503315833513,
+     "peak": 0.9820744300599201
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.3711137523035,
+     "median": 1013.156196246463,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.899731436954928,
+     "median": 3.9200000000000004,
+     "peak": 3.980000000000002
+    }
+   },
+   "land": {
+    "addresses": 8230,
+    "possible": 6159,
+    "active": 2962,
+    "localCondensation": 3635,
+    "evaporation": 6913,
+    "saturation": {
+     "low": 0.32614205129138374,
+     "mean": 0.8110092765104081,
+     "median": 0.8203404103878851,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 526.1368991961731,
+     "mean": 724.3763606590022,
+     "median": 721.8640416016729,
+     "peak": 1012.5881404575089
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.9228313487241806,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 5676,
+    "possible": 4333,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 5676,
+    "saturation": {
+     "low": 0.247915647418397,
+     "mean": 0.6225337708518233,
+     "median": 0.6262828364289872,
+     "peak": 0.9083549580631143
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.7230634983082,
+     "median": 1013.6336353335065,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.925175828047922,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 3690,
+    "possible": 2355,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 3690,
+    "saturation": {
+     "low": 0.247915647418397,
+     "mean": 0.6382300543344369,
+     "median": 0.6439245085340073,
+     "peak": 0.9083549580631143
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.9109531124443,
+     "median": 1014.3892158659222,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.92259566395664,
+     "median": 3.9800000000000004,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 13208,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.979986375067472,
+    "mean": -0.15716123093367101,
+    "median": -0.2719494300750759,
+    "peak": 3.9799997993328944
+   },
+   "after": {
+    "low": -5.482913291948716,
+    "mean": -0.16576257966619304,
+    "median": -0.08569942827602937,
+    "peak": 6.117493952545639
+   },
+   "faces": 65536,
+   "reversed": 7500,
+   "reversedTransportShare": 0.018337194252441343,
+   "projectedChange": 0.5907981126069187,
+   "grossSeam": 1341997068398.7207,
+   "divergence": 4.064372687196553e-16
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "clock": "f82075ce5e668076b72c9ac130ac6e5af4f0728610051546a5b254a513d59c3a",
+  "states": 719,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24648,
+    "active": 16562,
+    "localCondensation": 21231,
+    "evaporation": 31087,
+    "saturation": {
+     "low": 0.2229126833420727,
+     "mean": 0.8169661960604795,
+     "median": 0.8809775755033382,
+     "peak": 1.0000000000000002
+    },
+    "pressureHpa": {
+     "low": 529.1774858193858,
+     "mean": 960.0892498343284,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 26906,
+    "possible": 20886,
+    "active": 14690,
+    "localCondensation": 18600,
+    "evaporation": 26906,
+    "saturation": {
+     "low": 0.2229126833420727,
+     "mean": 0.8170775562183884,
+     "median": 0.8916359080065414,
+     "peak": 0.9856150702918771
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4967360557098,
+     "median": 1013.3625767642673,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9112407641418274,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 5862,
+    "possible": 3762,
+    "active": 1872,
+    "localCondensation": 2631,
+    "evaporation": 4181,
+    "saturation": {
+     "low": 0.28960622588907503,
+     "mean": 0.8164550639539125,
+     "median": 0.822179842261973,
+     "peak": 1.0000000000000002
+    },
+    "pressureHpa": {
+     "low": 529.1774858193858,
+     "mean": 714.9541723398743,
+     "median": 697.5566251763453,
+     "peak": 1014.4034772399459
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.8793360627772095,
+     "median": 3.92,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 5881,
+    "possible": 3971,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 5881,
+    "saturation": {
+     "low": 0.25638096809693345,
+     "mean": 0.6099952346077072,
+     "median": 0.6109550006545305,
+     "peak": 0.9282414920558599
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.5980742612273,
+     "median": 1013.6099987618346,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.8957231763305566,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   },
+   "lost": {
+    "addresses": 4189,
+    "possible": 2293,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 4189,
+    "saturation": {
+     "low": 0.25638096809693345,
+     "mean": 0.6244933070228474,
+     "median": 0.6244027212000041,
+     "peak": 0.9282414920558599
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.639015230187,
+     "median": 1014.2004614081305,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.8804196705657676,
+     "median": 3.9800000000000004,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 10834,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.979941571101357,
+    "mean": -0.1585341631895712,
+    "median": -0.20317104625994847,
+    "peak": 3.9799939135132436
+   },
+   "after": {
+    "low": -5.695608032651591,
+    "mean": -0.18293037693812894,
+    "median": -0.09562334331898648,
+    "peak": 5.9815743778295145
+   },
+   "faces": 65536,
+   "reversed": 7479,
+   "reversedTransportShare": 0.0177741387265991,
+   "projectedChange": 0.5983464159593306,
+   "grossSeam": 1348042110944.1802,
+   "divergence": 2.658343477554692e-15
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "clock": "0b9b5d4ea85b82aac358eb7d903b257a7e1025f803696b2002599e65d7ce7a01",
+  "states": 677,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24337,
+    "active": 12048,
+    "localCondensation": 16208,
+    "evaporation": 31480,
+    "saturation": {
+     "low": 0.245399873101758,
+     "mean": 0.7777476223281151,
+     "median": 0.7991189448066209,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 538.7592099079172,
+     "mean": 924.6536051637777,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.980000000000002
+    }
+   },
+   "sea": {
+    "addresses": 21962,
+    "possible": 16154,
+    "active": 8519,
+    "localCondensation": 11833,
+    "evaporation": 21962,
+    "saturation": {
+     "low": 0.245399873101758,
+     "mean": 0.7611984973325933,
+     "median": 0.7950341466911708,
+     "peak": 0.976539121087971
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.3043337384095,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.900179582915946,
+     "median": 3.9200000000000004,
+     "peak": 3.980000000000002
+    }
+   },
+   "land": {
+    "addresses": 10806,
+    "possible": 8183,
+    "active": 3529,
+    "localCondensation": 4375,
+    "evaporation": 9518,
+    "saturation": {
+     "low": 0.25284448938123666,
+     "mean": 0.8113818887682092,
+     "median": 0.8079876594724656,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 538.7592099079172,
+     "mean": 744.4808029283471,
+     "median": 744.358373000503,
+     "peak": 1013.9358349885061
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.916413844160652,
+     "median": 3.9799999999999995,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 7361,
+    "possible": 5380,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 7361,
+    "saturation": {
+     "low": 0.245399873101758,
+     "mean": 0.6268039400315407,
+     "median": 0.6353506435989481,
+     "peak": 0.9042903204640771
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.7457568950094,
+     "median": 1013.9166163721638,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9208838473033563,
+     "median": 3.98,
+     "peak": 3.980000000000002
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 15725,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.97996146767266,
+    "mean": -0.1799012622528129,
+    "median": -0.27980658801735403,
+    "peak": 3.9799967492721207
+   },
+   "after": {
+    "low": -5.356776763321429,
+    "mean": -0.16234637905794594,
+    "median": -0.0952338963296454,
+    "peak": 6.05475935302174
+   },
+   "faces": 65536,
+   "reversed": 8049,
+   "reversedTransportShare": 0.019948570140554348,
+   "projectedChange": 0.6188916631880728,
+   "grossSeam": 1306925107587.9136,
+   "divergence": 1.0398237419653115e-14
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "clock": "6e5879967a511da059b9990eac81b234840db4985ae1143603f4383948714fc4",
+  "states": 739,
+  "support": {
+   "surface": {
+    "addresses": 32768,
+    "possible": 24629,
+    "active": 15967,
+    "localCondensation": 19986,
+    "evaporation": 30850,
+    "saturation": {
+     "low": 0.2381967022473181,
+     "mean": 0.8095437295528876,
+     "median": 0.8680207245156679,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 513.3557802100221,
+     "mean": 956.6188429500733,
+     "median": 1013.0,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.9055332031250005,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "sea": {
+    "addresses": 26469,
+    "possible": 21053,
+    "active": 13997,
+    "localCondensation": 17164,
+    "evaporation": 26469,
+    "saturation": {
+     "low": 0.2381967022473181,
+     "mean": 0.8036535203736609,
+     "median": 0.8738939705550838,
+     "peak": 0.984999847002416
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.4920329669684,
+     "median": 1013.2810902614125,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.914176055007745,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "land": {
+    "addresses": 6299,
+    "possible": 3576,
+    "active": 1970,
+    "localCondensation": 2822,
+    "evaporation": 4381,
+    "saturation": {
+     "low": 0.3281968869194053,
+     "mean": 0.8342949514555624,
+     "median": 0.8428603519600921,
+     "peak": 1.0
+    },
+    "pressureHpa": {
+     "low": 513.3557802100221,
+     "mean": 717.6322630870477,
+     "median": 708.3157003728289,
+     "peak": 1014.1098997764184
+    },
+    "speed": {
+     "low": 3.5939999999999985,
+     "mean": 3.869215113510082,
+     "median": 3.9200000000000004,
+     "peak": 3.9800000000000018
+    }
+   },
+   "trace": {
+    "addresses": 6841,
+    "possible": 4633,
+    "active": 0,
+    "localCondensation": 0,
+    "evaporation": 6841,
+    "saturation": {
+     "low": 0.2381967022473181,
+     "mean": 0.6184775376246935,
+     "median": 0.6216259613819084,
+     "peak": 0.9019959463810305
+    },
+    "pressureHpa": {
+     "low": 1011.5,
+     "mean": 1013.5860616171142,
+     "median": 1013.6166485422311,
+     "peak": 1015.4996211476125
+    },
+    "speed": {
+     "low": 3.593999999999999,
+     "mean": 3.897895629293963,
+     "median": 3.98,
+     "peak": 3.9800000000000018
+    }
+   }
+  },
+  "pressureRangeHpa": 0.0,
+  "uniqueColumns": 11278,
+  "weather": {
+   "gale": 17.2,
+   "storm": 24.5,
+   "observedStormHours": 0.0,
+   "series": "static",
+   "modelledEvents": null
+  },
+  "flux": {
+   "before": {
+    "low": -3.9799129924181527,
+    "mean": -0.1483503216206404,
+    "median": -0.28516508163098314,
+    "peak": 3.9799976213817745
+   },
+   "after": {
+    "low": -6.025787031956607,
+    "mean": -0.16813551098372184,
+    "median": -0.0704693850925728,
+    "peak": 5.586921614758764
+   },
+   "faces": 65536,
+   "reversed": 7641,
+   "reversedTransportShare": 0.018455563372033048,
+   "projectedChange": 0.6385558078954185,
+   "grossSeam": 1337017868040.6846,
+   "divergence": 4.088887269290589e-15
+  }
+ }
+]

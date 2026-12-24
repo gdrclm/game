@@ -1103,6 +1103,28 @@
         });
     }
 
+    // A transferred report must be possible under the producer's own rules.
+    // Verifying the original measurements still requires strict source replay.
+    function validateMacroReportForDownstream(report) {
+        const validation = macro.validateValidationReport(report);
+        if (!validation.isValid) return validation;
+
+        const errors = [];
+        if (report.isValid !== true || report.failReasons.length || report.diagnostics.blockedDownstreamPhases.length) {
+            errors.push('Phase 1 did not clear the report for downstream processing.');
+        }
+        const values = SCORE_KEYS.map(key => report.scores[key]);
+        SCORE_KEYS.forEach(key => {
+            if (report.scores[key] < FAIL_THRESHOLD) {
+                errors.push(`Phase 1 score ${key} is below ${FAIL_THRESHOLD}.`);
+            }
+        });
+        if (computeMean(values, 0) < PASS_THRESHOLD) {
+            errors.push(`Phase 1 mean score is below ${PASS_THRESHOLD}.`);
+        }
+        return { ...validation, isValid: errors.length === 0, errors };
+    }
+
     function validateAndRebalanceMacroWorld(input = {}) {
         const dependencyAvailability = describeMacroValidationDependencyAvailability(input);
         const validationOutputs = buildValidationOutputs(input, dependencyAvailability);
@@ -1148,6 +1170,7 @@
         getMacroValidationAndRebalanceInputContract,
         getMacroValidationAndRebalanceOutputContract,
         describeMacroValidationDependencyAvailability,
+        validateMacroReportForDownstream,
         replayMacroValidation(input) {
             return buildValidationOutputs(input, describeMacroValidationDependencyAvailability(input));
         },

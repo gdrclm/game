@@ -1,0 +1,292 @@
+{
+ "baseline": "aa18dca5661bd3216809a8317a0d6dea54bd19cfe7e4fdd8fc12e12831ba7d9f",
+ "current": "c149dd6eec2d0605880e6dd3adc7ecbdd8eb5e76bc9bd3761dd624ab0adb3daf",
+ "controls": [
+  {
+   "seed": 2027808484,
+   "version": "worldgen-v1-causal-streams",
+   "stages": [
+    "intake",
+    "binding",
+    "pressure",
+    "recovery",
+    "rhythm",
+    "summaries",
+    "validation",
+    "rebalance",
+    "export"
+   ],
+   "counts": {
+    "continents": 2,
+    "seaRegions": 1,
+    "mountainSystems": 1,
+    "volcanicZones": 6,
+    "riverBasins": 3,
+    "climateBands": 97,
+    "reliefRegions": 5,
+    "archipelagoRegions": 1,
+    "coastalOpportunityMap": 8,
+    "chokepoints": 4,
+    "macroRoutes": 6,
+    "isolatedZones": 1,
+    "strategicRegions": 8
+   },
+   "indexed": 12,
+   "families": {
+    "structural": [
+     "phase2.structural.pressure_package_schema",
+     "phase2.structural.pressure_field_ranges",
+     "phase2.structural.pressure_determinism",
+     "phase2.structural.pressure_record_profiles",
+     "phase2.structural.rhythm_package_schema",
+     "phase2.structural.rhythm_field_ranges",
+     "phase2.structural.rhythm_determinism",
+     "phase2.structural.rhythm_record_profiles"
+    ],
+    "causal": [
+     "phase2.causal.root_truth_bundle_integrity",
+     "phase2.causal.binding_layer_integrity",
+     "phase2.causal.pressure_root_truth_correlation",
+     "phase2.causal.rhythm_root_truth_correlation",
+     "phase2.causal.pressure_record_binding_context",
+     "phase2.causal.pressure_regional_profile_binding",
+     "phase2.causal.rhythm_record_binding_context",
+     "phase2.causal.rhythm_regional_profile_binding",
+     "phase2.causal.pressure_rhythm_source_replay"
+    ],
+    "boundary": [
+     "phase2.boundary.pressure_climate_duplication",
+     "phase2.boundary.rhythm_climate_duplication",
+     "phase2.boundary.handoff_leakage",
+     "phase2.boundary.non_invention_rules"
+    ],
+    "distribution": [
+     "phase2.distribution.pressure_contrast",
+     "phase2.distribution.rhythm_contrast",
+     "phase2.distribution.relief_presence",
+     "phase2.distribution.pressure_rhythm_differentiation"
+    ],
+    "design": [
+     "phase2.design.tension_vs_relief",
+     "phase2.design.planning_differentiation",
+     "phase2.design.progression_usefulness",
+     "phase2.design.profile_readability"
+    ],
+    "gameplay": [
+     "phase2.gameplay.traversal_relevance",
+     "phase2.gameplay.survival_relevance",
+     "phase2.gameplay.hazard_relevance",
+     "phase2.gameplay.relief_relevance",
+     "phase2.gameplay.runtime_adapter_sufficiency"
+    ],
+    "summary": [
+     "phase2.summary.pressure_summary_correctness",
+     "phase2.summary.rhythm_summary_correctness",
+     "phase2.summary.record_bound_summary_presence"
+    ]
+   },
+   "phase2": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921",
+   "before": {
+    "validation": "pass",
+    "wronglyExported": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921"
+   },
+   "failures": {
+    "missing": [
+     "missing_required_root_support",
+     "missing_phase2_input_bundle_root_support"
+    ],
+    "empty": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "null": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "nonBoolean": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "onlyFlag": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "explicitFailure": [
+     "failed_macro_validation_report",
+     "failed_macro_validation_report"
+    ],
+    "missingScore": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "nonFinite": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "contradictory": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "blocked": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "corruptedAction": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "scoreBelow": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "meanBelow": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ]
+   },
+   "missingOwnerRejected": true,
+   "minimumAccepted": true
+  },
+  {
+   "seed": 3224355349,
+   "version": "worldgen-v1-legacy",
+   "stages": [
+    "intake",
+    "binding",
+    "pressure",
+    "recovery",
+    "rhythm",
+    "summaries",
+    "validation",
+    "rebalance",
+    "export"
+   ],
+   "counts": {
+    "continents": 2,
+    "seaRegions": 2,
+    "mountainSystems": 6,
+    "volcanicZones": 12,
+    "riverBasins": 6,
+    "climateBands": 172,
+    "reliefRegions": 5,
+    "archipelagoRegions": 1,
+    "coastalOpportunityMap": 9,
+    "chokepoints": 4,
+    "macroRoutes": 10,
+    "isolatedZones": 1,
+    "strategicRegions": 11
+   },
+   "indexed": 12,
+   "families": {
+    "structural": [
+     "phase2.structural.pressure_package_schema",
+     "phase2.structural.pressure_field_ranges",
+     "phase2.structural.pressure_determinism",
+     "phase2.structural.pressure_record_profiles",
+     "phase2.structural.rhythm_package_schema",
+     "phase2.structural.rhythm_field_ranges",
+     "phase2.structural.rhythm_determinism",
+     "phase2.structural.rhythm_record_profiles"
+    ],
+    "causal": [
+     "phase2.causal.root_truth_bundle_integrity",
+     "phase2.causal.binding_layer_integrity",
+     "phase2.causal.pressure_root_truth_correlation",
+     "phase2.causal.rhythm_root_truth_correlation",
+     "phase2.causal.pressure_record_binding_context",
+     "phase2.causal.pressure_regional_profile_binding",
+     "phase2.causal.rhythm_record_binding_context",
+     "phase2.causal.rhythm_regional_profile_binding",
+     "phase2.causal.pressure_rhythm_source_replay"
+    ],
+    "boundary": [
+     "phase2.boundary.pressure_climate_duplication",
+     "phase2.boundary.rhythm_climate_duplication",
+     "phase2.boundary.handoff_leakage",
+     "phase2.boundary.non_invention_rules"
+    ],
+    "distribution": [
+     "phase2.distribution.pressure_contrast",
+     "phase2.distribution.rhythm_contrast",
+     "phase2.distribution.relief_presence",
+     "phase2.distribution.pressure_rhythm_differentiation"
+    ],
+    "design": [
+     "phase2.design.tension_vs_relief",
+     "phase2.design.planning_differentiation",
+     "phase2.design.progression_usefulness",
+     "phase2.design.profile_readability"
+    ],
+    "gameplay": [
+     "phase2.gameplay.traversal_relevance",
+     "phase2.gameplay.survival_relevance",
+     "phase2.gameplay.hazard_relevance",
+     "phase2.gameplay.relief_relevance",
+     "phase2.gameplay.runtime_adapter_sufficiency"
+    ],
+    "summary": [
+     "phase2.summary.pressure_summary_correctness",
+     "phase2.summary.rhythm_summary_correctness",
+     "phase2.summary.record_bound_summary_presence"
+    ]
+   },
+   "phase2": "fd1d11f9c1e99b6995ab089ab5cf18b893326a99db160f099e6376e79a55abd3",
+   "failures": {
+    "missing": [
+     "missing_required_root_support",
+     "missing_phase2_input_bundle_root_support"
+    ],
+    "empty": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "null": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "nonBoolean": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "onlyFlag": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "explicitFailure": [
+     "failed_macro_validation_report",
+     "failed_macro_validation_report"
+    ],
+    "missingScore": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "nonFinite": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "contradictory": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "blocked": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "corruptedAction": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "scoreBelow": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ],
+    "meanBelow": [
+     "invalid_validation_report",
+     "invalid_validation_report"
+    ]
+   },
+   "missingOwnerRejected": true,
+   "minimumAccepted": true
+  }
+ ]
+}

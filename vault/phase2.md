@@ -1,5 +1,7 @@
 # phase2
 
+[Сквозной вход](../docs/context/review/phase2-lab/CHECKPOINT.md) · `js/worldgen/phase2/intake/index.js:validateSourceReport` → `worldgenMacro.validateMacroReportForDownstream`. `intake.cjs` сверяет 9 стадий, привязки и 7 семейств, `replay.cjs` сверяет байты двух миров. Экспериментальная география ещё не допущена.
+
 [Итог Atlas-5](../docs/context/FOUNDATION_ATLAS_5.md) · `wire5.py:expose` → `bridge5.cjs` проверяет 2D независимо от строгого запуска. `confirm5.py:verify` связывает измерения и проекции. Правила [B/B/B/B/B/B](../docs/context/PHASE_2_PERSISTENT_MANDATE.md).
 
 [Проверка водосборов](../docs/context/review/atlas5/SUPPLY.md) · `strict5.cjs:interpret` проверяет 11 публичных полей и строгий вход. `water5.cjs:createMeasuredOwner` отделяет время доступа, обмен, возобновление и изменчивость затопления. Источники в [[water_cycle]].

@@ -1,5 +1,7 @@
 # index.js
 
+`validateSourceReport` проверяет отчёт при приёме источника и `rootSupport`, с обязательным владельцем [[code/js/worldgen/macro/macro-validation-and-rebalance|Phase 1]].
+
 Код — `js/worldgen/phase2/intake/index.js`
 Раздел — [[phase2]]
 

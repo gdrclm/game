@@ -1,5 +1,7 @@
 # 06-A2-L / M · причинный водный цикл
 
+[Столбы и ветер](../docs/context/review/phase2-lab/CHECKPOINT.md) · `docs/context/review/phase2-lab/forcing.py:support` проверяет предел конвекции и поток на каждой грани без шага водного цикла. Не смешивать постоянный ветер, массовый расход и погоду.
+
 [Водосбор → Phase 2](../docs/context/review/atlas5/SUPPLY.md) · `supply5.py:hydrology` привязывает расход только у выхода. `verify_supply5.py:check_links` проверяет реальные устья и области по адресам. Потребитель в [[phase2]].
 
 [Граница наблюдения](../docs/context/review/atlas5/TRANSFER.md) · `reach5.py:time_counts` исключает из выводов о новой подпитке первый шаг. `replay5.py:recover` перепроверяет записанные файлы после остановки. Морская связь в [[transport]].

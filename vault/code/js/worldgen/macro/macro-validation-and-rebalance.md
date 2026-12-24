@@ -1,5 +1,7 @@
 # macro-validation-and-rebalance.js
 
+`worldgenMacro.validateMacroReportForDownstream(report)` проверяет контракт, блокировки и пороги производителя на входе [[phase2]]. Для проверки самого измерения нужен повторный расчёт.
+
 Код — `js/worldgen/macro/macro-validation-and-rebalance.js` · загрузка через `index.html`
 Раздел — [[macro]]
 
