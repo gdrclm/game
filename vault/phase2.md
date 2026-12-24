@@ -1,5 +1,7 @@
 # phase2
 
+[Проверка водосборов](../docs/context/review/atlas5/SUPPLY.md) · `strict5.cjs:interpret` проверяет 11 публичных полей и строгий вход. `water5.cjs:createMeasuredOwner` отделяет время доступа, обмен, возобновление и изменчивость затопления. Источники в [[water_cycle]].
+
 [[climate|Локальный ответ Atlas-5]] · `docs/context/review/atlas5/local5.py:inspect` сохраняет адреса и абсолютную величину повторения. `footprint5.py:compare` отделяет числовой эффект от перемены границ. [Результаты](../docs/context/review/atlas5/SCALE.md).
 
 [[climate|Atlas-5]] · В `docs/context/review/atlas5/` использовать `measure5.py:evaluate` для адресов и `signals5.cjs:project` для передачи. `observed5.cjs:createObservedOwner` — изолированное чтение. [Измерения](../docs/context/review/atlas5/OWNER_PLAN.md).

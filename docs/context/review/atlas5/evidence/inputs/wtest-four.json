@@ -1,0 +1,62 @@
+{
+ "interventions": {
+  "moved": [
+   [
+    "waterReliabilityInverse",
+    0.579806,
+    0.21886
+   ],
+   [
+    "waterStress",
+    0.423128,
+    0.078024
+   ],
+   [
+    "droughtPressure",
+    0.534033,
+    0.123737
+   ],
+   [
+    "floodInstability",
+    0,
+    0.430676
+   ]
+  ],
+  "restored": 4,
+  "independent": 6,
+  "corrupt": 18,
+  "missing": 27,
+  "unsupported": 3,
+  "thresholds": 4
+ },
+ "real": [
+  {
+   "seed": 1168653571,
+   "hash": "693abe5c47b8fc941ed8dba2cecb65d9f987f224c198326ab45b06123f7f5165",
+   "refs": 15238,
+   "reversed": 2402,
+   "negative": 5
+  },
+  {
+   "seed": 1541067307,
+   "hash": "de592bd7cb46617832d78bc7b886a460ce0b13ad1284a504aa0f38f8c3965879",
+   "refs": 15438,
+   "reversed": 2391,
+   "negative": 5
+  },
+  {
+   "seed": 2027109451,
+   "hash": "8e5378a0e500fb588618b3ce0c7711f0d8ff4527b475f7672de0888a15cc3933",
+   "refs": 18369,
+   "reversed": 2849,
+   "negative": 5
+  },
+  {
+   "seed": 2027808484,
+   "hash": "00bdd28559999a4d6947b0cee2b97d7c7432c6887d3f1626e95487c0dee2e7ab",
+   "refs": 18891,
+   "reversed": 2768,
+   "negative": 5
+  }
+ ]
+}

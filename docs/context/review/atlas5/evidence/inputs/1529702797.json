@@ -1,0 +1,86 @@
+[
+ {
+  "seed": 1529702797,
+  "version": "worldgen-v1-06a2m-atlas-5",
+  "mode": "cosine-1",
+  "id": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "origin": "db4e3b630bbe86d709b90b25156ea7be9496b134985b0caaa29845c4ecf6d8f0",
+  "clock": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "method": "cosine",
+   "steps": 737,
+   "seconds": 10550.881953867029,
+   "windAddresses": "0266c007c8d7dbd22b0546145a6a28b55513f6313658366e6676ee8385b27359",
+   "clock": "6e5879967a511da059b9990eac81b234840db4985ae1143603f4383948714fc4",
+   "seasonalMean": [
+    0.0,
+    0.5,
+    1.0,
+    0.5
+   ],
+   "peakChange": 0.0021313302314107663,
+   "columns": 11278
+  },
+  "events": {
+   "rain": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 7.62
+   },
+   "gale": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 17.2
+   },
+   "storm": {
+    "onsets": 0,
+    "seasonBoundaryOnsets": 0,
+    "hours": 0.0,
+    "maxHours": 0.0,
+    "left": 0,
+    "right": 0,
+    "threshold": 24.5
+   }
+  },
+  "negative": 14,
+  "replay": false,
+  "last": {
+   "year": 3,
+   "mean": 310.1035383511853,
+   "peak": 34801.31291765675,
+   "peakCell": 5863,
+   "peakRate": 5.59051521578444,
+   "maxWind": 3.9800000000000004,
+   "maxFallBound": 5.323431967409529,
+   "warmStormHours": 0.0,
+   "heavyCells": 0,
+   "snowMean": 121.76478866421299,
+   "snowfall": 49.35826891716292,
+   "melt": 8.123314441848786,
+   "sublimation": 1.543345081357513,
+   "wet": 7278,
+   "almostDry": 871,
+   "hash": "add596a38ae11fe53b16a9c9df1d8e3cc4508022ac70f24e0265d9a24df8e7f1"
+  },
+  "initial": "c41d1ed836a3c0c74b93804e689a69884749e18528a9505accde475ef9e010d0",
+  "worst": 5.568445827003876e-16,
+  "channel": 7.9824324927813e-10,
+  "maxCFL": 0.9998014110007662,
+  "dry": 0.11967573509205826,
+  "thermalRange": 29.999909148023562,
+  "mixedDays": 19210,
+  "snow": [
+   42.37830295170228,
+   82.07317927025647,
+   121.76478866421299
+  ]
+ }
+]
