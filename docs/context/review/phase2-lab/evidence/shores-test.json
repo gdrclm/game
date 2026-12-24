@@ -1,0 +1,33 @@
+{
+ "independent": "Floyd-Warshall",
+ "grouped": [
+  {
+   "id": "geo/5/a615eeaee21de5179de080de8c3052c8da901138406ba71c38c032845f7d54f4",
+   "sea": 5,
+   "members": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "geo/9/f25ed8cd5464710aff6e5d655a575ac273cb9c19d696e53fa13de05db97454ca",
+   "sea": 9,
+   "members": [
+    2,
+    4
+   ]
+  }
+ ],
+ "cut": {
+  "preserved": 5,
+  "lost": 1,
+  "gained": 0,
+  "changedSources": 1
+ },
+ "equalPeers": 6,
+ "duplicate": true,
+ "foreignSea": true,
+ "invalidKm": true,
+ "duplicateFamily": true
+}

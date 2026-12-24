@@ -1,5 +1,7 @@
 # Источники погоды
 
+[W2](../docs/context/review/phase2-lab/REANALYSIS.md) · `docs/context/review/phase2-lab/arco.py:field` и `ice.py:centres` → `blocks.py:make` → `wind2.py:evaluate,coherence`. W1 в `wind_analogues.py`. Оба метода исключены из экспорта. [[phase2]]
+
 [Постановка и разделение](../docs/context/review/phase2-lab/WEATHER.md) · [[climate]] · [[phase2]] · [[water_cycle]]
 
 ## Наблюдение

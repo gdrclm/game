@@ -1,5 +1,7 @@
 # phase2
 
+[География и погода](../docs/context/review/phase2-lab/CHECKPOINT.md) · `docs/context/review/phase2-lab/check.py:settled,weather` сверяет журнал с десятью исходными корнями, пути см. [[macro]], контроль ветра [[weather_sources]].
+
 [24 оси](../docs/context/review/phase2-lab/PROJECTION.md) · `docs/context/review/phase2-lab/projection.cjs:fromVerified` читает полный проверенный пакет. `projection-test.cjs:reversible` проверяет окно маршрута. Четыре оси неполны. Погодные ограничения см. [[weather_sources]].
 
 [Сквозной вход](../docs/context/review/phase2-lab/CHECKPOINT.md) · `js/worldgen/phase2/intake/index.js:validateSourceReport` → `worldgenMacro.validateMacroReportForDownstream`. `intake.cjs` сверяет 9 стадий, привязки и 7 семейств, `replay.cjs` сверяет байты двух миров. Экспериментальная география ещё не допущена.

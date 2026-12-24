@@ -1,0 +1,35 @@
+[
+ {
+  "year": 2019,
+  "openMaskCount": 4182,
+  "blocks": 150552,
+  "iceMissing": 11796480,
+  "iceCentresMissing": 0,
+  "centresIce": 24046,
+  "negativeRain": 233031,
+  "worstRainM": -2.2351745343485163e-08,
+  "negativeSumM": -0.0022733561316631997
+ },
+ {
+  "year": 2020,
+  "openMaskCount": 4182,
+  "blocks": 150552,
+  "iceMissing": 11796480,
+  "iceCentresMissing": 0,
+  "centresIce": 24507,
+  "negativeRain": 232255,
+  "worstRainM": -2.2351745343485163e-08,
+  "negativeSumM": -0.0023408449842193535
+ },
+ {
+  "year": 2021,
+  "openMaskCount": 4182,
+  "blocks": 150552,
+  "iceMissing": 11796480,
+  "iceCentresMissing": 0,
+  "centresIce": 25083,
+  "negativeRain": 211894,
+  "worstRainM": -2.2351745343485163e-08,
+  "negativeSumM": -0.001967150363678517
+ }
+]

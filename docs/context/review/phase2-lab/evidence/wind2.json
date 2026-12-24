@@ -1,0 +1,1340 @@
+{
+ "version": "phase2-lab-synoptic-2",
+ "root": 2027808484,
+ "seed": 1690824539,
+ "features": [
+  "temperatureK",
+  "vapourKgM2",
+  "pressurePa",
+  "vectorMps",
+  "sinLat",
+  "cosSeason",
+  "sinSeason"
+ ],
+ "training": 225288,
+ "k": 475,
+ "ranges": [
+  [
+   244.585444688797,
+   302.42547912597655
+  ],
+  [
+   1.7070932000875474,
+   64.21956804990768
+  ],
+  [
+   96871.35795898437,
+   102846.08488769531
+  ],
+  [
+   0.002961217555198508,
+   13.318961138968804
+  ],
+  [
+   -0.9637760657954398,
+   0.9996988186962042
+  ],
+  [
+   -1.0,
+   1.0
+  ],
+  [
+   -1.0,
+   1.0
+  ]
+ ],
+ "tests": {
+  "time": {
+   "total": 112644,
+   "inside": 112364,
+   "outside": {
+    "temperatureK": 1,
+    "vapourKgM2": 0,
+    "pressurePa": 279,
+    "vectorMps": 0,
+    "sinLat": 0,
+    "cosSeason": 0,
+    "sinSeason": 0
+   },
+   "areaFraction": 0.9987084842084767,
+   "all": {
+    "n": 112644,
+    "radiusMedian": 0.42237662979449975,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.11969831530906486,
+       "fraction": 0.008481889507886458,
+       "startsPerDay": 0.01841586474331197,
+       "completePerBlock": 0.17536226828224477,
+       "hoursPerComplete": 10.44936602571266,
+       "meanEventPeak": 18.564352841794538,
+       "meanBlockPeak": 11.921185311722695
+      },
+      "expected": {
+       "blockRate": 0.11628829551407167,
+       "fraction": 0.007798947739077464,
+       "startsPerDay": 0.017038967826400027,
+       "completePerBlock": 0.16235733877139366,
+       "hoursPerComplete": 10.5273692005457,
+       "meanEventPeak": 18.57227252003179,
+       "meanBlockPeak": 11.897369876268627
+      },
+      "draw": {
+       "blockRate": 0.11595464258573639,
+       "fraction": 0.007827059871008036,
+       "startsPerDay": 0.01711399158477895,
+       "completePerBlock": 0.163203789453295,
+       "hoursPerComplete": 10.489154576793306,
+       "meanEventPeak": 18.57133280507673,
+       "meanBlockPeak": 11.900974116732021
+      },
+      "brier": 0.06468632914944945,
+      "unconditional": 0.10539277680249919,
+      "blocks": 15684,
+      "missed": 57
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.00025850631906346194,
+       "fraction": 6.824149011762927e-06,
+       "startsPerDay": 2.2324324526656194e-05,
+       "completePerBlock": 0.000205962798043155,
+       "hoursPerComplete": 6.421230674988951,
+       "meanEventPeak": 25.105579066151677,
+       "meanBlockPeak": 11.921185311722695
+      },
+      "expected": {
+       "blockRate": 0.00013576771251877365,
+       "fraction": 4.088141378213501e-06,
+       "startsPerDay": 1.2906187557697627e-05,
+       "completePerBlock": 0.00011897165538229284,
+       "hoursPerComplete": 7.275374292875186,
+       "meanEventPeak": 25.317227378227876,
+       "meanBlockPeak": 11.897369876268627
+      },
+      "draw": {
+       "blockRate": 0.00011001102261474588,
+       "fraction": 3.410051835722625e-06,
+       "startsPerDay": 1.0823056273151543e-05,
+       "completePerBlock": 9.668708461804742e-05,
+       "hoursPerComplete": 7.4249938499411074,
+       "meanEventPeak": 25.15741917373369,
+       "meanBlockPeak": 11.900974116732021
+      },
+      "brier": 0.0002582323553461808,
+      "unconditional": 0.00025844271905789927,
+      "blocks": 41,
+      "missed": 22
+     }
+    }
+   },
+   "inRange": {
+    "n": 112364,
+    "radiusMedian": 0.42198575082798706,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.11953763576481886,
+       "fraction": 0.008474662301609334,
+       "startsPerDay": 0.01840107084206023,
+       "completePerBlock": 0.17521506448719906,
+       "hoursPerComplete": 10.447160207545744,
+       "meanEventPeak": 18.56421856821349,
+       "meanBlockPeak": 11.916681761509837
+      },
+      "expected": {
+       "blockRate": 0.11622977682575814,
+       "fraction": 0.007799762446413258,
+       "startsPerDay": 0.017038508043897508,
+       "completePerBlock": 0.16235143184419057,
+       "hoursPerComplete": 10.530802702893396,
+       "meanEventPeak": 18.57234107040952,
+       "meanBlockPeak": 11.89426409572166
+      },
+      "draw": {
+       "blockRate": 0.11587068386523787,
+       "fraction": 0.00782540110503183,
+       "startsPerDay": 0.017108677895209826,
+       "completePerBlock": 0.16314502125923158,
+       "hoursPerComplete": 10.493366188128537,
+       "meanEventPeak": 18.57137920321342,
+       "meanBlockPeak": 11.897730995196039
+      },
+      "brier": 0.06452993211912299,
+      "unconditional": 0.10526905102429654,
+      "blocks": 15618,
+      "missed": 57
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0002588406158062634,
+       "fraction": 6.832973905464901e-06,
+       "startsPerDay": 2.2353194029736584e-05,
+       "completePerBlock": 0.00020622914624219917,
+       "hoursPerComplete": 6.421230674988951,
+       "meanEventPeak": 25.105579066151673,
+       "meanBlockPeak": 11.916681761509837
+      },
+      "expected": {
+       "blockRate": 0.00013357887399181558,
+       "fraction": 4.0343178195822056e-06,
+       "startsPerDay": 1.2849232472523521e-05,
+       "completePerBlock": 0.00011912550785686322,
+       "hoursPerComplete": 7.275374292875185,
+       "meanEventPeak": 25.317227378227873,
+       "meanBlockPeak": 11.89426409572166
+      },
+      "draw": {
+       "blockRate": 0.00011015328732481407,
+       "fraction": 3.4144616668849573e-06,
+       "startsPerDay": 1.0837052497585741e-05,
+       "completePerBlock": 9.681211899854487e-05,
+       "hoursPerComplete": 7.424993849941108,
+       "meanEventPeak": 25.15741917373369,
+       "meanBlockPeak": 11.897730995196039
+      },
+      "brier": 0.0002585583068450297,
+      "unconditional": 0.00025877688093688166,
+      "blocks": 41,
+      "missed": 22
+     }
+    }
+   },
+   "half": {
+    "n": 112364,
+    "radiusMedian": 0.336275546853123,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.11953763576481886,
+       "fraction": 0.008474662301609334,
+       "startsPerDay": 0.01840107084206023,
+       "completePerBlock": 0.17521506448719906,
+       "hoursPerComplete": 10.447160207545744,
+       "meanEventPeak": 18.56421856821349,
+       "meanBlockPeak": 11.916681761509837
+      },
+      "expected": {
+       "blockRate": 0.11627539286785821,
+       "fraction": 0.007769976282212325,
+       "startsPerDay": 0.017004621695144315,
+       "completePerBlock": 0.16179825357399347,
+       "hoursPerComplete": 10.507887253839634,
+       "meanEventPeak": 18.567752678835543,
+       "meanBlockPeak": 11.896251802508317
+      },
+      "draw": {
+       "blockRate": 0.11619895578779298,
+       "fraction": 0.00772333475593725,
+       "startsPerDay": 0.01689934942722516,
+       "completePerBlock": 0.16064306961087046,
+       "hoursPerComplete": 10.491907355406694,
+       "meanEventPeak": 18.559652754361096,
+       "meanBlockPeak": 11.90256811775448
+      },
+      "brier": 0.06492742144177634,
+      "unconditional": 0.10526905102429654,
+      "blocks": 15618,
+      "missed": 138
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0002588406158062634,
+       "fraction": 6.832973905464901e-06,
+       "startsPerDay": 2.2353194029736584e-05,
+       "completePerBlock": 0.00020622914624219917,
+       "hoursPerComplete": 6.421230674988951,
+       "meanEventPeak": 25.105579066151673,
+       "meanBlockPeak": 11.916681761509837
+      },
+      "expected": {
+       "blockRate": 0.0001300416271167106,
+       "fraction": 4.185075376219513e-06,
+       "startsPerDay": 1.2366694896385222e-05,
+       "completePerBlock": 0.00011550016701051687,
+       "hoursPerComplete": 7.700848818715439,
+       "meanEventPeak": 25.461000116640353,
+       "meanBlockPeak": 11.896251802508317
+      },
+      "draw": {
+       "blockRate": 0.0001334034985207116,
+       "fraction": 4.866916566756693e-06,
+       "startsPerDay": 1.2297317317919415e-05,
+       "completePerBlock": 0.00011775801050843544,
+       "hoursPerComplete": 9.121987058969559,
+       "meanEventPeak": 25.60785263615302,
+       "meanBlockPeak": 11.90256811775448
+      },
+      "brier": 0.0002591956217627409,
+      "unconditional": 0.00025877688093688166,
+      "blocks": 41,
+      "missed": 28
+     }
+    }
+   },
+   "double": {
+    "n": 112364,
+    "radiusMedian": 0.5422740980361364,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.11953763576481886,
+       "fraction": 0.008474662301609334,
+       "startsPerDay": 0.01840107084206023,
+       "completePerBlock": 0.17521506448719906,
+       "hoursPerComplete": 10.447160207545744,
+       "meanEventPeak": 18.56421856821349,
+       "meanBlockPeak": 11.916681761509837
+      },
+      "expected": {
+       "blockRate": 0.11627459003084904,
+       "fraction": 0.007803627032189821,
+       "startsPerDay": 0.017049562390390124,
+       "completePerBlock": 0.16266316683827822,
+       "hoursPerComplete": 10.54334566532622,
+       "meanEventPeak": 18.573827646972948,
+       "meanBlockPeak": 11.892932403938518
+      },
+      "draw": {
+       "blockRate": 0.11614620082762385,
+       "fraction": 0.007812426946480123,
+       "startsPerDay": 0.0170059391700844,
+       "completePerBlock": 0.16169934766380412,
+       "hoursPerComplete": 10.566681295720848,
+       "meanEventPeak": 18.574416529642367,
+       "meanBlockPeak": 11.88996548289083
+      },
+      "brier": 0.06447550924537501,
+      "unconditional": 0.10526905102429654,
+      "blocks": 15618,
+      "missed": 21
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0002588406158062634,
+       "fraction": 6.832973905464901e-06,
+       "startsPerDay": 2.2353194029736584e-05,
+       "completePerBlock": 0.00020622914624219917,
+       "hoursPerComplete": 6.421230674988951,
+       "meanEventPeak": 25.105579066151673,
+       "meanBlockPeak": 11.916681761509837
+      },
+      "expected": {
+       "blockRate": 0.0001340203817795993,
+       "fraction": 3.912170938503658e-06,
+       "startsPerDay": 1.3051564158884714e-05,
+       "completePerBlock": 0.00012327435458115346,
+       "hoursPerComplete": 7.022645137084124,
+       "meanEventPeak": 25.244642544812695,
+       "meanBlockPeak": 11.892932403938518
+      },
+      "draw": {
+       "blockRate": 0.00017034495460598005,
+       "fraction": 4.915423819250685e-06,
+       "startsPerDay": 1.7034495460598005e-05,
+       "completePerBlock": 0.00017034495460598005,
+       "hoursPerComplete": 6.925369285805371,
+       "meanEventPeak": 25.209101249871207,
+       "meanBlockPeak": 11.88996548289083
+      },
+      "brier": 0.00025842044925810916,
+      "unconditional": 0.00025877688093688166,
+      "blocks": 41,
+      "missed": 14
+     }
+    }
+   },
+   "iceAtCentre": {
+    "n": 19329,
+    "radiusMedian": 0.47651349478463056,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.15913874906811082,
+       "fraction": 0.009015844339000056,
+       "startsPerDay": 0.02010857290539266,
+       "completePerBlock": 0.1872918624780729,
+       "hoursPerComplete": 9.981367046572636,
+       "meanEventPeak": 18.939234214031806,
+       "meanBlockPeak": 13.3568574778368
+      },
+      "expected": {
+       "blockRate": 0.15836168009968798,
+       "fraction": 0.009074959308279958,
+       "startsPerDay": 0.020241820242256636,
+       "completePerBlock": 0.19449742903752715,
+       "hoursPerComplete": 10.285282660580634,
+       "meanEventPeak": 18.77564792333318,
+       "meanBlockPeak": 13.185103027691078
+      },
+      "draw": {
+       "blockRate": 0.15997945472656308,
+       "fraction": 0.009477045541745348,
+       "startsPerDay": 0.020498553321346105,
+       "completePerBlock": 0.19679296080271141,
+       "hoursPerComplete": 10.613716961766853,
+       "meanEventPeak": 18.798161987042736,
+       "meanBlockPeak": 13.210867200108499
+      },
+      "brier": 0.10572518398859652,
+      "unconditional": 0.13576253159858293,
+      "blocks": 1474,
+      "missed": 44
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0024807870038045083,
+       "fraction": 6.959417808763936e-05,
+       "startsPerDay": 0.00023716522158904817,
+       "completePerBlock": 0.002009566336936304,
+       "hoursPerComplete": 6.904613440618167,
+       "meanEventPeak": 25.176230592316813,
+       "meanBlockPeak": 13.3568574778368
+      },
+      "expected": {
+       "blockRate": 0.0011736479364043747,
+       "fraction": 4.333161140119556e-05,
+       "startsPerDay": 0.00010775329914528516,
+       "completePerBlock": 0.0009895248439048673,
+       "hoursPerComplete": 9.079547133174666,
+       "meanEventPeak": 25.974697950283858,
+       "meanBlockPeak": 13.185103027691078
+      },
+      "draw": {
+       "blockRate": 0.0011238550629516007,
+       "fraction": 4.192099972594073e-05,
+       "startsPerDay": 0.00010865481938973721,
+       "completePerBlock": 0.0009538066944175284,
+       "hoursPerComplete": 9.02675800060345,
+       "meanEventPeak": 25.706591383429775,
+       "meanBlockPeak": 13.210867200108499
+      },
+      "brier": 0.002470271869205076,
+      "unconditional": 0.0024798268791787134,
+      "blocks": 22,
+      "missed": 7
+     }
+    }
+   },
+   "noIceAtCentre": {
+    "n": 93035,
+    "radiusMedian": 0.4154806617039905,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.1175502705550574,
+       "fraction": 0.008447503308754148,
+       "startsPerDay": 0.018315380569408308,
+       "completePerBlock": 0.17460899546109174,
+       "hoursPerComplete": 10.472233749612732,
+       "meanEventPeak": 18.544031559560565,
+       "meanBlockPeak": 11.844407149110747
+      },
+      "expected": {
+       "blockRate": 0.1141154049861011,
+       "fraction": 0.007735767228413677,
+       "startsPerDay": 0.01687775116895138,
+       "completePerBlock": 0.1607381984998201,
+       "hoursPerComplete": 10.545711822752573,
+       "meanEventPeak": 18.55999533191126,
+       "meanBlockPeak": 11.829483887015096
+      },
+      "draw": {
+       "blockRate": 0.11365710375743178,
+       "fraction": 0.007742514023871196,
+       "startsPerDay": 0.016938558423170165,
+       "completePerBlock": 0.16145641356992685,
+       "hoursPerComplete": 10.486004567507438,
+       "meanEventPeak": 18.55750734541432,
+       "meanBlockPeak": 11.831831807227884
+      },
+      "brier": 0.062462565736120156,
+      "unconditional": 0.10373874853118946,
+      "blocks": 14144,
+      "missed": 13
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.00014733317116344969,
+       "fraction": 3.6833292790862423e-06,
+       "startsPerDay": 1.1572942804476405e-05,
+       "completePerBlock": 0.00011572942804476405,
+       "hoursPerComplete": 6.0,
+       "meanEventPeak": 25.044011728274384,
+       "meanBlockPeak": 11.844407149110747
+      },
+      "expected": {
+       "blockRate": 8.138344568260477e-05,
+       "fraction": 2.0621996747282105e-06,
+       "startsPerDay": 8.086511815512186e-06,
+       "completePerBlock": 7.544488338016109e-05,
+       "hoursPerComplete": 6.087842243797335,
+       "meanEventPeak": 24.884470960327228,
+       "meanBlockPeak": 11.829483887015096
+      },
+      "draw": {
+       "blockRate": 5.9281090209446376e-05,
+       "fraction": 1.4820272552361594e-06,
+       "startsPerDay": 5.9281090209446376e-06,
+       "completePerBlock": 5.380420679422955e-05,
+       "hoursPerComplete": 6.0,
+       "meanEventPeak": 24.668853475062104,
+       "meanBlockPeak": 11.831831807227884
+      },
+      "brier": 0.00014756439225161504,
+      "unconditional": 0.0001473144212368556,
+      "blocks": 19,
+      "missed": 15
+     }
+    }
+   },
+   "coherence": {
+    "pairs": 104053,
+    "gale": {
+     "observed": {
+      "activeSlots": 85661,
+      "jointSlots": 27558,
+      "companionRate": 0.636325729574324
+     },
+     "draw": {
+      "activeSlots": 78339,
+      "jointSlots": 1561,
+      "companionRate": 0.03983906097388375
+     }
+    },
+    "storm": {
+     "observed": {
+      "activeSlots": 82,
+      "jointSlots": 10,
+      "companionRate": 0.2281669198463134
+     },
+     "draw": {
+      "activeSlots": 42,
+      "jointSlots": 0,
+      "companionRate": 0.0
+     }
+    }
+   },
+   "draw": "12aca28c63e3e888fd765fe9b92f3758e14938d2d9ac8c7a46aa7607f4586947",
+   "control": {
+    "n": 995,
+    "reference": {
+     "n": 995,
+     "radiusMedian": 0.41792617534648985,
+     "scores": {
+      "gale": {
+       "observed": {
+        "blockRate": 0.1312891550531631,
+        "fraction": 0.009533239640251125,
+        "startsPerDay": 0.019225338856254038,
+        "completePerBlock": 0.1846629871331432,
+        "hoursPerComplete": 11.256472571973571,
+        "meanEventPeak": 18.84391702989523,
+        "meanBlockPeak": 12.02189392931216
+       },
+       "expected": {
+        "blockRate": 0.12146969251396413,
+        "fraction": 0.008297380559630115,
+        "startsPerDay": 0.018028449858464864,
+        "completePerBlock": 0.17189924707069298,
+        "hoursPerComplete": 10.592426602534102,
+        "meanEventPeak": 18.57944563755497,
+        "meanBlockPeak": 11.90159924227596
+       },
+       "draw": {
+        "blockRate": 0.13224182722914,
+        "fraction": 0.009242649539374256,
+        "startsPerDay": 0.01999319780012023,
+        "completePerBlock": 0.1913611073260637,
+        "hoursPerComplete": 10.288406347237336,
+        "meanEventPeak": 18.50459413866125,
+        "meanBlockPeak": 11.89921729941869
+       },
+       "brier": 0.06851243553172244,
+       "unconditional": 0.11431790584797187,
+       "blocks": 154,
+       "missed": 2
+      },
+      "storm": {
+       "observed": {
+        "blockRate": 0.0,
+        "fraction": 0.0,
+        "startsPerDay": 0.0,
+        "completePerBlock": 0.0,
+        "hoursPerComplete": null,
+        "meanEventPeak": null,
+        "meanBlockPeak": 12.02189392931216
+       },
+       "expected": {
+        "blockRate": 0.00014815805542186917,
+        "fraction": 5.074141572939319e-06,
+        "startsPerDay": 1.4401403299681552e-05,
+        "completePerBlock": 0.00013006800893794373,
+        "hoursPerComplete": 8.279935098432372,
+        "meanEventPeak": 25.520014631278556,
+        "meanBlockPeak": 11.90159924227596
+       },
+       "draw": {
+        "blockRate": 0.0,
+        "fraction": 0.0,
+        "startsPerDay": 0.0,
+        "completePerBlock": 0.0,
+        "hoursPerComplete": null,
+        "meanEventPeak": null,
+        "meanBlockPeak": 11.89921729941869
+       },
+       "brier": 1.1681550354377845e-06,
+       "unconditional": 4.06880266005016e-08,
+       "blocks": 0,
+       "missed": 0
+      }
+     }
+    },
+    "T": {
+     "distinct": 992,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 902,
+       "delta": 0.14940425356997952,
+       "brierWithout": 0.06803915039327975
+      },
+      "storm": {
+       "shifted": 112,
+       "delta": 0.0004960724620551496,
+       "brierWithout": 7.821432363772646e-07
+      }
+     }
+    },
+    "vapour": {
+     "distinct": 994,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 740,
+       "delta": 0.07940259631712965,
+       "brierWithout": 0.06837657876075601
+      },
+      "storm": {
+       "shifted": 49,
+       "delta": 0.00012334195568203664,
+       "brierWithout": 1.1402008508994052e-06
+      }
+     }
+    },
+    "pressure": {
+     "distinct": 995,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 898,
+       "delta": 0.14738377998602242,
+       "brierWithout": 0.0682328418818596
+      },
+      "storm": {
+       "shifted": 60,
+       "delta": 0.00016401941857488092,
+       "brierWithout": 1.1106169272608788e-06
+      }
+     }
+    },
+    "wind": {
+     "distinct": 994,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 736,
+       "delta": 0.0653367779331694,
+       "brierWithout": 0.0684932389010999
+      },
+      "storm": {
+       "shifted": 165,
+       "delta": 0.000398234728567777,
+       "brierWithout": 2.478179057993073e-06
+      }
+     }
+    },
+    "latitude": {
+     "distinct": 993,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 743,
+       "delta": 0.09035993669107574,
+       "brierWithout": 0.06868864452494473
+      },
+      "storm": {
+       "shifted": 119,
+       "delta": 0.0005010191401554877,
+       "brierWithout": 1.1741070212731303e-06
+      }
+     }
+    },
+    "season": {
+     "distinct": 995,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 725,
+       "delta": 0.08017406868486658,
+       "brierWithout": 0.06780294331434332
+      },
+      "storm": {
+       "shifted": 78,
+       "delta": 0.00023051541848601907,
+       "brierWithout": 1.5870061402421441e-06
+      }
+     }
+    },
+    "restored": true
+   }
+  },
+  "sector": {
+   "total": 37908,
+   "inside": 37888,
+   "outside": {
+    "temperatureK": 0,
+    "vapourKgM2": 0,
+    "pressurePa": 20,
+    "vectorMps": 0,
+    "sinLat": 0,
+    "cosSeason": 0,
+    "sinSeason": 0
+   },
+   "areaFraction": 0.9997257588709196,
+   "all": {
+    "n": 37908,
+    "radiusMedian": 0.47459718910762577,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.09686757194776792,
+       "fraction": 0.0062274868968775435,
+       "startsPerDay": 0.013573050737448277,
+       "completePerBlock": 0.1304644273817676,
+       "hoursPerComplete": 10.649060191642516,
+       "meanEventPeak": 18.59655257286183,
+       "meanBlockPeak": 11.835439855585118
+      },
+      "expected": {
+       "blockRate": 0.11323197119289684,
+       "fraction": 0.007345081795092126,
+       "startsPerDay": 0.01619509665660392,
+       "completePerBlock": 0.15426069292296926,
+       "hoursPerComplete": 10.441094007194401,
+       "meanEventPeak": 18.570792668563335,
+       "meanBlockPeak": 12.142752165468778
+      },
+      "draw": {
+       "blockRate": 0.11268556387851004,
+       "fraction": 0.007191641679896497,
+       "startsPerDay": 0.015921282810910996,
+       "completePerBlock": 0.15172029685574553,
+       "hoursPerComplete": 10.402571562858725,
+       "meanEventPeak": 18.561355091259315,
+       "meanBlockPeak": 12.128624830157783
+      },
+      "brier": 0.06813661167792034,
+      "unconditional": 0.08781274505307637,
+      "blocks": 4339,
+      "missed": 47
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.00045797558707294696,
+       "fraction": 1.289900035940978e-05,
+       "startsPerDay": 4.57975587072947e-05,
+       "completePerBlock": 0.00045797558707294696,
+       "hoursPerComplete": 6.7596618108931,
+       "meanEventPeak": 25.22689520383275,
+       "meanBlockPeak": 11.835439855585118
+      },
+      "expected": {
+       "blockRate": 0.0002805931070305383,
+       "fraction": 9.066889185259512e-06,
+       "startsPerDay": 2.774401951705193e-05,
+       "completePerBlock": 0.00027471769301930883,
+       "hoursPerComplete": 7.792730409411376,
+       "meanEventPeak": 25.723279043223837,
+       "meanBlockPeak": 12.142752165468778
+      },
+      "draw": {
+       "blockRate": 0.0002808684408694477,
+       "fraction": 8.424897720325324e-06,
+       "startsPerDay": 2.672422286115369e-05,
+       "completePerBlock": 0.0002672422286115369,
+       "hoursPerComplete": 7.260148178718088,
+       "meanEventPeak": 26.161711376920767,
+       "meanBlockPeak": 12.128624830157783
+      },
+      "brier": 0.00046019993934132055,
+      "unconditional": 0.000457831516085038,
+      "blocks": 26,
+      "missed": 22
+     }
+    }
+   },
+   "inRange": {
+    "n": 37888,
+    "radiusMedian": 0.4745553022060547,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.09683962450670074,
+       "fraction": 0.006227150705879392,
+       "startsPerDay": 0.013572685062247031,
+       "completePerBlock": 0.13045932605787108,
+       "hoursPerComplete": 10.64989048625118,
+       "meanEventPeak": 18.596819592810117,
+       "meanBlockPeak": 11.834409580122404
+      },
+      "expected": {
+       "blockRate": 0.11322124906711879,
+       "fraction": 0.00734532546784993,
+       "startsPerDay": 0.016195254763333368,
+       "completePerBlock": 0.15426104296989965,
+       "hoursPerComplete": 10.441774109156968,
+       "meanEventPeak": 18.57077440827674,
+       "meanBlockPeak": 12.142163364272957
+      },
+      "draw": {
+       "blockRate": 0.11266195557137877,
+       "fraction": 0.007191229223573114,
+       "startsPerDay": 0.015920198299164575,
+       "completePerBlock": 0.15170739641439643,
+       "hoursPerComplete": 10.402536549543019,
+       "meanEventPeak": 18.561378072382194,
+       "meanBlockPeak": 12.12807330567511
+      },
+      "brier": 0.06810939365498161,
+      "unconditional": 0.08779122508355541,
+      "blocks": 4335,
+      "missed": 47
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0004581012172680037,
+       "fraction": 1.2902538766209034e-05,
+       "startsPerDay": 4.581012172680037e-05,
+       "completePerBlock": 0.0004581012172680037,
+       "hoursPerComplete": 6.759661810893102,
+       "meanEventPeak": 25.226895203832754,
+       "meanBlockPeak": 11.834409580122404
+      },
+      "expected": {
+       "blockRate": 0.00028033942020006604,
+       "fraction": 9.061109928537197e-06,
+       "startsPerDay": 2.7748327161335054e-05,
+       "completePerBlock": 0.00027479305257631083,
+       "hoursPerComplete": 7.792730409411375,
+       "meanEventPeak": 25.72327904322384,
+       "meanBlockPeak": 12.142163364272957
+      },
+      "draw": {
+       "blockRate": 0.0002809454876771984,
+       "fraction": 8.427208807583714e-06,
+       "startsPerDay": 2.673155375263689e-05,
+       "completePerBlock": 0.0002673155375263689,
+       "hoursPerComplete": 7.2601481787180875,
+       "meanEventPeak": 26.161711376920763,
+       "meanBlockPeak": 12.12807330567511
+      },
+      "brier": 0.00046032533935553313,
+      "unconditional": 0.00045795709559767484,
+      "blocks": 26,
+      "missed": 22
+     }
+    }
+   },
+   "half": {
+    "n": 37888,
+    "radiusMedian": 0.385512749425322,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.09683962450670074,
+       "fraction": 0.006227150705879392,
+       "startsPerDay": 0.013572685062247031,
+       "completePerBlock": 0.13045932605787108,
+       "hoursPerComplete": 10.64989048625118,
+       "meanEventPeak": 18.596819592810117,
+       "meanBlockPeak": 11.834409580122404
+      },
+      "expected": {
+       "blockRate": 0.11284724516525549,
+       "fraction": 0.007389575659098285,
+       "startsPerDay": 0.01626877922455395,
+       "completePerBlock": 0.15502078152702722,
+       "hoursPerComplete": 10.454796523737295,
+       "meanEventPeak": 18.576178668378006,
+       "meanBlockPeak": 12.10630522388087
+      },
+      "draw": {
+       "blockRate": 0.1138574080753259,
+       "fraction": 0.007476666236001686,
+       "startsPerDay": 0.01630607376861521,
+       "completePerBlock": 0.15534114460620393,
+       "hoursPerComplete": 10.499808309366346,
+       "meanEventPeak": 18.589997082888814,
+       "meanBlockPeak": 12.122249913863175
+      },
+      "brier": 0.06852060053176588,
+      "unconditional": 0.08779122508355541,
+      "blocks": 4335,
+      "missed": 79
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0004581012172680037,
+       "fraction": 1.2902538766209034e-05,
+       "startsPerDay": 4.581012172680037e-05,
+       "completePerBlock": 0.0004581012172680037,
+       "hoursPerComplete": 6.759661810893102,
+       "meanEventPeak": 25.226895203832754,
+       "meanBlockPeak": 11.834409580122404
+      },
+      "expected": {
+       "blockRate": 0.00029003998767330373,
+       "fraction": 9.42553180782913e-06,
+       "startsPerDay": 2.8816510223848218e-05,
+       "completePerBlock": 0.00028691864711881523,
+       "hoursPerComplete": 7.818939664883653,
+       "meanEventPeak": 25.79713509828759,
+       "meanBlockPeak": 12.10630522388087
+      },
+      "draw": {
+       "blockRate": 0.0003422110152762256,
+       "fraction": 1.0114731996839236e-05,
+       "startsPerDay": 3.4221101527622555e-05,
+       "completePerBlock": 0.0003422110152762256,
+       "hoursPerComplete": 7.093680714169765,
+       "meanEventPeak": 25.614994802216852,
+       "meanBlockPeak": 12.122249913863175
+      },
+      "brier": 0.0004613594438923042,
+      "unconditional": 0.00045795709559767484,
+      "blocks": 26,
+      "missed": 23
+     }
+    }
+   },
+   "double": {
+    "n": 37888,
+    "radiusMedian": 0.6046913590807617,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.09683962450670074,
+       "fraction": 0.006227150705879392,
+       "startsPerDay": 0.013572685062247031,
+       "completePerBlock": 0.13045932605787108,
+       "hoursPerComplete": 10.64989048625118,
+       "meanEventPeak": 18.596819592810117,
+       "meanBlockPeak": 11.834409580122404
+      },
+      "expected": {
+       "blockRate": 0.1127261905488307,
+       "fraction": 0.007252849239109967,
+       "startsPerDay": 0.0160249523104324,
+       "completePerBlock": 0.15285508547521431,
+       "hoursPerComplete": 10.434296585702972,
+       "meanEventPeak": 18.564901744181142,
+       "meanBlockPeak": 12.169546774946287
+      },
+      "draw": {
+       "blockRate": 0.11630510345381874,
+       "fraction": 0.007573792892683724,
+       "startsPerDay": 0.016609583359009385,
+       "completePerBlock": 0.15920799458051593,
+       "hoursPerComplete": 10.519413047794316,
+       "meanEventPeak": 18.585090832230687,
+       "meanBlockPeak": 12.183282010784641
+      },
+      "brier": 0.06796808898047428,
+      "unconditional": 0.08779122508355541,
+      "blocks": 4335,
+      "missed": 29
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0004581012172680037,
+       "fraction": 1.2902538766209034e-05,
+       "startsPerDay": 4.581012172680037e-05,
+       "completePerBlock": 0.0004581012172680037,
+       "hoursPerComplete": 6.759661810893102,
+       "meanEventPeak": 25.226895203832754,
+       "meanBlockPeak": 11.834409580122404
+      },
+      "expected": {
+       "blockRate": 0.00024715069136388673,
+       "fraction": 7.889549457841014e-06,
+       "startsPerDay": 2.442118701022078e-05,
+       "completePerBlock": 0.00024064385099296869,
+       "hoursPerComplete": 7.706204916536676,
+       "meanEventPeak": 25.623890696751303,
+       "meanBlockPeak": 12.169546774946287
+      },
+      "draw": {
+       "blockRate": 0.0002893247874089586,
+       "fraction": 8.34123369111422e-06,
+       "startsPerDay": 2.739774823665683e-05,
+       "completePerBlock": 0.0002739774823665683,
+       "hoursPerComplete": 6.970690580541348,
+       "meanEventPeak": 25.590218318895413,
+       "meanBlockPeak": 12.183282010784641
+      },
+      "brier": 0.0004589127617898318,
+      "unconditional": 0.00045795709559767484,
+      "blocks": 26,
+      "missed": 21
+     }
+    }
+   },
+   "iceAtCentre": {
+    "n": 5501,
+    "radiusMedian": 0.5024459412181049,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.13343402013426262,
+       "fraction": 0.007194741404770004,
+       "startsPerDay": 0.015520909041820666,
+       "completePerBlock": 0.15053475748985307,
+       "hoursPerComplete": 11.00416071503973,
+       "meanEventPeak": 18.898074019577212,
+       "meanBlockPeak": 13.522787061761845
+      },
+      "expected": {
+       "blockRate": 0.1952936771738786,
+       "fraction": 0.011354463318834213,
+       "startsPerDay": 0.024631248629757435,
+       "completePerBlock": 0.23041562546845443,
+       "hoursPerComplete": 10.468317489362775,
+       "meanEventPeak": 18.92602020901547,
+       "meanBlockPeak": 14.142683541493449
+      },
+      "draw": {
+       "blockRate": 0.18885943186043763,
+       "fraction": 0.01115772755976573,
+       "startsPerDay": 0.023457071981605442,
+       "completePerBlock": 0.22200796261792138,
+       "hoursPerComplete": 10.956592567417623,
+       "meanEventPeak": 18.954248945607215,
+       "meanBlockPeak": 14.064060092123352
+      },
+      "brier": 0.11331682039232915,
+      "unconditional": 0.11596948572109499,
+      "blocks": 431,
+      "missed": 20
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0026437839436764276,
+       "fraction": 9.03019224769707e-05,
+       "startsPerDay": 0.00026437839436764277,
+       "completePerBlock": 0.0026437839436764276,
+       "hoursPerComplete": 8.197516081565801,
+       "meanEventPeak": 25.396136073670945,
+       "meanBlockPeak": 13.522787061761845
+      },
+      "expected": {
+       "blockRate": 0.0037902648130399112,
+       "fraction": 0.0001335748846554235,
+       "startsPerDay": 0.0003768714000949588,
+       "completePerBlock": 0.003758626444235936,
+       "hoursPerComplete": 8.478667028310136,
+       "meanEventPeak": 26.0562166582445,
+       "meanBlockPeak": 14.142683541493449
+      },
+      "draw": {
+       "blockRate": 0.004495831168215409,
+       "fraction": 0.0001418635068148249,
+       "startsPerDay": 0.00042096728746909216,
+       "completePerBlock": 0.0042096728746909215,
+       "hoursPerComplete": 7.680000996938456,
+       "meanEventPeak": 26.568037038786855,
+       "meanBlockPeak": 14.064060092123352
+      },
+      "brier": 0.002683522060828013,
+      "unconditional": 0.0026427580619342523,
+      "blocks": 11,
+      "missed": 8
+     }
+    }
+   },
+   "noIceAtCentre": {
+    "n": 32387,
+    "radiusMedian": 0.4704928845459227,
+    "scores": {
+     "gale": {
+      "observed": {
+       "blockRate": 0.09500943032568836,
+       "fraction": 0.006178758627356408,
+       "startsPerDay": 0.013475248607030971,
+       "completePerBlock": 0.12945529423392582,
+       "hoursPerComplete": 10.629287307989719,
+       "meanEventPeak": 18.5792996372723,
+       "meanBlockPeak": 11.749968818381205
+      },
+      "expected": {
+       "blockRate": 0.10911656369749846,
+       "fraction": 0.007144816601945318,
+       "startsPerDay": 0.01577334570811851,
+       "completePerBlock": 0.15045232659800517,
+       "hoursPerComplete": 10.439741041468464,
+       "meanEventPeak": 18.543564657545733,
+       "meanBlockPeak": 12.042111421221046
+      },
+      "draw": {
+       "blockRate": 0.10885109395389658,
+       "fraction": 0.006992852886174973,
+       "startsPerDay": 0.015543256909094522,
+       "completePerBlock": 0.14819145674710402,
+       "hoursPerComplete": 10.361023785439547,
+       "meanEventPeak": 18.531942139268537,
+       "meanBlockPeak": 12.031248868754878
+      },
+      "brier": 0.06584843626152435,
+      "unconditional": 0.08638194675649288,
+      "blocks": 3904,
+      "missed": 27
+     },
+     "storm": {
+      "observed": {
+       "blockRate": 0.0003487887463605996,
+       "fraction": 9.031566196445203e-06,
+       "startsPerDay": 3.487887463605996e-05,
+       "completePerBlock": 0.0003487887463605996,
+       "hoursPerComplete": 6.214580916856398,
+       "meanEventPeak": 25.162737127092626,
+       "meanBlockPeak": 11.749968818381205
+      },
+      "expected": {
+       "blockRate": 0.00010479764885503843,
+       "fraction": 2.8338070300192384e-06,
+       "startsPerDay": 1.028764757959558e-05,
+       "completePerBlock": 0.0001005562195397886,
+       "hoursPerComplete": 6.510438780508027,
+       "meanEventPeak": 25.100884633994934,
+       "meanBlockPeak": 12.042111421221046
+      },
+      "draw": {
+       "blockRate": 7.014656303685648e-05,
+       "fraction": 1.753664075921412e-06,
+       "startsPerDay": 7.014656303685648e-06,
+       "completePerBlock": 7.014656303685648e-05,
+       "hoursPerComplete": 6.0,
+       "meanEventPeak": 24.942163667470304,
+       "meanBlockPeak": 12.031248868754878
+      },
+      "brier": 0.0003491366823738591,
+      "unconditional": 0.0003486887241247572,
+      "blocks": 15,
+      "missed": 14
+     }
+    }
+   },
+   "coherence": {
+    "pairs": 33352,
+    "gale": {
+     "observed": {
+      "activeSlots": 20428,
+      "jointSlots": 6154,
+      "companionRate": 0.589227833413713
+     },
+     "draw": {
+      "activeSlots": 22919,
+      "jointSlots": 373,
+      "companionRate": 0.03271367797088872
+     }
+    },
+    "storm": {
+     "observed": {
+      "activeSlots": 57,
+      "jointSlots": 9,
+      "companionRate": 0.25528540835843866
+     },
+     "draw": {
+      "activeSlots": 38,
+      "jointSlots": 0,
+      "companionRate": 0.0
+     }
+    }
+   },
+   "draw": "a788bfaff09cd2c814ea0feb3da1f85206e575f137b0c674b299f8570c0f6630",
+   "control": {
+    "n": 336,
+    "reference": {
+     "n": 336,
+     "radiusMedian": 0.47221111279664807,
+     "scores": {
+      "gale": {
+       "observed": {
+        "blockRate": 0.10107164115108783,
+        "fraction": 0.005414426761734146,
+        "startsPerDay": 0.0125441179734781,
+        "completePerBlock": 0.11614161189796907,
+        "hoursPerComplete": 9.572272839348786,
+        "meanEventPeak": 18.51692198547277,
+        "meanBlockPeak": 11.723126681833788
+       },
+       "expected": {
+        "blockRate": 0.11484082582582289,
+        "fraction": 0.007468811901271193,
+        "startsPerDay": 0.016646573808405857,
+        "completePerBlock": 0.1583476679719562,
+        "hoursPerComplete": 10.340764070048882,
+        "meanEventPeak": 18.56144455594066,
+        "meanBlockPeak": 12.103154219920128
+       },
+       "draw": {
+        "blockRate": 0.11636963766625727,
+        "fraction": 0.007543748808786654,
+        "startsPerDay": 0.015900873196582746,
+        "completePerBlock": 0.14790614474782535,
+        "hoursPerComplete": 11.374104235596509,
+        "meanEventPeak": 18.792808944201973,
+        "meanBlockPeak": 12.068908990099892
+       },
+       "brier": 0.06751199181855197,
+       "unconditional": 0.09104994451266137,
+       "blocks": 41,
+       "missed": 0
+      },
+      "storm": {
+       "observed": {
+        "blockRate": 0.0,
+        "fraction": 0.0,
+        "startsPerDay": 0.0,
+        "completePerBlock": 0.0,
+        "hoursPerComplete": null,
+        "meanEventPeak": null,
+        "meanBlockPeak": 11.723126681833788
+       },
+       "expected": {
+        "blockRate": 0.00019139763398378924,
+        "fraction": 5.925741928835083e-06,
+        "startsPerDay": 1.9139763398378922e-05,
+        "completePerBlock": 0.00019139763398378924,
+        "hoursPerComplete": 7.430489255895786,
+        "meanEventPeak": 25.505344084007646,
+        "meanBlockPeak": 12.103154219920128
+       },
+       "draw": {
+        "blockRate": 0.0,
+        "fraction": 0.0,
+        "startsPerDay": 0.0,
+        "completePerBlock": 0.0,
+        "hoursPerComplete": null,
+        "meanEventPeak": null,
+        "meanBlockPeak": 12.068908990099892
+       },
+       "brier": 1.3391002729301357e-06,
+       "unconditional": 4.068802660050161e-08,
+       "blocks": 0,
+       "missed": 0
+      }
+     }
+    },
+    "T": {
+     "distinct": 335,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 296,
+       "delta": 0.13756873048176552,
+       "brierWithout": 0.06645484737729088
+      },
+      "storm": {
+       "shifted": 22,
+       "delta": 0.00021160963837337115,
+       "brierWithout": 5.675751599785081e-07
+      }
+     }
+    },
+    "vapour": {
+     "distinct": 336,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 248,
+       "delta": 0.08748816336297781,
+       "brierWithout": 0.06699613966753487
+      },
+      "storm": {
+       "shifted": 17,
+       "delta": 0.00018658888289076764,
+       "brierWithout": 1.2491030936502409e-06
+      }
+     }
+    },
+    "pressure": {
+     "distinct": 336,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 310,
+       "delta": 0.1857513823948277,
+       "brierWithout": 0.06808712674915615
+      },
+      "storm": {
+       "shifted": 26,
+       "delta": 0.00023976346043952206,
+       "brierWithout": 9.946023797048123e-07
+      }
+     }
+    },
+    "wind": {
+     "distinct": 336,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 244,
+       "delta": 0.06640198249170134,
+       "brierWithout": 0.07481741076774125
+      },
+      "storm": {
+       "shifted": 49,
+       "delta": 0.0003927028614256563,
+       "brierWithout": 2.3332973214878034e-06
+      }
+     }
+    },
+    "latitude": {
+     "distinct": 336,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 255,
+       "delta": 0.09914212791321754,
+       "brierWithout": 0.06642650770658395
+      },
+      "storm": {
+       "shifted": 32,
+       "delta": 0.0003612976492089919,
+       "brierWithout": 1.1526615552691212e-06
+      }
+     }
+    },
+    "season": {
+     "distinct": 336,
+     "excludedEqual": true,
+     "scores": {
+      "gale": {
+       "shifted": 253,
+       "delta": 0.09103424789220106,
+       "brierWithout": 0.06829917680174133
+      },
+      "storm": {
+       "shifted": 24,
+       "delta": 0.00023603286954567036,
+       "brierWithout": 2.938332166952457e-06
+      }
+     }
+    },
+    "restored": true
+   }
+  }
+ }
+}
