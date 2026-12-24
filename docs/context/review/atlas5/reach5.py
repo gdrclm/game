@@ -93,6 +93,26 @@ def observe(p,dry,tick,n):
     return counts,distances,dict(shortestPaths=search.evals,reference=search.checked,maxErrorKm=search.error)
 
 
+def time_counts(counts,first,n):
+    # The first outflow is a direct reading of the season's initial stream stock.
+    # A proof of later replenishment is impossible on that step by construction.
+    if n<2 or first.shape!=counts['movement'].shape or np.any(first>counts['movement']):
+        raise ValueError('initial discharge')
+    if np.any(counts['newLocal']>counts['movement']-first) or np.any(counts['newPath']>n-1):
+        raise ValueError('unobservable renewal')
+    rows={}
+    for k,v in counts.items():
+        new=k in ('newLocal','newPath')
+        rows[k]=dict(any=(v>0).sum(1).tolist(),perennial=None if new else int((v==n).all(0).sum()),
+            observableStepsPerSeason=n-int(new),fullObserved=int((v==n-int(new)).all(0).sum()),
+            ticks=int(v.sum()),everySeason=int((v>0).all(0).sum()))
+    moving=counts['movement']-first
+    return dict(counts=rows,initialMoving=int(first.sum()),
+        windowsOnlyInitial=int(((moving==0)&first).sum()),
+        testedPositiveWithoutProof=int(np.sum((moving>0)&(counts['newLocal']==0))),
+        laterMovingWithoutProof=int((moving-counts['newLocal']).sum()))
+
+
 def report(p,q,record,repeat=False):
     m,x,o,w,_=frozen(p,q,record)
     seed=m['seed']
@@ -123,12 +143,15 @@ def report(p,q,record,repeat=False):
     store={**counts,**{k+'Km':v for k,v in distances.items()},
            'effectiveFraction':old['duty'],'legacyKm':old['seasonal'],
            'warmDryKgM2':ledger['warmDryOut'],'supportedKgM2':ledger['warmDryRenewed']}
+    first=decode(ledger['tick'][::n])
+    assert not first[:,5].any()
+    moving=first[:,4]&~first[:,1]&dry
+    time=time_counts(counts,moving,n)
+    assert time['initialMoving']+time['laterMovingWithoutProof']==int((counts['movement']-counts['newLocal']).sum())
     summary=dict(seed=seed,mode=m['mode'],source=fingerprint(m),clock=fingerprint(proof),
              fields=content(store),checks=checks,subnormal=proof['subnormal'],n=n,
              totalLand=int(dry.sum()),windows=[int(v) for v in dry.sum()*np.ones(4)],
-             counts={k:dict(any=(v>0).sum(1).tolist(),perennial=int((v==n).all(0).sum()),
-                            ticks=int(v.sum()),everySeason=int((v>0).all(0).sum()))
-                     for k,v in counts.items()},
+             **time,
              annualExitKg=float(qout*p.area),renewalAtExitsKg=float(fresh[exits].sum()*p.area),
              seasonalRatesKgS=rates,motionWithoutProof=int(np.sum((counts['movement']>0)&(counts['newLocal']==0))),
              movingTicksWithoutProof=int((counts['movement']-counts['newLocal']).sum()),

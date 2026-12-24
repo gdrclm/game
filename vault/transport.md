@@ -1,5 +1,7 @@
 # transport
 
+[Atlas-5](../docs/context/review/atlas5/HOURS.md) · `docs/context/review/atlas5/network5.py:run` строит две выборки на полной карте. `sailing5.py:sample` проверяет одновременность. `witness5.py:recover` и `certify_links5.py:verify` восстанавливают и проверяют линии. Источник времени в [[water_cycle]].
+
 [Сводка](../docs/context/FOUNDATION_ATLAS_4.md) · условная сеть с. 9, 13 [атласа](../docs/context/review/atlas4/atlas.pdf). Данные связей в `docs/context/review/atlas4/evidence/extent.json` и по каждому корню в `*-route-proof.json`.
 
 Измеренные маршруты, проходы, доступность побережья и стратегические связи.

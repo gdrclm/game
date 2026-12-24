@@ -1,0 +1,2425 @@
+[
+ {
+  "id": "route_access_7374_access_2379",
+  "first": -14272,
+  "last": -4175,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_0_2_0",
+    "lengthKm": 20953.300733262644,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 2.4149107660201135,
+     "opposing": 0.7550325463712866,
+     "lateral": 1.7018968054887187,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     3183
+    ],
+    "landings": [
+     [
+      830528,
+      830471
+     ],
+     [
+      547832,
+      547775
+     ],
+     [
+      432384,
+      432327
+     ],
+     [
+      414720,
+      398392
+     ]
+    ],
+    "addresses": "a42f77fc1e5a8d4bd6f13835d77d0c00ad15cb48bd6b8e43e21e111302b45bb7"
+   }
+  ]
+ },
+ {
+  "id": "route_access_7374_access_30750",
+  "first": -14272,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_0_7_0",
+    "lengthKm": 16709.052353992316,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 1.9563953513492025,
+     "opposing": 0.4306664934125424,
+     "lateral": 2.7557275061931223,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     22263
+    ],
+    "landings": [
+     [
+      1110328,
+      1126656
+     ],
+     [
+      1849471,
+      1865799
+     ],
+     [
+      1931711,
+      1948039
+     ],
+     [
+      1967928,
+      1984256
+     ]
+    ],
+    "addresses": "028a59010b72cf9aaa209eab6f662c3b83b73c4f3a22c9898d4311c3a184f79a"
+   }
+  ]
+ },
+ {
+  "id": "route_access_7374_access_428",
+  "first": -14272,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_0_9_0",
+    "lengthKm": 9739.606102903597,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 0.5665540953318445,
+     "opposing": 1.3899656382139076,
+     "lateral": 2.949261919550901,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      732800,
+      716472
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "d18583f61f06a216586ce57e3e39f74d7017e7df2e6cd585f28dec36a3950012"
+   }
+  ]
+ },
+ {
+  "id": "route_access_22263_access_2379",
+  "first": -26613,
+  "last": -4175,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_1_2_0",
+    "lengthKm": 19977.472234926892,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 1.6023978062858364,
+     "opposing": 1.221888244735119,
+     "lateral": 2.2342261186742656,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     19980,
+     12040,
+     7234
+    ],
+    "landings": [
+     [
+      1638271,
+      1638328
+     ],
+     [
+      1295103,
+      1295160
+     ],
+     [
+      1295231,
+      1295288
+     ],
+     [
+      935748,
+      919420
+     ],
+     [
+      837444,
+      821116
+     ],
+     [
+      462975,
+      463032
+     ],
+     [
+      463039,
+      463096
+     ],
+     [
+      414720,
+      398392
+     ]
+    ],
+    "addresses": "c51c32dbfa5e23325108ef667e5993467d9390a978291641852dceba86cad2a9"
+   }
+  ]
+ },
+ {
+  "id": "route_access_22263_access_30750",
+  "first": -26613,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_1_7_0",
+    "lengthKm": 7193.353442168963,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 2.0150029053784757,
+     "opposing": 0.2883185598904215,
+     "lateral": 2.591818155299589,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      1932797,
+      1949125
+     ],
+     [
+      1967928,
+      1984256
+     ]
+    ],
+    "addresses": "9d4677425cc94c3845ac9389fd1a59ebf8df7587f43f046e26952e414f3beb0f"
+   }
+  ]
+ },
+ {
+  "id": "route_access_22263_access_428",
+  "first": -26613,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_1_9_0",
+    "lengthKm": 19750.826767857743,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 0.6746317007480307,
+     "opposing": 1.5271672269827334,
+     "lateral": 2.6762468782538136,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     7374
+    ],
+    "landings": [
+     [
+      1588103,
+      1571775
+     ],
+     [
+      489528,
+      489471
+     ],
+     [
+      488248,
+      488191
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "983a775b19a814b6d2fe8adc50feae2263053df7bda1c4e6972ba2c9267a42fe"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_25194",
+  "first": -4175,
+  "last": -28015,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_2_3_0",
+    "lengthKm": 13207.143844863442,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 0.8284899809034104,
+     "opposing": 0.6921094228367755,
+     "lateral": 3.333753165279775,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     3183
+    ],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      432343,
+      432400
+     ],
+     [
+      563579,
+      579907
+     ],
+     [
+      1596095,
+      1612423
+     ]
+    ],
+    "addresses": "95345e133aaf2ed785107cc2c904b50c1808efd95704c0cc81c925d7d24e750a"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_12040",
+  "first": -4175,
+  "last": -17453,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_2_4_0",
+    "lengthKm": 10272.107843572587,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 1.1396316932891617,
+     "opposing": 1.1178832908337644,
+     "lateral": 2.7537014068021164,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      953212,
+      969540
+     ]
+    ],
+    "addresses": "98bc04487e997f083b11b32ebffa74d0515d65957d7a30c41e42e33a6dbaa0d8"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_15678",
+  "first": -4175,
+  "last": -22623,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_2_5_0",
+    "lengthKm": 10508.140586256872,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 0.7841890380753598,
+     "opposing": 0.4228480705369838,
+     "lateral": 3.5586877847113985,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      1235067,
+      1251395
+     ]
+    ],
+    "addresses": "61f83ed55714cd1edf48125783fdc0d546d3ab2c0158897f849922051c5c6cae"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_0",
+  "first": -4175,
+  "last": -247,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_2_6_0",
+    "lengthKm": 13961.278220279568,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 0.02770738413871355,
+     "opposing": 2.565021417649987,
+     "lateral": 2.592719445010884,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     7234
+    ],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      463072,
+      463015
+     ],
+     [
+      463008,
+      462951
+     ],
+     [
+      164807,
+      148479
+     ]
+    ],
+    "addresses": "3d3c2e46b8f50370e06dda7b39b89caa00373e4c5a76b67db7ed9549a10f4515"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_30750",
+  "first": -4175,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 412,
+  "alternatives": [
+   {
+    "name": "all_2_7_0",
+    "lengthKm": 18786.31850006889,
+    "commonFirst": 913,
+    "commonCount": 412,
+    "direction": {
+     "forward": 0.36807748505431265,
+     "opposing": 1.924337974375983,
+     "lateral": 2.8862202138737345,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 412,
+     "continuous": 206,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1119
+      ],
+      [
+       2631,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 412,
+     "continuous": 206,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1119
+      ],
+      [
+       2631,
+       2837
+      ]
+     ],
+     "seconds": 4271616.0,
+     "perSeason": [
+      0,
+      206,
+      0,
+      206
+     ],
+     "endpoints": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     7234,
+     12040
+    ],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      463096,
+      463039
+     ],
+     [
+      463032,
+      462975
+     ],
+     [
+      821180,
+      837508
+     ],
+     [
+      919484,
+      935812
+     ],
+     [
+      1967935,
+      1984263
+     ]
+    ],
+    "addresses": "fb1b2a210d4b091bdb2370d53475277800d7c83737376fb7e26e44b6f0d20e01"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_10639",
+  "first": -4175,
+  "last": 730084,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_2_8_0",
+    "lengthKm": 12951.267201318275,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 1.1281900459460552,
+     "opposing": 1.8830637956842184,
+     "lateral": 1.9136341793350444,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     3183
+    ],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      432327,
+      432384
+     ],
+     [
+      547775,
+      547832
+     ],
+     [
+      729959,
+      730016
+     ]
+    ],
+    "addresses": "32f70b0876e59cb41bbeb86a30f78f7dc7e9f4bf608ec83f353e4615502ecfa6"
+   }
+  ]
+ },
+ {
+  "id": "route_access_2379_access_428",
+  "first": -4175,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 454,
+  "alternatives": [
+   {
+    "name": "all_2_9_0",
+    "lengthKm": 14914.0747146634,
+    "commonFirst": 913,
+    "commonCount": 454,
+    "direction": {
+     "forward": 2.918944425067826,
+     "opposing": 0.16533362063077,
+     "lateral": 1.916712781358256,
+     "peak": 3.9800000000000018
+    },
+    "served": {
+     "count": 454,
+     "continuous": 227,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       1140
+      ],
+      [
+       2610,
+       2837
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1924,
+     "continuous": 1924,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       913,
+       2837
+      ]
+     ],
+     "seconds": 19948032.0,
+     "perSeason": [
+      0,
+      587,
+      750,
+      587
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     5721,
+     5723,
+     3183
+    ],
+    "landings": [
+     [
+      398392,
+      414720
+     ],
+     [
+      382528,
+      366200
+     ],
+     [
+      366207,
+      366264
+     ],
+     [
+      366271,
+      366328
+     ],
+     [
+      366335,
+      366392
+     ],
+     [
+      350591,
+      350648
+     ],
+     [
+      318599,
+      318656
+     ],
+     [
+      304967,
+      305024
+     ]
+    ],
+    "addresses": "d3e8a96adf95057a00e1a52e11dda924fec34d39ef0d5e56012d5d2630101338"
+   }
+  ]
+ },
+ {
+  "id": "route_access_25194_access_30750",
+  "first": -28015,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_3_7_0",
+    "lengthKm": 10796.088727314394,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 0.04678519341429268,
+     "opposing": 2.730010297033332,
+     "lateral": 2.419370322201641,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      1808576,
+      1808519
+     ],
+     [
+      1967935,
+      1984263
+     ]
+    ],
+    "addresses": "99da4ad8682ea4b7bfe48a3e47fdd8b53f85bbccb1ab932009f0e2aadd0eca67"
+   }
+  ]
+ },
+ {
+  "id": "route_access_25194_access_428",
+  "first": -28015,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_3_9_0",
+    "lengthKm": 17239.87921468634,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 1.3304472552679258,
+     "opposing": 1.1424187856717394,
+     "lateral": 2.6119384688080483,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      1825991,
+      1826048
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "6d6834c47c5f9a32371024a8f15b8b776f35533a68866d79c682dd9fa9de78f4"
+   }
+  ]
+ },
+ {
+  "id": "route_access_12040_access_30750",
+  "first": -17453,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_4_7_0",
+    "lengthKm": 9689.663990731393,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 0.10559292997864775,
+     "opposing": 1.5255093474178638,
+     "lateral": 3.352221132380444,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      1313471,
+      1329799
+     ],
+     [
+      1967935,
+      1984263
+     ]
+    ],
+    "addresses": "28054e6a749ebdbe476c50269fd1ca45d778af22785ba1aa753051487b5d9f9e"
+   }
+  ]
+ },
+ {
+  "id": "route_access_12040_access_428",
+  "first": -17453,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_4_9_0",
+    "lengthKm": 22291.454278005145,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 2.443933255540035,
+     "opposing": 0.5349184776053558,
+     "lateral": 1.9648547217263799,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     3183
+    ],
+    "landings": [
+     [
+      969540,
+      953212
+     ],
+     [
+      383295,
+      383352
+     ],
+     [
+      384071,
+      384128
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "396d19669d4a4aa39ccb4c30f76fef6372018299545b60a5a925a7f365deba76"
+   }
+  ]
+ },
+ {
+  "id": "route_access_15678_access_30750",
+  "first": -22623,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_5_7_0",
+    "lengthKm": 12367.660734511768,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 0.23010452623110073,
+     "opposing": 2.2621701372732863,
+     "lateral": 2.6376847059173087,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      1594944,
+      1594887
+     ],
+     [
+      1967935,
+      1984263
+     ]
+    ],
+    "addresses": "ef6423c78c878df5b331f560c6c6590678afca26b0ce4fd951c191b050a1ef79"
+   }
+  ]
+ },
+ {
+  "id": "route_access_15678_access_428",
+  "first": -22623,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_5_9_0",
+    "lengthKm": 17467.79462872679,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 0.5379004852305164,
+     "opposing": 2.298172765683721,
+     "lateral": 2.2378765668352627,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      1399231,
+      1399288
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "0afcb0d9e6aec577e5b2d03e9b2993f2c5cd9abac0ac91424b9b59befb3d35d7"
+   }
+  ]
+ },
+ {
+  "id": "route_access_0_access_30750",
+  "first": -247,
+  "last": 2000898,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_6_7_0",
+    "lengthKm": 13961.92106296472,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 0.8820549929697029,
+     "opposing": 0.49235301076481164,
+     "lateral": 3.5368413425079748,
+     "peak": 3.9800000000000018
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     12040,
+     17670,
+     19206,
+     19718,
+     22534
+    ],
+    "landings": [
+     [
+      98746,
+      115074
+     ],
+     [
+      836028,
+      852356
+     ],
+     [
+      999868,
+      1016196
+     ],
+     [
+      1114556,
+      1130884
+     ],
+     [
+      1147324,
+      1163652
+     ],
+     [
+      1212860,
+      1229188
+     ],
+     [
+      1229244,
+      1245572
+     ],
+     [
+      1245628,
+      1261956
+     ],
+     [
+      1262012,
+      1278340
+     ],
+     [
+      1425855,
+      1442183
+     ],
+     [
+      1442239,
+      1458567
+     ],
+     [
+      1967928,
+      1984256
+     ]
+    ],
+    "addresses": "63b4b6107841b67fc3a9726a74a9137b2593f99c266ee4a77860cff6d4b381ef"
+   }
+  ]
+ },
+ {
+  "id": "route_access_0_access_428",
+  "first": -247,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_6_9_0",
+    "lengthKm": 16530.08215992391,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 0.2272172936455004,
+     "opposing": 2.661057175060465,
+     "lateral": 2.15980089395214,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     7374
+    ],
+    "landings": [
+     [
+      130488,
+      146816
+     ],
+     [
+      455672,
+      472000
+     ],
+     [
+      471936,
+      471879
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "7d540e047e9671b32eadfc4be88caea515217742df0fa742e8d1b684e68bfc33"
+   }
+  ]
+ },
+ {
+  "id": "route_access_30750_access_10639",
+  "first": 2000898,
+  "last": 730084,
+  "newTrajectory": 0,
+  "otherCoast": 18,
+  "alternatives": [
+   {
+    "name": "all_7_8_0",
+    "lengthKm": 20587.698261586484,
+    "commonFirst": 1110,
+    "commonCount": 18,
+    "direction": {
+     "forward": 0.4949934209837251,
+     "opposing": 2.110556134681105,
+     "lateral": 2.486776598768973,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 18,
+     "continuous": 9,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       1110,
+       1119
+      ],
+      [
+       2631,
+       2640
+      ]
+     ]
+    },
+    "possible": {
+     "count": 1488,
+     "continuous": 1119,
+     "crossingStart": true,
+     "crossingEnd": true,
+     "intervals": [
+      [
+       0,
+       1119
+      ],
+      [
+       2631,
+       3000
+      ]
+     ],
+     "seconds": 15427584.0,
+     "perSeason": [
+      750,
+      369,
+      0,
+      369
+     ],
+     "endpoints": [
+      true,
+      false,
+      false,
+      true
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     22263,
+     24213,
+     17810,
+     17298
+    ],
+    "landings": [
+     [
+      1984256,
+      1967928
+     ],
+     [
+      1980608,
+      1964280
+     ],
+     [
+      1782552,
+      1782495
+     ],
+     [
+      1779200,
+      1779143
+     ],
+     [
+      1565892,
+      1549564
+     ],
+     [
+      1156231,
+      1139903
+     ],
+     [
+      1139847,
+      1123519
+     ],
+     [
+      1123463,
+      1107135
+     ],
+     [
+      1107079,
+      1090751
+     ],
+     [
+      861127,
+      844799
+     ]
+    ],
+    "addresses": "3a929d6638354f9997e0e9781f6667c00296ccfce77bf82945b1c28cf48e5a9c"
+   }
+  ]
+ },
+ {
+  "id": "route_access_30750_access_428",
+  "first": 2000898,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 584,
+  "alternatives": [
+   {
+    "name": "all_7_9_0",
+    "lengthKm": 24728.734089541198,
+    "commonFirst": 827,
+    "commonCount": 584,
+    "direction": {
+     "forward": 0.525021368134888,
+     "opposing": 1.8889579976234434,
+     "lateral": 2.7232001820325564,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 584,
+     "continuous": 292,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1119
+      ],
+      [
+       2631,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 584,
+     "continuous": 292,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1119
+      ],
+      [
+       2631,
+       2923
+      ]
+     ],
+     "seconds": 6054912.0,
+     "perSeason": [
+      0,
+      292,
+      0,
+      292
+     ],
+     "endpoints": [
+      false,
+      false,
+      false,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [
+     22263,
+     7374,
+     7374,
+     7070
+    ],
+    "landings": [
+     [
+      1984256,
+      1967928
+     ],
+     [
+      1980608,
+      1964280
+     ],
+     [
+      1782528,
+      1782471
+     ],
+     [
+      1616960,
+      1616903
+     ],
+     [
+      1599512,
+      1599455
+     ],
+     [
+      1566596,
+      1550268
+     ],
+     [
+      1353604,
+      1337276
+     ],
+     [
+      468871,
+      452543
+     ],
+     [
+      452487,
+      436159
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "f01a256c0f09f800ff1ed57ef2aba98b0282d4498033d5355c16c1da7b1a24d5"
+   }
+  ]
+ },
+ {
+  "id": "route_access_10639_access_428",
+  "first": 730084,
+  "last": -4267,
+  "newTrajectory": 0,
+  "otherCoast": 580,
+  "alternatives": [
+   {
+    "name": "all_8_9_0",
+    "lengthKm": 5902.10479050888,
+    "commonFirst": 827,
+    "commonCount": 580,
+    "direction": {
+     "forward": 1.3824848423084837,
+     "opposing": 0.9234890963086602,
+     "lateral": 2.901262203552871,
+     "peak": 3.9800000000000013
+    },
+    "served": {
+     "count": 580,
+     "continuous": 290,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       1117
+      ],
+      [
+       2633,
+       2923
+      ]
+     ]
+    },
+    "possible": {
+     "count": 2096,
+     "continuous": 2096,
+     "crossingStart": false,
+     "crossingEnd": false,
+     "intervals": [
+      [
+       827,
+       2923
+      ]
+     ],
+     "seconds": 21731328.0,
+     "perSeason": [
+      0,
+      673,
+      750,
+      673
+     ],
+     "endpoints": [
+      false,
+      true,
+      true,
+      false
+     ],
+     "weatherSteps": {
+      "rain": {
+       "any": 0,
+       "during": 0
+      },
+      "gale": {
+       "any": 0,
+       "during": 0
+      },
+      "storm": {
+       "any": 0,
+       "during": 0
+      }
+     }
+    },
+    "intermediateBodies": [],
+    "landings": [
+     [
+      680900,
+      664572
+     ],
+     [
+      337863,
+      321535
+     ]
+    ],
+    "addresses": "7fa789e62d8be7ecdd74138b35c0af45f7d7bc77349da9469c69f31d9e8e6ba5"
+   }
+  ]
+ }
+]

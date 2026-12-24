@@ -1,5 +1,7 @@
 # 06-A2-L / M · причинный водный цикл
 
+[Граница наблюдения](../docs/context/review/atlas5/TRANSFER.md) · `reach5.py:time_counts` исключает из выводов о новой подпитке первый шаг. `replay5.py:recover` перепроверяет записанные файлы после остановки. Морская связь в [[transport]].
+
 В Atlas-5 · `ledger5.py:Recession` и `Ledger.record` измеряют избыток над местным начальным запасом. `replay5.py:replay` проверяет совпадение файлов. `reach5.py:observe` требует одновременного прохода к источнику. [Ограничения](../docs/context/review/atlas5/TRANSFER.md).
 
 В `docs/context/review/atlas5/` использовать `run5.py:prepare` и `run` для полного опыта. `seasons5.py:advance` различает конечные запасы, экстремумы и интегралы. `fold5.py:test` проверяет независимость от группировки шагов. [Измерения](../docs/context/review/atlas5/CHECKPOINT.md).

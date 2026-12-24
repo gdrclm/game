@@ -1,0 +1,24 @@
+{
+ "transit": [
+  1,
+  1,
+  0,
+  0,
+  3
+ ],
+ "independent": 5,
+ "rejected": 6,
+ "timing": {
+  "count": 1,
+  "continuous": 1,
+  "crossingStart": false,
+  "crossingEnd": true,
+  "intervals": [
+   [
+    4,
+    5
+   ]
+  ]
+ },
+ "oppositeDirection": true
+}

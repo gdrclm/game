@@ -1,0 +1,205 @@
+{
+ "seed": 1168653571,
+ "mode": "cosine-1",
+ "source": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+ "clock": "b3e58e16d5f89b7700bec36ca0424c8d3b4c6e38578a5e950c7f3dd3ffcfcebd",
+ "fields": "58a525d2ddf2c75c62bc735a05860677dc4535cf976947a9742d0af6f17e84f6",
+ "checks": {
+  "shortestPaths": {
+   "network": 1314,
+   "newPath": 1308
+  },
+  "reference": 24,
+  "maxErrorKm": 0.0
+ },
+ "subnormal": 581,
+ "n": 750,
+ "totalLand": 7186,
+ "windows": [
+  7186,
+  7186,
+  7186,
+  7186
+ ],
+ "counts": {
+  "dry": {
+   "any": [
+    6227,
+    6227,
+    6227,
+    6226
+   ],
+   "perennial": 6226,
+   "observableStepsPerSeason": 750,
+   "fullObserved": 6226,
+   "ticks": 18680107,
+   "everySeason": 6226
+  },
+  "local": {
+   "any": [
+    4612,
+    5502,
+    4376,
+    5501
+   ],
+   "perennial": 3485,
+   "observableStepsPerSeason": 750,
+   "fullObserved": 3485,
+   "ticks": 13264749,
+   "everySeason": 3485
+  },
+  "movement": {
+   "any": [
+    4300,
+    5124,
+    4105,
+    5123
+   ],
+   "perennial": 3280,
+   "observableStepsPerSeason": 750,
+   "fullObserved": 3280,
+   "ticks": 12477059,
+   "everySeason": 3280
+  },
+  "direct": {
+   "any": [
+    2464,
+    2922,
+    2301,
+    2923
+   ],
+   "perennial": 1840,
+   "observableStepsPerSeason": 750,
+   "fullObserved": 1840,
+   "ticks": 6987365,
+   "everySeason": 1840
+  },
+  "near": {
+   "any": [
+    913,
+    2679,
+    1722,
+    2679
+   ],
+   "perennial": 351,
+   "observableStepsPerSeason": 750,
+   "fullObserved": 351,
+   "ticks": 4249006,
+   "everySeason": 351
+  },
+  "network": {
+   "any": [
+    5525,
+    6227,
+    6098,
+    6226
+   ],
+   "perennial": 5395,
+   "observableStepsPerSeason": 750,
+   "fullObserved": 5395,
+   "ticks": 17513755,
+   "everySeason": 5395
+  },
+  "newLocal": {
+   "any": [
+    4300,
+    5121,
+    4103,
+    5122
+   ],
+   "perennial": null,
+   "observableStepsPerSeason": 749,
+   "fullObserved": 3258,
+   "ticks": 12444592,
+   "everySeason": 3278
+  },
+  "newPath": {
+   "any": [
+    5521,
+    6223,
+    6097,
+    6224
+   ],
+   "perennial": null,
+   "observableStepsPerSeason": 749,
+   "fullObserved": 5384,
+   "ticks": 17465847,
+   "everySeason": 5391
+  }
+ },
+ "initialMoving": 16809,
+ "windowsOnlyInitial": 0,
+ "testedPositiveWithoutProof": 6,
+ "laterMovingWithoutProof": 15658,
+ "annualExitKg": 9.998940280419104e+16,
+ "renewalAtExitsKg": 9.686692568833307e+16,
+ "seasonalRatesKgS": {
+  "out": {
+   "known": 20522,
+   "missing": 0,
+   "min": 5.96377e-318,
+   "mean": 903911.4139640182,
+   "max": 31930653.777672824
+  },
+  "renewed": {
+   "known": 19026,
+   "missing": 0,
+   "min": 3.119202116209678e-99,
+   "mean": 945633.2219525785,
+   "max": 31335981.41773259
+  },
+  "warmDryOut": {
+   "known": 18652,
+   "missing": 0,
+   "min": 1.665478433784456e-97,
+   "mean": 992085.7001595148,
+   "max": 31930653.777672824
+  },
+  "warmDryRenewed": {
+   "known": 18646,
+   "missing": 0,
+   "min": 3.119202116209678e-99,
+   "mean": 962472.4522124978,
+   "max": 31335981.41773259
+  }
+ },
+ "motionWithoutProof": 6,
+ "movingTicksWithoutProof": 32467,
+ "streamWindowOnly": 0,
+ "accessWindowOnly": 0,
+ "accessSameStepOnly": 1,
+ "allSeasonWindows": 5395,
+ "permanentPath": 5395,
+ "formerlyAnyNowPart": 1662,
+ "distanceChangeKm": {
+  "known": 24075,
+  "missing": 0,
+  "min": 0.0,
+  "mean": 223.1637811000508,
+  "max": 3977.5526356865676
+ },
+ "distanceStatistics": {
+  "network": {
+   "known": 24076,
+   "missing": 106996,
+   "min": 0.0,
+   "mean": 466.34464240012613,
+   "max": 7491.005692577595
+  },
+  "newPath": {
+   "known": 24065,
+   "missing": 107007,
+   "min": 0.0,
+   "mean": 496.23960835239524,
+   "max": 7491.005692577595
+  }
+ },
+ "effectiveFlow": {
+  "known": 5129,
+  "missing": 2,
+  "min": 0.006008881491936189,
+  "mean": 0.6973850596061493,
+  "max": 1.0000000000000469
+ },
+ "deliveryOrPotability": null
+}

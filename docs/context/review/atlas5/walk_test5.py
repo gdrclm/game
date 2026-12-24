@@ -4,7 +4,7 @@ import numpy as np
 from lab5 import VERSION
 from ledger5 import NAMES
 from ledger_test5 import reject
-from reach5 import Search,sources,observe
+from reach5 import Search,sources,observe,time_counts
 from walk5 import N
 from sphere import Planet
 
@@ -67,7 +67,16 @@ def check():
         graph.step(mask,flag,True)
     repeat=graph.step(dry,wet,True)[1]
     assert np.array_equal(repeat[0],km[0]) and np.array_equal(repeat[1],km[1])
-    return dict(controlled=[int(v[5].sum()) for v in (a,b,c)],negative=bad,edges=len(p.i),
+    # A true stream on the first step cannot count as confirmed external renewal.
+    first=np.zeros_like(counts['movement'],bool)
+    first[:,7000]=True
+    recession={**counts,'newLocal':np.zeros_like(counts['newLocal']),'newPath':np.zeros_like(counts['newPath'])}
+    r=time_counts(recession,first,2)
+    assert r['initialMoving']==r['windowsOnlyInitial']==4 and r['laterMovingWithoutProof']==0
+    assert r['counts']['newPath']['perennial'] is None
+    bad+=reject(lambda:time_counts(counts,first,2))
+    bad+=reject(lambda:time_counts(recession,first,1))
+    return dict(initialOnly=r['windowsOnlyInitial'],controlled=[int(v[5].sum()) for v in (a,b,c)],negative=bad,edges=len(p.i),
                 shortest=graph.checked+tests['reference'],maxErrorKm=max(graph.error,tests['maxErrorKm']),
                 recovered=True,simultaneous=True,isolatedLake=True)
 

@@ -1,0 +1,55 @@
+{
+ "graph": {
+  "transit": [
+   1,
+   1,
+   0,
+   0,
+   3
+  ],
+  "independent": 5,
+  "rejected": 6,
+  "timing": {
+   "count": 1,
+   "continuous": 1,
+   "crossingStart": false,
+   "crossingEnd": true,
+   "intervals": [
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "oppositeDirection": true
+ },
+ "timingLengths": [
+  1,
+  7,
+  8,
+  9,
+  129,
+  2588,
+  3000
+ ],
+ "route": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "wind": {
+  "forward": 0.9986501094042209,
+  "opposing": 0.0,
+  "lateral": 0.04878881063675129,
+  "peak": 1.0
+ },
+ "reversed": {
+  "forward": 0.0,
+  "opposing": 0.9986501094042209,
+  "lateral": 0.04878881063675129,
+  "peak": 1.0
+ },
+ "invalid": 7,
+ "restore": true
+}

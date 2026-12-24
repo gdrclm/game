@@ -1,10 +1,11 @@
 {
+ "initialOnly": 4,
  "controlled": [
   3,
   0,
   10
  ],
- "negative": 8,
+ "negative": 10,
  "edges": 65536,
  "shortest": 38,
  "maxErrorKm": 0.0,
