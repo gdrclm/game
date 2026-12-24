@@ -1,0 +1,338 @@
+{
+ "development": [
+  {
+   "name": "41001h2022.nc",
+   "sha256": "1a004ded188be03c80f6103d0eae81fbadb8dcef3578f92571caf96599a227b6",
+   "station": 41001,
+   "year": 2022,
+   "site": "EAST HATTERAS - 150 NM East of Cape Hatteras",
+   "lat": 34.65999984741211,
+   "lon": -72.25,
+   "rows": 43766
+  },
+  {
+   "name": "41010h2022.nc",
+   "sha256": "bf9df0b378ced51f0a815bd321cc356fa8206260507f21e066e0fd79a9da3227",
+   "station": 41010,
+   "year": 2022,
+   "site": "CANAVERAL EAST - 120NM East of Cape Canaveral",
+   "lat": 28.878000259399414,
+   "lon": -78.48500061035156,
+   "rows": 52473
+  },
+  {
+   "name": "41040h2022.nc",
+   "sha256": "719ce2c20106a90c37f95872d5921133261dd34ebeb0c072ac81c3da529ec97c",
+   "station": 41040,
+   "year": 2022,
+   "site": "NORTH EQUATORIAL ONE- 470 NM East of Martinique",
+   "lat": 14.541999816894531,
+   "lon": -53.340999603271484,
+   "rows": 30205
+  },
+  {
+   "name": "42001h2022.nc",
+   "sha256": "106ab75cd276b02c637d1eebbd9c58cdeaa3bbfb3da5196b8e81991f2acdbf12",
+   "station": 42001,
+   "year": 2022,
+   "site": "MID GULF - 180 nm South of Southwest Pass, LA",
+   "lat": 25.941999435424805,
+   "lon": -89.65699768066406,
+   "rows": 19710
+  },
+  {
+   "name": "42040h2022.nc",
+   "sha256": "1d2d924cc9841c3acd2b02262080d7f48ffd68798d2159f97d5d23912febdd3a",
+   "station": 42040,
+   "year": 2022,
+   "site": "LUKE OFFSHORE TEST PLATFORM - 63 NM South of Dauphin Island, AL",
+   "lat": 29.207000732421875,
+   "lon": -88.23699951171875,
+   "rows": 52532
+  },
+  {
+   "name": "44008h2022.nc",
+   "sha256": "e0c1b105c69f36489f4d032018a69a1a4289e7fb0a61f315240debd99e7d7e0e",
+   "station": 44008,
+   "year": 2022,
+   "site": "NANTUCKET 54 NM Southeast of Nantucket",
+   "lat": 40.49800109863281,
+   "lon": -69.2509994506836,
+   "rows": 52531
+  },
+  {
+   "name": "44011h2022.nc",
+   "sha256": "508a5f2eda346fe2b6d2cc33a8e51921afe2d2fdff0f3ec1e981cf819c58e317",
+   "station": 44011,
+   "year": 2022,
+   "site": "GEORGES BANK 170 NM East of Hyannis, MA",
+   "lat": 41.09299850463867,
+   "lon": -66.56199645996094,
+   "rows": 52528
+  },
+  {
+   "name": "46001h2022.nc",
+   "sha256": "87c13ca827eed278877ba0d064ad1a58626ea50b18f79f74f2d41b684fd3e95c",
+   "station": 46001,
+   "year": 2022,
+   "site": "WESTERN GULF OF ALASKA  - 175NM SE of Kodiak, AK",
+   "lat": 56.29100036621094,
+   "lon": -148.0570068359375,
+   "rows": 17954
+  },
+  {
+   "name": "46005h2022.nc",
+   "sha256": "10a078ec4ebfa4cd0b338fa077d3acbbb2a5a1b23763d0b6928034d9c4939eb3",
+   "station": 46005,
+   "year": 2022,
+   "site": "WEST WASHINGTON - 300NM West of Aberdeen, WA",
+   "lat": 46.13399887084961,
+   "lon": -131.07899475097656,
+   "rows": 52530
+  },
+  {
+   "name": "46013h2022.nc",
+   "sha256": "2531fb293a891ea5f444c6ec65d00d9a12257c0fd04bb9890e3fc0b2c458cd92",
+   "station": 46013,
+   "year": 2022,
+   "site": "BODEGA BAY - 48NM NW of San Francisco, CA",
+   "lat": 38.23500061035156,
+   "lon": -123.31700134277344,
+   "rows": 35420
+  },
+  {
+   "name": "46026h2022.nc",
+   "sha256": "6d6effec53d37cb096ef766d4210330bc7dc98c436d9516040ab338c90150801",
+   "station": 46026,
+   "year": 2022,
+   "site": "SAN FRANCISCO - 18NM West of San Francisco, CA",
+   "lat": 37.75400161743164,
+   "lon": -122.83899688720703,
+   "rows": 52532
+  },
+  {
+   "name": "46059h2022.nc",
+   "sha256": "e3af872dbd799ff68ad32f75133e5eff8b9dbf4053417b4e42bb950f7ccd090e",
+   "station": 46059,
+   "year": 2022,
+   "site": "WEST CALIFORNIA - 357NM West of San Francisco, CA",
+   "lat": 38.053001403808594,
+   "lon": -129.9669952392578,
+   "rows": 52528
+  },
+  {
+   "name": "51001h2022.nc",
+   "sha256": "f922c138ea33c15d6a962b9d9ccf9a5f6f967a42eaf7b63fcadfeffafe37ac20",
+   "station": 51001,
+   "year": 2022,
+   "site": "NORTHWESTERN HAWAII ONE - 188 NM NW of Kauai Island, HI",
+   "lat": 24.452999114990234,
+   "lon": -162.0,
+   "rows": 52467
+  },
+  {
+   "name": "51004h2022.nc",
+   "sha256": "6a3a63cd59674d5ce8336a0b76546ea819218b8a021105cbf521f5fb3371016e",
+   "station": 51004,
+   "year": 2022,
+   "site": "SOUTHEAST HAWAII - 205 NM Southeast of Hilo, HI",
+   "lat": 17.533000946044922,
+   "lon": -152.2550048828125,
+   "rows": 52530
+  }
+ ],
+ "time": [
+  {
+   "name": "41001h2023.nc",
+   "sha256": "c6f6fc899f1ded76262a4b8750c2b572b5815c1bc0adcfe86961b890454b0078",
+   "station": 41001,
+   "year": 2023,
+   "site": "EAST HATTERAS - 150 NM East of Cape Hatteras",
+   "lat": 34.702999114990234,
+   "lon": -72.24199676513672,
+   "rows": 50450
+  },
+  {
+   "name": "41010h2023.nc",
+   "sha256": "a807ca0ef4da4a99dacd8b6e35d9223557d0b361bac6b03bb36d354b97b7379f",
+   "station": 41010,
+   "year": 2023,
+   "site": "CANAVERAL EAST - 120NM East of Cape Canaveral",
+   "lat": 28.878000259399414,
+   "lon": -78.48500061035156,
+   "rows": 15837
+  },
+  {
+   "name": "41040h2023.nc",
+   "sha256": "84b4d9b90ae727ee65d34e75bc0b036a9d0e6b93331f7bec165433e4f5dc97cc",
+   "station": 41040,
+   "year": 2023,
+   "site": "NORTH EQUATORIAL ONE- 470 NM East of Martinique",
+   "lat": 14.541000366210938,
+   "lon": -53.137001037597656,
+   "rows": 35987
+  },
+  {
+   "name": "42001h2023.nc",
+   "sha256": "d0f048c1bd3aa61cfabe69db0feddc891923f1cb8b1966482659d6a6f608e3f9",
+   "station": 42001,
+   "year": 2023,
+   "site": "MID GULF - 180 nm South of Southwest Pass, LA",
+   "lat": 25.926000595092773,
+   "lon": -89.66200256347656,
+   "rows": 52523
+  },
+  {
+   "name": "42040h2023.nc",
+   "sha256": "dba587fcfc1bc71d3f8191623a890f8f35595d5c79d875543fa9d6f81b9e5d3e",
+   "station": 42040,
+   "year": 2023,
+   "site": "LUKE OFFSHORE TEST PLATFORM - 63 NM South of Dauphin Island, AL",
+   "lat": 29.207000732421875,
+   "lon": -88.23699951171875,
+   "rows": 52521
+  },
+  {
+   "name": "44008h2023.nc",
+   "sha256": "433acfd11808ea5a0ea44b1a9e7175914910b09989df380514f42270e23de9d9",
+   "station": 44008,
+   "year": 2023,
+   "site": "NANTUCKET 54 NM Southeast of Nantucket",
+   "lat": 40.49599838256836,
+   "lon": -69.25,
+   "rows": 52414
+  },
+  {
+   "name": "44011h2023.nc",
+   "sha256": "1b24f82a3cb29aadd72fccc833ce7bd130dc493451d37a108935b4e36c2d0982",
+   "station": 44011,
+   "year": 2023,
+   "site": "GEORGES BANK 170 NM East of Hyannis, MA",
+   "lat": 41.09299850463867,
+   "lon": -66.56199645996094,
+   "rows": 37044
+  },
+  {
+   "name": "46001h2023.nc",
+   "sha256": "d5bc7bd25057f6a16b757fd9fc10d2a18703ec6b0ce052bb0c291b4865eb11a7",
+   "station": 46001,
+   "year": 2023,
+   "site": "WESTERN GULF OF ALASKA  - 175NM SE of Kodiak, AK",
+   "lat": 56.29999923706055,
+   "lon": -148.01800537109375,
+   "rows": 29549
+  },
+  {
+   "name": "46005h2023.nc",
+   "sha256": "c1773ac9288507253fe82866f6c48ae768b1689458b42184732525347af65849",
+   "station": 46005,
+   "year": 2023,
+   "site": "WEST WASHINGTON - 300NM West of Aberdeen, WA",
+   "lat": 46.143001556396484,
+   "lon": -131.08999633789062,
+   "rows": 40995
+  },
+  {
+   "name": "46013h2023.nc",
+   "sha256": "412621b5c4d7c82524ccc1d9ef93273e8d1d973790cefa9a6f28dfc5f9f1cfc2",
+   "station": 46013,
+   "year": 2023,
+   "site": "BODEGA BAY - 48NM NW of San Francisco, CA",
+   "lat": 38.23500061035156,
+   "lon": -123.31700134277344,
+   "rows": 52480
+  },
+  {
+   "name": "46026h2023.nc",
+   "sha256": "1956bfb699b3d3bcde9407a9774d4c0c24c9424deb8bd741c7766b0994557320",
+   "station": 46026,
+   "year": 2023,
+   "site": "SAN FRANCISCO - 18NM West of San Francisco, CA",
+   "lat": 37.75400161743164,
+   "lon": -122.83899688720703,
+   "rows": 52523
+  },
+  {
+   "name": "46059h2023.nc",
+   "sha256": "f6b93b631a3f78a713dea47f3d517c2bc793f50afe74a05391c5bcea225dd902",
+   "station": 46059,
+   "year": 2023,
+   "site": "WEST CALIFORNIA - 357NM West of San Francisco, CA",
+   "lat": 38.069000244140625,
+   "lon": -129.9759979248047,
+   "rows": 52520
+  },
+  {
+   "name": "51001h2023.nc",
+   "sha256": "e0c1eadfe8470d7df2c2b181a4abd02075f076e2f86c84dbe42a0cc449237408",
+   "station": 51001,
+   "year": 2023,
+   "site": "NORTHWESTERN HAWAII ONE - 188 NM NW of Kauai Island, HI",
+   "lat": 24.451000213623047,
+   "lon": -162.00799560546875,
+   "rows": 52522
+  },
+  {
+   "name": "51004h2023.nc",
+   "sha256": "60693b639fc39fc46c28af7090d862deae331773003881e6ebbaa6479138f216",
+   "station": 51004,
+   "year": 2023,
+   "site": "SOUTHEAST HAWAII - 205 NM Southeast of Hilo, HI",
+   "lat": 17.538000106811523,
+   "lon": -152.22999572753906,
+   "rows": 52524
+  }
+ ],
+ "space": [
+  {
+   "name": "41002h2023.nc",
+   "sha256": "f2f44bb7215ba34142afd323d914b67b2762a4dea35fd041dbea533812be4b1f",
+   "station": 41002,
+   "year": 2023,
+   "site": "SOUTH HATTERAS - 225 NM South of Cape Hatteras",
+   "lat": 31.759000778198242,
+   "lon": -74.93599700927734,
+   "rows": 52526
+  },
+  {
+   "name": "42058h2023.nc",
+   "sha256": "e8116861671afb01d5be79622bae9831f16891724c5385b48158411e385ff406",
+   "station": 42058,
+   "year": 2023,
+   "site": "Central Caribbean - 210 NM SSE of Kingston, Jamaica",
+   "lat": 14.843999862670898,
+   "lon": -75.06099700927734,
+   "rows": 37712
+  },
+  {
+   "name": "46042h2023.nc",
+   "sha256": "50a39fa3f3d7a5affe4a4781332c914cd9705585406632ee14a0440fc8701517",
+   "station": 46042,
+   "year": 2023,
+   "site": "MONTEREY - 27NM WNW of Monterey, CA",
+   "lat": 36.78499984741211,
+   "lon": -122.39600372314453,
+   "rows": 47137
+  },
+  {
+   "name": "46061h2023.nc",
+   "sha256": "53ba247c0bf63949b3a3a01201c5fa458a15ed24b20ef4064c6d6e59e4d86283",
+   "station": 46061,
+   "year": 2023,
+   "site": "Seal Rocks - Between Montague and Hinchinbrook Islands, AK",
+   "lat": 60.237998962402344,
+   "lon": -146.83299255371094,
+   "rows": 6956
+  },
+  {
+   "name": "51002h2023.nc",
+   "sha256": "83f953156633dbfc4610f14d2fb3c4bde81bb0daca16e72318b9fec6a20fb41d",
+   "station": 51002,
+   "year": 2023,
+   "site": "SOUTHWEST HAWAII - 215NM SSW of Hilo, HI",
+   "lat": 17.04199981689453,
+   "lon": -157.74600219726562,
+   "rows": 52517
+  }
+ ]
+}
