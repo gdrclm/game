@@ -1,0 +1,104 @@
+{
+ "interventions": {
+  "moved": [
+   [
+    "waterReliabilityInverse",
+    0.579806,
+    0.21886
+   ],
+   [
+    "waterStress",
+    0.423128,
+    0.078024
+   ],
+   [
+    "droughtPressure",
+    0.534033,
+    0.123737
+   ],
+   [
+    "floodInstability",
+    0,
+    0.430676
+   ]
+  ],
+  "restored": 4,
+  "independent": 6,
+  "corrupt": 18,
+  "missing": 27,
+  "unsupported": 3,
+  "thresholds": 4
+ },
+ "real": [
+  {
+   "seed": 1168653571,
+   "hash": "693abe5c47b8fc941ed8dba2cecb65d9f987f224c198326ab45b06123f7f5165",
+   "refs": 15238,
+   "reversed": 2402,
+   "negative": 5
+  },
+  {
+   "seed": 1374922973,
+   "hash": "0aa7a461e95221cd8e1f0ef21ac1061ff2a438f79c7605f8bdb47827952e725f",
+   "refs": 21358,
+   "reversed": 3139,
+   "negative": 5
+  },
+  {
+   "seed": 1383485514,
+   "hash": "5f2f1170c9d925f7a355aa4f85d58e523b0cbbce97bea261177b4dff3d664a5b",
+   "refs": 13834,
+   "reversed": 2106,
+   "negative": 5
+  },
+  {
+   "seed": 1529702797,
+   "hash": "e3f4e7feb39cd1fe24743fb7144b24908006198331e3db26609df8c57b6ba841",
+   "refs": 13675,
+   "reversed": 2026,
+   "negative": 5
+  },
+  {
+   "seed": 1541067307,
+   "hash": "de592bd7cb46617832d78bc7b886a460ce0b13ad1284a504aa0f38f8c3965879",
+   "refs": 15438,
+   "reversed": 2391,
+   "negative": 5
+  },
+  {
+   "seed": 2027109451,
+   "hash": "8e5378a0e500fb588618b3ce0c7711f0d8ff4527b475f7672de0888a15cc3933",
+   "refs": 18369,
+   "reversed": 2849,
+   "negative": 5
+  },
+  {
+   "seed": 2027808484,
+   "hash": "00bdd28559999a4d6947b0cee2b97d7c7432c6887d3f1626e95487c0dee2e7ab",
+   "refs": 18891,
+   "reversed": 2768,
+   "negative": 5
+  },
+  {
+   "seed": 2221710166,
+   "hash": "732e2feaa3ca8c5358cd4a4a9fe85f6447aa94f231d1e6d42bd87f5268f675bf",
+   "refs": 15676,
+   "reversed": 2323,
+   "negative": 5
+  },
+  {
+   "seed": 2652135416,
+   "hash": "f8f75d86fc709b1e3b78c2615fb5d71ef33bb5a36544fe33e9bbedb46330d67f",
+   "refs": 15849,
+   "reversed": 2322,
+   "negative": 5
+  },
+  {
+   "seed": 32621092,
+   "hash": "d212b3ff088af85495170dbc1a3f03882b6bf075b66694e70192febec5596dee",
+   "refs": 14294,
+   "reversed": 2080,
+   "negative": 5
+  }
+ ]
+}

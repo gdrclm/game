@@ -1,5 +1,7 @@
 # phase2
 
+[Итог Atlas-5](../docs/context/FOUNDATION_ATLAS_5.md) · `wire5.py:expose` → `bridge5.cjs` проверяет 2D независимо от строгого запуска. `confirm5.py:verify` связывает измерения и проекции. Правила [B/B/B/B/B/B](../docs/context/PHASE_2_PERSISTENT_MANDATE.md).
+
 [Проверка водосборов](../docs/context/review/atlas5/SUPPLY.md) · `strict5.cjs:interpret` проверяет 11 публичных полей и строгий вход. `water5.cjs:createMeasuredOwner` отделяет время доступа, обмен, возобновление и изменчивость затопления. Источники в [[water_cycle]].
 
 [[climate|Локальный ответ Atlas-5]] · `docs/context/review/atlas5/local5.py:inspect` сохраняет адреса и абсолютную величину повторения. `footprint5.py:compare` отделяет числовой эффект от перемены границ. [Результаты](../docs/context/review/atlas5/SCALE.md).

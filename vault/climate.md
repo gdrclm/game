@@ -1,5 +1,7 @@
 # climate
 
+[Чувствительность Atlas-5](../docs/context/FOUNDATION_ATLAS_5.md) · `trace5.py:measure` локализует изменения массы, выпадения и конденсации вне экваториальной полосы. [[water_cycle]] → [[phase2]].
+
 [[water_cycle|Atlas-5]] · `sensitivity5.py:contrasts` разделяет форму и шаг. `season_end` восстанавливает конечную температуру. Для путей проверять часы наблюдения. [Сравнение](../docs/context/review/atlas5/CALENDAR.md).
 
 Связь с [[phase2]] · `docs/context/review/atlas5/verify5.py:compare` проверяет баланс, происхождение и эпизоды. `measure5.py:payload` сохраняет серии каждого реального покрытия. Числа и доли проверяются раздельно.

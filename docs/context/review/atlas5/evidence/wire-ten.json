@@ -1,0 +1,592 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "binding": "6fccc46132b07724cf1551161a952603a0c55187847b89209cc5355c4560b6de",
+  "geometry": {
+   "edges": 1038490,
+   "mixed": 41152,
+   "macroFaces": 512,
+   "folded": 1220,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 23263,
+   "waterAcrossFold": 780,
+   "accessAcrossFold": 144,
+   "foldHash": "f9fdd2cbca8f75c1b78762f65185677f054ee59dee18dbf23d1caffcc14bb50d",
+   "geometry": "e4542cf1330f1bf198078a46e5f9ececf231dd508c87b5addf9d119e0d50890e"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "11335469ffad5d5ea1f3d3a4b7491b3ef5a2f56cf880fa3ad7d212a4bba8a250",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 2027808484,
+   "identity": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+   "digest": "70f4d72a82e79813c36a5bfc5e9aa341e8c74df10d5bfa268602d1aecb99bf6d",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "7f229591c16e543543293be80d87df600589666ef5d86ad30236c2033a3bad5d",
+     "largest": 1.1368683772161603e-13,
+     "border": 92111,
+     "negative": 386259,
+     "stored": 513
+    },
+    {
+     "zoom": 1,
+     "source": "7f229591c16e543543293be80d87df600589666ef5d86ad30236c2033a3bad5d",
+     "largest": 0,
+     "border": 93529,
+     "negative": 1167,
+     "stored": 513
+    },
+    {
+     "zoom": 1.4,
+     "source": "7f229591c16e543543293be80d87df600589666ef5d86ad30236c2033a3bad5d",
+     "largest": 2.2737367544323206e-13,
+     "border": 93285,
+     "negative": 510245,
+     "stored": 513
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 229839440,
+   "allObservations": 18087936,
+   "allPositions": 510245,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "binding": "b3e58e16d5f89b7700bec36ca0424c8d3b4c6e38578a5e950c7f3dd3ffcfcebd",
+  "geometry": {
+   "edges": 962456,
+   "mixed": 40160,
+   "macroFaces": 512,
+   "folded": 1493,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 20704,
+   "waterAcrossFold": 1131,
+   "accessAcrossFold": 160,
+   "foldHash": "a8ddcdc82b89bfc66407420afe961586f19a3699b0080b17054ca7f94d610340",
+   "geometry": "20bf5793005def455cf266a8a816f43a9d7710da04d288a181ea87848fcaac67"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "5dbc76415300fdfb6459dd7828bafef921007af4ea2bc0cebc676954a8ede8be",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 1168653571,
+   "identity": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+   "digest": "dc8deb2dc0381391094c000262daa9654b27c9726c49e2a8ad20aa7a1e8d591e",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "cbe28e82cb4bd556b01cba32481d74aba0728bd6df2155a8e3c4ee98443a8fba",
+     "largest": 1.1368683772161603e-13,
+     "border": 86389,
+     "negative": 334410,
+     "stored": 475
+    },
+    {
+     "zoom": 1,
+     "source": "cbe28e82cb4bd556b01cba32481d74aba0728bd6df2155a8e3c4ee98443a8fba",
+     "largest": 0,
+     "border": 86560,
+     "negative": 1440,
+     "stored": 475
+    },
+    {
+     "zoom": 1.4,
+     "source": "cbe28e82cb4bd556b01cba32481d74aba0728bd6df2155a8e3c4ee98443a8fba",
+     "largest": 2.2737367544323206e-13,
+     "border": 86286,
+     "negative": 472445,
+     "stored": 475
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 239359952,
+   "allObservations": 18087936,
+   "allPositions": 472445,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "binding": "9ce450afc1060ddf6a5cbeda1b2b80e504d33af8c55269339f1c41351acfe25f",
+  "geometry": {
+   "edges": 854250,
+   "mixed": 33312,
+   "macroFaces": 512,
+   "folded": 1129,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 16208,
+   "waterAcrossFold": 521,
+   "accessAcrossFold": 112,
+   "foldHash": "a728d63cba21f6c05c5894846e55df8bfb09dc33e832972844a99e8c1cfcc4bb",
+   "geometry": "a5291dbb5f1f8798cd833160ed6378fcc19a0b3311997ecee1541860dd3c265f"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "30f32ad9e4bf6fa0792deb474b09db3a8ce6aaa98152095df98e70d6699e7837",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 1541067307,
+   "identity": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+   "digest": "46e1ac6d124b3fea62c070b33eb31bcc383ca0ac1e7c3e3140bebd126fa6a5ef",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "b4e035c2c7e752fd50383142f2a2baf95573ca4bbd00fdf76b096cf4c99a67de",
+     "largest": 1.1368683772161603e-13,
+     "border": 77016,
+     "negative": 330567,
+     "stored": 423
+    },
+    {
+     "zoom": 1,
+     "source": "b4e035c2c7e752fd50383142f2a2baf95573ca4bbd00fdf76b096cf4c99a67de",
+     "largest": 0,
+     "border": 77029,
+     "negative": 1209,
+     "stored": 423
+    },
+    {
+     "zoom": 1.4,
+     "source": "b4e035c2c7e752fd50383142f2a2baf95573ca4bbd00fdf76b096cf4c99a67de",
+     "largest": 2.2737367544323206e-13,
+     "border": 76262,
+     "negative": 419840,
+     "stored": 423
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 230653952,
+   "allObservations": 18087936,
+   "allPositions": 419840,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "binding": "5d0a7ac29840b9e216c81433686f23f6826f850265037dea8eb1d7927c3e628c",
+  "geometry": {
+   "edges": 1042599,
+   "mixed": 43056,
+   "macroFaces": 512,
+   "folded": 1339,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 21856,
+   "waterAcrossFold": 588,
+   "accessAcrossFold": 176,
+   "foldHash": "52d71bad51bf4f21d42b1164f100e76bb82c3a27139dd5f472ce6404a81e6371",
+   "geometry": "5d6cc38b4a34740e9d987736660eaa8c9c2fa78c1e2a2aed117e3df3578a895b"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "f3a36add083895606b72ed776363852ca6d135ed2e5826b3d242d9b6eebc7365",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 2027109451,
+   "identity": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+   "digest": "854aa0455e07813d60de183ccf9c45d0921bfe0fcf2b00b9c60b519e5e366972",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "e614d48a36bedad802223355a9de3c51f0f19dcd6a3f3b42b0f849128a293807",
+     "largest": 1.1368683772161603e-13,
+     "border": 93016,
+     "negative": 391362,
+     "stored": 515
+    },
+    {
+     "zoom": 1,
+     "source": "e614d48a36bedad802223355a9de3c51f0f19dcd6a3f3b42b0f849128a293807",
+     "largest": 0,
+     "border": 93620,
+     "negative": 1097,
+     "stored": 515
+    },
+    {
+     "zoom": 1.4,
+     "source": "e614d48a36bedad802223355a9de3c51f0f19dcd6a3f3b42b0f849128a293807",
+     "largest": 2.2737367544323206e-13,
+     "border": 93081,
+     "negative": 511883,
+     "stored": 515
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 231045296,
+   "allObservations": 18087936,
+   "allPositions": 511883,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "binding": "b9001681ec3a8c0749d7dd29cb7ad84a64a430e00391a7bf1bee0e229abfb27d",
+  "geometry": {
+   "edges": 789213,
+   "mixed": 31247,
+   "macroFaces": 512,
+   "folded": 1031,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 15296,
+   "waterAcrossFold": 615,
+   "accessAcrossFold": 32,
+   "foldHash": "9b048ace8bb898e23973d381d34743c996579e396f76e141e4acc0d035a5a615",
+   "geometry": "17199720d724693cbd3549e73ecb968232a5c0acccc72a8c67b1e89974868eba"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "d0c65ba9e822e7b103a14a8d5ba6ef05e61058fb0776616be6c0a0e875fb3d6c",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 1383485514,
+   "identity": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+   "digest": "ec417f248bcac9fab0a140b16a4b5057b53d5dec85eda7c0655bd6524c6f94ec",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "61230d83a6cb2056ef30467030f400084d2b6372c3c86c511c76b0bebe7441ec",
+     "largest": 1.1368683772161603e-13,
+     "border": 71278,
+     "negative": 258243,
+     "stored": 390
+    },
+    {
+     "zoom": 1,
+     "source": "61230d83a6cb2056ef30467030f400084d2b6372c3c86c511c76b0bebe7441ec",
+     "largest": 0,
+     "border": 69755,
+     "negative": 558,
+     "stored": 390
+    },
+    {
+     "zoom": 1.4,
+     "source": "61230d83a6cb2056ef30467030f400084d2b6372c3c86c511c76b0bebe7441ec",
+     "largest": 2.2737367544323206e-13,
+     "border": 71009,
+     "negative": 387773,
+     "stored": 390
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 228568016,
+   "allObservations": 18087936,
+   "allPositions": 387773,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "binding": "824a8a5fb545598051e066846af311b3450fd0be6af8ccf827d79177d3a7e084",
+  "geometry": {
+   "edges": 887976,
+   "mixed": 38112,
+   "macroFaces": 512,
+   "folded": 989,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 18000,
+   "waterAcrossFold": 553,
+   "accessAcrossFold": 64,
+   "foldHash": "7fb4b45bda90d33b046e6fe158db7981968caa59b1a34c5e091924532c2c816f",
+   "geometry": "e70e1c718863f33aa8e0e5f43e50ad8c1f457356f81521ea987a56eb454fc9f3"
+  },
+  "regionalError": 2.220446049250313e-16,
+  "local": "38fd7e34fd57da94b93df04bbaa56e7b677a686d00767c86bab293defd0807ef",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 2221710166,
+   "identity": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+   "digest": "62c5c82a83840cffe021d1d9a1f43c55378c1a287f8540b8862c3f7eb87d5ffd",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "74ba2047a14c4e05c897c0adeaf0ea95df32ea5ea222704d6719b10d53ff3cac",
+     "largest": 1.1368683772161603e-13,
+     "border": 80264,
+     "negative": 330756,
+     "stored": 438
+    },
+    {
+     "zoom": 1,
+     "source": "74ba2047a14c4e05c897c0adeaf0ea95df32ea5ea222704d6719b10d53ff3cac",
+     "largest": 0,
+     "border": 79268,
+     "negative": 747,
+     "stored": 438
+    },
+    {
+     "zoom": 1.4,
+     "source": "74ba2047a14c4e05c897c0adeaf0ea95df32ea5ea222704d6719b10d53ff3cac",
+     "largest": 2.2737367544323206e-13,
+     "border": 78500,
+     "negative": 435653,
+     "stored": 438
+    }
+   ],
+   "worst": 2.220446049250313e-16,
+   "negativeControls": 9,
+   "bytes": 228744272,
+   "allObservations": 18087936,
+   "allPositions": 435653,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "binding": "06349f4d99571dc37d4dbb8db33fcc4dd3854b089fb799f6141edd62e58bd814",
+  "geometry": {
+   "edges": 805950,
+   "mixed": 33216,
+   "macroFaces": 512,
+   "folded": 716,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 16064,
+   "waterAcrossFold": 431,
+   "accessAcrossFold": 72,
+   "foldHash": "4ab8ac8657751e13a89e40a38b190c980ef33d751156acf25441ba9412d2cfae",
+   "geometry": "5fb47ce9adc16e529a4665b1ded829b11bbbd57c1b5aded57c44362fda89acd7"
+  },
+  "regionalError": 2.7755575615628914e-16,
+  "local": "379754f3661f092512a6e3f1d094349d7d0c74818d91fa45c0809151f832698d",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 2652135416,
+   "identity": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+   "digest": "411be7103b368c1e6d2af0a275c374f164b90a28c76d994d46df7a7de61ad574",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "3e94b9ee0ef528525058a63131b7a82553aaf199e737242e384bf5f21d76d1df",
+     "largest": 1.1368683772161603e-13,
+     "border": 72773,
+     "negative": 297114,
+     "stored": 398
+    },
+    {
+     "zoom": 1,
+     "source": "3e94b9ee0ef528525058a63131b7a82553aaf199e737242e384bf5f21d76d1df",
+     "largest": 0,
+     "border": 72254,
+     "negative": 656,
+     "stored": 398
+    },
+    {
+     "zoom": 1.4,
+     "source": "3e94b9ee0ef528525058a63131b7a82553aaf199e737242e384bf5f21d76d1df",
+     "largest": 2.2737367544323206e-13,
+     "border": 71759,
+     "negative": 395711,
+     "stored": 398
+    }
+   ],
+   "worst": 2.7755575615628914e-16,
+   "negativeControls": 9,
+   "bytes": 238820336,
+   "allObservations": 18087936,
+   "allPositions": 395711,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "binding": "e2046a7fa3de56a8477e16ebc1d532325f7fa70d3db49287666c0f5599c9006c",
+  "geometry": {
+   "edges": 1025708,
+   "mixed": 44768,
+   "macroFaces": 512,
+   "folded": 1290,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 23440,
+   "waterAcrossFold": 751,
+   "accessAcrossFold": 184,
+   "foldHash": "6eeaf70262e22a9dc99e637cd07fe55beafd22b597f979d1e01305d2c378eff7",
+   "geometry": "ac4efe46bd4ae4ce28d8dcae43251d9053361700200136bfc212497a7fdab2ea"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "2b5320fc41fadd98a2589d2a203531ef71ae16ba44c1c0937c98dd1f21c54d6f",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 32621092,
+   "identity": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+   "digest": "c36a696dd47dadea66c5a75f859d1de24d29d98035e411efa06c2785261dd5bf",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "dcc49b3c1676f38239ee3145a7a0101b9552324545c55d84ee47554fe2c3720f",
+     "largest": 1.1368683772161603e-13,
+     "border": 91739,
+     "negative": 376368,
+     "stored": 506
+    },
+    {
+     "zoom": 1,
+     "source": "dcc49b3c1676f38239ee3145a7a0101b9552324545c55d84ee47554fe2c3720f",
+     "largest": 0,
+     "border": 91376,
+     "negative": 1118,
+     "stored": 506
+    },
+    {
+     "zoom": 1.4,
+     "source": "dcc49b3c1676f38239ee3145a7a0101b9552324545c55d84ee47554fe2c3720f",
+     "largest": 2.2737367544323206e-13,
+     "border": 91610,
+     "negative": 503063,
+     "stored": 506
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 236605808,
+   "allObservations": 18087936,
+   "allPositions": 503063,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "binding": "29b02e7c8d42381310711ded465699200789bae725bb793419b828552edd1f6b",
+  "geometry": {
+   "edges": 992451,
+   "mixed": 40752,
+   "macroFaces": 512,
+   "folded": 1626,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 20208,
+   "waterAcrossFold": 623,
+   "accessAcrossFold": 288,
+   "foldHash": "a9dcbacc7e378261a5bec3f64a8934497b6978c4a104adf6bec3ef29100ac01f",
+   "geometry": "c2e7341bf12978d31d3dc75e7eb02f906ee36c75057d5258866fd963d0dac135"
+  },
+  "regionalError": 2.498001805406602e-16,
+  "local": "35eecfc8b7a5ffb541c8ca0f91e6da3f51cbfc49c9ad920955d8081c3d2ebd91",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 1374922973,
+   "identity": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+   "digest": "df1c17c96b377cd534883a118ebbda105884459511ebdf3cddd8b1ed4097d69f",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "b83b5218600c1a27c33244468ee5bb789f2900b4e7e52d5de0762be9fa666f3b",
+     "largest": 1.1368683772161603e-13,
+     "border": 88505,
+     "negative": 337686,
+     "stored": 490
+    },
+    {
+     "zoom": 1,
+     "source": "b83b5218600c1a27c33244468ee5bb789f2900b4e7e52d5de0762be9fa666f3b",
+     "largest": 0,
+     "border": 89714,
+     "negative": 1566,
+     "stored": 490
+    },
+    {
+     "zoom": 1.4,
+     "source": "b83b5218600c1a27c33244468ee5bb789f2900b4e7e52d5de0762be9fa666f3b",
+     "largest": 2.2737367544323206e-13,
+     "border": 88336,
+     "negative": 487313,
+     "stored": 490
+    }
+   ],
+   "worst": 2.498001805406602e-16,
+   "negativeControls": 9,
+   "bytes": 232225040,
+   "allObservations": 18087936,
+   "allPositions": 487313,
+   "untouched": true,
+   "integrated": false
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "binding": "d98b4d979d57fe2b3d1957251db5ef717d850d63ae28ea2db42d07d9ff901635",
+  "geometry": {
+   "edges": 894514,
+   "mixed": 39520,
+   "macroFaces": 512,
+   "folded": 1038,
+   "nonCartesianMacroFaces": 382,
+   "coastline": 18560,
+   "waterAcrossFold": 565,
+   "accessAcrossFold": 136,
+   "foldHash": "7799f38056d51988018a82b453b6a47dfdb33258c04d70fab730457847d938ae",
+   "geometry": "f0ce3473590cdba9b958cb99d83bad943c4a6bc23929de8339d540439ebe2c9a"
+  },
+  "regionalError": 2.220446049250313e-16,
+  "local": "abebee4f6c71d43ae01f216b59adff4cdc816dbf9926b67d40496b452ebd9ace",
+  "units": "0be955070247d10e39356227c62d69fc69e3d880a66be312091b0d59a8da56c3",
+  "handoff": {
+   "version": "worldgen-v1-06a2m-atlas-5",
+   "seed": 1529702797,
+   "identity": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+   "digest": "19eafe7dba1c81f04e016995eeafc97e7849891e5bb11bda18adf3384971c49f",
+   "views": [
+    {
+     "zoom": 0.7,
+     "source": "9fec8b110804c28f00d92d060cdd8f7f713f4e32b97396199c0a20a61b23af17",
+     "largest": 1.1368683772161603e-13,
+     "border": 79716,
+     "negative": 350034,
+     "stored": 441
+    },
+    {
+     "zoom": 1,
+     "source": "9fec8b110804c28f00d92d060cdd8f7f713f4e32b97396199c0a20a61b23af17",
+     "largest": 0,
+     "border": 80309,
+     "negative": 964,
+     "stored": 441
+    },
+    {
+     "zoom": 1.4,
+     "source": "9fec8b110804c28f00d92d060cdd8f7f713f4e32b97396199c0a20a61b23af17",
+     "largest": 2.2737367544323206e-13,
+     "border": 80060,
+     "negative": 438614,
+     "stored": 441
+    }
+   ],
+   "worst": 2.220446049250313e-16,
+   "negativeControls": 9,
+   "bytes": 237540704,
+   "allObservations": 18087936,
+   "allPositions": 438614,
+   "untouched": true,
+   "integrated": false
+  }
+ }
+]

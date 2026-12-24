@@ -1,6 +1,6 @@
 # Context map — read before work
 
-[Atlas-5 · активные опыты](review/atlas5/PLAN.md) · [Реестр](review/atlas5/CHECKPOINT.md) · [Отчёт Atlas-4](FOUNDATION_ATLAS_4.md) · [Воспроизведение](review/atlas4/README.md) · [Карты](review/atlas4/atlas.pdf)
+[Итог Atlas-5](FOUNDATION_ATLAS_5.md) · [Мандат](PHASE_2_PERSISTENT_MANDATE.md) · [Опыты](review/atlas5/PLAN.md) · [Реестр](review/atlas5/CHECKPOINT.md) · [Отчёт Atlas-4](FOUNDATION_ATLAS_4.md) · [Воспроизведение](review/atlas4/README.md) · [Карты](review/atlas4/atlas.pdf)
 
 [Atlas-3 · 06-A2-M](FOUNDATION_ATLAS_3.md) · [цель](06_A2_M_ATLAS_3_GOAL.md) · [повтор](review/atlas3/README.md) · [сравнение](review/atlas3/evidence/comparison.json) · [PDF](review/atlas3/atlas.pdf)
 
