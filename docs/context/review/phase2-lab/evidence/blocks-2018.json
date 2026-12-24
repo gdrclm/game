@@ -1,0 +1,11 @@
+{
+ "year": 2018,
+ "openMaskCount": 4182,
+ "blocks": 150552,
+ "iceMissing": 11796480,
+ "iceCentresMissing": 0,
+ "centresIce": 24355,
+ "negativeRain": 187211,
+ "worstRainM": -2.2351745343485163e-08,
+ "negativeSumM": -0.0017684242556042953
+}

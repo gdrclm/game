@@ -1,0 +1,222 @@
+[
+ {
+  "seed": 2027808484,
+  "source": "778663fcf8ed8e6879e89305fa3a847937f09c845064748f427bf97eaf44d7b0",
+  "hash": "1257e156875a5ca3fdf14b4e6ae1c0814a9b8202e87d0b4ebdabd02f92bcc111",
+  "invalid": 6,
+  "marine": 533,
+  "all": 3086,
+  "lakeOnly": 361,
+  "lakeCells": 362,
+  "priorOnLakes": 211,
+  "priorTimingOnLakes": 152,
+  "partial": [],
+  "seasonal": 2725,
+  "full": 2725,
+  "continuousChanges": 295,
+  "carrierChanges": 1,
+  "nonzero": [
+   843,
+   1479,
+   525
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "source": "cc73e510f697b9ff372267220ee8d4f86d064fe7a9e3bdb373f73701f2b65bd0",
+  "hash": "7bb8e2b171645f45a9dff4a7b9b118071ccf5d9b7a8c7b28c44a88f9e9c6ca68",
+  "invalid": 6,
+  "marine": 449,
+  "all": 2444,
+  "lakeOnly": 269,
+  "lakeCells": 270,
+  "priorOnLakes": 153,
+  "priorTimingOnLakes": 118,
+  "partial": [],
+  "seasonal": 2175,
+  "full": 2175,
+  "continuousChanges": 287,
+  "carrierChanges": 1,
+  "nonzero": [
+   472,
+   1187,
+   313
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "source": "71086d0d0613a1eb252f3561a40127dc6648134a96877255d89c161bf1ccbdc0",
+  "hash": "d16f9e5d9645668e6096a72838046d3276d375e24d5fd583fcc149a0a2d83665",
+  "invalid": 6,
+  "marine": 379,
+  "all": 2579,
+  "lakeOnly": 391,
+  "lakeCells": 392,
+  "priorOnLakes": 213,
+  "priorTimingOnLakes": 180,
+  "partial": [],
+  "seasonal": 2188,
+  "full": 2188,
+  "continuousChanges": 294,
+  "carrierChanges": 0,
+  "nonzero": [
+   856,
+   1249,
+   538
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "source": "f5cd7bc4a9ce7dfe7b3910b26c8bcf561fed44209ece9203efe737f722e87dfb",
+  "hash": "4f86119fbc755cff3f4695217b4ad5917f6efd7498b98c789b1f7dad7b2a2c43",
+  "invalid": 6,
+  "marine": 451,
+  "all": 3039,
+  "lakeOnly": 397,
+  "lakeCells": 398,
+  "priorOnLakes": 219,
+  "priorTimingOnLakes": 175,
+  "partial": [],
+  "seasonal": 2642,
+  "full": 2642,
+  "continuousChanges": 327,
+  "carrierChanges": 2,
+  "nonzero": [
+   794,
+   1402,
+   516
+  ]
+ },
+ {
+  "seed": 1383485514,
+  "source": "162b16626580d722ca623a8641539b72cba05aed9d5d9c0dba0982abd4dc3d4a",
+  "hash": "b7a0a494d7a6f112b8cfb408a0cfc967cb2fa8818997a0d1e776128dfca9997f",
+  "invalid": 6,
+  "marine": 419,
+  "all": 2106,
+  "lakeOnly": 278,
+  "lakeCells": 278,
+  "priorOnLakes": 152,
+  "priorTimingOnLakes": 125,
+  "partial": [],
+  "seasonal": 1828,
+  "full": 1828,
+  "continuousChanges": 213,
+  "carrierChanges": 1,
+  "nonzero": [
+   454,
+   988,
+   311
+  ]
+ },
+ {
+  "seed": 2221710166,
+  "source": "ed08a6febb77a2f2a00c536fa3d787e10133b6642a0c79891d5970fbf4c4e488",
+  "hash": "88a791d263305b0d622a367b6168be2f63efcecf9996be4a850266b57302b10c",
+  "invalid": 6,
+  "marine": 464,
+  "all": 2648,
+  "lakeOnly": 337,
+  "lakeCells": 337,
+  "priorOnLakes": 200,
+  "priorTimingOnLakes": 151,
+  "partial": [],
+  "seasonal": 2311,
+  "full": 2311,
+  "continuousChanges": 280,
+  "carrierChanges": 3,
+  "nonzero": [
+   554,
+   1292,
+   388
+  ]
+ },
+ {
+  "seed": 2652135416,
+  "source": "16d72cf1192fe0fd120dd344188270a4a2b85862928f671626396ad9dc5bb9d6",
+  "hash": "84f8b2bfd039dc03c0b5feacf414ec2caa10a2c0f2c969dbdb65df5c69d40e80",
+  "invalid": 6,
+  "marine": 487,
+  "all": 2476,
+  "lakeOnly": 289,
+  "lakeCells": 291,
+  "priorOnLakes": 163,
+  "priorTimingOnLakes": 136,
+  "partial": [],
+  "seasonal": 2187,
+  "full": 2187,
+  "continuousChanges": 267,
+  "carrierChanges": 1,
+  "nonzero": [
+   600,
+   1245,
+   388
+  ]
+ },
+ {
+  "seed": 32621092,
+  "source": "a4cc945d8a1f658cff70b7d937d33f297b7ab5d42ac8860cb2801204e417cf85",
+  "hash": "27960f151228fdab8639ab8860764f09711a0ec87fd198a1fa8e7e6484011f4f",
+  "invalid": 6,
+  "marine": 410,
+  "all": 2309,
+  "lakeOnly": 246,
+  "lakeCells": 246,
+  "priorOnLakes": 166,
+  "priorTimingOnLakes": 135,
+  "partial": [],
+  "seasonal": 2063,
+  "full": 2063,
+  "continuousChanges": 203,
+  "carrierChanges": 0,
+  "nonzero": [
+   386,
+   1088,
+   256
+  ]
+ },
+ {
+  "seed": 1374922973,
+  "source": "2738c348ca89545308f272a3baa97664026bcad83a551b943b97bfba43919aa2",
+  "hash": "704ff2cbd21d0292b28fb48f6616d43b94228051974431335459fde330759a1a",
+  "invalid": 6,
+  "marine": 379,
+  "all": 3558,
+  "lakeOnly": 597,
+  "lakeCells": 598,
+  "priorOnLakes": 400,
+  "priorTimingOnLakes": 323,
+  "partial": [],
+  "seasonal": 2961,
+  "full": 2961,
+  "continuousChanges": 401,
+  "carrierChanges": 3,
+  "nonzero": [
+   1073,
+   1678,
+   703
+  ]
+ },
+ {
+  "seed": 1529702797,
+  "source": "16513e920d7cac3a36d18b120d8ebc05243ea9f52681fd48f73aa527b4ec7f21",
+  "hash": "26914d04ce39203cdda1fc9620de2624a7c7bd9b7eb43088175cbb0109235ee0",
+  "invalid": 6,
+  "marine": 414,
+  "all": 2245,
+  "lakeOnly": 217,
+  "lakeCells": 217,
+  "priorOnLakes": 133,
+  "priorTimingOnLakes": 107,
+  "partial": [],
+  "seasonal": 2028,
+  "full": 2028,
+  "continuousChanges": 229,
+  "carrierChanges": 0,
+  "nonzero": [
+   528,
+   1070,
+   401
+  ]
+ }
+]

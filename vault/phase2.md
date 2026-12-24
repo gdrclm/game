@@ -1,5 +1,7 @@
 # phase2
 
+[Вода и время](../docs/context/review/phase2-lab/WATER_FIELDS.md) · `docs/context/review/phase2-lab/carriers.cjs:ownership` → `water_fields.cjs:interpret` → `water_chain.cjs:sources`. `intersection.py:measure` и `cadence.cjs:timing` различают порядок. Для наземной области `exposure.py:measure` → `dry.cjs:scope`. Это пробы владельцев. Полный строгий вход ещё открыт. [[weather_sources]]
+
 [География и погода](../docs/context/review/phase2-lab/CHECKPOINT.md) · `docs/context/review/phase2-lab/check.py:settled,weather` сверяет журнал с десятью исходными корнями, пути см. [[macro]], контроль ветра [[weather_sources]].
 
 [24 оси](../docs/context/review/phase2-lab/PROJECTION.md) · `docs/context/review/phase2-lab/projection.cjs:fromVerified` читает полный проверенный пакет. `projection-test.cjs:reversible` проверяет окно маршрута. Четыре оси неполны. Погодные ограничения см. [[weather_sources]].

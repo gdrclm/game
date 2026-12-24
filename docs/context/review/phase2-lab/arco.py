@@ -54,7 +54,7 @@ def decode(meta,key,raw):
 
 
 def start(year):
-    if year not in DATES:
+    if year not in (*DATES,2018):
         raise ValueError('year')
     return int((np.datetime64(f'{year}-01-01')-BASE).astype(int))*4
 
@@ -64,7 +64,7 @@ def names(year,feature):
     return [f'{feature}/{j}.0.0' for j in range(begin//40,(begin+SAMPLES+39)//40)]
 
 
-def fetch(root):
+def fetch(root,dates=DATES):
     root.mkdir(exist_ok=True,parents=True)
     metadata=acquire(root,'.zmetadata')
     if sha(metadata)!=META:
@@ -75,7 +75,7 @@ def fetch(root):
         attr=meta[k+'/.zattrs']
         assert attr['units']==u and attr['_ARRAY_DIMENSIONS']==['time','longitude','latitude']
         assert meta[k+'/.zarray']['chunks']==[40,128,64]
-        for y in DATES:
+        for y in dates:
             keys.extend(names(y,k))
     def one(key):
         raw=acquire(root,key)

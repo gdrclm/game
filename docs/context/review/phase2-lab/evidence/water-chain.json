@@ -1,0 +1,1862 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "source": "a36b3a5ec6c9c242896b5aba152874429982af2f6e399c2b56365c7e2a14c143",
+  "scope": {
+   "exposed": 5860,
+   "marine": 533,
+   "bandsWithoutDryApproach": 12
+  },
+  "coverage": "3c544bce57ce9802284cd3dd0e3fc1a194936a7296601d773d1539792c574344",
+  "measured": "38cfcfce1433408faf923dac534744f0644fb51dc6c658bfdd9938ef75f8b73e",
+  "historical": "35e33e7fb36a7374ffa13eb1978f6f0938de1916b47fe38bd21038b4b9abc3b7",
+  "script": "9791ef096fc2ac33731004b60e425e2a9cf9a0e1c35ad7e7254abca4be5cfbd2",
+  "emptyByField": {
+   "waterReliabilityInverse": 96,
+   "waterStress": 312,
+   "droughtPressure": 458,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 3086,
+     "changed": 423,
+     "mean": 0.0013954688917692814,
+     "maximum": 0.05549399999999999
+    },
+    "foodReliabilityInverse": {
+     "total": 3086,
+     "changed": 423,
+     "mean": 0.0014939572261827617,
+     "maximum": 0.06037799999999999
+    },
+    "fertilitySupportInverse": {
+     "total": 3086,
+     "changed": 423,
+     "mean": 0.000784200907323396,
+     "maximum": 0.03026899999999999
+    },
+    "scarcityBaseline": {
+     "total": 3086,
+     "changed": 423,
+     "mean": 0.0015520346727154893,
+     "maximum": 0.06167599999999998
+    },
+    "scarcityCadence": {
+     "total": 3086,
+     "changed": 3038,
+     "mean": 0.0583882770576798,
+     "maximum": 0.16152
+    },
+    "deficitPersistence": {
+     "total": 3086,
+     "changed": 3038,
+     "mean": 0.11437783765392096,
+     "maximum": 0.295422
+    },
+    "shortageRecurrence": {
+     "total": 3086,
+     "changed": 3038,
+     "mean": 0.05852605314322743,
+     "maximum": 0.15632200000000002
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 3086,
+     "changed": 3086,
+     "mean": 0.15883753240440715,
+     "maximum": 0.341071
+    },
+    "foodReliabilityInverse": {
+     "total": 3086,
+     "changed": 3086,
+     "mean": 0.16957008230719334,
+     "maximum": 0.323084
+    },
+    "fertilitySupportInverse": {
+     "total": 3086,
+     "changed": 3086,
+     "mean": 0.09640270544394042,
+     "maximum": 0.23349799999999998
+    },
+    "scarcityBaseline": {
+     "total": 3086,
+     "changed": 3086,
+     "mean": 0.1531367838626056,
+     "maximum": 0.325174
+    },
+    "scarcityCadence": {
+     "total": 3086,
+     "changed": 3085,
+     "mean": 0.16642588302009095,
+     "maximum": 0.36150400000000005
+    },
+    "deficitPersistence": {
+     "total": 3086,
+     "changed": 3086,
+     "mean": 0.3857318690861958,
+     "maximum": 0.739705
+    },
+    "shortageRecurrence": {
+     "total": 3086,
+     "changed": 3086,
+     "mean": 0.19176554860661063,
+     "maximum": 0.39929
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 533,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2768,
+    "changed": 2761,
+    "mean": 0.5878703760838127,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.3901966752167647,
+    "maximum": 0.879017
+   },
+   "droughtPressure": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.49818497326589944,
+    "maximum": 0.865176
+   },
+   "floodInstability": {
+    "total": 2768,
+    "changed": 126,
+    "mean": 0.0007422424132947983,
+    "maximum": 0.134889
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1282,
+   "waterStress": 1651,
+   "droughtPressure": 1485,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "source": "fea9b1631db693c26629d08f9c1948d170e68d84cb333f4e6238d729393f8e71",
+  "scope": {
+   "exposed": 4822,
+   "marine": 449,
+   "bandsWithoutDryApproach": 15
+  },
+  "coverage": "71192be5e931122cfbd7eccb59fa6418d589491663d240710dd0adc7930d87c0",
+  "measured": "6d8017bb02bad00bb280821e516c3fe11d66c4e571e06fbb91f6f9379f85f801",
+  "historical": "7c7551f3b79d4c2b8ae79557f5a723f00298f1913c89d66892861ba47f6b71eb",
+  "script": "59578350000cf6ec40a29c832119afac4b4e6b6dff59f4b3b99ef915d09dadc9",
+  "emptyByField": {
+   "waterReliabilityInverse": 87,
+   "waterStress": 383,
+   "droughtPressure": 541,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2444,
+     "changed": 395,
+     "mean": 0.0016745830605564645,
+     "maximum": 0.06644800000000001
+    },
+    "foodReliabilityInverse": {
+     "total": 2444,
+     "changed": 395,
+     "mean": 0.0017830556464811785,
+     "maximum": 0.07225700000000002
+    },
+    "fertilitySupportInverse": {
+     "total": 2444,
+     "changed": 395,
+     "mean": 0.0009397675941080187,
+     "maximum": 0.036248
+    },
+    "scarcityBaseline": {
+     "total": 2444,
+     "changed": 396,
+     "mean": 0.0018710429623567924,
+     "maximum": 0.07403400000000002
+    },
+    "scarcityCadence": {
+     "total": 2444,
+     "changed": 2272,
+     "mean": 0.05649603887070377,
+     "maximum": 0.131075
+    },
+    "deficitPersistence": {
+     "total": 2444,
+     "changed": 2272,
+     "mean": 0.11082507242225834,
+     "maximum": 0.24289100000000002
+    },
+    "shortageRecurrence": {
+     "total": 2444,
+     "changed": 2272,
+     "mean": 0.056357170212765956,
+     "maximum": 0.125801
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2444,
+     "changed": 2444,
+     "mean": 0.17162023527004922,
+     "maximum": 0.341713
+    },
+    "foodReliabilityInverse": {
+     "total": 2444,
+     "changed": 2444,
+     "mean": 0.1806067565466452,
+     "maximum": 0.32753
+    },
+    "fertilitySupportInverse": {
+     "total": 2444,
+     "changed": 2444,
+     "mean": 0.106546260638298,
+     "maximum": 0.232608
+    },
+    "scarcityBaseline": {
+     "total": 2444,
+     "changed": 2444,
+     "mean": 0.1633642925531917,
+     "maximum": 0.315009
+    },
+    "scarcityCadence": {
+     "total": 2444,
+     "changed": 2441,
+     "mean": 0.17328703068739745,
+     "maximum": 0.369779
+    },
+    "deficitPersistence": {
+     "total": 2444,
+     "changed": 2444,
+     "mean": 0.4168872819148945,
+     "maximum": 0.746744
+    },
+    "shortageRecurrence": {
+     "total": 2444,
+     "changed": 2443,
+     "mean": 0.20269281792144042,
+     "maximum": 0.39769
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 449,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2402,
+    "changed": 2379,
+    "mean": 0.5959007352206493,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2402,
+    "changed": 2402,
+    "mean": 0.4166273118234765,
+    "maximum": 0.904345
+   },
+   "droughtPressure": {
+    "total": 2402,
+    "changed": 2402,
+    "mean": 0.5214961444629528,
+    "maximum": 0.865155
+   },
+   "floodInstability": {
+    "total": 2402,
+    "changed": 85,
+    "mean": 0.0006913971690258125,
+    "maximum": 0.194846
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1032,
+   "waterStress": 1344,
+   "droughtPressure": 1163,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "source": "61539381aa094da56cf029897efad9f11917bf0ea838365b6ae65fb8ed401b3a",
+  "scope": {
+   "exposed": 5136,
+   "marine": 379,
+   "bandsWithoutDryApproach": 22
+  },
+  "coverage": "e76046feef57659ec420ad941397c68b44dd9e83b5dcde6e7c95c5361aa15918",
+  "measured": "9a04cccd968b731d42348e6bbb6d9d62d146777b1340ba00f1b271af9dd58181",
+  "historical": "7cdef053c50801d04e2b895303f1bd3418554e7b9d172c6fd60ef3dfaa7f7ca3",
+  "script": "3b428f5eec1cfde0967a88d78ec44a085200fb0594bca9bea4885fb52ff84e09",
+  "emptyByField": {
+   "waterReliabilityInverse": 87,
+   "waterStress": 218,
+   "droughtPressure": 339,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2579,
+     "changed": 370,
+     "mean": 0.0014900096936797205,
+     "maximum": 0.05466399999999999
+    },
+    "foodReliabilityInverse": {
+     "total": 2579,
+     "changed": 370,
+     "mean": 0.0016078914307871275,
+     "maximum": 0.05712800000000001
+    },
+    "fertilitySupportInverse": {
+     "total": 2579,
+     "changed": 370,
+     "mean": 0.0008230473051570376,
+     "maximum": 0.031363
+    },
+    "scarcityBaseline": {
+     "total": 2579,
+     "changed": 370,
+     "mean": 0.001663252423419931,
+     "maximum": 0.062035999999999994
+    },
+    "scarcityCadence": {
+     "total": 2579,
+     "changed": 2549,
+     "mean": 0.06315490345094998,
+     "maximum": 0.13925900000000002
+    },
+    "deficitPersistence": {
+     "total": 2579,
+     "changed": 2549,
+     "mean": 0.12509853392787923,
+     "maximum": 0.2500740000000001
+    },
+    "shortageRecurrence": {
+     "total": 2579,
+     "changed": 2549,
+     "mean": 0.06323245792943012,
+     "maximum": 0.134956
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.16529745715393532,
+     "maximum": 0.341808
+    },
+    "foodReliabilityInverse": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.1804899523070956,
+     "maximum": 0.321347
+    },
+    "fertilitySupportInverse": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.09839017060876322,
+     "maximum": 0.226045
+    },
+    "scarcityBaseline": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.16049683288096175,
+     "maximum": 0.312347
+    },
+    "scarcityCadence": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.1726034210934474,
+     "maximum": 0.35837399999999997
+    },
+    "deficitPersistence": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.39797199418379303,
+     "maximum": 0.744549
+    },
+    "shortageRecurrence": {
+     "total": 2579,
+     "changed": 2579,
+     "mean": 0.19740401744862368,
+     "maximum": 0.39308899999999997
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2391,
+    "changed": 2389,
+    "mean": 0.601267388958595,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2391,
+    "changed": 2391,
+    "mean": 0.3930167632789622,
+    "maximum": 0.869282
+   },
+   "droughtPressure": {
+    "total": 2391,
+    "changed": 2391,
+    "mean": 0.5076239962358845,
+    "maximum": 0.865165
+   },
+   "floodInstability": {
+    "total": 2391,
+    "changed": 89,
+    "mean": 0.0005761246340443329,
+    "maximum": 0.151242
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1193,
+   "waterStress": 1486,
+   "droughtPressure": 1334,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "source": "5128b6f489eaf77e7849fe9427072cf3a4297e474244006c995c09d878615a4d",
+  "scope": {
+   "exposed": 5945,
+   "marine": 451,
+   "bandsWithoutDryApproach": 15
+  },
+  "coverage": "82c5e615e1c7001b7588c413c49e8b16638c4534c02f182c2ad0da2233c47481",
+  "measured": "cf6d905180db63fadcbd5f795670f5a49417ce979bc56c9df48e3baa5ba02e76",
+  "historical": "ea8020728064a2a8f96733f94e5ee429fca6b7e638c73ec3cfbfc15a9403c7eb",
+  "script": "7b4a3e1d1d9927f5530a3abed3af0d89d14204ed3a3db599de75f4702aaeba52",
+  "emptyByField": {
+   "waterReliabilityInverse": 84,
+   "waterStress": 355,
+   "droughtPressure": 523,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 3039,
+     "changed": 453,
+     "mean": 0.0015960352089503132,
+     "maximum": 0.04663400000000001
+    },
+    "foodReliabilityInverse": {
+     "total": 3039,
+     "changed": 453,
+     "mean": 0.0017076531753866403,
+     "maximum": 0.051898
+    },
+    "fertilitySupportInverse": {
+     "total": 3039,
+     "changed": 453,
+     "mean": 0.0008903616321158269,
+     "maximum": 0.024376999999999996
+    },
+    "scarcityBaseline": {
+     "total": 3039,
+     "changed": 453,
+     "mean": 0.0017819371503784134,
+     "maximum": 0.052265000000000006
+    },
+    "scarcityCadence": {
+     "total": 3039,
+     "changed": 2936,
+     "mean": 0.060514877262257245,
+     "maximum": 0.12880999999999998
+    },
+    "deficitPersistence": {
+     "total": 3039,
+     "changed": 2936,
+     "mean": 0.11965402994406014,
+     "maximum": 0.23415800000000003
+    },
+    "shortageRecurrence": {
+     "total": 3039,
+     "changed": 2936,
+     "mean": 0.06051639124712066,
+     "maximum": 0.124434
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.17437294702204661,
+     "maximum": 0.344129
+    },
+    "foodReliabilityInverse": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.1855015172754199,
+     "maximum": 0.331161
+    },
+    "fertilitySupportInverse": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.10639468575189209,
+     "maximum": 0.23111199999999998
+    },
+    "scarcityBaseline": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.1678436334320499,
+     "maximum": 0.319409
+    },
+    "scarcityCadence": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.1763555488647587,
+     "maximum": 0.36072899999999997
+    },
+    "deficitPersistence": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.4205246314577173,
+     "maximum": 0.740203
+    },
+    "shortageRecurrence": {
+     "total": 3039,
+     "changed": 3039,
+     "mean": 0.20446117143797324,
+     "maximum": 0.393604
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 451,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2849,
+    "changed": 2833,
+    "mean": 0.5912799347139358,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2849,
+    "changed": 2849,
+    "mean": 0.4069350638820628,
+    "maximum": 0.900383
+   },
+   "droughtPressure": {
+    "total": 2849,
+    "changed": 2849,
+    "mean": 0.5154425945945961,
+    "maximum": 0.865183
+   },
+   "floodInstability": {
+    "total": 2849,
+    "changed": 106,
+    "mean": 0.0004939859599859596,
+    "maximum": 0.061362
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1382,
+   "waterStress": 1704,
+   "droughtPressure": 1508,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "source": "f221ed73549341e1aff90201f9aaedead69988f2912d35de26198552311451b2",
+  "scope": {
+   "exposed": 4268,
+   "marine": 419,
+   "bandsWithoutDryApproach": 14
+  },
+  "coverage": "f25062664c1cb1bedfb44850ccfee326ee460872f4156b06f58f1af6d35b79e6",
+  "measured": "14d2a4436700e902e6cf032e13f67ff3dec77a80540496107878c981efd57d48",
+  "historical": "4c5953ffb988782e9fd05f7d395ed10e50de5003de74d19c1467a15e86eea3de",
+  "script": "def3b5668e9be8022fda5bae22e719037c58cf8f1d7d3281bd0fcd1f4916468e",
+  "emptyByField": {
+   "waterReliabilityInverse": 75,
+   "waterStress": 376,
+   "droughtPressure": 502,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2106,
+     "changed": 321,
+     "mean": 0.0018224396961063639,
+     "maximum": 0.06476499999999999
+    },
+    "foodReliabilityInverse": {
+     "total": 2106,
+     "changed": 321,
+     "mean": 0.0019703466286799614,
+     "maximum": 0.07092000000000001
+    },
+    "fertilitySupportInverse": {
+     "total": 2106,
+     "changed": 321,
+     "mean": 0.0010128162393162386,
+     "maximum": 0.03457199999999999
+    },
+    "scarcityBaseline": {
+     "total": 2106,
+     "changed": 321,
+     "mean": 0.0020265569800569793,
+     "maximum": 0.07153500000000002
+    },
+    "scarcityCadence": {
+     "total": 2106,
+     "changed": 2062,
+     "mean": 0.061675452516619204,
+     "maximum": 0.13078900000000002
+    },
+    "deficitPersistence": {
+     "total": 2106,
+     "changed": 2062,
+     "mean": 0.12048754463437802,
+     "maximum": 0.24926899999999996
+    },
+    "shortageRecurrence": {
+     "total": 2106,
+     "changed": 2062,
+     "mean": 0.061405964387464394,
+     "maximum": 0.12655199999999997
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2106,
+     "changed": 2106,
+     "mean": 0.17572119420702775,
+     "maximum": 0.35025
+    },
+    "foodReliabilityInverse": {
+     "total": 2106,
+     "changed": 2106,
+     "mean": 0.18243321415004785,
+     "maximum": 0.323875
+    },
+    "fertilitySupportInverse": {
+     "total": 2106,
+     "changed": 2106,
+     "mean": 0.11022838793922142,
+     "maximum": 0.231722
+    },
+    "scarcityBaseline": {
+     "total": 2106,
+     "changed": 2106,
+     "mean": 0.16854600569800585,
+     "maximum": 0.332637
+    },
+    "scarcityCadence": {
+     "total": 2106,
+     "changed": 2105,
+     "mean": 0.17212194254510937,
+     "maximum": 0.360364
+    },
+    "deficitPersistence": {
+     "total": 2106,
+     "changed": 2106,
+     "mean": 0.4223195944919285,
+     "maximum": 0.74259
+    },
+    "shortageRecurrence": {
+     "total": 2106,
+     "changed": 2106,
+     "mean": 0.20269120750237432,
+     "maximum": 0.395466
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 419,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2106,
+    "changed": 2064,
+    "mean": 0.5836636329534669,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2106,
+    "changed": 2106,
+    "mean": 0.42481729487179065,
+    "maximum": 0.889329
+   },
+   "droughtPressure": {
+    "total": 2106,
+    "changed": 2106,
+    "mean": 0.5302581761633374,
+    "maximum": 0.865138
+   },
+   "floodInstability": {
+    "total": 2106,
+    "changed": 90,
+    "mean": 0.0007478556505223179,
+    "maximum": 0.097173
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 936,
+   "waterStress": 1134,
+   "droughtPressure": 996,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "source": "6877b5e36a16906a778e20e6037313f35c4e0d9fdc55c6be3777811213bc44f1",
+  "scope": {
+   "exposed": 5042,
+   "marine": 464,
+   "bandsWithoutDryApproach": 21
+  },
+  "coverage": "0d37c6c1949b3536f64e347b27ee65e02a5ea4a23e4c69df219bb2b4ca5c4d48",
+  "measured": "b74d263ba45b4b90619c799388af10952fa6012f1ecad1ea87ecd2ff60fa9a30",
+  "historical": "83e084513775fa276f44cbd61280051ce1846b4caea29fb30b965040648d994f",
+  "script": "564c2a2e616fbb1145b4e5adf495623226bb87ec7c46f2ecb6f7b5ea4355c237",
+  "emptyByField": {
+   "waterReliabilityInverse": 73,
+   "waterStress": 432,
+   "droughtPressure": 574,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2648,
+     "changed": 389,
+     "mean": 0.0013966283987915406,
+     "maximum": 0.044833999999999985
+    },
+    "foodReliabilityInverse": {
+     "total": 2648,
+     "changed": 388,
+     "mean": 0.0014873549848942605,
+     "maximum": 0.04715999999999998
+    },
+    "fertilitySupportInverse": {
+     "total": 2648,
+     "changed": 389,
+     "mean": 0.0007899992447129909,
+     "maximum": 0.025176000000000018
+    },
+    "scarcityBaseline": {
+     "total": 2648,
+     "changed": 389,
+     "mean": 0.0015587503776435026,
+     "maximum": 0.050429
+    },
+    "scarcityCadence": {
+     "total": 2648,
+     "changed": 2569,
+     "mean": 0.05881794070996985,
+     "maximum": 0.1345
+    },
+    "deficitPersistence": {
+     "total": 2648,
+     "changed": 2569,
+     "mean": 0.11597616238670694,
+     "maximum": 0.27515700000000004
+    },
+    "shortageRecurrence": {
+     "total": 2648,
+     "changed": 2569,
+     "mean": 0.05871023791540791,
+     "maximum": 0.13042499999999996
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.172017523413897,
+     "maximum": 0.344734
+    },
+    "foodReliabilityInverse": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.18127839086102715,
+     "maximum": 0.32160900000000003
+    },
+    "fertilitySupportInverse": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.1062859135196377,
+     "maximum": 0.230098
+    },
+    "scarcityBaseline": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.16356905626888205,
+     "maximum": 0.324985
+    },
+    "scarcityCadence": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.17450716993957688,
+     "maximum": 0.370017
+    },
+    "deficitPersistence": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.41701440785498456,
+     "maximum": 0.740686
+    },
+    "shortageRecurrence": {
+     "total": 2648,
+     "changed": 2648,
+     "mean": 0.20382357401812692,
+     "maximum": 0.39897499999999997
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 464,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2323,
+    "changed": 2275,
+    "mean": 0.5736321782178241,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2323,
+    "changed": 2323,
+    "mean": 0.424540501937148,
+    "maximum": 0.895679
+   },
+   "droughtPressure": {
+    "total": 2323,
+    "changed": 2323,
+    "mean": 0.5384269599655601,
+    "maximum": 0.86516
+   },
+   "floodInstability": {
+    "total": 2323,
+    "changed": 80,
+    "mean": 0.0003839393026259151,
+    "maximum": 0.079439
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1119,
+   "waterStress": 1268,
+   "droughtPressure": 1110,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "source": "aa0e72bb221d0140f925634d0b46f0691800cfd9a8d8d1727952fca794097bd6",
+  "scope": {
+   "exposed": 5091,
+   "marine": 487,
+   "bandsWithoutDryApproach": 22
+  },
+  "coverage": "e52c58ee6eef0838d9c9f341e00e083166d2a9531ed5e658bd7498bfc28d1f91",
+  "measured": "8eafe1a7bbfc9b70f5b1379c74c7472dd50a4ede0228b3bbc8c7b1dc9b4d966a",
+  "historical": "5f31561525985655832659a3d0d66db007b566f482585429554a1ef9133d4a26",
+  "script": "6619bb4a1a6cb06d3b507ce83021ab935323a1be1b8de7f292168b9a1a283991",
+  "emptyByField": {
+   "waterReliabilityInverse": 69,
+   "waterStress": 299,
+   "droughtPressure": 424,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2476,
+     "changed": 392,
+     "mean": 0.0015936724555735049,
+     "maximum": 0.07073800000000002
+    },
+    "foodReliabilityInverse": {
+     "total": 2476,
+     "changed": 392,
+     "mean": 0.0017120105008077535,
+     "maximum": 0.075327
+    },
+    "fertilitySupportInverse": {
+     "total": 2476,
+     "changed": 392,
+     "mean": 0.0008784426494345723,
+     "maximum": 0.038977
+    },
+    "scarcityBaseline": {
+     "total": 2476,
+     "changed": 392,
+     "mean": 0.0017792710016155085,
+     "maximum": 0.07816200000000001
+    },
+    "scarcityCadence": {
+     "total": 2476,
+     "changed": 2435,
+     "mean": 0.060023039983844916,
+     "maximum": 0.143791
+    },
+    "deficitPersistence": {
+     "total": 2476,
+     "changed": 2435,
+     "mean": 0.11646808077544449,
+     "maximum": 0.26292099999999996
+    },
+    "shortageRecurrence": {
+     "total": 2476,
+     "changed": 2435,
+     "mean": 0.05958945234248792,
+     "maximum": 0.139349
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2476,
+     "changed": 2476,
+     "mean": 0.1671511462035543,
+     "maximum": 0.338155
+    },
+    "foodReliabilityInverse": {
+     "total": 2476,
+     "changed": 2476,
+     "mean": 0.18170808077544462,
+     "maximum": 0.314395
+    },
+    "fertilitySupportInverse": {
+     "total": 2476,
+     "changed": 2476,
+     "mean": 0.10100572536348934,
+     "maximum": 0.228348
+    },
+    "scarcityBaseline": {
+     "total": 2476,
+     "changed": 2476,
+     "mean": 0.16062890064620378,
+     "maximum": 0.32318
+    },
+    "scarcityCadence": {
+     "total": 2476,
+     "changed": 2473,
+     "mean": 0.1718430759289177,
+     "maximum": 0.365134
+    },
+    "deficitPersistence": {
+     "total": 2476,
+     "changed": 2476,
+     "mean": 0.4015165779483043,
+     "maximum": 0.747144
+    },
+    "shortageRecurrence": {
+     "total": 2476,
+     "changed": 2476,
+     "mean": 0.19683955452342528,
+     "maximum": 0.398558
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 487,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2322,
+    "changed": 2303,
+    "mean": 0.629804505167962,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2322,
+    "changed": 2322,
+    "mean": 0.4045575766580488,
+    "maximum": 0.879012
+   },
+   "droughtPressure": {
+    "total": 2322,
+    "changed": 2322,
+    "mean": 0.5110706571920749,
+    "maximum": 0.865173
+   },
+   "floodInstability": {
+    "total": 2322,
+    "changed": 94,
+    "mean": 0.0007714168819982772,
+    "maximum": 0.120776
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 979,
+   "waterStress": 1409,
+   "droughtPressure": 1258,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "source": "6a30c3bedfdb683cea8159fc64fdf59b402ee9334233fee26b2d3ca10d871699",
+  "scope": {
+   "exposed": 4152,
+   "marine": 410,
+   "bandsWithoutDryApproach": 13
+  },
+  "coverage": "835b2f68972b6cebc170f7161d888796865652a4790fdce571d5d44f5af59a27",
+  "measured": "bae335f7754e4124cb3418d80f25aec93ad607b7285ba6fe4ba46ca09179e88a",
+  "historical": "dff7b385397e929dc5af9b932bf8da89815e0613887236a30c524e7c16362e2b",
+  "script": "22fd3e9342708abdebb7f754def4fde56a85b2d42f4e1e8121e2a98736a0d771",
+  "emptyByField": {
+   "waterReliabilityInverse": 60,
+   "waterStress": 425,
+   "droughtPressure": 558,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2309,
+     "changed": 293,
+     "mean": 0.0012661697704634035,
+     "maximum": 0.060068999999999984
+    },
+    "foodReliabilityInverse": {
+     "total": 2309,
+     "changed": 293,
+     "mean": 0.0013516379385015169,
+     "maximum": 0.06605
+    },
+    "fertilitySupportInverse": {
+     "total": 2309,
+     "changed": 293,
+     "mean": 0.0007127765266349067,
+     "maximum": 0.031842999999999996
+    },
+    "scarcityBaseline": {
+     "total": 2309,
+     "changed": 293,
+     "mean": 0.001414483759203119,
+     "maximum": 0.06706199999999998
+    },
+    "scarcityCadence": {
+     "total": 2309,
+     "changed": 1938,
+     "mean": 0.05212423646600257,
+     "maximum": 0.135547
+    },
+    "deficitPersistence": {
+     "total": 2309,
+     "changed": 1938,
+     "mean": 0.10168121914248601,
+     "maximum": 0.24543199999999998
+    },
+    "shortageRecurrence": {
+     "total": 2309,
+     "changed": 1938,
+     "mean": 0.051799375487223874,
+     "maximum": 0.131631
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2309,
+     "changed": 2309,
+     "mean": 0.16621639367691662,
+     "maximum": 0.34035000000000004
+    },
+    "foodReliabilityInverse": {
+     "total": 2309,
+     "changed": 2309,
+     "mean": 0.1701167202252056,
+     "maximum": 0.31754
+    },
+    "fertilitySupportInverse": {
+     "total": 2309,
+     "changed": 2309,
+     "mean": 0.10453225855348623,
+     "maximum": 0.22832200000000002
+    },
+    "scarcityBaseline": {
+     "total": 2309,
+     "changed": 2309,
+     "mean": 0.15394032135123425,
+     "maximum": 0.314151
+    },
+    "scarcityCadence": {
+     "total": 2309,
+     "changed": 2308,
+     "mean": 0.15997124122996956,
+     "maximum": 0.353188
+    },
+    "deficitPersistence": {
+     "total": 2309,
+     "changed": 2309,
+     "mean": 0.3991381476829795,
+     "maximum": 0.737713
+    },
+    "shortageRecurrence": {
+     "total": 2309,
+     "changed": 2309,
+     "mean": 0.1904217973148548,
+     "maximum": 0.393179
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 410,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2080,
+    "changed": 2051,
+    "mean": 0.5497113312500034,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2080,
+    "changed": 2080,
+    "mean": 0.4171500206730726,
+    "maximum": 0.878844
+   },
+   "droughtPressure": {
+    "total": 2080,
+    "changed": 2080,
+    "mean": 0.5206527278846202,
+    "maximum": 0.865122
+   },
+   "floodInstability": {
+    "total": 2080,
+    "changed": 68,
+    "mean": 0.0004918326923076922,
+    "maximum": 0.163587
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 946,
+   "waterStress": 1070,
+   "droughtPressure": 911,
+   "floodInstability": 1
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "source": "897a106e698f6944639e2a72c2e328ed5f09e619057c5e775d3babcd0de114a0",
+  "scope": {
+   "exposed": 6933,
+   "marine": 379,
+   "bandsWithoutDryApproach": 28
+  },
+  "coverage": "ce309b7cf82544c7299867cb7067ae8c03fc5bf0b0ce247f56e8f2fb12327427",
+  "measured": "d40877aa560b72f7e76842fda1d2731ff017277e80d52136411142a7f7b6873d",
+  "historical": "4152c1a4fe97349de6e187461c9d67791292c65d559263dc6d4bf87f52335d8e",
+  "script": "a43c4ee2d97a2b1bc3c69cf87c2f0b1060666c745289262e0b3ea3d1211b43d2",
+  "emptyByField": {
+   "waterReliabilityInverse": 123,
+   "waterStress": 278,
+   "droughtPressure": 468,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 3558,
+     "changed": 470,
+     "mean": 0.0012497698145025288,
+     "maximum": 0.05566199999999999
+    },
+    "foodReliabilityInverse": {
+     "total": 3558,
+     "changed": 470,
+     "mean": 0.0013312670039347951,
+     "maximum": 0.061327999999999994
+    },
+    "fertilitySupportInverse": {
+     "total": 3558,
+     "changed": 470,
+     "mean": 0.0006954626194491289,
+     "maximum": 0.030333
+    },
+    "scarcityBaseline": {
+     "total": 3558,
+     "changed": 470,
+     "mean": 0.001397211073636875,
+     "maximum": 0.06206400000000001
+    },
+    "scarcityCadence": {
+     "total": 3558,
+     "changed": 3472,
+     "mean": 0.05901385806632921,
+     "maximum": 0.128111
+    },
+    "deficitPersistence": {
+     "total": 3558,
+     "changed": 3472,
+     "mean": 0.11616900983698712,
+     "maximum": 0.24364799999999998
+    },
+    "shortageRecurrence": {
+     "total": 3558,
+     "changed": 3472,
+     "mean": 0.05880221051152336,
+     "maximum": 0.12112900000000001
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.16479466863406428,
+     "maximum": 0.343777
+    },
+    "foodReliabilityInverse": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.18654786200112433,
+     "maximum": 0.331744
+    },
+    "fertilitySupportInverse": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.09558252529510958,
+     "maximum": 0.224434
+    },
+    "scarcityBaseline": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.1607791312535132,
+     "maximum": 0.323164
+    },
+    "scarcityCadence": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.1822434718943227,
+     "maximum": 0.36522
+    },
+    "deficitPersistence": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.39605282518268653,
+     "maximum": 0.745118
+    },
+    "shortageRecurrence": {
+     "total": 3558,
+     "changed": 3558,
+     "mean": 0.20443182743114094,
+     "maximum": 0.39791200000000004
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 379,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 3139,
+    "changed": 3139,
+    "mean": 0.6302813720930275,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 3139,
+    "changed": 3139,
+    "mean": 0.36606123446957894,
+    "maximum": 0.879058
+   },
+   "droughtPressure": {
+    "total": 3139,
+    "changed": 3139,
+    "mean": 0.49115847594775164,
+    "maximum": 0.865203
+   },
+   "floodInstability": {
+    "total": 3139,
+    "changed": 98,
+    "mean": 0.0004266129340554318,
+    "maximum": 0.073859
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1524,
+   "waterStress": 2122,
+   "droughtPressure": 1898,
+   "floodInstability": 0
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "source": "01331a019178e9cf2595a5171d02327abc301f7a09250aca0a967d05d36af243",
+  "scope": {
+   "exposed": 4277,
+   "marine": 414,
+   "bandsWithoutDryApproach": 6
+  },
+  "coverage": "cea6e168febf2302a268867c6def5f6fee069d059e74e6f54cd7a1f5396c3ca3",
+  "measured": "e6d857ce362217edfdce74bfbafd2c1ca4a309e4768b72345eb3ffee3adbbb45",
+  "historical": "c70d07408a22b6d14ab74207559cb6b62ade9d49094725ff11a0deeb4c8a6325",
+  "script": "a25ced68aff304ef54ae17cf04e56e28378d8aafd4c3af44b7386627bf7abac4",
+  "emptyByField": {
+   "waterReliabilityInverse": 44,
+   "waterStress": 430,
+   "droughtPressure": 584,
+   "floodInstability": 0
+  },
+  "landChanges": {
+   "exactArea": {
+    "foodStress": {
+     "total": 2245,
+     "changed": 334,
+     "mean": 0.0015054347438752786,
+     "maximum": 0.04768
+    },
+    "foodReliabilityInverse": {
+     "total": 2245,
+     "changed": 334,
+     "mean": 0.0016149002227171503,
+     "maximum": 0.052820000000000006
+    },
+    "fertilitySupportInverse": {
+     "total": 2245,
+     "changed": 334,
+     "mean": 0.0008461755011135861,
+     "maximum": 0.02758200000000001
+    },
+    "scarcityBaseline": {
+     "total": 2245,
+     "changed": 334,
+     "mean": 0.00167298841870824,
+     "maximum": 0.05288200000000001
+    },
+    "scarcityCadence": {
+     "total": 2245,
+     "changed": 2082,
+     "mean": 0.05568849309576832,
+     "maximum": 0.127543
+    },
+    "deficitPersistence": {
+     "total": 2245,
+     "changed": 2082,
+     "mean": 0.11114289086859697,
+     "maximum": 0.24213
+    },
+    "shortageRecurrence": {
+     "total": 2245,
+     "changed": 2082,
+     "mean": 0.05588332828507799,
+     "maximum": 0.12382600000000002
+    }
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.18295148017817411,
+     "maximum": 0.33751600000000004
+    },
+    "foodReliabilityInverse": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.18170959287305133,
+     "maximum": 0.326904
+    },
+    "fertilitySupportInverse": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.1188226476614701,
+     "maximum": 0.229439
+    },
+    "scarcityBaseline": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.17546543875278417,
+     "maximum": 0.331213
+    },
+    "scarcityCadence": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.17712418708240554,
+     "maximum": 0.34924099999999997
+    },
+    "deficitPersistence": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.43466827616926473,
+     "maximum": 0.74658
+    },
+    "shortageRecurrence": {
+     "total": 2245,
+     "changed": 2245,
+     "mean": 0.21058001113585736,
+     "maximum": 0.38618600000000003
+    }
+   }
+  },
+  "oceanChanges": {
+   "foodStress": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "foodReliabilityInverse": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "fertilitySupportInverse": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityBaseline": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "scarcityCadence": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "deficitPersistence": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   },
+   "shortageRecurrence": {
+    "total": 414,
+    "changed": 0,
+    "mean": 0,
+    "maximum": 0
+   }
+  },
+  "changes": {
+   "waterReliabilityInverse": {
+    "total": 2026,
+    "changed": 2000,
+    "mean": 0.5244228203356311,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2026,
+    "changed": 2026,
+    "mean": 0.44981493583416254,
+    "maximum": 0.895624
+   },
+   "droughtPressure": {
+    "total": 2026,
+    "changed": 2026,
+    "mean": 0.5551393746298147,
+    "maximum": 0.865134
+   },
+   "floodInstability": {
+    "total": 2026,
+    "changed": 84,
+    "mean": 0.0007492305034550835,
+    "maximum": 0.074557
+   }
+  },
+  "positive": {
+   "waterReliabilityInverse": 1128,
+   "waterStress": 1018,
+   "droughtPressure": 839,
+   "floodInstability": 0
+  }
+ }
+]

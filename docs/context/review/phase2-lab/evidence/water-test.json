@@ -1,0 +1,360 @@
+{
+ "tests": {
+  "controls": [
+   {
+    "field": "waterReliabilityInverse",
+    "from": 0,
+    "to": 0.193594
+   },
+   {
+    "field": "waterStress",
+    "from": 0.423128,
+    "to": 0.668124
+   },
+   {
+    "field": "droughtPressure",
+    "from": 0.27797,
+    "to": 0.473314
+   },
+   {
+    "field": "floodInstability",
+    "from": 0,
+    "to": 0.430676
+   }
+  ],
+  "malformed": 16,
+  "removed": 22
+ },
+ "worlds": [
+  {
+   "seed": 2027808484,
+   "changedOrder": 2082,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 105,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 294,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 294
+   },
+   "effects": {
+    "basin": "drain_0",
+    "bands": 4,
+    "local": {
+     "foodStress": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.12559075,
+      "maximum": 0.17098100000000002
+     },
+     "foodReliabilityInverse": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.07697174999999999,
+      "maximum": 0.104512
+     },
+     "fertilitySupportInverse": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.08834625,
+      "maximum": 0.11382099999999999
+     },
+     "scarcityBaseline": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.11201275,
+      "maximum": 0.142319
+     },
+     "scarcityCadence": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.09966224999999998,
+      "maximum": 0.123015
+     },
+     "deficitPersistence": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.20661025,
+      "maximum": 0.25339599999999995
+     },
+     "shortageRecurrence": {
+      "total": 4,
+      "changed": 4,
+      "mean": 0.07434900000000003,
+      "maximum": 0.09141600000000003
+     }
+    },
+    "rest": {
+     "foodStress": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "foodReliabilityInverse": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "fertilitySupportInverse": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "scarcityBaseline": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "scarcityCadence": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "deficitPersistence": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "shortageRecurrence": {
+      "total": 3615,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     }
+    },
+    "orderRestored": true,
+    "partialCoverageRejected": true,
+    "invalidBindings": 4
+   }
+  },
+  {
+   "seed": 1168653571,
+   "changedOrder": 1634,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 82,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 284,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 284
+   },
+   "effects": {
+    "basin": "drain_8",
+    "bands": 3,
+    "local": {
+     "foodStress": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.03607,
+      "maximum": 0.07657900000000001
+     },
+     "foodReliabilityInverse": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.02285833333333333,
+      "maximum": 0.047938
+     },
+     "fertilitySupportInverse": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.025088333333333327,
+      "maximum": 0.05345799999999999
+     },
+     "scarcityBaseline": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.05016866666666666,
+      "maximum": 0.10525599999999999
+     },
+     "scarcityCadence": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.02667666666666667,
+      "maximum": 0.056006
+     },
+     "deficitPersistence": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.056465000000000015,
+      "maximum": 0.11921000000000004
+     },
+     "shortageRecurrence": {
+      "total": 3,
+      "changed": 3,
+      "mean": 0.02023100000000001,
+      "maximum": 0.042406
+     }
+    },
+    "rest": {
+     "foodStress": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "foodReliabilityInverse": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "fertilitySupportInverse": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "scarcityBaseline": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "scarcityCadence": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "deficitPersistence": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     },
+     "shortageRecurrence": {
+      "total": 2890,
+      "changed": 0,
+      "mean": 0,
+      "maximum": 0
+     }
+    },
+    "orderRestored": true,
+    "partialCoverageRejected": true,
+    "invalidBindings": 4
+   }
+  },
+  {
+   "seed": 1541067307,
+   "changedOrder": 1882,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 48,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 234,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 234
+   }
+  },
+  {
+   "seed": 2027109451,
+   "changedOrder": 2203,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 82,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 258,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 258
+   }
+  },
+  {
+   "seed": 1383485514,
+   "changedOrder": 1443,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 74,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 255,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 255
+   }
+  },
+  {
+   "seed": 2221710166,
+   "changedOrder": 1668,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 55,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 268,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 268
+   }
+  },
+  {
+   "seed": 2652135416,
+   "changedOrder": 1734,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 80,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 287,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 287
+   }
+  },
+  {
+   "seed": 32621092,
+   "changedOrder": 1426,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 81,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 239,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 239
+   }
+  },
+  {
+   "seed": 1374922973,
+   "changedOrder": 2604,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 75,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 207,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 207
+   }
+  },
+  {
+   "seed": 1529702797,
+   "changedOrder": 1412,
+   "annualChanges": 0,
+   "seaOnly": {
+    "foodStress": 0,
+    "foodReliabilityInverse": 0,
+    "fertilitySupportInverse": 45,
+    "scarcityBaseline": 0,
+    "scarcityCadence": 262,
+    "deficitPersistence": 0,
+    "shortageRecurrence": 262
+   }
+  }
+ ]
+}

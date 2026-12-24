@@ -37,8 +37,8 @@ def samples(speed,level):
     return stats
 
 
-def make(root,yr):
-    sha=json.loads((HERE/'evidence'/'arco.json').read_text())
+def make(root,yr,source=''):
+    sha=json.loads((HERE/'evidence'/f'arco{source}.json').read_text())
     def read(key):
         return field(root/'era',sha,yr,key)
     lon,lat,mask=map(read,('longitude/0','latitude/0','land_sea_mask/0.0'))
@@ -56,7 +56,7 @@ def make(root,yr):
             raise ValueError('missing '+k)
         return a
     coarseIce=read('sea_ice_cover')
-    ice=centres(root/'ice',json.loads((HERE/'evidence'/'ice.json').read_text()),yr,lon,lat)
+    ice=centres(root/'ice',json.loads((HERE/'evidence'/f'ice{source}.json').read_text()),yr,lon,lat)
     checks=ice[:,row,col].T.reshape(-1,Q,PER)
     assert np.all((~np.isfinite(checks))|((checks>=0)&(checks<=1)))
     u=values('10m_u_component_of_wind')

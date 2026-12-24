@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Связность W3](../docs/context/review/phase2-lab/SYNOPTIC.md) · `docs/context/review/phase2-lab/synoptic_cov.py:signals` → `wind3.py:quantiles,audit`. 2018 через `wind_year.py:verify`. Доказаны разные границы для 17,2 и 24,5 м/с. `lift.py:report`, `sill_air.py:run` — пределы переноса на гребне. [[phase2]]
+
 [Границы переноса](../docs/context/review/phase2-lab/ATMOSPHERIC_SUPPORT.md) · `docs/context/review/phase2-lab/column_support.py:layers,survey` считает диапазон массы пара. `precipitation.py:world` проверяет пространственную концентрацию и баланс.
 
 [W2](../docs/context/review/phase2-lab/REANALYSIS.md) · `docs/context/review/phase2-lab/arco.py:field` и `ice.py:centres` → `blocks.py:make` → `wind2.py:evaluate,coherence`. W1 в `wind_analogues.py`. Оба метода исключены из экспорта. [[phase2]]

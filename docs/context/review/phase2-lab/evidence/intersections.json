@@ -1,0 +1,102 @@
+[
+ {
+  "seed": 2027808484,
+  "sha": "793629f118fc2d341fe2e882207618cdbb5c82a3567072ee3f47469149443ad7",
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "support": "a36b3a5ec6c9c242896b5aba152874429982af2f6e399c2b56365c7e2a14c143",
+  "pairs": 5860,
+  "land": 8454,
+  "crossingBasins": 1409,
+  "multiCells": 6784
+ },
+ {
+  "seed": 1168653571,
+  "sha": "1857b0e4aa0d13ec88b6b67d24dbeacddf18da11db6b434d06902c82418c00ba",
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "support": "fea9b1631db693c26629d08f9c1948d170e68d84cb333f4e6238d729393f8e71",
+  "pairs": 4822,
+  "land": 7186,
+  "crossingBasins": 1153,
+  "multiCells": 5670
+ },
+ {
+  "seed": 1541067307,
+  "sha": "78db910dbe28b1580721117645b2aa635e737ec64c8a8c73b94c2dd281d4416f",
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "support": "61539381aa094da56cf029897efad9f11917bf0ea838365b6ae65fb8ed401b3a",
+  "pairs": 5136,
+  "land": 7749,
+  "crossingBasins": 1276,
+  "multiCells": 6383
+ },
+ {
+  "seed": 2027109451,
+  "sha": "b6da861288c22d895cd09bfb6e8780bc77bb05c5c93b97b859932e5de68bf5b7",
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "support": "5128b6f489eaf77e7849fe9427072cf3a4297e474244006c995c09d878615a4d",
+  "pairs": 5945,
+  "land": 8957,
+  "crossingBasins": 1454,
+  "multiCells": 7207
+ },
+ {
+  "seed": 1383485514,
+  "sha": "2d31c86d5da77be2420ac8bd987133c0c10ef5fef903b430c2fa359d2b2f0dd5",
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "support": "f221ed73549341e1aff90201f9aaedead69988f2912d35de26198552311451b2",
+  "pairs": 4268,
+  "land": 6448,
+  "crossingBasins": 1041,
+  "multiCells": 5100
+ },
+ {
+  "seed": 2221710166,
+  "sha": "35135b280c2993e315bae938348f6b9a72de0beb2d25e224891ddf2757478641",
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "support": "6877b5e36a16906a778e20e6037313f35c4e0d9fdc55c6be3777811213bc44f1",
+  "pairs": 5042,
+  "land": 7449,
+  "crossingBasins": 1277,
+  "multiCells": 6210
+ },
+ {
+  "seed": 2652135416,
+  "sha": "cf68bea5341415ff4a21312c2f98245684550e9fa72711a6632d6923a9bb4738",
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "support": "aa0e72bb221d0140f925634d0b46f0691800cfd9a8d8d1727952fca794097bd6",
+  "pairs": 5091,
+  "land": 8230,
+  "crossingBasins": 1305,
+  "multiCells": 6856
+ },
+ {
+  "seed": 32621092,
+  "sha": "9414680daada55819c341472e65d498cfab258b05029adb6341646e8d65058bd",
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "support": "6a30c3bedfdb683cea8159fc64fdf59b402ee9334233fee26b2d3ca10d871699",
+  "pairs": 4152,
+  "land": 5862,
+  "crossingBasins": 930,
+  "multiCells": 4607
+ },
+ {
+  "seed": 1374922973,
+  "sha": "9097c16ad33a30e096184407150c706dcbbbf130970087bbd4be52f5acdf8316",
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "support": "897a106e698f6944639e2a72c2e328ed5f09e619057c5e775d3babcd0de114a0",
+  "pairs": 6933,
+  "land": 10806,
+  "crossingBasins": 1749,
+  "multiCells": 8956
+ },
+ {
+  "seed": 1529702797,
+  "sha": "f1a6833971e0527ac0a1f55c135cf2e7bfaa1bcc89434d3618aa5eb6ac191589",
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "support": "01331a019178e9cf2595a5171d02327abc301f7a09250aca0a967d05d36af243",
+  "pairs": 4277,
+  "land": 6299,
+  "crossingBasins": 1025,
+  "multiCells": 5109
+ }
+]

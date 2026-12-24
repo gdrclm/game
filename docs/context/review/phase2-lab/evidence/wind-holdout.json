@@ -1,0 +1,1246 @@
+{
+ "version": "phase2-lab-synoptic-3",
+ "year": 2018,
+ "seed": 1690824539,
+ "shape": [
+  150552,
+  4,
+  40
+ ],
+ "restored": 300,
+ "hash": "e0a7d72c54f4aeb61f69025e4b7c922d6146dd81b67c40219e84631012514eb9",
+ "tests": {
+  "time": {
+   "n": 112644,
+   "inside": 112635,
+   "scores": {
+    "observed": {
+     "gale": {
+      "blockRate": 0.11009918500433959,
+      "fraction": 0.0072587043847085544,
+      "startsPerDay": 0.015765199786570906,
+      "completePerBlock": 0.1509707391548909,
+      "hoursPerComplete": 10.563955812725482,
+      "meanEventPeak": 18.581075065265054,
+      "meanBlockPeak": 11.8733876051826,
+      "exceedances": 38347,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 23396,
+        "active": 73945,
+        "fraction": 0.6198037766216531
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 14653,
+        "active": 71778,
+        "fraction": 0.39394145444195683
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 6449,
+        "active": 69205,
+        "fraction": 0.17458615341646364
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 15129,
+        "active": 72226,
+        "fraction": 0.4222492365267427
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 5499,
+        "active": 68665,
+        "fraction": 0.16048321306023702
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 939,
+        "active": 58105,
+        "fraction": 0.031187857529092367
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 16672,
+       "active": 74910,
+       "fraction": 0.4434120369905255
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 406,
+       "active": 1766,
+       "fraction": 0.4623457747892246
+      }
+     },
+     "storm": {
+      "blockRate": 0.00018015934800101293,
+      "fraction": 5.354015031767691e-06,
+      "startsPerDay": 1.8015934800101292e-05,
+      "completePerBlock": 0.00018015934800101293,
+      "hoursPerComplete": 7.1323726572157735,
+      "meanEventPeak": 25.132597405499915,
+      "meanBlockPeak": 11.8733876051826,
+      "exceedances": 36,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 5,
+        "active": 60,
+        "fraction": 0.135338326550634
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 0,
+        "active": 55,
+        "fraction": 0.0
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 1,
+        "active": 51,
+        "fraction": 0.03576135772839008
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 2,
+        "active": 64,
+        "fraction": 0.07143001961098877
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 0,
+        "active": 55,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 0,
+        "active": 46,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 8,
+       "active": 72,
+       "fraction": 0.15876521203223454
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 0,
+       "active": 0,
+       "fraction": null
+      }
+     }
+    },
+    "independent": {
+     "gale": {
+      "blockRate": 0.1761843270909269,
+      "fraction": 0.007427456951951001,
+      "startsPerDay": 0.02803743431768626,
+      "completePerBlock": 0.27295220000493603,
+      "hoursPerComplete": 6.191743156820742,
+      "meanEventPeak": 18.46417213326232,
+      "meanBlockPeak": 13.428419525934505,
+      "exceedances": 39113,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 1198,
+        "active": 74921,
+        "fraction": 0.03183578625286068
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 1169,
+        "active": 72186,
+        "fraction": 0.0325874393106081
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 1146,
+        "active": 69099,
+        "fraction": 0.0330956054249172
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 1126,
+        "active": 73121,
+        "fraction": 0.030632048887223748
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 982,
+        "active": 69420,
+        "fraction": 0.027963250351170286
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 616,
+        "active": 59147,
+        "fraction": 0.020158498734491298
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 1218,
+       "active": 76262,
+       "fraction": 0.031843430497561276
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 31,
+       "active": 1920,
+       "fraction": 0.030170209078126363
+      }
+     },
+     "storm": {
+      "blockRate": 0.00012510219621978845,
+      "fraction": 3.127554905494711e-06,
+      "startsPerDay": 1.2510219621978844e-05,
+      "completePerBlock": 0.00011585069659400177,
+      "hoursPerComplete": 5.999999999999999,
+      "meanEventPeak": 25.67768572336816,
+      "meanBlockPeak": 13.428419525934505,
+      "exceedances": 25,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 0,
+        "active": 45,
+        "fraction": 0.0
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 0,
+        "active": 41,
+        "fraction": 0.0
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 0,
+        "active": 38,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 0,
+        "active": 40,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 0,
+        "active": 35,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 0,
+        "active": 28,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 0,
+       "active": 48,
+       "fraction": 0.0
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 0,
+       "active": 2,
+       "fraction": 0.0
+      }
+     }
+    },
+    "space": {
+     "gale": {
+      "blockRate": 0.17831715288147845,
+      "fraction": 0.007559799252252445,
+      "startsPerDay": 0.028489211090510263,
+      "completePerBlock": 0.277287909133332,
+      "hoursPerComplete": 6.191034532613312,
+      "meanEventPeak": 18.447812568423192,
+      "meanBlockPeak": 13.433281592748138,
+      "exceedances": 39734,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 23132,
+        "active": 76137,
+        "fraction": 0.5896090946929395
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 11884,
+        "active": 73442,
+        "fraction": 0.30103706159324406
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 3123,
+        "active": 70123,
+        "fraction": 0.0764703175966373
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 13827,
+        "active": 74223,
+        "fraction": 0.3723954724972521
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 3353,
+        "active": 70381,
+        "fraction": 0.0951270154979159
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 653,
+        "active": 60185,
+        "fraction": 0.0213028438590157
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 1236,
+       "active": 77426,
+       "fraction": 0.0321246566262815
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 27,
+       "active": 2001,
+       "fraction": 0.025954078996789847
+      }
+     },
+     "storm": {
+      "blockRate": 9.63918806608817e-05,
+      "fraction": 2.4097970165220425e-06,
+      "startsPerDay": 9.63918806608817e-06,
+      "completePerBlock": 9.63918806608817e-05,
+      "hoursPerComplete": 6.0,
+      "meanEventPeak": 25.133191643926125,
+      "meanBlockPeak": 13.433281592748138,
+      "exceedances": 16,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 5,
+        "active": 31,
+        "fraction": 0.2703815858065192
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 1,
+        "active": 30,
+        "fraction": 0.03734756128334505
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 0,
+        "active": 21,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 0,
+        "active": 27,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 0,
+        "active": 23,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 0,
+        "active": 20,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 0,
+       "active": 32,
+       "fraction": 0.0
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 0,
+       "active": 0,
+       "fraction": null
+      }
+     }
+    },
+    "time": {
+     "gale": {
+      "blockRate": 0.10172774358380834,
+      "fraction": 0.007432772334292874,
+      "startsPerDay": 0.014890316993453659,
+      "completePerBlock": 0.14120041780422424,
+      "hoursPerComplete": 11.23664337871919,
+      "meanEventPeak": 18.44672914067369,
+      "meanBlockPeak": 12.244472434958697,
+      "exceedances": 39171,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 1219,
+        "active": 74995,
+        "fraction": 0.0326103337793535
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 1201,
+        "active": 72182,
+        "fraction": 0.033078358466916445
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 1139,
+        "active": 68920,
+        "fraction": 0.033260676971473606
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 1175,
+        "active": 73254,
+        "fraction": 0.03189072203236521
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 1021,
+        "active": 69554,
+        "fraction": 0.029009302317326034
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 637,
+        "active": 59469,
+        "fraction": 0.020588722433240995
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 18606,
+       "active": 76321,
+       "fraction": 0.48612301716271894
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 499,
+       "active": 1971,
+       "fraction": 0.505432114755274
+      }
+     },
+     "storm": {
+      "blockRate": 9.973013432861755e-05,
+      "fraction": 4.381057124939737e-06,
+      "startsPerDay": 1.1408832922819952e-05,
+      "completePerBlock": 0.00011408832922819952,
+      "hoursPerComplete": 9.216137330597757,
+      "meanEventPeak": 25.62231882928275,
+      "meanBlockPeak": 12.244472434958697,
+      "exceedances": 32,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 0,
+        "active": 53,
+        "fraction": 0.0
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 0,
+        "active": 49,
+        "fraction": 0.0
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 0,
+        "active": 40,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 0,
+        "active": 52,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 0,
+        "active": 41,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 0,
+        "active": 35,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 12,
+       "active": 64,
+       "fraction": 0.348968034571286
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 0,
+       "active": 0,
+       "fraction": null
+      }
+     }
+    },
+    "both": {
+     "gale": {
+      "blockRate": 0.10347506500630269,
+      "fraction": 0.007578684770884557,
+      "startsPerDay": 0.01514347929514524,
+      "completePerBlock": 0.14348077999220565,
+      "hoursPerComplete": 11.193447275138675,
+      "meanEventPeak": 18.442690565997097,
+      "meanBlockPeak": 12.247804164043881,
+      "exceedances": 39629,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 22973,
+        "active": 75607,
+        "fraction": 0.5899157611426885
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 11598,
+        "active": 72525,
+        "fraction": 0.2977963504611386
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 2968,
+        "active": 69070,
+        "fraction": 0.07577285145789973
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 13845,
+        "active": 74101,
+        "fraction": 0.37261502910775146
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 3316,
+        "active": 70401,
+        "fraction": 0.09297000794901669
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 578,
+        "active": 60370,
+        "fraction": 0.018450879669400677
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 18789,
+       "active": 77127,
+       "fraction": 0.48597633866613194
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 499,
+       "active": 2099,
+       "fraction": 0.4766352181739922
+      }
+     },
+     "storm": {
+      "blockRate": 0.0001781595239690498,
+      "fraction": 5.524017799897309e-06,
+      "startsPerDay": 1.8789196905573843e-05,
+      "completePerBlock": 0.0001878919690557384,
+      "hoursPerComplete": 7.055992220625803,
+      "meanEventPeak": 24.941365787506157,
+      "meanBlockPeak": 12.247804164043881,
+      "exceedances": 30,
+      "companion": {
+       "east1": {
+        "n": 104319,
+        "joint": 11,
+        "active": 58,
+        "fraction": 0.3657703139233892
+       },
+       "east2": {
+        "n": 98811,
+        "joint": 1,
+        "active": 58,
+        "fraction": 0.03430275816442216
+       },
+       "east4": {
+        "n": 91755,
+        "joint": 0,
+        "active": 52,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 100287,
+        "joint": 1,
+        "active": 55,
+        "fraction": 0.03204549019369796
+       },
+       "north2": {
+        "n": 91503,
+        "joint": 0,
+        "active": 50,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 79515,
+        "joint": 0,
+        "active": 38,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 112635,
+       "joint": 4,
+       "active": 60,
+       "fraction": 0.14965892642837186
+      },
+      "timeAcross": {
+       "n": 109503,
+       "joint": 0,
+       "active": 0,
+       "fraction": null
+      }
+     }
+    }
+   }
+  },
+  "sector": {
+   "n": 37908,
+   "inside": 37908,
+   "scores": {
+    "observed": {
+     "gale": {
+      "blockRate": 0.11352507444522043,
+      "fraction": 0.007437411521556921,
+      "startsPerDay": 0.015656206730022167,
+      "completePerBlock": 0.14816792113634022,
+      "hoursPerComplete": 10.865307959604458,
+      "meanEventPeak": 18.62409147675977,
+      "meanBlockPeak": 11.984901052101797,
+      "exceedances": 13234,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 7297,
+        "active": 24209,
+        "fraction": 0.5895088785613574
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 4253,
+        "active": 22365,
+        "fraction": 0.36261713837836673
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 1717,
+        "active": 18670,
+        "fraction": 0.16035261103419096
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 4786,
+        "active": 23929,
+        "fraction": 0.40113323609653384
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 1693,
+        "active": 21719,
+        "fraction": 0.1565327315837674
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 375,
+        "active": 18803,
+        "fraction": 0.03954497976689661
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 5958,
+       "active": 25736,
+       "fraction": 0.458433027488262
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 161,
+       "active": 723,
+       "fraction": 0.4335342355970301
+      }
+     },
+     "storm": {
+      "blockRate": 0.00043742184172716395,
+      "fraction": 1.2454737137667144e-05,
+      "startsPerDay": 4.087526815036605e-05,
+      "completePerBlock": 0.00040875268150366054,
+      "hoursPerComplete": 6.891996258803418,
+      "meanEventPeak": 24.796380014882544,
+      "meanBlockPeak": 11.984901052101797,
+      "exceedances": 21,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 5,
+        "active": 41,
+        "fraction": 0.22082605803086658
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 1,
+        "active": 38,
+        "fraction": 0.04574253715098963
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 0,
+        "active": 34,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 1,
+        "active": 41,
+        "fraction": 0.055323639929776326
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 0,
+        "active": 37,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 0,
+        "active": 31,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 3,
+       "active": 41,
+       "fraction": 0.12559063285701666
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 0,
+       "active": 1,
+       "fraction": 0.0
+      }
+     }
+    },
+    "independent": {
+     "gale": {
+      "blockRate": 0.17389409043611914,
+      "fraction": 0.006936047519186517,
+      "startsPerDay": 0.02625649114751642,
+      "completePerBlock": 0.2554135678403441,
+      "hoursPerComplete": 6.166379196542616,
+      "meanEventPeak": 18.512299226165258,
+      "meanBlockPeak": 13.642095510429474,
+      "exceedances": 12634,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 333,
+        "active": 22343,
+        "fraction": 0.029013447281152672
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 323,
+        "active": 20094,
+        "fraction": 0.03173011765794157
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 244,
+        "active": 16628,
+        "fraction": 0.0284622852320051
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 320,
+        "active": 22298,
+        "fraction": 0.02810513722796244
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 264,
+        "active": 20252,
+        "fraction": 0.025402159016684914
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 168,
+        "active": 17980,
+        "fraction": 0.01786193904731481
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 344,
+       "active": 24608,
+       "fraction": 0.02741291993095113
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 10,
+       "active": 638,
+       "fraction": 0.02935453351308998
+      }
+     },
+     "storm": {
+      "blockRate": 0.00023500002192349272,
+      "fraction": 6.2585779525904965e-06,
+      "startsPerDay": 2.5034311810361986e-05,
+      "completePerBlock": 0.00025034311810361986,
+      "hoursPerComplete": 6.0,
+      "meanEventPeak": 25.740166470675213,
+      "meanBlockPeak": 13.642095510429474,
+      "exceedances": 16,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 0,
+        "active": 31,
+        "fraction": 0.0
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 0,
+        "active": 27,
+        "fraction": 0.0
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 0,
+        "active": 19,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 0,
+        "active": 27,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 0,
+        "active": 19,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 0,
+        "active": 17,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 0,
+       "active": 32,
+       "fraction": 0.0
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 0,
+       "active": 0,
+       "fraction": null
+      }
+     }
+    },
+    "space": {
+     "gale": {
+      "blockRate": 0.1696706908547222,
+      "fraction": 0.007069722072673301,
+      "startsPerDay": 0.026691729232913276,
+      "completePerBlock": 0.25954018943272666,
+      "hoursPerComplete": 6.1702421393094555,
+      "meanEventPeak": 18.51750131337317,
+      "meanBlockPeak": 13.619537892446843,
+      "exceedances": 12949,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 7049,
+        "active": 22819,
+        "fraction": 0.5985368124010202
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 3474,
+        "active": 20563,
+        "fraction": 0.3140456334659869
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 767,
+        "active": 16950,
+        "fraction": 0.07914330375110913
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 4318,
+        "active": 22763,
+        "fraction": 0.3767643113759239
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 972,
+        "active": 20614,
+        "fraction": 0.09269023180889302
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 188,
+        "active": 18363,
+        "fraction": 0.019961462068944502
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 382,
+       "active": 25217,
+       "fraction": 0.02967142170899461
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 12,
+       "active": 660,
+       "fraction": 0.03485775372133243
+      }
+     },
+     "storm": {
+      "blockRate": 0.00028096713338102006,
+      "fraction": 7.024178334525502e-06,
+      "startsPerDay": 2.2612478504254804e-05,
+      "completePerBlock": 0.00022612478504254805,
+      "hoursPerComplete": 6.0,
+      "meanEventPeak": 25.132299186718264,
+      "meanBlockPeak": 13.619537892446843,
+      "exceedances": 15,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 7,
+        "active": 28,
+        "fraction": 0.48489533075767577
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 3,
+        "active": 25,
+        "fraction": 0.21582903187914787
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 0,
+        "active": 21,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 0,
+        "active": 22,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 0,
+        "active": 20,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 0,
+        "active": 18,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 0,
+       "active": 28,
+       "fraction": 0.0
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 0,
+       "active": 2,
+       "fraction": 0.0
+      }
+     }
+    },
+    "time": {
+     "gale": {
+      "blockRate": 0.09982085511217163,
+      "fraction": 0.006997633356651839,
+      "startsPerDay": 0.014277310090605778,
+      "completePerBlock": 0.13620686901415716,
+      "hoursPerComplete": 11.045068702008018,
+      "meanEventPeak": 18.4612539962839,
+      "meanBlockPeak": 12.432604782951017,
+      "exceedances": 12730,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 289,
+        "active": 22556,
+        "fraction": 0.024502324016672124
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 317,
+        "active": 20303,
+        "fraction": 0.03158801837922802
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 283,
+        "active": 16806,
+        "fraction": 0.03238755363566932
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 314,
+        "active": 22449,
+        "fraction": 0.027050465418531087
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 279,
+        "active": 20445,
+        "fraction": 0.0267010779471589
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 202,
+        "active": 18160,
+        "fraction": 0.02158440749101565
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 5916,
+       "active": 24833,
+       "fraction": 0.47544687521344103
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 136,
+       "active": 602,
+       "fraction": 0.4504275283418533
+      }
+     },
+     "storm": {
+      "blockRate": 0.0001543978212742727,
+      "fraction": 7.642438622004896e-06,
+      "startsPerDay": 1.867639346941489e-05,
+      "completePerBlock": 0.0001867639346941489,
+      "hoursPerComplete": 9.820875065011352,
+      "meanEventPeak": 25.819372118388205,
+      "meanBlockPeak": 12.432604782951017,
+      "exceedances": 20,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 0,
+        "active": 33,
+        "fraction": 0.0
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 0,
+        "active": 27,
+        "fraction": 0.0
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 0,
+        "active": 20,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 0,
+        "active": 31,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 0,
+        "active": 22,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 0,
+        "active": 18,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 8,
+       "active": 40,
+       "fraction": 0.38905647813644556
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 0,
+       "active": 0,
+       "fraction": null
+      }
+     }
+    },
+    "both": {
+     "gale": {
+      "blockRate": 0.10013509242372991,
+      "fraction": 0.007406393794917391,
+      "startsPerDay": 0.015037467560110773,
+      "completePerBlock": 0.14298645605654256,
+      "hoursPerComplete": 11.155145180884421,
+      "meanEventPeak": 18.492137679738573,
+      "meanBlockPeak": 12.441126089368744,
+      "exceedances": 13483,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 7439,
+        "active": 23879,
+        "fraction": 0.604961951123037
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 3690,
+        "active": 21627,
+        "fraction": 0.3189611212089197
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 810,
+        "active": 18199,
+        "fraction": 0.07740526243257168
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 4507,
+        "active": 23672,
+        "fraction": 0.37687071405570544
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 969,
+        "active": 21474,
+        "fraction": 0.08737078917745586
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 127,
+        "active": 19426,
+        "fraction": 0.01267002005687172
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 6348,
+       "active": 26350,
+       "fraction": 0.4812583393767793
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 147,
+       "active": 597,
+       "fraction": 0.5051753068591923
+      }
+     },
+     "storm": {
+      "blockRate": 0.0001988147065659217,
+      "fraction": 6.504677282160757e-06,
+      "startsPerDay": 1.988147065659217e-05,
+      "completePerBlock": 0.00018347161038579453,
+      "hoursPerComplete": 7.505277741126057,
+      "meanEventPeak": 25.39276890295146,
+      "meanBlockPeak": 12.441126089368744,
+      "exceedances": 16,
+      "companion": {
+       "east1": {
+        "n": 33372,
+        "joint": 8,
+        "active": 28,
+        "fraction": 0.5657301108207758
+       },
+       "east2": {
+        "n": 29916,
+        "joint": 5,
+        "active": 26,
+        "fraction": 0.38391572397814616
+       },
+       "east4": {
+        "n": 24660,
+        "joint": 0,
+        "active": 25,
+        "fraction": 0.0
+       },
+       "north1": {
+        "n": 32652,
+        "joint": 0,
+        "active": 26,
+        "fraction": 0.0
+       },
+       "north2": {
+        "n": 28944,
+        "joint": 0,
+        "active": 18,
+        "fraction": 0.0
+       },
+       "north4": {
+        "n": 25776,
+        "joint": 0,
+        "active": 13,
+        "fraction": 0.0
+       }
+      },
+      "timeInside": {
+       "n": 37908,
+       "joint": 4,
+       "active": 31,
+       "fraction": 0.24304398827751708
+      },
+      "timeAcross": {
+       "n": 36855,
+       "joint": 0,
+       "active": 1,
+       "fraction": 0.0
+      }
+     }
+    }
+   }
+  }
+ }
+}

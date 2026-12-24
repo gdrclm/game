@@ -27,10 +27,10 @@ def schema(root):
     return info
 
 
-def fetch(root):
+def fetch(root,dates=DATES):
     meta=schema(root)
     assert meta['time/.zarray']['chunks']==[67706]
-    times=np.concatenate([hours(y) for y in DATES])
+    times=np.concatenate([hours(y) for y in dates])
     keys=['longitude/0','latitude/0']+[f'time/{q}' for q in np.unique(times//67706)]
     keys.extend(f'sea_ice_cover/{t}.0.0' for t in times)
     def one(name):

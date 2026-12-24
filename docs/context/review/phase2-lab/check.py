@@ -73,8 +73,62 @@ def weather():
     print('W1 incomplete storm sample, W2 spatial failure reproduced in both evaluation groups')
 
 
+def water(folder=None):
+    from hashlib import sha256
+    old=load(HERE.parent/'atlas5'/'evidence'/'ten.json')
+    hyd=records('water-physical')
+    chain=records('water-chain')
+    pairs=records('intersections')
+    clock=records('cadence')
+    assert clock['tests']['ordered']==81 and clock['tests']['invalid']==7
+    targets=records('exposure')
+    dry=records('dry')
+    for ref,src,owner,x,z,t,d in zip(old,hyd,chain,pairs,clock['results'],targets,dry,strict=True):
+        assert ref['seed']==src['seed']==owner['seed']==x['seed']==z['seed']==t['seed']==d['seed']
+        assert ref['certificate']['origin']==src['origin']==owner['origin']==x['origin']==z['origin']==t['origin']
+        assert src['support']==x['support']==owner['source']
+        assert x['sha']==z['source']==t['support'] and d['source']==t['sha']
+        assert src['land']==x['land']==t['land']==t['permanent']+t['allClosed']+t['someOpen']
+        assert z['land']==d['all']==d['full']+d['lakeOnly']+len(d['partial'])
+        assert d['full']<=d['seasonal'] and z['marine']==d['marine']==owner['scope']['marine']
+        assert d['lakeOnly']==z['alwaysUnder'] and d['invalid']==6
+        if folder:
+            for k,h in [('water',src['support']),('intersections',x['sha']),('exposure',t['sha'])]:
+                assert sha256((folder/f"{src['seed']}-{k}.json").read_bytes()).hexdigest()==h
+    assert sum(a['regions'] for a in hyd)==24406 and sum(a['pairs'] for a in pairs)==51526
+    print('10 seasonal bindings, 24406 catchments, 51526 intersections,',
+          sum(d['full'] for d in dry),'continuous terrestrial carriers')
+
+
+def synoptic():
+    cfg=records('synoptic-cov')
+    assert cfg['trainingYears']==[2019,2020] and cfg['developmentSites']==3129
+    for name,y in [('wind3',2021),('wind-holdout',2018)]:
+        w=records(name)
+        assert w['version']==cfg['version'] and w['year']==y and w['restored']>0
+        assert w['seed']==records('wind2')['seed'] and w['shape']==[150552,4,40]
+        for sector in w['tests'].values():
+            assert 0<sector['inside']<=sector['n']
+            a=sector['scores']
+            for key in ['observed','both','independent','space','time']:
+                for v in ['gale','storm']:
+                    c=a[key][v]
+                    assert 0<=c['fraction']<=1 and 0<=c['blockRate']<=1
+                    assert c['exceedances']<=sector['inside']*40
+            # Single-factor controls, not a geographical admission rule.
+            def adjacent(k):
+                return a[k]['gale']['companion']['east1']['fraction']
+            def across(k):
+                return a[k]['gale']['timeAcross']['fraction']
+            assert adjacent('both')>adjacent('time') and adjacent('space')>adjacent('independent')
+            assert across('both')>across('space') and across('time')>across('independent')
+    print('W3 independent time and space effects for gale conditions, 2021/2018')
+
+
 if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('run with assertions')
     settled(Path(sys.argv[1]) if len(sys.argv)>1 else None)
     weather()
+    water(Path(sys.argv[1]) if len(sys.argv)>1 else None)
+    synoptic()
