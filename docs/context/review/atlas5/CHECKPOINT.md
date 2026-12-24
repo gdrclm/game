@@ -50,3 +50,37 @@ cmp "$Q/signal-cosine-1/1168653571.json" "$J/evidence/controls/signal-first.json
 ~~~
 
 Вход архивного сравнения требует каталогов Y/assay и Y/joint согласно инструкции Atlas-4. Следом проверить полностью 2027808484, вторую форму и половинный шаг, повтор с временными масками и воздействие границ областей.
+
+## Чувствительность и локальное чтение после ec953e3
+
+Проверены восемь полных физических состояний на двух входах, независимое измерение адресов, единиц и управляемые опыты доступа. См. [календарь](CALENDAR.md), [масштаб](SCALE.md) и [проверки воды](TRANSFER.md). Исходные данные D, Y и Q прежние. Восстановление ступенчатой формы и полуволны выше. До проверок второго шага выполнить `python "$J/run5.py" "$D" "$Q" cosine 2 1168653571 2027808484`. Проверки из корня ветки с окружением Atlas-4.
+
+~~~bash
+E="$J/evidence/controls"
+python "$J/verify5.py" "$D" "$Q" "$Y" cosine 1 2027808484 | cmp - "$E/primary-second.json"
+python "$J/verify5.py" "$D" "$Q" "$Y" linear 1 1168653571 2027808484 | cmp - "$E/linear-results.json"
+python "$J/verify5.py" "$D" "$Q" "$Y" cosine 2 1168653571 2027808484 | cmp - "$E/refine-results.json"
+python "$J/sensitivity5.py" "$Q" "$E/linear-results.json" "$E/refine-results.json" | cmp - "$E/sensitivity.json"
+python "$J/measure5.py" "$D" "$Q" "$Y" cosine 1 2027808484
+cmp "$Q/signal-cosine-1/2027808484.json" "$E/signal-second.json"
+python "$J/footprint5.py" "$Q" "$Y" "$E/primary-first.json" "$E/primary-second.json"
+for s in 1168653571 2027808484;do cmp "$Q/footprint/cosine-1/$s.json" "$E/footprint-$s.json";done
+python "$J/local5.py" "$Q" "$E/primary-first.json" "$E/primary-second.json" | cmp - "$E/local.json"
+python "$J/ledger_test5.py" | cmp - "$E/ledger-test.json"
+python "$J/walk_test5.py" | cmp - "$E/walk-test.json"
+~~~
+
+**Граница доказательств.** Календарная часть на первых двух входах измерена. Устойчивость пространственного переноса и холодного запаса открыта. Участки с малой абсолютной поддержкой сохранены. Пассивный наблюдатель и одновременный подход прошли локальные проверки, проверка повтора и действительных маршрутов продолжается. Первый следующий шаг — завершить команды ниже с обязательным сравнением пяти файлов на каждом исходном мире. Нельзя считать начатые процессы доказательством завершения. Выполненные файлы Q не перезаписывать до проверки.
+
+~~~bash
+mkdir -p "$Q/cert"
+python "$J/replay5.py" "$D" "$Q" repeat cosine 1 1168653571 2027808484
+python "$J/verify5.py" "$D" "$Q" "$Y" cosine 1 1168653571 2027808484 --repeat > "$Q/replay-controls.json"
+python "$J/reach5.py" "$Q" repeat "$Q/replay-controls.json"
+for s in 1541067307 2027109451 1383485514 2221710166 2652135416 32621092 1374922973 1529702797;do
+    python "$J/replay5.py" "$D" "$Q" fresh cosine 1 "$s"
+    python "$J/verify5.py" "$D" "$Q" "$Y" cosine 1 "$s" > "$Q/cert/$s.json"
+done
+~~~
+
+Проверить результаты всех корней, независимый перенос и погодное окно каждого измеренного пути. Сохранить строгий отказ, пока нет всех обязательных источников. Приёмка, F8/F9 и Foundation Closure открыты. Блокирующих решений автора по текущим опытам нет.

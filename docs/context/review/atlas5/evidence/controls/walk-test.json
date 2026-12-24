@@ -1,0 +1,14 @@
+{
+ "controlled": [
+  3,
+  0,
+  10
+ ],
+ "negative": 8,
+ "edges": 65536,
+ "shortest": 38,
+ "maxErrorKm": 0.0,
+ "recovered": true,
+ "simultaneous": true,
+ "isolatedLake": true
+}

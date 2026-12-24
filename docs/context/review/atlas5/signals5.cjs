@@ -170,4 +170,4 @@ if(require.main===module){
     }
     process.stdout.write(JSON.stringify(out,null,1)+'\n');
 }
-module.exports={controls,project};
+module.exports={controls,project,selected};

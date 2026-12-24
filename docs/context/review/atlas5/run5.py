@@ -40,9 +40,11 @@ def prepare(p,d,seed,method,refinement):
     return manifest,state,Clock(SHAPE),g,basin,driver,fixed
 
 
-def run(p,d,folder,seed,method,refinement):
+def run(p,d,folder,seed,method,refinement,*,observer=None):
     start=time.monotonic()
     manifest,s,clock,g,basin,driver,fixed=prepare(p,d,seed,method,refinement)
+    if observer is not None:
+        s=observer.attach(s,clock,g,driver)
     folder.mkdir(exist_ok=True,parents=True)
     tag=folder/str(seed)
     z=fixed['z'].reshape(SHAPE)
@@ -82,6 +84,8 @@ def run(p,d,folder,seed,method,refinement):
     emit(tag.with_suffix('.json'),manifest)
     print(seed,manifest['mode'],'seconds',round(time.monotonic()-start,3),'rssKiB',
           resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,'id',fingerprint(manifest),episodes['rain'],flush=True)
+    if observer is not None:
+        observer.write(tag,manifest,data,timeline)
     return manifest
 
 

@@ -1,0 +1,1006 @@
+[
+ {
+  "seed": 1168653571,
+  "fixed": "e57b84602dec9694a4e28aee150edb3e9c601afd5a2778a37cf80e909c4b8e2a",
+  "modes": [
+   {
+    "mode": "legacy-1",
+    "id": "1cd66e989d348346aa00fe9ba69a84066998272171a59df69d795b321a072be8",
+    "step": 10368.0,
+    "onsets": 507,
+    "boundary": 507,
+    "year3": {
+     "year": 3,
+     "mean": 314.02789194500536,
+     "peak": 32223.645341578456,
+     "peakCell": 23382,
+     "peakRate": 7.944875102283677,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.233442096267612,
+     "warmStormHours": 0.0,
+     "heavyCells": 169,
+     "snowMean": 130.01653476464242,
+     "snowfall": 53.46141329799032,
+     "melt": 7.128975137026885,
+     "sublimation": 3.7768394084434753,
+     "wet": 6226,
+     "almostDry": 1100,
+     "hash": "487db5fdd91c1bc4d21933251087b7b8675a7c7b1a36443ed567f102528b9510"
+    },
+    "mixed": 0,
+    "snowMeanGain": 42.55559875251994,
+    "endpointsWhereMeanFails": 0,
+    "waterClassMismatch": 0,
+    "endOpenMisread": 0,
+    "landCellsWithoutWarmDischarge": 2055,
+    "maxCfl": 0.9998774460186064,
+    "water": 3.7517496854065326e-16,
+    "component": 7.557137138292092e-10,
+    "aridTropicalWater": 0.17667844522968199,
+    "eventSource": "7daa22b50bd6c9851c57822532dde67b0a7aedc720bf1d409c6eb9d2c223b4a0",
+    "windows": "70d67da7867a2a3a06b0fd393ab16284b84fb0298bd0614d3976245b997108c0",
+    "numerical": "e24441e5414f7aa890276305e2e3bf7004d41f6a70be01f53cdf252e7bff4584"
+   },
+   {
+    "mode": "cosine-1",
+    "id": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+    "step": 10368.0,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 316.78558059226674,
+     "peak": 32193.792352203287,
+     "peakCell": 23382,
+     "peakRate": 5.202432017071734,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.164043610954553,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 119.57754963261478,
+     "snowfall": 48.771346862385975,
+     "melt": 8.484446817892781,
+     "sublimation": 1.5340442947589996,
+     "wet": 6226,
+     "almostDry": 1100,
+     "hash": "24b5ef89ba3436e9f11d41114ce22e63f693f8f820b55764acfc941e421c3126"
+    },
+    "mixed": 20098,
+    "snowMeanGain": 38.752855749733854,
+    "endpointsWhereMeanFails": 10049,
+    "waterClassMismatch": 7860,
+    "endOpenMisread": 3699,
+    "landCellsWithoutWarmDischarge": 2055,
+    "maxCfl": 0.9998774460186064,
+    "water": 3.7517496854065326e-16,
+    "component": 6.640328287232933e-10,
+    "aridTropicalWater": 0.17667844522968199,
+    "eventSource": "42ece61ed25103b3bc13ab625f4601f6f377e614d5db7275f447b314848e3780",
+    "windows": "ea6dacae892696b16ea471762b3ce9bc30880c1ece2f6b1f718a73ac28d5ec89",
+    "numerical": "9736b70e0f8763adc536d29c3d04e340a1ced003cd9f70a86550f45ab88e3012"
+   },
+   {
+    "mode": "linear-1",
+    "id": "18dd09bb027e18323baf8f168489859a12eeb78d3f0ed59a1850ad400a9181f5",
+    "step": 10368.0,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 314.01208147121486,
+     "peak": 32162.107568525276,
+     "peakCell": 23382,
+     "peakRate": 5.2480434041137904,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.1774463972385005,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 123.2788811997406,
+     "snowfall": 49.44233597530061,
+     "melt": 7.99986246334155,
+     "sublimation": 1.3942746526573913,
+     "wet": 6226,
+     "almostDry": 1100,
+     "hash": "695005f1fcdddf408f69e9a0af5c85e0a449aefa469ba575c3f56c5c9a7a84d3"
+    },
+    "mixed": 20082,
+    "snowMeanGain": 40.04819885930145,
+    "endpointsWhereMeanFails": 10041,
+    "waterClassMismatch": 7854,
+    "endOpenMisread": 3699,
+    "landCellsWithoutWarmDischarge": 2055,
+    "maxCfl": 0.9998774460186064,
+    "water": 3.7517496854065326e-16,
+    "component": 6.738201108191788e-10,
+    "aridTropicalWater": 0.17667844522968199,
+    "eventSource": "42ece61ed25103b3bc13ab625f4601f6f377e614d5db7275f447b314848e3780",
+    "windows": "43b965d9d98733ca73b6a9506f61b6d35bc4310870ee0120f2e7aebe34e053eb",
+    "numerical": "919ef94ffb67aca6f37546e4aaff5debf145ed62b32a09c050562ca7d2f4f2c8"
+   },
+   {
+    "mode": "cosine-2",
+    "id": "ca69bef35718ff4dd8694213cc69417d894429e0190e5a05a0b33bcc5f9a6e0f",
+    "step": 5184.0,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 316.5614506669948,
+     "peak": 32227.21741858098,
+     "peakCell": 23382,
+     "peakRate": 5.204929469084998,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.164857167508601,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 119.57327416263439,
+     "snowfall": 48.764019018222,
+     "melt": 8.476670289407991,
+     "sublimation": 1.531938976881765,
+     "wet": 6226,
+     "almostDry": 960,
+     "hash": "d28f22b021d003f4206a0431e4df6fb61671ee8d538baf1ab8af00a6d6b41eff"
+    },
+    "mixed": 20098,
+    "snowMeanGain": 38.75540975193233,
+    "endpointsWhereMeanFails": 10049,
+    "waterClassMismatch": 7860,
+    "endOpenMisread": 3699,
+    "landCellsWithoutWarmDischarge": 2055,
+    "maxCfl": 0.4999387230093032,
+    "water": 1.12552490562196e-15,
+    "component": 2.0812294110328367e-09,
+    "aridTropicalWater": 0.15419209765499517,
+    "eventSource": "e5f7702b9b0779191bfeb78071a32596cdb9180d1c27672edfa459041c65e483",
+    "windows": "ece3e4d3d2bd074ab32268e0b51195a37ddfae70e18340baee6ebd2b82cc0e9a",
+    "numerical": "1a1878a4536732005ebd026c17f2bf0444cbf98bc7db0efdae77a348b9642703"
+   }
+  ],
+  "changes": {
+   "stepToSmooth": {
+    "precip": {
+     "mae": 14.200371463834086,
+     "maximum": 2854.9845766339313,
+     "location": 2903,
+     "changed": 32469,
+     "relative": 0.045220096138214844
+    },
+    "rain": {
+     "mae": 19.070799125779313,
+     "maximum": 8621.154215545208,
+     "location": 24150,
+     "changed": 31373,
+     "relative": 0.07318976418150164
+    },
+    "evap": {
+     "mae": 9.866561765349298,
+     "maximum": 246.070999067049,
+     "location": 4789,
+     "changed": 30515,
+     "relative": 0.03180190837114612
+    },
+    "released": {
+     "mae": 3.511122762866936,
+     "maximum": 945.991756427321,
+     "location": 28906,
+     "changed": 2011,
+     "relative": 0.4925143790487728
+    },
+    "retained": {
+     "mae": 45.77594585942278,
+     "maximum": 23947.967992383212,
+     "location": 24150,
+     "changed": 8508,
+     "relative": 0.35207787949653463
+    },
+    "flow": {
+     "mae": 17.094737705107335,
+     "maximum": 11197.784198569456,
+     "location": 28259,
+     "changed": 4954,
+     "relative": 0.06357925868701905
+    },
+    "lake": {
+     "mae": 5.886344905892736,
+     "maximum": 9148.59549723594,
+     "location": 27541,
+     "changed": 937,
+     "relative": 0.07702449342797825
+    },
+    "hours": {
+     "mae": 0.014853515624999999,
+     "maximum": 2.88,
+     "location": 7370,
+     "changed": 169,
+     "relative": 1.0
+    },
+    "peak": {
+     "mae": 1.5717097188534004,
+     "maximum": 7.914414304384504,
+     "location": 25935,
+     "changed": 29566,
+     "relative": 0.9730186789667429
+    },
+    "warmDays": {
+     "mae": 20.789787597656247,
+     "maximum": 90.0,
+     "location": 762,
+     "changed": 10049,
+     "relative": 0.07099420053336333
+    },
+    "annualAvailability": {
+     "mae": 3.129067382812533,
+     "maximum": 90.00000000000114,
+     "location": 25594,
+     "changed": 1847,
+     "relative": 0.06891060317787055
+    },
+    "lakeDays": {
+     "mae": 0.5466503906250051,
+     "maximum": 194.64000000000132,
+     "location": 3581,
+     "changed": 348,
+     "relative": 0.06556049364497352
+    },
+    "snowDays": {
+     "mae": 20.222395019531426,
+     "maximum": 148.08000000000163,
+     "location": 32375,
+     "changed": 9782,
+     "relative": 0.2921280160212603
+    },
+    "humidity": {
+     "mae": 0.015257996000856677,
+     "maximum": 0.12776669057531786,
+     "location": 1216,
+     "changed": 31874,
+     "relative": 0.01919645283368086
+    },
+    "temperature": {
+     "mae": 8.924284922162684e-15,
+     "maximum": 1.1368683772161603e-13,
+     "location": 5889,
+     "changed": 5131,
+     "relative": 3.1188707177205766e-17
+    },
+    "openSeasons": {
+     "mae": 0.2398681640625,
+     "maximum": 1.0,
+     "location": 25,
+     "changed": 7860,
+     "relative": 0.09027219478580452
+    }
+   },
+   "alternativeShape": {
+    "precip": {
+     "mae": 3.1245646621145102,
+     "maximum": 464.39570411977184,
+     "location": 1712,
+     "changed": 32426,
+     "relative": 0.009863342442142665
+    },
+    "rain": {
+     "mae": 4.664506376621858,
+     "maximum": 1900.1179127828218,
+     "location": 28514,
+     "changed": 31332,
+     "relative": 0.017403950199611416
+    },
+    "evap": {
+     "mae": 2.711786973344873,
+     "maximum": 40.720107889688734,
+     "location": 4510,
+     "changed": 30446,
+     "relative": 0.008601998524153484
+    },
+    "released": {
+     "mae": 0.873952588301069,
+     "maximum": 329.25169591055237,
+     "location": 5733,
+     "changed": 872,
+     "relative": 0.10300643130415969
+    },
+    "retained": {
+     "mae": 10.41879286659388,
+     "maximum": 4958.498632374514,
+     "location": 26061,
+     "changed": 6309,
+     "relative": 0.08713000808767328
+    },
+    "flow": {
+     "mae": 4.324535018144766,
+     "maximum": 1934.937270081111,
+     "location": 27240,
+     "changed": 4948,
+     "relative": 0.015291943571837932
+    },
+    "lake": {
+     "mae": 1.7070090638152406,
+     "maximum": 2871.6893201053535,
+     "location": 27541,
+     "changed": 934,
+     "relative": 0.021042041788297258
+    },
+    "hours": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": null
+    },
+    "peak": {
+     "mae": 0.0020829763872508003,
+     "maximum": 0.12049713874616493,
+     "location": 2669,
+     "changed": 28696,
+     "relative": 0.044837333475111235
+    },
+    "warmDays": {
+     "mae": 2.6175585937499966,
+     "maximum": 18.960000000000036,
+     "location": 124,
+     "changed": 10010,
+     "relative": 0.008851770004768864
+    },
+    "annualAvailability": {
+     "mae": 0.6956103515625045,
+     "maximum": 18.96000000000072,
+     "location": 126,
+     "changed": 1838,
+     "relative": 0.015204564987572515
+    },
+    "lakeDays": {
+     "mae": 0.1424963378906257,
+     "maximum": 18.96000000000072,
+     "location": 4461,
+     "changed": 347,
+     "relative": 0.016843254408849883
+    },
+    "snowDays": {
+     "mae": 2.5453051757812544,
+     "maximum": 60.48000000000161,
+     "location": 31867,
+     "changed": 9719,
+     "relative": 0.03828917666574704
+    },
+    "humidity": {
+     "mae": 0.0025747997443065908,
+     "maximum": 0.03234084462056175,
+     "location": 1713,
+     "changed": 31586,
+     "relative": 0.0032442723819087467
+    },
+    "temperature": {
+     "mae": 4.440892098500626e-16,
+     "maximum": 5.684341886080802e-14,
+     "location": 420,
+     "changed": 256,
+     "relative": 1.5520087544687873e-18
+    },
+    "openSeasons": {
+     "mae": 0.00018310546875,
+     "maximum": 1.0,
+     "location": 3345,
+     "changed": 6,
+     "relative": 6.927766488084242e-05
+    }
+   },
+   "halfStep": {
+    "precip": {
+     "mae": 1.1431788367777589,
+     "maximum": 167.93277950119136,
+     "location": 27751,
+     "changed": 32768,
+     "relative": 0.0036086833076191655
+    },
+    "rain": {
+     "mae": 1.0053146877309262,
+     "maximum": 123.68234665068485,
+     "location": 17601,
+     "changed": 31665,
+     "relative": 0.0037509749901721147
+    },
+    "evap": {
+     "mae": 1.083839889459624,
+     "maximum": 33.466944869792485,
+     "location": 19371,
+     "changed": 31296,
+     "relative": 0.0034380241594164037
+    },
+    "released": {
+     "mae": 0.02767452060889776,
+     "maximum": 36.34129825831246,
+     "location": 27751,
+     "changed": 867,
+     "relative": 0.0032617943400311245
+    },
+    "retained": {
+     "mae": 0.33436861578405547,
+     "maximum": 361.0570344624575,
+     "location": 27750,
+     "changed": 6294,
+     "relative": 0.0027962491020375986
+    },
+    "flow": {
+     "mae": 0.811660415924498,
+     "maximum": 138.04063640392997,
+     "location": 17601,
+     "changed": 5131,
+     "relative": 0.0028701040060340743
+    },
+    "lake": {
+     "mae": 0.22885700362417558,
+     "maximum": 434.6261626188898,
+     "location": 27751,
+     "changed": 959,
+     "relative": 0.002821085567666102
+    },
+    "hours": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": null
+    },
+    "peak": {
+     "mae": 0.0001679831700320521,
+     "maximum": 0.08298758389412719,
+     "location": 10693,
+     "changed": 31665,
+     "relative": 0.003615939892086042
+    },
+    "warmDays": {
+     "mae": 0.012062988281249881,
+     "maximum": 0.12000000000000455,
+     "location": 0,
+     "changed": 3294,
+     "relative": 4.079327893205682e-05
+    },
+    "annualAvailability": {
+     "mae": 0.0033471679694269093,
+     "maximum": 0.8399999999973602,
+     "location": 4857,
+     "changed": 5131,
+     "relative": 7.316198328727663e-05
+    },
+    "lakeDays": {
+     "mae": 0.0006939697266866826,
+     "maximum": 0.5399999999984288,
+     "location": 5884,
+     "changed": 960,
+     "relative": 8.202813371664039e-05
+    },
+    "snowDays": {
+     "mae": 0.019008178711604807,
+     "maximum": 25.49999999999494,
+     "location": 27751,
+     "changed": 11152,
+     "relative": 0.00028594115931868
+    },
+    "humidity": {
+     "mae": 0.0008371155151046883,
+     "maximum": 0.006627856831825096,
+     "location": 17875,
+     "changed": 32508,
+     "relative": 0.0010547735807907826
+    },
+    "temperature": {
+     "mae": 4.831204880595408e-16,
+     "maximum": 5.684341886080802e-14,
+     "location": 511,
+     "changed": 279,
+     "relative": 1.6884157739045206e-18
+    },
+    "openSeasons": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": 0.0
+    }
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "fixed": "dd441638dbc49ce7b65d309d825d6b2509604c465ef9d240bf4c57a003ee096f",
+  "modes": [
+   {
+    "mode": "legacy-1",
+    "id": "f3fd0c2ab42596f288f7a1650c75b2e0572c320dadb228bdabdd99de83473879",
+    "step": 12018.54714064915,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 320.8916584934107,
+     "peak": 25885.14448300556,
+     "peakCell": 7715,
+     "peakRate": 6.70005387421694,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.18169320388905,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 93.08843602410496,
+     "snowfall": 44.20598594321817,
+     "melt": 10.669919896129953,
+     "sublimation": 3.8056264947155904,
+     "wet": 6587,
+     "almostDry": 807,
+     "hash": "abf810d5eeaccf5bae68ecea013ad7b1e56de22df1acb0a7a139a379086fd407"
+    },
+    "mixed": 0,
+    "snowMeanGain": 29.73043955237293,
+    "endpointsWhereMeanFails": 0,
+    "waterClassMismatch": 0,
+    "endOpenMisread": 0,
+    "landCellsWithoutWarmDischarge": 1785,
+    "maxCfl": 0.9988199837604463,
+    "water": 3.343796699818575e-16,
+    "component": 7.286233838499356e-10,
+    "aridTropicalWater": 0.1225140428115986,
+    "eventSource": "ad74c878c1c3d8b67247b4d03456b05a98774655260665deb0fd33507aa57045",
+    "windows": "82cb95310914b39fd458b4d18be33e148b51c4499201dc1b7cf48f2e996c11f3",
+    "numerical": "889293d4a86f7dfa287a0844c87d4c8122bbd758630af8a27e84a0b1d44dc831"
+   },
+   {
+    "mode": "cosine-1",
+    "id": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+    "step": 12018.54714064915,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 324.6081004112684,
+     "peak": 26358.908835897353,
+     "peakCell": 7715,
+     "peakRate": 4.824839902866019,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 4.953549039002491,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 86.82651729175424,
+     "snowfall": 41.03902115270539,
+     "melt": 12.208929310940771,
+     "sublimation": 1.507408830429603,
+     "wet": 6587,
+     "almostDry": 808,
+     "hash": "4c85838790f11648a8929d616e9b128379579d67dd98c20a5d88d0f6949a818a"
+    },
+    "mixed": 22444,
+    "snowMeanGain": 27.322683011335073,
+    "endpointsWhereMeanFails": 11222,
+    "waterClassMismatch": 7509,
+    "endOpenMisread": 3508,
+    "landCellsWithoutWarmDischarge": 1785,
+    "maxCfl": 0.9988199837604463,
+    "water": 5.015695049727862e-16,
+    "component": 4.831415267858574e-10,
+    "aridTropicalWater": 0.12266585699104296,
+    "eventSource": "ad74c878c1c3d8b67247b4d03456b05a98774655260665deb0fd33507aa57045",
+    "windows": "acb75f036721588eefcebf9ad4aa847a33e63258f30cfbb7e224ab10eb298f26",
+    "numerical": "6db1d27e47b228c34f1fedce27563bba7ac6e49d2f3c8f3ce0ce41e2f576abac"
+   },
+   {
+    "mode": "linear-1",
+    "id": "997b973855a8d4f3f8dbc243e96f7b1dde73e4c232dd7cfed30d0764b6f85168",
+    "step": 12018.54714064915,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 322.03713562432966,
+     "peak": 26199.446513692055,
+     "peakCell": 7715,
+     "peakRate": 4.886412085211654,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 4.972659937370582,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 90.01891004634885,
+     "snowfall": 41.63415952443215,
+     "melt": 11.794387395431148,
+     "sublimation": 1.4202713245159855,
+     "wet": 6587,
+     "almostDry": 808,
+     "hash": "f254962aaf383af73e50c2607a05c355f1c9ddf6667bccc7a4ea338584a83d98"
+    },
+    "mixed": 22424,
+    "snowMeanGain": 28.419500804485082,
+    "endpointsWhereMeanFails": 11212,
+    "waterClassMismatch": 7504,
+    "endOpenMisread": 3508,
+    "landCellsWithoutWarmDischarge": 1785,
+    "maxCfl": 0.9988199837604463,
+    "water": 3.343796699818575e-16,
+    "component": 8.951168695148226e-10,
+    "aridTropicalWater": 0.12266585699104296,
+    "eventSource": "ad74c878c1c3d8b67247b4d03456b05a98774655260665deb0fd33507aa57045",
+    "windows": "56735a0ea5280a1dcf18c745d596ea7fd3b313509c455be9613a2cb5903ff02a",
+    "numerical": "b60d997ab9242b11352f0d3cfb255abac2c299f42efc1d1495dcc8e08b4e84a0"
+   },
+   {
+    "mode": "cosine-2",
+    "id": "5b9801b85618d9f34a8f338600faeed12b34960a068cd4bdd068b89bd5fafdf5",
+    "step": 6009.273570324575,
+    "onsets": 0,
+    "boundary": 0,
+    "year3": {
+     "year": 3,
+     "mean": 324.2564008683728,
+     "peak": 26315.887703697947,
+     "peakCell": 7715,
+     "peakRate": 4.824399449104574,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 4.953363832625968,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 86.83089339547043,
+     "snowfall": 41.02562699520779,
+     "melt": 12.195651147805684,
+     "sublimation": 1.5027982494619034,
+     "wet": 6587,
+     "almostDry": 671,
+     "hash": "07ec1efea5ff7d48521cddd8e05bdc31ed61b660224a34b477787b52eea469b2"
+    },
+    "mixed": 22444,
+    "snowMeanGain": 27.327177597940178,
+    "endpointsWhereMeanFails": 11222,
+    "waterClassMismatch": 7509,
+    "endOpenMisread": 3508,
+    "landCellsWithoutWarmDischarge": 1785,
+    "maxCfl": 0.49940999188022317,
+    "water": 6.68759339963715e-16,
+    "component": 1.1383685105670338e-09,
+    "aridTropicalWater": 0.10186731440716564,
+    "eventSource": "f35ed400c50e27ee1a2c868dcd18cd3cb4d1b7a9029602aa511f606281e16ab3",
+    "windows": "f4cfc260086b3d5d0251b56745b09b408358622819d6499b6efd06bd336f3a55",
+    "numerical": "1fc8577e304e441b53e577042cbecb42272929f46aacb91aaeeb8c857c0ea38d"
+   }
+  ],
+  "changes": {
+   "stepToSmooth": {
+    "precip": {
+     "mae": 14.921041540110735,
+     "maximum": 2647.6104924476003,
+     "location": 1351,
+     "changed": 32537,
+     "relative": 0.046498689340088065
+    },
+    "rain": {
+     "mae": 19.966300748768887,
+     "maximum": 7818.655118982168,
+     "location": 4332,
+     "changed": 31823,
+     "relative": 0.07216239483866616
+    },
+    "evap": {
+     "mae": 10.128966796540482,
+     "maximum": 213.96159041588294,
+     "location": 7181,
+     "changed": 30863,
+     "relative": 0.03194390534932541
+    },
+    "released": {
+     "mae": 5.10769193291437,
+     "maximum": 923.6561947182779,
+     "location": 25033,
+     "changed": 2567,
+     "relative": 0.4787001198356664
+    },
+    "retained": {
+     "mae": 42.301218323587705,
+     "maximum": 20033.412978243694,
+     "location": 4332,
+     "changed": 8818,
+     "relative": 0.45441969089086354
+    },
+    "flow": {
+     "mae": 19.76606974990183,
+     "maximum": 8111.998986662356,
+     "location": 4332,
+     "changed": 6493,
+     "relative": 0.0621584986817532
+    },
+    "lake": {
+     "mae": 8.338728591727516,
+     "maximum": 9409.144251106929,
+     "location": 7720,
+     "changed": 1048,
+     "relative": 0.08016853140632917
+    },
+    "hours": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": null
+    },
+    "peak": {
+     "mae": 1.166323838942226,
+     "maximum": 6.615603433465268,
+     "location": 3560,
+     "changed": 30556,
+     "relative": 0.9619945796848737
+    },
+    "warmDays": {
+     "mae": 23.246883527941456,
+     "maximum": 89.8608964451314,
+     "location": 533,
+     "changed": 11222,
+     "relative": 0.07967553416000771
+    },
+    "annualAvailability": {
+     "mae": 5.91667257836655,
+     "maximum": 89.86089644513245,
+     "location": 1810,
+     "changed": 3253,
+     "relative": 0.1072112051449168
+    },
+    "lakeDays": {
+     "mae": 0.8249340027893235,
+     "maximum": 130.75734157650814,
+     "location": 4080,
+     "changed": 462,
+     "relative": 0.08790100314962832
+    },
+    "snowDays": {
+     "mae": 22.47823110872316,
+     "maximum": 137.57341576507105,
+     "location": 26061,
+     "changed": 10941,
+     "relative": 0.31623361661857236
+    },
+    "humidity": {
+     "mae": 0.01448603898108863,
+     "maximum": 0.12424444675448565,
+     "location": 32574,
+     "changed": 31905,
+     "relative": 0.018397811704954962
+    },
+    "temperature": {
+     "mae": 8.956377306468255e-15,
+     "maximum": 1.1368683772161603e-13,
+     "location": 1530,
+     "changed": 5138,
+     "relative": 3.130232656813603e-17
+    },
+    "openSeasons": {
+     "mae": 0.229156494140625,
+     "maximum": 1.0,
+     "location": 10,
+     "changed": 7509,
+     "relative": 0.0907640424991841
+    }
+   },
+   "alternativeShape": {
+    "precip": {
+     "mae": 2.9545385549721703,
+     "maximum": 453.2125922650548,
+     "location": 1351,
+     "changed": 32507,
+     "relative": 0.009101863296784219
+    },
+    "rain": {
+     "mae": 4.735338756266218,
+     "maximum": 1363.8132214060188,
+     "location": 3561,
+     "changed": 31793,
+     "relative": 0.01669906595122262
+    },
+    "evap": {
+     "mae": 2.5972478501691363,
+     "maximum": 78.71515100123781,
+     "location": 6151,
+     "changed": 30788,
+     "relative": 0.008038509096730236
+    },
+    "released": {
+     "mae": 1.2379699974881073,
+     "maximum": 310.50207831288776,
+     "location": 29441,
+     "changed": 1295,
+     "relative": 0.1013987357907566
+    },
+    "retained": {
+     "mae": 9.186970594308935,
+     "maximum": 3401.364128141913,
+     "location": 3561,
+     "changed": 6572,
+     "relative": 0.10580835073044448
+    },
+    "flow": {
+     "mae": 4.916809330881861,
+     "maximum": 1409.5687778061383,
+     "location": 3561,
+     "changed": 6459,
+     "relative": 0.014767979202808182
+    },
+    "lake": {
+     "mae": 2.1235577485114465,
+     "maximum": 2310.882677772508,
+     "location": 3820,
+     "changed": 1043,
+     "relative": 0.01914369037425909
+    },
+    "hours": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": null
+    },
+    "peak": {
+     "mae": 0.0019031757163628163,
+     "maximum": 0.0862990007822313,
+     "location": 25395,
+     "changed": 29196,
+     "relative": 0.03903059720274841
+    },
+    "warmDays": {
+     "mae": 3.011824594583169,
+     "maximum": 19.196290571870236,
+     "location": 5929,
+     "changed": 11139,
+     "relative": 0.010256682633187223
+    },
+    "annualAvailability": {
+     "mae": 1.1794850557259582,
+     "maximum": 19.196290571870406,
+     "location": 26216,
+     "changed": 3237,
+     "relative": 0.021389184607294387
+    },
+    "lakeDays": {
+     "mae": 0.17593831883331912,
+     "maximum": 41.035548686244695,
+     "location": 4080,
+     "changed": 461,
+     "relative": 0.018883794382840074
+    },
+    "snowDays": {
+     "mae": 2.9575084939806597,
+     "maximum": 62.040185471407256,
+     "location": 3106,
+     "changed": 10830,
+     "relative": 0.04279483037156707
+    },
+    "humidity": {
+     "mae": 0.00206903722477234,
+     "maximum": 0.02550896582190587,
+     "location": 30681,
+     "changed": 31694,
+     "relative": 0.002625751808691247
+    },
+    "temperature": {
+     "mae": 4.0419056990259605e-16,
+     "maximum": 5.684341886080802e-14,
+     "location": 413,
+     "changed": 233,
+     "relative": 1.4126364691798748e-18
+    },
+    "openSeasons": {
+     "mae": 0.000152587890625,
+     "maximum": 1.0,
+     "location": 3345,
+     "changed": 5,
+     "relative": 6.079914394805321e-05
+    }
+   },
+   "halfStep": {
+    "precip": {
+     "mae": 1.3167253828882424,
+     "maximum": 116.81043434314051,
+     "location": 20911,
+     "changed": 32768,
+     "relative": 0.004056354050376414
+    },
+    "rain": {
+     "mae": 1.23072727219769,
+     "maximum": 116.81043434314051,
+     "location": 20911,
+     "changed": 32054,
+     "relative": 0.004340132130821966
+    },
+    "evap": {
+     "mae": 1.36099374416268,
+     "maximum": 31.224305183944125,
+     "location": 18767,
+     "changed": 31600,
+     "relative": 0.004212289786795741
+    },
+    "released": {
+     "mae": 0.03315936809764301,
+     "maximum": 13.63120760955735,
+     "location": 4075,
+     "changed": 1275,
+     "relative": 0.002715993127090019
+    },
+    "retained": {
+     "mae": 0.18085541666195573,
+     "maximum": 92.87935187201947,
+     "location": 3049,
+     "changed": 6546,
+     "relative": 0.0020829514105033813
+    },
+    "flow": {
+     "mae": 1.0917976232388318,
+     "maximum": 140.91661637635843,
+     "location": 17821,
+     "changed": 6669,
+     "relative": 0.003279290187723141
+    },
+    "lake": {
+     "mae": 0.2684060862972566,
+     "maximum": 198.54365340088407,
+     "location": 21495,
+     "changed": 1071,
+     "relative": 0.002419657772077607
+    },
+    "hours": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": null
+    },
+    "peak": {
+     "mae": 0.00017694840170647962,
+     "maximum": 0.0717766343856392,
+     "location": 525,
+     "changed": 32054,
+     "relative": 0.003628882889423704
+    },
+    "warmDays": {
+     "mae": 0.030174196411324395,
+     "maximum": 0.1391035548687114,
+     "location": 3350,
+     "changed": 7108,
+     "relative": 0.0001027573640440517
+    },
+    "annualAvailability": {
+     "mae": 0.007008666048887072,
+     "maximum": 0.13910355486893877,
+     "location": 0,
+     "changed": 6669,
+     "relative": 0.0001270975424764959
+    },
+    "lakeDays": {
+     "mae": 0.0010612759008013879,
+     "maximum": 0.6955177743429317,
+     "location": 4080,
+     "changed": 1075,
+     "relative": 0.00011390876090604914
+    },
+    "snowDays": {
+     "mae": 0.03418581931632778,
+     "maximum": 4.103554868624087,
+     "location": 27717,
+     "changed": 11936,
+     "relative": 0.0004946651351070829
+    },
+    "humidity": {
+     "mae": 0.0010646029776413062,
+     "maximum": 0.0072040054231360395,
+     "location": 18241,
+     "changed": 32587,
+     "relative": 0.0013510550514079457
+    },
+    "temperature": {
+     "mae": 4.0592529337857286e-16,
+     "maximum": 5.684341886080802e-14,
+     "location": 513,
+     "changed": 234,
+     "relative": 1.4186992866441662e-18
+    },
+    "openSeasons": {
+     "mae": 0.0,
+     "maximum": 0.0,
+     "location": 0,
+     "changed": 0,
+     "relative": 0.0
+    }
+   }
+  }
+ }
+]

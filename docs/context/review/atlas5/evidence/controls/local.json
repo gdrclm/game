@@ -1,0 +1,216 @@
+{
+ "controls": {
+  "undiminished": [
+   6.0,
+   0.0
+  ],
+  "attenuated": [
+   5.9999999999999996e-40,
+   0.0
+  ],
+  "delayed": [
+   0.0,
+   0.0
+  ],
+  "zero": true,
+  "reject": 4
+ },
+ "worlds": [
+  {
+   "seed": 1168653571,
+   "version": "atlas5-local-climate-1",
+   "mode": "cosine-1",
+   "physical": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+   "data": "5dbc76415300fdfb6459dd7828bafef921007af4ea2bc0cebc676954a8ede8be",
+   "units": "kg/m2",
+   "fields": [
+    "coldSignal",
+    "heatSignal",
+    "humiditySignal",
+    "drynessSignal",
+    "climateExposureSignal",
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "labels": 2893,
+   "integralMax": 5.3013149425851225e-15,
+   "localMean": [
+    0.0751697844543415,
+    0.4222470683898973,
+    0.38185247424316615,
+    0.2730693241882306,
+    0.4625692630615211,
+    0.13878135171508418,
+    0.15340563119507342,
+    0.2013612838134714
+   ],
+   "regionalMean": [
+    0.07516978445434554,
+    0.42224706838989273,
+    0.3818524742431646,
+    0.27306932418823154,
+    0.46256926306152313,
+    0.1387813517150878,
+    0.15340563119506812,
+    0.2013612838134763
+   ],
+   "repeated": {
+    "precip": {
+     "common": {
+      "known": 32768,
+      "missing": 0,
+      "min": 2.487000052921866e-109,
+      "mean": 316.76585065739505,
+      "max": 32193.784379226425
+     },
+     "pulse": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 29.657036873779216,
+      "max": 5193.922063071045
+     },
+     "anyCommon": 32768,
+     "anyPulse": 32445
+    },
+    "rain": {
+     "common": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 267.9967037255062,
+      "max": 31790.722144482494
+     },
+     "pulse": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 27.005383432859603,
+      "max": 7588.231937862798
+     },
+     "anyCommon": 31665,
+     "anyPulse": 31347
+    },
+    "melt": {
+     "common": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 8.483682509750935,
+      "max": 2464.4676961239156
+     },
+     "pulse": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 3.890096267098862,
+      "max": 1045.5581772965156
+     },
+     "anyCommon": 862,
+     "anyPulse": 862
+    }
+   },
+   "noCommonRainfall": 0,
+   "traces": 7789
+  },
+  {
+   "seed": 2027808484,
+   "version": "atlas5-local-climate-1",
+   "mode": "cosine-1",
+   "physical": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+   "data": "11335469ffad5d5ea1f3d3a4b7491b3ef5a2f56cf880fa3ad7d212a4bba8a250",
+   "units": "kg/m2",
+   "fields": [
+    "coldSignal",
+    "heatSignal",
+    "humiditySignal",
+    "drynessSignal",
+    "climateExposureSignal",
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "labels": 3619,
+   "integralMax": 7.716050021144838e-15,
+   "localMean": [
+    0.0718943979492158,
+    0.4209721817321811,
+    0.37600599337768287,
+    0.2754728171691897,
+    0.4581408880004875,
+    0.13754060089111045,
+    0.15014337005615888,
+    0.19822937982177455
+   ],
+   "regionalMean": [
+    0.07189439794921865,
+    0.42097218173217793,
+    0.37600599337768537,
+    0.2754728171691898,
+    0.45814088800048863,
+    0.1375406008911131,
+    0.15014337005615117,
+    0.19822937982177705
+   ],
+   "repeated": {
+    "precip": {
+     "common": {
+      "known": 32768,
+      "missing": 0,
+      "min": 1.7231168151282791e-121,
+      "mean": 324.5807222105285,
+      "max": 26349.80949052271
+     },
+     "pulse": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 30.044575182105298,
+      "max": 4268.43687201346
+     },
+     "anyCommon": 32768,
+     "anyPulse": 32554
+    },
+    "rain": {
+     "common": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 283.5466219381217,
+      "max": 23914.11121213062
+     },
+     "pulse": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 29.46010247052177,
+      "max": 5928.843231966361
+     },
+     "anyCommon": 32054,
+     "anyPulse": 31840
+    },
+    "melt": {
+     "common": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 12.206565347993656,
+      "max": 2499.934093700833
+     },
+     "pulse": {
+      "known": 32768,
+      "missing": 0,
+      "min": 0.0,
+      "mean": 5.780238666583223,
+      "max": 940.6454404821884
+     },
+     "anyCommon": 1273,
+     "anyPulse": 1273
+    }
+   },
+   "noCommonRainfall": 0,
+   "traces": 8313
+  }
+ ]
+}
