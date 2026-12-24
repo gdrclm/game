@@ -1,5 +1,7 @@
 # phase2
 
+[[climate|Локальный ответ Atlas-5]] · `docs/context/review/atlas5/local5.py:inspect` сохраняет адреса и абсолютную величину повторения. `footprint5.py:compare` отделяет числовой эффект от перемены границ. [Результаты](../docs/context/review/atlas5/SCALE.md).
+
 [[climate|Atlas-5]] · В `docs/context/review/atlas5/` использовать `measure5.py:evaluate` для адресов и `signals5.cjs:project` для передачи. `observed5.cjs:createObservedOwner` — изолированное чтение. [Измерения](../docs/context/review/atlas5/OWNER_PLAN.md).
 
 [[climate|Atlas-4]] · В `docs/context/review/atlas4/` начинать с `assay4.py:packet` и `probe`, `owners4.cjs` связывает типы, `contract4.cjs:active` сверяет с публичными моделями. Строгий вход 0/8. Источники и пропуски в [OWNERS.md](../docs/context/review/atlas4/OWNERS.md), целостность в `verify4.py:verify`.

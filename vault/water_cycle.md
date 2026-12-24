@@ -1,5 +1,7 @@
 # 06-A2-L / M · причинный водный цикл
 
+В Atlas-5 · `ledger5.py:Recession` и `Ledger.record` измеряют избыток над местным начальным запасом. `replay5.py:replay` проверяет совпадение файлов. `reach5.py:observe` требует одновременного прохода к источнику. [Ограничения](../docs/context/review/atlas5/TRANSFER.md).
+
 В `docs/context/review/atlas5/` использовать `run5.py:prepare` и `run` для полного опыта. `seasons5.py:advance` различает конечные запасы, экстремумы и интегралы. `fold5.py:test` проверяет независимость от группировки шагов. [Измерения](../docs/context/review/atlas5/CHECKPOINT.md).
 
 [Совместная сверка](../docs/context/review/atlas4/README.md) · `docs/context/review/atlas4/check.sh`, `verify4.py:verify` и `atlas4.py:render`. [План следующего опыта](../docs/context/review/atlas5/PLAN.md).

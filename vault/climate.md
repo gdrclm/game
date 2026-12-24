@@ -1,5 +1,7 @@
 # climate
 
+[[water_cycle|Atlas-5]] · `sensitivity5.py:contrasts` разделяет форму и шаг. `season_end` восстанавливает конечную температуру. Для путей проверять часы наблюдения. [Сравнение](../docs/context/review/atlas5/CALENDAR.md).
+
 Связь с [[phase2]] · `docs/context/review/atlas5/verify5.py:compare` проверяет баланс, происхождение и эпизоды. `measure5.py:payload` сохраняет серии каждого реального покрытия. Числа и доли проверяются раздельно.
 
 [Atlas-5](../docs/context/review/atlas5/PLAN.md) · `docs/context/review/atlas5/calendar5.py:weights` и `Schedule.step` вычисляют календарь при неизменном давлении. `checks5.py:restore_span` возвращает исходное состояние. Переход к [[water_cycle]].
