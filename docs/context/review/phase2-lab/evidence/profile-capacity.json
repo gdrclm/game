@@ -1,0 +1,94 @@
+[
+ {
+  "seed": 2027808484,
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "flow": "5ae99a2b48d4553c7eb5dd60eb95e7aaa844b97dc11071f88f09d31efb915f7f",
+  "steps": 671,
+  "records": [
+   {
+    "phase": 0.0,
+    "rising": 9225,
+    "over": 3491,
+    "reverse": 24,
+    "availableKgM2Mean": 1.276319355273727,
+    "layerKgM2Mean": 1.286951533894798,
+    "lostKgM2Mean": 0.01063513978190522,
+    "excessFraction": 0.008263823074765914,
+    "peakCell": 7715,
+    "peakExcessKgM2": 4.34938801381829,
+    "source": 20003,
+    "recipient": 20002,
+    "requested": 9.329343183721484,
+    "maximum": 6.2190949628113215,
+    "heightM": 3577.5028473391208,
+    "accessibleM": 1028.2446202873873,
+    "verticalClosures": 849
+   },
+   {
+    "phase": 1.0,
+    "rising": 9225,
+    "over": 3430,
+    "reverse": 15,
+    "availableKgM2Mean": 1.1949882515216874,
+    "layerKgM2Mean": 1.2062095764175034,
+    "lostKgM2Mean": 0.011222947094594678,
+    "excessFraction": 0.009304309395326917,
+    "peakCell": 12008,
+    "peakExcessKgM2": 3.510831274573017,
+    "source": 23723,
+    "recipient": 23724,
+    "requested": 8.710952281487826,
+    "maximum": 5.541012664749659,
+    "heightM": 3172.3770930864684,
+    "accessibleM": 577.7233582964914,
+    "verticalClosures": 791
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "surface": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "flow": "73032ddaee1090b45fe7fa8aee94a22f92e74ef677f670eccb6e7f5b5f01f5c5",
+  "steps": 758,
+  "records": [
+   {
+    "phase": 0.0,
+    "rising": 7839,
+    "over": 2691,
+    "reverse": 45,
+    "availableKgM2Mean": 0.8489994854727755,
+    "layerKgM2Mean": 0.8611625559059682,
+    "lostKgM2Mean": 0.012170417836948302,
+    "excessFraction": 0.014132544144519458,
+    "peakCell": 13782,
+    "peakExcessKgM2": 4.203449807053785,
+    "source": 10965,
+    "recipient": 10964,
+    "requested": 14.484173789786311,
+    "maximum": 10.393876978366444,
+    "heightM": 3106.2142934047147,
+    "accessibleM": 814.8919382631628,
+    "verticalClosures": 608
+   },
+   {
+    "phase": 1.0,
+    "rising": 7839,
+    "over": 2847,
+    "reverse": 3,
+    "availableKgM2Mean": 0.8623141132976506,
+    "layerKgM2Mean": 0.8779219201572424,
+    "lostKgM2Mean": 0.015608227488853044,
+    "excessFraction": 0.017778605512045416,
+    "peakCell": 13782,
+    "peakExcessKgM2": 4.203449807053785,
+    "source": 2736,
+    "recipient": 2735,
+    "requested": 6.289417245545947,
+    "maximum": 2.391135193265564,
+    "heightM": 4632.797799441348,
+    "accessibleM": 680.8978008132179,
+    "verticalClosures": 689
+   }
+  ]
+ }
+]

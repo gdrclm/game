@@ -1,0 +1,742 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "receipt": "ae65511fcd7d46b4f5e6101df234c16d237a3744ecb8aa663f0de62f5c918851",
+  "seaCount": 89,
+  "single": 70,
+  "closed": 0,
+  "steps": 647,
+  "capacity": 62924632,
+  "liquid": 53995451,
+  "neighbor": 53995451,
+  "cross": 53822855,
+  "shared": 104486367,
+  "ocean": {
+   "seaRegionId": "sea_10",
+   "areaM2": 376757827090591.9,
+   "cells": 24204,
+   "denominatorSteps": 62639952,
+   "liquid": [
+    13394841,
+    13629347,
+    13079752,
+    13629347
+   ],
+   "neighbor": [
+    13394841,
+    13629347,
+    13079752,
+    13629347
+   ],
+   "cross": [
+    13393547,
+    13628399,
+    13078458,
+    13628399
+   ],
+   "navigability": 0.8578117524738844
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 47172,
+  "seam": 378,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "receipt": "f13c13ca48f7746716987ae3324c58ad11bf47a6b5f147784da2efe8612f3a6a",
+  "seaCount": 8,
+  "single": 6,
+  "closed": 0,
+  "steps": 750,
+  "capacity": 76746000,
+  "liquid": 65961354,
+  "neighbor": 65961354,
+  "cross": 65941208,
+  "shared": 128145570,
+  "ocean": {
+   "seaRegionId": "sea_25",
+   "areaM2": 398083154437894.44,
+   "cells": 25574,
+   "denominatorSteps": 76722000,
+   "liquid": [
+    16251750,
+    16735677,
+    16214250,
+    16735677
+   ],
+   "neighbor": [
+    16251750,
+    16735677,
+    16214250,
+    16735677
+   ],
+   "cross": [
+    16250250,
+    16735354,
+    16214250,
+    16735354
+   ],
+   "navigability": 0.8594321576601236
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 49868,
+  "seam": 399,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 11,
+    "largest": 21665,
+    "parentCells": 21677,
+    "traversable": 231908,
+    "mixedEdges": 464417
+   },
+   {
+    "components": 9,
+    "largest": 21617,
+    "parentCells": 21627,
+    "traversable": 253971,
+    "mixedEdges": 509237
+   },
+   {
+    "components": 9,
+    "largest": 21617,
+    "parentCells": 21627,
+    "traversable": 253971,
+    "mixedEdges": 509237
+   },
+   {
+    "components": 11,
+    "largest": 21665,
+    "parentCells": 21677,
+    "traversable": 231908,
+    "mixedEdges": 464417
+   }
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "receipt": "8e1c8aa6f009168ef71aad905c3996806318eae593de1e315b297423a16d3bbf",
+  "seaCount": 1,
+  "single": 0,
+  "closed": 0,
+  "steps": 670,
+  "capacity": 67050920,
+  "liquid": 57957468,
+  "neighbor": 57957468,
+  "cross": 57956886,
+  "shared": 113248018,
+  "ocean": {
+   "seaRegionId": "sea_0",
+   "areaM2": 389444061972381.4,
+   "cells": 25019,
+   "denominatorSteps": 67050920,
+   "liquid": [
+    14152410,
+    14691654,
+    14421750,
+    14691654
+   ],
+   "neighbor": [
+    14152410,
+    14691654,
+    14421750,
+    14691654
+   ],
+   "cross": [
+    14152410,
+    14691363,
+    14421750,
+    14691363
+   ],
+   "navigability": 0.864379907091506
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 49023,
+  "seam": 307,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 1,
+    "largest": 21123,
+    "parentCells": 21123,
+    "traversable": 199350,
+    "mixedEdges": 398891
+   },
+   {
+    "components": 1,
+    "largest": 21525,
+    "parentCells": 21525,
+    "traversable": 197043,
+    "mixedEdges": 394592
+   },
+   {
+    "components": 1,
+    "largest": 21525,
+    "parentCells": 21525,
+    "traversable": 197043,
+    "mixedEdges": 394592
+   },
+   {
+    "components": 1,
+    "largest": 21123,
+    "parentCells": 21123,
+    "traversable": 199350,
+    "mixedEdges": 398891
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "receipt": "500306bb3396b1d054e14b6d770be85b3e9ffbaf04d92c600300dc4a6ff5fd50",
+  "seaCount": 11,
+  "single": 7,
+  "closed": 0,
+  "steps": 659,
+  "capacity": 62765796,
+  "liquid": 54426995,
+  "neighbor": 54426995,
+  "cross": 54412739,
+  "shared": 105549705,
+  "ocean": {
+   "seaRegionId": "sea_0",
+   "areaM2": 368679108190409.4,
+   "cells": 23685,
+   "denominatorSteps": 62433660,
+   "liquid": [
+    13210314,
+    13726853,
+    13439646,
+    13726853
+   ],
+   "neighbor": [
+    13210314,
+    13726853,
+    13439646,
+    13726853
+   ],
+   "cross": [
+    13210314,
+    13726565,
+    13439646,
+    13726565
+   ],
+   "navigability": 0.8665784770586892
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 46252,
+  "seam": 330,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 9,
+    "largest": 20046,
+    "parentCells": 20170,
+    "traversable": 248482,
+    "mixedEdges": 497657
+   },
+   {
+    "components": 8,
+    "largest": 20394,
+    "parentCells": 20515,
+    "traversable": 228982,
+    "mixedEdges": 457983
+   },
+   {
+    "components": 8,
+    "largest": 20394,
+    "parentCells": 20515,
+    "traversable": 228982,
+    "mixedEdges": 457983
+   },
+   {
+    "components": 9,
+    "largest": 20046,
+    "parentCells": 20170,
+    "traversable": 248482,
+    "mixedEdges": 497657
+   }
+  ]
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "receipt": "f3fc65f2f42ec6788d331ee4bd1464c026f7c1e4e7bdf2143dad7caba72e5e6e",
+  "seaCount": 4,
+  "single": 3,
+  "closed": 0,
+  "steps": 654,
+  "capacity": 68853120,
+  "liquid": 59368600,
+  "neighbor": 59368600,
+  "cross": 59360450,
+  "shared": 116251664,
+  "ocean": {
+   "seaRegionId": "sea_0",
+   "areaM2": 409648642189022.75,
+   "cells": 26317,
+   "denominatorSteps": 68845272,
+   "liquid": [
+    14129670,
+    15048761,
+    15133560,
+    15048761
+   ],
+   "neighbor": [
+    14129670,
+    15048761,
+    15133560,
+    15048761
+   ],
+   "cross": [
+    14129670,
+    15048610,
+    15133560,
+    15048610
+   ],
+   "navigability": 0.8622342577134419
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 51680,
+  "seam": 426,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 4,
+    "largest": 21605,
+    "parentCells": 21608,
+    "traversable": 188810,
+    "mixedEdges": 377497
+   },
+   {
+    "components": 5,
+    "largest": 23138,
+    "parentCells": 23143,
+    "traversable": 175414,
+    "mixedEdges": 351422
+   },
+   {
+    "components": 5,
+    "largest": 23138,
+    "parentCells": 23143,
+    "traversable": 175414,
+    "mixedEdges": 351422
+   },
+   {
+    "components": 4,
+    "largest": 21605,
+    "parentCells": 21608,
+    "traversable": 188810,
+    "mixedEdges": 377497
+   }
+  ]
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "receipt": "8d52e7705569e67b6f1b388c45b3231043742383c0c873a8bb06c2bdb0740f87",
+  "seaCount": 10,
+  "single": 9,
+  "closed": 0,
+  "steps": 648,
+  "capacity": 65626848,
+  "liquid": 57162836,
+  "neighbor": 57162836,
+  "cross": 57140910,
+  "shared": 111497698,
+  "ocean": {
+   "seaRegionId": "sea_0",
+   "areaM2": 393973748292136.9,
+   "cells": 25310,
+   "denominatorSteps": 65603520,
+   "liquid": [
+    14112144,
+    14497697,
+    14034384,
+    14497697
+   ],
+   "neighbor": [
+    14112144,
+    14497697,
+    14034384,
+    14497697
+   ],
+   "cross": [
+    14112144,
+    14497515,
+    14033736,
+    14497515
+   ],
+   "navigability": 0.8710191465336007
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 49512,
+  "seam": 376,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 8,
+    "largest": 21778,
+    "parentCells": 21785,
+    "traversable": 212864,
+    "mixedEdges": 427176
+   },
+   {
+    "components": 12,
+    "largest": 21650,
+    "parentCells": 21667,
+    "traversable": 213565,
+    "mixedEdges": 428686
+   },
+   {
+    "components": 12,
+    "largest": 21650,
+    "parentCells": 21667,
+    "traversable": 213565,
+    "mixedEdges": 428686
+   },
+   {
+    "components": 8,
+    "largest": 21778,
+    "parentCells": 21785,
+    "traversable": 212864,
+    "mixedEdges": 427176
+   }
+  ]
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "receipt": "a3e6bb3d6a51b21a32c6f6e718701394ae0a653e0db6baab1528019421d2ab62",
+  "seaCount": 2,
+  "single": 1,
+  "closed": 0,
+  "steps": 757,
+  "capacity": 74301064,
+  "liquid": 63136216,
+  "neighbor": 63136216,
+  "cross": 63132544,
+  "shared": 123202977,
+  "ocean": {
+   "seaRegionId": "sea_0",
+   "areaM2": 381941282569899.75,
+   "cells": 24537,
+   "denominatorSteps": 74298036,
+   "liquid": [
+    15569976,
+    16001160,
+    15560892,
+    16001160
+   ],
+   "neighbor": [
+    15569976,
+    16001160,
+    15560892,
+    16001160
+   ],
+   "cross": [
+    15569976,
+    16000838,
+    15560892,
+    16000838
+   ],
+   "navigability": 0.8497288945834315
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 48069,
+  "seam": 384,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 2,
+    "largest": 20568,
+    "parentCells": 20569,
+    "traversable": 200371,
+    "mixedEdges": 401443
+   },
+   {
+    "components": 2,
+    "largest": 20556,
+    "parentCells": 20557,
+    "traversable": 187822,
+    "mixedEdges": 376084
+   },
+   {
+    "components": 2,
+    "largest": 20556,
+    "parentCells": 20557,
+    "traversable": 187822,
+    "mixedEdges": 376084
+   },
+   {
+    "components": 2,
+    "largest": 20568,
+    "parentCells": 20569,
+    "traversable": 200371,
+    "mixedEdges": 401443
+   }
+  ]
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "receipt": "82514f7c00db4ce1f3cc1e125a0317c8493e50a8c97197df778204e8f8b53ba9",
+  "seaCount": 5,
+  "single": 4,
+  "closed": 0,
+  "steps": 717,
+  "capacity": 77166408,
+  "liquid": 66659331,
+  "neighbor": 66659331,
+  "cross": 66647675,
+  "shared": 129245473,
+  "ocean": {
+   "seaRegionId": "sea_0",
+   "areaM2": 418754712625644.6,
+   "cells": 26902,
+   "denominatorSteps": 77154936,
+   "liquid": [
+    16598550,
+    16922196,
+    16204917,
+    16922196
+   ],
+   "neighbor": [
+    16598550,
+    16922196,
+    16204917,
+    16922196
+   ],
+   "cross": [
+    16598550,
+    16922104,
+    16204917,
+    16922104
+   ],
+   "navigability": 0.8638184730008719
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 52343,
+  "seam": 402,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 5,
+    "largest": 23150,
+    "parentCells": 23154,
+    "traversable": 295188,
+    "mixedEdges": 593491
+   },
+   {
+    "components": 5,
+    "largest": 22601,
+    "parentCells": 22605,
+    "traversable": 295458,
+    "mixedEdges": 593201
+   },
+   {
+    "components": 5,
+    "largest": 22601,
+    "parentCells": 22605,
+    "traversable": 295458,
+    "mixedEdges": 593201
+   },
+   {
+    "components": 5,
+    "largest": 23150,
+    "parentCells": 23154,
+    "traversable": 295188,
+    "mixedEdges": 593491
+   }
+  ]
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "receipt": "a8b80f9c1a69400e648c0f2a2036fc6b70a3bf4956be886596c4e28c0aec15c4",
+  "seaCount": 1,
+  "single": 0,
+  "closed": 0,
+  "steps": 675,
+  "capacity": 59297400,
+  "liquid": 50202910,
+  "neighbor": 50202910,
+  "cross": 50199433,
+  "shared": 97221900,
+  "ocean": {
+   "seaRegionId": "sea_28",
+   "areaM2": 341859006716393.1,
+   "cells": 21962,
+   "denominatorSteps": 59297400,
+   "liquid": [
+    12332925,
+    12730055,
+    12409875,
+    12730055
+   ],
+   "neighbor": [
+    12332925,
+    12730055,
+    12409875,
+    12730055
+   ],
+   "cross": [
+    12332250,
+    12729329,
+    12408525,
+    12729329
+   ],
+   "navigability": 0.8466291945346677
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 42660,
+  "seam": 250,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 9,
+    "largest": 18248,
+    "parentCells": 18271,
+    "traversable": 224092,
+    "mixedEdges": 448474
+   },
+   {
+    "components": 4,
+    "largest": 18067,
+    "parentCells": 18385,
+    "traversable": 224647,
+    "mixedEdges": 449148
+   },
+   {
+    "components": 4,
+    "largest": 18067,
+    "parentCells": 18385,
+    "traversable": 224647,
+    "mixedEdges": 449148
+   },
+   {
+    "components": 9,
+    "largest": 18248,
+    "parentCells": 18271,
+    "traversable": 224092,
+    "mixedEdges": 448474
+   }
+  ]
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "receipt": "dc83fdb41d953025aeffa7cdbb9a38f1db3da89fd07c4953cb110006a8f5fa91",
+  "seaCount": 2,
+  "single": 1,
+  "closed": 0,
+  "steps": 737,
+  "capacity": 78030612,
+  "liquid": 68292308,
+  "neighbor": 68292308,
+  "cross": 68285702,
+  "shared": 133321163,
+  "ocean": {
+   "seaRegionId": "sea_18",
+   "areaM2": 411999097976937.1,
+   "cells": 26468,
+   "denominatorSteps": 78027664,
+   "liquid": [
+    17151464,
+    17321918,
+    16494060,
+    17321918
+   ],
+   "neighbor": [
+    17151464,
+    17321918,
+    16494060,
+    17321918
+   ],
+   "cross": [
+    17151464,
+    17321563,
+    16491112,
+    17321563
+   ],
+   "navigability": 0.8751942131703443
+  },
+  "affected": 0,
+  "difference": 0,
+  "edges": 51775,
+  "seam": 346,
+  "seamLost": 0,
+  "samples": [
+   {
+    "components": 2,
+    "largest": 23272,
+    "parentCells": 23273,
+    "traversable": 232118,
+    "mixedEdges": 466860
+   },
+   {
+    "components": 6,
+    "largest": 22376,
+    "parentCells": 22381,
+    "traversable": 229903,
+    "mixedEdges": 462433
+   },
+   {
+    "components": 6,
+    "largest": 22376,
+    "parentCells": 22381,
+    "traversable": 229903,
+    "mixedEdges": 462433
+   },
+   {
+    "components": 2,
+    "largest": 23272,
+    "parentCells": 23273,
+    "traversable": 232118,
+    "mixedEdges": 466860
+   }
+  ]
+ }
+]

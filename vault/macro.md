@@ -1,5 +1,7 @@
 # macro
 
+[Морские связи](../docs/context/review/phase2-lab/MARINE_LINKS.md) · `docs/context/review/phase2-lab/open_water.py:physical` → `marine_links.py:bind` → `incidence.cjs:carriers`. Предварительное движение, погода, фактическое участие группы и срез пути раздельны.
+
 [Проверенные входы](../docs/context/review/phase2-lab/GEOLOGICAL_ROOT.md) · `docs/context/review/phase2-lab/geophysical.py:derive` и `geological.cjs:project` для плит и вулканических зон. `ground.py:subset` читает lab-spherical-source-2. Старые измерения нельзя переносить по одному знаку высоты. [[geology]]
 
 [Доступ по времени](../docs/context/review/phase2-lab/COAST_ACCESS.md) · `docs/context/review/phase2-lab/approach_run.py:calculate` → `approach.cpp:approach` → `approach_verify.py:inspect`. Высадка, иное тело и конкретная линия хранятся отдельно.

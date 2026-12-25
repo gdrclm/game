@@ -88,10 +88,13 @@ class Exchange:
         take=np.minimum(source,allowed)
         x+=take*(1-self.up)
         y+=take*self.up
-        x,lost=flow.advance(x,self.dt)
-        y,other=flow.advance(y,self.dt)
-        if lost or other:
-            raise ValueError('external reservoir required')
+        if hasattr(flow,'advect_layers'):
+            x,y=flow.advect_layers(x,y,self.lo,self.hi,self.dt)
+        else:
+            x,lost=flow.advance(x,self.dt)
+            y,other=flow.advance(y,self.dt)
+            if lost or other:
+                raise ValueError('external reservoir required')
         x,y=self.mix(x,y)
         excess+=np.maximum(x-self.lo,0)+np.maximum(y-self.hi,0)
         return np.minimum(x,self.lo),np.minimum(y,self.hi),take,excess

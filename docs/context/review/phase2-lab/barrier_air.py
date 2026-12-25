@@ -36,7 +36,7 @@ def invert(n2,depth,speed):
     return np.minimum(h,depth[-1]),full[-1]
 
 
-def limits(thermal,phase,donor,crest,base,speed,resolution):
+def profile(thermal,phase,donor,crest,base,resolution):
     # Interpolate within the same AFGL intervals as the owner's isobaric integral.
     if not ((crest>base).all() and np.all(base>=0) and np.all(crest<20)):
         raise ValueError('invalid elevation')
@@ -67,7 +67,12 @@ def limits(thermal,phase,donor,crest,base,speed,resolution):
     eps=np.where(mid<273.15,-1.,1.)*np.cbrt(np.finfo(float).eps)*mid
     cap=CP+LV*(specific(mid+eps,press)-specific(mid,press))/eps
     assert (cap>=CP).all()
-    return {k:invert(n2,depth,speed) for k,n2 in [('dry',stability(dry,CP)),('moist',stability(wet,cap))]}
+    return depth,stability(dry,CP),stability(wet,cap)
+
+
+def limits(thermal,phase,donor,crest,base,speed,resolution):
+    depth,dry,moist=profile(thermal,phase,donor,crest,base,resolution)
+    return {k:invert(n2,depth,speed) for k,n2 in [('dry',dry),('moist',moist)]}
 
 
 def controls():

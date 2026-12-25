@@ -150,11 +150,15 @@ def decode(tick):
 
 
 def confirm(proof,fields,m,o,w):
+    return confirm_version(proof,fields,m,o,w,VERSION,FORMAT)
+
+
+def confirm_version(proof,fields,m,o,w,version,schema):
     n=m['steps']
     shape=(4*n,len(NAMES),N//8)
     expected={'tick','startFilm','startStream','out','renewed','warmRenewed','warmDryOut','warmDryRenewed'}
     if (set(fields)!=expected or fields['tick'].shape!=shape or fields['tick'].dtype!=np.uint8 or
-            m['version']!=VERSION or proof!=dict(format=FORMAT,names=list(NAMES),version=VERSION,
+            m['version']!=version or proof!=dict(format=schema,names=list(NAMES),version=version,
             source=fingerprint(m),seed=m['seed'],mode=m['mode'],steps=n,subnormal=proof.get('subnormal'),
             hash=content(fields)) or type(proof.get('subnormal'))!=int or not 0<=proof['subnormal']<=4*n*N):
         raise ValueError('incompatible water clock')

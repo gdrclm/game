@@ -1,0 +1,302 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "sha": "1220cbd7c0bac82aba93c80866f47a3961e48b0495daee6f51e7dc9dc7bcd8a0",
+  "groups": 19,
+  "linked": {
+   "routes": 3,
+   "wet": 36,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 1,
+   "crossings": 2,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 120,
+   "boarding": 5,
+   "bank": 0,
+   "additional": 0,
+   "groups": 5,
+   "cuts": 3,
+   "crossings": 8,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "sha": "f5f350768db3e10f49b0770994987aadc24168330ae4525ead0be6b9e3e56a12",
+  "groups": 40,
+  "linked": {
+   "routes": 1,
+   "wet": 15,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 91,
+   "boarding": 5,
+   "bank": 0,
+   "additional": 0,
+   "groups": 5,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 2,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "sha": "c9132ef35a25dfcaf306c1f320264c51219b44285cdfc4e0e25433132fc54e56",
+  "groups": 4,
+  "linked": {
+   "routes": 6,
+   "wet": 66,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 1,
+   "crossings": 2,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 153,
+   "boarding": 1,
+   "bank": 0,
+   "additional": 0,
+   "groups": 1,
+   "cuts": 1,
+   "crossings": 3,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "sha": "2a636cd24f7068660d37def8a41f1fce6c64ae851ea96c55fc27326a0d86ea4e",
+  "groups": 23,
+  "linked": {
+   "routes": 3,
+   "wet": 36,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 120,
+   "boarding": 4,
+   "bank": 0,
+   "additional": 0,
+   "groups": 4,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "sha": "fcbe26add9a054647bd16c116e3b0a877d701cd3f12fda2da8fade2b0777ef4f",
+  "groups": 6,
+  "linked": {
+   "routes": 1,
+   "wet": 15,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 91,
+   "boarding": 2,
+   "bank": 0,
+   "additional": 0,
+   "groups": 2,
+   "cuts": 1,
+   "crossings": 2,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "sha": "0afc647fe5778f34e53a6bcca4f747eb4d4eac450320e27d7a641c0a0d241c79",
+  "groups": 13,
+  "linked": {
+   "routes": 3,
+   "wet": 36,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 120,
+   "boarding": 3,
+   "bank": 0,
+   "additional": 0,
+   "groups": 3,
+   "cuts": 2,
+   "crossings": 6,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "sha": "8a0da04a06310236d1e00a21e1c18208f44255b8f046462a8ed79cc49afd42d2",
+  "groups": 6,
+  "linked": {
+   "routes": 6,
+   "wet": 66,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 4,
+   "crossings": 5,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 153,
+   "boarding": 2,
+   "bank": 0,
+   "additional": 0,
+   "groups": 2,
+   "cuts": 4,
+   "crossings": 14,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "sha": "91a20ee3b367b475e035228113bc06c0d15c79f84cd1d4843591728abaed57a7",
+  "groups": 68,
+  "linked": {
+   "routes": 0,
+   "wet": 3,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 66,
+   "boarding": 8,
+   "bank": 0,
+   "additional": 0,
+   "groups": 8,
+   "cuts": 1,
+   "crossings": 3,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "sha": "bc003348821fa42c72109972280557ccbd9341f7a97f2c05a77b38a17ad82c71",
+  "groups": 11,
+  "linked": {
+   "routes": 6,
+   "wet": 66,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 1,
+   "crossings": 1,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 36,
+   "wet": 136,
+   "boarding": 3,
+   "bank": 0,
+   "additional": 0,
+   "groups": 3,
+   "cuts": 2,
+   "crossings": 4,
+   "closed": 0,
+   "coupled": 0
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "sha": "0d4da1acfbf26b7f40f9281a4f8403ff690643b6e57fa84902c2492fd8e0bc62",
+  "groups": 29,
+  "linked": {
+   "routes": 1,
+   "wet": 15,
+   "boarding": 0,
+   "bank": 0,
+   "additional": 0,
+   "groups": 0,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 0,
+   "coupled": 0
+  },
+  "expanded": {
+   "routes": 45,
+   "wet": 91,
+   "boarding": 6,
+   "bank": 0,
+   "additional": 0,
+   "groups": 6,
+   "cuts": 0,
+   "crossings": 0,
+   "closed": 1,
+   "coupled": 0
+  }
+ }
+]
