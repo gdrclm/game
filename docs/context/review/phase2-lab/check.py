@@ -125,6 +125,47 @@ def synoptic():
     print('W3 independent time and space effects for gale conditions, 2021/2018')
 
 
+def geology(folder=None):
+    from hashlib import sha256
+    old=records('water-physical')
+    C=records('geophysical')
+    G=records('geological')
+    A=records('material')
+    B=records('solid')
+    M=records('ground')
+    E=records('earth')
+    R=records('barrier')
+    for base,c,g,a,b,t,u,k in zip(old,C,G,A,B,M,E,R,strict=True):
+        assert len({v['seed'] for v in (base,c,g,a,b,t,u,k)})==1
+        assert len({v['origin'] for v in (base,c,g,a,b,k)})==1
+        assert c['sha']==g['source'] and not g['strict']['intake']
+        assert c['active']==a['oldActive'] and c['sources']==a['oldZones']
+        assert a['oldActive']-a['falseSites']+a['newSites']==a['newActive']==b['active']
+        assert a['oldZones']-len(a['ghosts'])+a['splits']==a['newZones']==b['newZones']
+        assert b['oldOwnerExact'] and b['upper']==a['q'] and b['seal']==t['origin']
+        assert abs(b['budget']['waterV'])<1.e-12 and max(b['budget'].values())<1.e-9
+        assert b['physical']==t['physical'] and all(t['legacyInterface'].values())
+        assert not b['differences']['sign'] and b['differences']['regionalSign']==0
+        assert [d['quarter'] for d in k['quarters']]==[0,2]
+        for d in k['quarters']:
+            for n in ('1','2','4'):
+                for mode in ('dry','moist'):
+                    v=d['division'][n][mode]['values']
+                    assert v['overdraw']==v['negative']==0 and max(v['vapourCFL'],v['airCFL'])<=1
+    assert sum(len(v['ghosts']) for v in A)==120 and sum(v['falseSites'] for v in A)==147
+    extra=records('ground-hold')
+    assert [v['seed'] for v in extra]==[947044805,3521849061]
+    for v,z in zip(M+extra,E+records('earth-hold'),strict=True):
+        assert v['sha']==z['source'] and v['origin']==z['origin'] and v['seed']==z['seed']
+        assert v['measured']['zones']==z['counts']['volcanicZones']
+        assert v['measured']['mountains']==z['counts']['mountainSystems']
+        assert v['measured']['sites']==z['sites'] and z['restore'] and z['rejected']==8
+        if folder:
+            for tag,key in [('ground',v['sha']),('ground-records',z['hash'])]:
+                assert sha256((folder/f"{v['seed']}-{tag}.json").read_bytes()).hexdigest()==key
+    print('10 archived and 2 independent inputs, 120 unsupported zones, 454 verified historic-root zones')
+
+
 if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('run with assertions')
@@ -132,3 +173,4 @@ if __name__=='__main__':
     weather()
     water(Path(sys.argv[1]) if len(sys.argv)>1 else None)
     synoptic()
+    geology(Path(sys.argv[1]) if len(sys.argv)>1 else None)

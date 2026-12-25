@@ -1,5 +1,7 @@
 # geology
 
+[Подача магмы](../docs/context/review/phase2-lab/GEOLOGICAL_ROOT.md) · `docs/context/review/phase2-lab/solid_source.py:generate` → `material_share.py:shares` → `../atlas4/crust.py:assemble`. `ground.py:subset` и `ground.cjs:records` проверяют четыре коллекции. Океаническая доля переносится напрямую, без вычитания. [[macro]]
+
 Случаи A/20995 и B/20930 — [карты, с. 5](../docs/context/review/atlas4/atlas.pdf). Следующая проверка — материальные координаты жёсткого переноса.
 
 [[water_cycle|Atlas-4]] · `docs/context/review/atlas4/` · `seeds.py` и `core.cjs` дают исходные данные для произвольного uint32. `crust.py` → `processes.py` · перенос, питание и берег. [Проверка](../docs/context/review/atlas4/CHECKPOINT.md).

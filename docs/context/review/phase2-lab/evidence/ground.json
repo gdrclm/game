@@ -1,0 +1,242 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "physical": "76a027b383ed47b987c8ebddefdc9287a033868090742f8f30afe459bf2f850a",
+  "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+  "source": "086497a4af81d348bcfcb848c6a727c172709ca559e12c5169a88d51f28d6c40",
+  "sha": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+  "measured": {
+   "continents": 3,
+   "supported": 3,
+   "islands": 66,
+   "mountains": 21,
+   "zones": 43,
+   "A": 0,
+   "B": 0,
+   "sites": 670
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "physical": "ba0226e43b264ac39a448d82af9663b06fc987cf07b636803f69af4da206114a",
+  "kinship": "8f8319ab28ccbf4e4a9c871f24675c957e07276e108ffda8b0f694e5171a7ab9",
+  "source": "5a5681e6dedb6e4d28bb4cc2ee261984db3a28e7c485e914ca01b1b31a9d717d",
+  "sha": "2b211e4d8e9b7137849cc57951c98cbc70ff8cc9bef69257b31cc9e0c876b1ab",
+  "measured": {
+   "continents": 2,
+   "supported": 2,
+   "islands": 173,
+   "mountains": 13,
+   "zones": 22,
+   "A": 2,
+   "B": 11,
+   "sites": 726
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "physical": "27df356f8cd9d92989e824c0be65275d386c374af4851b493f44ce023ee2cd19",
+  "kinship": "e3f2f45a48389528134625a2d4f282663352e804aca97f687741c45c862b2887",
+  "source": "4d5c2c9ecee87f5ebf6340403cd433ca05dded523e7c810bec778e19fa7d20ac",
+  "sha": "3b6fc7df55b81ceff9f2ac353e06fc18cef047aeadc4248bf555970b4e6575e2",
+  "measured": {
+   "continents": 4,
+   "supported": 4,
+   "islands": 37,
+   "mountains": 11,
+   "zones": 54,
+   "A": 0,
+   "B": 0,
+   "sites": 638
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "8f09255b282a10fd45e33ecb9241e6bd925973166d53406949b2d7a62fe6c8a9",
+  "physical": "4b83db96cff07fdf255716a68d22e67f42f35ae1791b6ed77bcf3144d951d9d2",
+  "kinship": "caa471781f105f2c0b7e532b3262519af6713b272331f2cfe863ee38f6f057ec",
+  "source": "7ac786166c2e9a3c25a0e771c2ea5a9f8b742d0f96ccda430d888b1869a4d0b8",
+  "sha": "8c9c0a87e72b32a4299bf130f05cbaec160db8975374da81615699bc2bbd9edc",
+  "measured": {
+   "continents": 3,
+   "supported": 3,
+   "islands": 114,
+   "mountains": 21,
+   "zones": 60,
+   "A": 0,
+   "B": 0,
+   "sites": 555
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "cc4c90a5e040f60b6a230ee91ed55e89cd70fb298a131cbd9e62351d724cb84d",
+  "physical": "5b410f393f8416d9fdc39b41ae7a2b4379ce7b5368801888d62e3d192f78f3ff",
+  "kinship": "56159e52420db2a39f0f12bd1973c26b96043f8e09dfa775f57117425584bd3c",
+  "source": "3e89fbedee34295dd083670da47c2de2bb912f869f484e8a06edf224e59ad303",
+  "sha": "d4b90d4e6ca247be733760063397e427f43c0c25b5b82294004ca161c5de40a5",
+  "measured": {
+   "continents": 2,
+   "supported": 2,
+   "islands": 43,
+   "mountains": 19,
+   "zones": 59,
+   "A": 1,
+   "B": 0,
+   "sites": 773
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "b861b87b3e2fa5c52f7cdad5ba6b09bfd55fb6837c49a3aff238247212ccb22b",
+  "physical": "6e765c481a1b4a022a22c48deefa7d1334a5605d73aabfa6917bea665eb5e47d",
+  "kinship": "573cb23e2fadb2f09368fd83a594c5fcabe6da51bb4ab7c6f375d2e187841232",
+  "source": "d22a968f3153771b9ec90df250cb7c86826d8e4e3ce917e0e9a19d3df4a0ec45",
+  "sha": "6d375b4a56d7098ea4cb4c6687278f69d6bb8c8a68ab8a233ccc1b6b8966e104",
+  "measured": {
+   "continents": 3,
+   "supported": 3,
+   "islands": 91,
+   "mountains": 14,
+   "zones": 58,
+   "A": 1,
+   "B": 35,
+   "sites": 792
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "ab0976de34a27734fffdd18f561539f2df1465bbc99737c61a5640863ae8196e",
+  "physical": "9d1182a0d8e873728f6b0264c57f5a8db51df15aa088dccd5b3e6701fc9f832d",
+  "kinship": "4ad5aafad27aef77e1495653436cf33cae28d341523e7b1fdaf9c99b51a84e1e",
+  "source": "b02bd37a66a46a189d71134c4625743d18f83d6d48675661780f97fab5941f41",
+  "sha": "10f17e540f2ce3c4bc13da8a04d227d6c233857fcf8626114e521028796b2dd8",
+  "measured": {
+   "continents": 4,
+   "supported": 4,
+   "islands": 46,
+   "mountains": 16,
+   "zones": 50,
+   "A": 0,
+   "B": 8,
+   "sites": 557
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d7a4e82a07ec86745aff249f319221e7693c77cb85b7c80bf2999f4651b8e00a",
+  "physical": "221ba4997ebaf364cdf9fdfaa00bdc3e1634de3831af83150c01c458438a41ca",
+  "kinship": "8116bf75cfdf193c2814ca6c8d3cb37d65d3a728a2e317b8bc05e2c2061b2ad9",
+  "source": "3e0578560fd5bfe5cea014c0d90c90aeb3a843ffca2fcbd27cf4351af48360dc",
+  "sha": "b8de20264529f7786984fea6b63710d3694c341aed44924cf71ead1455ce1480",
+  "measured": {
+   "continents": 1,
+   "supported": 1,
+   "islands": 348,
+   "mountains": 16,
+   "zones": 36,
+   "A": 2,
+   "B": 66,
+   "sites": 679
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "38b67fd4a44f4672eb1710e23a4af041982111670bbfa76f3f21b3abb3e117eb",
+  "physical": "9dcb47f91bccbd1cb4a384ae49b88ca28dfbb7abd31775b446b59f5d658d8743",
+  "kinship": "55e0eedd62a695bbeefc0d7ccf7632ee11234505d21bfef71d4813fbb492f7a2",
+  "source": "adb9874a7e8848c103f6cc6357ccf785f1e5d64cce70cb3536adc2c45ca795f4",
+  "sha": "9c5fc5e12e95ff01c61d18324d6becc4f461dc318081df93b38a8cd9da85b02f",
+  "measured": {
+   "continents": 4,
+   "supported": 4,
+   "islands": 79,
+   "mountains": 22,
+   "zones": 37,
+   "A": 1,
+   "B": 7,
+   "sites": 604
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4100c980f3b681bea525c1482ab522cae815e908bff1d0e7f8ef3d9deb8578b2",
+  "physical": "c5b04d66bed78598d934dd93ab7b097559b2c4ab222a47a3d8c38f8f2a235649",
+  "kinship": "b004690001c9c779159dc2d95ea9d3ce1279242f930fb96f8c882d0fde606c45",
+  "source": "329652ce9a9467a52c4d81c674622d5417b671321d3f8de54eb063d03d89016f",
+  "sha": "107861dd717569aa71cf8640155eea119368ec0a0b4b3feb3a428867800d2fdb",
+  "measured": {
+   "continents": 2,
+   "supported": 2,
+   "islands": 168,
+   "mountains": 12,
+   "zones": 35,
+   "A": 2,
+   "B": 9,
+   "sites": 689
+  },
+  "legacyInterface": {
+   "identicalStructure": true,
+   "sameA": true,
+   "sameB": true,
+   "sameSource": true
+  }
+ }
+]

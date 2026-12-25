@@ -55,6 +55,15 @@ def feed(p, compressed, strain, q, basalt, potential=1320., bins=2048):
     # All dimensions are area averages. Reference basalt excludes mobile sediment.
     if compressed.min()<0 or np.any((q<0)|(q>1)) or not np.isfinite(compressed).all():
         raise ValueError('invalid substrate')
+    # Historical complement, retained byte-for-byte on the old paths.
+    return feed_oceanic(p,compressed,strain,1-q,basalt,potential,bins)
+
+
+def feed_oceanic(p,compressed,strain,ocean,basalt,potential=1320.,bins=2048):
+    if (ocean.shape!=strain.shape or compressed.shape[0]!=len(ocean) or
+        not np.isfinite(ocean).all() or not np.isfinite(strain).all() or
+        not np.isfinite(compressed).all() or np.any((ocean<0)|(ocean>1)) or compressed.min()<0):
+        raise ValueError('invalid transported substrate')
     ref = basalt.copy()
     ref[:6] = 0
     full = ref[1::2].sum()*TOTAL_MASS
@@ -62,7 +71,7 @@ def feed(p, compressed, strain, q, basalt, potential=1320., bins=2048):
         raise ValueError('empty igneous reference')
     P = compressed[:,1::2].sum(1)*TOTAL_MASS*G/1e9
     stock = available(P,potential,bins)
-    opened = np.where(strain < -1e-12, -strain, 0)*(1-q)
+    opened = np.where(strain < -1e-12, -strain, 0)*ocean
     supplied = np.minimum(stock,full)*opened
     # Remnant is unextracted mantle melt, not a second crustal layer.
     left = stock-supplied

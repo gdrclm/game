@@ -10,7 +10,7 @@ from sphere import N
 from pin import KM,SHAPE,digest,DAY
 from geology import DISTANCE,plates,face_axes,transfer,REFERENCE,solve
 from heritage import free,wind
-from processes import feed,abrade
+from processes import feed,abrade,feed_oceanic
 
 
 @dataclass
@@ -73,15 +73,27 @@ def balances(a,roots,motion,sediment,magma,final):
 
 
 def form(p,inp,origin,*,mode='observed',steps=1,potential=1320.,windScale=1.):
+    return assemble(p,inp,origin,mode,steps,potential,windScale,transport_classes=None)
+
+
+def assemble(p,inp,origin,mode,steps,potential,windScale,*,transport_classes):
+    # The historical entry point keeps its own expression and field set.
     a,q,parent,roots,field = origin
     W = inp['W']['equivalentDepth']
     owners,mat,strain,gap,shear,cfl = movement(p,inp['motion'],mode,steps)
     compressed = mat@a
-    mix = (mat@q)/(1+strain)
-    assert mix.min()>=-1e-12 and mix.max()<=1+1e-12
-    mix = mix.clip(0,1)
     basalt = a[q==0].mean(0)
-    magma,stock,debit,openings,groups,centres,ledger = feed(p,compressed,strain,mix,basalt,potential)
+    if transport_classes is None:
+        mix = (mat@q)/(1+strain)
+        assert mix.min()>=-1e-12 and mix.max()<=1+1e-12
+        mix = mix.clip(0,1)
+        supply = feed(p,compressed,strain,mix,basalt,potential)
+    else:
+        mix,ocean = transport_classes(mat,q)
+        if not (np.all((mix>=0)&(mix<=1)) and np.allclose(mix+ocean,1.,atol=2.e-15,rtol=0.)):
+            raise ValueError('incompatible transport shares')
+        supply = feed_oceanic(p,compressed,strain,ocean,basalt,potential)
+    magma,stock,debit,openings,groups,centres,ledger = supply
     pre = compressed+magma
     loaded = partial(solve,W=W)
     before,_ = loaded(free(pre)-REFERENCE/KM)
@@ -115,6 +127,9 @@ def form(p,inp,origin,*,mode='observed',steps=1,potential=1320.,windScale=1.):
                  final=final.sum(0).tolist(),rootErrors=errors,maxRootError=max(errors),error=total,
                  motion=address(mat),sediment=address(sediment),gap=digest(gap),shear=digest(shear),
                  mantle=ledger,coast=coast)
+    if transport_classes is not None:
+        fields['oceanShare']=ocean
+        proof['classTransfer']=digest(mix,ocean)
     return Surface(fields,proof,dict(gap=gap,shear=shear),centres,mat,sediment,a,final,magma)
 
 

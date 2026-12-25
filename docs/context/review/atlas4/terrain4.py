@@ -130,7 +130,7 @@ def extent(p,cells):
     return float(len(ids)/box),'unfold' if seam else 'native'
 
 
-def make(p,x,t,kin,rock,climate,m):
+def structural(p,x,t,kin,rock,m):
     src=inputs(m['seed'])
     motion=src['motion']
     plates=[d['plateId'] for d in motion]
@@ -143,27 +143,7 @@ def make(p,x,t,kin,rock,climate,m):
         plateRows.append(dict(plateId=row['plateId'],seedPoint=row['seedPoint'],
             plateClass='mixed' if (c>.5).any() and (c<=.5).any() else ('continental' if c.mean()>.5 else 'oceanic'),
             upliftBias=None,compressionBias=None,fractureBias=None,arcFormationBias=None,driftBias=row['magnitude']))
-    bodies=partition(t.body)
-    continents=[]
     continent=np.where((t.body>=0)&(t.sizes[t.body]>=LIMIT),t.body,-1)
-    for g in kin['continents']:
-        k=g['anchorCell']
-        ids=bodies[k]
-        assert len(ids)==g['landCells'] and np.all(continent[ids]==k)
-        rr=refs('relief',rock[ids])
-        bb=refs('band',climate[ids])
-        contours=(t.body[p.i]==k)^(t.body[p.j]==k)
-        length=float(p.length[contours].sum())
-        shape='connected_coast' if length>0 else None
-        continents.append(dict(continentId=f'body_{k}',macroShape=shape,
-            nameSeed=f'macro.{src["macroSeed"]}.land.{k}',plateIds=sorted(set(index[ids].tolist())),
-            reliefRegionIds=rr,climateBandIds=bb,primaryReliefRegionId=rr[0],primaryClimateBandId=bb[0]))
-    assert len(continents)==len(partition(continent))
-    seas=[]
-    for k,ids in partition(t.sea).items():
-        bb=refs('band',climate[ids])
-        seas.append(dict(seaRegionId=f'sea_{k}',basinType='open_component' if k==t.ocean else 'inland_component',
-                         stormPressure=None,navigability=None,climateBandIds=bb,primaryClimateBandId=bb[0]))
     mountains=[]
     link=np.empty(N,object)
     link[:]=None
@@ -202,6 +182,35 @@ def make(p,x,t,kin,rock,climate,m):
                  continentIds=refs('body',continent[ids]),adjacentSeaRegionIds=linked_sea(p,t.sea,ids),
                  primaryPlateId=str(index[k]),elevationBias=float(np.clip(.5+z[ids],0,1).mean()),
                  ruggednessBias=float(rough[ids].mean()),coastalInfluence=float(coastal[ids].mean())))
+    return plateRows,relief,mountains,feeds,link,axes
+
+
+def make(p,x,t,kin,rock,climate,m):
+    # The geological subset has no climate, weather or path dependency.
+    plateRows,relief,mountains,feeds,link,axes=structural(p,x,t,kin,rock,m)
+    src=inputs(m['seed'])
+    index=np.asarray([r['plateId'] for r in plateRows])[x['owners']]
+    bodies=partition(t.body)
+    continents=[]
+    continent=np.where((t.body>=0)&(t.sizes[t.body]>=LIMIT),t.body,-1)
+    for g in kin['continents']:
+        k=g['anchorCell']
+        ids=bodies[k]
+        assert len(ids)==g['landCells'] and np.all(continent[ids]==k)
+        rr=refs('relief',rock[ids])
+        bb=refs('band',climate[ids])
+        contours=(t.body[p.i]==k)^(t.body[p.j]==k)
+        length=float(p.length[contours].sum())
+        shape='connected_coast' if length>0 else None
+        continents.append(dict(continentId=f'body_{k}',macroShape=shape,
+            nameSeed=f'macro.{src["macroSeed"]}.land.{k}',plateIds=sorted(set(index[ids].tolist())),
+            reliefRegionIds=rr,climateBandIds=bb,primaryReliefRegionId=rr[0],primaryClimateBandId=bb[0]))
+    assert len(continents)==len(partition(continent))
+    seas=[]
+    for k,ids in partition(t.sea).items():
+        bb=refs('band',climate[ids])
+        seas.append(dict(seaRegionId=f'sea_{k}',basinType='open_component' if k==t.ocean else 'inland_component',
+                         stormPressure=None,navigability=None,climateBandIds=bb,primaryClimateBandId=bb[0]))
     return dict(plates=plateRows,continents=continents,reliefRegions=relief,seaRegions=seas,
                 mountainSystems=mountains,volcanicZones=feeds),link,axes
 

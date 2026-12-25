@@ -1,0 +1,162 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "source": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+  "hash": "7910da9819be8accde605beb0a86292bc712948ddb71df9f8447e05c6f0d2ab6",
+  "parts": 92,
+  "sites": 670,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 43,
+   "mountainSystems": 21,
+   "reliefRegions": 192
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 1168653571,
+  "origin": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "source": "2b211e4d8e9b7137849cc57951c98cbc70ff8cc9bef69257b31cc9e0c876b1ab",
+  "hash": "25fe8946580aea0986e37e9cf3a56b46a84ba38c633b4c4f7c84c1825528560d",
+  "parts": 62,
+  "sites": 726,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 22,
+   "mountainSystems": 13,
+   "reliefRegions": 215
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 1541067307,
+  "origin": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "source": "3b6fc7df55b81ceff9f2ac353e06fc18cef047aeadc4248bf555970b4e6575e2",
+  "hash": "9b0b3549e12ed0c0e27d81fc09579000f12f34366c5c1d31d75497ecbe895ec4",
+  "parts": 105,
+  "sites": 638,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 54,
+   "mountainSystems": 11,
+   "reliefRegions": 67
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 2027109451,
+  "origin": "8f09255b282a10fd45e33ecb9241e6bd925973166d53406949b2d7a62fe6c8a9",
+  "source": "8c9c0a87e72b32a4299bf130f05cbaec160db8975374da81615699bc2bbd9edc",
+  "hash": "b283b6f9b0269b1633d52b04d2de2f484202998dd509e6c2c7cd8231dcf6476a",
+  "parts": 123,
+  "sites": 555,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 60,
+   "mountainSystems": 21,
+   "reliefRegions": 160
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 1383485514,
+  "origin": "cc4c90a5e040f60b6a230ee91ed55e89cd70fb298a131cbd9e62351d724cb84d",
+  "source": "d4b90d4e6ca247be733760063397e427f43c0c25b5b82294004ca161c5de40a5",
+  "hash": "6ef86da9d0b601186428e414e33081c6dd7874cf45f7577bd244935f35f35056",
+  "parts": 106,
+  "sites": 773,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 59,
+   "mountainSystems": 19,
+   "reliefRegions": 94
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 2221710166,
+  "origin": "b861b87b3e2fa5c52f7cdad5ba6b09bfd55fb6837c49a3aff238247212ccb22b",
+  "source": "6d375b4a56d7098ea4cb4c6687278f69d6bb8c8a68ab8a233ccc1b6b8966e104",
+  "hash": "345cf076e2059b80ee3de572fab0d230f67bdbcc32354ff7cd599c51ef9c7747",
+  "parts": 92,
+  "sites": 792,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 58,
+   "mountainSystems": 14,
+   "reliefRegions": 127
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 2652135416,
+  "origin": "ab0976de34a27734fffdd18f561539f2df1465bbc99737c61a5640863ae8196e",
+  "source": "10f17e540f2ce3c4bc13da8a04d227d6c233857fcf8626114e521028796b2dd8",
+  "hash": "60530d1f3e659ff99c756ed11a629d87808d7999049784e993b65fdf0c978f18",
+  "parts": 122,
+  "sites": 557,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 50,
+   "mountainSystems": 16,
+   "reliefRegions": 90
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 32621092,
+  "origin": "d7a4e82a07ec86745aff249f319221e7693c77cb85b7c80bf2999f4651b8e00a",
+  "source": "b8de20264529f7786984fea6b63710d3694c341aed44924cf71ead1455ce1480",
+  "hash": "d09bcd185540e236b6a442b651f49ce2b7281501609d9c6f27857f8a48ebecfd",
+  "parts": 88,
+  "sites": 679,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 36,
+   "mountainSystems": 16,
+   "reliefRegions": 390
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 1374922973,
+  "origin": "38b67fd4a44f4672eb1710e23a4af041982111670bbfa76f3f21b3abb3e117eb",
+  "source": "9c5fc5e12e95ff01c61d18324d6becc4f461dc318081df93b38a8cd9da85b02f",
+  "hash": "f056991a5c6275e7fe1e512fab0743cfe8008acab2be6a0324071f76e5f86855",
+  "parts": 91,
+  "sites": 604,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 37,
+   "mountainSystems": 22,
+   "reliefRegions": 137
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4100c980f3b681bea525c1482ab522cae815e908bff1d0e7f8ef3d9deb8578b2",
+  "source": "107861dd717569aa71cf8640155eea119368ec0a0b4b3feb3a428867800d2fdb",
+  "hash": "2018c10705c7772481ef3bfc2aeffc02fb88c059845d12d192db1e5337d649dc",
+  "parts": 83,
+  "sites": 689,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 35,
+   "mountainSystems": 12,
+   "reliefRegions": 196
+  },
+  "rejected": 8,
+  "restore": true
+ }
+]

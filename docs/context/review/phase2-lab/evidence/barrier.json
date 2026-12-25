@@ -1,0 +1,3472 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "peak": 7715,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 9225,
+    "gt1km": 2528,
+    "error": 4.069566377946173e-16,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1815,
+       "portion": 0.26685609224346213,
+       "medianHeightM": 172.09408657849224,
+       "meanFraction": 0.547825543096214,
+       "blockedAtKm": 2528,
+       "zeroStability": 0,
+       "maxWork": 2271.087624987774,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 0.8381585176332145,
+        "neighborhoodPeakKgM2": 8.522568359671599,
+        "averageKgM2": 0.21493338681216545,
+        "maximumKgM2": 14.644495422111872,
+        "peakCell": 22475,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.460311241352655,
+        "upliftKgM2": 1.1471095991617237,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852401,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.1316282072803006e-13
+       }
+      },
+      "moist": {
+       "through": 5714,
+       "portion": 0.7234933028816549,
+       "medianHeightM": 302.208952529146,
+       "meanFraction": 0.8442102413430926,
+       "blockedAtKm": 1314,
+       "zeroStability": 3005,
+       "maxWork": 1843.9234186283513,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 1.449269242596639,
+        "neighborhoodPeakKgM2": 7.675633133794575,
+        "averageKgM2": 0.2747760015265401,
+        "maximumKgM2": 14.44071088908083,
+        "peakCell": 23724,
+        "physicalMaxKm": 3.1723770930864683,
+        "atSea": 0.09891072086687325,
+        "upliftKgM2": 1.3236487131044323,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852401,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.0605739337042905e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1815,
+       "portion": 0.26685609224346213,
+       "medianHeightM": 171.9946671959447,
+       "meanFraction": 0.5477331274425511,
+       "blockedAtKm": 2528,
+       "zeroStability": 0,
+       "maxWork": 2270.8635457832333,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 0.8376233223085539,
+        "neighborhoodPeakKgM2": 8.523600401048569,
+        "averageKgM2": 0.21492576722474194,
+        "maximumKgM2": 14.647335240655863,
+        "peakCell": 22475,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.46039748653650137,
+        "upliftKgM2": 1.1470681498962703,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852401,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.8118839761882555e-13
+       }
+      },
+      "moist": {
+       "through": 5710,
+       "portion": 0.7243239892584387,
+       "medianHeightM": 300.9164132152838,
+       "meanFraction": 0.8439013882038466,
+       "blockedAtKm": 1319,
+       "zeroStability": 2908,
+       "maxWork": 1842.7425583982813,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 1.4471754901149527,
+        "neighborhoodPeakKgM2": 7.704125391839517,
+        "averageKgM2": 0.2747757965918353,
+        "maximumKgM2": 14.44071088908083,
+        "peakCell": 23724,
+        "physicalMaxKm": 3.1723770930864683,
+        "atSea": 0.09959631616032376,
+        "upliftKgM2": 1.323628223907966,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852401,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.4210854715202004e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1815,
+       "portion": 0.26685609224346213,
+       "medianHeightM": 171.9946671959447,
+       "meanFraction": 0.5476890133500988,
+       "blockedAtKm": 2528,
+       "zeroStability": 0,
+       "maxWork": 2270.7907065968175,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 0.8373850579895823,
+        "neighborhoodPeakKgM2": 8.524096813247022,
+        "averageKgM2": 0.21492140312800995,
+        "maximumKgM2": 14.646956233771737,
+        "peakCell": 22475,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4604327026269325,
+        "upliftKgM2": 1.1470509596773493,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852401,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.6645352591003757e-13
+       }
+      },
+      "moist": {
+       "through": 5708,
+       "portion": 0.7248416601184334,
+       "medianHeightM": 299.48530697148993,
+       "meanFraction": 0.8437542021424378,
+       "blockedAtKm": 1321,
+       "zeroStability": 2876,
+       "maxWork": 1842.3649328266881,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 1.4406337404612124,
+        "neighborhoodPeakKgM2": 7.7044816037551875,
+        "averageKgM2": 0.2747587696869481,
+        "maximumKgM2": 14.44071088908083,
+        "peakCell": 23724,
+        "physicalMaxKm": 3.1723770930864683,
+        "atSea": 0.09909711945683264,
+        "upliftKgM2": 1.3237167007063868,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852401,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.3855583347321954e-13
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 9225,
+    "gt1km": 2528,
+    "error": 4.069566377946173e-16,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1787,
+       "portion": 0.26143399418563745,
+       "medianHeightM": 176.6737162528531,
+       "meanFraction": 0.5470136185021692,
+       "blockedAtKm": 2528,
+       "zeroStability": 0,
+       "maxWork": 2756.905043275889,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 1.787572354361286,
+        "neighborhoodPeakKgM2": 18.343138941643797,
+        "averageKgM2": 0.20509951146860916,
+        "maximumKgM2": 18.343138941643797,
+        "peakCell": 7714,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4708671789919272,
+        "upliftKgM2": 1.0744426712368713,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852379,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.268496584496461e-13
+       }
+      },
+      "moist": {
+       "through": 5790,
+       "portion": 0.7131636797777964,
+       "medianHeightM": 331.5939992875427,
+       "meanFraction": 0.8509918512624901,
+       "blockedAtKm": 1270,
+       "zeroStability": 2562,
+       "maxWork": 2226.849317809627,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 20.87669886358633,
+        "neighborhoodPeakKgM2": 2.0944851199848316,
+        "averageKgM2": 0.25600632695291736,
+        "maximumKgM2": 20.87669886358633,
+        "peakCell": 7715,
+        "physicalMaxKm": 3.266480788915051,
+        "atSea": 0.09177941788181333,
+        "upliftKgM2": 1.2404552447952093,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852379,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.2026824808563106e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1787,
+       "portion": 0.26143399418563745,
+       "medianHeightM": 176.5416584978774,
+       "meanFraction": 0.5469172531639098,
+       "blockedAtKm": 2528,
+       "zeroStability": 0,
+       "maxWork": 2756.500490134701,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 1.7856928364489466,
+        "neighborhoodPeakKgM2": 18.34624792036147,
+        "averageKgM2": 0.20509221629786328,
+        "maximumKgM2": 18.34624792036147,
+        "peakCell": 7714,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4709571845215128,
+        "upliftKgM2": 1.074402283027855,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852379,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.9895196601282805e-13
+       }
+      },
+      "moist": {
+       "through": 5780,
+       "portion": 0.7130604525180241,
+       "medianHeightM": 330.2913456862206,
+       "meanFraction": 0.8498282974951951,
+       "blockedAtKm": 1281,
+       "zeroStability": 2472,
+       "maxWork": 2224.729745369157,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 20.87669886358633,
+        "neighborhoodPeakKgM2": 2.0944851199848316,
+        "averageKgM2": 0.2554365952296897,
+        "maximumKgM2": 20.87669886358633,
+        "peakCell": 7715,
+        "physicalMaxKm": 3.266480788915051,
+        "atSea": 0.09450992758961312,
+        "upliftKgM2": 1.2392771886315983,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852379,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.1316282072803006e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1787,
+       "portion": 0.26143399418563745,
+       "medianHeightM": 176.53348372071156,
+       "meanFraction": 0.5468726962719538,
+       "blockedAtKm": 2528,
+       "zeroStability": 0,
+       "maxWork": 2756.3993403060817,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 1.7848254676279964,
+        "neighborhoodPeakKgM2": 18.34775734030915,
+        "averageKgM2": 0.2050883305925427,
+        "maximumKgM2": 18.34775734030915,
+        "peakCell": 7714,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.47099371832871895,
+        "upliftKgM2": 1.0743860809625143,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852379,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.6290081223123707e-13
+       }
+      },
+      "moist": {
+       "through": 5787,
+       "portion": 0.7139846594365037,
+       "medianHeightM": 329.2154057023967,
+       "meanFraction": 0.8497916822305753,
+       "blockedAtKm": 1277,
+       "zeroStability": 2428,
+       "maxWork": 2224.2009957985956,
+       "maxSpeed": 5.094094808936027,
+       "values": {
+        "positiveKgM2": 20.87669886358633,
+        "neighborhoodPeakKgM2": 2.0944851199848316,
+        "averageKgM2": 0.25541126199360836,
+        "maximumKgM2": 20.87669886358633,
+        "peakCell": 7715,
+        "physicalMaxKm": 3.266480788915051,
+        "atSea": 0.09351911266300295,
+        "upliftKgM2": 1.2394794070282664,
+        "uphillAir": 487.350086911458,
+        "airCFL": 0.9067771241852404,
+        "vapourCFL": 0.9067771241852379,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.9895196601282805e-13
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "peak": 23382,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 7839,
+    "gt1km": 1771,
+    "error": 5.11454347034515e-16,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1736,
+       "portion": 0.30051659475134196,
+       "medianHeightM": 165.42329205158828,
+       "meanFraction": 0.5872061910420461,
+       "blockedAtKm": 1771,
+       "zeroStability": 0,
+       "maxWork": 3726.152319119147,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 1.587465111405594,
+        "neighborhoodPeakKgM2": 12.934311083803571,
+        "averageKgM2": 0.16436348464758882,
+        "maximumKgM2": 19.29251099969403,
+        "peakCell": 27749,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5364423059181832,
+        "upliftKgM2": 0.7476865648289842,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.8835158602865765,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 5.684341886080802e-14
+       }
+      },
+      "moist": {
+       "through": 5101,
+       "portion": 0.744514033738852,
+       "medianHeightM": 320.2499735528238,
+       "meanFraction": 0.8678038795744293,
+       "blockedAtKm": 1003,
+       "zeroStability": 2536,
+       "maxWork": 2983.7509629300093,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 15.55986501254,
+        "neighborhoodPeakKgM2": 11.759871052189757,
+        "averageKgM2": 0.18993025445294587,
+        "maximumKgM2": 20.45105432315585,
+        "peakCell": 27750,
+        "physicalMaxKm": 4.304814942723452,
+        "atSea": 0.1566266661201993,
+        "upliftKgM2": 0.8583137814047987,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.8835158602865765,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.842170943040401e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1736,
+       "portion": 0.30051659475134196,
+       "medianHeightM": 165.34621466123306,
+       "meanFraction": 0.5871263268480257,
+       "blockedAtKm": 1771,
+       "zeroStability": 0,
+       "maxWork": 3725.606232109207,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 1.5872477470997772,
+        "neighborhoodPeakKgM2": 12.93404967037398,
+        "averageKgM2": 0.1643595957424559,
+        "maximumKgM2": 19.29392070243764,
+        "peakCell": 27749,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5365191072197109,
+        "upliftKgM2": 0.7476622294161356,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.8835158602865765,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 0.0
+       }
+      },
+      "moist": {
+       "through": 5103,
+       "portion": 0.745176534494025,
+       "medianHeightM": 319.89570589594643,
+       "meanFraction": 0.8670523964005165,
+       "blockedAtKm": 1007,
+       "zeroStability": 2492,
+       "maxWork": 2980.5790829496937,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 15.55986501254,
+        "neighborhoodPeakKgM2": 11.759871052189757,
+        "averageKgM2": 0.1898819233585648,
+        "maximumKgM2": 20.45105432315585,
+        "peakCell": 27750,
+        "physicalMaxKm": 4.304814942723452,
+        "atSea": 0.15743063711979755,
+        "upliftKgM2": 0.8580279874396073,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.8835158602865765,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 7.815970093361102e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1736,
+       "portion": 0.30051659475134196,
+       "medianHeightM": 165.33990808697885,
+       "meanFraction": 0.5870827889474041,
+       "blockedAtKm": 1771,
+       "zeroStability": 0,
+       "maxWork": 3725.4689901690845,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 1.5857062373733495,
+        "neighborhoodPeakKgM2": 12.935428743629409,
+        "averageKgM2": 0.16435764150170698,
+        "maximumKgM2": 19.294861469361265,
+        "peakCell": 27749,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5365440665818179,
+        "upliftKgM2": 0.7476519781983619,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.8835158602865765,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -7.105427357601002e-15
+       }
+      },
+      "moist": {
+       "through": 5116,
+       "portion": 0.7467041684905944,
+       "medianHeightM": 318.76326192995606,
+       "meanFraction": 0.8674369620850456,
+       "blockedAtKm": 999,
+       "zeroStability": 2464,
+       "maxWork": 2979.7791840444806,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 15.55986501254,
+        "neighborhoodPeakKgM2": 11.759871052189757,
+        "averageKgM2": 0.189901452802284,
+        "maximumKgM2": 20.45105432315585,
+        "peakCell": 27750,
+        "physicalMaxKm": 4.304814942723452,
+        "atSea": 0.15577593723817862,
+        "upliftKgM2": 0.8583800947325555,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.8835158602865765,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.552713678800501e-14
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 7839,
+    "gt1km": 1771,
+    "error": 5.11454347034515e-16,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1733,
+       "portion": 0.30027581846474716,
+       "medianHeightM": 167.33835717551318,
+       "meanFraction": 0.5889381128118467,
+       "blockedAtKm": 1771,
+       "zeroStability": 0,
+       "maxWork": 2378.4645475761,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 0.9237184796482163,
+        "neighborhoodPeakKgM2": 7.176661632048646,
+        "averageKgM2": 0.15839034435183746,
+        "maximumKgM2": 11.520721132807378,
+        "peakCell": 2294,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5182360584942979,
+        "upliftKgM2": 0.7733502321872419,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.883515860286577,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.6342482922482304e-13
+       }
+      },
+      "moist": {
+       "through": 4986,
+       "portion": 0.7328083460025301,
+       "medianHeightM": 323.10725230403233,
+       "meanFraction": 0.8609097557205052,
+       "blockedAtKm": 1145,
+       "zeroStability": 2639,
+       "maxWork": 1928.6741194180051,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 2.335809374321924,
+        "neighborhoodPeakKgM2": 6.204054522191603,
+        "averageKgM2": 0.18492414456683032,
+        "maximumKgM2": 13.856887206634706,
+        "peakCell": 4253,
+        "physicalMaxKm": 4.413527571334684,
+        "atSea": 0.1942750794725943,
+        "upliftKgM2": 0.8718020374959605,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.883515860286577,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.9895196601282805e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1733,
+       "portion": 0.30027581846474716,
+       "medianHeightM": 167.33835717551318,
+       "meanFraction": 0.588857906814063,
+       "blockedAtKm": 1771,
+       "zeroStability": 0,
+       "maxWork": 2378.199156677293,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 0.9235218886781933,
+        "neighborhoodPeakKgM2": 7.176530589028488,
+        "averageKgM2": 0.15838631381517643,
+        "maximumKgM2": 11.52237501933513,
+        "peakCell": 2294,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5183138566971535,
+        "upliftKgM2": 0.7733265574036013,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.883515860286577,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.1368683772161603e-13
+       }
+      },
+      "moist": {
+       "through": 4989,
+       "portion": 0.7339627727332543,
+       "medianHeightM": 322.38662624898893,
+       "meanFraction": 0.859976907715944,
+       "blockedAtKm": 1144,
+       "zeroStability": 2605,
+       "maxWork": 1927.2770249672408,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 2.3175160477782377,
+        "neighborhoodPeakKgM2": 6.222347848735289,
+        "averageKgM2": 0.1848946267275825,
+        "maximumKgM2": 13.856887206634706,
+        "peakCell": 4253,
+        "physicalMaxKm": 4.413527571334684,
+        "atSea": 0.195271331378192,
+        "upliftKgM2": 0.8714831083395593,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.883515860286577,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.1316282072803006e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1734,
+       "portion": 0.3004868588023332,
+       "medianHeightM": 167.33835717551318,
+       "meanFraction": 0.5888146013543739,
+       "blockedAtKm": 1771,
+       "zeroStability": 0,
+       "maxWork": 2378.1261933123965,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 0.922600545066258,
+        "neighborhoodPeakKgM2": 7.177350607464735,
+        "averageKgM2": 0.15838449280265127,
+        "maximumKgM2": 11.522285075667924,
+        "peakCell": 2294,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5183394979912739,
+        "upliftKgM2": 0.773316574317982,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.883515860286577,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.2079226507921703e-13
+       }
+      },
+      "moist": {
+       "through": 4994,
+       "portion": 0.7351402985242447,
+       "medianHeightM": 321.83335243550994,
+       "meanFraction": 0.8599681092009662,
+       "blockedAtKm": 1144,
+       "zeroStability": 2574,
+       "maxWork": 1926.8930652991235,
+       "maxSpeed": 5.622753273679403,
+       "values": {
+        "positiveKgM2": 2.3079546232486923,
+        "neighborhoodPeakKgM2": 6.230936663922382,
+        "averageKgM2": 0.18488057188618062,
+        "maximumKgM2": 13.856887206634706,
+        "peakCell": 4253,
+        "physicalMaxKm": 4.413527571334684,
+        "atSea": 0.1943350794345407,
+        "upliftKgM2": 0.8716216583556926,
+        "uphillAir": 342.9580708983707,
+        "airCFL": 0.8835158602865765,
+        "vapourCFL": 0.883515860286577,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.0605739337042905e-13
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "peak": 10412,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 8306,
+    "gt1km": 1729,
+    "error": 7.0103611669177796e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1796,
+       "portion": 0.2939186151202009,
+       "medianHeightM": 164.65485254917536,
+       "meanFraction": 0.5867401895618141,
+       "blockedAtKm": 1729,
+       "zeroStability": 0,
+       "maxWork": 1891.88818185713,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 1.073660408758343,
+        "neighborhoodPeakKgM2": 10.862229885748151,
+        "averageKgM2": 0.16928940885570126,
+        "maximumKgM2": 11.650987976170786,
+        "peakCell": 28698,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4965306362846824,
+        "upliftKgM2": 0.8921292343643674,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362211,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.197442310920451e-14
+       }
+      },
+      "moist": {
+       "through": 5285,
+       "portion": 0.7369631972416826,
+       "medianHeightM": 286.20411955184966,
+       "meanFraction": 0.8677042685837736,
+       "blockedAtKm": 878,
+       "zeroStability": 2360,
+       "maxWork": 1544.0607267871887,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 2.24279852347809,
+        "neighborhoodPeakKgM2": 9.91443355672936,
+        "averageKgM2": 0.19944240597911128,
+        "maximumKgM2": 13.243466668848068,
+        "peakCell": 28442,
+        "physicalMaxKm": 2.441159492200769,
+        "atSea": 0.11838168652475578,
+        "upliftKgM2": 1.0123419183126638,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362211,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -5.684341886080802e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1796,
+       "portion": 0.2939186151202009,
+       "medianHeightM": 164.65485254917536,
+       "meanFraction": 0.5866632523247445,
+       "blockedAtKm": 1729,
+       "zeroStability": 0,
+       "maxWork": 1891.70909641879,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 1.0719227769432962,
+        "neighborhoodPeakKgM2": 10.863706239024266,
+        "averageKgM2": 0.16928398792273178,
+        "maximumKgM2": 11.650987976170786,
+        "peakCell": 28698,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4966120859468102,
+        "upliftKgM2": 0.8921013852326157,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362211,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -8.171241461241152e-14
+       }
+      },
+      "moist": {
+       "through": 5289,
+       "portion": 0.7386881239502183,
+       "medianHeightM": 284.199241244446,
+       "meanFraction": 0.8676429419707986,
+       "blockedAtKm": 877,
+       "zeroStability": 2263,
+       "maxWork": 1543.175696206773,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 2.190687790215332,
+        "neighborhoodPeakKgM2": 9.952115436772603,
+        "averageKgM2": 0.19948917280156428,
+        "maximumKgM2": 13.243466668848068,
+        "peakCell": 28442,
+        "physicalMaxKm": 2.441159492200769,
+        "atSea": 0.11407649633382852,
+        "upliftKgM2": 1.0131551511656074,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362211,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.552713678800501e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1796,
+       "portion": 0.2939186151202009,
+       "medianHeightM": 164.61915033059495,
+       "meanFraction": 0.5866176644832948,
+       "blockedAtKm": 1729,
+       "zeroStability": 0,
+       "maxWork": 1891.6616782211756,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 1.071052848938713,
+        "neighborhoodPeakKgM2": 10.864338182852848,
+        "averageKgM2": 0.1692814369939532,
+        "maximumKgM2": 11.650581305228041,
+        "peakCell": 28698,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4966423331060166,
+        "upliftKgM2": 0.8920890172074954,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362211,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -4.618527782440651e-14
+       }
+      },
+      "moist": {
+       "through": 5300,
+       "portion": 0.7398500363509913,
+       "medianHeightM": 284.02396727947485,
+       "meanFraction": 0.8676237830210288,
+       "blockedAtKm": 871,
+       "zeroStability": 2238,
+       "maxWork": 1542.9423523786438,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 2.196751516073956,
+        "neighborhoodPeakKgM2": 9.947747163610956,
+        "averageKgM2": 0.19950411848735589,
+        "maximumKgM2": 13.243466668848068,
+        "peakCell": 28442,
+        "physicalMaxKm": 2.441159492200769,
+        "atSea": 0.11374725612695737,
+        "upliftKgM2": 1.0132382329710556,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362211,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.552713678800501e-14
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 8306,
+    "gt1km": 1729,
+    "error": 7.0103611669177796e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1802,
+       "portion": 0.29570806795431454,
+       "medianHeightM": 163.23286811791206,
+       "meanFraction": 0.5850241141341026,
+       "blockedAtKm": 1729,
+       "zeroStability": 0,
+       "maxWork": 1759.7349670556737,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 1.5566889728078515,
+        "neighborhoodPeakKgM2": 15.963435099988235,
+        "averageKgM2": 0.1776021056415,
+        "maximumKgM2": 17.41292186970366,
+        "peakCell": 6491,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4963712401338639,
+        "upliftKgM2": 0.9260687962749921,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362225,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.3500311979441904e-13
+       }
+      },
+      "moist": {
+       "through": 5493,
+       "portion": 0.7350238764297328,
+       "medianHeightM": 282.22844179613895,
+       "meanFraction": 0.8520236273753561,
+       "blockedAtKm": 823,
+       "zeroStability": 3154,
+       "maxWork": 1439.1846579494268,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 19.513841582085625,
+        "neighborhoodPeakKgM2": 4.497559002810942,
+        "averageKgM2": 0.20598254857549253,
+        "maximumKgM2": 19.513841582085625,
+        "peakCell": 10412,
+        "physicalMaxKm": 3.047830911611317,
+        "atSea": 0.11424999972108865,
+        "upliftKgM2": 1.0509245617666683,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362225,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.0658141036401503e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1802,
+       "portion": 0.29570806795431454,
+       "medianHeightM": 163.23286811791206,
+       "meanFraction": 0.5849516613352962,
+       "blockedAtKm": 1729,
+       "zeroStability": 0,
+       "maxWork": 1759.5550226871435,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 1.5536265022453666,
+        "neighborhoodPeakKgM2": 15.966134968553828,
+        "averageKgM2": 0.17759780631785382,
+        "maximumKgM2": 17.41837711226002,
+        "peakCell": 6491,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.49645146348590496,
+        "upliftKgM2": 0.9260411462892255,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362225,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 6.039613253960852e-14
+       }
+      },
+      "moist": {
+       "through": 5491,
+       "portion": 0.7353509436136304,
+       "medianHeightM": 281.2962589254526,
+       "meanFraction": 0.8517715461684275,
+       "blockedAtKm": 827,
+       "zeroStability": 3098,
+       "maxWork": 1438.3257201275578,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 19.513841582085625,
+        "neighborhoodPeakKgM2": 4.497559002810942,
+        "averageKgM2": 0.20601401144140435,
+        "maximumKgM2": 19.513841582085625,
+        "peakCell": 10412,
+        "physicalMaxKm": 3.047830911611317,
+        "atSea": 0.11228588562211071,
+        "upliftKgM2": 1.0513295438058305,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362225,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 7.815970093361102e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1802,
+       "portion": 0.29570806795431454,
+       "medianHeightM": 163.20695061806416,
+       "meanFraction": 0.5849065138807202,
+       "blockedAtKm": 1729,
+       "zeroStability": 0,
+       "maxWork": 1759.510032542175,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 1.552393098011363,
+        "neighborhoodPeakKgM2": 15.966987219642562,
+        "averageKgM2": 0.17759526908639992,
+        "maximumKgM2": 17.417651065251434,
+        "peakCell": 6491,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4964821954772211,
+        "upliftKgM2": 0.9260283269272964,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362225,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.5987211554602254e-13
+       }
+      },
+      "moist": {
+       "through": 5497,
+       "portion": 0.7362626691780876,
+       "medianHeightM": 281.032261964977,
+       "meanFraction": 0.8519010634389556,
+       "blockedAtKm": 824,
+       "zeroStability": 3058,
+       "maxWork": 1438.111862927467,
+       "maxSpeed": 5.337849179892265,
+       "values": {
+        "positiveKgM2": 19.513841582085625,
+        "neighborhoodPeakKgM2": 4.497559002810942,
+        "averageKgM2": 0.20604512430675354,
+        "maximumKgM2": 19.513841582085625,
+        "peakCell": 10412,
+        "physicalMaxKm": 3.047830911611317,
+        "atSea": 0.11083648432995978,
+        "upliftKgM2": 1.0516037721676377,
+        "uphillAir": 410.66404800772443,
+        "airCFL": 0.860487658236224,
+        "vapourCFL": 0.8604876582362225,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.1013412404281553e-13
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "peak": 23724,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 9677,
+    "gt1km": 2086,
+    "error": 1.3465324756830287e-14,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 2148,
+       "portion": 0.3034621504882552,
+       "medianHeightM": 173.48570319877126,
+       "meanFraction": 0.5908772608436348,
+       "blockedAtKm": 2086,
+       "zeroStability": 0,
+       "maxWork": 2946.645887999479,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 1.5308660897393604,
+        "neighborhoodPeakKgM2": 17.46951037918553,
+        "averageKgM2": 0.2128549930510882,
+        "maximumKgM2": 17.46951037918553,
+        "peakCell": 23723,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4893083776388607,
+        "upliftKgM2": 1.1170716518902408,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962694,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -4.263256414560601e-14
+       }
+      },
+      "moist": {
+       "through": 6100,
+       "portion": 0.738135653497379,
+       "medianHeightM": 289.6932799703127,
+       "meanFraction": 0.8579087991468984,
+       "blockedAtKm": 1180,
+       "zeroStability": 2752,
+       "maxWork": 1878.046970804623,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 19.09285770993344,
+        "neighborhoodPeakKgM2": 0.0,
+        "averageKgM2": 0.24944762571210172,
+        "maximumKgM2": 19.09285770993344,
+        "peakCell": 23724,
+        "physicalMaxKm": 3.387426228879767,
+        "atSea": 0.11671601508948126,
+        "upliftKgM2": 1.2642805202703575,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962694,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -4.263256414560601e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 2148,
+       "portion": 0.3034621504882552,
+       "medianHeightM": 173.3356364613069,
+       "meanFraction": 0.5907972691115111,
+       "blockedAtKm": 2086,
+       "zeroStability": 0,
+       "maxWork": 2945.826114717679,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 1.5307676284930096,
+        "neighborhoodPeakKgM2": 17.469912520172045,
+        "averageKgM2": 0.2128482631565407,
+        "maximumKgM2": 17.469912520172045,
+        "peakCell": 23723,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4893867372732238,
+        "upliftKgM2": 1.1170370596708339,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962694,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.0658141036401503e-13
+       }
+      },
+      "moist": {
+       "through": 6082,
+       "portion": 0.737106201372765,
+       "medianHeightM": 288.62546174024214,
+       "meanFraction": 0.8566091343656692,
+       "blockedAtKm": 1199,
+       "zeroStability": 2687,
+       "maxWork": 1873.882845729458,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 19.09285770993344,
+        "neighborhoodPeakKgM2": 0.0,
+        "averageKgM2": 0.24907714923550092,
+        "maximumKgM2": 19.09285770993344,
+        "peakCell": 23724,
+        "physicalMaxKm": 3.387426228879767,
+        "atSea": 0.12022117528570461,
+        "upliftKgM2": 1.2628730985750865,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962694,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.4210854715202004e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 2148,
+       "portion": 0.3034621504882552,
+       "medianHeightM": 173.24008948244335,
+       "meanFraction": 0.5907544623076608,
+       "blockedAtKm": 2086,
+       "zeroStability": 0,
+       "maxWork": 2945.619142047374,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 1.5312606226037904,
+        "neighborhoodPeakKgM2": 17.469747059900808,
+        "averageKgM2": 0.2128450898245642,
+        "maximumKgM2": 17.469747059900808,
+        "peakCell": 23723,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.48941341918363446,
+        "upliftKgM2": 1.1170230613155114,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962694,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -9.237055564881302e-14
+       }
+      },
+      "moist": {
+       "through": 6090,
+       "portion": 0.7385063177545416,
+       "medianHeightM": 288.0303197348039,
+       "meanFraction": 0.856831055796367,
+       "blockedAtKm": 1194,
+       "zeroStability": 2633,
+       "maxWork": 1872.82599527036,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 19.09285770993344,
+        "neighborhoodPeakKgM2": 0.0,
+        "averageKgM2": 0.24934160019085555,
+        "maximumKgM2": 19.09285770993344,
+        "peakCell": 23724,
+        "physicalMaxKm": 3.387426228879767,
+        "atSea": 0.11939546235550536,
+        "upliftKgM2": 1.2632723408573248,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962694,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -4.263256414560601e-14
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 9677,
+    "gt1km": 2086,
+    "error": 1.3465324756830287e-14,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 2100,
+       "portion": 0.2955975313680175,
+       "medianHeightM": 175.06702632127136,
+       "meanFraction": 0.588108165171938,
+       "blockedAtKm": 2086,
+       "zeroStability": 0,
+       "maxWork": 2372.0742424745995,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 0.7949844802519417,
+        "neighborhoodPeakKgM2": 8.74821847985347,
+        "averageKgM2": 0.21118839986154564,
+        "maximumKgM2": 17.016505126538213,
+        "peakCell": 17089,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4972112899726534,
+        "upliftKgM2": 1.0863114334735493,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962698,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 6.039613253960852e-14
+       }
+      },
+      "moist": {
+       "through": 5871,
+       "portion": 0.722667787081945,
+       "medianHeightM": 284.4640839674843,
+       "meanFraction": 0.858150141494481,
+       "blockedAtKm": 1128,
+       "zeroStability": 2328,
+       "maxWork": 1923.631337516436,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 1.4494421834468794,
+        "neighborhoodPeakKgM2": 8.118306239725564,
+        "averageKgM2": 0.2509643648210369,
+        "maximumKgM2": 15.80578626702691,
+        "peakCell": 9808,
+        "physicalMaxKm": 2.1059834908953143,
+        "atSea": 0.11348818421729732,
+        "upliftKgM2": 1.2391789802131745,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962698,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -4.263256414560601e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 2100,
+       "portion": 0.2955975313680175,
+       "medianHeightM": 174.97091795594753,
+       "meanFraction": 0.5880307721942901,
+       "blockedAtKm": 2086,
+       "zeroStability": 0,
+       "maxWork": 2371.8115445099106,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 0.7949748593878274,
+        "neighborhoodPeakKgM2": 8.748405296508084,
+        "averageKgM2": 0.21118272347793166,
+        "maximumKgM2": 17.01884139744881,
+        "peakCell": 17089,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.49729082695823523,
+        "upliftKgM2": 1.0862771677600633,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962698,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -9.947598300641403e-14
+       }
+      },
+      "moist": {
+       "through": 5869,
+       "portion": 0.7223548750715292,
+       "medianHeightM": 283.38640598444533,
+       "meanFraction": 0.857473298144542,
+       "blockedAtKm": 1134,
+       "zeroStability": 2242,
+       "maxWork": 1922.2481567383716,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 1.4411638690703121,
+        "neighborhoodPeakKgM2": 8.125678077686217,
+        "averageKgM2": 0.25088732931550695,
+        "maximumKgM2": 15.80578626702691,
+        "peakCell": 9808,
+        "physicalMaxKm": 2.1059834908953143,
+        "atSea": 0.11497391098729501,
+        "upliftKgM2": 1.2386295761782742,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962698,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 5.3290705182007514e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 2100,
+       "portion": 0.2955975313680175,
+       "medianHeightM": 174.86163601674954,
+       "meanFraction": 0.5879885598411795,
+       "blockedAtKm": 2086,
+       "zeroStability": 0,
+       "maxWork": 2371.7389095155377,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 0.7952144392170766,
+        "neighborhoodPeakKgM2": 8.748261111851527,
+        "averageKgM2": 0.21117943882997536,
+        "maximumKgM2": 17.01992237195871,
+        "peakCell": 17089,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4973179588177381,
+        "upliftKgM2": 1.086262710720403,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962698,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -6.750155989720952e-14
+       }
+      },
+      "moist": {
+       "through": 5874,
+       "portion": 0.7233590180693452,
+       "medianHeightM": 283.1264127351441,
+       "meanFraction": 0.8574574105745866,
+       "blockedAtKm": 1130,
+       "zeroStability": 2207,
+       "maxWork": 1921.8660101227633,
+       "maxSpeed": 5.323768505291673,
+       "values": {
+        "positiveKgM2": 1.467381764512269,
+        "neighborhoodPeakKgM2": 8.100354516286743,
+        "averageKgM2": 0.2509023069429025,
+        "maximumKgM2": 15.80578626702691,
+        "peakCell": 9808,
+        "physicalMaxKm": 2.1059834908953143,
+        "atSea": 0.11447149762143495,
+        "upliftKgM2": 1.238748280699291,
+        "uphillAir": 505.8574677911088,
+        "airCFL": 0.9260531103962687,
+        "vapourCFL": 0.9260531103962698,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 0.0
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "peak": 20656,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 6958,
+    "gt1km": 1594,
+    "error": 6.5677603864198195e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1472,
+       "portion": 0.29619869585108083,
+       "medianHeightM": 170.66118885695272,
+       "meanFraction": 0.5935862770020496,
+       "blockedAtKm": 1594,
+       "zeroStability": 0,
+       "maxWork": 2873.459615030087,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 1.8352018289896819,
+        "neighborhoodPeakKgM2": 20.963407189560197,
+        "averageKgM2": 0.19205701677060089,
+        "maximumKgM2": 20.963407189560197,
+        "peakCell": 20657,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5190804183802831,
+        "upliftKgM2": 0.928922756768239,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955862,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 5.329070518200751e-15
+       }
+      },
+      "moist": {
+       "through": 5045,
+       "portion": 0.8628302830650557,
+       "medianHeightM": 338.9317011144633,
+       "meanFraction": 0.9268231641921951,
+       "blockedAtKm": 660,
+       "zeroStability": 2543,
+       "maxWork": 2318.192138085006,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 17.571336439147196,
+        "neighborhoodPeakKgM2": 4.834206810087085,
+        "averageKgM2": 0.2301615029758038,
+        "maximumKgM2": 17.760837597343343,
+        "peakCell": 24018,
+        "physicalMaxKm": 3.187089932395137,
+        "atSea": 0.10243850002139769,
+        "upliftKgM2": 1.0761780877871436,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955862,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 0.0
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1472,
+       "portion": 0.29619869585108083,
+       "medianHeightM": 170.47165323586734,
+       "meanFraction": 0.5935041938335384,
+       "blockedAtKm": 1594,
+       "zeroStability": 0,
+       "maxWork": 2873.056184934187,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 1.8318941863769176,
+        "neighborhoodPeakKgM2": 20.966905254467253,
+        "averageKgM2": 0.19205249141438446,
+        "maximumKgM2": 20.966905254467253,
+        "peakCell": 20657,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5191579564625878,
+        "upliftKgM2": 0.928893095428666,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955862,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.907985046680551e-14
+       }
+      },
+      "moist": {
+       "through": 5025,
+       "portion": 0.8606103517455012,
+       "medianHeightM": 337.87108076712354,
+       "meanFraction": 0.924826201571073,
+       "blockedAtKm": 679,
+       "zeroStability": 2484,
+       "maxWork": 2316.052843115557,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 17.547061071815314,
+        "neighborhoodPeakKgM2": 4.858482177418967,
+        "averageKgM2": 0.22921734706411295,
+        "maximumKgM2": 17.760837597343343,
+        "peakCell": 24018,
+        "physicalMaxKm": 3.187089932395137,
+        "atSea": 0.10533714022972851,
+        "upliftKgM2": 1.074638502371982,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955862,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -5.684341886080802e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1472,
+       "portion": 0.29619869585108083,
+       "medianHeightM": 170.36006032754125,
+       "meanFraction": 0.5934599622514874,
+       "blockedAtKm": 1594,
+       "zeroStability": 0,
+       "maxWork": 2872.955315889443,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 1.831293351069089,
+        "neighborhoodPeakKgM2": 20.967183563546975,
+        "averageKgM2": 0.1920497091647277,
+        "maximumKgM2": 20.967183563546975,
+        "peakCell": 20657,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5191855766998,
+        "upliftKgM2": 0.9288795336080756,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955862,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.1901590823981678e-13
+       }
+      },
+      "moist": {
+       "through": 5035,
+       "portion": 0.8628916227810672,
+       "medianHeightM": 335.96177655759993,
+       "meanFraction": 0.9252801284976347,
+       "blockedAtKm": 673,
+       "zeroStability": 2436,
+       "maxWork": 2315.5191584110257,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 17.5439847630744,
+        "neighborhoodPeakKgM2": 4.861558486159886,
+        "averageKgM2": 0.2292958795187264,
+        "maximumKgM2": 17.760837597343343,
+        "peakCell": 24018,
+        "physicalMaxKm": 3.187089932395137,
+        "atSea": 0.10389402795793057,
+        "upliftKgM2": 1.0750166997564015,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955862,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.019806626980426e-14
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 6958,
+    "gt1km": 1594,
+    "error": 6.5677603864198195e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1392,
+       "portion": 0.2793144830146817,
+       "medianHeightM": 165.79333665077604,
+       "meanFraction": 0.5769502763713846,
+       "blockedAtKm": 1594,
+       "zeroStability": 0,
+       "maxWork": 3359.4154921579275,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 1.4823996912931605,
+        "neighborhoodPeakKgM2": 19.818136621237663,
+        "averageKgM2": 0.15039786656948995,
+        "maximumKgM2": 19.818136621237663,
+        "peakCell": 20657,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5346008391857949,
+        "upliftKgM2": 0.7094643475057059,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955819,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.5987211554602254e-14
+       }
+      },
+      "moist": {
+       "through": 3677,
+       "portion": 0.6410087332638709,
+       "medianHeightM": 267.5212817293519,
+       "meanFraction": 0.8141228076597056,
+       "blockedAtKm": 1043,
+       "zeroStability": 1225,
+       "maxWork": 2514.045457981745,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 16.567212459910102,
+        "neighborhoodPeakKgM2": 4.834206810087085,
+        "averageKgM2": 0.17107636935624382,
+        "maximumKgM2": 16.567212459910102,
+        "peakCell": 20656,
+        "physicalMaxKm": 3.0146103119365133,
+        "atSea": 0.16434156530725402,
+        "upliftKgM2": 0.8051288472044743,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955819,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.1316282072803006e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1392,
+       "portion": 0.2793144830146817,
+       "medianHeightM": 165.5729597476858,
+       "meanFraction": 0.5768731131630089,
+       "blockedAtKm": 1594,
+       "zeroStability": 0,
+       "maxWork": 3358.7543271024297,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 1.4792764420936173,
+        "neighborhoodPeakKgM2": 19.821400123735508,
+        "averageKgM2": 0.15039526800774244,
+        "maximumKgM2": 19.821400123735508,
+        "peakCell": 20657,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5346728224678672,
+        "upliftKgM2": 0.7094438983209451,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955819,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -6.394884621840902e-14
+       }
+      },
+      "moist": {
+       "through": 3679,
+       "portion": 0.6417305517301141,
+       "medianHeightM": 265.8725540210232,
+       "meanFraction": 0.8137144377516161,
+       "blockedAtKm": 1041,
+       "zeroStability": 1186,
+       "maxWork": 2510.7962340754366,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 16.54293709257822,
+        "neighborhoodPeakKgM2": 4.858482177418967,
+        "averageKgM2": 0.17109035297428643,
+        "maximumKgM2": 16.54293709257822,
+        "peakCell": 20656,
+        "physicalMaxKm": 3.0146103119365133,
+        "atSea": 0.16399841622862785,
+        "upliftKgM2": 0.8051503981788799,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955819,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.4868995751603507e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1393,
+       "portion": 0.27959063979973314,
+       "medianHeightM": 165.57364498071928,
+       "meanFraction": 0.5768270739585108,
+       "blockedAtKm": 1594,
+       "zeroStability": 0,
+       "maxWork": 3358.58646364547,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 1.4786694140249423,
+        "neighborhoodPeakKgM2": 19.821688021616577,
+        "averageKgM2": 0.15039336122176022,
+        "maximumKgM2": 19.821688021616577,
+        "peakCell": 20657,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.534701335388704,
+        "upliftKgM2": 0.7094337106671724,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955819,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.019806626980426e-14
+       }
+      },
+      "moist": {
+       "through": 3686,
+       "portion": 0.6428467209696277,
+       "medianHeightM": 265.5753145950216,
+       "meanFraction": 0.8136342655828154,
+       "blockedAtKm": 1040,
+       "zeroStability": 1162,
+       "maxWork": 2509.9632776879994,
+       "maxSpeed": 5.35921761731584,
+       "values": {
+        "positiveKgM2": 16.539860783837305,
+        "neighborhoodPeakKgM2": 4.861558486159886,
+        "averageKgM2": 0.17110174986486232,
+        "maximumKgM2": 16.539860783837305,
+        "peakCell": 20656,
+        "physicalMaxKm": 3.0146103119365133,
+        "atSea": 0.16405372796982526,
+        "upliftKgM2": 0.8051368034046131,
+        "uphillAir": 356.12172901278274,
+        "airCFL": 0.901121466395586,
+        "vapourCFL": 0.9011214663955819,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.3092638912203256e-14
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "peak": 12724,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 7969,
+    "gt1km": 1940,
+    "error": 2.4402977234930397e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1668,
+       "portion": 0.2863972759301257,
+       "medianHeightM": 167.7136480615855,
+       "meanFraction": 0.5674558461934852,
+       "blockedAtKm": 1940,
+       "zeroStability": 0,
+       "maxWork": 2974.47408375134,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 1.3205366899570663,
+        "neighborhoodPeakKgM2": 23.97009855993115,
+        "averageKgM2": 0.17486096186085018,
+        "maximumKgM2": 23.97009855993115,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5263141539447876,
+        "upliftKgM2": 0.7594300885270611,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.8920513636715476,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.1316282072803006e-14
+       }
+      },
+      "moist": {
+       "through": 4877,
+       "portion": 0.7006895965615406,
+       "medianHeightM": 302.64035931305375,
+       "meanFraction": 0.8448682431743828,
+       "blockedAtKm": 1133,
+       "zeroStability": 2597,
+       "maxWork": 2397.2372149387647,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 7.313997257068301,
+        "neighborhoodPeakKgM2": 17.29552321781285,
+        "averageKgM2": 0.20529697960081844,
+        "maximumKgM2": 17.71404107368479,
+        "peakCell": 13639,
+        "physicalMaxKm": 2.509587442943659,
+        "atSea": 0.14713311508080348,
+        "upliftKgM2": 0.8822422262408234,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.8920513636715476,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -7.105427357601002e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1668,
+       "portion": 0.2863972759301257,
+       "medianHeightM": 167.65365332935312,
+       "meanFraction": 0.5673700105741806,
+       "blockedAtKm": 1940,
+       "zeroStability": 0,
+       "maxWork": 2974.07161762702,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 1.3187872534847145,
+        "neighborhoodPeakKgM2": 23.971763009263675,
+        "averageKgM2": 0.17485709025476345,
+        "maximumKgM2": 23.971763009263675,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5263873650623319,
+        "upliftKgM2": 0.7594030988211186,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.8920513636715476,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.4210854715202004e-14
+       }
+      },
+      "moist": {
+       "through": 4871,
+       "portion": 0.7008119062795277,
+       "medianHeightM": 301.1511825671392,
+       "meanFraction": 0.844084650085796,
+       "blockedAtKm": 1139,
+       "zeroStability": 2526,
+       "maxWork": 2395.0809910372145,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 7.093408578459499,
+        "neighborhoodPeakKgM2": 17.53723612257912,
+        "averageKgM2": 0.20543759349264618,
+        "maximumKgM2": 17.71404107368479,
+        "peakCell": 13639,
+        "physicalMaxKm": 2.509587442943659,
+        "atSea": 0.1485533003508151,
+        "upliftKgM2": 0.8819660275640351,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.8920513636715476,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.4868995751603507e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1669,
+       "portion": 0.28656051575864677,
+       "medianHeightM": 167.65560904243023,
+       "meanFraction": 0.5673222482738556,
+       "blockedAtKm": 1940,
+       "zeroStability": 0,
+       "maxWork": 2973.969146957738,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 1.318348499115661,
+        "neighborhoodPeakKgM2": 23.9725754215913,
+        "averageKgM2": 0.17485497136528383,
+        "maximumKgM2": 23.9725754215913,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5264129023391946,
+        "upliftKgM2": 0.7593915377355643,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.8920513636715476,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.1316282072803006e-14
+       }
+      },
+      "moist": {
+       "through": 4878,
+       "portion": 0.7022496721079684,
+       "medianHeightM": 301.04304353811085,
+       "meanFraction": 0.8441751670993602,
+       "blockedAtKm": 1136,
+       "zeroStability": 2491,
+       "maxWork": 2394.531108499464,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 7.058530305831399,
+        "neighborhoodPeakKgM2": 17.581023497683965,
+        "averageKgM2": 0.20540383045247568,
+        "maximumKgM2": 17.71404107368479,
+        "peakCell": 13639,
+        "physicalMaxKm": 2.509587442943659,
+        "atSea": 0.1478974160205153,
+        "upliftKgM2": 0.8820863003021961,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.8920513636715476,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.1013412404281553e-13
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 7969,
+    "gt1km": 1940,
+    "error": 2.4402977234930397e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1687,
+       "portion": 0.28962882616950747,
+       "medianHeightM": 169.43983187353032,
+       "meanFraction": 0.5695874635115075,
+       "blockedAtKm": 1940,
+       "zeroStability": 0,
+       "maxWork": 3493.2845536553073,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 1.4790062419760854,
+        "neighborhoodPeakKgM2": 24.85484757445506,
+        "averageKgM2": 0.17660600431858892,
+        "maximumKgM2": 24.85484757445506,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5254311096106963,
+        "upliftKgM2": 0.7768969356473171,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.892051363671546,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.126388037344441e-13
+       }
+      },
+      "moist": {
+       "through": 4979,
+       "portion": 0.7234515744061915,
+       "medianHeightM": 321.7242031973678,
+       "meanFraction": 0.8560409708453895,
+       "blockedAtKm": 1066,
+       "zeroStability": 2439,
+       "maxWork": 2802.18326030097,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 7.75913159814926,
+        "neighborhoodPeakKgM2": 17.80660903171575,
+        "averageKgM2": 0.2085216290662122,
+        "maximumKgM2": 17.80660903171575,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.15543603891982077,
+        "upliftKgM2": 0.9004751635743917,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.892051363671546,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.268496584496461e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1687,
+       "portion": 0.28962882616950747,
+       "medianHeightM": 169.43983187353032,
+       "meanFraction": 0.5695025624164021,
+       "blockedAtKm": 1940,
+       "zeroStability": 0,
+       "maxWork": 3492.8232696026726,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 1.4772239713345794,
+        "neighborhoodPeakKgM2": 24.85654323414032,
+        "averageKgM2": 0.17660148455930247,
+        "maximumKgM2": 24.85654323414032,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5255024735535958,
+        "upliftKgM2": 0.7768691073633857,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.892051363671546,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.836930773104541e-13
+       }
+      },
+      "moist": {
+       "through": 4972,
+       "portion": 0.7243278382698397,
+       "medianHeightM": 320.4397100112271,
+       "meanFraction": 0.8552255127948968,
+       "blockedAtKm": 1076,
+       "zeroStability": 2369,
+       "maxWork": 2799.557251070066,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 7.48465615388819,
+        "neighborhoodPeakKgM2": 18.115778720018664,
+        "averageKgM2": 0.20864018347843427,
+        "maximumKgM2": 18.115778720018664,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.1584569469336095,
+        "upliftKgM2": 0.8998803941532737,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.892051363671546,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.694822225952521e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1687,
+       "portion": 0.28962882616950747,
+       "medianHeightM": 169.4212471422344,
+       "meanFraction": 0.5694557126224926,
+       "blockedAtKm": 1940,
+       "zeroStability": 0,
+       "maxWork": 3492.6986289384204,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 1.4767751588505043,
+        "neighborhoodPeakKgM2": 24.85737093221457,
+        "averageKgM2": 0.1765991142112621,
+        "maximumKgM2": 24.85737093221457,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5255284604185111,
+        "upliftKgM2": 0.7768570638567232,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.892051363671546,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.623767952376511e-13
+       }
+      },
+      "moist": {
+       "through": 4982,
+       "portion": 0.7255804982348225,
+       "medianHeightM": 319.1759299244383,
+       "meanFraction": 0.8552173934809293,
+       "blockedAtKm": 1071,
+       "zeroStability": 2333,
+       "maxWork": 2798.8381394409516,
+       "maxSpeed": 5.410906542468854,
+       "values": {
+        "positiveKgM2": 7.459126708026638,
+        "neighborhoodPeakKgM2": 18.155220751550072,
+        "averageKgM2": 0.20869863868344615,
+        "maximumKgM2": 18.155220751550072,
+        "peakCell": 12725,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.15832248689535852,
+        "upliftKgM2": 0.8999377747354447,
+        "uphillAir": 394.9927061799274,
+        "airCFL": 0.892051363671549,
+        "vapourCFL": 0.892051363671546,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 3.552713678800501e-13
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "peak": 11092,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 8716,
+    "gt1km": 1739,
+    "error": 5.41916365884266e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 2026,
+       "portion": 0.32717333232396895,
+       "medianHeightM": 163.5563215178497,
+       "meanFraction": 0.6142682253357445,
+       "blockedAtKm": 1739,
+       "zeroStability": 0,
+       "maxWork": 2907.5518675756957,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 0.637473441279309,
+        "neighborhoodPeakKgM2": 6.405805854157341,
+        "averageKgM2": 0.16620519183508548,
+        "maximumKgM2": 16.616599754589693,
+        "peakCell": 27622,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5324475047814157,
+        "upliftKgM2": 0.7685773892300606,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653593,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.4210854715202004e-14
+       }
+      },
+      "moist": {
+       "through": 5735,
+       "portion": 0.7648938371953996,
+       "medianHeightM": 310.18470485126227,
+       "meanFraction": 0.8833040374528054,
+       "blockedAtKm": 900,
+       "zeroStability": 2996,
+       "maxWork": 2344.8809502245267,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 2.365824950487207,
+        "neighborhoodPeakKgM2": 6.444135420653881,
+        "averageKgM2": 0.1901199589597672,
+        "maximumKgM2": 17.548749845902073,
+        "peakCell": 27623,
+        "physicalMaxKm": 3.2409474483841083,
+        "atSea": 0.14432225920216246,
+        "upliftKgM2": 0.8809689535292526,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653593,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 9.237055564881302e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 2026,
+       "portion": 0.32717333232396895,
+       "medianHeightM": 163.5563215178497,
+       "meanFraction": 0.6141908901398992,
+       "blockedAtKm": 1739,
+       "zeroStability": 0,
+       "maxWork": 2907.148763777312,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 0.6376588036978408,
+        "neighborhoodPeakKgM2": 6.405584896706493,
+        "averageKgM2": 0.16620213029760744,
+        "maximumKgM2": 16.61874684513627,
+        "peakCell": 27622,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5325144729907524,
+        "upliftKgM2": 0.7685535350448622,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653593,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.4868995751603507e-14
+       }
+      },
+      "moist": {
+       "through": 5725,
+       "portion": 0.7644355430678313,
+       "medianHeightM": 309.36219207180204,
+       "meanFraction": 0.8823062522607662,
+       "blockedAtKm": 913,
+       "zeroStability": 2957,
+       "maxWork": 2342.735924932088,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 2.299938786541004,
+        "neighborhoodPeakKgM2": 6.444192012625904,
+        "averageKgM2": 0.19004408498079187,
+        "maximumKgM2": 17.548749845902073,
+        "peakCell": 27623,
+        "physicalMaxKm": 3.2409474483841083,
+        "atSea": 0.1468235559515158,
+        "upliftKgM2": 0.8802662135025281,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653593,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 4.973799150320701e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 2026,
+       "portion": 0.32717333232396895,
+       "medianHeightM": 163.5563215178497,
+       "meanFraction": 0.6141481728387976,
+       "blockedAtKm": 1739,
+       "zeroStability": 0,
+       "maxWork": 2907.047976313501,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 0.6367494224951082,
+        "neighborhoodPeakKgM2": 6.406190473789735,
+        "averageKgM2": 0.16620041486457346,
+        "maximumKgM2": 16.620562005662734,
+        "peakCell": 27622,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5325411054631563,
+        "upliftKgM2": 0.7685428953478679,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653593,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 5.684341886080802e-14
+       }
+      },
+      "moist": {
+       "through": 5726,
+       "portion": 0.7652005946261605,
+       "medianHeightM": 308.9947482551709,
+       "meanFraction": 0.8823163835928097,
+       "blockedAtKm": 915,
+       "zeroStability": 2911,
+       "maxWork": 2342.2008063388457,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 2.28548579740343,
+        "neighborhoodPeakKgM2": 6.4442732928900766,
+        "averageKgM2": 0.189999605233497,
+        "maximumKgM2": 17.548749845902073,
+        "peakCell": 27623,
+        "physicalMaxKm": 3.2409474483841083,
+        "atSea": 0.14553560152660697,
+        "upliftKgM2": 0.8804635227090727,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653593,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 6.394884621840902e-14
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 8716,
+    "gt1km": 1739,
+    "error": 5.41916365884266e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 2028,
+       "portion": 0.32789581142195867,
+       "medianHeightM": 159.8457421895642,
+       "meanFraction": 0.6163288565017024,
+       "blockedAtKm": 1739,
+       "zeroStability": 0,
+       "maxWork": 2018.3468169602831,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 0.9422773862484384,
+        "neighborhoodPeakKgM2": 7.373366481386261,
+        "averageKgM2": 0.16475930205629513,
+        "maximumKgM2": 16.068044312536074,
+        "peakCell": 3863,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5036245053958299,
+        "upliftKgM2": 0.8028838461118353,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653581,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.4868995751603507e-13
+       }
+      },
+      "moist": {
+       "through": 5780,
+       "portion": 0.7706801272214034,
+       "medianHeightM": 309.50175697095324,
+       "meanFraction": 0.8837491393209768,
+       "blockedAtKm": 984,
+       "zeroStability": 3341,
+       "maxWork": 1604.2295236309035,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 4.267790667427251,
+        "neighborhoodPeakKgM2": 7.230508448404448,
+        "averageKgM2": 0.19066977197107626,
+        "maximumKgM2": 15.70713645169436,
+        "peakCell": 3864,
+        "physicalMaxKm": 3.8704756482198897,
+        "atSea": 0.1554457153032383,
+        "upliftKgM2": 0.9095970221311409,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653581,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.4868995751603507e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 2028,
+       "portion": 0.32789581142195867,
+       "medianHeightM": 159.8457421895642,
+       "meanFraction": 0.6162525364912467,
+       "blockedAtKm": 1739,
+       "zeroStability": 0,
+       "maxWork": 2017.6836985003088,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 0.9424912424244187,
+        "neighborhoodPeakKgM2": 7.373115258542551,
+        "averageKgM2": 0.16475561018379886,
+        "maximumKgM2": 16.071124595722736,
+        "peakCell": 3863,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5036891602063387,
+        "upliftKgM2": 0.8028598271777768,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653581,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.7763568394002505e-13
+       }
+      },
+      "moist": {
+       "through": 5774,
+       "portion": 0.7708248647708817,
+       "medianHeightM": 308.44902391981725,
+       "meanFraction": 0.882830266136937,
+       "blockedAtKm": 992,
+       "zeroStability": 3303,
+       "maxWork": 1603.3297866743342,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 4.061181771738983,
+        "neighborhoodPeakKgM2": 7.230725140682788,
+        "averageKgM2": 0.19054614075734766,
+        "maximumKgM2": 15.70713645169436,
+        "peakCell": 3864,
+        "physicalMaxKm": 3.8704756482198897,
+        "atSea": 0.15640032325783704,
+        "upliftKgM2": 0.9091924326606369,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653581,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.9184653865522705e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 2028,
+       "portion": 0.32789581142195867,
+       "medianHeightM": 159.7880875639402,
+       "meanFraction": 0.6162109445561151,
+       "blockedAtKm": 1739,
+       "zeroStability": 0,
+       "maxWork": 2017.5175431634457,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 0.9414550333464362,
+        "neighborhoodPeakKgM2": 7.373787786890842,
+        "averageKgM2": 0.16475395239398472,
+        "maximumKgM2": 16.07123537822518,
+        "peakCell": 3863,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5037133577274768,
+        "upliftKgM2": 0.8028490596144289,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653581,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.6342482922482304e-13
+       }
+      },
+      "moist": {
+       "through": 5784,
+       "portion": 0.7721218824783525,
+       "medianHeightM": 308.44902391981725,
+       "meanFraction": 0.8829140366497545,
+       "blockedAtKm": 988,
+       "zeroStability": 3261,
+       "maxWork": 1603.0585514137813,
+       "maxSpeed": 5.633768855764123,
+       "values": {
+        "positiveKgM2": 3.9955171105695992,
+        "neighborhoodPeakKgM2": 7.231014771648855,
+        "averageKgM2": 0.19054218893175678,
+        "maximumKgM2": 15.70713645169436,
+        "peakCell": 3864,
+        "physicalMaxKm": 3.8704756482198897,
+        "atSea": 0.15574506063909016,
+        "upliftKgM2": 0.9092949393212733,
+        "uphillAir": 366.02343727649514,
+        "airCFL": 0.8429139703653594,
+        "vapourCFL": 0.8429139703653581,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.2026824808563106e-13
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "peak": 11310,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 6586,
+    "gt1km": 1407,
+    "error": 3.408132038116315e-16,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1535,
+       "portion": 0.3227231295287835,
+       "medianHeightM": 166.4535367566628,
+       "meanFraction": 0.6026192175551373,
+       "blockedAtKm": 1407,
+       "zeroStability": 0,
+       "maxWork": 3112.7333900411277,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 1.6300493985688043,
+        "neighborhoodPeakKgM2": 18.803746801228662,
+        "averageKgM2": 0.1466601966483313,
+        "maximumKgM2": 18.803746801228662,
+        "peakCell": 11566,
+        "physicalMaxKm": 0.14389401699220575,
+        "atSea": 0.5418309573988009,
+        "upliftKgM2": 0.6576736681574706,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234256,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.4566126083082054e-13
+       }
+      },
+      "moist": {
+       "through": 4304,
+       "portion": 0.7289049468915184,
+       "medianHeightM": 308.1669082015693,
+       "meanFraction": 0.8530651645060311,
+       "blockedAtKm": 883,
+       "zeroStability": 2694,
+       "maxWork": 2375.064241107363,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 3.6001555699651036,
+        "neighborhoodPeakKgM2": 15.703763531447983,
+        "averageKgM2": 0.1642469793134906,
+        "maximumKgM2": 15.703763531447983,
+        "peakCell": 11566,
+        "physicalMaxKm": 0.14389401699220575,
+        "atSea": 0.194711031179735,
+        "upliftKgM2": 0.7430203158597886,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234256,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.5224267119483557e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1535,
+       "portion": 0.3227231295287835,
+       "medianHeightM": 166.3462017425816,
+       "meanFraction": 0.6025312712466101,
+       "blockedAtKm": 1407,
+       "zeroStability": 0,
+       "maxWork": 3112.1979124320937,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 1.6300688798847958,
+        "neighborhoodPeakKgM2": 18.805144688580437,
+        "averageKgM2": 0.14665725541116253,
+        "maximumKgM2": 18.805144688580437,
+        "peakCell": 11566,
+        "physicalMaxKm": 0.14389401699220575,
+        "atSea": 0.541917592175112,
+        "upliftKgM2": 0.6576503952366877,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234256,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.8474111129762605e-13
+       }
+      },
+      "moist": {
+       "through": 4310,
+       "portion": 0.7302519586437836,
+       "medianHeightM": 306.80620926932977,
+       "meanFraction": 0.8527244615603196,
+       "blockedAtKm": 879,
+       "zeroStability": 2671,
+       "maxWork": 2372.541397119177,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 3.479393394927696,
+        "neighborhoodPeakKgM2": 15.768691911006336,
+        "averageKgM2": 0.16421876860945153,
+        "maximumKgM2": 15.768691911006336,
+        "peakCell": 11566,
+        "physicalMaxKm": 0.14389401699220575,
+        "atSea": 0.1945330846790883,
+        "upliftKgM2": 0.7429816293153577,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234256,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.4868995751603507e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1535,
+       "portion": 0.3227231295287835,
+       "medianHeightM": 166.3462017425816,
+       "meanFraction": 0.6024850012872798,
+       "blockedAtKm": 1407,
+       "zeroStability": 0,
+       "maxWork": 3112.04247869349,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 1.6303034147898519,
+        "neighborhoodPeakKgM2": 18.80595230921823,
+        "averageKgM2": 0.14665611604011786,
+        "maximumKgM2": 18.80595230921823,
+        "peakCell": 11566,
+        "physicalMaxKm": 0.14389401699220575,
+        "atSea": 0.5419486295178378,
+        "upliftKgM2": 0.6576411960281173,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234256,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.8118839761882555e-13
+       }
+      },
+      "moist": {
+       "through": 4317,
+       "portion": 0.7311886714993004,
+       "medianHeightM": 306.421259131803,
+       "meanFraction": 0.8528249117906385,
+       "blockedAtKm": 875,
+       "zeroStability": 2653,
+       "maxWork": 2371.7698812172616,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 3.4591327936729623,
+        "neighborhoodPeakKgM2": 15.8144516863772,
+        "averageKgM2": 0.16418407584219227,
+        "maximumKgM2": 15.8144516863772,
+        "peakCell": 11566,
+        "physicalMaxKm": 0.14389401699220575,
+        "atSea": 0.1930710482367806,
+        "upliftKgM2": 0.7431955378092167,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234256,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.3803181647963356e-13
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 6586,
+    "gt1km": 1407,
+    "error": 3.408132038116315e-16,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1539,
+       "portion": 0.32337758149368967,
+       "medianHeightM": 170.3623525129823,
+       "meanFraction": 0.6069158952722188,
+       "blockedAtKm": 1407,
+       "zeroStability": 0,
+       "maxWork": 2856.317021525167,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 1.8135777427052933,
+        "neighborhoodPeakKgM2": 20.31251575083348,
+        "averageKgM2": 0.15055609527513839,
+        "maximumKgM2": 23.370560242045453,
+        "peakCell": 10666,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5437997075551544,
+        "upliftKgM2": 0.6875715331628404,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234245,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.8118839761882555e-13
+       }
+      },
+      "moist": {
+       "through": 4443,
+       "portion": 0.7690722517184759,
+       "medianHeightM": 346.982114233178,
+       "meanFraction": 0.8867799788609543,
+       "blockedAtKm": 870,
+       "zeroStability": 2439,
+       "maxWork": 2304.767557741567,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 6.361871821958118,
+        "neighborhoodPeakKgM2": 14.625609847909004,
+        "averageKgM2": 0.17069727429690496,
+        "maximumKgM2": 19.280555095586656,
+        "peakCell": 10410,
+        "physicalMaxKm": 3.0901398613552105,
+        "atSea": 0.1891790732750315,
+        "upliftKgM2": 0.7790947722465422,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234245,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.9539925233402755e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1539,
+       "portion": 0.32337758149368967,
+       "medianHeightM": 170.3623525129823,
+       "meanFraction": 0.6068269230115194,
+       "blockedAtKm": 1407,
+       "zeroStability": 0,
+       "maxWork": 2855.9134269849515,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 1.8136001468083425,
+        "neighborhoodPeakKgM2": 20.314135478309325,
+        "averageKgM2": 0.15055282007868168,
+        "maximumKgM2": 23.372069830260003,
+        "peakCell": 10666,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5438896558400477,
+        "upliftKgM2": 0.6875471913600504,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234245,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.4566126083082054e-13
+       }
+      },
+      "moist": {
+       "through": 4440,
+       "portion": 0.7694032488018482,
+       "medianHeightM": 346.8231786299898,
+       "meanFraction": 0.8860668370963125,
+       "blockedAtKm": 876,
+       "zeroStability": 2413,
+       "maxWork": 2302.631150685726,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 14.668548881636987,
+        "neighborhoodPeakKgM2": 14.625609847909004,
+        "averageKgM2": 0.17048137834422014,
+        "maximumKgM2": 19.280555095586656,
+        "peakCell": 10410,
+        "physicalMaxKm": 3.0901398613552105,
+        "atSea": 0.18904329031461378,
+        "upliftKgM2": 0.7788480634971018,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234245,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.5987211554602254e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1539,
+       "portion": 0.32337758149368967,
+       "medianHeightM": 170.3603349413017,
+       "meanFraction": 0.6067799957951145,
+       "blockedAtKm": 1407,
+       "zeroStability": 0,
+       "maxWork": 2855.812516825827,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 1.8138946580272393,
+        "neighborhoodPeakKgM2": 20.31505931181183,
+        "averageKgM2": 0.1505517158445507,
+        "maximumKgM2": 23.372012160124484,
+        "peakCell": 10666,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5439227396503161,
+        "upliftKgM2": 0.6875375219274175,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234245,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.5987211554602254e-13
+       }
+      },
+      "moist": {
+       "through": 4450,
+       "portion": 0.7710405360093747,
+       "medianHeightM": 346.1259241258067,
+       "meanFraction": 0.8864115418330334,
+       "blockedAtKm": 869,
+       "zeroStability": 2395,
+       "maxWork": 2302.0981886187715,
+       "maxSpeed": 5.981653502923731,
+       "values": {
+        "positiveKgM2": 14.676820251454096,
+        "neighborhoodPeakKgM2": 14.625609847909004,
+        "averageKgM2": 0.17049349016738574,
+        "maximumKgM2": 19.280555095586656,
+        "peakCell": 10410,
+        "physicalMaxKm": 3.0901398613552105,
+        "atSea": 0.18734220458089315,
+        "upliftKgM2": 0.7791681968176947,
+        "uphillAir": 296.06474652657073,
+        "airCFL": 0.9077543953234254,
+        "vapourCFL": 0.9077543953234245,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 9.237055564881302e-14
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "peak": 14406,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 11380,
+    "gt1km": 2179,
+    "error": 2.8021224454069814e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 2587,
+       "portion": 0.3024306658668086,
+       "medianHeightM": 172.8482912647325,
+       "meanFraction": 0.5941038678116815,
+       "blockedAtKm": 2179,
+       "zeroStability": 0,
+       "maxWork": 2376.260593050028,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 1.8873076288624784,
+        "neighborhoodPeakKgM2": 20.074694845301458,
+        "averageKgM2": 0.22251579814967593,
+        "maximumKgM2": 20.074694845301458,
+        "peakCell": 14150,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4392157750267348,
+        "upliftKgM2": 1.3038945308147223,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407743,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.1368683772161603e-13
+       }
+      },
+      "moist": {
+       "through": 7779,
+       "portion": 0.7693237795454742,
+       "medianHeightM": 318.7730441787669,
+       "meanFraction": 0.8801917774721401,
+       "blockedAtKm": 1174,
+       "zeroStability": 4465,
+       "maxWork": 1777.625852925847,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 6.047726550420533,
+        "neighborhoodPeakKgM2": 11.402895441711134,
+        "averageKgM2": 0.27309375884891396,
+        "maximumKgM2": 17.714265866062544,
+        "peakCell": 23759,
+        "physicalMaxKm": 3.3430419557959032,
+        "atSea": 0.10688538231380737,
+        "upliftKgM2": 1.466913762519904,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407743,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.9895196601282805e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 2587,
+       "portion": 0.3024306658668086,
+       "medianHeightM": 172.80543545174123,
+       "meanFraction": 0.5940193487530383,
+       "blockedAtKm": 2179,
+       "zeroStability": 0,
+       "maxWork": 2375.4299485807082,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 1.8879190142300981,
+        "neighborhoodPeakKgM2": 20.076591123424578,
+        "averageKgM2": 0.22250758324803327,
+        "maximumKgM2": 20.076591123424578,
+        "peakCell": 14150,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.439293386410385,
+        "upliftKgM2": 1.3038555850058775,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407743,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.4210854715202004e-13
+       }
+      },
+      "moist": {
+       "through": 7781,
+       "portion": 0.7701725717813857,
+       "medianHeightM": 318.3189445422714,
+       "meanFraction": 0.8798001113547332,
+       "blockedAtKm": 1175,
+       "zeroStability": 4366,
+       "maxWork": 1776.5870114300956,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 5.812487763440268,
+        "neighborhoodPeakKgM2": 11.561741371783878,
+        "averageKgM2": 0.27300040454811586,
+        "maximumKgM2": 17.714265866062544,
+        "peakCell": 23759,
+        "physicalMaxKm": 3.3430419557959032,
+        "atSea": 0.10735918611812433,
+        "upliftKgM2": 1.466643332746096,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407743,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.1368683772161603e-13
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 2587,
+       "portion": 0.3024306658668086,
+       "medianHeightM": 172.78808632284188,
+       "meanFraction": 0.5939712153751352,
+       "blockedAtKm": 2179,
+       "zeroStability": 0,
+       "maxWork": 2375.217717887924,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 1.8869517294112708,
+        "neighborhoodPeakKgM2": 20.07823565847264,
+        "averageKgM2": 0.22250296423718277,
+        "maximumKgM2": 20.07823565847264,
+        "peakCell": 14150,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4393229011648423,
+        "upliftKgM2": 1.3038370470178053,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407743,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.7053025658242404e-13
+       }
+      },
+      "moist": {
+       "through": 7794,
+       "portion": 0.7715294644471004,
+       "medianHeightM": 317.21938654093674,
+       "meanFraction": 0.8799499355616227,
+       "blockedAtKm": 1169,
+       "zeroStability": 4295,
+       "maxWork": 1776.2132021319064,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 5.780361533935084,
+        "neighborhoodPeakKgM2": 11.578532109382419,
+        "averageKgM2": 0.2729906631385306,
+        "maximumKgM2": 17.714265866062544,
+        "peakCell": 23759,
+        "physicalMaxKm": 3.3430419557959032,
+        "atSea": 0.10600251288776905,
+        "upliftKgM2": 1.467006750887936,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407743,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.7053025658242404e-13
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 11380,
+    "gt1km": 2179,
+    "error": 2.8021224454069814e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 2551,
+       "portion": 0.29953401964050913,
+       "medianHeightM": 173.8126770203766,
+       "meanFraction": 0.5894679783503054,
+       "blockedAtKm": 2179,
+       "zeroStability": 0,
+       "maxWork": 2609.6615180735225,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 1.8873076288624784,
+        "neighborhoodPeakKgM2": 20.074694845301458,
+        "averageKgM2": 0.21904732944592498,
+        "maximumKgM2": 20.681006218826276,
+        "peakCell": 8283,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.47554277722947336,
+        "upliftKgM2": 1.1582818315867662,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407747,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.8474111129762605e-13
+       }
+      },
+      "moist": {
+       "through": 7224,
+       "portion": 0.7264928083490212,
+       "medianHeightM": 298.3641687328022,
+       "meanFraction": 0.8608678409292475,
+       "blockedAtKm": 1153,
+       "zeroStability": 3300,
+       "maxWork": 2111.0848938985428,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 6.047726550420533,
+        "neighborhoodPeakKgM2": 11.402895441711134,
+        "averageKgM2": 0.2615391177170126,
+        "maximumKgM2": 21.20016310841558,
+        "peakCell": 8284,
+        "physicalMaxKm": 3.010450454796692,
+        "atSea": 0.10119521848677292,
+        "upliftKgM2": 1.316056051160173,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407747,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 1.7763568394002505e-13
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 2551,
+       "portion": 0.29953401964050913,
+       "medianHeightM": 173.6561535685987,
+       "meanFraction": 0.5893834381119181,
+       "blockedAtKm": 2179,
+       "zeroStability": 0,
+       "maxWork": 2609.279795321076,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 1.8879190142300981,
+        "neighborhoodPeakKgM2": 20.076591123424578,
+        "averageKgM2": 0.2190391414420534,
+        "maximumKgM2": 20.68545132744112,
+        "peakCell": 8283,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4756221765586101,
+        "upliftKgM2": 1.1582440620654535,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407747,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 9.237055564881302e-14
+       }
+      },
+      "moist": {
+       "through": 7225,
+       "portion": 0.727463999132178,
+       "medianHeightM": 297.19451842373064,
+       "meanFraction": 0.8604068917502329,
+       "blockedAtKm": 1153,
+       "zeroStability": 3214,
+       "maxWork": 2109.1013989986377,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 5.812487763440268,
+        "neighborhoodPeakKgM2": 11.561741371783878,
+        "averageKgM2": 0.2614055049114482,
+        "maximumKgM2": 21.20016310841558,
+        "peakCell": 8284,
+        "physicalMaxKm": 3.010450454796692,
+        "atSea": 0.10105561045286934,
+        "upliftKgM2": 1.3159290126794316,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407747,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 7.460698725481052e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 2551,
+       "portion": 0.29953401964050913,
+       "medianHeightM": 173.61710210864953,
+       "meanFraction": 0.5893372985619046,
+       "blockedAtKm": 2179,
+       "zeroStability": 0,
+       "maxWork": 2609.184275178581,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 1.8869517294112708,
+        "neighborhoodPeakKgM2": 20.07823565847264,
+        "averageKgM2": 0.21903516374111356,
+        "maximumKgM2": 20.685446193532563,
+        "peakCell": 8283,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.4756501354231226,
+        "upliftKgM2": 1.1582279941238718,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407747,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 4.973799150320701e-14
+       }
+      },
+      "moist": {
+       "through": 7239,
+       "portion": 0.7291514268806011,
+       "medianHeightM": 296.59803625154944,
+       "meanFraction": 0.8602735947800538,
+       "blockedAtKm": 1147,
+       "zeroStability": 3161,
+       "maxWork": 2108.6052230735513,
+       "maxSpeed": 5.561159986652099,
+       "values": {
+        "positiveKgM2": 5.780361533935084,
+        "neighborhoodPeakKgM2": 11.578532109382419,
+        "averageKgM2": 0.2613657710098226,
+        "maximumKgM2": 21.20016310841558,
+        "peakCell": 8284,
+        "physicalMaxKm": 3.010450454796692,
+        "atSea": 0.09991470623089256,
+        "upliftKgM2": 1.3161497140685392,
+        "uphillAir": 564.624920023333,
+        "airCFL": 0.9134165415407745,
+        "vapourCFL": 0.9134165415407747,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 8.881784197001252e-14
+       }
+      }
+     }
+    }
+   }
+  ]
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "peak": 5863,
+  "quarters": [
+   {
+    "quarter": 0,
+    "up": 6952,
+    "gt1km": 1393,
+    "error": 8.177774234359406e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1714,
+       "portion": 0.32703996603776553,
+       "medianHeightM": 173.8564732015527,
+       "meanFraction": 0.6092823756147989,
+       "blockedAtKm": 1393,
+       "zeroStability": 0,
+       "maxWork": 2669.1454785103106,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 0.43301942850313146,
+        "neighborhoodPeakKgM2": 7.53581710901806,
+        "averageKgM2": 0.13747182619121068,
+        "maximumKgM2": 16.93077326781025,
+        "peakCell": 18488,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5837783365580532,
+        "upliftKgM2": 0.5762412206796523,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647207,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.4868995751603507e-14
+       }
+      },
+      "moist": {
+       "through": 4237,
+       "portion": 0.6943851886447393,
+       "medianHeightM": 273.3631024066847,
+       "meanFraction": 0.833892650624571,
+       "blockedAtKm": 854,
+       "zeroStability": 2144,
+       "maxWork": 2127.648619307015,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 1.5319317835300437,
+        "neighborhoodPeakKgM2": 6.726962075705489,
+        "averageKgM2": 0.15404045083469456,
+        "maximumKgM2": 15.767260010932869,
+        "peakCell": 24918,
+        "physicalMaxKm": 3.283779872229431,
+        "atSea": 0.2044478443653718,
+        "upliftKgM2": 0.6583684001765419,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647207,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 2.4868995751603507e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1714,
+       "portion": 0.32703996603776553,
+       "medianHeightM": 173.78858149699786,
+       "meanFraction": 0.6092103743326818,
+       "blockedAtKm": 1393,
+       "zeroStability": 0,
+       "maxWork": 2668.7032999714384,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 0.43251272480359626,
+        "neighborhoodPeakKgM2": 7.536591109548501,
+        "averageKgM2": 0.13746957118986233,
+        "maximumKgM2": 16.93100002747913,
+        "peakCell": 18488,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5838474493212847,
+        "upliftKgM2": 0.5762228183178444,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647207,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -6.039613253960852e-14
+       }
+      },
+      "moist": {
+       "through": 4231,
+       "portion": 0.6949095010614726,
+       "medianHeightM": 272.2430248534924,
+       "meanFraction": 0.8335131033790959,
+       "blockedAtKm": 859,
+       "zeroStability": 2118,
+       "maxWork": 2125.4762605170945,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 1.529693306032657,
+        "neighborhoodPeakKgM2": 6.73810768018801,
+        "averageKgM2": 0.1541003015886403,
+        "maximumKgM2": 15.767260010932869,
+        "peakCell": 24918,
+        "physicalMaxKm": 3.283779872229431,
+        "atSea": 0.20406873210782014,
+        "upliftKgM2": 0.6583827013718314,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647207,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.552713678800501e-14
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1714,
+       "portion": 0.32703996603776553,
+       "medianHeightM": 173.7901897459954,
+       "meanFraction": 0.6091697026797313,
+       "blockedAtKm": 1393,
+       "zeroStability": 0,
+       "maxWork": 2668.5927432640688,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 0.4323653132190084,
+        "neighborhoodPeakKgM2": 7.536938762337301,
+        "averageKgM2": 0.13746808118691936,
+        "maximumKgM2": 16.93093389262682,
+        "peakCell": 18488,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5838754102450563,
+        "upliftKgM2": 0.5762151631952175,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647207,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -1.0658141036401503e-14
+       }
+      },
+      "moist": {
+       "through": 4233,
+       "portion": 0.695407442855596,
+       "medianHeightM": 271.8962594890617,
+       "meanFraction": 0.8333381689355411,
+       "blockedAtKm": 859,
+       "zeroStability": 2098,
+       "maxWork": 2124.934277790705,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 1.4778783680932248,
+        "neighborhoodPeakKgM2": 6.740950866523814,
+        "averageKgM2": 0.15407729494133354,
+        "maximumKgM2": 15.767260010932869,
+        "peakCell": 24918,
+        "physicalMaxKm": 3.283779872229431,
+        "atSea": 0.204283288074516,
+        "upliftKgM2": 0.6583298448158525,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647207,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -3.197442310920451e-14
+       }
+      }
+     }
+    }
+   },
+   {
+    "quarter": 2,
+    "up": 6952,
+    "gt1km": 1393,
+    "error": 8.177774234359406e-15,
+    "division": {
+     "1": {
+      "dry": {
+       "through": 1753,
+       "portion": 0.3319117512403685,
+       "medianHeightM": 178.40214112017415,
+       "meanFraction": 0.6157847800491401,
+       "blockedAtKm": 1393,
+       "zeroStability": 0,
+       "maxWork": 3737.959215301991,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 1.308057693612537,
+        "neighborhoodPeakKgM2": 20.198449604961525,
+        "averageKgM2": 0.1420682074191076,
+        "maximumKgM2": 20.198449604961525,
+        "peakCell": 5862,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5786890563010898,
+        "upliftKgM2": 0.6222272292208476,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647192,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -7.105427357601002e-15
+       }
+      },
+      "moist": {
+       "through": 4669,
+       "portion": 0.7567302776767505,
+       "medianHeightM": 317.34666051200134,
+       "meanFraction": 0.8795327575007209,
+       "blockedAtKm": 789,
+       "zeroStability": 2105,
+       "maxWork": 2992.9581928133484,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 21.24690442013853,
+        "neighborhoodPeakKgM2": 0.0165905904142285,
+        "averageKgM2": 0.15888457918206933,
+        "maximumKgM2": 21.24690442013853,
+        "peakCell": 5863,
+        "physicalMaxKm": 4.3209456712407945,
+        "atSea": 0.17721595257340794,
+        "upliftKgM2": 0.7123563815020033,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647192,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -2.1316282072803006e-14
+       }
+      }
+     },
+     "2": {
+      "dry": {
+       "through": 1753,
+       "portion": 0.3319117512403685,
+       "medianHeightM": 178.40214112017415,
+       "meanFraction": 0.6157092951044373,
+       "blockedAtKm": 1393,
+       "zeroStability": 0,
+       "maxWork": 3737.4080987860602,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 1.3064811789408486,
+        "neighborhoodPeakKgM2": 20.200221401055316,
+        "averageKgM2": 0.142066110781624,
+        "maximumKgM2": 20.200221401055316,
+        "peakCell": 5862,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5787606866355218,
+        "upliftKgM2": 0.6222076229904212,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647192,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 7.105427357601002e-15
+       }
+      },
+      "moist": {
+       "through": 4671,
+       "portion": 0.757561751759018,
+       "medianHeightM": 316.5406812859617,
+       "meanFraction": 0.8789138628667905,
+       "blockedAtKm": 793,
+       "zeroStability": 2049,
+       "maxWork": 2989.754819622387,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 21.24690442013853,
+        "neighborhoodPeakKgM2": 0.0165905904142285,
+        "averageKgM2": 0.15887748912860558,
+        "maximumKgM2": 21.24690442013853,
+        "peakCell": 5863,
+        "physicalMaxKm": 4.3209456712407945,
+        "atSea": 0.1778752889705401,
+        "upliftKgM2": 0.7121770738930948,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647192,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": 7.105427357601002e-15
+       }
+      }
+     },
+     "4": {
+      "dry": {
+       "through": 1753,
+       "portion": 0.3319117512403685,
+       "medianHeightM": 178.40214112017415,
+       "meanFraction": 0.6156685899214422,
+       "blockedAtKm": 1393,
+       "zeroStability": 0,
+       "maxWork": 3737.2697552458126,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 1.3059735839548212,
+        "neighborhoodPeakKgM2": 20.20084922289474,
+        "averageKgM2": 0.14206453998079988,
+        "maximumKgM2": 20.20084922289474,
+        "peakCell": 5862,
+        "physicalMaxKm": 0.0,
+        "atSea": 0.5787875324144426,
+        "upliftKgM2": 0.6221994142930528,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647192,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -7.815970093361102e-14
+       }
+      },
+      "moist": {
+       "through": 4676,
+       "portion": 0.758641018911288,
+       "medianHeightM": 316.07816646414585,
+       "meanFraction": 0.8787126358582132,
+       "blockedAtKm": 793,
+       "zeroStability": 2027,
+       "maxWork": 2988.9483760801727,
+       "maxSpeed": 5.407246398207671,
+       "values": {
+        "positiveKgM2": 21.24690442013853,
+        "neighborhoodPeakKgM2": 0.0165905904142285,
+        "averageKgM2": 0.15886776474732486,
+        "maximumKgM2": 21.24690442013853,
+        "peakCell": 5863,
+        "physicalMaxKm": 4.3209456712407945,
+        "atSea": 0.17829840103965186,
+        "upliftKgM2": 0.7120789812114032,
+        "uphillAir": 316.95416010329325,
+        "airCFL": 0.8860096866647214,
+        "vapourCFL": 0.8860096866647192,
+        "overdraw": 0,
+        "negative": 0,
+        "residual": -4.618527782440651e-14
+       }
+      }
+     }
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "seed": 947044805,
+  "origin": "b925cb455b2a4cf719ba051d671e921f2f18cd2ac1284a05013ef457336d440b",
+  "source": "4e033c01fc670d68d7a340f87fdc505c6cb064bcd686c1c51f448bc0300601d3",
+  "hash": "4be61ab3e83425ce76edc6d4abc6d481391cd374857cec6f3b533d9403ee9817",
+  "parts": 108,
+  "sites": 847,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 49,
+   "mountainSystems": 10,
+   "reliefRegions": 122
+  },
+  "rejected": 8,
+  "restore": true
+ },
+ {
+  "seed": 3521849061,
+  "origin": "7dd540002e1fc373b25629a5b3863b9115a6ee466be8c832bc8d9b62c8b8f19e",
+  "source": "2af1ee65b270e0a7af037c42a316f0fb09efdf864044ad442f9625193ca3cd76",
+  "hash": "a3d5df81ed11c71d24bf41dd658e893ad989415ca049f00026be8ef0404a10ce",
+  "parts": 66,
+  "sites": 768,
+  "counts": {
+   "plates": 8,
+   "volcanicZones": 25,
+   "mountainSystems": 8,
+   "reliefRegions": 72
+  },
+  "rejected": 8,
+  "restore": true
+ }
+]

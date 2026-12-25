@@ -1,0 +1,1262 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "source": "02dec200d525714098fc80682249f51eec82855c953ce4169c75d02a70cf89c3",
+  "records": "c816f77cbce3b0c5b81e5b57133f2fedbaa7fce2e652304d463e6a1d8ba6824c",
+  "binding": "ce0587d76eefafa94dc38d4d6ce11c37f64b8b9a42cf8bbc402b718f9c1a179f",
+  "refs": 18891,
+  "contactSites": 1868,
+  "contactFaces": 1249,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.0006522253843416566,
+    0.005037473949828068,
+    8
+   ],
+   "compressionBias": [
+    0.07063173994869167,
+    0.24684581031063427,
+    8
+   ],
+   "fractureBias": [
+    0.13169356083780964,
+    0.40642263944326645,
+    8
+   ],
+   "arcFormationBias": [
+    0.049998311918053776,
+    0.16704839715260436,
+    8
+   ]
+  },
+  "activity": [
+   1.01577856206521e-19,
+   0.17630803808121773,
+   50
+  ],
+  "exposed": 677,
+  "linked": 26932,
+  "parts": 99,
+  "reliefGroups": 27,
+  "unresolvedByWeather": 192,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 3,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 3619,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 21,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 50,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2768,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 89,
+    "rejected": 89,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 192,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 1,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 20,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 5
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 4,
+   "intake": false
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "source": "c53317fa19547926113927047ff6bf58d142035d263bd5abe70bd60acc54e0da",
+  "records": "b706d9c3fcc683a8ed1e4baecc5eafd9f9e43b3fe245ec93006cbffcf3df4cc6",
+  "binding": "c62a78eb53f8c66117677f618b5390a18bb87e3512a76f73ae97d3a2dc2cca9f",
+  "refs": 15238,
+  "contactSites": 1915,
+  "contactFaces": 1174,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.0002834815196909652,
+    0.00367607696408114,
+    8
+   ],
+   "compressionBias": [
+    0.02412101051112463,
+    0.19821724530551474,
+    8
+   ],
+   "fractureBias": [
+    0.0984275634025165,
+    0.22606790501511237,
+    8
+   ],
+   "arcFormationBias": [
+    0.013124349732584584,
+    0.15048277670551513,
+    8
+   ]
+  },
+  "activity": [
+   7.186006209945246e-20,
+   0.09689827718846825,
+   25
+  ],
+  "exposed": 729,
+  "linked": 29508,
+  "parts": 65,
+  "reliefGroups": 27,
+  "unresolvedByWeather": 215,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 2,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 2893,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 13,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 25,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2402,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 8,
+    "rejected": 8,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 215,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 20,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 6
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 5,
+   "intake": false
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "source": "631566fe20e68444ebe63114e178f23cc020f806b9cf941b5d93254965d1b860",
+  "records": "3c58b086c990401d1e9c458acaa078ca67ffc419f435e421f6b902780290445b",
+  "binding": "0f073027c733f517c887b80b156c9c1f8b3dfa74650d875e6afe8fffe1fff776",
+  "refs": 15438,
+  "contactSites": 1917,
+  "contactFaces": 1158,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.00021656669146068766,
+    0.00448748873138567,
+    8
+   ],
+   "compressionBias": [
+    0.03534782869612061,
+    0.17472760530971465,
+    8
+   ],
+   "fractureBias": [
+    0.11810330333199885,
+    0.3468198298590987,
+    8
+   ],
+   "arcFormationBias": [
+    0.032112417782187146,
+    0.10556213072749673,
+    8
+   ]
+  },
+  "activity": [
+   1.3997174586206355e-20,
+   0.12003587028560714,
+   78
+  ],
+  "exposed": 670,
+  "linked": 28782,
+  "parts": 131,
+  "reliefGroups": 25,
+  "unresolvedByWeather": 67,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 4,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 2958,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 11,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 78,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2391,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 1,
+    "rejected": 1,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 67,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 1,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 5
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 4,
+   "intake": false
+  }
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "source": "cd1a3c8e0177a8861da3ad29b9ce512924900dc864ed2f7b38e30065963c971f",
+  "records": "7b18e6ea8937e9b4c9c27242eea1dd1f1adc3534d9c64868341230fe4111f7cb",
+  "binding": "9877964cef318910b8bbfba69f967e599be95a8232b62ad188af3b559cdda4d0",
+  "refs": 18369,
+  "contactSites": 1882,
+  "contactFaces": 1188,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.0004676170630863225,
+    0.0016188788967813812,
+    8
+   ],
+   "compressionBias": [
+    0.042541829008873,
+    0.12352339500162828,
+    8
+   ],
+   "fractureBias": [
+    0.09158838446572258,
+    0.21717283184142352,
+    8
+   ],
+   "arcFormationBias": [
+    0.03915768029485912,
+    0.10604652542004285,
+    8
+   ]
+  },
+  "activity": [
+   2.0951631506759133e-20,
+   0.08536006830450751,
+   68
+  ],
+  "exposed": 568,
+  "linked": 29668,
+  "parts": 133,
+  "reliefGroups": 36,
+  "unresolvedByWeather": 160,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 3,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 3490,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 21,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 68,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2849,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 11,
+    "rejected": 11,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 160,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 6
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 5,
+   "intake": false
+  }
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "source": "a94d203c2b5100b288d74350417d92e03a9ecf3f69e08436231dc5ae892a1fdc",
+  "records": "07d4e8ba055f411b9a6b5f7bd3904bb0b23f50eeb38a40db4337a4f4d27f96a9",
+  "binding": "7f31904212accaa094bece57f00cd3d9ddae532ee0fe423835854d71c89b91bc",
+  "refs": 13834,
+  "contactSites": 1890,
+  "contactFaces": 1265,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.0011070298916805894,
+    0.003628892016146964,
+    8
+   ],
+   "compressionBias": [
+    0.054366120542853405,
+    0.18315947393275814,
+    8
+   ],
+   "fractureBias": [
+    0.1694469479213203,
+    0.28985008953864594,
+    8
+   ],
+   "arcFormationBias": [
+    0.03638962611933024,
+    0.14482252445874805,
+    8
+   ]
+  },
+  "activity": [
+   4.420162252347219e-20,
+   0.09893341206740605,
+   74
+  ],
+  "exposed": 788,
+  "linked": 28127,
+  "parts": 121,
+  "reliefGroups": 26,
+  "unresolvedByWeather": 94,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 2,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 2525,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 19,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 74,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2106,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 4,
+    "rejected": 4,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 94,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 6
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 5,
+   "intake": false
+  }
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "source": "b06b6a6550ded00817c6f36ba47d44647c98667ddbbe9ad39053e30963215772",
+  "records": "9a26f88037cc11c1265c7b6004b70f56fa4345d6ff8113c534daa7360cac342d",
+  "binding": "4a2b83b24751a9d913d0f38da08259023238937cf5406ea1be0080ac82f4dbe8",
+  "refs": 15676,
+  "contactSites": 1872,
+  "contactFaces": 1173,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.0002590831370149686,
+    0.0036817014738764345,
+    8
+   ],
+   "compressionBias": [
+    0.026701186926735777,
+    0.1894237763946184,
+    8
+   ],
+   "fractureBias": [
+    0.12778364763818925,
+    0.25458364967543634,
+    8
+   ],
+   "arcFormationBias": [
+    0.0076821123528039706,
+    0.14246565810909714,
+    8
+   ]
+  },
+  "activity": [
+   2.5215691682188277e-19,
+   0.08171773158466064,
+   73
+  ],
+  "exposed": 807,
+  "linked": 28526,
+  "parts": 107,
+  "reliefGroups": 20,
+  "unresolvedByWeather": 127,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 3,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 3112,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 14,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 73,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2323,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 10,
+    "rejected": 10,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 127,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 6
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 5,
+   "intake": false
+  }
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "source": "5714cb6df6e80fabf2bd87b92bb6f4b15bf1a2af6d1e2f8e57e2efde8d765813",
+  "records": "95e2491218be80434363388e441d20ddb8400ccee08fafe16e04570c3b8ca55c",
+  "binding": "a2f0b6a12d370abd47b8265f25234b3e91418eb5cc26ce39750ac098327a380e",
+  "refs": 15849,
+  "contactSites": 1933,
+  "contactFaces": 1216,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.00039529887586193494,
+    0.004226229870328694,
+    8
+   ],
+   "compressionBias": [
+    0.05100734048564637,
+    0.17891970637485272,
+    8
+   ],
+   "fractureBias": [
+    0.20323850071069294,
+    0.3159548098196647,
+    8
+   ],
+   "arcFormationBias": [
+    0.04606664017968474,
+    0.13979371288736586,
+    8
+   ]
+  },
+  "activity": [
+   4.395605922614298e-20,
+   0.16268468733371091,
+   62
+  ],
+  "exposed": 573,
+  "linked": 29347,
+  "parts": 136,
+  "reliefGroups": 35,
+  "unresolvedByWeather": 90,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 4,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 2963,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 16,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 62,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2322,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 2,
+    "rejected": 2,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 90,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 4,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 5
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 4,
+   "intake": false
+  }
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "source": "6856a4935a0c2201f0ff45b471f3f6b3407078eeb4d52c490226e320dfcd69dc",
+  "records": "9467f8901fde2cb9fef2d41eacc1b33f559196f40f644ed082b324b41136b075",
+  "binding": "623efbe712e162e528daf16c0e080cd69be5c1c1a0706b6de296f9d9abb48ec9",
+  "refs": 14294,
+  "contactSites": 1882,
+  "contactFaces": 1162,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.00038192740639660935,
+    0.0034601689020451443,
+    8
+   ],
+   "compressionBias": [
+    0.043215438663449825,
+    0.249612816602431,
+    8
+   ],
+   "fractureBias": [
+    0.12952294273002957,
+    0.31371286925792913,
+    8
+   ],
+   "arcFormationBias": [
+    0.030091696968258915,
+    0.24042898953954284,
+    8
+   ]
+  },
+  "activity": [
+   1.0392470656344789e-19,
+   0.16782233498478608,
+   55
+  ],
+  "exposed": 704,
+  "linked": 30157,
+  "parts": 109,
+  "reliefGroups": 31,
+  "unresolvedByWeather": 390,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 1,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 2719,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 16,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 55,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2080,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 5,
+    "rejected": 5,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 390,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 7
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 6,
+   "intake": false
+  }
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "source": "9f262264927ba322ffc0637e4729089db425f57d401cf5c9c8d27fcdfb5e0ae3",
+  "records": "a2c074de8e05f0bf04590eca5764bfd871d2ce07a007ad79c7bb99a93bf85fec",
+  "binding": "73a4c55f4ccd07cd2921765aba5db9a6a7db9cfdb61b74050a517138c5ea6200",
+  "refs": 21358,
+  "contactSites": 1890,
+  "contactFaces": 1235,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.000039166121646012434,
+    0.003171453242090955,
+    8
+   ],
+   "compressionBias": [
+    0.008266128262325291,
+    0.18752770063046814,
+    8
+   ],
+   "fractureBias": [
+    0.12257038198306365,
+    0.27192897504939345,
+    8
+   ],
+   "arcFormationBias": [
+    0.0044451954543132674,
+    0.125852211894109,
+    8
+   ]
+  },
+  "activity": [
+   3.39824693263621e-19,
+   0.1509806561244997,
+   49
+  ],
+  "exposed": 619,
+  "linked": 27962,
+  "parts": 105,
+  "reliefGroups": 33,
+  "unresolvedByWeather": 137,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 4,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 3937,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 22,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 49,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 3139,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 1,
+    "rejected": 1,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 137,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 1,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 5
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 4,
+   "intake": false
+  }
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "source": "949b9571ec8b95f318b0ce03072aa5f8edf3fa1bf87926c0d0d59e95d9101e2d",
+  "records": "5e3333aeea1cf5765808c99b779fa446013664da51ad3d244a0e0647a69d7ee1",
+  "binding": "1d73064777a1d8a59526471d708515df939563eb4de29ac496a49316b2ff4ae9",
+  "refs": 13675,
+  "contactSites": 1902,
+  "contactFaces": 1151,
+  "fullPlateCount": 8,
+  "metrics": {
+   "upliftBias": [
+    0.00041677132117741233,
+    0.0030125018625633227,
+    8
+   ],
+   "compressionBias": [
+    0.030182184403721384,
+    0.19974817746146942,
+    8
+   ],
+   "fractureBias": [
+    0.2036447970802208,
+    0.25980045085073405,
+    8
+   ],
+   "arcFormationBias": [
+    0.022853538963240806,
+    0.18610274800138998,
+    8
+   ]
+  },
+  "activity": [
+   1.571795837522073e-20,
+   0.11678184691312563,
+   40
+  ],
+  "exposed": 695,
+  "linked": 29089,
+  "parts": 88,
+  "reliefGroups": 23,
+  "unresolvedByWeather": 196,
+  "tests": {
+   "plates": {
+    "rows": 8,
+    "rejected": 0,
+    "errors": []
+   },
+   "continents": {
+    "rows": 2,
+    "rejected": 0,
+    "errors": []
+   },
+   "climateBands": {
+    "rows": 2659,
+    "rejected": 0,
+    "errors": []
+   },
+   "mountainSystems": {
+    "rows": 12,
+    "rejected": 0,
+    "errors": []
+   },
+   "volcanicZones": {
+    "rows": 40,
+    "rejected": 0,
+    "errors": []
+   },
+   "riverBasins": {
+    "rows": 2026,
+    "rejected": 0,
+    "errors": []
+   },
+   "seaRegions": {
+    "rows": 2,
+    "rejected": 2,
+    "errors": [
+     "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range.",
+     "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    ]
+   },
+   "reliefRegions": {
+    "rows": 196,
+    "rejected": 0,
+    "errors": []
+   },
+   "archipelagoRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "macroRoutes": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "strategicRegions": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   },
+   "chokepoints": {
+    "rows": 0,
+    "rejected": 0,
+    "errors": []
+   }
+  },
+  "mutated": 0,
+  "reordered": true,
+  "downstreamIgnored": true,
+  "restored": true,
+  "strict": {
+   "byCode": {
+    "missing_required_root_support": 1,
+    "insufficient_required_root_records": 6
+   },
+   "first": {
+    "severity": "error",
+    "code": "missing_required_root_support",
+    "path": "macroGeographyPackage.validationReport",
+    "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+   },
+   "macroErrors": 5,
+   "intake": false
+  }
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "coordinates": "f673ee822db7a8b6a75369ef3942e3272c48543b753b6f96f3482069055ae509",
+  "sha": "02dec200d525714098fc80682249f51eec82855c953ce4169c75d02a70cf89c3",
+  "plates": 8,
+  "contacts": 1249,
+  "active": 677,
+  "sources": 50,
+  "inputMutations": 8
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "coordinates": "7ba12dfd65e9c3ea1bf8765fe920b8d14c001675bc53c998d2371f9c22786663",
+  "sha": "c53317fa19547926113927047ff6bf58d142035d263bd5abe70bd60acc54e0da",
+  "plates": 8,
+  "contacts": 1174,
+  "active": 729,
+  "sources": 25,
+  "inputMutations": 8
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "coordinates": "6b0cfba0f2abb5692270fd9225e2bfaea78357b6dcb4151c3a3de139f9b5e8e3",
+  "sha": "631566fe20e68444ebe63114e178f23cc020f806b9cf941b5d93254965d1b860",
+  "plates": 8,
+  "contacts": 1158,
+  "active": 670,
+  "sources": 78,
+  "inputMutations": 0
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "coordinates": "a1505512cd9b4908a12d3d35911a196ce0dd51d8af8647bb8ba41a6eae314819",
+  "sha": "cd1a3c8e0177a8861da3ad29b9ce512924900dc864ed2f7b38e30065963c971f",
+  "plates": 8,
+  "contacts": 1188,
+  "active": 568,
+  "sources": 68,
+  "inputMutations": 0
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "coordinates": "dc693f0caf9a02b2df0d2ed1417353710234edb7dd85b109d747c2be7e96a973",
+  "sha": "a94d203c2b5100b288d74350417d92e03a9ecf3f69e08436231dc5ae892a1fdc",
+  "plates": 8,
+  "contacts": 1265,
+  "active": 788,
+  "sources": 74,
+  "inputMutations": 0
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "coordinates": "fda9fd23564b899eeaa737a0a551f5ca1379eee102e8c2f6656276c594963315",
+  "sha": "b06b6a6550ded00817c6f36ba47d44647c98667ddbbe9ad39053e30963215772",
+  "plates": 8,
+  "contacts": 1173,
+  "active": 807,
+  "sources": 73,
+  "inputMutations": 0
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "coordinates": "e33b25de4b9dafc7c4f400fc538ef0de88e24a6dbe5b53451e9f8c3e76ccfe36",
+  "sha": "5714cb6df6e80fabf2bd87b92bb6f4b15bf1a2af6d1e2f8e57e2efde8d765813",
+  "plates": 8,
+  "contacts": 1216,
+  "active": 573,
+  "sources": 62,
+  "inputMutations": 0
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "coordinates": "6b2522f5ed2c3fa8edde3ea88e2e4ec202419b10d383638df04ff03773e5e19d",
+  "sha": "6856a4935a0c2201f0ff45b471f3f6b3407078eeb4d52c490226e320dfcd69dc",
+  "plates": 8,
+  "contacts": 1162,
+  "active": 704,
+  "sources": 55,
+  "inputMutations": 0
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "coordinates": "cd8786c9b81800d23b45b3be0734e4d0581cbdabb1cb26d811562f020ad94cf0",
+  "sha": "9f262264927ba322ffc0637e4729089db425f57d401cf5c9c8d27fcdfb5e0ae3",
+  "plates": 8,
+  "contacts": 1235,
+  "active": 619,
+  "sources": 49,
+  "inputMutations": 0
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "coordinates": "b8ccb11ea3a1987ec9e202c45b9804a34ab8d882072fb93ff3c183c9bf3b9c28",
+  "sha": "949b9571ec8b95f318b0ce03072aa5f8edf3fa1bf87926c0d0d59e95d9101e2d",
+  "plates": 8,
+  "contacts": 1151,
+  "active": 695,
+  "sources": 40,
+  "inputMutations": 0
+ }
+]

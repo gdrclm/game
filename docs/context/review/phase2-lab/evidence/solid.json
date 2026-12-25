@@ -1,0 +1,302 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "version": "lab-spherical-source-2",
+  "physical": "76a027b383ed47b987c8ebddefdc9287a033868090742f8f30afe459bf2f850a",
+  "seal": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "oldOwnerExact": true,
+  "geology": "12c9f6e36060d5a4aadc9de5ed1af29492e69eaf5562a11e02363535bf7a9e09",
+  "newZones": 43,
+  "active": 670,
+  "budget": {
+   "root": 1.5491418097946758e-14,
+   "mass": 1.3417135833736533e-13,
+   "waterV": -1.3877787807814457e-17
+  },
+  "source": "be8e4fc684d4b41461f088c3279768e713e3c0e95a4ff4432d751b6b9599bea7",
+  "upper": "98b397a0c5868a0a4e493125a813a4d57ff956361b787a45017596bd7ad6846c",
+  "surface": "937fe28baa4bad4916fa2e3d526a5b141c42cdb3ff84da64e9ff5940b1ef9dcf",
+  "regional": "186e22cfe1b64a9690b45b23ca1f76928aa72414042240513f269670489acf25",
+  "differences": {
+   "macroCells": 0,
+   "sign": 0,
+   "maxChangeM": 0.0,
+   "regionalLayout": true,
+   "regionalCells": 0,
+   "regionalSign": 0
+  },
+  "controls": {
+   "noMotion": true,
+   "rigid": true,
+   "noStock": true,
+   "restore": true
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "version": "lab-spherical-source-2",
+  "physical": "ba0226e43b264ac39a448d82af9663b06fc987cf07b636803f69af4da206114a",
+  "seal": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "oldOwnerExact": true,
+  "geology": "c34834deaa057b27500e61745c9edc180e4ad5e2933c740b172282c3daa08419",
+  "newZones": 22,
+  "active": 726,
+  "budget": {
+   "root": 1.3205268717822008e-14,
+   "mass": 1.0011750614177078e-13,
+   "waterV": -1.3877787807814457e-17
+  },
+  "source": "a95615404a1fe0861dfc3a4cead413b6283040ece5a6e58e9f2a45d5039cf422",
+  "upper": "eeff57c3bc45d075d0d1ecc5d429129988cd0ed4ad0bb83ebdeba63bb314abf3",
+  "surface": "df2f905e7adea7576aac40501d5d635ba12a87ba253d57dbd3f983bb4680679a",
+  "regional": "f646574a272b17ad495ac8ff7e77cebb7bf07c95d30d68645152084d83afadef",
+  "differences": {
+   "macroCells": 1,
+   "sign": 0,
+   "maxChangeM": 1.2830720110208054e-12,
+   "regionalLayout": true,
+   "regionalCells": 88,
+   "regionalSign": 0
+  },
+  "controls": {
+   "noMotion": true,
+   "rigid": true,
+   "noStock": true,
+   "restore": true
+  }
+ },
+ {
+  "seed": 1541067307,
+  "origin": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "version": "lab-spherical-source-2",
+  "physical": "27df356f8cd9d92989e824c0be65275d386c374af4851b493f44ce023ee2cd19",
+  "seal": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "oldOwnerExact": true,
+  "geology": "6d998ce226319064d000bf403393d6b884f51980544bccb6969b84b576e5d46a",
+  "newZones": 54,
+  "active": 638,
+  "budget": {
+   "root": 1.4692077649139433e-14,
+   "mass": 1.1248704806413493e-13,
+   "waterV": -1.3877787807814457e-17
+  },
+  "source": "43e440e5235ca62d166d0882def2659fac4e0d020209bffe89d772789e9e03f5",
+  "upper": "850e630143f0989399f8442b3fe00cd230fdb5cd47458189493010ac04f72f73",
+  "surface": "822a36105c2349962e360a5ea40aabc56c66772dcd716db28efe786443fe6edb",
+  "regional": "02695a988f2b6a78402e439010fa0dd1a5b7ee4c4460df768d262429aa094ba1",
+  "differences": {
+   "macroCells": 2,
+   "sign": 0,
+   "maxChangeM": 8.553813406805368e-13,
+   "regionalLayout": true,
+   "regionalCells": 127,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 2027109451,
+  "origin": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "version": "lab-spherical-source-2",
+  "physical": "4b83db96cff07fdf255716a68d22e67f42f35ae1791b6ed77bcf3144d951d9d2",
+  "seal": "8f09255b282a10fd45e33ecb9241e6bd925973166d53406949b2d7a62fe6c8a9",
+  "oldOwnerExact": true,
+  "geology": "ccc6764f2d2633bcc08023dcf9b97369c24aed4fa22f461082cf938e539785d9",
+  "newZones": 60,
+  "active": 555,
+  "budget": {
+   "root": 7.614553498399558e-15,
+   "mass": 1.222726088155636e-13,
+   "waterV": -2.7755575615628914e-17
+  },
+  "source": "350457718f4a89d67f3ed968e8daf4c3add9f42c2438e358c3c572149d42a430",
+  "upper": "18227a0c82febedd4dc18cb5a253c7a2a47b7ded538609b576dc919eb10b7b3b",
+  "surface": "76ea1f45337e4c6ce817eda5a58acf3b07b510fe1644e94a37493d4b5def3e4f",
+  "regional": "12f9f6f44ef8d52edd5f5f17d0ac79f1434a1b30bf95efd8a98e2118d424e522",
+  "differences": {
+   "macroCells": 0,
+   "sign": 0,
+   "maxChangeM": 0.0,
+   "regionalLayout": true,
+   "regionalCells": 0,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 1383485514,
+  "origin": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "version": "lab-spherical-source-2",
+  "physical": "5b410f393f8416d9fdc39b41ae7a2b4379ce7b5368801888d62e3d192f78f3ff",
+  "seal": "cc4c90a5e040f60b6a230ee91ed55e89cd70fb298a131cbd9e62351d724cb84d",
+  "oldOwnerExact": true,
+  "geology": "3af70b3f6cd29b1c00b63fbc68eca24a620cd8b70749fe4642147f5a9adea651",
+  "newZones": 59,
+  "active": 773,
+  "budget": {
+   "root": 1.052188400852816e-14,
+   "mass": 7.431008588718867e-14,
+   "waterV": 1.3877787807814457e-17
+  },
+  "source": "072ec9f04dbc39de63957ddbd163be166de20c02a5142cf6fe0b343cd587dfd2",
+  "upper": "0d96b2ddfc8425d98b82ee85314bf0e514274653e313a0af0387db278e385162",
+  "surface": "0985df55f9e9148bb35d353d0a83b0ea3dcfe371151c55d641c2fded0aeb78ef",
+  "regional": "9f3ccff3c61530993edb6d9932f96946623bc383479082e0668252fadb30f088",
+  "differences": {
+   "macroCells": 0,
+   "sign": 0,
+   "maxChangeM": 0.0,
+   "regionalLayout": true,
+   "regionalCells": 0,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 2221710166,
+  "origin": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "version": "lab-spherical-source-2",
+  "physical": "6e765c481a1b4a022a22c48deefa7d1334a5605d73aabfa6917bea665eb5e47d",
+  "seal": "b861b87b3e2fa5c52f7cdad5ba6b09bfd55fb6837c49a3aff238247212ccb22b",
+  "oldOwnerExact": true,
+  "geology": "8a2f05346e8f741a9f50715d1a4fdad6035614e310e2a7bc4f6cc8d8c7f59ab0",
+  "newZones": 58,
+  "active": 792,
+  "budget": {
+   "root": 9.446199771196091e-15,
+   "mass": 1.4511212872376882e-13,
+   "waterV": 0.0
+  },
+  "source": "4ef5f5abff46f88b8c77914b10a47c2bb60790ae43b344b9c7c8cbc714e9fa3b",
+  "upper": "09d731ba82770fd20bb19192305c32e309e735e2f7a00fb7f9f60a00a2e4a4a1",
+  "surface": "2a9bb7de9b3d0d1974b204e8c20edea98bfbcfd245a3d038ecd819d558c6135b",
+  "regional": "0ab81193c97d5abeb74125ab46816fc23bada67ec8fcf49e79bc9b26a72a8828",
+  "differences": {
+   "macroCells": 0,
+   "sign": 0,
+   "maxChangeM": 0.0,
+   "regionalLayout": true,
+   "regionalCells": 0,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 2652135416,
+  "origin": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "version": "lab-spherical-source-2",
+  "physical": "9d1182a0d8e873728f6b0264c57f5a8db51df15aa088dccd5b3e6701fc9f832d",
+  "seal": "ab0976de34a27734fffdd18f561539f2df1465bbc99737c61a5640863ae8196e",
+  "oldOwnerExact": true,
+  "geology": "cd09ab39a8f84b9bea9b6c5c0ae76e49f81d9a2b872663070140a2916b9bc688",
+  "newZones": 50,
+  "active": 557,
+  "budget": {
+   "root": 2.256515974625913e-14,
+   "mass": 1.3862411116780775e-13,
+   "waterV": 0.0
+  },
+  "source": "db0d8569f0bc11917fdba337a8d7b43c0220d10d1be7f56d0e1cdf7caee7822b",
+  "upper": "d585249908db2c9c69837b5d10f1b9e81c40be6fb3068de16e70835577111d9b",
+  "surface": "fdd55c49798adc0da8e2f771324a5d4acd6b6b30790a8bc66b4818317cbcd796",
+  "regional": "b4eb2055f75463b81bc303ababafa71563a93e5574f703b7c723657db540af77",
+  "differences": {
+   "macroCells": 0,
+   "sign": 0,
+   "maxChangeM": 0.0,
+   "regionalLayout": true,
+   "regionalCells": 0,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 32621092,
+  "origin": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "version": "lab-spherical-source-2",
+  "physical": "221ba4997ebaf364cdf9fdfaa00bdc3e1634de3831af83150c01c458438a41ca",
+  "seal": "d7a4e82a07ec86745aff249f319221e7693c77cb85b7c80bf2999f4651b8e00a",
+  "oldOwnerExact": true,
+  "geology": "3f6f240634a9c71658b0893b9c8e167b2f7df2353046618ae7e2a5af637fb1f3",
+  "newZones": 36,
+  "active": 679,
+  "budget": {
+   "root": 2.6065055050004337e-14,
+   "mass": 1.2420522126869481e-13,
+   "waterV": -1.3877787807814457e-17
+  },
+  "source": "b97e71e41faac362ca99cdf73aaace8e502528cc63ac96f4ea32dbe7bb848213",
+  "upper": "5a7a2812836f0861f296be1f4c902817af5c074dff5a5d4b72a76a2c0c05c6da",
+  "surface": "26b1bc28b9725eb78ebd90e8bffd8abbcdb8153a0d5ac17d2e95c589e2169d00",
+  "regional": "7e5088db57ffddf7a8b368b53cc10b098dfe3285d05d60d8fa956f77c987b3f2",
+  "differences": {
+   "macroCells": 2,
+   "sign": 0,
+   "maxChangeM": 1.2830720110208054e-12,
+   "regionalLayout": true,
+   "regionalCells": 165,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 1374922973,
+  "origin": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "version": "lab-spherical-source-2",
+  "physical": "9dcb47f91bccbd1cb4a384ae49b88ca28dfbb7abd31775b446b59f5d658d8743",
+  "seal": "38b67fd4a44f4672eb1710e23a4af041982111670bbfa76f3f21b3abb3e117eb",
+  "oldOwnerExact": true,
+  "geology": "d7eedcb2cccd11ade4f4953e6475c4461d0a4e2e75a565740b00e3608e705285",
+  "newZones": 37,
+  "active": 604,
+  "budget": {
+   "root": 1.0392658367207167e-14,
+   "mass": 9.30727953901553e-14,
+   "waterV": -1.3877787807814457e-17
+  },
+  "source": "46a251522bac91735159b0bacb8f16721c981488aaae1d4177c68e936e3f3025",
+  "upper": "7659f3e1e2b6d0326cdd60827b8d064bb9aa70b867107850a7c0ca7140556c4a",
+  "surface": "94563fdfc92005d70e6e336b07fb01a59c654196df2accc89dffbf67b9183045",
+  "regional": "6991a0383ee2340a5038d4ea9dbf8f6c748299b2df0d9efe061ab0918486de11",
+  "differences": {
+   "macroCells": 1,
+   "sign": 0,
+   "maxChangeM": 1.2830720110208054e-12,
+   "regionalLayout": true,
+   "regionalCells": 77,
+   "regionalSign": 0
+  },
+  "controls": {}
+ },
+ {
+  "seed": 1529702797,
+  "origin": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "version": "lab-spherical-source-2",
+  "physical": "c5b04d66bed78598d934dd93ab7b097559b2c4ab222a47a3d8c38f8f2a235649",
+  "seal": "4100c980f3b681bea525c1482ab522cae815e908bff1d0e7f8ef3d9deb8578b2",
+  "oldOwnerExact": true,
+  "geology": "cf6d0a6bb98ea76ad01d3dff2be81142bbc88b0d71f0562c3ce470a87c1f9861",
+  "newZones": 35,
+  "active": 689,
+  "budget": {
+   "root": 1.8931225366758993e-14,
+   "mass": 1.329454177219304e-13,
+   "waterV": 0.0
+  },
+  "source": "36db4c623a0064973a8b9a6a1f5220dfd1553ba6ad841cac606faf826e7c07be",
+  "upper": "fb7055076731ad55ea6f6e7b1264b68fc66538bbbafb31bb1d31231c6dffc0fd",
+  "surface": "8e820f1d256b69507739a0576401be160f3911436348296b11fff38788700de6",
+  "regional": "6312cdc08e01cd81caec33e5eda90fdbdb5d2a25469ff5890aed82ebbca6fa66",
+  "differences": {
+   "macroCells": 0,
+   "sign": 0,
+   "maxChangeM": 0.0,
+   "regionalLayout": true,
+   "regionalCells": 0,
+   "regionalSign": 0
+  },
+  "controls": {}
+ }
+]
