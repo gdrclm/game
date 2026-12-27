@@ -1,0 +1,222 @@
+[
+ {
+  "seed": 2027808484,
+  "physical": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "sha": "34e188d715f826e454c729843702fca783fc7d236111d6ce6e13ce25943b3232",
+  "negative": 13,
+  "groups": 19,
+  "pairs": 141,
+  "sums": {
+   "pairs": 326624,
+   "core": 326624,
+   "matched": 113128,
+   "bypass": 0,
+   "otherLanding": 1614,
+   "untraced": 211882
+  },
+  "allYear": 16,
+  "allTogether": 19,
+  "sometimesClosed": 0,
+  "min": 0.5656877897990726,
+  "max": 1,
+  "noMacro": 14
+ },
+ {
+  "seed": 1168653571,
+  "physical": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+  "sha": "e83fdd1102e71b7faf97614ddd5626003fb28a9946d6463c0f32296f2f19f128",
+  "negative": 13,
+  "groups": 40,
+  "pairs": 111,
+  "sums": {
+   "pairs": 296660,
+   "core": 296660,
+   "matched": 181390,
+   "bypass": 0,
+   "otherLanding": 778,
+   "untraced": 114492
+  },
+  "allYear": 29,
+  "allTogether": 40,
+  "sometimesClosed": 10,
+  "min": 0.49,
+  "max": 1,
+  "noMacro": 35
+ },
+ {
+  "seed": 1541067307,
+  "physical": "d1367f0d4f4aff72fd45b234f94ca9525d0fd8ff6dd49e2e8c4714cc4cda06f6",
+  "sha": "ad51221eba00cc9438bad4d5e97d6d6f4a02b49f029a4451b585b63981a2272f",
+  "negative": 13,
+  "groups": 4,
+  "pairs": 15,
+  "sums": {
+   "pairs": 33354,
+   "core": 33354,
+   "matched": 17970,
+   "bypass": 0,
+   "otherLanding": 1542,
+   "untraced": 13842
+  },
+  "allYear": 3,
+  "allTogether": 4,
+  "sometimesClosed": 0,
+  "min": 0.7445522388059701,
+  "max": 1,
+  "noMacro": 3
+ },
+ {
+  "seed": 2027109451,
+  "physical": "7749371f982c139db8725535f0d7baa111445395a311260fee0947e2f4f5b03f",
+  "sha": "9b38c8e5d9c0038d46724ca06c2903e3df16eedbe10ab1908021d1ae76fc599e",
+  "negative": 13,
+  "groups": 23,
+  "pairs": 55,
+  "sums": {
+   "pairs": 122005,
+   "core": 122005,
+   "matched": 74325,
+   "bypass": 905,
+   "otherLanding": 1741,
+   "untraced": 45034
+  },
+  "allYear": 12,
+  "allTogether": 23,
+  "sometimesClosed": 10,
+  "min": 0.48975720789074356,
+  "max": 1,
+  "noMacro": 19
+ },
+ {
+  "seed": 1383485514,
+  "physical": "9b825dc9c0e05f163bef731f3f542534142ce21f0194b81e294a0ae5efa6207f",
+  "sha": "c5fcf8ffadece99d6b91e8dc125a653e5417bcfec0e09130b6e95c50851a757d",
+  "negative": 13,
+  "groups": 6,
+  "pairs": 13,
+  "sums": {
+   "pairs": 23422,
+   "core": 23422,
+   "matched": 16344,
+   "bypass": 0,
+   "otherLanding": 144,
+   "untraced": 6934
+  },
+  "allYear": 1,
+  "allTogether": 6,
+  "sometimesClosed": 4,
+  "min": 0.4900611620795107,
+  "max": 1,
+  "noMacro": 4
+ },
+ {
+  "seed": 2221710166,
+  "physical": "dea594486a17ee86207b725da27a55762c848386be94f1854848bbb6563a809f",
+  "sha": "72f9a302f71b1d53170205de3d1f6b702f5e8598a8d0fe9560149a9e36a3edf6",
+  "negative": 13,
+  "groups": 13,
+  "pairs": 66,
+  "sums": {
+   "pairs": 98982,
+   "core": 98982,
+   "matched": 40672,
+   "bypass": 0,
+   "otherLanding": 806,
+   "untraced": 57504
+  },
+  "allYear": 4,
+  "allTogether": 13,
+  "sometimesClosed": 8,
+  "min": 0.48996913580246915,
+  "max": 1,
+  "noMacro": 10
+ },
+ {
+  "seed": 2652135416,
+  "physical": "dec9496636f0d93e3bc6e951f998bd535c80e0cd5406625f6fd64b3422efb402",
+  "sha": "eccf81edb014da4c1458f2c852f247cf4a15d4ca52505e10937f5f12c323339b",
+  "negative": 13,
+  "groups": 6,
+  "pairs": 22,
+  "sums": {
+   "pairs": 65413,
+   "core": 65413,
+   "matched": 32019,
+   "bypass": 0,
+   "otherLanding": 86,
+   "untraced": 33308
+  },
+  "allYear": 5,
+  "allTogether": 6,
+  "sometimesClosed": 1,
+  "min": 0.6027080581241744,
+  "max": 1,
+  "noMacro": 4
+ },
+ {
+  "seed": 32621092,
+  "physical": "d997221435c8c4c559974f883173846c34daa7cd299ea09ca9c4212fd4b631ca",
+  "sha": "812c4106b740b3b29dd77a1b0a4445dd2322b89a0044ec9611fc8d83c621432a",
+  "negative": 13,
+  "groups": 68,
+  "pairs": 309,
+  "sums": {
+   "pairs": 788811,
+   "core": 788811,
+   "matched": 373357,
+   "bypass": 0,
+   "otherLanding": 1585,
+   "untraced": 413869
+  },
+  "allYear": 57,
+  "allTogether": 68,
+  "sometimesClosed": 9,
+  "min": 0.4898884239888424,
+  "max": 1,
+  "noMacro": 60
+ },
+ {
+  "seed": 1374922973,
+  "physical": "c7f669c561484e8d2978c16b7c2c1d7b0192526bae1ef2910f9faffb9b8946e7",
+  "sha": "ce78f020d04acff5b9acebe01e0936198124678d8a0082ed820d22b0b88866f4",
+  "negative": 13,
+  "groups": 11,
+  "pairs": 25,
+  "sums": {
+   "pairs": 47460,
+   "core": 47460,
+   "matched": 32916,
+   "bypass": 0,
+   "otherLanding": 140,
+   "untraced": 14404
+  },
+  "allYear": 4,
+  "allTogether": 11,
+  "sometimesClosed": 6,
+  "min": 0.49,
+  "max": 1,
+  "noMacro": 8
+ },
+ {
+  "seed": 1529702797,
+  "physical": "4ab7fe19ec4c60a86379ee34f550450cd6b7916ccc074418b97fa748e1f0b21d",
+  "sha": "306ebe214473fc547e53662bcfeca1c4fe731f0fdd62e8ac5abf02c053fb0ba3",
+  "negative": 13,
+  "groups": 29,
+  "pairs": 90,
+  "sums": {
+   "pairs": 212221,
+   "core": 212221,
+   "matched": 131827,
+   "bypass": 0,
+   "otherLanding": 302,
+   "untraced": 80092
+  },
+  "allYear": 21,
+  "allTogether": 29,
+  "sometimesClosed": 6,
+  "min": 0.4901628222523745,
+  "max": 1,
+  "noMacro": 23
+ }
+]
