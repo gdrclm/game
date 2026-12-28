@@ -1,0 +1,72 @@
+{
+ "version": "conditional-wind-law-1",
+ "format": "quantile-rows-decimetre-1",
+ "features": [
+  "temperatureK",
+  "vapourKgM2",
+  "pressurePa",
+  "vectorMps",
+  "sinLat",
+  "cosSeason",
+  "sinSeason",
+  "landFraction",
+  "surroundingLand"
+ ],
+ "train": [
+  {
+   "year": 2019,
+   "hash": "cfd222b863d350533e7375167429c154613941dc1e7699635e2892b1be51711f"
+  },
+  {
+   "year": 2020,
+   "hash": "e017f87eb549b43c37d8315193fdc400a138998c3b53e6c3fee4eddf820567cc"
+  }
+ ],
+ "rows": 442368,
+ "sklearn": "1.8.0",
+ "minimum": 666,
+ "leaves": 510,
+ "treeDepth": 17,
+ "population": [
+  666,
+  1326
+ ],
+ "splits": [
+  85,
+  52,
+  71,
+  84,
+  89,
+  22,
+  24,
+  26,
+  56
+ ],
+ "negative": 7,
+ "bins": 330,
+ "speedError": 0.049999997169274835,
+ "pressureError": 0.003942738088954845,
+ "hash": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+ "low": [
+  209.31786952018737,
+  0.14228426532354205,
+  96871.35795898437,
+  0.002961217555198508,
+  -0.9996988186962042,
+  -1.0,
+  -1.0,
+  0.0,
+  0.0
+ ],
+ "high": [
+  311.3145272254944,
+  69.46843788623809,
+  103339.9306640625,
+  14.496206595467067,
+  0.9996988186962042,
+  1.0,
+  1.0,
+  1.0,
+  0.9999998838265765
+ ]
+}

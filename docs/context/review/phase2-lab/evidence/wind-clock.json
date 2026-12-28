@@ -1,0 +1,236 @@
+{
+ "controls": {
+  "align": [
+   1,
+   9,
+   359,
+   360,
+   361,
+   671,
+   758,
+   1342
+  ],
+  "event": {
+   "level": 24.5,
+   "episodes": 4,
+   "left": 1,
+   "right": 1,
+   "complete": 2,
+   "hours": 42.0,
+   "maxWind": 28.0,
+   "exceed": 16,
+   "allHours": 96,
+   "openUnits": 15,
+   "shiftedUnits": 16,
+   "quarterUnits": 16,
+   "openHours": 90.0,
+   "shiftedHours": 96.0
+  }
+ },
+ "worlds": [
+  {
+   "version": "lab-wind-six-hour-1",
+   "seed": 2027808484,
+   "weatherSeed": 1690824539,
+   "year": 3,
+   "namespace": "phase2-lab-synoptic-3",
+   "physical": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+   "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c",
+   "ledger": "5902eddefe0ac8494457d34205bbb179e38b5fb091c197a7ba2cf961b62d4c37",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "climate": "d1f018077c773576ef16d2ad5527a3fa6e58f13ff860efe6e55ffbbfff22c716",
+   "weather": "2183d22c68cfad67a543b5c2ab89daabf564d38209e209e1d71cc7636384d66f",
+   "rank": "a99bc3191c1cd590c4c59be660bb417baecd1efb2314dd3a3a786a8f26c4efaf",
+   "intervention": {
+    "n": 3769,
+    "restored": true,
+    "probes": {
+     "temperatureK": {
+      "changed": 3769,
+      "response": 2808,
+      "meanDelta": 0.1138099805632857
+     },
+     "vapourKgM2": {
+      "changed": 3769,
+      "response": 64,
+      "meanDelta": 0.0009276668903655052
+     },
+     "pressurePa": {
+      "changed": 3769,
+      "response": 446,
+      "meanDelta": 0.0038942560525490793
+     },
+     "vectorMps": {
+      "changed": 3170,
+      "response": 592,
+      "meanDelta": 0.00731162581612044
+     },
+     "sinLat": {
+      "changed": 3769,
+      "response": 2230,
+      "meanDelta": 0.0709337070905165
+     },
+     "season": {
+      "changed": 2094,
+      "response": 340,
+      "meanDelta": 0.005061913156596886
+     },
+     "landFraction": {
+      "changed": 1446,
+      "response": 1446,
+      "meanDelta": 0.05269770964141257
+     },
+     "surroundingLand": {
+      "changed": 3769,
+      "response": 1546,
+      "meanDelta": 0.019290183658109205
+     }
+    }
+   },
+   "restored": 119,
+   "clock": "231dcdf34f5a3a57bb8c72f30474053d1685b486fc2d0e40169deff008a720b5",
+   "waterCells": 24314,
+   "n": 671,
+   "liquidUnits": 20160662040,
+   "cells": 32768,
+   "slots": 1440,
+   "episodes": [
+    {
+     "level": 17.2,
+     "episodes": 116089,
+     "left": 235,
+     "right": 190,
+     "complete": 115664,
+     "hours": 11.077673260478628,
+     "maxWind": 18.630004149951585,
+     "exceed": 214325,
+     "allHours": 1285950,
+     "openUnits": 85358458,
+     "shiftedUnits": 111235327,
+     "quarterUnits": 104010368,
+     "openHours": 763264.9001490313,
+     "shiftedHours": 994652.7004470939
+    },
+    {
+     "level": 24.5,
+     "episodes": 571,
+     "left": 0,
+     "right": 1,
+     "complete": 570,
+     "hours": 8.294736842105264,
+     "maxWind": 25.884210526315794,
+     "exceed": 789,
+     "allHours": 4734,
+     "openUnits": 280965,
+     "shiftedUnits": 365529,
+     "quarterUnits": 318054,
+     "openHours": 2512.354694485842,
+     "shiftedHours": 3268.5156482861403
+    }
+   ]
+  },
+  {
+   "version": "lab-wind-six-hour-1",
+   "seed": 1168653571,
+   "weatherSeed": 2081892875,
+   "year": 3,
+   "namespace": "phase2-lab-synoptic-3",
+   "physical": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+   "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2",
+   "ledger": "d84dd8ffeec09dd58917d835010dd564d53c236391948be5cc0158f4fbbba866",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "climate": "38428f064a67fc76a0f26390433aef73f84fcca743d00d6ee697624c1915c63d",
+   "weather": "fb3fad018f9fc50378837eb4d992bb8e6a8d8efbf6d1f39b8eea2ea57ce986c7",
+   "rank": "b287f0edabbaed0132ec648a3a2706ed17c1fd96118f9be1b4303fadd6396d74",
+   "intervention": {
+    "n": 3769,
+    "restored": true,
+    "probes": {
+     "temperatureK": {
+      "changed": 3769,
+      "response": 2732,
+      "meanDelta": 0.10806350254918327
+     },
+     "vapourKgM2": {
+      "changed": 3769,
+      "response": 70,
+      "meanDelta": 0.0011980061814254675
+     },
+     "pressurePa": {
+      "changed": 3769,
+      "response": 501,
+      "meanDelta": 0.004479516748626343
+     },
+     "vectorMps": {
+      "changed": 3170,
+      "response": 583,
+      "meanDelta": 0.007822282415492175
+     },
+     "sinLat": {
+      "changed": 3769,
+      "response": 2311,
+      "meanDelta": 0.0677319015281618
+     },
+     "season": {
+      "changed": 2094,
+      "response": 400,
+      "meanDelta": 0.006183912933597912
+     },
+     "landFraction": {
+      "changed": 1088,
+      "response": 1088,
+      "meanDelta": 0.040008998417458724
+     },
+     "surroundingLand": {
+      "changed": 3769,
+      "response": 1461,
+      "meanDelta": 0.017244264213339074
+     }
+    }
+   },
+   "restored": 119,
+   "clock": "ac63ecfc6b0f804a6985c5d82451d4f6cc668da8d6cd93483e250f151794e8af",
+   "waterCells": 25582,
+   "n": 758,
+   "liquidUnits": 23999764320,
+   "cells": 32768,
+   "slots": 1440,
+   "episodes": [
+    {
+     "level": 17.2,
+     "episodes": 134952,
+     "left": 172,
+     "right": 152,
+     "complete": 134628,
+     "hours": 11.4007932970853,
+     "maxWind": 18.626721038714088,
+     "exceed": 256494,
+     "allHours": 1538964,
+     "openUnits": 112269730,
+     "shiftedUnits": 150354678,
+     "quarterUnits": 139888142,
+     "openHours": 888678.6015831134,
+     "shiftedHours": 1190142.5699208444
+    },
+    {
+     "level": 24.5,
+     "episodes": 519,
+     "left": 0,
+     "right": 0,
+     "complete": 519,
+     "hours": 8.289017341040463,
+     "maxWind": 25.817244701348752,
+     "exceed": 717,
+     "allHours": 4302,
+     "openUnits": 155390,
+     "shiftedUnits": 364118,
+     "quarterUnits": 225884,
+     "openHours": 1230.0,
+     "shiftedHours": 2882.2005277044855
+    }
+   ]
+  }
+ ]
+}

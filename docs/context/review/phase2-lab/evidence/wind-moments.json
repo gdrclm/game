@@ -1,0 +1,54 @@
+{
+ "version": "wind-block-moments-1",
+ "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+ "hash": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+ "source": [
+  {
+   "year": 2019,
+   "hash": "cfd222b863d350533e7375167429c154613941dc1e7699635e2892b1be51711f"
+  },
+  {
+   "year": 2020,
+   "hash": "e017f87eb549b43c37d8315193fdc400a138998c3b53e6c3fee4eddf820567cc"
+  }
+ ],
+ "constant": {
+  "peak": 0.19442327065319948,
+  "mean": 0.0794883137831175,
+  "gale": 0.004753425817856396,
+  "storm": 9.727689909907012e-06
+ },
+ "edges": {
+  "dry": {
+   "column": 1,
+   "limit": 0.2583177668883,
+   "below": true,
+   "excluded": 4424,
+   "empty": 0
+  },
+  "humid": {
+   "column": 1,
+   "limit": 56.72854455363752,
+   "below": false,
+   "excluded": 4424,
+   "empty": 0
+  },
+  "south": {
+   "column": 4,
+   "limit": -0.9996988186962042,
+   "below": true,
+   "excluded": 6912,
+   "empty": 0
+  },
+  "north": {
+   "column": 4,
+   "limit": 0.9996988186962042,
+   "below": false,
+   "excluded": 6912,
+   "empty": 0
+  }
+ },
+ "leaves": 510,
+ "neverSea": 202,
+ "neverLand": 432
+}

@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Ветер W4](../docs/context/review/phase2-lab/WIND_LOAD.md) · `docs/context/review/phase2-lab/wind_native.py` → `build`, `wind_clock.py` → `align`, `samples`, `wind_check.py` → `check`. Статистика пика, ряды и время открытой воды раздельны. Ограничения переноса см. `transfer_audit.py`.
+
 [Пар и время](../docs/context/review/phase2-lab/VAPOUR_SILL.md) · `docs/context/review/phase2-lab/condensable.py` → `ProfileFlow.transfer`, `duration.py` → `Measure`, `physical_access.py` → `rebuild`. Для проверки записей `python "$I/sill_check.py"`, локальные массивы проверяются с аргументом `"$O"`. [[phase2]]
 
 [Переход склона](../docs/context/review/phase2-lab/AIR_TRANSIT.md) · `docs/context/review/phase2-lab/run_air.py:prepare` → `transit.py:MoistFlow` → `slope_work.py:Stratified` → `air_record.py:Witness`. Проверки в `air_verify.py`, превышение при насыщении в `profile_capacity.py`.
