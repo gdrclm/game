@@ -69,6 +69,14 @@ function verify(){
 function intersections(blob,item,w,coverage){
     const {seed}=item;
     const ref=pairs.find(r=>r.seed===seed);
+    return fromSource(blob,ref,item,w,coverage);
+}
+
+function fromSource(blob,ref,item,w,coverage){
+    const {seed}=item;
+    assert.equal(seed,ref.seed);
+    assert.equal(ref.support,item.support);
+    assert.equal(ref.origin,item.origin);
     assert.equal(C.rawHash(blob),ref.sha);
     const obj=JSON.parse(blob),n=w.support.steps;
     assert.equal(obj.seed,seed);
@@ -189,4 +197,4 @@ if(require.main===module){
     const chosen=ids.length?ids.map(id=>support.find(v=>v.seed===+id)):support;
     console.log(JSON.stringify({version:'quarter-exposure-1',tests:verify(),probes,results:chosen.map(i=>run(q,out,i))},null,1));
 }
-module.exports={timing,sampled,intersections,quarterly,run,verify};
+module.exports={timing,sampled,intersections,fromSource,quarterly,run,verify};

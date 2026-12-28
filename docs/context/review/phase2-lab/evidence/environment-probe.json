@@ -1,0 +1,896 @@
+[
+ {
+  "a": 3,
+  "b": 0,
+  "guards": [
+   "input",
+   "support",
+   "origin",
+   "coordinates",
+   "local",
+   "wrong mode",
+   "missed reset",
+   "mixed pairs",
+   "mixed dry",
+   "numerical placeholder",
+   "partial year",
+   "unsupported access",
+   "mixed stream",
+   "W changed",
+   "excess evaporation"
+  ],
+  "contrast": {
+   "seed": 2027808484,
+   "start": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "finish": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "land": 8454,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 140,
+     "mean": 0.0005477615606936417,
+     "maximum": 0.18565200000000004
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 1421,
+     "mean": 0.022260822254335216,
+     "maximum": 0.992106
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 1270,
+     "mean": 0.018376008309248553,
+     "maximum": 0.998836
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "b8fa6fa600799a571415044dc2edf488f9eee9def3a0f39d6e3f4802ab6dadc4",
+    "ccb6c7cbc7981fae539c0e7ec0a6b06523c44759a1d1354cb9c02ad07c99358a",
+    "7f074e01e605832765e112e2b5fa9c6e5e04cab90f7f1018f1027b54d91bf72c",
+    "d8e407a86037a5ac0fa7d71477cb0f02dab558c5dd8fd80486f406a3a99e0f27"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      2793,
+      12,
+      2,
+      1,
+      7,
+      203,
+      565,
+      4871
+     ],
+     "nonAdditive": 4072,
+     "beyondFinalRounding": 2885,
+     "peak": 142668,
+     "site": {
+      "i": 7945,
+      "x": 178763,
+      "y": 185651,
+      "z": 41171,
+      "t": 190727
+     },
+     "absolute": [
+      0.0034551961201797965,
+      0.0034873172462739532,
+      0.0029856589779985805,
+      0.0030173192571563757,
+      0.005468009108114502,
+      0.0007920574875798439
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      3908,
+      17,
+      26,
+      0,
+      10,
+      145,
+      536,
+      3812
+     ],
+     "nonAdditive": 3280,
+     "beyondFinalRounding": 2525,
+     "peak": 97954,
+     "site": {
+      "i": 7946,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 97954
+     },
+     "absolute": [
+      0.0022123956706884317,
+      0.0022339030044949137,
+      0.001955039744499645,
+      0.0020249580080435297,
+      0.0035981400520463686,
+      0.0005871768393659806
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      2309,
+      1,
+      7,
+      1,
+      9,
+      184,
+      655,
+      5288
+     ],
+     "nonAdditive": 4240,
+     "beyondFinalRounding": 3125,
+     "peak": 104373,
+     "site": {
+      "i": 7945,
+      "x": 160405,
+      "y": 165653,
+      "z": 56518,
+      "t": 166139
+     },
+     "absolute": [
+      0.0028107551454932575,
+      0.002822666430092264,
+      0.0025740734563520226,
+      0.002572913295481429,
+      0.0044755969955050864,
+      0.0006060988881003075
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4108,
+      16,
+      0,
+      1,
+      4,
+      142,
+      194,
+      3989
+     ],
+     "nonAdditive": 3443,
+     "beyondFinalRounding": 2594,
+     "peak": 188109,
+     "site": {
+      "i": 7946,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 188109
+     },
+     "absolute": [
+      0.0033500088715400994,
+      0.0034088650343032886,
+      0.0023889991719895907,
+      0.0025128837236810977,
+      0.004979402886207712,
+      0.0008307790395079253
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3548,
+      3,
+      2,
+      5,
+      3,
+      93,
+      776,
+      4024
+     ],
+     "nonAdditive": 3078,
+     "beyondFinalRounding": 2282,
+     "peak": 137680,
+     "site": {
+      "i": 2656,
+      "x": 161539,
+      "y": 143189,
+      "z": 96055,
+      "t": 215385
+     },
+     "absolute": [
+      0.0024843872722971373,
+      0.002525741542465105,
+      0.0029236200615093445,
+      0.002928739649869884,
+      0.004832936952921694,
+      0.000695218476460847
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1420,
+      11,
+      0,
+      10,
+      1,
+      309,
+      485,
+      6218
+     ],
+     "nonAdditive": 4440,
+     "beyondFinalRounding": 2787,
+     "peak": 323312,
+     "site": {
+      "i": 7944,
+      "x": 0,
+      "y": 629371,
+      "z": 202406,
+      "t": 508465
+     },
+     "absolute": [
+      0.00910938029335226,
+      0.009081165010645847,
+      0.0068347765554766975,
+      0.006869819138869174,
+      0.013887725100544122,
+      0.0018532051100070973
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      2776,
+      6,
+      0,
+      3,
+      5,
+      110,
+      764,
+      4790
+     ],
+     "nonAdditive": 3857,
+     "beyondFinalRounding": 2625,
+     "peak": 158901,
+     "site": {
+      "i": 2656,
+      "x": 142474,
+      "y": 115424,
+      "z": 88013,
+      "t": 219864
+     },
+     "absolute": [
+      0.00357137142181216,
+      0.0036445074520936836,
+      0.003474547788029335,
+      0.0035167280577241542,
+      0.006278028034066714,
+      0.0008470858765081619
+     ]
+    }
+   }
+  }
+ },
+ {
+  "a": 4,
+  "b": 1,
+  "guards": [
+   "input",
+   "support",
+   "origin",
+   "coordinates",
+   "local",
+   "wrong mode",
+   "missed reset",
+   "mixed pairs",
+   "mixed dry",
+   "numerical placeholder",
+   "partial year",
+   "unsupported access",
+   "mixed stream",
+   "W changed",
+   "excess evaporation"
+  ],
+  "contrast": {
+   "seed": 1168653571,
+   "start": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "finish": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "land": 7186,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2402,
+     "changed": 71,
+     "mean": 0.0002984346378018317,
+     "maximum": 0.22806099999999996
+    },
+    "waterStress": {
+     "total": 2402,
+     "changed": 1117,
+     "mean": 0.017675843047460442,
+     "maximum": 1
+    },
+    "droughtPressure": {
+     "total": 2402,
+     "changed": 951,
+     "mean": 0.014604109075770186,
+     "maximum": 1
+    },
+    "floodInstability": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "f63756cb8b5f650db2c44b1aceab04f322c791d6d30330a743fdc760c212cfcb",
+    "f417618d5899fe478a3da5d980d9f6ae0225f067772ef645062366de2e9fba37",
+    "7df8ac28dca7de73328a1d62bfe0077516c1540d27eeafde53ebdeee6cdb78ed",
+    "c60a7768a40a77e4d74eac38dd590dbdd06212ff584b4d8c70fd9361a316ae7f"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      2374,
+      7,
+      1,
+      0,
+      3,
+      144,
+      650,
+      4007
+     ],
+     "nonAdditive": 3121,
+     "beyondFinalRounding": 2207,
+     "peak": 187428,
+     "site": {
+      "i": 5545,
+      "x": 0,
+      "y": 223677,
+      "z": 94835,
+      "t": 131084
+     },
+     "absolute": [
+      0.0029982869468410797,
+      0.0030029014750904536,
+      0.0027214056498747565,
+      0.0029433037851377677,
+      0.0048096088227108265,
+      0.0008713929863623713
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      3508,
+      26,
+      4,
+      0,
+      8,
+      93,
+      628,
+      2919
+     ],
+     "nonAdditive": 2489,
+     "beyondFinalRounding": 1786,
+     "peak": 135917,
+     "site": {
+      "i": 5545,
+      "x": 0,
+      "y": 164585,
+      "z": 64810,
+      "t": 93478
+     },
+     "absolute": [
+      0.001601012246033955,
+      0.0016861564152518787,
+      0.0016160925410520456,
+      0.0018569269412747008,
+      0.002831412886167548,
+      0.0005923117172279433
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      1986,
+      9,
+      1,
+      0,
+      4,
+      139,
+      732,
+      4315
+     ],
+     "nonAdditive": 3367,
+     "beyondFinalRounding": 2292,
+     "peak": 142850,
+     "site": {
+      "i": 5545,
+      "x": 18214,
+      "y": 188872,
+      "z": 82151,
+      "t": 109959
+     },
+     "absolute": [
+      0.002443094767603674,
+      0.002423042304480935,
+      0.002277634706373504,
+      0.0024271263568048985,
+      0.003879951155023657,
+      0.0006889851099359867
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4083,
+      27,
+      1,
+      0,
+      166,
+      118,
+      169,
+      2622
+     ],
+     "nonAdditive": 2201,
+     "beyondFinalRounding": 1575,
+     "peak": 169439,
+     "site": {
+      "i": 18499,
+      "x": 0,
+      "y": 51430,
+      "z": 0,
+      "t": 220869
+     },
+     "absolute": [
+      0.002087848316170331,
+      0.0021695228221541886,
+      0.001739777623156137,
+      0.0022132731700528806,
+      0.0033630705538547174,
+      0.0008671899526857779
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3254,
+      2,
+      1,
+      0,
+      12,
+      71,
+      815,
+      3031
+     ],
+     "nonAdditive": 2465,
+     "beyondFinalRounding": 1725,
+     "peak": 179982,
+     "site": {
+      "i": 5545,
+      "x": 83997,
+      "y": 296996,
+      "z": 200152,
+      "t": 233169
+     },
+     "absolute": [
+      0.001976513359309769,
+      0.001969200111327581,
+      0.00213181700528806,
+      0.0021951274700807125,
+      0.0035534654884497633,
+      0.0006977919565822432
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1414,
+      10,
+      11,
+      0,
+      1,
+      196,
+      614,
+      4940
+     ],
+     "nonAdditive": 3412,
+     "beyondFinalRounding": 2205,
+     "peak": 408825,
+     "site": {
+      "i": 5545,
+      "x": 0,
+      "y": 489108,
+      "z": 200249,
+      "t": 280532
+     },
+     "absolute": [
+      0.007630824380740329,
+      0.007744015307542444,
+      0.006234656136932925,
+      0.006399893821319232,
+      0.011868485249095463,
+      0.002028832730308934
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      2668,
+      5,
+      1,
+      0,
+      3,
+      89,
+      803,
+      3617
+     ],
+     "nonAdditive": 2714,
+     "beyondFinalRounding": 1930,
+     "peak": 216184,
+     "site": {
+      "i": 5545,
+      "x": 65645,
+      "y": 322569,
+      "z": 191839,
+      "t": 232579
+     },
+     "absolute": [
+      0.002663125382688561,
+      0.002675469106596159,
+      0.0026893782354578347,
+      0.002868862788755914,
+      0.004689439326468132,
+      0.0008777358753131088
+     ]
+    }
+   }
+  }
+ },
+ {
+  "a": 0,
+  "b": 2,
+  "guards": [
+   "input",
+   "support",
+   "origin",
+   "coordinates",
+   "local",
+   "wrong mode",
+   "missed reset",
+   "mixed pairs",
+   "mixed dry",
+   "numerical placeholder",
+   "partial year",
+   "unsupported access",
+   "mixed stream",
+   "W changed",
+   "excess evaporation"
+  ],
+  "contrast": {
+   "seed": 2027808484,
+   "start": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "finish": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "land": 8454,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 1009,
+     "mean": 0.0010862044797687847,
+     "maximum": 0.213869
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 1433,
+     "mean": 0.003745158236994213,
+     "maximum": 0.382189
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 1276,
+     "mean": 0.0017116842485549143,
+     "maximum": 0.287355
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "d8e407a86037a5ac0fa7d71477cb0f02dab558c5dd8fd80486f406a3a99e0f27",
+    "6fbcecbaebbc6e12f60ab3598960d9a67f836392e9b736cc819366823b6af860",
+    "a90da07a99bc0213d8a92f3ad34b2a12b9701d82cb1f1034caec293e10fecc3e",
+    "89edaca5ddc575dc459516471bcbe9a903f0d717a142d9625466c056f5002d58"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      2893,
+      1,
+      0,
+      10,
+      0,
+      90,
+      161,
+      5299
+     ],
+     "nonAdditive": 2363,
+     "beyondFinalRounding": 303,
+     "peak": 5938,
+     "site": {
+      "i": 24993,
+      "x": 5938,
+      "y": 0,
+      "z": 0,
+      "t": 0
+     },
+     "absolute": [
+      0.0006929498462266382,
+      0.0006895663591199433,
+      0.0002201896143837237,
+      0.00022101975396262124,
+      0.0008433871540099361,
+      0.000006756328365270878
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      4064,
+      0,
+      0,
+      2,
+      0,
+      91,
+      162,
+      4135
+     ],
+     "nonAdditive": 1592,
+     "beyondFinalRounding": 259,
+     "peak": 1440,
+     "site": {
+      "i": 19133,
+      "x": 111152,
+      "y": 110461,
+      "z": 106784,
+      "t": 104653
+     },
+     "absolute": [
+      0.000400162408327419,
+      0.0004002479299739768,
+      0.0001158755618642063,
+      0.00011580660042583393,
+      0.0004833735509817838,
+      0.000001919919564703099
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      2354,
+      0,
+      2,
+      9,
+      0,
+      82,
+      534,
+      5473
+     ],
+     "nonAdditive": 2192,
+     "beyondFinalRounding": 478,
+     "peak": 5361,
+     "site": {
+      "i": 24993,
+      "x": 30815,
+      "y": 25454,
+      "z": 0,
+      "t": 0
+     },
+     "absolute": [
+      0.0005866011355571328,
+      0.0005848037615330021,
+      0.0002217902767920511,
+      0.00022368275372604683,
+      0.0007098741424177904,
+      0.000005223681097705229
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4165,
+      0,
+      0,
+      2,
+      0,
+      63,
+      63,
+      4161
+     ],
+     "nonAdditive": 1975,
+     "beyondFinalRounding": 433,
+     "peak": 3373,
+     "site": {
+      "i": 24130,
+      "x": 0,
+      "y": 0,
+      "z": 12596,
+      "t": 9223
+     },
+     "absolute": [
+      0.0006610350130115922,
+      0.000663866335462503,
+      0.0001739494913650343,
+      0.00017222510054412112,
+      0.0007868189022947717,
+      0.000006465105275609179
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3618,
+      0,
+      0,
+      2,
+      0,
+      115,
+      332,
+      4387
+     ],
+     "nonAdditive": 1874,
+     "beyondFinalRounding": 167,
+     "peak": 4467,
+     "site": {
+      "i": 24913,
+      "x": 54379,
+      "y": 50039,
+      "z": 1281,
+      "t": 1408
+     },
+     "absolute": [
+      0.00042992394132954813,
+      0.0004283638514312751,
+      0.0002069108114502011,
+      0.00020781819257156375,
+      0.0006209846226638278,
+      0.0000028988644428672816
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1512,
+      0,
+      0,
+      9,
+      0,
+      152,
+      145,
+      6636
+     ],
+     "nonAdditive": 2696,
+     "beyondFinalRounding": 347,
+     "peak": 14609,
+     "site": {
+      "i": 24993,
+      "x": 78251,
+      "y": 63642,
+      "z": 0,
+      "t": 0
+     },
+     "absolute": [
+      0.0018725325289803644,
+      0.0018720663591199431,
+      0.0006121661935178614,
+      0.0006021776673763899,
+      0.002371639224035959,
+      0.000028825999526851195
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      2831,
+      0,
+      0,
+      2,
+      0,
+      78,
+      323,
+      5220
+     ],
+     "nonAdditive": 1850,
+     "beyondFinalRounding": 203,
+     "peak": 3223,
+     "site": {
+      "i": 24913,
+      "x": 87326,
+      "y": 84212,
+      "z": 1098,
+      "t": 1207
+     },
+     "absolute": [
+      0.0005480062692216702,
+      0.0005468716583865626,
+      0.00026486538916489235,
+      0.0002650361958836054,
+      0.0008001148568724864,
+      0.000002557369292642536
+     ]
+    }
+   }
+  }
+ }
+]

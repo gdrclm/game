@@ -1,0 +1,152 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "mode": "sill-2-16-1",
+  "pairs": {
+   "seed": 2027808484,
+   "sha": "3f60173453739f68f73127c5a95358c4c1f5281bbd7f2b92e38cb6963b49a390",
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "support": "491fa4c3f98b63a51b680ee2254e33813eba2c05ebec2cbc7152ff84f7a247e2",
+   "pairs": 5803,
+   "land": 8454,
+   "crossingBasins": 1396,
+   "multiCells": 6766
+  },
+  "dry": {
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "support": "3f60173453739f68f73127c5a95358c4c1f5281bbd7f2b92e38cb6963b49a390",
+   "sha": "9c213d851f53579d73c4faba67ed0448ecbf87ef21ee36f22b2d74ed61d3e3dd",
+   "land": 8454,
+   "permanent": 7379,
+   "allClosed": 1073,
+   "someOpen": 2,
+   "dryAmbiguous": 0,
+   "partlyWet": 2,
+   "anyTimeDry": 7381,
+   "lakeDeficit": 1856.3115515188656,
+   "lakePositive": 2165
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "mode": "sill-2-16-1",
+  "pairs": {
+   "seed": 1168653571,
+   "sha": "1734eee5c0afb47bffa8523d19a739f800e114652d93b21afe382287cfc6a690",
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "support": "bf204ce06673c2645b716a4d8c2c5a5ee7a27b5620f1e8d9652112d8fcaacba2",
+   "pairs": 4758,
+   "land": 7186,
+   "crossingBasins": 1131,
+   "multiCells": 5580
+  },
+  "dry": {
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "support": "1734eee5c0afb47bffa8523d19a739f800e114652d93b21afe382287cfc6a690",
+   "sha": "3dfecd62753d7e2b3abb3060a53010b11e3a4cda37551f523016f26cb3de6bd7",
+   "land": 7186,
+   "permanent": 6227,
+   "allClosed": 958,
+   "someOpen": 1,
+   "dryAmbiguous": 0,
+   "partlyWet": 2,
+   "anyTimeDry": 6229,
+   "lakeDeficit": 1757.0985574035253,
+   "lakePositive": 2021
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "mode": "sill-2-16-2-ticks",
+  "pairs": {
+   "seed": 2027808484,
+   "sha": "ef352aea152001feb5afa57226a986dcb4351cfe354ebe5958029e5c16bdf503",
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "support": "28b1294c5f28b906d04bb2cf796b5b1002d95172697afe0a2a7794044654266d",
+   "pairs": 5799,
+   "land": 8454,
+   "crossingBasins": 1396,
+   "multiCells": 6766
+  },
+  "dry": {
+   "seed": 2027808484,
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "support": "ef352aea152001feb5afa57226a986dcb4351cfe354ebe5958029e5c16bdf503",
+   "sha": "c0c1f60c511b3da8a57ef4297361a741908c7424aff88e8ab3db6205dddbc8e8",
+   "land": 8454,
+   "permanent": 7379,
+   "allClosed": 1073,
+   "someOpen": 2,
+   "dryAmbiguous": 0,
+   "partlyWet": 2,
+   "anyTimeDry": 7381,
+   "lakeDeficit": 1860.9196386336848,
+   "lakePositive": 2164
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "mode": "layer-2-16-1",
+  "pairs": {
+   "seed": 2027808484,
+   "sha": "07b740051c5930b2e5748042bc1e4c41282a650dfbdffdf02d41587fa3fa7bc5",
+   "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "support": "805433bc799f554e9b9d573d08d1885b8182c347b00c36a037ee4ed0c2134946",
+   "pairs": 5776,
+   "land": 8454,
+   "crossingBasins": 1392,
+   "multiCells": 6750
+  },
+  "dry": {
+   "seed": 2027808484,
+   "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "support": "07b740051c5930b2e5748042bc1e4c41282a650dfbdffdf02d41587fa3fa7bc5",
+   "sha": "d44f0a97ee86200d9cf642e329c4d53357721ccb9b72568d7a09fe53f8586c90",
+   "land": 8454,
+   "permanent": 7379,
+   "allClosed": 1073,
+   "someOpen": 2,
+   "dryAmbiguous": 0,
+   "partlyWet": 2,
+   "anyTimeDry": 7381,
+   "lakeDeficit": 1846.5133322148986,
+   "lakePositive": 2167
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "mode": "layer-2-16-1",
+  "pairs": {
+   "seed": 1168653571,
+   "sha": "03d9804178baf894fff634793613f4dee3237ff15ab8ebefc2c6e1900d9e49d9",
+   "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "support": "e6dd227e388cc5a1d086790f1189211da373fc70701ddc135af489be74b7a2b0",
+   "pairs": 4758,
+   "land": 7186,
+   "crossingBasins": 1131,
+   "multiCells": 5583
+  },
+  "dry": {
+   "seed": 1168653571,
+   "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "support": "03d9804178baf894fff634793613f4dee3237ff15ab8ebefc2c6e1900d9e49d9",
+   "sha": "abd4b097077ed7323f76dc405a3140e056726992d04f7c7c586c28c37fcdc1c7",
+   "land": 7186,
+   "permanent": 6227,
+   "allClosed": 958,
+   "someOpen": 1,
+   "dryAmbiguous": 0,
+   "partlyWet": 2,
+   "anyTimeDry": 6229,
+   "lakeDeficit": 1743.19545300326,
+   "lakePositive": 1984
+  }
+ }
+]

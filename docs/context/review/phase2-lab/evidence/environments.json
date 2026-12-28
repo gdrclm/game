@@ -1,0 +1,342 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "version": "lab-spherical-environment-1",
+  "certificate": {
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "access": "49aea7327a2632a2312cf44367a6c56d2cc5751d95a2a2ff16dc55ea8be43022",
+   "seed": 2027808484,
+   "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+   "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+   "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "ledger": "5902eddefe0ac8494457d34205bbb179e38b5fb091c197a7ba2cf961b62d4c37",
+   "source": "lab-layer-crossing-2",
+   "mode": "sill-2-16-1",
+   "steps": 671,
+   "seas": "a9f3ea45d0dca2189980dcb526b097bdb6afff37d7e477bc41fcb06e2e398b4c",
+   "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+   "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+  },
+  "input": "a97746c0d5114b1d5784a62b211538049f448e41f024388b76585e4af0f39719",
+  "support": "491fa4c3f98b63a51b680ee2254e33813eba2c05ebec2cbc7152ff84f7a247e2",
+  "coordinates": "a3c7595a307bd01fc9fbee90ba95348a2da91adbb08e0dbef6f294fed0682417",
+  "local": "0f98279fdaeca9e1e423686194e233eccec62a742a55950d77856a989e210156",
+  "integralError": 6.772360450213455e-15,
+  "climate": 3647,
+  "seas": 89,
+  "checks": [
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   }
+  ],
+  "regions": 2768,
+  "land": 8454,
+  "n": 671,
+  "areaM2": 15565932370.29383,
+  "positive": 25847,
+  "exposed": 22033,
+  "noDry": 96,
+  "noDemand": 238,
+  "noDroughtExposure": 381,
+  "overlap": 6203317,
+  "onlyInitialOrUnknown": 28864
+ },
+ {
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "version": "lab-spherical-environment-1",
+  "certificate": {
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "access": "a8fe4a08bd95200a983c9d9afda7930679f9269f15f40ccf239c92c327a0f4e2",
+   "seed": 1168653571,
+   "ground": "2b211e4d8e9b7137849cc57951c98cbc70ff8cc9bef69257b31cc9e0c876b1ab",
+   "kinship": "8f8319ab28ccbf4e4a9c871f24675c957e07276e108ffda8b0f694e5171a7ab9",
+   "stone": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+   "ledger": "d84dd8ffeec09dd58917d835010dd564d53c236391948be5cc0158f4fbbba866",
+   "source": "lab-layer-crossing-2",
+   "mode": "sill-2-16-1",
+   "steps": 758,
+   "seas": "e73217bff39af0fcdf2f7d40705da3e8c64f928e7655f9728d8a8af2522ac181",
+   "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+   "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2"
+  },
+  "input": "00732ad0fd8e848138be0e711dbf021abc549ad06bdcf065f9f8333372e22ab2",
+  "support": "bf204ce06673c2645b716a4d8c2c5a5ee7a27b5620f1e8d9652112d8fcaacba2",
+  "coordinates": "8c0f3a9c84c63946652d02bebd2cd783f2d007df76c478af5f4b2abc201fc9e3",
+  "local": "0d552ae8f0dc8c682c45673fa353f87dde79556d1b921d9ddbe4bcc8f7a0a154",
+  "integralError": 5.689893001203927e-15,
+  "climate": 2878,
+  "seas": 8,
+  "checks": [
+   {
+    "components": 11,
+    "largest": 21665,
+    "parentCells": 21677,
+    "traversable": 231908,
+    "mixedEdges": 464417
+   },
+   {
+    "components": 9,
+    "largest": 21617,
+    "parentCells": 21627,
+    "traversable": 253971,
+    "mixedEdges": 509237
+   },
+   {
+    "components": 9,
+    "largest": 21617,
+    "parentCells": 21627,
+    "traversable": 253971,
+    "mixedEdges": 509237
+   },
+   {
+    "components": 11,
+    "largest": 21665,
+    "parentCells": 21677,
+    "traversable": 231908,
+    "mixedEdges": 464417
+   }
+  ],
+  "regions": 2402,
+  "land": 7186,
+  "n": 758,
+  "areaM2": 15565932370.29383,
+  "positive": 21010,
+  "exposed": 17555,
+  "noDry": 87,
+  "noDemand": 336,
+  "noDroughtExposure": 495,
+  "overlap": 6253744,
+  "onlyInitialOrUnknown": 24834
+ },
+ {
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "version": "lab-spherical-environment-1",
+  "certificate": {
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "access": "1c25489f2a0862bc81568ab4eab013075b7d0b6dae47460593e5caa853a76eb4",
+   "seed": 2027808484,
+   "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+   "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+   "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "ledger": "26e23f1c697b527736c4d4db5d3f0dae5e962280b5b65c2c52ad17d103e42f56",
+   "source": "lab-layer-crossing-2",
+   "mode": "sill-2-16-2-ticks",
+   "steps": 1342,
+   "seas": "6296f6aa58d8f8e181dfc7e70d3c4e767766dc07b40027b72145bdc9cd18bd06",
+   "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+   "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+  },
+  "input": "022c979cd079598e3b823dd4df05babe78007a45586954becca87c9d963d89c6",
+  "support": "28b1294c5f28b906d04bb2cf796b5b1002d95172697afe0a2a7794044654266d",
+  "coordinates": "ec2f75c13a602a2fff168c189e06d43de1606543f74ba1f490a29d81dfaf7227",
+  "local": "71545416dd7f05d72f3f92c24554fb4571f8abedacc466b40844e7570aa4e107",
+  "integralError": 6.439293542825908e-15,
+  "climate": 3638,
+  "seas": 89,
+  "checks": [
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   }
+  ],
+  "regions": 2768,
+  "land": 8454,
+  "n": 1342,
+  "areaM2": 15565932370.29383,
+  "positive": 25841,
+  "exposed": 22025,
+  "noDry": 96,
+  "noDemand": 240,
+  "noDroughtExposure": 383,
+  "overlap": 12439242,
+  "onlyInitialOrUnknown": 22423
+ },
+ {
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "version": "lab-spherical-environment-1",
+  "certificate": {
+   "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "access": "da075a667a377da79d7eb7f3a17c8581101556255afe4e37e5d92ee37e7d83c0",
+   "seed": 2027808484,
+   "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+   "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+   "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "ledger": "760239ed0a2722939033b7d4a4662b2522da31beff74351bbd422086de9e3378",
+   "source": "lab-layer-crossing-1",
+   "mode": "layer-2-16-1",
+   "steps": 671,
+   "seas": "a9f3ea45d0dca2189980dcb526b097bdb6afff37d7e477bc41fcb06e2e398b4c",
+   "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+   "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+  },
+  "input": "4c5f48c2cb5d4fca11d710003fd6f57f1c939e0284c8be630c09a9ecee56439c",
+  "support": "805433bc799f554e9b9d573d08d1885b8182c347b00c36a037ee4ed0c2134946",
+  "coordinates": "acda84323d68e97198428e58d426a317b98fa920348a7c2fae4e4b8d5bc06ff3",
+  "local": "88794a79974bb308b80a755933165845268d0f5092ec6d0c466cd62999457a3f",
+  "integralError": 7.077671781985373e-15,
+  "climate": 3597,
+  "seas": 89,
+  "checks": [
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20164,
+    "parentCells": 20313,
+    "traversable": 226008,
+    "mixedEdges": 450346
+   },
+   {
+    "components": 84,
+    "largest": 20701,
+    "parentCells": 20806,
+    "traversable": 218248,
+    "mixedEdges": 435223
+   }
+  ],
+  "regions": 2768,
+  "land": 8454,
+  "n": 671,
+  "areaM2": 15565932370.29383,
+  "positive": 25605,
+  "exposed": 21785,
+  "noDry": 96,
+  "noDemand": 295,
+  "noDroughtExposure": 438,
+  "overlap": 6207071,
+  "onlyInitialOrUnknown": 23755
+ },
+ {
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "version": "lab-spherical-environment-1",
+  "certificate": {
+   "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "access": "e21b69442268c9f01e87b1dcaa43172e772432b055b639ba61ffc2e4353d979d",
+   "seed": 1168653571,
+   "ground": "2b211e4d8e9b7137849cc57951c98cbc70ff8cc9bef69257b31cc9e0c876b1ab",
+   "kinship": "8f8319ab28ccbf4e4a9c871f24675c957e07276e108ffda8b0f694e5171a7ab9",
+   "stone": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+   "ledger": "f98a49b02552f3b97d9b87ee4bd771c2cb13e8714ee7a5233090805499aba41c",
+   "source": "lab-layer-crossing-1",
+   "mode": "layer-2-16-1",
+   "steps": 758,
+   "seas": "e73217bff39af0fcdf2f7d40705da3e8c64f928e7655f9728d8a8af2522ac181",
+   "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+   "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2"
+  },
+  "input": "2825a875c3a52276d6c8b2dd308542bc4c5b9882493b6fb6c2be2a691667f568",
+  "support": "e6dd227e388cc5a1d086790f1189211da373fc70701ddc135af489be74b7a2b0",
+  "coordinates": "0f1d886cc1462451b8670d176fde2dfd943b71bc0de72b953d4a752e0925bee0",
+  "local": "12ddecd2292b293f874f3a5e1fddbaaab918f51004c66bd24fdefbbd9d500267",
+  "integralError": 5.745404152435185e-15,
+  "climate": 2829,
+  "seas": 8,
+  "checks": [
+   {
+    "components": 11,
+    "largest": 21665,
+    "parentCells": 21677,
+    "traversable": 231908,
+    "mixedEdges": 464417
+   },
+   {
+    "components": 9,
+    "largest": 21617,
+    "parentCells": 21627,
+    "traversable": 253971,
+    "mixedEdges": 509237
+   },
+   {
+    "components": 9,
+    "largest": 21617,
+    "parentCells": 21627,
+    "traversable": 253971,
+    "mixedEdges": 509237
+   },
+   {
+    "components": 11,
+    "largest": 21665,
+    "parentCells": 21677,
+    "traversable": 231908,
+    "mixedEdges": 464417
+   }
+  ],
+  "regions": 2402,
+  "land": 7186,
+  "n": 758,
+  "areaM2": 15565932370.29383,
+  "positive": 20829,
+  "exposed": 17376,
+  "noDry": 87,
+  "noDemand": 373,
+  "noDroughtExposure": 532,
+  "overlap": 6253067,
+  "onlyInitialOrUnknown": 24917
+ }
+]

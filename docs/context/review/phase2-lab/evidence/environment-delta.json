@@ -1,0 +1,2507 @@
+[
+ {
+  "seed": 2027808484,
+  "initial": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "final": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "fromHash": "1267b03bba433c208138cd28754a13e87507755577f87c789acf714a49126679",
+  "toHash": "d1b4ad30a86edf7b2f9d7800d689d97ef0d329e58de0c6be8d3d97981464a769",
+  "source": {
+   "rain": {
+    "count": 8454,
+    "changed": 8454,
+    "increase": 3029,
+    "initial": 917.8523173650597,
+    "final": 811.1672603168394,
+    "meanAbs": 133.4460354930004,
+    "maximum": 10131.8617618045,
+    "at": 7715,
+    "before": 23971.34987486092,
+    "after": 13839.48811305642
+   },
+   "renewed": {
+    "count": 8454,
+    "changed": 479,
+    "increase": 115,
+    "initial": 212.95288220604397,
+    "final": 212.80119076957902,
+    "meanAbs": 0.3712402386616167,
+    "maximum": 87.45156482861404,
+    "at": 25870,
+    "before": 359.4634873323398,
+    "after": 272.01192250372577
+   }
+  },
+  "land": 8454,
+  "sea": 24314,
+  "changedMembers": {
+   "climate": 21301,
+   "rock": 0,
+   "drainage": 0,
+   "sea": 0,
+   "body": 0
+  },
+  "dry": {
+   "both": 7379,
+   "lost": 0,
+   "gained": 0
+  },
+  "groups": {
+   "climate": {
+    "coldPressure": {
+     "count": 8454,
+     "changed": 1415,
+     "increase": 1053,
+     "initial": 0.16662543304944402,
+     "final": 0.1666172435533475,
+     "meanAbs": 0.0028313830139578906,
+     "maximum": 0.20870999999999995,
+     "at": 31183,
+     "before": 0.965818,
+     "after": 0.757108
+    },
+    "heatPressure": {
+     "count": 8454,
+     "changed": 522,
+     "increase": 259,
+     "initial": 0.10535347137449728,
+     "final": 0.10531279761059852,
+     "meanAbs": 0.001131437426070499,
+     "maximum": 0.1823,
+     "at": 20421,
+     "before": 0.188287,
+     "after": 0.370587
+    },
+    "humidityPressure": {
+     "count": 8454,
+     "changed": 7996,
+     "increase": 4241,
+     "initial": 0.5124985237757275,
+     "final": 0.5107617547906316,
+     "meanAbs": 0.011384129524485451,
+     "maximum": 0.435503,
+     "at": 2109,
+     "before": 0.141042,
+     "after": 0.576545
+    },
+    "climateExposurePressure": {
+     "count": 8454,
+     "changed": 7965,
+     "increase": 4576,
+     "initial": 0.35293677194227585,
+     "final": 0.35336774473621957,
+     "meanAbs": 0.004448748048261178,
+     "maximum": 0.18149099999999999,
+     "at": 27302,
+     "before": 0.389352,
+     "after": 0.207861
+    }
+   },
+   "season": {
+    "seasonalityStrength": {
+     "count": 8454,
+     "changed": 4818,
+     "increase": 2483,
+     "initial": 0.11584948237520701,
+     "final": 0.11528360231842913,
+     "meanAbs": 0.002843515732197776,
+     "maximum": 0.12574400000000002,
+     "at": 3719,
+     "before": 0.185537,
+     "after": 0.059793
+    },
+    "annualSwingStrength": {
+     "count": 8454,
+     "changed": 4358,
+     "increase": 2435,
+     "initial": 0.10492707392950082,
+     "final": 0.10460315330021293,
+     "meanAbs": 0.002342189614383724,
+     "maximum": 0.137325,
+     "at": 3719,
+     "before": 0.137325,
+     "after": 0.0
+    },
+    "environmentalCycleClarity": {
+     "count": 8454,
+     "changed": 7989,
+     "increase": 3553,
+     "initial": 0.21990892417790395,
+     "final": 0.22033892193044713,
+     "meanAbs": 0.00352092157558552,
+     "maximum": 0.12571800000000002,
+     "at": 4853,
+     "before": 0.318815,
+     "after": 0.193097
+    }
+   },
+   "terrain": {
+    "terrainHarshness": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.09379366004258341,
+     "final": 0.09379366004258341,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.176045,
+     "after": 0.176045
+    },
+    "slopeBurden": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.21440366796782587,
+     "final": 0.21440366796782587,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.220581,
+     "after": 0.220581
+    },
+    "fragmentationBurden": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.09196046214809558,
+     "final": 0.09196046214809558,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.115575,
+     "after": 0.115575
+    },
+    "mobilityTerrainPenalty": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.014086760586704517,
+     "final": 0.014086760586704517,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.01193,
+     "after": 0.01193
+    }
+   },
+   "historical": {
+    "waterReliabilityInverse": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.8570793420865862,
+     "final": 0.8570793420865862,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 1.0,
+     "after": 1.0
+    },
+    "waterStress": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.6949668574639224,
+     "final": 0.6949668574639224,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.842898,
+     "after": 0.842898
+    },
+    "droughtPressure": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.7641071238466998,
+     "final": 0.7641071238466998,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.865094,
+     "after": 0.865094
+    },
+    "floodInstability": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.001844771705701443,
+     "final": 0.001844771705701443,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "count": 8454,
+     "changed": 649,
+     "increase": 511,
+     "initial": 0.19544694203927138,
+     "final": 0.19571540063875087,
+     "meanAbs": 0.00040610799621480955,
+     "maximum": 0.18565200000000004,
+     "at": 2645,
+     "before": 0.555738,
+     "after": 0.74139
+    },
+    "waterStress": {
+     "count": 8454,
+     "changed": 5656,
+     "increase": 3071,
+     "initial": 0.3794588875088715,
+     "final": 0.3868880529926662,
+     "meanAbs": 0.01701111249112846,
+     "maximum": 0.992106,
+     "at": 7943,
+     "before": 0.0,
+     "after": 0.992106
+    },
+    "droughtPressure": {
+     "count": 8454,
+     "changed": 5286,
+     "increase": 2896,
+     "initial": 0.3082875359593092,
+     "final": 0.3148997459190915,
+     "meanAbs": 0.013816374615566595,
+     "maximum": 0.998836,
+     "at": 7944,
+     "before": 0.0,
+     "after": 0.998836
+    },
+    "floodInstability": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "food": {
+    "foodStress": {
+     "count": 8454,
+     "changed": 5646,
+     "increase": 3093,
+     "initial": 0.067880160397445,
+     "final": 0.06961659392003786,
+     "meanAbs": 0.0054680091081145046,
+     "maximum": 0.222388,
+     "at": 7943,
+     "before": 0.0,
+     "after": 0.222388
+    },
+    "foodReliabilityInverse": {
+     "count": 8454,
+     "changed": 4503,
+     "increase": 2714,
+     "initial": 0.030076701324816657,
+     "final": 0.031407842323160635,
+     "meanAbs": 0.003598140052046368,
+     "maximum": 0.152276,
+     "at": 18933,
+     "before": 0.0,
+     "after": 0.152276
+    },
+    "fertilitySupportInverse": {
+     "count": 8454,
+     "changed": 6136,
+     "increase": 3558,
+     "initial": 0.06199591625266146,
+     "final": 0.06337162159924296,
+     "meanAbs": 0.0044755969955050864,
+     "maximum": 0.193777,
+     "at": 7943,
+     "before": 0.0,
+     "after": 0.193777
+    },
+    "scarcityBaseline": {
+     "count": 8454,
+     "changed": 4329,
+     "increase": 2452,
+     "initial": 0.0468074019399101,
+     "final": 0.04866068417317246,
+     "meanAbs": 0.004979402886207712,
+     "maximum": 0.230794,
+     "at": 20420,
+     "before": 0.0,
+     "after": 0.230794
+    }
+   },
+   "scarcity": {
+    "scarcityCadence": {
+     "count": 8454,
+     "changed": 4896,
+     "increase": 2904,
+     "initial": 0.08144109179086823,
+     "final": 0.08296892630707356,
+     "meanAbs": 0.004832936952921693,
+     "maximum": 0.232816,
+     "at": 4894,
+     "before": 0.017516,
+     "after": 0.250332
+    },
+    "deficitPersistence": {
+     "count": 8454,
+     "changed": 7013,
+     "increase": 3803,
+     "initial": 0.20376431689141236,
+     "final": 0.2086090623373551,
+     "meanAbs": 0.013887725100544123,
+     "maximum": 0.624689,
+     "at": 7943,
+     "before": 0.0,
+     "after": 0.624689
+    },
+    "shortageRecurrence": {
+     "count": 8454,
+     "changed": 5669,
+     "increase": 3254,
+     "initial": 0.09589839945587889,
+     "final": 0.09794757937071208,
+     "meanAbs": 0.0062780280340667145,
+     "maximum": 0.253794,
+     "at": 28439,
+     "before": 0.012086,
+     "after": 0.26588
+    }
+   },
+   "local": {
+    "coldSignal": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.16611706068133428,
+     "final": 0.16611706068133428,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.342455,
+     "after": 0.342455
+    },
+    "heatSignal": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.10922379240596168,
+     "final": 0.10922379240596168,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "humiditySignal": {
+     "count": 8454,
+     "changed": 7120,
+     "increase": 3810,
+     "initial": 0.41550483546250294,
+     "final": 0.4144444053702389,
+     "meanAbs": 0.011931662881476223,
+     "maximum": 0.439632,
+     "at": 2271,
+     "before": 0.0,
+     "after": 0.439632
+    },
+    "drynessSignal": {
+     "count": 8454,
+     "changed": 7286,
+     "increase": 3409,
+     "initial": 0.26081921764845045,
+     "final": 0.2612278406671399,
+     "meanAbs": 0.004705085048497752,
+     "maximum": 0.15700799999999998,
+     "at": 2271,
+     "before": 0.412757,
+     "after": 0.255749
+    },
+    "climateExposureSignal": {
+     "count": 8454,
+     "changed": 7189,
+     "increase": 3850,
+     "initial": 0.31391649160160867,
+     "final": 0.313862583983913,
+     "meanAbs": 0.0009514084457061749,
+     "maximum": 0.036134,
+     "at": 2271,
+     "before": 0.255366,
+     "after": 0.2915
+    },
+    "seasonalityStrength": {
+     "count": 8454,
+     "changed": 4985,
+     "increase": 3371,
+     "initial": 0.1236616070499172,
+     "final": 0.1237428756801514,
+     "meanAbs": 0.0002083646794416843,
+     "maximum": 0.005278999999999978,
+     "at": 4172,
+     "before": 0.327463,
+     "after": 0.322184
+    },
+    "annualSwingStrength": {
+     "count": 8454,
+     "changed": 4637,
+     "increase": 3173,
+     "initial": 0.11443523562810504,
+     "final": 0.11448750863496569,
+     "meanAbs": 0.0001308597113792288,
+     "maximum": 0.003697000000000006,
+     "at": 30546,
+     "before": 0.321189,
+     "after": 0.324886
+    },
+    "environmentalCycleClarity": {
+     "count": 8454,
+     "changed": 5538,
+     "increase": 3656,
+     "initial": 0.13415424260704992,
+     "final": 0.13772643127513604,
+     "meanAbs": 0.008927028034066711,
+     "maximum": 0.17067100000000002,
+     "at": 26721,
+     "before": 0.098655,
+     "after": 0.269326
+    }
+   },
+   "timing": {
+    "cadence": {
+     "count": 7379,
+     "changed": 2145,
+     "increase": 1456,
+     "initial": 0.04857152188643448,
+     "final": 0.05078281704838054,
+     "meanAbs": 0.0076601164114378645,
+     "maximum": 0.326379,
+     "at": 2554,
+     "before": 0.0,
+     "after": 0.326379
+    },
+    "persistence": {
+     "count": 7379,
+     "changed": 3652,
+     "increase": 2389,
+     "initial": 0.16320441170890365,
+     "final": 0.16610957392600623,
+     "meanAbs": 0.013024293264670011,
+     "maximum": 0.491138,
+     "at": 24374,
+     "before": 0.491138,
+     "after": 0.0
+    },
+    "recurrence": {
+     "count": 7379,
+     "changed": 1589,
+     "increase": 934,
+     "initial": 0.04379919691015042,
+     "final": 0.044954291367393956,
+     "meanAbs": 0.006518113023444912,
+     "maximum": 0.49129,
+     "at": 26636,
+     "before": 0.0,
+     "after": 0.49129
+    }
+   }
+  },
+  "climateMembership": {
+   "land": {
+    "coldPressure": [
+     5858,
+     0,
+     1181,
+     0,
+     0,
+     0,
+     1415,
+     0
+    ],
+    "heatPressure": [
+     5858,
+     0,
+     2074,
+     0,
+     0,
+     0,
+     522,
+     0
+    ],
+    "humidityPressure": [
+     457,
+     1,
+     0,
+     0,
+     679,
+     4721,
+     198,
+     2398
+    ],
+    "climateExposurePressure": [
+     484,
+     5,
+     0,
+     0,
+     599,
+     4770,
+     182,
+     2414
+    ],
+    "seasonalityStrength": [
+     2599,
+     429,
+     465,
+     143,
+     198,
+     2632,
+     207,
+     1781
+    ],
+    "annualSwingStrength": [
+     2756,
+     477,
+     594,
+     269,
+     249,
+     2376,
+     218,
+     1515
+    ],
+    "environmentalCycleClarity": [
+     292,
+     173,
+     0,
+     0,
+     2107,
+     3286,
+     517,
+     2079
+    ]
+   },
+   "sea": {
+    "coldPressure": [
+     5609,
+     0,
+     15605,
+     0,
+     0,
+     0,
+     3100,
+     0
+    ],
+    "heatPressure": [
+     5609,
+     0,
+     12554,
+     0,
+     0,
+     0,
+     6151,
+     0
+    ],
+    "humidityPressure": [
+     1,
+     0,
+     551,
+     455,
+     286,
+     5322,
+     1300,
+     16399
+    ],
+    "climateExposurePressure": [
+     1,
+     40,
+     0,
+     0,
+     1094,
+     4474,
+     1720,
+     16985
+    ],
+    "seasonalityStrength": [
+     3017,
+     400,
+     7051,
+     283,
+     888,
+     1304,
+     5718,
+     5653
+    ],
+    "annualSwingStrength": [
+     2013,
+     932,
+     479,
+     301,
+     1061,
+     1603,
+     11080,
+     6845
+    ],
+    "environmentalCycleClarity": [
+     0,
+     2,
+     0,
+     0,
+     1519,
+     4088,
+     11177,
+     7528
+    ]
+   }
+  },
+  "marine": {
+   "climate": {
+    "coldPressure": {
+     "count": 24314,
+     "changed": 3100,
+     "increase": 2373,
+     "initial": 0.039738448877190094,
+     "final": 0.03971561409064736,
+     "meanAbs": 0.001274361478983302,
+     "maximum": 0.202991,
+     "at": 241,
+     "before": 0.202991,
+     "after": 0.0
+    },
+    "heatPressure": {
+     "count": 24314,
+     "changed": 6151,
+     "increase": 3212,
+     "initial": 0.5256180872336925,
+     "final": 0.5256668218310439,
+     "meanAbs": 0.0009408597104548815,
+     "maximum": 0.175206,
+     "at": 31747,
+     "before": 0.175206,
+     "after": 0.0
+    },
+    "humidityPressure": {
+     "count": 24314,
+     "changed": 23307,
+     "increase": 19002,
+     "initial": 0.453122553590524,
+     "final": 0.4558565103643991,
+     "meanAbs": 0.006924875257053571,
+     "maximum": 0.354497,
+     "at": 2202,
+     "before": 0.0,
+     "after": 0.354497
+    },
+    "climateExposurePressure": {
+     "count": 24314,
+     "changed": 24273,
+     "increase": 18177,
+     "initial": 0.5176471275808177,
+     "final": 0.5177775220860409,
+     "meanAbs": 0.00115492514600641,
+     "maximum": 0.11980599999999997,
+     "at": 4137,
+     "before": 0.205106,
+     "after": 0.324912
+    }
+   },
+   "season": {
+    "seasonalityStrength": {
+     "count": 24314,
+     "changed": 13563,
+     "increase": 6964,
+     "initial": 0.17936568051328453,
+     "final": 0.17935872842806616,
+     "meanAbs": 0.0008942803734473993,
+     "maximum": 0.118251,
+     "at": 30661,
+     "before": 0.538883,
+     "after": 0.657134
+    },
+    "annualSwingStrength": {
+     "count": 24314,
+     "changed": 20589,
+     "increase": 7992,
+     "initial": 0.1699739311919059,
+     "final": 0.16996372123056674,
+     "meanAbs": 0.000861501974171262,
+     "maximum": 0.12232900000000002,
+     "at": 30661,
+     "before": 0.418083,
+     "after": 0.540412
+    },
+    "environmentalCycleClarity": {
+     "count": 24314,
+     "changed": 24312,
+     "increase": 5748,
+     "initial": 0.306040853705684,
+     "final": 0.30565492341860656,
+     "meanAbs": 0.001368636875873981,
+     "maximum": 0.09939799999999999,
+     "at": 30661,
+     "before": 0.639151,
+     "after": 0.738549
+    }
+   },
+   "food": {
+    "foodStress": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "foodReliabilityInverse": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "fertilitySupportInverse": {
+     "count": 24314,
+     "changed": 8978,
+     "increase": 8346,
+     "initial": 0.00992242391214938,
+     "final": 0.009933729415151762,
+     "meanAbs": 7.629110800361954e-05,
+     "maximum": 0.018654000000000004,
+     "at": 11512,
+     "before": 0.020599,
+     "after": 0.039253
+    },
+    "scarcityBaseline": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "scarcity": {
+    "scarcityCadence": {
+     "count": 24314,
+     "changed": 10118,
+     "increase": 5356,
+     "initial": 0.081892840092128,
+     "final": 0.081805393394752,
+     "meanAbs": 0.0008076521757012416,
+     "maximum": 0.09585499999999997,
+     "at": 30661,
+     "before": 0.316116,
+     "after": 0.411971
+    },
+    "deficitPersistence": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "shortageRecurrence": {
+     "count": 24314,
+     "changed": 10610,
+     "increase": 5865,
+     "initial": 0.07510197149790244,
+     "final": 0.07500506592909434,
+     "meanAbs": 0.0007684400756765669,
+     "maximum": 0.08928900000000001,
+     "at": 30661,
+     "before": 0.290593,
+     "after": 0.379882
+    }
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "initial": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "final": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "fromHash": "8798d3c61e55899d80478828252ee1c003800548b3a8d1ce1f2a548d82ab5f68",
+  "toHash": "36c828fed321332ece05348032a13873b3eda831c258d41b1b066fdbfdd2f0f2",
+  "source": {
+   "rain": {
+    "count": 7186,
+    "changed": 7186,
+    "increase": 2490,
+    "initial": 997.5685528589821,
+    "final": 806.8968505485025,
+    "meanAbs": 213.57122582451183,
+    "maximum": 12403.455659576088,
+    "at": 13782,
+    "before": 20836.037552076403,
+    "after": 8432.581892500315
+   },
+   "renewed": {
+    "count": 7186,
+    "changed": 194,
+    "increase": 77,
+    "initial": 207.80518701344667,
+    "final": 207.82286650897706,
+    "meanAbs": 0.13528944803990756,
+    "maximum": 79.43271767810029,
+    "at": 11443,
+    "before": 280.0923482849604,
+    "after": 359.5250659630607
+   }
+  },
+  "land": 7186,
+  "sea": 25582,
+  "changedMembers": {
+   "climate": 22154,
+   "rock": 0,
+   "drainage": 0,
+   "sea": 0,
+   "body": 0
+  },
+  "dry": {
+   "both": 6227,
+   "lost": 0,
+   "gained": 0
+  },
+  "groups": {
+   "climate": {
+    "coldPressure": {
+     "count": 7186,
+     "changed": 1247,
+     "increase": 658,
+     "initial": 0.20383667200111327,
+     "final": 0.20377377317005288,
+     "meanAbs": 0.00244467951572502,
+     "maximum": 0.268592,
+     "at": 1800,
+     "before": 0.268592,
+     "after": 0.0
+    },
+    "heatPressure": {
+     "count": 7186,
+     "changed": 659,
+     "increase": 457,
+     "initial": 0.09350108266072919,
+     "final": 0.09349323392708042,
+     "meanAbs": 0.0006797788755914279,
+     "maximum": 0.170174,
+     "at": 22357,
+     "before": 0.0,
+     "after": 0.170174
+    },
+    "humidityPressure": {
+     "count": 7186,
+     "changed": 6843,
+     "increase": 3224,
+     "initial": 0.5099866104926245,
+     "final": 0.5082049768995268,
+     "meanAbs": 0.008494481909268022,
+     "maximum": 0.30324799999999996,
+     "at": 1194,
+     "before": 0.45252,
+     "after": 0.149272
+    },
+    "climateExposurePressure": {
+     "count": 7186,
+     "changed": 6803,
+     "increase": 3449,
+     "initial": 0.36394830406345674,
+     "final": 0.36373354453103257,
+     "meanAbs": 0.003462775118285555,
+     "maximum": 0.17615999999999998,
+     "at": 29550,
+     "before": 0.205523,
+     "after": 0.381683
+    }
+   },
+   "season": {
+    "seasonalityStrength": {
+     "count": 7186,
+     "changed": 3395,
+     "increase": 1768,
+     "initial": 0.09870042694127469,
+     "final": 0.09838491956582245,
+     "meanAbs": 0.0014783264681324788,
+     "maximum": 0.16352500000000003,
+     "at": 164,
+     "before": 0.631148,
+     "after": 0.467623
+    },
+    "annualSwingStrength": {
+     "count": 7186,
+     "changed": 3066,
+     "increase": 1571,
+     "initial": 0.10024731630949067,
+     "final": 0.10001024826050656,
+     "meanAbs": 0.0012444966601725567,
+     "maximum": 0.161864,
+     "at": 164,
+     "before": 0.52076,
+     "after": 0.358896
+    },
+    "environmentalCycleClarity": {
+     "count": 7186,
+     "changed": 6827,
+     "increase": 3339,
+     "initial": 0.19770733871416646,
+     "final": 0.19787274158085164,
+     "meanAbs": 0.002600863762872253,
+     "maximum": 0.144575,
+     "at": 164,
+     "before": 0.718117,
+     "after": 0.573542
+    }
+   },
+   "terrain": {
+    "terrainHarshness": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.12000258530475924,
+     "final": 0.12000258530475924,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.186716,
+     "after": 0.186716
+    },
+    "slopeBurden": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.21710828485944894,
+     "final": 0.21710828485944894,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.235667,
+     "after": 0.235667
+    },
+    "fragmentationBurden": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.06192681937099916,
+     "final": 0.06192681937099916,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.114563,
+     "after": 0.114563
+    },
+    "mobilityTerrainPenalty": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.005021275674923463,
+     "final": 0.005021275674923463,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.044706,
+     "after": 0.044706
+    }
+   },
+   "historical": {
+    "waterReliabilityInverse": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.8776340393821319,
+     "final": 0.8776340393821319,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 1.0,
+     "after": 1.0
+    },
+    "waterStress": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.710940975786251,
+     "final": 0.710940975786251,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.872908,
+     "after": 0.872908
+    },
+    "droughtPressure": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.7789742438074032,
+     "final": 0.7789742438074032,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.843279,
+     "after": 0.843279
+    },
+    "floodInstability": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0008477567492346228,
+     "final": 0.0008477567492346228,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "count": 7186,
+     "changed": 225,
+     "increase": 168,
+     "initial": 0.2117185950459226,
+     "final": 0.21176635791817422,
+     "meanAbs": 0.00013886501530754257,
+     "maximum": 0.22806099999999996,
+     "at": 121,
+     "before": 0.370217,
+     "after": 0.598278
+    },
+    "waterStress": {
+     "count": 7186,
+     "changed": 4370,
+     "increase": 2189,
+     "initial": 0.363101323406624,
+     "final": 0.36992518021152243,
+     "meanAbs": 0.013951984831617035,
+     "maximum": 1.0,
+     "at": 18499,
+     "before": 0.0,
+     "after": 1.0
+    },
+    "droughtPressure": {
+     "count": 7186,
+     "changed": 3883,
+     "increase": 1993,
+     "initial": 0.2843083736431951,
+     "final": 0.29056619816309487,
+     "meanAbs": 0.010795615780684666,
+     "maximum": 1.0,
+     "at": 18499,
+     "before": 0.0,
+     "after": 1.0
+    },
+    "floodInstability": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "food": {
+    "foodStress": {
+     "count": 7186,
+     "changed": 4804,
+     "increase": 2473,
+     "initial": 0.06730252657946005,
+     "final": 0.06885812120790426,
+     "meanAbs": 0.004809608822710826,
+     "maximum": 0.234837,
+     "at": 18499,
+     "before": 0.0,
+     "after": 0.234837
+    },
+    "foodReliabilityInverse": {
+     "count": 7186,
+     "changed": 3648,
+     "increase": 1848,
+     "initial": 0.03100773851934317,
+     "final": 0.031944910937934876,
+     "meanAbs": 0.0028314128861675475,
+     "maximum": 0.163767,
+     "at": 30823,
+     "before": 0.163767,
+     "after": 0.0
+    },
+    "fertilitySupportInverse": {
+     "count": 7186,
+     "changed": 5190,
+     "increase": 2590,
+     "initial": 0.06437500821040912,
+     "final": 0.06551284274979124,
+     "meanAbs": 0.0038799511550236566,
+     "maximum": 0.196879,
+     "at": 18499,
+     "before": 0.0,
+     "after": 0.196879
+    },
+    "scarcityBaseline": {
+     "count": 7186,
+     "changed": 3075,
+     "increase": 1623,
+     "initial": 0.044134733648761484,
+     "final": 0.045232343584748126,
+     "meanAbs": 0.003363070553854718,
+     "maximum": 0.220869,
+     "at": 18499,
+     "before": 0.0,
+     "after": 0.220869
+    }
+   },
+   "scarcity": {
+    "scarcityCadence": {
+     "count": 7186,
+     "changed": 3929,
+     "increase": 2146,
+     "initial": 0.06978818369050932,
+     "final": 0.07101649415530197,
+     "meanAbs": 0.0035534654884497633,
+     "maximum": 0.220923,
+     "at": 26321,
+     "before": 0.037218,
+     "after": 0.258141
+    },
+    "deficitPersistence": {
+     "count": 7186,
+     "changed": 5751,
+     "increase": 3093,
+     "initial": 0.1935275581686613,
+     "final": 0.1979950915669357,
+     "meanAbs": 0.011868485249095463,
+     "maximum": 0.638953,
+     "at": 18499,
+     "before": 0.0,
+     "after": 0.638953
+    },
+    "shortageRecurrence": {
+     "count": 7186,
+     "changed": 4512,
+     "increase": 2396,
+     "initial": 0.08118971444475369,
+     "final": 0.08284432911216254,
+     "meanAbs": 0.004689439326468133,
+     "maximum": 0.26635000000000003,
+     "at": 26321,
+     "before": 0.02613,
+     "after": 0.29248
+    }
+   },
+   "local": {
+    "coldSignal": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.20384705510715279,
+     "final": 0.20384705510715279,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.513424,
+     "after": 0.513424
+    },
+    "heatSignal": {
+     "count": 7186,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.09895712760924016,
+     "final": 0.09895712760924016,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "humiditySignal": {
+     "count": 7186,
+     "changed": 5827,
+     "increase": 3134,
+     "initial": 0.4197712971054829,
+     "final": 0.41695845004174786,
+     "meanAbs": 0.009249130392429725,
+     "maximum": 0.33271199999999995,
+     "at": 19015,
+     "before": 0.633137,
+     "after": 0.300425
+    },
+    "drynessSignal": {
+     "count": 7186,
+     "changed": 6068,
+     "increase": 2846,
+     "initial": 0.2588307741441692,
+     "final": 0.25994989535207347,
+     "meanAbs": 0.003651047453381575,
+     "maximum": 0.142826,
+     "at": 19015,
+     "before": 0.168033,
+     "after": 0.310859
+    },
+    "climateExposureSignal": {
+     "count": 7186,
+     "changed": 5969,
+     "increase": 3222,
+     "initial": 0.3257551160590036,
+     "final": 0.3255616451433343,
+     "meanAbs": 0.0007060617868076815,
+     "maximum": 0.023655000000000093,
+     "at": 1194,
+     "before": 0.713134,
+     "after": 0.689479
+    },
+    "seasonalityStrength": {
+     "count": 7186,
+     "changed": 3717,
+     "increase": 2723,
+     "initial": 0.10958357486779849,
+     "final": 0.10965794990258838,
+     "meanAbs": 0.00015957041469524076,
+     "maximum": 0.005386000000000002,
+     "at": 26833,
+     "before": 0.278088,
+     "after": 0.272702
+    },
+    "annualSwingStrength": {
+     "count": 7186,
+     "changed": 3384,
+     "increase": 2514,
+     "initial": 0.1082736539103813,
+     "final": 0.10832466476482049,
+     "meanAbs": 0.00011011884219315323,
+     "maximum": 0.0038160000000000416,
+     "at": 26833,
+     "before": 0.293895,
+     "after": 0.290079
+    },
+    "environmentalCycleClarity": {
+     "count": 7186,
+     "changed": 4323,
+     "increase": 3061,
+     "initial": 0.1096276365154467,
+     "final": 0.11255843376008907,
+     "meanAbs": 0.006543154327859728,
+     "maximum": 0.158901,
+     "at": 26833,
+     "before": 0.314739,
+     "after": 0.155838
+    }
+   },
+   "timing": {
+    "cadence": {
+     "count": 6227,
+     "changed": 1248,
+     "increase": 682,
+     "initial": 0.031202288581981694,
+     "final": 0.03278199148867834,
+     "meanAbs": 0.004664406616348162,
+     "maximum": 0.520437,
+     "at": 30823,
+     "before": 0.520437,
+     "after": 0.0
+    },
+    "persistence": {
+     "count": 6227,
+     "changed": 2733,
+     "increase": 1455,
+     "initial": 0.15689475188694396,
+     "final": 0.15974150489802474,
+     "meanAbs": 0.00918446491087201,
+     "maximum": 0.49114,
+     "at": 18499,
+     "before": 0.0,
+     "after": 0.49114
+    },
+    "recurrence": {
+     "count": 6227,
+     "changed": 1007,
+     "increase": 472,
+     "initial": 0.028677824955837483,
+     "final": 0.030246557893046415,
+     "meanAbs": 0.00492904962261121,
+     "maximum": 0.639727,
+     "at": 30823,
+     "before": 0.639727,
+     "after": 0.0
+    }
+   }
+  },
+  "climateMembership": {
+   "land": {
+    "coldPressure": [
+     4868,
+     0,
+     1071,
+     0,
+     0,
+     0,
+     1247,
+     0
+    ],
+    "heatPressure": [
+     4868,
+     0,
+     1659,
+     0,
+     0,
+     0,
+     659,
+     0
+    ],
+    "humidityPressure": [
+     339,
+     2,
+     2,
+     0,
+     716,
+     3811,
+     302,
+     2014
+    ],
+    "climateExposurePressure": [
+     381,
+     2,
+     0,
+     0,
+     669,
+     3816,
+     167,
+     2151
+    ],
+    "seasonalityStrength": [
+     2493,
+     471,
+     767,
+     60,
+     134,
+     1770,
+     75,
+     1416
+    ],
+    "annualSwingStrength": [
+     2699,
+     493,
+     836,
+     92,
+     174,
+     1502,
+     93,
+     1297
+    ],
+    "environmentalCycleClarity": [
+     226,
+     133,
+     0,
+     0,
+     1932,
+     2577,
+     705,
+     1613
+    ]
+   },
+   "sea": {
+    "coldPressure": [
+     5746,
+     0,
+     16307,
+     0,
+     0,
+     0,
+     3529,
+     0
+    ],
+    "heatPressure": [
+     5746,
+     0,
+     12795,
+     0,
+     0,
+     0,
+     7041,
+     0
+    ],
+    "humidityPressure": [
+     7,
+     1,
+     605,
+     547,
+     386,
+     5352,
+     1399,
+     17285
+    ],
+    "climateExposurePressure": [
+     2,
+     1,
+     0,
+     0,
+     871,
+     4872,
+     2139,
+     17697
+    ],
+    "seasonalityStrength": [
+     2532,
+     665,
+     8357,
+     23,
+     845,
+     1704,
+     6224,
+     5232
+    ],
+    "annualSwingStrength": [
+     1897,
+     1373,
+     4826,
+     303,
+     943,
+     1533,
+     8649,
+     6058
+    ],
+    "environmentalCycleClarity": [
+     1,
+     0,
+     0,
+     0,
+     1110,
+     4635,
+     12052,
+     7784
+    ]
+   }
+  },
+  "marine": {
+   "climate": {
+    "coldPressure": {
+     "count": 25582,
+     "changed": 3529,
+     "increase": 3148,
+     "initial": 0.03961953303103745,
+     "final": 0.03961730306465484,
+     "meanAbs": 0.00037676237198029926,
+     "maximum": 0.201079,
+     "at": 32270,
+     "before": 0.201079,
+     "after": 0.0
+    },
+    "heatPressure": {
+     "count": 25582,
+     "changed": 7041,
+     "increase": 3289,
+     "initial": 0.5086238723321085,
+     "final": 0.5086295318974279,
+     "meanAbs": 0.0005499411695723588,
+     "maximum": 0.180764,
+     "at": 29679,
+     "before": 0.0,
+     "after": 0.180764
+    },
+    "humidityPressure": {
+     "count": 25582,
+     "changed": 24422,
+     "increase": 20704,
+     "initial": 0.45171543546243453,
+     "final": 0.454304258111172,
+     "meanAbs": 0.003840314635290432,
+     "maximum": 0.342894,
+     "at": 31196,
+     "before": 0.156331,
+     "after": 0.499225
+    },
+    "climateExposurePressure": {
+     "count": 25582,
+     "changed": 25579,
+     "increase": 20192,
+     "initial": 0.5088620702447032,
+     "final": 0.5090298441873191,
+     "meanAbs": 0.0006510631303260042,
+     "maximum": 0.12000999999999998,
+     "at": 32270,
+     "before": 0.326719,
+     "after": 0.206709
+    }
+   },
+   "season": {
+    "seasonalityStrength": {
+     "count": 25582,
+     "changed": 14005,
+     "increase": 7308,
+     "initial": 0.18399607509186147,
+     "final": 0.18398791138300363,
+     "meanAbs": 0.000356163708857783,
+     "maximum": 0.11827300000000007,
+     "at": 425,
+     "before": 0.538824,
+     "after": 0.657097
+    },
+    "annualSwingStrength": {
+     "count": 25582,
+     "changed": 17183,
+     "increase": 8957,
+     "initial": 0.17334529841294657,
+     "final": 0.17334830415917443,
+     "meanAbs": 0.0002890904151356445,
+     "maximum": 0.12234699999999998,
+     "at": 425,
+     "before": 0.418034,
+     "after": 0.540381
+    },
+    "environmentalCycleClarity": {
+     "count": 25582,
+     "changed": 25581,
+     "increase": 6414,
+     "initial": 0.31065278957861,
+     "final": 0.3103300755609413,
+     "meanAbs": 0.0005695292783988727,
+     "maximum": 0.09957299999999991,
+     "at": 425,
+     "before": 0.638592,
+     "after": 0.738165
+    }
+   },
+   "food": {
+    "foodStress": {
+     "count": 25582,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 25,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "foodReliabilityInverse": {
+     "count": 25582,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 25,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "fertilitySupportInverse": {
+     "count": 25582,
+     "changed": 9430,
+     "increase": 8423,
+     "initial": 0.009976032092877804,
+     "final": 0.009990644593855052,
+     "meanAbs": 3.080083652568182e-05,
+     "maximum": 0.025171,
+     "at": 20276,
+     "before": 0.035653,
+     "after": 0.010482
+    },
+    "scarcityBaseline": {
+     "count": 25582,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 25,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "scarcity": {
+    "scarcityCadence": {
+     "count": 25582,
+     "changed": 11882,
+     "increase": 5473,
+     "initial": 0.08191322054569619,
+     "final": 0.0818423060745837,
+     "meanAbs": 0.00027635306074583405,
+     "maximum": 0.09591099999999997,
+     "at": 425,
+     "before": 0.31596,
+     "after": 0.411871
+    },
+    "deficitPersistence": {
+     "count": 25582,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 25,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "shortageRecurrence": {
+     "count": 25582,
+     "changed": 11890,
+     "increase": 5471,
+     "initial": 0.07520978602142132,
+     "final": 0.07513347506058948,
+     "meanAbs": 0.00026027491986552995,
+     "maximum": 0.08934900000000001,
+     "at": 425,
+     "before": 0.290419,
+     "after": 0.379768
+    }
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "initial": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "final": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "fromHash": "d1b4ad30a86edf7b2f9d7800d689d97ef0d329e58de0c6be8d3d97981464a769",
+  "toHash": "d6015a226dcd7373e9d629beb8afd08d2fe71fd4f3d6993995e4d0922dfc1a2c",
+  "source": {
+   "rain": {
+    "count": 8454,
+    "changed": 8454,
+    "increase": 6638,
+    "initial": 811.1672603168394,
+    "final": 835.9584395949389,
+    "meanAbs": 33.33553219696558,
+    "maximum": 9090.611783947745,
+    "at": 18977,
+    "before": 5899.519368346647,
+    "after": 14990.13115229439
+   },
+   "renewed": {
+    "count": 8454,
+    "changed": 6526,
+    "increase": 6494,
+    "initial": 212.80119076957902,
+    "final": 213.33939312848315,
+    "meanAbs": 0.5594781894971509,
+    "maximum": 72.09388971684052,
+    "at": 4873,
+    "before": 171.28166915052162,
+    "after": 243.37555886736214
+   }
+  },
+  "land": 8454,
+  "sea": 24314,
+  "changedMembers": {
+   "climate": 19103,
+   "rock": 0,
+   "drainage": 0,
+   "sea": 0,
+   "body": 0
+  },
+  "dry": {
+   "both": 7379,
+   "lost": 0,
+   "gained": 0
+  },
+  "groups": {
+   "climate": {
+    "coldPressure": {
+     "count": 8454,
+     "changed": 92,
+     "increase": 46,
+     "initial": 0.1666172435533475,
+     "final": 0.16662554329311569,
+     "meanAbs": 0.0001496482138632599,
+     "maximum": 0.11748,
+     "at": 28810,
+     "before": 0.0,
+     "after": 0.11748
+    },
+    "heatPressure": {
+     "count": 8454,
+     "changed": 55,
+     "increase": 45,
+     "initial": 0.10531279761059852,
+     "final": 0.1053164651052756,
+     "meanAbs": 0.00011087473385379706,
+     "maximum": 0.10081099999999998,
+     "at": 19133,
+     "before": 0.36849,
+     "after": 0.267679
+    },
+    "humidityPressure": {
+     "count": 8454,
+     "changed": 8348,
+     "increase": 7736,
+     "initial": 0.5107617547906316,
+     "final": 0.5113418632599952,
+     "meanAbs": 0.0012877387035722758,
+     "maximum": 0.16375800000000001,
+     "at": 4423,
+     "before": 0.625472,
+     "after": 0.461714
+    },
+    "climateExposurePressure": {
+     "count": 8454,
+     "changed": 8343,
+     "increase": 7798,
+     "initial": 0.35336774473621957,
+     "final": 0.3534145501537734,
+     "meanAbs": 0.00035229039507924997,
+     "maximum": 0.13422699999999999,
+     "at": 19133,
+     "before": 0.436512,
+     "after": 0.302285
+    }
+   },
+   "season": {
+    "seasonalityStrength": {
+     "count": 8454,
+     "changed": 4016,
+     "increase": 317,
+     "initial": 0.11528360231842913,
+     "final": 0.11523893139342323,
+     "meanAbs": 0.000370045185710906,
+     "maximum": 0.130408,
+     "at": 26468,
+     "before": 0.0098,
+     "after": 0.140208
+    },
+    "annualSwingStrength": {
+     "count": 8454,
+     "changed": 2953,
+     "increase": 206,
+     "initial": 0.10460315330021293,
+     "final": 0.10454998450437664,
+     "meanAbs": 0.00029188254080908467,
+     "maximum": 0.097364,
+     "at": 24136,
+     "before": 0.097364,
+     "after": 0.0
+    },
+    "environmentalCycleClarity": {
+     "count": 8454,
+     "changed": 8348,
+     "increase": 691,
+     "initial": 0.22033892193044713,
+     "final": 0.2202348995741661,
+     "meanAbs": 0.00042471268038798396,
+     "maximum": 0.07751000000000002,
+     "at": 24136,
+     "before": 0.295333,
+     "after": 0.217823
+    }
+   },
+   "terrain": {
+    "terrainHarshness": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.09379366004258341,
+     "final": 0.09379366004258341,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.176045,
+     "after": 0.176045
+    },
+    "slopeBurden": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.21440366796782587,
+     "final": 0.21440366796782587,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.220581,
+     "after": 0.220581
+    },
+    "fragmentationBurden": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.09196046214809558,
+     "final": 0.09196046214809558,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.115575,
+     "after": 0.115575
+    },
+    "mobilityTerrainPenalty": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.014086760586704517,
+     "final": 0.014086760586704517,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.01193,
+     "after": 0.01193
+    }
+   },
+   "historical": {
+    "waterReliabilityInverse": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.8570793420865862,
+     "final": 0.8570793420865862,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 1.0,
+     "after": 1.0
+    },
+    "waterStress": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.6949668574639224,
+     "final": 0.6949668574639224,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.842898,
+     "after": 0.842898
+    },
+    "droughtPressure": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.7641071238466998,
+     "final": 0.7641071238466998,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.865094,
+     "after": 0.865094
+    },
+    "floodInstability": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.001844771705701443,
+     "final": 0.001844771705701443,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "count": 8454,
+     "changed": 3447,
+     "increase": 442,
+     "initial": 0.19571540063875087,
+     "final": 0.19508800697894488,
+     "meanAbs": 0.0006996153300212921,
+     "maximum": 0.213869,
+     "at": 30728,
+     "before": 0.388884,
+     "after": 0.175015
+    },
+    "waterStress": {
+     "count": 8454,
+     "changed": 5634,
+     "increase": 401,
+     "initial": 0.3868880529926662,
+     "final": 0.3837641059853324,
+     "meanAbs": 0.00416170357227348,
+     "maximum": 0.382189,
+     "at": 2644,
+     "before": 0.164513,
+     "after": 0.546702
+    },
+    "droughtPressure": {
+     "count": 8454,
+     "changed": 5223,
+     "increase": 945,
+     "initial": 0.3148997459190915,
+     "final": 0.31365317530163234,
+     "meanAbs": 0.0017400193991010165,
+     "maximum": 0.287355,
+     "at": 2644,
+     "before": 0.123737,
+     "after": 0.411092
+    },
+    "floodInstability": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "food": {
+    "foodStress": {
+     "count": 8454,
+     "changed": 5550,
+     "increase": 752,
+     "initial": 0.06961659392003786,
+     "final": 0.06904902365744027,
+     "meanAbs": 0.0008433871540099367,
+     "maximum": 0.112454,
+     "at": 23880,
+     "before": 0.112454,
+     "after": 0.0
+    },
+    "foodReliabilityInverse": {
+     "count": 8454,
+     "changed": 4388,
+     "increase": 521,
+     "initial": 0.031407842323160635,
+     "final": 0.031084429737402417,
+     "meanAbs": 0.00048337355098178385,
+     "maximum": 0.060885,
+     "at": 24900,
+     "before": 0.060885,
+     "after": 0.0
+    },
+    "fertilitySupportInverse": {
+     "count": 8454,
+     "changed": 6089,
+     "increase": 1559,
+     "initial": 0.06337162159924296,
+     "final": 0.06292642879110481,
+     "meanAbs": 0.0007098741424177911,
+     "maximum": 0.084433,
+     "at": 23880,
+     "before": 0.084433,
+     "after": 0.0
+    },
+    "scarcityBaseline": {
+     "count": 8454,
+     "changed": 4287,
+     "increase": 322,
+     "initial": 0.04866068417317246,
+     "final": 0.04810886787319612,
+     "meanAbs": 0.0007868189022947717,
+     "maximum": 0.095947,
+     "at": 23880,
+     "before": 0.095947,
+     "after": 0.0
+    }
+   },
+   "scarcity": {
+    "scarcityCadence": {
+     "count": 8454,
+     "changed": 4834,
+     "increase": 427,
+     "initial": 0.08296892630707356,
+     "final": 0.08258206541282234,
+     "meanAbs": 0.0006209846226638275,
+     "maximum": 0.144887,
+     "at": 24136,
+     "before": 0.144887,
+     "after": 0.0
+    },
+    "deficitPersistence": {
+     "count": 8454,
+     "changed": 6933,
+     "increase": 689,
+     "initial": 0.2086090623373551,
+     "final": 0.20694576567305417,
+     "meanAbs": 0.002371639224035956,
+     "maximum": 0.345937,
+     "at": 24136,
+     "before": 0.386914,
+     "after": 0.040977
+    },
+    "shortageRecurrence": {
+     "count": 8454,
+     "changed": 5621,
+     "increase": 446,
+     "initial": 0.09794757937071208,
+     "final": 0.09742863035249585,
+     "meanAbs": 0.0008001148568724853,
+     "maximum": 0.193085,
+     "at": 24136,
+     "before": 0.193085,
+     "after": 0.0
+    }
+   },
+   "local": {
+    "coldSignal": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.16611706068133428,
+     "final": 0.16611706068133428,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.342455,
+     "after": 0.342455
+    },
+    "heatSignal": {
+     "count": 8454,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.10922379240596168,
+     "final": 0.10922379240596168,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 0,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "humiditySignal": {
+     "count": 8454,
+     "changed": 8060,
+     "increase": 7516,
+     "initial": 0.4144444053702389,
+     "final": 0.41541427312514784,
+     "meanAbs": 0.001035070026023184,
+     "maximum": 0.02135999999999999,
+     "at": 18515,
+     "before": 0.37977,
+     "after": 0.35841
+    },
+    "drynessSignal": {
+     "count": 8454,
+     "changed": 8291,
+     "increase": 607,
+     "initial": 0.2612278406671399,
+     "final": 0.26082435356044475,
+     "meanAbs": 0.0004294679441684412,
+     "maximum": 0.008445000000000036,
+     "at": 18515,
+     "before": 0.280539,
+     "after": 0.288984
+    },
+    "climateExposureSignal": {
+     "count": 8454,
+     "changed": 8245,
+     "increase": 7553,
+     "initial": 0.313862583983913,
+     "final": 0.31393133534421575,
+     "meanAbs": 7.519186184054882e-05,
+     "maximum": 0.0018690000000000095,
+     "at": 8178,
+     "before": 0.12447,
+     "after": 0.126339
+    },
+    "seasonalityStrength": {
+     "count": 8454,
+     "changed": 4634,
+     "increase": 1883,
+     "initial": 0.1237428756801514,
+     "final": 0.12370710574875798,
+     "meanAbs": 5.7162644901821655e-05,
+     "maximum": 0.007296000000000025,
+     "at": 1342,
+     "before": 0.410183,
+     "after": 0.402887
+    },
+    "annualSwingStrength": {
+     "count": 8454,
+     "changed": 4200,
+     "increase": 1687,
+     "initial": 0.11448750863496569,
+     "final": 0.11446587698131064,
+     "meanAbs": 3.487603501301147e-05,
+     "maximum": 0.00710700000000003,
+     "at": 1342,
+     "before": 0.372501,
+     "after": 0.365394
+    },
+    "environmentalCycleClarity": {
+     "count": 8454,
+     "changed": 5453,
+     "increase": 2197,
+     "initial": 0.13772643127513604,
+     "final": 0.1362443220960492,
+     "meanAbs": 0.0024299880529926664,
+     "maximum": 0.15805000000000002,
+     "at": 26721,
+     "before": 0.269326,
+     "after": 0.111276
+    }
+   },
+   "timing": {
+    "cadence": {
+     "count": 7379,
+     "changed": 2202,
+     "increase": 363,
+     "initial": 0.05078281704838054,
+     "final": 0.049993276053665804,
+     "meanAbs": 0.0017005348963274156,
+     "maximum": 0.22917,
+     "at": 2569,
+     "before": 0.358559,
+     "after": 0.129389
+    },
+    "persistence": {
+     "count": 7379,
+     "changed": 3667,
+     "increase": 122,
+     "initial": 0.16610957392600623,
+     "final": 0.16480074915300177,
+     "meanAbs": 0.001939823011248138,
+     "maximum": 0.432806,
+     "at": 16585,
+     "before": 0.432806,
+     "after": 0.0
+    },
+    "recurrence": {
+     "count": 7379,
+     "changed": 1669,
+     "increase": 234,
+     "initial": 0.044954291367393956,
+     "final": 0.044525032524732354,
+     "meanAbs": 0.0012365620002710396,
+     "maximum": 0.363372,
+     "at": 23880,
+     "before": 0.363372,
+     "after": 0.0
+    }
+   }
+  },
+  "climateMembership": {
+   "land": {
+    "coldPressure": [
+     8164,
+     0,
+     198,
+     0,
+     0,
+     0,
+     92,
+     0
+    ],
+    "heatPressure": [
+     8164,
+     0,
+     235,
+     0,
+     0,
+     0,
+     55,
+     0
+    ],
+    "humidityPressure": [
+     104,
+     2,
+     0,
+     0,
+     289,
+     7769,
+     1,
+     289
+    ],
+    "climateExposurePressure": [
+     98,
+     13,
+     0,
+     0,
+     110,
+     7943,
+     1,
+     289
+    ],
+    "seasonalityStrength": [
+     3265,
+     1123,
+     50,
+     0,
+     483,
+     3293,
+     22,
+     218
+    ],
+    "annualSwingStrength": [
+     3751,
+     1571,
+     100,
+     79,
+     392,
+     2450,
+     11,
+     100
+    ],
+    "environmentalCycleClarity": [
+     8,
+     98,
+     0,
+     0,
+     2940,
+     5118,
+     53,
+     237
+    ]
+   },
+   "sea": {
+    "coldPressure": [
+     5501,
+     0,
+     16100,
+     0,
+     0,
+     0,
+     2713,
+     0
+    ],
+    "heatPressure": [
+     5501,
+     0,
+     11476,
+     0,
+     0,
+     0,
+     7337,
+     0
+    ],
+    "humidityPressure": [
+     46,
+     41,
+     559,
+     415,
+     234,
+     5180,
+     522,
+     17317
+    ],
+    "climateExposurePressure": [
+     3,
+     38,
+     0,
+     0,
+     80,
+     5380,
+     251,
+     18562
+    ],
+    "seasonalityStrength": [
+     1367,
+     490,
+     9035,
+     204,
+     1457,
+     2187,
+     4280,
+     5294
+    ],
+    "annualSwingStrength": [
+     803,
+     1064,
+     5273,
+     330,
+     1578,
+     2056,
+     6038,
+     7172
+    ],
+    "environmentalCycleClarity": [
+     0,
+     1,
+     0,
+     0,
+     1730,
+     3770,
+     10522,
+     8291
+    ]
+   }
+  },
+  "marine": {
+   "climate": {
+    "coldPressure": {
+     "count": 24314,
+     "changed": 2713,
+     "increase": 2702,
+     "initial": 0.03971561409064736,
+     "final": 0.03971689758986593,
+     "meanAbs": 3.83237229579681e-05,
+     "maximum": 0.08502400000000002,
+     "at": 27469,
+     "before": 0.108205,
+     "after": 0.193229
+    },
+    "heatPressure": {
+     "count": 24314,
+     "changed": 7337,
+     "increase": 2784,
+     "initial": 0.5256668218310439,
+     "final": 0.5256521230155466,
+     "meanAbs": 0.00033506987743686287,
+     "maximum": 0.150036,
+     "at": 25676,
+     "before": 0.150036,
+     "after": 0.0
+    },
+    "humidityPressure": {
+     "count": 24314,
+     "changed": 23253,
+     "increase": 11406,
+     "initial": 0.4558565103643991,
+     "final": 0.4566130282964548,
+     "meanAbs": 0.0014086767705848633,
+     "maximum": 0.28611499999999995,
+     "at": 8905,
+     "before": 0.234535,
+     "after": 0.52065
+    },
+    "climateExposurePressure": {
+     "count": 24314,
+     "changed": 24273,
+     "increase": 12175,
+     "initial": 0.5177775220860409,
+     "final": 0.5177995742781937,
+     "meanAbs": 0.0002458572427408125,
+     "maximum": 0.07172099999999998,
+     "at": 6628,
+     "before": 0.482073,
+     "after": 0.410352
+    }
+   },
+   "season": {
+    "seasonalityStrength": {
+     "count": 24314,
+     "changed": 13218,
+     "increase": 7276,
+     "initial": 0.17935872842806616,
+     "final": 0.17934672530229498,
+     "meanAbs": 0.00012993082174878363,
+     "maximum": 0.11819899999999994,
+     "at": 30661,
+     "before": 0.657134,
+     "after": 0.538935
+    },
+    "annualSwingStrength": {
+     "count": 24314,
+     "changed": 16844,
+     "increase": 8929,
+     "initial": 0.16996372123056674,
+     "final": 0.16995268166488445,
+     "meanAbs": 0.00010346022867483536,
+     "maximum": 0.12228499999999998,
+     "at": 30661,
+     "before": 0.540412,
+     "after": 0.418127
+    },
+    "environmentalCycleClarity": {
+     "count": 24314,
+     "changed": 24313,
+     "increase": 15485,
+     "initial": 0.30565492341860656,
+     "final": 0.3055518661265115,
+     "meanAbs": 0.0002694431603191591,
+     "maximum": 0.09889199999999998,
+     "at": 30661,
+     "before": 0.738549,
+     "after": 0.639657
+    }
+   },
+   "food": {
+    "foodStress": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "foodReliabilityInverse": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "fertilitySupportInverse": {
+     "count": 24314,
+     "changed": 8897,
+     "increase": 1558,
+     "initial": 0.009933729415151762,
+     "final": 0.009948579789421735,
+     "meanAbs": 3.1640289545118264e-05,
+     "maximum": 0.021486,
+     "at": 13783,
+     "before": 0.009815,
+     "after": 0.031301
+    },
+    "scarcityBaseline": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    }
+   },
+   "scarcity": {
+    "scarcityCadence": {
+     "count": 24314,
+     "changed": 10096,
+     "increase": 5536,
+     "initial": 0.081805393394752,
+     "final": 0.08178872382166652,
+     "meanAbs": 8.038076828164888e-05,
+     "maximum": 0.095715,
+     "at": 30661,
+     "before": 0.411971,
+     "after": 0.316256
+    },
+    "deficitPersistence": {
+     "count": 24314,
+     "changed": 0,
+     "increase": 0,
+     "initial": 0.0,
+     "final": 0.0,
+     "meanAbs": 0.0,
+     "maximum": 0.0,
+     "at": 10,
+     "before": 0.0,
+     "after": 0.0
+    },
+    "shortageRecurrence": {
+     "count": 24314,
+     "changed": 10564,
+     "increase": 5500,
+     "initial": 0.07500506592909434,
+     "final": 0.07498361581804722,
+     "meanAbs": 7.457037097968328e-05,
+     "maximum": 0.08913199999999999,
+     "at": 30661,
+     "before": 0.379882,
+     "after": 0.29075
+    }
+   }
+  }
+ }
+]

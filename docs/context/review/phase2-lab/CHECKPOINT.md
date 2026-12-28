@@ -237,3 +237,19 @@ node "$I/../streams-adoption/transition.cjs" | cmp - "$I/../streams-adoption/tra
 ```
 
 Дефекты. Разрыв между отдельным валидатором записи и движком устранён. Отдельно проверить поддержку окружающих полей в подготовленном входе. Далее сравнить физические адреса при изменении переноса пара и отделить действительную реакцию воды от переноса по границам районов. F8/F9 и Foundation Closure открыты.
+## От измеренных физических полей к нагрузке и ритму
+
+Основание `d327330`. [Перекрёстная проба](ENVIRONMENT.md) · [три страницы сравнений](environment.pdf) · [проверка входов](evidence/environment-domains.json). Страницы просмотрены. Пять сохранённых физических состояний из air-1, sill-2 и access-2, текущие часы, без расчёта географии и атмосферы. Общие функции водных полей, пересечений и экспозиции проверены в отдельной временной папке со сравнением 30 файлов. Краткая проверка журнала не требует исходных массивов. Воспроизведение измерений требует их в O.
+
+```bash
+python "$I/environment_check.py"
+python "$I/environment_join.py" "$O" | cmp - "$I/evidence/environments.json"
+python "$I/environment_scope.py" "$O" | cmp - "$I/evidence/environments-scope.json"
+node "$I/environment_domains.cjs" "$O" | cmp - "$I/evidence/environment-domains.json"
+python "$I/environment_contrast.py" "$O" | cmp - "$I/evidence/environment-delta.json"
+node "$I/environment_probe.cjs" "$O" | cmp - "$I/evidence/environment-probe.json"
+python "$I/environment_check.py" "$O"
+python "$I/environment_plot.py" "$O"
+```
+
+Дефекты. Отдельные каналы дошли до давления и ритма. Для строгого входа недостаёт погодного поля моря, шести структурных коллекций и подлинного отчёта. Локальная сходимость недостаточна. Следующая операция — проверить влажность над открытой водой при одинаковой температуре и причину её отклонения. Параллельно связать береговые измерения и доступность на тех же часах, проверить подготовленный носитель площадей. F8/F9, Foundation Closure и внешняя приёмка открыты.

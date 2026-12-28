@@ -67,6 +67,23 @@ def support(p,q,out,s):
     cert=CONFIRMED[s]
     assert fingerprint(receipt)==cert['access'] and receipt['fields']==content(access)
     assert m['streams']==data['streams'] and cert['origin']==data['physical']
+    output,summary=material(p,m,x,obs,clock,data,coord,cert,access)
+    raw=json.dumps(output,separators=(',',':'),allow_nan=False).encode()
+    (out/f'{s}-water.json').write_bytes(raw)
+    result=dict(seed=s,origin=cert['origin'],input=ARCHIVE[s]['input'],support=sha256(raw).hexdigest(),**summary)
+    print(s,result['regions'],result['noDry'],result['overlap'],file=sys.stderr,flush=True)
+    return result
+
+
+def material(p,m,x,obs,clock,data,coord,cert,access):
+    """Pure carrier. Both callers authenticate their own versioned physical sources."""
+    s=m['seed']
+    land=x['z']>0
+    n=m['steps']
+    assert np.array_equal(land,coord['drainage']>=0) and np.array_equal(land,coord['body']>=0)
+    assert np.array_equal(land,coord['sea']<0) and np.all(coord['rock']>=0) and np.all(coord['climate']>=0)
+    assert cert['origin']==data['physical'] and data['coordinates']==content(coord)
+    assert m['streams']==data['streams'] and cert['seed']==s
     wet=contact(p,land,clock,n,access)
     ids,inv,size=grouping(coord['drainage'][land],'drain_')
     if set(ids)!={r['riverBasinId'] for r in data['groups']['riverBasins']} or len(ids)!=len(data['water']):
@@ -114,19 +131,16 @@ def support(p,q,out,s):
         samples.append(dict(id=key,cells=int(size[j]),variation=float(flood[j]),**obj))
     # Independent reference per actual land address; no inheritance via all relief neighbours.
     pairs={k:coord[k].tolist() for k in ('rock','climate','drainage','body','sea')}
-    output=dict(version=VERSION,seed=s,physical=cert['origin'],coordinates=ARCHIVE[s]['coordinates'],
+    output=dict(version=VERSION,seed=s,physical=cert['origin'],coordinates=data['coordinates'],
                 activity=cert['access'],steps=n,dt=m['forcing']['seconds'],areaM2=p.area,mesh=pairs,rows=samples)
-    raw=json.dumps(output,separators=(',',':'),allow_nan=False).encode()
-    (out/f'{s}-water.json').write_bytes(raw)
-    result=dict(seed=s,origin=cert['origin'],input=ARCHIVE[s]['input'],support=sha256(raw).hexdigest(),
+    result=dict(
                 regions=len(ids),land=int(len(inv)),n=n,areaM2=p.area,positive=int(active[:,land].sum()),
                 exposed=int(exposed[:,land].sum()),noDry=int(np.sum(values['dry'].sum(1)==0)),
                 noDemand=int(np.sum(values['positive'].sum(1)==0)),noDroughtExposure=int(np.sum(values['exposed'].sum(1)==0)),
                 overlap=int((access['direct']+access['newLocal']-wet).sum()),
                 onlyInitialOrUnknown=int((access['local']-wet).sum()))
     assert result['overlap']>=0 and result['onlyInitialOrUnknown']>=0
-    print(s,len(ids),result['noDry'],result['overlap'],file=sys.stderr,flush=True)
-    return result
+    return output,result
 
 
 if __name__=='__main__':

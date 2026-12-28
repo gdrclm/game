@@ -19,7 +19,15 @@ def measure(p,q,out,s):
     m,x,obs,w,clock=snapshot(p,q,s,tick=True)
     inputs,coord=read_geometry(q,s)
     ref=next(r for r in read(E/'water-physical.json') if r['seed']==s)
+    assert ref['origin']==CONFIRMED[s]['origin']
+    return from_source(p,out,ref,m,x,obs,clock,coord)
+
+
+def from_source(p,out,ref,m,x,obs,clock,coord):
+    s=m['seed']
+    assert ref['seed']==s
     previous=(out/f'{s}-water.json').read_bytes()
+    assert json.loads(previous)['physical']==ref['origin']
     assert sha256(previous).hexdigest()==ref['support']
     earlier={int(r['id'].removeprefix('drain_')):r for r in json.loads(previous)['rows']}
     idx=np.flatnonzero(x['z']>0)
@@ -66,7 +74,7 @@ def measure(p,q,out,s):
     for j,(b,d) in enumerate(pairs):
         rows.append(dict(band=f'band_{b}',basin=f'drain_{d}',cells=int(count[j]),
                     **{k:[float(u[j]) for u in vals] for k,vals in outflux.items()}))
-    blob=json.dumps(dict(seed=s,origin=CONFIRMED[s]['origin'],support=ref['support'],
+    blob=json.dumps(dict(seed=s,origin=ref['origin'],support=ref['support'],
                     steps=n,records=rows),separators=(',',':'),allow_nan=False).encode()
     (out/f'{s}-intersections.json').write_bytes(blob)
     cross=np.bincount(which)>1

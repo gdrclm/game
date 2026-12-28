@@ -22,6 +22,12 @@ def measure(p,q,out,s):
     receipt=read(folder/f'{s}.json')
     cert=CONFIRMED[s]
     assert fingerprint(receipt)==cert['access'] and receipt['fields']==content(a)
+    return from_source(p,out,previous,cert,m,x,obs,clock,coord,a)
+
+
+def from_source(p,out,previous,cert,m,x,obs,clock,coord,a):
+    s=m['seed']
+    assert previous['seed']==cert['seed']==s and cert['origin']==previous['origin']
     n=m['steps']
     land=x['z']>0
     idx=np.flatnonzero(land)

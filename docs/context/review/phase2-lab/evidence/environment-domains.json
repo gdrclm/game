@@ -1,0 +1,987 @@
+[
+ {
+  "seed": 2027808484,
+  "mode": "sill-2-16-1",
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "input": "a97746c0d5114b1d5784a62b211538049f448e41f024388b76585e4af0f39719",
+  "areas": "13f477c0e0eb76cc804b948158e4fa364fae9011bf4d4bd5a2f008eb22872727",
+  "hash": "d1b4ad30a86edf7b2f9d7800d689d97ef0d329e58de0c6be8d3d97981464a769",
+  "ledger": "374a3d611f5ddcccbd87c366882777c7541eec859d5d172f2963dc42918fe198",
+  "fields": {
+   "climate": [
+    "coldPressure",
+    "heatPressure",
+    "humidityPressure",
+    "climateExposurePressure"
+   ],
+   "season": [
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "terrain": [
+    "terrainHarshness",
+    "slopeBurden",
+    "fragmentationBurden",
+    "mobilityTerrainPenalty"
+   ],
+   "historical": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "measured": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "food": [
+    "foodStress",
+    "foodReliabilityInverse",
+    "fertilitySupportInverse",
+    "scarcityBaseline"
+   ],
+   "scarcity": [
+    "scarcityCadence",
+    "deficitPersistence",
+    "shortageRecurrence"
+   ]
+  },
+  "sourceChange": {
+   "foodStress": {
+    "total": 3007,
+    "changed": 3007,
+    "mean": 0.1586366145660126,
+    "maximum": 0.344476
+   },
+   "foodReliabilityInverse": {
+    "total": 3007,
+    "changed": 3007,
+    "mean": 0.1687005167941469,
+    "maximum": 0.326221
+   },
+   "fertilitySupportInverse": {
+    "total": 3007,
+    "changed": 3007,
+    "mean": 0.09657670635184563,
+    "maximum": 0.226276
+   },
+   "scarcityBaseline": {
+    "total": 3007,
+    "changed": 3007,
+    "mean": 0.15332834519454602,
+    "maximum": 0.3247
+   },
+   "scarcityCadence": {
+    "total": 3007,
+    "changed": 3006,
+    "mean": 0.16357325640172932,
+    "maximum": 0.36357500000000004
+   },
+   "deficitPersistence": {
+    "total": 3007,
+    "changed": 3007,
+    "mean": 0.3827736521449959,
+    "maximum": 0.739693
+   },
+   "shortageRecurrence": {
+    "total": 3007,
+    "changed": 3007,
+    "mean": 0.18888095710009964,
+    "maximum": 0.391647
+   }
+  },
+  "change": {
+   "waterReliabilityInverse": {
+    "total": 2768,
+    "changed": 2761,
+    "mean": 0.5874179450867024,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.3887819454479783,
+    "maximum": 0.879017
+   },
+   "droughtPressure": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.4913594479768823,
+    "maximum": 0.865176
+   },
+   "floodInstability": {
+    "total": 2768,
+    "changed": 126,
+    "mean": 0.0007422424132947983,
+    "maximum": 0.134889
+   }
+  },
+  "physical": {
+   "exposed": 5803,
+   "marine": 640,
+   "bandsWithoutDryApproach": 13
+  },
+  "timing": {
+   "lake": 360,
+   "continuous": 2323,
+   "mixed": 684,
+   "sea": 640,
+   "missing": 361,
+   "all": "6d50775de6cebf145ba26121478c134c40760794d16077fb8a06c518660a2849",
+   "dry": "18f06141306bb19a8575a1462bb19b532772199a91382dddd7815b3392b41470"
+  },
+  "gate": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "coastalOpportunityMap",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "blockingField": "seaRegions[].stormPressure",
+   "incomplete": 89,
+   "accepted": [
+    "continents",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "block": {
+    "macro": false,
+    "macroErrors": 94,
+    "examples": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"chokepoints\".",
+     "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\".",
+     "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    ],
+    "intake": false,
+    "issues": 96,
+    "byCode": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 6,
+     "invalid_macro_record": 89
+    },
+    "first": {
+     "severity": "error",
+     "code": "missing_required_root_support",
+     "path": "macroGeographyPackage.validationReport",
+     "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+    },
+    "failure": {
+     "name": "Error",
+     "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+    },
+    "export": false,
+    "import": false,
+    "handoff": null
+   }
+  },
+  "unreadStorm": true
+ },
+ {
+  "seed": 1168653571,
+  "mode": "sill-2-16-1",
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "input": "00732ad0fd8e848138be0e711dbf021abc549ad06bdcf065f9f8333372e22ab2",
+  "areas": "0d609fad0fbdc13326dcac62bfc1b09ce77ea9640eaea643c5e6a8828526f9a4",
+  "hash": "36c828fed321332ece05348032a13873b3eda831c258d41b1b066fdbfdd2f0f2",
+  "ledger": "3508298f506dd3e82f4c3cd1150440633cdf73a2dbd572288d72f8249bda2417",
+  "fields": {
+   "climate": [
+    "coldPressure",
+    "heatPressure",
+    "humidityPressure",
+    "climateExposurePressure"
+   ],
+   "season": [
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "terrain": [
+    "terrainHarshness",
+    "slopeBurden",
+    "fragmentationBurden",
+    "mobilityTerrainPenalty"
+   ],
+   "historical": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "measured": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "food": [
+    "foodStress",
+    "foodReliabilityInverse",
+    "fertilitySupportInverse",
+    "scarcityBaseline"
+   ],
+   "scarcity": [
+    "scarcityCadence",
+    "deficitPersistence",
+    "shortageRecurrence"
+   ]
+  },
+  "sourceChange": {
+   "foodStress": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.16912261045029764,
+    "maximum": 0.340567
+   },
+   "foodReliabilityInverse": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.1782018368734066,
+    "maximum": 0.327474
+   },
+   "fertilitySupportInverse": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.10472396898895457,
+    "maximum": 0.232653
+   },
+   "scarcityBaseline": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.16157286703483445,
+    "maximum": 0.314954
+   },
+   "scarcityCadence": {
+    "total": 2354,
+    "changed": 2351,
+    "mean": 0.16853185598980433,
+    "maximum": 0.36718100000000004
+   },
+   "deficitPersistence": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.41058657349192906,
+    "maximum": 0.746744
+   },
+   "shortageRecurrence": {
+    "total": 2354,
+    "changed": 2353,
+    "mean": 0.1971764668649107,
+    "maximum": 0.40030200000000005
+   }
+  },
+  "change": {
+   "waterReliabilityInverse": {
+    "total": 2402,
+    "changed": 2379,
+    "mean": 0.5956654250624478,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2402,
+    "changed": 2402,
+    "mean": 0.4169585766028277,
+    "maximum": 0.904345
+   },
+   "droughtPressure": {
+    "total": 2402,
+    "changed": 2402,
+    "mean": 0.5181566365528778,
+    "maximum": 0.865155
+   },
+   "floodInstability": {
+    "total": 2402,
+    "changed": 85,
+    "mean": 0.0006913971690258125,
+    "maximum": 0.194846
+   }
+  },
+  "physical": {
+   "exposed": 4758,
+   "marine": 524,
+   "bandsWithoutDryApproach": 18
+  },
+  "timing": {
+   "lake": 263,
+   "continuous": 1767,
+   "mixed": 587,
+   "sea": 524,
+   "missing": 263,
+   "all": "2d1cc8df2026e29062722c0f18dbb37f2d2173e82e66aa3ab9cd328352f7d3f7",
+   "dry": "037289165ae1730862c6648e0e0d96fbc39c9e8a6646098ce26fa24297855727"
+  },
+  "gate": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "coastalOpportunityMap",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "blockingField": "seaRegions[].stormPressure",
+   "incomplete": 8,
+   "accepted": [
+    "continents",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "block": {
+    "macro": false,
+    "macroErrors": 13,
+    "examples": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"chokepoints\".",
+     "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\".",
+     "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    ],
+    "intake": false,
+    "issues": 15,
+    "byCode": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 6,
+     "invalid_macro_record": 8
+    },
+    "first": {
+     "severity": "error",
+     "code": "missing_required_root_support",
+     "path": "macroGeographyPackage.validationReport",
+     "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+    },
+    "failure": {
+     "name": "Error",
+     "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+    },
+    "export": false,
+    "import": false,
+    "handoff": null
+   }
+  },
+  "unreadStorm": true
+ },
+ {
+  "seed": 2027808484,
+  "mode": "sill-2-16-2-ticks",
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "input": "022c979cd079598e3b823dd4df05babe78007a45586954becca87c9d963d89c6",
+  "areas": "48201cd4ee45ca307c909629b6743c29d5a85169c362258dedec081aa41df740",
+  "hash": "d6015a226dcd7373e9d629beb8afd08d2fe71fd4f3d6993995e4d0922dfc1a2c",
+  "ledger": "6299e3fdc82d7d7454e743fde5ddba1e36472511ca457bb140c5cb5aaf03db8a",
+  "fields": {
+   "climate": [
+    "coldPressure",
+    "heatPressure",
+    "humidityPressure",
+    "climateExposurePressure"
+   ],
+   "season": [
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "terrain": [
+    "terrainHarshness",
+    "slopeBurden",
+    "fragmentationBurden",
+    "mobilityTerrainPenalty"
+   ],
+   "historical": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "measured": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "food": [
+    "foodStress",
+    "foodReliabilityInverse",
+    "fertilitySupportInverse",
+    "scarcityBaseline"
+   ],
+   "scarcity": [
+    "scarcityCadence",
+    "deficitPersistence",
+    "shortageRecurrence"
+   ]
+  },
+  "sourceChange": {
+   "foodStress": {
+    "total": 3012,
+    "changed": 3012,
+    "mean": 0.15904818924302772,
+    "maximum": 0.344478
+   },
+   "foodReliabilityInverse": {
+    "total": 3012,
+    "changed": 3012,
+    "mean": 0.16892111354581663,
+    "maximum": 0.326225
+   },
+   "fertilitySupportInverse": {
+    "total": 3012,
+    "changed": 3012,
+    "mean": 0.09691972343957483,
+    "maximum": 0.226304
+   },
+   "scarcityBaseline": {
+    "total": 3012,
+    "changed": 3012,
+    "mean": 0.1537199073705181,
+    "maximum": 0.324702
+   },
+   "scarcityCadence": {
+    "total": 3012,
+    "changed": 3011,
+    "mean": 0.16372511088977423,
+    "maximum": 0.363515
+   },
+   "deficitPersistence": {
+    "total": 3012,
+    "changed": 3012,
+    "mean": 0.3839604163346601,
+    "maximum": 0.739728
+   },
+   "shortageRecurrence": {
+    "total": 3012,
+    "changed": 3012,
+    "mean": 0.18914656540504637,
+    "maximum": 0.391661
+   }
+  },
+  "change": {
+   "waterReliabilityInverse": {
+    "total": 2768,
+    "changed": 2761,
+    "mean": 0.588324440751443,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.3896404866329503,
+    "maximum": 0.879017
+   },
+   "droughtPressure": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.4919213858381546,
+    "maximum": 0.865176
+   },
+   "floodInstability": {
+    "total": 2768,
+    "changed": 126,
+    "mean": 0.0007422424132947983,
+    "maximum": 0.134889
+   }
+  },
+  "physical": {
+   "exposed": 5799,
+   "marine": 626,
+   "bandsWithoutDryApproach": 13
+  },
+  "timing": {
+   "lake": 361,
+   "continuous": 2327,
+   "mixed": 685,
+   "sea": 626,
+   "missing": 362,
+   "all": "2d000395948fa7cb72b86b79ee3a5636994aa9bea846233a5702984764edcda6",
+   "dry": "9adf0c468476d288855d7243fa6a1747654d4162e01128d7e283a08e082f7c8f"
+  },
+  "gate": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "coastalOpportunityMap",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "blockingField": "seaRegions[].stormPressure",
+   "incomplete": 89,
+   "accepted": [
+    "continents",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "block": {
+    "macro": false,
+    "macroErrors": 94,
+    "examples": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"chokepoints\".",
+     "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\".",
+     "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    ],
+    "intake": false,
+    "issues": 96,
+    "byCode": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 6,
+     "invalid_macro_record": 89
+    },
+    "first": {
+     "severity": "error",
+     "code": "missing_required_root_support",
+     "path": "macroGeographyPackage.validationReport",
+     "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+    },
+    "failure": {
+     "name": "Error",
+     "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+    },
+    "export": false,
+    "import": false,
+    "handoff": null
+   }
+  },
+  "unreadStorm": true
+ },
+ {
+  "seed": 2027808484,
+  "mode": "layer-2-16-1",
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "input": "4c5f48c2cb5d4fca11d710003fd6f57f1c939e0284c8be630c09a9ecee56439c",
+  "areas": "bc40ff76257089d92a2521446007c03fb2b8479356d68b18ec1aeb13330f59ce",
+  "hash": "1267b03bba433c208138cd28754a13e87507755577f87c789acf714a49126679",
+  "ledger": "68ac0ce922d3d47e574fe85128380ccbbe30b350218f2453dda8daf9217ca949",
+  "fields": {
+   "climate": [
+    "coldPressure",
+    "heatPressure",
+    "humidityPressure",
+    "climateExposurePressure"
+   ],
+   "season": [
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "terrain": [
+    "terrainHarshness",
+    "slopeBurden",
+    "fragmentationBurden",
+    "mobilityTerrainPenalty"
+   ],
+   "historical": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "measured": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "food": [
+    "foodStress",
+    "foodReliabilityInverse",
+    "fertilitySupportInverse",
+    "scarcityBaseline"
+   ],
+   "scarcity": [
+    "scarcityCadence",
+    "deficitPersistence",
+    "shortageRecurrence"
+   ]
+  },
+  "sourceChange": {
+   "foodStress": {
+    "total": 2996,
+    "changed": 2996,
+    "mean": 0.16033017256341783,
+    "maximum": 0.348924
+   },
+   "foodReliabilityInverse": {
+    "total": 2996,
+    "changed": 2996,
+    "mean": 0.17008055740987973,
+    "maximum": 0.326106
+   },
+   "fertilitySupportInverse": {
+    "total": 2996,
+    "changed": 2996,
+    "mean": 0.0977191759012016,
+    "maximum": 0.230097
+   },
+   "scarcityBaseline": {
+    "total": 2996,
+    "changed": 2996,
+    "mean": 0.1547408240987985,
+    "maximum": 0.324977
+   },
+   "scarcityCadence": {
+    "total": 2996,
+    "changed": 2995,
+    "mean": 0.1654302469959945,
+    "maximum": 0.36513
+   },
+   "deficitPersistence": {
+    "total": 2996,
+    "changed": 2996,
+    "mean": 0.3882921141522029,
+    "maximum": 0.739693
+   },
+   "shortageRecurrence": {
+    "total": 2996,
+    "changed": 2996,
+    "mean": 0.19134005507343144,
+    "maximum": 0.393385
+   }
+  },
+  "change": {
+   "waterReliabilityInverse": {
+    "total": 2768,
+    "changed": 2761,
+    "mean": 0.587751804913292,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.39171850830925076,
+    "maximum": 0.879017
+   },
+   "droughtPressure": {
+    "total": 2768,
+    "changed": 2768,
+    "mean": 0.49863255455202676,
+    "maximum": 0.865176
+   },
+   "floodInstability": {
+    "total": 2768,
+    "changed": 126,
+    "mean": 0.0007422424132947983,
+    "maximum": 0.134889
+   }
+  },
+  "physical": {
+   "exposed": 5776,
+   "marine": 601,
+   "bandsWithoutDryApproach": 13
+  },
+  "timing": {
+   "lake": 351,
+   "continuous": 2329,
+   "mixed": 667,
+   "sea": 601,
+   "missing": 352,
+   "all": "95f7aadb74f1c2c8d2f5a9f18b8df5f5e72788c7d16eb8bbce423df7ff46e1d6",
+   "dry": "b15a1f3a86be6d745735f51c02dcc93a12533d8234252858dc84dafe3fc5d9fc"
+  },
+  "gate": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "coastalOpportunityMap",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "blockingField": "seaRegions[].stormPressure",
+   "incomplete": 89,
+   "accepted": [
+    "continents",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "block": {
+    "macro": false,
+    "macroErrors": 94,
+    "examples": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"chokepoints\".",
+     "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\".",
+     "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    ],
+    "intake": false,
+    "issues": 96,
+    "byCode": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 6,
+     "invalid_macro_record": 89
+    },
+    "first": {
+     "severity": "error",
+     "code": "missing_required_root_support",
+     "path": "macroGeographyPackage.validationReport",
+     "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+    },
+    "failure": {
+     "name": "Error",
+     "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+    },
+    "export": false,
+    "import": false,
+    "handoff": null
+   }
+  },
+  "unreadStorm": true
+ },
+ {
+  "seed": 1168653571,
+  "mode": "layer-2-16-1",
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "input": "2825a875c3a52276d6c8b2dd308542bc4c5b9882493b6fb6c2be2a691667f568",
+  "areas": "b543eb56b02de91ada1701fb0e410178d84e612747d45be0834047e9fdde29f1",
+  "hash": "8798d3c61e55899d80478828252ee1c003800548b3a8d1ce1f2a548d82ab5f68",
+  "ledger": "5e09c8e12a9ad31c09feae1c42ebbb56c78bdb743568b035d1e217719b79f0cc",
+  "fields": {
+   "climate": [
+    "coldPressure",
+    "heatPressure",
+    "humidityPressure",
+    "climateExposurePressure"
+   ],
+   "season": [
+    "seasonalityStrength",
+    "annualSwingStrength",
+    "environmentalCycleClarity"
+   ],
+   "terrain": [
+    "terrainHarshness",
+    "slopeBurden",
+    "fragmentationBurden",
+    "mobilityTerrainPenalty"
+   ],
+   "historical": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "measured": [
+    "waterReliabilityInverse",
+    "waterStress",
+    "droughtPressure",
+    "floodInstability"
+   ],
+   "food": [
+    "foodStress",
+    "foodReliabilityInverse",
+    "fertilitySupportInverse",
+    "scarcityBaseline"
+   ],
+   "scarcity": [
+    "scarcityCadence",
+    "deficitPersistence",
+    "shortageRecurrence"
+   ]
+  },
+  "sourceChange": {
+   "foodStress": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.17090422599830088,
+    "maximum": 0.340654
+   },
+   "foodReliabilityInverse": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.17951624384027196,
+    "maximum": 0.327488
+   },
+   "fertilitySupportInverse": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.10588642268479187,
+    "maximum": 0.232672
+   },
+   "scarcityBaseline": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.16233052293967742,
+    "maximum": 0.314967
+   },
+   "scarcityCadence": {
+    "total": 2354,
+    "changed": 2351,
+    "mean": 0.17032623916737474,
+    "maximum": 0.367282
+   },
+   "deficitPersistence": {
+    "total": 2354,
+    "changed": 2354,
+    "mean": 0.41584600722174997,
+    "maximum": 0.746744
+   },
+   "shortageRecurrence": {
+    "total": 2354,
+    "changed": 2353,
+    "mean": 0.19955143288020427,
+    "maximum": 0.400266
+   }
+  },
+  "change": {
+   "waterReliabilityInverse": {
+    "total": 2402,
+    "changed": 2379,
+    "mean": 0.5957353534554537,
+    "maximum": 1
+   },
+   "waterStress": {
+    "total": 2402,
+    "changed": 2402,
+    "mean": 0.42049626228142795,
+    "maximum": 0.904345
+   },
+   "droughtPressure": {
+    "total": 2402,
+    "changed": 2402,
+    "mean": 0.5243494458784396,
+    "maximum": 0.865155
+   },
+   "floodInstability": {
+    "total": 2402,
+    "changed": 85,
+    "mean": 0.0006913971690258125,
+    "maximum": 0.194846
+   }
+  },
+  "physical": {
+   "exposed": 4758,
+   "marine": 475,
+   "bandsWithoutDryApproach": 17
+  },
+  "timing": {
+   "lake": 260,
+   "continuous": 1773,
+   "mixed": 581,
+   "sea": 475,
+   "missing": 260,
+   "all": "a19ebadc43096cd10fca748726e624926ebd1bbeb476cfc75ffe61de72e9fea7",
+   "dry": "1cd368c84ea97918f725191d3c76b45658a75e2589773e81af1484ae52f74af4"
+  },
+  "gate": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "coastalOpportunityMap",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "blockingField": "seaRegions[].stormPressure",
+   "incomplete": 8,
+   "accepted": [
+    "continents",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions"
+   ],
+   "block": {
+    "macro": false,
+    "macroErrors": 13,
+    "examples": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"chokepoints\".",
+     "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\".",
+     "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    ],
+    "intake": false,
+    "issues": 15,
+    "byCode": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 6,
+     "invalid_macro_record": 8
+    },
+    "first": {
+     "severity": "error",
+     "code": "missing_required_root_support",
+     "path": "macroGeographyPackage.validationReport",
+     "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+    },
+    "failure": {
+     "name": "Error",
+     "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+    },
+    "export": false,
+    "import": false,
+    "handoff": null
+   }
+  },
+  "unreadStorm": true
+ }
+]

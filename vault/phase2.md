@@ -1,5 +1,7 @@
 # phase2
 
+[Сравнение текущих носителей](../docs/context/review/phase2-lab/ENVIRONMENT.md) · `environment_records.cjs` → `environment_domains.cjs` → `environment_probe.cjs` в `docs/context/review/phase2-lab/`. Прямые расчёты и строгий отказ проверяются раздельно.
+
 [Валидность записей](../docs/context/review/phase2-lab/RECORD_BOUNDARY.md) · `js/worldgen/phase2/intake/index.js` → `validateSourceRecords` проверяет пакет и готовый вход через [[macro]]. Тест `docs/context/review/phase2-lab/record_guard.cjs`.
 
 [Проверка проливов и воздушных слоёв](../docs/context/review/phase2-lab/CHECKPOINT.md) · `docs/context/review/phase2-lab/crossing_check.py`. Отсутствие цены хранится отдельно от отсутствия пересечения. [[macro]] · [[weather_sources]]
