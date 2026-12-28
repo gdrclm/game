@@ -1,0 +1,35 @@
+{
+ "source": "era-column-1",
+ "url": "https://storage.googleapis.com/gcp-public-data-arco-era5/ar/1959-2022-6h-128x64_equiangular_conservative.zarr",
+ "years": [
+  2016
+ ],
+ "files": {
+  ".zmetadata": "5b080584f47fd1139358a1d08d4bbb073ab44b83bb14e2fc177b01aa92e4bcc5",
+  "time/3": "cc060e3c740c6d6983465fc7035ff6e238f29f31b8e68500a4c253fed6e26938",
+  "longitude/0": "74dc1753582ec6c48b2b489c1058763fd604fcc0331bc41f7ee3296faa1d7110",
+  "latitude/0": "c8339484978096aa2c472e47bcf5ac91adf4c563567c573efb4a8c7a94dd55eb",
+  "land_sea_mask/0.0": "5d66df8b9abea28140e355b03b17c4bfd24448db5bfe65faa0cb3f5aef2a37dd",
+  "level/0": "defe6a82a653349d9bdc64bbb6cf092e3d680d913a7f5ae7a584289df37edb79",
+  "temperature/2086.0.0.0": "fd1a36d1680594422db3b08fe2cf588b58cbd0bc3f0d780a41a95d6742d4acf6",
+  "specific_humidity/2086.0.0.0": "b5b51686810501c8eebe5d4da1e6fc2481ac7a2fc84d56551e10183fc66e426e",
+  "surface_pressure/2086.0.0": "daaa9a1f998dd20208e8d164cd693d211a821d5c8278bde7407261e8022ebc32",
+  "2m_temperature/2086.0.0": "bdcb8982b772aed9bf9fb73f8a1dab072b0eb6999f1895e1bd3c1107afee14f6",
+  "total_column_water_vapour/2086.0.0": "1e0a896c6f5f340f02a3fb5ca4ec1d1300a1c4f013bcfe277fe2ec26a4603e80",
+  "temperature/2095.0.0.0": "238da95e2958d00151ea83a67ace5dab8e27ad2c0d071ce421802e63f8678c3d",
+  "specific_humidity/2095.0.0.0": "e476a059384c9521f0cbac985fe13784ea49cb64a4a64de46677ea6785f74d6f",
+  "surface_pressure/2095.0.0": "b1b4c1117cb7606bd66ab49e2a1454ebd2c66445db44f2b65456a7074b34b0be",
+  "2m_temperature/2095.0.0": "4eda766b1e2e8728d22c9105b7c3dfedd0b41553aa74cfd2d952f30b2fd2f3cd",
+  "total_column_water_vapour/2095.0.0": "51d98d8ad8c844fae5de2008edb55339b53d81602c1266d91223c32b8fc4de39",
+  "temperature/2104.0.0.0": "3d8efa85a8c55e5a28dbab121c68576c8e219540e1d25234a872909d2aab58ba",
+  "specific_humidity/2104.0.0.0": "df50692b87e696ef51a6981b2306e6e7582ad8895d05c5676ee799bd21339ea2",
+  "surface_pressure/2104.0.0": "8799dd3512513f04a07075ec2679dbfd188bbcaf943ee5656648108457519318",
+  "2m_temperature/2104.0.0": "0db4b0186997b4aa9cd5d6ed1f4cb91714e84a2d1ab5bc94bce7afea810c44ce",
+  "total_column_water_vapour/2104.0.0": "d539a3ccfe9d1dae7752692812ef1121381bce5ecefa6ec5c7699902d761e498",
+  "temperature/2113.0.0.0": "8f2eb87a75d7ff58dfcb6566c16f6eada06830530e6155ee2d8cd344fb55250d",
+  "specific_humidity/2113.0.0.0": "22bf0d41921146d2d226a24e55461a289f392e9f650445dbd2621c7443c47357",
+  "surface_pressure/2113.0.0": "86c56e3a2dd33aa8e58950d7e3e8abee17945f8ecc55918b3a7de4d718355b13",
+  "2m_temperature/2113.0.0": "1285d604dd5f9ef527d9fb734cabd63f5592ac38f461446d6fead91ca4db0c65",
+  "total_column_water_vapour/2113.0.0": "94df61cfa67585d3107f48e51dfbf0e9044d48ff26f9b4fed0545a2fdbc0202d"
+ }
+}

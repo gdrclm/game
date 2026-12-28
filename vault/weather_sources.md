@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Пар по высоте](../docs/context/review/phase2-lab/COLUMN_TEST.md) · `humidity_support.inspect` сверяет опору, `profile_ratio.decompose` разделяет давление, `profile_holdout.accepted` проверяет коэффициент и независимый год. Быстро проверить через `python docs/context/review/phase2-lab/profile_check.py`. Общий запас здесь задан.
+
 [Воздушный перенос до нагрузки и ритма](../docs/context/review/phase2-lab/ENVIRONMENT.md) · `docs/context/review/phase2-lab/environment_join.py` → `environment_scope.py` на часах конкретного варианта. Сверка адресов `environment_contrast.py` → [[phase2]].
 
 [Ветер W4](../docs/context/review/phase2-lab/WIND_LOAD.md) · `docs/context/review/phase2-lab/wind_native.py` → `build`, `wind_clock.py` → `align`, `samples`, `wind_check.py` → `check`. Статистика пика, ряды и время открытой воды раздельны. Ограничения переноса см. `transfer_audit.py`.
