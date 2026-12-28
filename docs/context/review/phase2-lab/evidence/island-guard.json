@@ -1,0 +1,466 @@
+{
+ "smoke": {
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "status": "pass"
+ },
+ "regression": {
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "status": "pass"
+ },
+ "before": "e9fcee64269e4e73be15d72cc195b48e52b12d1d90ce46287d2c242563f5cf90",
+ "current": "222f4d3b6dd060cf30a11d7d9b8e953b9634142b195a62e46f8ac48a17641e5d",
+ "controls": [
+  {
+   "seed": 2027808484,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "retained": "6e33b54d300f416b2850b5c5dc7fb94c2ad7c933e5f4a11b6858834cff964b27",
+   "clean": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921",
+   "bundle": "6bd194f4d46d7ba531482660e8c9ffe10bce9feb5beb3b5e76a91ea8ceedb8f3",
+   "rawRequired": {
+    "old": 71164,
+    "changed": 0
+   },
+   "records": 17,
+   "catchments": 557,
+   "tested": "regional_island_680_520",
+   "missing": [
+    "validateProjectedIslandEnvironment",
+    "validateIslandPhysicalSummary",
+    "validateWaterDelivery",
+    "validateWaterAccessSubset",
+    "validRetentionToSurfaceWater"
+   ],
+   "stages": 9,
+   "families": 7,
+   "checks": 37,
+   "projected": 28,
+   "root": 27,
+   "cases": [
+    {
+     "name": "area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: regional_island_680_520"
+    },
+    {
+     "name": "duplicate",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: regional_island_680_520"
+    },
+    {
+     "name": "no ID",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: "
+    },
+    {
+     "name": "climate range",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: regional_island_680_520"
+    },
+    {
+     "name": "climate row",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional climate band reference: missing"
+    },
+    {
+     "name": "climate area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional climate coverage does not conserve land area."
+    },
+    {
+     "name": "water area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional catchment area or runoff is inconsistent: regional_island_680_520"
+    },
+    {
+     "name": "no catchment",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_680_520"
+    },
+    {
+     "name": "duplicated outlet",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_680_520"
+    },
+    {
+     "name": "outlet below range",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_680_520"
+    },
+    {
+     "name": "wrong receiver",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_680_520"
+    },
+    {
+     "name": "self receipt",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_680_520"
+    },
+    {
+     "name": "runoff changed",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional catchment area or runoff is inconsistent: regional_island_680_520"
+    },
+    {
+     "name": "retention lost",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional access or retention disagrees with catchments in regional_island_680_520."
+    },
+    {
+     "name": "dry season exceeds input",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid water retention or seasonal input in regional_island_680_520."
+    },
+    {
+     "name": "reach exceeds land",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional access or retention disagrees with catchments in regional_island_680_520."
+    },
+    {
+     "name": "allocation",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Allocated water supply exceeds measured island input in regional_island_680_520."
+    },
+    {
+     "name": "shelter area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional sheltered water access is inconsistent in regional_island_680_520."
+    },
+    {
+     "name": "barrier",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_680_520."
+    },
+    {
+     "name": "climate maximum",
+     "retainedRaster": true,
+     "previouslyPassedSource": true,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_680_520."
+    },
+    {
+     "name": "link",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_680_520."
+    },
+    {
+     "name": "landfall",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_680_520."
+    },
+    {
+     "name": "distance",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_680_520."
+    },
+    {
+     "name": "unbounded delivery",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional water delivery is invalid in regional_island_680_520."
+    },
+    {
+     "name": "string delivery",
+     "retainedRaster": true,
+     "previouslyPassedSource": true,
+     "previouslyPassedProjection": true,
+     "issue": "Regional water delivery is invalid in regional_island_680_520."
+    },
+    {
+     "name": "scale",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional environmental cell area disagrees with the grid."
+    },
+    {
+     "name": "units",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional island environment contract."
+    },
+    {
+     "name": "delivery without scale",
+     "retainedRaster": false,
+     "previouslyPassedSource": null,
+     "previouslyPassedProjection": true,
+     "issue": "Regional water delivery is invalid in regional_island_680_520."
+    }
+   ]
+  },
+  {
+   "seed": 3224355349,
+   "generationVersion": "worldgen-v1-legacy",
+   "retained": "ef9e02f4fe48a4e34332252beda1ec597f4fba71de65dbc648a54764751e996a",
+   "clean": "fd1d11f9c1e99b6995ab089ab5cf18b893326a99db160f099e6376e79a55abd3",
+   "bundle": "378a60feff5fcaf6cd1121aeca7c7d92d72f99d05e04d836439ee4fa790c035b",
+   "rawRequired": {
+    "old": 119783,
+    "changed": 0
+   },
+   "records": 54,
+   "catchments": 2803,
+   "tested": "regional_island_880_392",
+   "missing": [
+    "validateProjectedIslandEnvironment",
+    "validateIslandPhysicalSummary",
+    "validateWaterDelivery",
+    "validateWaterAccessSubset",
+    "validRetentionToSurfaceWater"
+   ],
+   "stages": 9,
+   "families": 7,
+   "checks": 37,
+   "projected": 28,
+   "root": 27,
+   "cases": [
+    {
+     "name": "area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: regional_island_880_392"
+    },
+    {
+     "name": "duplicate",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: regional_island_880_392"
+    },
+    {
+     "name": "no ID",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: "
+    },
+    {
+     "name": "climate range",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional environmental record: regional_island_880_392"
+    },
+    {
+     "name": "climate row",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional climate band reference: missing"
+    },
+    {
+     "name": "climate area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional climate coverage does not conserve land area."
+    },
+    {
+     "name": "water area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional catchment area or runoff is inconsistent: regional_island_880_392"
+    },
+    {
+     "name": "no catchment",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_880_392"
+    },
+    {
+     "name": "duplicated outlet",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_880_392"
+    },
+    {
+     "name": "outlet below range",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_880_392"
+    },
+    {
+     "name": "wrong receiver",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_880_392"
+    },
+    {
+     "name": "self receipt",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional catchment in regional_island_880_392"
+    },
+    {
+     "name": "runoff changed",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional catchment area or runoff is inconsistent: regional_island_880_392"
+    },
+    {
+     "name": "retention lost",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional access or retention disagrees with catchments in regional_island_880_392."
+    },
+    {
+     "name": "dry season exceeds input",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid water retention or seasonal input in regional_island_880_392."
+    },
+    {
+     "name": "reach exceeds land",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional access or retention disagrees with catchments in regional_island_880_392."
+    },
+    {
+     "name": "allocation",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Allocated water supply exceeds measured island input in regional_island_880_392."
+    },
+    {
+     "name": "shelter area",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional sheltered water access is inconsistent in regional_island_880_392."
+    },
+    {
+     "name": "barrier",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_880_392."
+    },
+    {
+     "name": "climate maximum",
+     "retainedRaster": true,
+     "previouslyPassedSource": true,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_880_392."
+    },
+    {
+     "name": "link",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_880_392."
+    },
+    {
+     "name": "landfall",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_880_392."
+    },
+    {
+     "name": "distance",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional terrain, local climate or landfall access is invalid in regional_island_880_392."
+    },
+    {
+     "name": "unbounded delivery",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional water delivery is invalid in regional_island_880_392."
+    },
+    {
+     "name": "string delivery",
+     "retainedRaster": true,
+     "previouslyPassedSource": true,
+     "previouslyPassedProjection": true,
+     "issue": "Regional water delivery is invalid in regional_island_880_392."
+    },
+    {
+     "name": "scale",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Regional environmental cell area disagrees with the grid."
+    },
+    {
+     "name": "units",
+     "retainedRaster": true,
+     "previouslyPassedSource": false,
+     "previouslyPassedProjection": true,
+     "issue": "Invalid regional island environment contract."
+    },
+    {
+     "name": "delivery without scale",
+     "retainedRaster": false,
+     "previouslyPassedSource": null,
+     "previouslyPassedProjection": true,
+     "issue": "Regional water delivery is invalid in regional_island_880_392."
+    }
+   ]
+  }
+ ]
+}

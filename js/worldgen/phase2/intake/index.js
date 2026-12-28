@@ -705,6 +705,25 @@
         }
     }
 
+    function validateIslands(geography, support, issues) {
+        const regional = geography.regionalArchipelago;
+        const env = support ? support.regionalIslandEnvironment : regional?.islandEnvironment;
+        if (env === undefined) return;
+        const owner = game.systems.worldgenMacro;
+        const path = support ? 'phase2InputBundle.rootSupport.regionalIslandEnvironment'
+            : 'macroGeographyPackage.regionalArchipelago.islandEnvironment';
+        const validate = support ? owner?.validateProjectedIslandEnvironment : owner?.validateRegionalIslandEnvironment;
+        const required = ['validateWaterAccessSummary', 'validateWaterAccessSubset', 'validRetentionToSurfaceWater',
+            'validateWaterDelivery', support ? 'validateIslandPhysicalSummary' : 'validateIslandPhysicalSetting'];
+        if (typeof validate !== 'function' || required.some(key => typeof owner[key] !== 'function')) {
+            addIssue(issues, 'error', 'missing_coverage_validator', path, 'Missing regional environmental validator.');
+            return;
+        }
+        for (const error of validate(support ? env : regional, geography)) {
+            addIssue(issues, 'error', 'invalid_regional_island_environment', path, error);
+        }
+    }
+
     function validatePhase2MacroGeographyPackageIntake(input) {
         const macroGeographyPackage = resolveMacroGeographyPackage(input);
         const issues = [];
@@ -841,19 +860,7 @@
             addIssue(issues, 'error', 'invalid_marine_route_geometry', 'macroGeographyPackage.marineRouteGeometry', error);
         }
 
-        const regional = macroGeographyPackage.regionalArchipelago;
-        if (regional?.islandEnvironment !== undefined) {
-            const owner = game.systems.worldgenMacro;
-            const path = 'macroGeographyPackage.regionalArchipelago.islandEnvironment';
-            if (typeof owner?.validateRegionalIslandEnvironment !== 'function'
-                || typeof owner.validateWaterAccessSummary !== 'function') {
-                addIssue(issues, 'error', 'missing_coverage_validator', path, 'Missing regional environmental validator.');
-            } else {
-                for (const error of owner.validateRegionalIslandEnvironment(regional, macroGeographyPackage)) {
-                    addIssue(issues, 'error', 'invalid_regional_island_environment', path, error);
-                }
-            }
-        }
+        validateIslands(macroGeographyPackage, null, issues);
 
         if (hasOwn(macroGeographyPackage, 'debugArtifacts') && !isPlainObject(macroGeographyPackage.debugArtifacts)) {
             addIssue(
@@ -1216,6 +1223,7 @@
             validateSourceRecords(collections, 'phase2InputBundle.recordCollections', issues);
             if (isPlainObject(bundleCandidate.rootSupport)) {
                 validateSourceCoverage(collections, bundleCandidate.rootSupport, issues);
+                validateIslands(collections, bundleCandidate.rootSupport, issues);
             }
         }
 

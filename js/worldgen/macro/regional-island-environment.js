@@ -140,36 +140,63 @@
     }
 
     function validateRegionalIslandEnvironment(regional, geography) {
-        const env=regional?.islandEnvironment;
-        if(env===undefined)return [];
-        if(env?.version!==1 || env.climateResolution!=='interpolated_macro_baseline'
-            || env.runoffUnits!=='wetness_times_macro_cell_area' || !Array.isArray(env.records)
-            || !Array.isArray(regional.islandRecords))return ['Invalid regional island environment contract.'];
-        const errors=[], ids=new Map(regional.islandRecords.map(row=>[row.islandId,row]));
-        const bands=new Set((geography.climateBands||[]).map(row=>row.climateBandId));
-        const seen=new Set();
-        const signed=macro.decodeRegionalElevation(regional);
-        const grid=regional.grid;
-        if (env.cellAreaInMacroCells !== undefined && env.cellAreaInMacroCells !== 1 / grid.subdivision ** 2) {
-            errors.push('Regional environmental cell area disagrees with the grid.');
+        return validateIslandEvidence(regional?.islandEnvironment, geography, regional);
+    }
+
+    // The projected rows retain their measurements, but not the signed raster,
+    // land runs or landfall graph. Never synthesize these omitted witnesses.
+    function validateProjectedIslandEnvironment(env, geography) {
+        return validateIslandEvidence(env, geography, null);
+    }
+
+    function validateIslandEvidence(env, geography, regional) {
+        if (env === undefined) return [];
+        const grid = regional?.grid;
+        if (env?.version !== 1 || env.climateResolution !== 'interpolated_macro_baseline'
+            || env.runoffUnits !== 'wetness_times_macro_cell_area' || !Array.isArray(env.records)
+            || (regional && (!Array.isArray(regional.islandRecords) || !grid))) {
+            return ['Invalid regional island environment contract.'];
         }
-        const landfalls = new Map((regional.waterNetwork?.landfalls || []).map(port => [port.islandId, port]));
-        const linkCounts = countIslandSeaLinks(regional.waterNetwork?.links || []);
-        for(const row of env.records) {
-            const island=ids.get(row?.islandId);
-            if(!island||seen.has(row.islandId)||row.landCellCount!==island.areaCells
+        const cellArea = env.cellAreaInMacroCells;
+        if (cellArea !== undefined && (!Number.isFinite(cellArea) || cellArea <= 0)) {
+            return ['Invalid regional environmental cell area.'];
+        }
+        const subdivision = grid ? grid.subdivision
+            : cellArea === undefined ? undefined : Math.round(Math.sqrt(1 / cellArea));
+        if ((grid || cellArea !== undefined) && (!Number.isSafeInteger(subdivision) || subdivision < 1
+            || (cellArea !== undefined && cellArea !== 1 / subdivision ** 2))) {
+            return ['Regional environmental cell area disagrees with the grid.'];
+        }
+        const ids = regional && new Map(regional.islandRecords.map(row => [row?.islandId, row]));
+        if (ids && ids.size !== regional.islandRecords.length) return ['Duplicate source island ID.'];
+        const climateBands = Array.isArray(geography.climateBands) ? geography.climateBands : [];
+        const bands = new Set(climateBands.map(row => row?.climateBandId));
+        const seen = new Set();
+        const errors = [];
+        const signed = regional && macro.decodeRegionalElevation(regional);
+        const landfalls = regional && new Map((regional.waterNetwork?.landfalls || []).map(port => [port.islandId, port]));
+        const linkCounts = regional && countIslandSeaLinks(regional.waterNetwork?.links || []);
+        for (const row of env.records) {
+            const island = ids?.get(row?.islandId);
+            if (typeof row?.islandId !== 'string' || !row.islandId.trim() || seen.has(row.islandId)
+                || !Number.isSafeInteger(row.landCellCount) || row.landCellCount <= 0
+                || (regional && (!island || row.landCellCount !== island.areaCells))
                 || !Object.keys(channels).every(key=>Number.isFinite(row.climate?.[key])&&row.climate[key]>=0&&row.climate[key]<=1)
                 || !Number.isSafeInteger(row.unmatchedClimateCells)||row.unmatchedClimateCells<0
-                || !row.climateBandCells||!Array.isArray(row.catchments)||!Number.isFinite(row.runoffPotential)
+                || !row.climateBandCells || typeof row.climateBandCells !== 'object' || Array.isArray(row.climateBandCells)
+                || !Array.isArray(row.catchments)||!Number.isFinite(row.runoffPotential)
                 ||row.runoffPotential<0){errors.push('Invalid regional environmental record: '+row?.islandId);continue;}
             seen.add(row.islandId);
             let covered=row.unmatchedClimateCells;
             for(const [id,n] of Object.entries(row.climateBandCells)){
-                if(!bands.has(id)||!Number.isSafeInteger(n)||n<=0)errors.push('Invalid regional climate band reference: '+id);
-                covered+=n;
+                if (!bands.has(id) || !Number.isSafeInteger(n) || n <= 0) {
+                    errors.push('Invalid regional climate band reference: '+id);
+                } else {
+                    covered += n;
+                }
             }
             if(covered!==row.landCellCount)errors.push('Regional climate coverage does not conserve land area.');
-            const land=new Set(island.landRuns.flatMap(([start,length])=>Array.from({length},(_,i)=>start+i)));
+            const land=regional && new Set(island.landRuns.flatMap(([start,length])=>Array.from({length},(_,i)=>start+i)));
             let counted=0, runoff=0;
             const outlets=new Set();
             let lowInput = 0;
@@ -179,10 +206,15 @@
                 const next=c?.receivingCellIndex, cell=c?.outletCellIndex;
                 let adjacent=false;
                 if(signed&&land.has(cell))macro.forEachCardinalNeighbor(cell,grid.width,signed.length,n=>{if(n===next)adjacent=true;});
-                if(!land.has(cell)||outlets.has(cell)||!Number.isSafeInteger(c.contributingCells)||c.contributingCells<=0
-                    ||!Number.isFinite(c.runoffPotential)||c.runoffPotential<0||c.runoffPotential>c.contributingCells/grid.subdivision**2+1e-6
-                    ||(next===-1?c.receiver!=='local_depression':!['ocean','inland_water'].includes(c.receiver)
-                    ||!Number.isSafeInteger(next)||next<0||next>=grid.width*grid.height||land.has(next)||(signed&&(!adjacent||signed[next]>0)))){
+                // A missing scale in a legacy summary leaves only the unit-cell upper bound.
+                if (!Number.isSafeInteger(cell) || cell < 0 || (land && !land.has(cell)) || outlets.has(cell)
+                    || !Number.isSafeInteger(c.contributingCells) || c.contributingCells <= 0
+                    || !Number.isFinite(c.runoffPotential) || c.runoffPotential < 0
+                    || c.runoffPotential > c.contributingCells / (subdivision ?? 1) ** 2 + 1e-6
+                    || (next === -1 ? c.receiver !== 'local_depression' : !['ocean','inland_water'].includes(c.receiver)
+                    || !Number.isSafeInteger(next) || next < 0 || next === cell
+                    || (grid && (next >= grid.width * grid.height || land.has(next)))
+                    || (signed && (!adjacent || signed[next] > 0)))) {
                     errors.push('Invalid regional catchment in '+row.islandId);continue;
                 }
                 if (row.waterAccess && (!Number.isFinite(c.lowInputPotential) || c.lowInputPotential < 0
@@ -198,10 +230,12 @@
                 storageSpaceToSurfaceWater += c.retentionToSurfaceWater?.storageSpace ?? 0;
                 outlets.add(cell);counted+=c.contributingCells;runoff+=c.runoffPotential;
             }
-            if(counted!==row.landCellCount||Math.abs(runoff-row.runoffPotential)>(row.catchments.length+1)*1e-6
-                ||Math.abs(row.runoffPotential-row.climate.wetness*island.areaMacroCellUnits)>(island.areaMacroCellUnits+1)*1e-6)
+            const area = regional ? island.areaMacroCellUnits
+                : cellArea === undefined ? undefined : cellArea * row.landCellCount;
+            if (counted !== row.landCellCount || Math.abs(runoff-row.runoffPotential) > (row.catchments.length+1)*1e-6
+                || (area !== undefined && Math.abs(row.runoffPotential-row.climate.wetness*area) > (area+1)*1e-6))
                 errors.push('Regional catchment area or runoff is inconsistent: '+row.islandId);
-            if (row.waterAccess !== undefined && (!macro.validateWaterAccessSummary(row.waterAccess, row.landCellCount, grid.subdivision)
+            if (row.waterAccess !== undefined && (!macro.validateWaterAccessSummary(row.waterAccess, row.landCellCount, subdivision)
                 || Math.abs(row.waterAccess.inputPotential - row.runoffPotential) > 1e-6
                 || Math.abs(row.waterAccess.lowInputPotential - lowInput) > (row.catchments.length + 1) * 1e-6
                 || Math.abs(row.waterAccess.storageSpace - storageSpace) > (row.catchments.length + 1) * 1e-6
@@ -209,30 +243,35 @@
                     Math.abs(row.waterAccess.storageSpaceToSurfaceWater - storageSpaceToSurfaceWater) > (row.catchments.length + 1) * 1e-6))) {
                 errors.push(`Regional access or retention disagrees with catchments in ${row.islandId}.`);
             }
-            if (row.waterAccess?.allocatedSupplyPerArea !== undefined) {
+            if (subdivision !== undefined && row.waterAccess?.allocatedSupplyPerArea !== undefined) {
                 const access = row.waterAccess;
-                const servedArea = access.reachableCellCount / grid.subdivision ** 2;
+                const servedArea = access.reachableCellCount / subdivision ** 2;
                 const tolerance = (servedArea + 1) * 1e-6;
                 if (access.allocatedSupplyPerArea * servedArea > access.inputPotential + tolerance
                     || access.allocatedLowSupplyPerArea * servedArea > access.lowInputPotential + tolerance) {
                     errors.push(`Allocated water supply exceeds measured island input in ${row.islandId}.`);
                 }
             }
-            if (row.waterDelivery !== undefined && (!macro.validateWaterDelivery(row.waterDelivery, row.waterAccess, grid.subdivision)
+            if (row.waterDelivery !== undefined && (subdivision === undefined
+                || !macro.validateWaterDelivery(row.waterDelivery, row.waterAccess, subdivision)
                 || (row.waterDelivery.unshieldedDistance !== undefined && !row.physicalSetting))) {
                 errors.push(`Regional water delivery is invalid in ${row.islandId}.`);
             }
-            if (!macro.validateIslandPhysicalSetting(row.physicalSetting, island, landfalls.get(row.islandId), linkCounts.get(row.islandId) || 0)) {
+            const settingValid = regional
+                ? macro.validateIslandPhysicalSetting(row.physicalSetting, island, landfalls.get(row.islandId), linkCounts.get(row.islandId) || 0)
+                : macro.validateIslandPhysicalSummary(row.physicalSetting, row.landCellCount);
+            if (!settingValid) {
                 errors.push(`Regional terrain, local climate or landfall access is invalid in ${row.islandId}.`);
             }
             if (row.shelteredWaterAccess !== undefined && (env.cellAreaInMacroCells === undefined
                 || !macro.validateWaterAccessSubset(row.shelteredWaterAccess, row.waterAccess,
-                    row.physicalSetting?.terrainShelter?.shelteredLandCells, grid.subdivision))) {
+                    row.physicalSetting?.terrainShelter?.shelteredLandCells, subdivision))) {
                 errors.push(`Regional sheltered water access is inconsistent in ${row.islandId}.`);
             }
         }
-        if(seen.size!==ids.size)errors.push('Regional island environment does not cover every island.');
+        if(regional && seen.size!==ids.size)errors.push('Regional island environment does not cover every island.');
         return errors;
     }
-    Object.assign(macro,{buildRegionalIslandEnvironment,validateRegionalIslandEnvironment,measureIslandDrainage});
+    Object.assign(macro,{buildRegionalIslandEnvironment, validateRegionalIslandEnvironment,
+        validateProjectedIslandEnvironment, measureIslandDrainage});
 })();

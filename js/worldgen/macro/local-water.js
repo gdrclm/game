@@ -185,7 +185,8 @@
     function validateWaterDelivery(profile, water, subdivision) {
         if (!profile || !water || profile.method !== 'shortest_dry_land_then_minimum_ascent'
             || profile.reachableLandCells !== water.reachableCellCount) return false;
-        const quantiles = (row, limit) => row && nonnegative(row.p50) && row.p50 <= row.p90
+        const quantiles = (row, limit) => row && nonnegative(row.p50) && nonnegative(row.p90)
+            && nonnegative(row.max) && row.p50 <= row.p90
             && row.p90 <= row.max && row.max <= limit + 1e-6;
         if (!profile.reachableLandCells) {
             return profile.distance === null && profile.ascent === null && profile.unshieldedDistance == null;

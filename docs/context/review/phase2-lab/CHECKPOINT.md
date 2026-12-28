@@ -295,3 +295,18 @@ node "$I/replay.cjs" "$Y/control" | cmp - "$I/evidence/strict-replay.json"
 ```
 
 Дефекты. Двойной учёт площади получателя и отсутствие проверки сохранённых сводок рельефа устранены. Следующая операция — закрыть подтверждённое принятие отрицательной площади острова в готовом входе с сохранением проверок первичного регионального растра. Параллельно продолжаются контролируемые вмешательства в колонку, затем связь с морской доступностью и физические компоненты берега. Полный строгий вход на новой физике, F8/F9, Foundation Closure и внешняя приёмка открыты.
+## Пригодность островных данных для передачи
+
+Основание 0032a1b. [Входные измерения](ISLAND_GUARD.md) · [все отказы](evidence/island-guard.json). На самой ревизии исправления можно сравнить полный журнал. При дальнейшем изменении владельцев полное сравнение с историей включает также поле `current` с хешем исходников, его изменение требует отдельной сверки. Команды для Node 22 из корня.
+
+```bash
+mkdir -p "$O/previous-0032"
+git archive 0032a1b js/worldgen | tar -x -C "$O/previous-0032"
+node "$I/island_guard.cjs" "$Y/control" "$O/previous-0032" | cmp - "$I/evidence/island-guard.json"
+node "$I/coverage_guard.cjs" "$Y/control" "$O/previous-e8" > "$O/coverage-after.json"
+node -e 'const fs=require("fs"),r=process.argv.slice(1).map(f=>JSON.parse(fs.readFileSync(f)));require("assert/strict").deepEqual(r[0],{...r[1],current:r[0].current})' "$O/coverage-after.json" "$I/evidence/coverage-guard.json"
+node "$I/replay.cjs" "$Y/control" | cmp - "$I/evidence/strict-replay.json"
+node docs/context/review/streams-adoption/transition.cjs | cmp - docs/context/review/streams-adoption/transition.jsonl
+```
+
+Дефекты. Отрицательная площадь, повреждённые сводки и строки в числовых полях отклоняются. Для доказательства конкретной точки высадки нужен первичный растр. Следующие действия — измерить сток по действительным устьям одного водосбора без повторного зачисления массы, сопоставить с локальными окнами высадки, проверить отдельные и совместные эффекты изменения колонки. Строгий вход новой физики, F8/F9, Foundation Closure и внешняя приёмка открыты.

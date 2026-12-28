@@ -77,30 +77,39 @@
                 meanAscentToLandfall: reachableLandCells ? round(travelAscent / reachableLandCells) : null } };
     }
 
-    function validateIslandPhysicalSetting(setting, island, landfall, seaLinkCount) {
+    function validateIslandPhysicalSummary(setting, areaCells) {
         if (setting === undefined) return true;
         const nonnegative = value => Number.isFinite(value) && value >= 0;
         const rangeIsValid = range => range && nonnegative(range.min) && Number.isFinite(range.mean)
-            && range.mean >= range.min && range.mean <= range.max && range.max <= 1;
+            && Number.isFinite(range.max) && range.mean >= range.min && range.mean <= range.max && range.max <= 1;
         const sheltered = setting?.terrainShelter?.shelteredLandCells;
         const transport = setting?.transport;
         const storm = setting?.climateRange?.storm;
         const shelteredStorm = setting?.terrainShelter?.meanStormOnShelteredLand;
         const exposedStorm = setting?.terrainShelter?.meanStormOnExposedLand;
-        const exposed = island.areaCells - sheltered;
+        const exposed = areaCells - sheltered;
         const validStorm = (value, cells) => cells ? Number.isFinite(value) && storm.min <= value && value <= storm.max
             : value === null;
         return climateChannels.every(key => rangeIsValid(setting?.climateRange?.[key]))
-            && Number.isSafeInteger(sheltered) && sheltered >= 0 && sheltered <= island.areaCells
+            && Number.isSafeInteger(sheltered) && sheltered >= 0 && sheltered <= areaCells
             && nonnegative(setting.terrainShelter.meanUpwindBarrierSlope)
             && (shelteredStorm === undefined && exposedStorm === undefined
                 || (validStorm(shelteredStorm, sheltered) && validStorm(exposedStorm, exposed)
-                    && Math.abs((shelteredStorm * sheltered + exposedStorm * exposed) / island.areaCells - storm.mean) <= 2e-6))
-            && transport?.landfallCellIndex === (landfall?.landCell ?? null) && transport.seaLinkCount === seaLinkCount
-            && (landfall ? transport.reachableLandCells === island.areaCells && nonnegative(transport.meanDistanceToLandfall)
+                    && Math.abs((shelteredStorm * sheltered + exposedStorm * exposed) / areaCells - storm.mean) <= 2e-6))
+            && Number.isSafeInteger(transport?.seaLinkCount) && transport.seaLinkCount >= 0
+            && (transport.landfallCellIndex === null || (Number.isSafeInteger(transport.landfallCellIndex)
+                && transport.landfallCellIndex >= 0))
+            && (transport.landfallCellIndex !== null ? transport.reachableLandCells === areaCells && nonnegative(transport.meanDistanceToLandfall)
                 && nonnegative(transport.meanAscentToLandfall) : transport.reachableLandCells === 0
                 && transport.meanDistanceToLandfall === null && transport.meanAscentToLandfall === null);
     }
 
-    Object.assign(macro, { measureIslandPhysicalSetting, validateIslandPhysicalSetting });
+    function validateIslandPhysicalSetting(setting, island, landfall, seaLinkCount) {
+        if (setting === undefined) return true;
+        return validateIslandPhysicalSummary(setting, island.areaCells)
+            && setting.transport.landfallCellIndex === (landfall?.landCell ?? null)
+            && setting.transport.seaLinkCount === seaLinkCount;
+    }
+
+    Object.assign(macro, { measureIslandPhysicalSetting, validateIslandPhysicalSetting, validateIslandPhysicalSummary });
 })();
