@@ -685,6 +685,26 @@
         }
     }
 
+    function validateSourceCoverage(geography, support, issues) {
+        const root = support || geography;
+        if (root.environmentalCoverage === undefined && root.reliefWaterAccess === undefined) return;
+        const owner = game.systems.worldgenMacro;
+        const validate = support ? owner?.validateProjectedEnvironmentalCoverage : owner?.validateEnvironmentalCoverage;
+        const path = support ? 'phase2InputBundle.rootSupport' : 'macroGeographyPackage';
+        if (typeof validate !== 'function'
+            || (support?.reliefWaterAccess !== undefined && typeof owner.validateWaterAccessSummary !== 'function')
+            || (!support && geography.environmentalCoverage?.localWater !== undefined
+                && (typeof owner.validateDrainageCoverage !== 'function' || typeof owner.validateWaterAccessSummary !== 'function'))) {
+            addIssue(issues, 'error', 'missing_coverage_validator', path, 'Missing environmental coverage validator.');
+            return;
+        }
+        const source = support ? { ...geography, environmentalCoverage: support.environmentalCoverage,
+            worldBounds: support.worldBounds } : geography;
+        for (const error of validate(source, support?.reliefWaterAccess)) {
+            addIssue(issues, 'error', 'invalid_environmental_coverage', `${path}.environmentalCoverage`, error);
+        }
+    }
+
     function validatePhase2MacroGeographyPackageIntake(input) {
         const macroGeographyPackage = resolveMacroGeographyPackage(input);
         const issues = [];
@@ -816,15 +836,23 @@
         });
 
         validateSourceRecords(macroGeographyPackage, 'macroGeographyPackage', issues);
-        for (const error of window.Game.systems.worldgenMacro?.validateEnvironmentalCoverage?.(macroGeographyPackage) || []) {
-            addIssue(issues, 'error', 'invalid_environmental_coverage', 'macroGeographyPackage.environmentalCoverage', error);
-        }
+        validateSourceCoverage(macroGeographyPackage, null, issues);
         for (const error of window.Game.systems.worldgenMacro?.validateMarineRouteGeometry?.(macroGeographyPackage) || []) {
             addIssue(issues, 'error', 'invalid_marine_route_geometry', 'macroGeographyPackage.marineRouteGeometry', error);
         }
 
-        for (const error of window.Game.systems.worldgenMacro?.validateRegionalIslandEnvironment?.(macroGeographyPackage.regionalArchipelago, macroGeographyPackage) || []) {
-            addIssue(issues, 'error', 'invalid_regional_island_environment', 'macroGeographyPackage.regionalArchipelago.islandEnvironment', error);
+        const regional = macroGeographyPackage.regionalArchipelago;
+        if (regional?.islandEnvironment !== undefined) {
+            const owner = game.systems.worldgenMacro;
+            const path = 'macroGeographyPackage.regionalArchipelago.islandEnvironment';
+            if (typeof owner?.validateRegionalIslandEnvironment !== 'function'
+                || typeof owner.validateWaterAccessSummary !== 'function') {
+                addIssue(issues, 'error', 'missing_coverage_validator', path, 'Missing regional environmental validator.');
+            } else {
+                for (const error of owner.validateRegionalIslandEnvironment(regional, macroGeographyPackage)) {
+                    addIssue(issues, 'error', 'invalid_regional_island_environment', path, error);
+                }
+            }
         }
 
         if (hasOwn(macroGeographyPackage, 'debugArtifacts') && !isPlainObject(macroGeographyPackage.debugArtifacts)) {
@@ -1107,10 +1135,16 @@
                 }
             });
             validateSourceReport(bundleCandidate.rootSupport, 'phase2InputBundle.rootSupport', issues);
-            const { replenishmentReference, reliefWaterAccess } = bundleCandidate.rootSupport;
-            if (replenishmentReference !== undefined && (!Number.isFinite(replenishmentReference)
-                || replenishmentReference < 0 || !isPlainObject(reliefWaterAccess)
-                || replenishmentReference !== phase2.measureReplenishmentReference(reliefWaterAccess))) {
+            const { replenishmentReference, reliefWaterAccess, worldBounds } = bundleCandidate.rootSupport;
+            if (!isPlainObject(worldBounds) || !['width', 'height'].every(key =>
+                Number.isFinite(worldBounds[key]) && worldBounds[key] > 0)) {
+                addIssue(issues, 'error', 'invalid_world_bounds', 'phase2InputBundle.rootSupport.worldBounds',
+                    'Both world dimensions must be positive finite numbers.');
+            }
+            const reference = isPlainObject(reliefWaterAccess)
+                ? phase2.measureReplenishmentReference(reliefWaterAccess) : undefined;
+            if (replenishmentReference !== reference || (replenishmentReference !== undefined
+                && (!Number.isFinite(replenishmentReference) || replenishmentReference < 0))) {
                 addIssue(issues, 'error', 'invalid_replenishment_reference', 'phase2InputBundle.rootSupport.replenishmentReference',
                     'The replenishment reference must match the measured ordinary input per land area.');
             }
@@ -1180,6 +1214,9 @@
                 });
             });
             validateSourceRecords(collections, 'phase2InputBundle.recordCollections', issues);
+            if (isPlainObject(bundleCandidate.rootSupport)) {
+                validateSourceCoverage(collections, bundleCandidate.rootSupport, issues);
+            }
         }
 
         validateFilteredHandoffBundleSection(bundleCandidate.filteredHandoff, issues);

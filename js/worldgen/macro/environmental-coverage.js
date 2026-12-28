@@ -158,8 +158,19 @@
     }
 
     function validateEnvironmentalCoverage(geography) {
+        return validateCoverage(geography, geography.environmentalCoverage?.localWater?.reliefRegions, false);
+    }
+
+    // Phase 2 transports the relief summaries separately. It deliberately omits
+    // raw drainage branches, which are validated before projecting the source.
+    function validateProjectedEnvironmentalCoverage(geography, reliefWaterAccess) {
+        return validateCoverage(geography, reliefWaterAccess, true);
+    }
+
+    function validateCoverage(geography, reliefWaterAccess, projected) {
         const coverage = geography.environmentalCoverage;
-        if (coverage === undefined) return [];
+        if (coverage === undefined) return reliefWaterAccess === undefined ? []
+            : ['Relief water access requires environmental coverage.'];
         const isRecord = value => value && typeof value === 'object' && !Array.isArray(value);
         const collections = { reliefRegions: 'reliefRegionId', climateBands: 'climateBandId', riverBasins: 'riverBasinId' };
         if (coverage?.version !== 1 || Object.keys(collections).some(key => !isRecord(coverage[key]))) {
@@ -167,7 +178,11 @@
         }
         const worldSize = geography.worldBounds?.width * geography.worldBounds?.height;
         const errors = [];
+        if (!Number.isSafeInteger(worldSize) || worldSize <= 0) errors.push('Invalid environmental coverage area.');
         for (const [collection, idField] of Object.entries(collections)) {
+            // Different partitions can have uncovered cells. Within one partition
+            // each source cell belongs to at most one row at a target.
+            const incomingByField = new Map();
             const records = Array.isArray(geography[collection]) ? geography[collection] : [];
             const ids = new Set(records.map(record => record?.[idField]));
             const marineIds = new Set(records.filter(row => row?.marineSource).map(row => row[idField]));
@@ -195,20 +210,45 @@
                         continue;
                     }
                     let overlap = 0;
+                    if (!incomingByField.has(field)) incomingByField.set(field, new Map());
+                    const incoming = incomingByField.get(field);
                     for (const [target, count] of Object.entries(row[field])) {
-                        const targetSize = coverage[targetCollection][target]?.landCellCount;
+                        const targetSize = Object.hasOwn(coverage[targetCollection], target)
+                            ? coverage[targetCollection][target]?.landCellCount : undefined;
                         if (!Number.isSafeInteger(count) || count <= 0 || !Number.isSafeInteger(targetSize) || count > targetSize) {
                             errors.push(`Invalid intersection with ${target} at ${path}.${field}.`);
                             continue;
                         }
                         overlap += count;
+                        const prior = incoming.get(target) || 0;
+                        if (prior <= targetSize && prior + count > targetSize) {
+                            errors.push(`Intersections from ${collection} exceed land coverage of ${targetCollection}.${target}.`);
+                        }
+                        incoming.set(target, prior + count);
                     }
                     if (overlap > row.landCellCount) errors.push(`Intersection counts exceed land coverage at ${path}.${field}.`);
                 }
             }
             if (total > worldSize) errors.push(`Land coverage exceeds world area in ${collection}.`);
         }
-        if (coverage.localWater !== undefined) errors.push(...macro.validateDrainageCoverage(coverage, geography.worldBounds));
+        if (projected) {
+            if (coverage.localWater !== undefined) errors.push('Unprojected drainage in Phase 2 coverage.');
+            if (reliefWaterAccess !== undefined) {
+                if (!isRecord(reliefWaterAccess)
+                    || Object.keys(reliefWaterAccess).length !== Object.keys(coverage.reliefRegions).length) {
+                    errors.push('Projected water access does not cover the relief records.');
+                } else {
+                    for (const [id, row] of Object.entries(coverage.reliefRegions)) {
+                        if (!Object.hasOwn(reliefWaterAccess, id)
+                            || !macro.validateWaterAccessSummary(reliefWaterAccess[id], row?.landCellCount)) {
+                            errors.push(`Invalid projected water access for ${id}.`);
+                        }
+                    }
+                }
+            }
+        } else if (coverage.localWater !== undefined) {
+            errors.push(...macro.validateDrainageCoverage(coverage, geography.worldBounds));
+        }
         if (coverage.reliefRefuges !== undefined) {
             const { reliefRefuges } = coverage;
             if (reliefRefuges?.method !== 'one_macrocell_upwind_final_relief' || !isRecord(reliefRefuges.regions)
@@ -216,7 +256,7 @@
                 errors.push('Invalid macro refuge coverage.');
             } else {
                 for (const id of Object.keys(coverage.reliefRegions)) {
-                    const water = coverage.localWater?.reliefRegions?.[id];
+                    const water = reliefWaterAccess?.[id];
                     if (!water || !validReliefRefuge(reliefRefuges.regions[id], water)) {
                         errors.push(`Invalid macro refuge coverage for ${id}.`);
                     }
@@ -226,5 +266,5 @@
         return errors;
     }
 
-    Object.assign(macro, { buildEnvironmentalCoverage, validateEnvironmentalCoverage, measureReliefRefuges });
+    Object.assign(macro, { buildEnvironmentalCoverage, validateEnvironmentalCoverage, validateProjectedEnvironmentalCoverage, measureReliefRefuges });
 })();

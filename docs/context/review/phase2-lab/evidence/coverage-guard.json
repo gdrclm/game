@@ -1,0 +1,614 @@
+{
+ "smoke": {
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "status": "pass"
+ },
+ "regression": {
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "status": "pass"
+ },
+ "before": "4205dde81ce476b5c3f1767862dea36ab14c3d3e1e36d131065fe68b99a216a6",
+ "current": "e9fcee64269e4e73be15d72cc195b48e52b12d1d90ce46287d2c242563f5cf90",
+ "controls": [
+  {
+   "seed": 2027808484,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "retained": "6e33b54d300f416b2850b5c5dc7fb94c2ad7c933e5f4a11b6858834cff964b27",
+   "clean": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921",
+   "bundle": "6bd194f4d46d7ba531482660e8c9ffe10bce9feb5beb3b5e76a91ea8ceedb8f3",
+   "bypass": {
+    "stages": 9,
+    "status": "pass",
+    "exported": true,
+    "hash": "71c1805c5d34f785aec9b6876999dc19904a92a39e489c402260593d18bf2644"
+   },
+   "reach": {
+    "key": "relief_001",
+    "falseShare": 1.0232558139534884
+   },
+   "gaps": [
+    {
+     "source": "reliefRegions",
+     "field": "climateBandCells",
+     "target": "climateBands",
+     "uncovered": 398,
+     "rows": 97,
+     "full": 63
+    },
+    {
+     "source": "reliefRegions",
+     "field": "riverBasinCells",
+     "target": "riverBasins",
+     "uncovered": 559,
+     "rows": 3,
+     "full": 0
+    },
+    {
+     "source": "climateBands",
+     "field": "riverBasinCells",
+     "target": "riverBasins",
+     "uncovered": 169,
+     "rows": 3,
+     "full": 0
+    }
+   ],
+   "missing": [
+    {
+     "owner": "validateEnvironmentalCoverage",
+     "checks": 1
+    },
+    {
+     "owner": "validateProjectedEnvironmentalCoverage",
+     "checks": 1
+    },
+    {
+     "owner": "validateWaterAccessSummary",
+     "checks": 2
+    },
+    {
+     "owner": "validateDrainageCoverage",
+     "checks": 1
+    },
+    {
+     "owner": "validateRegionalIslandEnvironment",
+     "checks": 1
+    }
+   ],
+   "stages": 9,
+   "families": 7,
+   "checks": 37,
+   "projected": 24,
+   "root": 15,
+   "cases": [
+    {
+     "name": "negative area",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "lost area",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "unsupported version",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "unknown target",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "excess overlap",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "invalid relation",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "target overdrawn",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": true,
+      "blocked": true
+     }
+    },
+    {
+     "name": "wet patch outside refuge",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "wrong method",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "extra summary",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "source count",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "inverted flow",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "inverted supply",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "negative climb",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "false reach",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "absent row",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "orphan profile",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "drainage injected",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "null geometry",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "wrong scale",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_world_bounds",
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "missing reference",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_replenishment_reference"
+     ]
+    },
+    {
+     "name": "unmatched reference",
+     "formerlyPassed": false,
+     "blocked": [
+      "invalid_replenishment_reference"
+     ]
+    },
+    {
+     "name": "missing summaries",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "no local measurement",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    }
+   ]
+  },
+  {
+   "seed": 3224355349,
+   "generationVersion": "worldgen-v1-legacy",
+   "retained": "ef9e02f4fe48a4e34332252beda1ec597f4fba71de65dbc648a54764751e996a",
+   "clean": "fd1d11f9c1e99b6995ab089ab5cf18b893326a99db160f099e6376e79a55abd3",
+   "bundle": "378a60feff5fcaf6cd1121aeca7c7d92d72f99d05e04d836439ee4fa790c035b",
+   "reach": {
+    "key": "relief_001",
+    "falseShare": 1.000150579731968
+   },
+   "gaps": [
+    {
+     "source": "reliefRegions",
+     "field": "climateBandCells",
+     "target": "climateBands",
+     "uncovered": 625,
+     "rows": 172,
+     "full": 112
+    },
+    {
+     "source": "reliefRegions",
+     "field": "riverBasinCells",
+     "target": "riverBasins",
+     "uncovered": 902,
+     "rows": 6,
+     "full": 0
+    },
+    {
+     "source": "climateBands",
+     "field": "riverBasinCells",
+     "target": "riverBasins",
+     "uncovered": 277,
+     "rows": 6,
+     "full": 0
+    }
+   ],
+   "missing": [
+    {
+     "owner": "validateEnvironmentalCoverage",
+     "checks": 1
+    },
+    {
+     "owner": "validateProjectedEnvironmentalCoverage",
+     "checks": 1
+    },
+    {
+     "owner": "validateWaterAccessSummary",
+     "checks": 2
+    },
+    {
+     "owner": "validateDrainageCoverage",
+     "checks": 1
+    },
+    {
+     "owner": "validateRegionalIslandEnvironment",
+     "checks": 1
+    }
+   ],
+   "stages": 9,
+   "families": 7,
+   "checks": 37,
+   "projected": 24,
+   "root": 15,
+   "cases": [
+    {
+     "name": "negative area",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "lost area",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "unsupported version",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "unknown target",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "excess overlap",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "invalid relation",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "target overdrawn",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": true,
+      "blocked": true
+     }
+    },
+    {
+     "name": "wet patch outside refuge",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "wrong method",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "extra summary",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "source count",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "inverted flow",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "inverted supply",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "negative climb",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "false reach",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ],
+     "source": {
+      "formerlyPassed": false,
+      "blocked": true
+     }
+    },
+    {
+     "name": "absent row",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "orphan profile",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "drainage injected",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "null geometry",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "wrong scale",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_world_bounds",
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "missing reference",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_replenishment_reference"
+     ]
+    },
+    {
+     "name": "unmatched reference",
+     "formerlyPassed": false,
+     "blocked": [
+      "invalid_replenishment_reference"
+     ]
+    },
+    {
+     "name": "missing summaries",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    },
+    {
+     "name": "no local measurement",
+     "formerlyPassed": true,
+     "blocked": [
+      "invalid_environmental_coverage"
+     ]
+    }
+   ]
+  }
+ ]
+}
