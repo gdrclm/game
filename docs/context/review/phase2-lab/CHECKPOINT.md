@@ -220,3 +220,20 @@ python "$I/wind_plot.py" "$O"
 ```
 
 Дефекты. Переносимость на собственный влажностный режим недостаточна. При 24,5 м/с 40 отсчётов против 13 на отложенном секторе. Не присваивать эту реализацию обязательным полям. Проверить климатическую опору в переносимых условиях, независимо продолжить восстановление полей и контрастов Phase 2, включая области с неполной водной опорой. Следующая операция — сопоставить восемь физических коллекций с реальными владельцами на пяти состояниях при строгом отказе по недостающим полям. F8/F9 и Foundation Closure открыты.
+## Строгий контроль владельцев записей
+
+Исходный HEAD `831f375`. [Воспроизведение обхода](RECORD_BOUNDARY.md) и [контроли](evidence/record-guard.json). Предыдущая проверка intake записывала также SHA модулей. Для текущего шага сверить его с отдельным протоколом ревизии. Для исходной проверки выше использовать неизменный код `831f375`. Контрольные .wire и переменные определены в начале журнала.
+
+```bash
+mkdir -p "$TMP/contracts-base" "$TMP/report-base"
+git archive 831f375 js/worldgen | tar -x -C "$TMP/contracts-base"
+git archive 033fa18 js/worldgen | tar -x -C "$TMP/report-base"
+node "$I/record_guard.cjs" "$CTRL" "$TMP/contracts-base" | cmp - "$I/evidence/record-guard.json"
+node "$I/replay.cjs" "$CTRL" | cmp - "$I/evidence/strict-replay.json"
+node "$I/intake.cjs" "$CTRL" "$TMP/report-base" > "$TMP/intake-current.json"
+node -e 'const fs=require("node:fs"),[r,p,m]=process.argv.slice(1).map(f=>JSON.parse(fs.readFileSync(f)));require("node:assert/strict").deepEqual(r,{...p,current:m.current})' "$TMP/intake-current.json" "$I/evidence/intake.json" "$I/evidence/record-guard.json"
+node "$I/projection-test.cjs" "$CTRL" "$TMP" | cmp - "$I/evidence/projection.json"
+node "$I/../streams-adoption/transition.cjs" | cmp - "$I/../streams-adoption/transition.jsonl"
+```
+
+Дефекты. Разрыв между отдельным валидатором записи и движком устранён. Отдельно проверить поддержку окружающих полей в подготовленном входе. Далее сравнить физические адреса при изменении переноса пара и отделить действительную реакцию воды от переноса по границам районов. F8/F9 и Foundation Closure открыты.

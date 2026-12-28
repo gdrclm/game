@@ -672,6 +672,19 @@
         }
     }
 
+    function validateSourceRecords(collections, path, issues) {
+        const validate = game.systems.worldgenMacro?.validateMacroRecordCollections;
+        if (typeof validate !== 'function') {
+            addIssue(issues, 'error', 'missing_macro_record_validator', path, 'Phase 1 record validation is required.');
+            return;
+        }
+        for (const { collection, index, message } of validate(collections)) {
+            const group = PHYSICAL_RECORD_COLLECTION_KEYS.includes(collection) ? 'physical' : 'structural';
+            const prefix = path === 'macroGeographyPackage' ? path : `${path}.${group}`;
+            addIssue(issues, 'error', 'invalid_macro_record', `${prefix}.${collection}[${index}]`, message);
+        }
+    }
+
     function validatePhase2MacroGeographyPackageIntake(input) {
         const macroGeographyPackage = resolveMacroGeographyPackage(input);
         const issues = [];
@@ -802,6 +815,7 @@
             });
         });
 
+        validateSourceRecords(macroGeographyPackage, 'macroGeographyPackage', issues);
         for (const error of window.Game.systems.worldgenMacro?.validateEnvironmentalCoverage?.(macroGeographyPackage) || []) {
             addIssue(issues, 'error', 'invalid_environmental_coverage', 'macroGeographyPackage.environmentalCoverage', error);
         }
@@ -1122,6 +1136,7 @@
                 'Phase2InputBundle.recordCollections must be an object.'
             );
         } else {
+            const collections = {};
             [
                 ['physical', PHYSICAL_RECORD_COLLECTION_KEYS],
                 ['structural', STRUCTURAL_RECORD_COLLECTION_KEYS]
@@ -1151,6 +1166,7 @@
                         return;
                     }
 
+                    collections[recordKey] = group[recordKey];
                     const minimumCount = PHASE2_RECORD_COLLECTION_MIN_COUNTS[recordKey] || 1;
                     if (group[recordKey].length < minimumCount) {
                         addIssue(
@@ -1163,6 +1179,7 @@
                     }
                 });
             });
+            validateSourceRecords(collections, 'phase2InputBundle.recordCollections', issues);
         }
 
         validateFilteredHandoffBundleSection(bundleCandidate.filteredHandoff, issues);

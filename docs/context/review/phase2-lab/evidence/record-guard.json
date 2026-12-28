@@ -1,0 +1,714 @@
+{
+ "smoke": {
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "status": "pass"
+ },
+ "regression": {
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "status": "pass"
+ },
+ "before": "c149dd6eec2d0605880e6dd3adc7ecbdd8eb5e76bc9bd3761dd624ab0adb3daf",
+ "current": "4205dde81ce476b5c3f1767862dea36ab14c3d3e1e36d131065fe68b99a216a6",
+ "controls": [
+  {
+   "seed": 2027808484,
+   "generationVersion": "worldgen-v1-causal-streams",
+   "retained": "6e33b54d300f416b2850b5c5dc7fb94c2ad7c933e5f4a11b6858834cff964b27",
+   "clean": "763a99c4963eb4fc62443672257352748a376002a5aba2de8d8bd2f4d21e0921",
+   "acceptedInvalidBefore": {
+    "stages": 9,
+    "status": "pass",
+    "exportHash": "f30061f11f91c890ce81680b7d4108dc17cdb554315b2154e4c368c7d558d29f"
+   },
+   "restored": true,
+   "stages": 9,
+   "families": 7,
+   "checks": 37,
+   "root": 55,
+   "bundle": 52,
+   "missingValidators": 2,
+   "cases": [
+    {
+     "key": "plates",
+     "reason": "missing upliftBias",
+     "index": 0,
+     "issue": "[plateRecord] Missing required key \"upliftBias\"."
+    },
+    {
+     "key": "plates",
+     "reason": "null upliftBias",
+     "index": 0,
+     "issue": "[plateRecord] \"upliftBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "plates",
+     "reason": "duplicate",
+     "index": 8,
+     "issue": "Duplicate \"plateId\" (plate_01)."
+    },
+    {
+     "key": "continents",
+     "reason": "missing nameSeed",
+     "index": 0,
+     "issue": "[continentRecord] Missing required key \"nameSeed\"."
+    },
+    {
+     "key": "continents",
+     "reason": "null nameSeed",
+     "index": 0,
+     "issue": "[continentRecord] \"nameSeed\" must be a non-empty string."
+    },
+    {
+     "key": "continents",
+     "reason": "duplicate",
+     "index": 2,
+     "issue": "Duplicate \"continentId\" (cont_01)."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "missing stormPressure",
+     "index": 0,
+     "issue": "[seaRegionRecord] Missing required key \"stormPressure\"."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "null stormPressure",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "duplicate",
+     "index": 1,
+     "issue": "Duplicate \"seaRegionId\" (sea_01)."
+    },
+    {
+     "key": "mountainSystems",
+     "reason": "missing ridgeContinuity",
+     "index": 0,
+     "issue": "[mountainSystemRecord] Missing required key \"ridgeContinuity\"."
+    },
+    {
+     "key": "mountainSystems",
+     "reason": "null ridgeContinuity",
+     "index": 0,
+     "issue": "[mountainSystemRecord] \"ridgeContinuity\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "mountainSystems",
+     "reason": "duplicate",
+     "index": 1,
+     "issue": "Duplicate \"mountainSystemId\" (mnt_01)."
+    },
+    {
+     "key": "volcanicZones",
+     "reason": "missing activityBias",
+     "index": 0,
+     "issue": "[volcanicZoneRecord] Missing required key \"activityBias\"."
+    },
+    {
+     "key": "volcanicZones",
+     "reason": "null activityBias",
+     "index": 0,
+     "issue": "[volcanicZoneRecord] \"activityBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "volcanicZones",
+     "reason": "duplicate",
+     "index": 6,
+     "issue": "Duplicate \"volcanicZoneId\" (volc_arc_guide_01)."
+    },
+    {
+     "key": "riverBasins",
+     "reason": "missing catchmentScale",
+     "index": 0,
+     "issue": "[riverBasinRecord] Missing required key \"catchmentScale\"."
+    },
+    {
+     "key": "riverBasins",
+     "reason": "null catchmentScale",
+     "index": 0,
+     "issue": "[riverBasinRecord] \"catchmentScale\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "riverBasins",
+     "reason": "duplicate",
+     "index": 3,
+     "issue": "Duplicate \"riverBasinId\" (basin_001)."
+    },
+    {
+     "key": "climateBands",
+     "reason": "missing humidityBias",
+     "index": 0,
+     "issue": "[climateBandRecord] Missing required key \"humidityBias\"."
+    },
+    {
+     "key": "climateBands",
+     "reason": "null humidityBias",
+     "index": 0,
+     "issue": "[climateBandRecord] \"humidityBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "climateBands",
+     "reason": "duplicate",
+     "index": 97,
+     "issue": "Duplicate \"climateBandId\" (climate_001)."
+    },
+    {
+     "key": "reliefRegions",
+     "reason": "missing elevationBias",
+     "index": 0,
+     "issue": "[reliefRegionRecord] Missing required key \"elevationBias\"."
+    },
+    {
+     "key": "reliefRegions",
+     "reason": "null elevationBias",
+     "index": 0,
+     "issue": "[reliefRegionRecord] \"elevationBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "reliefRegions",
+     "reason": "duplicate",
+     "index": 5,
+     "issue": "Duplicate \"reliefRegionId\" (relief_001)."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "missing connectiveValue",
+     "index": 0,
+     "issue": "[archipelagoRegionRecord] Missing required key \"connectiveValue\"."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "null connectiveValue",
+     "index": 0,
+     "issue": "[archipelagoRegionRecord] \"connectiveValue\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "duplicate",
+     "index": 1,
+     "issue": "Duplicate \"archipelagoId\" (arch_001)."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "missing coastalOpportunityScore",
+     "index": 0,
+     "issue": "\"coastalOpportunityScore\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "null coastalOpportunityScore",
+     "index": 0,
+     "issue": "\"coastalOpportunityScore\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "duplicate",
+     "index": 8,
+     "issue": "Duplicate \"coastalNodeId\" (coastal_access_5228)."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "missing controlValue",
+     "index": 0,
+     "issue": "[chokepointRecord] Missing required key \"controlValue\"."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "null controlValue",
+     "index": 0,
+     "issue": "[chokepointRecord] \"controlValue\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "duplicate",
+     "index": 4,
+     "issue": "Duplicate \"chokepointId\" (chk_coastal_inlet_10362_12922)."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "missing baseCost",
+     "index": 0,
+     "issue": "[macroRouteRecord] Missing required key \"baseCost\"."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "null baseCost",
+     "index": 0,
+     "issue": "[macroRouteRecord] \"baseCost\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "duplicate",
+     "index": 6,
+     "issue": "Duplicate \"routeId\" (macro_route_001)."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "missing isolation",
+     "index": 0,
+     "issue": "\"isolation\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "null isolation",
+     "index": 0,
+     "issue": "\"isolation\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "duplicate",
+     "index": 1,
+     "issue": "Duplicate \"zoneId\" (iso_001)."
+    },
+    {
+     "key": "strategicRegions",
+     "reason": "missing stabilityScore",
+     "index": 0,
+     "issue": "[strategicRegionRecord] Missing required key \"stabilityScore\"."
+    },
+    {
+     "key": "strategicRegions",
+     "reason": "null stabilityScore",
+     "index": 0,
+     "issue": "[strategicRegionRecord] \"stabilityScore\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "strategicRegions",
+     "reason": "duplicate",
+     "index": 8,
+     "issue": "Duplicate \"regionId\" (str_imperial_core_001)."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "not finite",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "string",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "negative",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "outside",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "broken link",
+     "index": 0,
+     "issue": "\"climateBandIds\" does not resolve: missing_band."
+    },
+    {
+     "key": "continents",
+     "reason": "unknown terrain",
+     "index": 0,
+     "issue": "\"reliefRegionIds\" does not resolve: missing_rock."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "unknown navigation",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "unknown waypoint",
+     "index": 0,
+     "issue": "\"through\" does not resolve: missing_choke."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "unknown destination",
+     "index": 0,
+     "issue": "\"toRegion\" does not resolve: missing_end."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "unknown waterway",
+     "index": 0,
+     "issue": "\"adjacentRegions\" does not resolve: missing_sea."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "no supply source",
+     "index": 0,
+     "issue": "\"resupplyDifficulty\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "empty object",
+     "index": 0,
+     "issue": "Missing or invalid \"coastalNodeId\"."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "invalid primary",
+     "index": 0,
+     "issue": "[archipelagoRegionRecord] \"primarySeaRegionId\" must reference an entry present in \"seaRegionIds\"."
+    }
+   ]
+  },
+  {
+   "seed": 3224355349,
+   "generationVersion": "worldgen-v1-legacy",
+   "retained": "ef9e02f4fe48a4e34332252beda1ec597f4fba71de65dbc648a54764751e996a",
+   "clean": "fd1d11f9c1e99b6995ab089ab5cf18b893326a99db160f099e6376e79a55abd3",
+   "acceptedInvalidBefore": null,
+   "restored": true,
+   "stages": 9,
+   "families": 7,
+   "checks": 37,
+   "root": 55,
+   "bundle": 52,
+   "missingValidators": 2,
+   "cases": [
+    {
+     "key": "plates",
+     "reason": "missing upliftBias",
+     "index": 0,
+     "issue": "[plateRecord] Missing required key \"upliftBias\"."
+    },
+    {
+     "key": "plates",
+     "reason": "null upliftBias",
+     "index": 0,
+     "issue": "[plateRecord] \"upliftBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "plates",
+     "reason": "duplicate",
+     "index": 8,
+     "issue": "Duplicate \"plateId\" (plate_01)."
+    },
+    {
+     "key": "continents",
+     "reason": "missing nameSeed",
+     "index": 0,
+     "issue": "[continentRecord] Missing required key \"nameSeed\"."
+    },
+    {
+     "key": "continents",
+     "reason": "null nameSeed",
+     "index": 0,
+     "issue": "[continentRecord] \"nameSeed\" must be a non-empty string."
+    },
+    {
+     "key": "continents",
+     "reason": "duplicate",
+     "index": 2,
+     "issue": "Duplicate \"continentId\" (cont_01)."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "missing stormPressure",
+     "index": 0,
+     "issue": "[seaRegionRecord] Missing required key \"stormPressure\"."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "null stormPressure",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "duplicate",
+     "index": 2,
+     "issue": "Duplicate \"seaRegionId\" (sea_01)."
+    },
+    {
+     "key": "mountainSystems",
+     "reason": "missing ridgeContinuity",
+     "index": 0,
+     "issue": "[mountainSystemRecord] Missing required key \"ridgeContinuity\"."
+    },
+    {
+     "key": "mountainSystems",
+     "reason": "null ridgeContinuity",
+     "index": 0,
+     "issue": "[mountainSystemRecord] \"ridgeContinuity\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "mountainSystems",
+     "reason": "duplicate",
+     "index": 6,
+     "issue": "Duplicate \"mountainSystemId\" (mnt_01)."
+    },
+    {
+     "key": "volcanicZones",
+     "reason": "missing activityBias",
+     "index": 0,
+     "issue": "[volcanicZoneRecord] Missing required key \"activityBias\"."
+    },
+    {
+     "key": "volcanicZones",
+     "reason": "null activityBias",
+     "index": 0,
+     "issue": "[volcanicZoneRecord] \"activityBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "volcanicZones",
+     "reason": "duplicate",
+     "index": 12,
+     "issue": "Duplicate \"volcanicZoneId\" (volc_arc_guide_01)."
+    },
+    {
+     "key": "riverBasins",
+     "reason": "missing catchmentScale",
+     "index": 0,
+     "issue": "[riverBasinRecord] Missing required key \"catchmentScale\"."
+    },
+    {
+     "key": "riverBasins",
+     "reason": "null catchmentScale",
+     "index": 0,
+     "issue": "[riverBasinRecord] \"catchmentScale\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "riverBasins",
+     "reason": "duplicate",
+     "index": 6,
+     "issue": "Duplicate \"riverBasinId\" (basin_001)."
+    },
+    {
+     "key": "climateBands",
+     "reason": "missing humidityBias",
+     "index": 0,
+     "issue": "[climateBandRecord] Missing required key \"humidityBias\"."
+    },
+    {
+     "key": "climateBands",
+     "reason": "null humidityBias",
+     "index": 0,
+     "issue": "[climateBandRecord] \"humidityBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "climateBands",
+     "reason": "duplicate",
+     "index": 172,
+     "issue": "Duplicate \"climateBandId\" (climate_001)."
+    },
+    {
+     "key": "reliefRegions",
+     "reason": "missing elevationBias",
+     "index": 0,
+     "issue": "[reliefRegionRecord] Missing required key \"elevationBias\"."
+    },
+    {
+     "key": "reliefRegions",
+     "reason": "null elevationBias",
+     "index": 0,
+     "issue": "[reliefRegionRecord] \"elevationBias\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "reliefRegions",
+     "reason": "duplicate",
+     "index": 5,
+     "issue": "Duplicate \"reliefRegionId\" (relief_001)."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "missing connectiveValue",
+     "index": 0,
+     "issue": "[archipelagoRegionRecord] Missing required key \"connectiveValue\"."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "null connectiveValue",
+     "index": 0,
+     "issue": "[archipelagoRegionRecord] \"connectiveValue\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "duplicate",
+     "index": 1,
+     "issue": "Duplicate \"archipelagoId\" (arch_001)."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "missing coastalOpportunityScore",
+     "index": 0,
+     "issue": "\"coastalOpportunityScore\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "null coastalOpportunityScore",
+     "index": 0,
+     "issue": "\"coastalOpportunityScore\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "duplicate",
+     "index": 9,
+     "issue": "Duplicate \"coastalNodeId\" (coastal_access_221)."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "missing controlValue",
+     "index": 0,
+     "issue": "[chokepointRecord] Missing required key \"controlValue\"."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "null controlValue",
+     "index": 0,
+     "issue": "[chokepointRecord] \"controlValue\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "duplicate",
+     "index": 4,
+     "issue": "Duplicate \"chokepointId\" (chk_coastal_inlet_21361_24177)."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "missing baseCost",
+     "index": 0,
+     "issue": "[macroRouteRecord] Missing required key \"baseCost\"."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "null baseCost",
+     "index": 0,
+     "issue": "[macroRouteRecord] \"baseCost\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "duplicate",
+     "index": 10,
+     "issue": "Duplicate \"routeId\" (macro_route_001)."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "missing isolation",
+     "index": 0,
+     "issue": "\"isolation\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "null isolation",
+     "index": 0,
+     "issue": "\"isolation\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "duplicate",
+     "index": 1,
+     "issue": "Duplicate \"zoneId\" (iso_001)."
+    },
+    {
+     "key": "strategicRegions",
+     "reason": "missing stabilityScore",
+     "index": 0,
+     "issue": "[strategicRegionRecord] Missing required key \"stabilityScore\"."
+    },
+    {
+     "key": "strategicRegions",
+     "reason": "null stabilityScore",
+     "index": 0,
+     "issue": "[strategicRegionRecord] \"stabilityScore\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "strategicRegions",
+     "reason": "duplicate",
+     "index": 11,
+     "issue": "Duplicate \"regionId\" (str_imperial_core_001)."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "not finite",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "string",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "negative",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "outside",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "broken link",
+     "index": 0,
+     "issue": "\"climateBandIds\" does not resolve: missing_band."
+    },
+    {
+     "key": "continents",
+     "reason": "unknown terrain",
+     "index": 0,
+     "issue": "\"reliefRegionIds\" does not resolve: missing_rock."
+    },
+    {
+     "key": "seaRegions",
+     "reason": "unknown navigation",
+     "index": 0,
+     "issue": "[seaRegionRecord] \"navigability\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "unknown waypoint",
+     "index": 0,
+     "issue": "\"through\" does not resolve: missing_choke."
+    },
+    {
+     "key": "macroRoutes",
+     "reason": "unknown destination",
+     "index": 0,
+     "issue": "\"toRegion\" does not resolve: missing_end."
+    },
+    {
+     "key": "chokepoints",
+     "reason": "unknown waterway",
+     "index": 0,
+     "issue": "\"adjacentRegions\" does not resolve: missing_sea."
+    },
+    {
+     "key": "isolatedZones",
+     "reason": "no supply source",
+     "index": 0,
+     "issue": "\"resupplyDifficulty\" must be a number in the 0..1 range."
+    },
+    {
+     "key": "coastalOpportunityMap",
+     "reason": "empty object",
+     "index": 0,
+     "issue": "Missing or invalid \"coastalNodeId\"."
+    },
+    {
+     "key": "archipelagoRegions",
+     "reason": "invalid primary",
+     "index": 0,
+     "issue": "[archipelagoRegionRecord] \"primarySeaRegionId\" must reference an entry present in \"seaRegionIds\"."
+    }
+   ]
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 # macro
 
+`js/worldgen/macro/contracts.js` → `validateMacroRecordCollections` сверяет значения и связи. Общий вызов из `foundation/record-references.js` и [[phase2]]. [Причина](../docs/context/review/phase2-lab/RECORD_BOUNDARY.md).
+
 [Связность островов](../docs/context/review/phase2-lab/LOCAL_CONNECTIONS.md) · `docs/context/review/phase2-lab/local_water.py:geometry` → `alternative.py:explain` → `local_service.cjs:connect`. Временные окна 847 пар и 219 групп проверяет `local_check.py`. Обход между прежними высадками не меняет выбор стратегических терминалов.
 
 [Морские связи](../docs/context/review/phase2-lab/MARINE_LINKS.md) · `docs/context/review/phase2-lab/open_water.py:physical` → `marine_links.py:bind` → `incidence.cjs:carriers`. Предварительное движение, погода, фактическое участие группы и срез пути раздельны.

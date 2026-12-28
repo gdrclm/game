@@ -560,6 +560,102 @@
         errors.push(`[${CONTRACT_ID}] ${message}`);
     }
 
+    // Collection presence and cardinality are owned by the package or input bundle.
+    // Validate the records themselves before any consumer can coerce a missing physical value.
+    const RECORD_OWNERS = Object.freeze({
+        plates: ['plateId', 'validatePlateRecord'],
+        continents: ['continentId', 'validateContinentRecord'],
+        seaRegions: ['seaRegionId', 'validateSeaRegionRecord'],
+        mountainSystems: ['mountainSystemId', 'validateMountainSystemRecord'],
+        volcanicZones: ['volcanicZoneId', 'validateVolcanicZoneRecord'],
+        riverBasins: ['riverBasinId', 'validateRiverBasinRecord'],
+        climateBands: ['climateBandId', 'validateClimateBandRecord'],
+        reliefRegions: ['reliefRegionId', 'validateReliefRegionRecord'],
+        archipelagoRegions: ['archipelagoId', 'validateArchipelagoRegionRecord'],
+        chokepoints: ['chokepointId', 'validateChokepointRecord'],
+        macroRoutes: ['routeId', 'validateMacroRouteRecord'],
+        strategicRegions: ['regionId', 'validateStrategicRegionRecord'],
+        coastalOpportunityMap: ['coastalNodeId'],
+        isolatedZones: ['zoneId']
+    });
+
+    const targetsByField = {
+        plateIds: ['plates'], primaryPlateId: ['plates'],
+        continentIds: ['continents'], continentId: ['continents'],
+        reliefRegionIds: ['reliefRegions'], primaryReliefRegionId: ['reliefRegions'],
+        climateBandIds: ['climateBands'], primaryClimateBandId: ['climateBands'],
+        seaRegionIds: ['seaRegions'], primarySeaRegionId: ['seaRegions'], seaRegionId: ['seaRegions'],
+        adjacentSeaRegionIds: ['seaRegions'], terminalSeaRegionIds: ['seaRegions'],
+        mountainSystemIds: ['mountainSystems'], sourceMountainSystemIds: ['mountainSystems'],
+        macroRouteIds: ['macroRoutes'], chokepointIds: ['chokepoints'], supportingChokepointIds: ['chokepoints'],
+        strategicRegionIds: ['strategicRegions']
+    };
+    const spatialCollections = ['continents', 'reliefRegions', 'seaRegions', 'archipelagoRegions'];
+    const routeWaypoints = [...spatialCollections, 'chokepoints'];
+    const spatialFields = ['adjacentRegions', 'fromRegion', 'toRegion', 'through'];
+
+    function validateMacroRecordCollections(collections, requireAll = false) {
+        const issues = [];
+        const indices = new Map();
+        const links = [];
+        for (const [collection, [idField, owner]] of Object.entries(RECORD_OWNERS)) {
+            const rows = collections?.[collection];
+            if (!Array.isArray(rows)) {
+                if (requireAll) issues.push({ collection, message: 'Required collection is absent.' });
+                continue;
+            }
+            const ids = new Set();
+            indices.set(collection, ids);
+            for (let index = 0; index < rows.length; index += 1) {
+                const record = rows[index];
+                const issue = message => issues.push({ collection, index, message });
+                if (!isPlainObject(record)) {
+                    issue('Expected a record object.');
+                    continue;
+                }
+                const id = record[idField];
+                if (typeof id !== 'string' || !id.trim()) issue(`Missing or invalid "${idField}".`);
+                else if (ids.has(id)) issue(`Duplicate "${idField}" (${id}).`);
+                else ids.add(id);
+                if (owner) {
+                    if (typeof macro[owner] !== 'function') issue(`Missing record validator ${owner}.`);
+                    else for (const error of macro[owner](record).errors) issue(error);
+                } else {
+                    // These two rows have no standalone record contract. Check only the
+                    // shared numerical inputs of their existing physical producers.
+                    const fields = collection === 'coastalOpportunityMap'
+                        ? ['coastalOpportunityScore']
+                        : ['isolation', 'resupplyDifficulty', 'autonomousSurvivalScore', 'lossInCollapseLikelihood'];
+                    for (const field of fields) {
+                        if (!Number.isFinite(record[field]) || record[field] < 0 || record[field] > 1) {
+                            issue(`"${field}" must be a number in the 0..1 range.`);
+                        }
+                    }
+                    if (collection === 'isolatedZones' && (typeof record.type !== 'string' || !record.type.trim())) {
+                        issue('Missing isolation type.');
+                    }
+                }
+                for (const [field, value] of Object.entries(record)) {
+                    const targets = collection === 'macroRoutes' && field === 'through'
+                        ? routeWaypoints : hasOwn(targetsByField, field) ? targetsByField[field]
+                            : spatialFields.includes(field) ? spatialCollections : null;
+                    if (targets) links.push({ collection, index, field, targets, value });
+                }
+            }
+        }
+        // The prebuilt Phase 2 bundle intentionally omits the plate collection.
+        for (const { collection, index, field, targets, value } of links) {
+            if (!targets.some(target => indices.has(target))) continue;
+            const references = Array.isArray(value) ? value : [value].filter(Boolean);
+            for (const ref of references) {
+                if (!targets.some(target => indices.get(target)?.has(ref))) {
+                    issues.push({ collection, index, message: `"${field}" does not resolve: ${String(ref)}.` });
+                }
+            }
+        }
+        return issues;
+    }
+
     function validateArrayField(candidate, key, errors) {
         if (!hasOwn(candidate, key)) {
             return;
@@ -757,6 +853,9 @@
         ROOT_ARRAY_KEYS.forEach((key) => {
             validateArrayField(candidate, key, errors);
         });
+        for (const { collection, index, message } of validateMacroRecordCollections(candidate)) {
+            pushError(errors, `${collection}[${index}] ${message}`);
+        }
         for (const error of macro.validateEnvironmentalCoverage?.(candidate) || []) pushError(errors, error);
         for (const error of macro.validateRegionalArchipelago?.(candidate.regionalArchipelago, candidate) || []) pushError(errors, error);
         for (const error of macro.validateMarineRouteGeometry?.(candidate) || []) pushError(errors, error);
@@ -852,6 +951,7 @@
         createValidationReportSkeleton,
         createMacroGeographyPackageSkeleton,
         validateValidationReport,
+        validateMacroRecordCollections,
         assertValidationReport,
         validateMacroGeographyPackage,
         assertMacroGeographyPackage
