@@ -9,18 +9,22 @@ from simulation import (inputs,Planet,N,SHAPE,KGM,State,Clock,grid,Basins,
 from seasons5 import advance
 from proof4 import mass,events,fingerprint,season
 from ground import read_solid
-from transit import Transit,VERSION
+from transit import Transit
+from condensable import Limited
 from air_record import Witness
+from duration import Measure
 
 
-def prepare(p,base,s,*,r,segments,refinement):
+def prepare(p,base,s,*,r,segments,refinement,profile=False):
     m,x=read_solid(base,s)
     inp=inputs(s)
     if not (inp['W']==m['W'] and inp['streams']==m['streams'] and m['mesh']==p.hash
             and m['area']==p.area and m['profile']==inp['profileHash']):
         raise ValueError('mismatched physical context')
     z=x['z'].reshape(SHAPE)
-    driver=Transit(p,z,inp['wind'],r=r,segments=segments,refinement=refinement)
+    cls=Limited if profile else Transit
+    label='sill' if profile else 'layer'
+    driver=cls(p,z,inp['wind'],r=r,segments=segments,refinement=refinement)
     g=grid(p,z,driver.flow,(z<=0).astype(float))
     basin=Basins(p,z,g.down,g.wet)
     state=State.initial(np.maximum(-z,0)*KGM)
@@ -31,16 +35,21 @@ def prepare(p,base,s,*,r,segments,refinement):
     active=witness.attach(state,clock,g,driver)
     fixed=dict(**x,down=g.down.ravel(),basins=basin.labels.ravel())
     manifest=dict(**{k:m[k] for k in ('seed','profile','streams','W','area','mesh','geology','centres')},
-                  version=VERSION,mode=f'layer-{r}-{segments}-{refinement}',origin=fingerprint(m),
+                  version=driver.summary()['version'],mode=f'{label}-{r}-{segments}-{refinement}',origin=fingerprint(m),
                   forcing=driver.summary(),support=digest(z.ravel()),flow=driver.stats,steps=driver.n,
                   levels=[1,2,3,4],snowExchange=True,heatAccumulator='Kahan',
                   regional=m['fine'],staticHash=season_signature(fixed))
     return manifest,active,clock,g,basin,driver,fixed,witness
 
 
-def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None):
+def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None,profile=False,ticks=False):
     start=time.monotonic()
-    m,state,clock,g,basin,driver,x,witness=prepare(p,base,s,r=r,segments=segments,refinement=refinement)
+    m,state,clock,g,basin,driver,x,witness=prepare(p,base,s,r=r,segments=segments,refinement=refinement,profile=profile)
+    if ticks:
+        if not profile:
+            raise ValueError('use the separately versioned profile experiment')
+        m['mode']+='-ticks'
+        witness.ticks=Measure(g,driver.n)
     folder=destination if destination is not None else base/m['mode']
     folder.mkdir(exist_ok=True,parents=True)
     tag=folder/str(s)
@@ -56,6 +65,8 @@ def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None):
             assert before==rows[-1]['end']
         stocks=state.stocks()
         obs,worst,span=advance(state,g,basin,clock,driver,j%4)
+        if ticks:
+            witness.ticks.commit(j,obs)
         checks=check_budget(stocks,state,obs,total)
         masks=basin.report(state.lake)
         assert masks['lakeM3']<=masks['capacityM3']*(1+1e-10) and worst/total<=1e-9
@@ -71,6 +82,8 @@ def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None):
     bits=np.stack(clock.history)
     m.update(years=years,seasons=rows,events=clock_signature(bits),fields=sorted(data),
              windows=season_signature(timeline))
+    if ticks:
+        m['activityClock']=witness.ticks.proof()
     mass(data)
     episodes=events(m,data,bits)
     fields,atm,proof=witness.finish(m,data,timeline)
@@ -98,6 +111,8 @@ if __name__=='__main__':
     parser.add_argument('--segments',type=int,default=16)
     parser.add_argument('--refinement',type=int,default=1)
     parser.add_argument('--destination',type=Path)
+    parser.add_argument('--profile',action='store_true')
+    parser.add_argument('--ticks',action='store_true')
     args=vars(parser.parse_args())
     seeds=args.pop('seeds')
     assert all(0<=s<2**32 for s in seeds) and len(seeds)==len(set(seeds))

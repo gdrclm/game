@@ -49,6 +49,8 @@ class Witness(Ledger):
         if self.last==self.clock.number:
             return
         super().record(s)
+        if hasattr(self,'ticks'):
+            self.ticks.observe(self.last)
         step=self.last-8*self.n-1
         if step<0:
             return
@@ -82,9 +84,18 @@ class Witness(Ledger):
         manifest.update(measuredAtmosphere=content(atm),transport=dict(
             proof=f.proof.tolist(),units=['dry','low','throughCloudLevel','heightMoment','full'],
             balance=f.peak.tolist(),ascents=counts,disjoint=f.lift.reentry if f.lift else 0))
+        version=self.driver.summary()['version']
+        if version!=manifest['version']:
+            raise ValueError('incompatible carrier')
+        if version!=VERSION:
+            from condensable import VERSION as LIMITED
+            if (version!=LIMITED or f.audit['attempts']!=counts or
+                    f.audit['peakFraction']>1.+1.e-13 or manifest['flow']['faceBound']>1.+1.e-13):
+                raise ValueError('profile support')
+            manifest['saturationTransfer']=f.audit.copy()
         fields=dict(tick=self.tick,**self.fields)
-        proof=dict(format=FORMAT,names=list(NAMES),version=VERSION,source=fingerprint(manifest),
+        proof=dict(format=FORMAT,names=list(NAMES),version=version,source=fingerprint(manifest),
                    seed=manifest['seed'],mode=manifest['mode'],steps=self.n,
                    subnormal=self.subnormal,hash=content(fields))
-        confirm_version(proof,fields,manifest,data,timeline,VERSION,FORMAT)
+        confirm_version(proof,fields,manifest,data,timeline,version,FORMAT)
         return fields,atm,proof

@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Пар и время](../docs/context/review/phase2-lab/VAPOUR_SILL.md) · `docs/context/review/phase2-lab/condensable.py` → `ProfileFlow.transfer`, `duration.py` → `Measure`, `physical_access.py` → `rebuild`. Для проверки записей `python "$I/sill_check.py"`, локальные массивы проверяются с аргументом `"$O"`. [[phase2]]
+
 [Переход склона](../docs/context/review/phase2-lab/AIR_TRANSIT.md) · `docs/context/review/phase2-lab/run_air.py:prepare` → `transit.py:MoistFlow` → `slope_work.py:Stratified` → `air_record.py:Witness`. Проверки в `air_verify.py`, превышение при насыщении в `profile_capacity.py`.
 
 [Связность W3](../docs/context/review/phase2-lab/SYNOPTIC.md) · `docs/context/review/phase2-lab/synoptic_cov.py:signals` → `wind3.py:quantiles,audit`. 2018 через `wind_year.py:verify`. Доказаны разные границы для 17,2 и 24,5 м/с. `lift.py:report`, `sill_air.py:run` — пределы переноса на гребне. [[phase2]]

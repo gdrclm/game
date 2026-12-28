@@ -1,0 +1,888 @@
+{
+ "observed": [
+  {
+   "seed": 2027808484,
+   "mode": "sill-2-16-1",
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "clock": "5902eddefe0ac8494457d34205bbb179e38b5fb091c197a7ba2cf961b62d4c37",
+   "fields": "8b1ba6f4aef1a7db5c91ec92eee77f7f529304a67dbdd597a7cec07c4d81e79b",
+   "checks": {
+    "shortestPaths": {
+     "network": 1206,
+     "newPath": 1289
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 671,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 7379,
+     "ticks": 19808971,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3735,
+     "ticks": 14261744,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3414,
+     "ticks": 13466348,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 1885,
+     "ticks": 7023494,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 44,
+     "ticks": 3786522,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 6014,
+     "ticks": 18048266,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4923,
+      6649,
+      5159,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 3296,
+     "ticks": 13412703,
+     "everySeason": 3415
+    },
+    "newPath": {
+     "any": [
+      6489,
+      7381,
+      6906,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 6006,
+     "ticks": 17999347,
+     "everySeason": 6013
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 18,
+   "laterMovingWithoutProof": 33482
+  },
+  {
+   "seed": 1168653571,
+   "mode": "sill-2-16-1",
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "clock": "d84dd8ffeec09dd58917d835010dd564d53c236391948be5cc0158f4fbbba866",
+   "fields": "2ce8a45c74c1aa43f1cbccd4100557e29e94a969c214895d92e64981de441d9e",
+   "checks": {
+    "shortestPaths": {
+     "network": 1336,
+     "newPath": 1356
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 586,
+   "n": 758,
+   "totalLand": 7186,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      6229,
+      6228,
+      6228,
+      6228
+     ],
+     "perennial": 6227,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 6227,
+     "ticks": 18883144,
+     "everySeason": 6228
+    },
+    "local": {
+     "any": [
+      4614,
+      5503,
+      4376,
+      5503
+     ],
+     "perennial": 3485,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 3485,
+     "ticks": 13408628,
+     "everySeason": 3486
+    },
+    "movement": {
+     "any": [
+      4302,
+      5125,
+      4105,
+      5125
+     ],
+     "perennial": 3280,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 3280,
+     "ticks": 12612892,
+     "everySeason": 3281
+    },
+    "direct": {
+     "any": [
+      2464,
+      2921,
+      2299,
+      2923
+     ],
+     "perennial": 1839,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 1839,
+     "ticks": 7059664,
+     "everySeason": 1841
+    },
+    "near": {
+     "any": [
+      913,
+      2679,
+      1723,
+      2679
+     ],
+     "perennial": 351,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 351,
+     "ticks": 4295732,
+     "everySeason": 351
+    },
+    "network": {
+     "any": [
+      5527,
+      6228,
+      6099,
+      6228
+     ],
+     "perennial": 5396,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 5396,
+     "ticks": 17704360,
+     "everySeason": 5397
+    },
+    "newLocal": {
+     "any": [
+      4300,
+      5125,
+      4103,
+      5123
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 757,
+     "fullObserved": 3219,
+     "ticks": 12577874,
+     "everySeason": 3278
+    },
+    "newPath": {
+     "any": [
+      5521,
+      6227,
+      6097,
+      6226
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 757,
+     "fullObserved": 5386,
+     "ticks": 17654430,
+     "everySeason": 5391
+    }
+   },
+   "initialMoving": 16813,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 6,
+   "laterMovingWithoutProof": 18205
+  },
+  {
+   "seed": 2027808484,
+   "mode": "sill-2-16-2-ticks",
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "clock": "26e23f1c697b527736c4d4db5d3f0dae5e962280b5b65c2c52ad17d103e42f56",
+   "fields": "bc475707fa0dda2add7b486e433876e2c71b824189c48f32874fcd1a2da109ab",
+   "checks": {
+    "shortestPaths": {
+     "network": 2132,
+     "newPath": 2150
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 1342,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 7379,
+     "ticks": 39617936,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 3735,
+     "ticks": 28523412,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 3414,
+     "ticks": 26932655,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 1885,
+     "ticks": 14046980,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 44,
+     "ticks": 7573322,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 6014,
+     "ticks": 36096734,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 1341,
+     "fullObserved": 3370,
+     "ticks": 26893251,
+     "everySeason": 3415
+    },
+    "newPath": {
+     "any": [
+      6489,
+      7381,
+      6906,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 1341,
+     "fullObserved": 6009,
+     "ticks": 36029192,
+     "everySeason": 6013
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 0,
+   "laterMovingWithoutProof": 19241
+  },
+  {
+   "seed": 2027808484,
+   "mode": "layer-2-16-1",
+   "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "clock": "760239ed0a2722939033b7d4a4662b2522da31beff74351bbd422086de9e3378",
+   "fields": "1afa1291ae751e6afd3fcb130c7e27f5e01b804ce14508884e515db6413f3aec",
+   "checks": {
+    "shortestPaths": {
+     "network": 1206,
+     "newPath": 1276
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 671,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 7379,
+     "ticks": 19809193,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3735,
+     "ticks": 14261966,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3414,
+     "ticks": 13466570,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 1885,
+     "ticks": 7023018,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 44,
+     "ticks": 3786522,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 6014,
+     "ticks": 18048488,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4923,
+      6659,
+      5159,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 3337,
+     "ticks": 13422264,
+     "everySeason": 3415
+    },
+    "newPath": {
+     "any": [
+      6489,
+      7381,
+      6906,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 6008,
+     "ticks": 17999481,
+     "everySeason": 6013
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 8,
+   "laterMovingWithoutProof": 24143
+  },
+  {
+   "seed": 1168653571,
+   "mode": "layer-2-16-1",
+   "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "clock": "f98a49b02552f3b97d9b87ee4bd771c2cb13e8714ee7a5233090805499aba41c",
+   "fields": "03356e6bdfa49ca9ad13343745b8be25ae0a1c4d028203e867e0024c65b380d8",
+   "checks": {
+    "shortestPaths": {
+     "network": 1336,
+     "newPath": 1354
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 586,
+   "n": 758,
+   "totalLand": 7186,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      6229,
+      6228,
+      6228,
+      6228
+     ],
+     "perennial": 6227,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 6227,
+     "ticks": 18882852,
+     "everySeason": 6228
+    },
+    "local": {
+     "any": [
+      4614,
+      5503,
+      4376,
+      5503
+     ],
+     "perennial": 3485,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 3485,
+     "ticks": 13408336,
+     "everySeason": 3486
+    },
+    "movement": {
+     "any": [
+      4302,
+      5125,
+      4105,
+      5125
+     ],
+     "perennial": 3280,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 3280,
+     "ticks": 12612600,
+     "everySeason": 3281
+    },
+    "direct": {
+     "any": [
+      2464,
+      2921,
+      2299,
+      2923
+     ],
+     "perennial": 1839,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 1839,
+     "ticks": 7059682,
+     "everySeason": 1841
+    },
+    "near": {
+     "any": [
+      913,
+      2679,
+      1723,
+      2679
+     ],
+     "perennial": 351,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 351,
+     "ticks": 4295732,
+     "everySeason": 351
+    },
+    "network": {
+     "any": [
+      5527,
+      6228,
+      6099,
+      6228
+     ],
+     "perennial": 5396,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 5396,
+     "ticks": 17704068,
+     "everySeason": 5397
+    },
+    "newLocal": {
+     "any": [
+      4300,
+      5125,
+      4104,
+      5124
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 757,
+     "fullObserved": 3224,
+     "ticks": 12576804,
+     "everySeason": 3278
+    },
+    "newPath": {
+     "any": [
+      5521,
+      6227,
+      6098,
+      6226
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 757,
+     "fullObserved": 5385,
+     "ticks": 17654549,
+     "everySeason": 5391
+    }
+   },
+   "initialMoving": 16813,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 4,
+   "laterMovingWithoutProof": 18983
+  }
+ ],
+ "differences": [
+  {
+   "seed": 2027808484,
+   "first": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "second": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "channels": {
+    "dry": {
+     "meanAbsDays": 0.004029873952735188,
+     "peakAbsDays": 31.922503725782462,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "local": {
+     "meanAbsDays": 0.004029873952735189,
+     "peakAbsDays": 31.922503725782462,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "movement": {
+     "meanAbsDays": 0.004029873952735191,
+     "peakAbsDays": 31.922503725782462,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "direct": {
+     "meanAbsDays": 0.015611795155478043,
+     "peakAbsDays": 31.922503725782462,
+     "changed": 6,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "near": {
+     "meanAbsDays": 0.0,
+     "peakAbsDays": 0.0,
+     "changed": 0,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "network": {
+     "meanAbsDays": 0.004029873952735188,
+     "peakAbsDays": 31.922503725782462,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "newLocal": {
+     "meanAbsDays": 0.3712402386616166,
+     "peakAbsDays": 87.45156482861404,
+     "changed": 479,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 12,
+     "quarterGain": 2
+    },
+    "newPath": {
+     "meanAbsDays": 0.017896448105060195,
+     "peakAbsDays": 37.019374068554384,
+     "changed": 15,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    }
+   }
+  },
+  {
+   "seed": 1168653571,
+   "first": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "second": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "channels": {
+    "dry": {
+     "meanAbsDays": 0.00482468476155996,
+     "peakAbsDays": 32.53298153034301,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "local": {
+     "meanAbsDays": 0.00482468476155996,
+     "peakAbsDays": 32.53298153034301,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "movement": {
+     "meanAbsDays": 0.00482468476155996,
+     "peakAbsDays": 32.53298153034301,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "direct": {
+     "meanAbsDays": 0.009946781597462661,
+     "peakAbsDays": 32.53298153034301,
+     "changed": 5,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "near": {
+     "meanAbsDays": 0.0,
+     "peakAbsDays": 0.0,
+     "changed": 0,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "network": {
+     "meanAbsDays": 0.00482468476155996,
+     "peakAbsDays": 32.53298153034301,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "newLocal": {
+     "meanAbsDays": 0.13528944803990756,
+     "peakAbsDays": 79.43271767810029,
+     "changed": 194,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 2,
+     "quarterGain": 0
+    },
+    "newPath": {
+     "meanAbsDays": 0.02347903098005722,
+     "peakAbsDays": 78.24538258575198,
+     "changed": 34,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 1,
+     "quarterGain": 0
+    }
+   }
+  },
+  {
+   "seed": 2027808484,
+   "first": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "second": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "channels": {
+    "dry": {
+     "meanAbsDays": 0.00012692516386567413,
+     "peakAbsDays": 0.7377049180327617,
+     "changed": 2,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "local": {
+     "meanAbsDays": 0.025845136492147893,
+     "peakAbsDays": 0.7377049180327617,
+     "changed": 1624,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "movement": {
+     "meanAbsDays": 0.026122785288104217,
+     "peakAbsDays": 0.7377049180327617,
+     "changed": 1641,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "direct": {
+     "meanAbsDays": 0.01253385993173528,
+     "peakAbsDays": 0.737704918032783,
+     "changed": 769,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "near": {
+     "meanAbsDays": 0.02635283714761066,
+     "peakAbsDays": 0.2682563338301094,
+     "changed": 1644,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "network": {
+     "meanAbsDays": 0.0020942652037835847,
+     "peakAbsDays": 0.7377049180327617,
+     "changed": 126,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    },
+    "newLocal": {
+     "meanAbsDays": 0.5594781894971508,
+     "peakAbsDays": 72.09388971684052,
+     "changed": 6526,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 18
+    },
+    "newPath": {
+     "meanAbsDays": 0.24339486735790844,
+     "peakAbsDays": 67.13114754098359,
+     "changed": 7381,
+     "lost": 0,
+     "gained": 0,
+     "quarterLoss": 0,
+     "quarterGain": 0
+    }
+   }
+  }
+ ]
+}

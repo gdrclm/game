@@ -48,6 +48,11 @@ def verify(p,out,s,base=None,*,version=VERSION,mode=MODE):
         series.append(season(m,o,j,prev))
         prev=m['seasons'][j]['end']
     assert m['years']==[yearly(p,series,x['z'].reshape(SHAPE),y) for y in (1,2,3)]
+    if mode.endswith('-ticks'):
+        from duration import verify as check_activity
+        check_activity(m,o)
+    elif 'activityClock' in m:
+        raise ValueError('incompatible duration format')
     mass(o)
     events(m,o,unpack(str(tag)+'-weather.npz')['events'])
     confirm_version(proof,fields,m,o,w,version,FORMAT)
@@ -90,9 +95,9 @@ def summary(p,q,out,s,**kw):
                 clock=content(fields),tcwv=[float(r.mean()) for r in atm['vapourKgM2']])
 
 
-def rollback(out,s,mode=MODE):
+def rollback(out,s,mode=MODE,repeat='air-replay'):
     ref=out/mode
-    repeated=out/'air-replay'
+    repeated=out/repeat
     stem=str(s)
     for k in (stem+'.json',stem+'-chronology.json'):
         assert (ref/k).read_bytes()==(repeated/k).read_bytes()

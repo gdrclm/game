@@ -32,7 +32,7 @@ def build(p,driver,wind,parcel=Stratified):
     above=[columnAbove(driver.thermal,0.,idx,shared)[0] for idx in (p.i,p.j)]
     common=.5*(above[0]+above[1])
     flux,err=projected(p,common,wind)
-    flow=MoistFlow(p,mass,flux,terrain,above)
+    flow=getattr(driver,'flow_type',MoistFlow)(p,mass,flux,terrain,above)
     up=flow.up
     if len(up):
         speed=abs(flux[up])/common[up]/p.length[up]
@@ -53,6 +53,9 @@ class MoistFlow(LayerFlow):
         self.peak=np.zeros(12)
         self.n=driver.n
 
+    def transfer(self,x,y,lo,hi,share,h,phase,dt):
+        return self.remap(x,y,share,dt)
+
     def advect_layers(self,x,y,lo,hi,dt):
         if (self.lift is not None and not isinstance(self.lift,Stratified)) or self.clock.number!=self.tick or self.tick>=12*self.n:
             raise ValueError('asynchronous weather')
@@ -64,7 +67,7 @@ class MoistFlow(LayerFlow):
         pars=self.lift.interpolated(phase)
         rh=x.ravel()[self.src]/lo.ravel()[self.src]
         share,h,sat=self.lift.apply(pars,rh)
-        a,b=self.remap(x,y,share,dt)
+        a,b=self.transfer(x,y,lo,hi,share,h,phase,dt)
         error=(a.sum()+b.sum())-(x.sum()+y.sum())
         if not (a.min()>=0 and b.min()>=0 and abs(error)<1.e-7 and np.isfinite(a+b).all()):
             raise ArithmeticError('tracer balance')

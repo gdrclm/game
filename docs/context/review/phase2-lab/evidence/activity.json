@@ -1,0 +1,118 @@
+{
+ "format": "activity-integer-v1",
+ "cases": [
+  {
+   "n": 1,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 0.0,
+   "outside": 0
+  },
+  {
+   "n": 1,
+   "smooth": true,
+   "fullError": 0.0,
+   "maxError": 0.0,
+   "outside": 0
+  },
+  {
+   "n": 3,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 0.0,
+   "outside": 0
+  },
+  {
+   "n": 3,
+   "smooth": true,
+   "fullError": 0.0,
+   "maxError": 0.0,
+   "outside": 0
+  },
+  {
+   "n": 671,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 9.313225746154785e-10,
+   "outside": 0
+  },
+  {
+   "n": 671,
+   "smooth": true,
+   "fullError": 6.51925802230835e-08,
+   "maxError": 6.51925802230835e-08,
+   "outside": 0
+  },
+  {
+   "n": 758,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 9.313225746154785e-10,
+   "outside": 0
+  },
+  {
+   "n": 758,
+   "smooth": true,
+   "fullError": 7.264316082000732e-08,
+   "maxError": 7.264316082000732e-08,
+   "outside": 0
+  },
+  {
+   "n": 1342,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 9.313225746154785e-10,
+   "outside": 0
+  },
+  {
+   "n": 1342,
+   "smooth": true,
+   "fullError": 1.2945383787155151e-07,
+   "maxError": 1.2945383787155151e-07,
+   "outside": 1
+  },
+  {
+   "n": 1516,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 9.313225746154785e-10,
+   "outside": 0
+  },
+  {
+   "n": 1516,
+   "smooth": true,
+   "fullError": -1.7974525690078735e-07,
+   "maxError": 1.7974525690078735e-07,
+   "outside": 0
+  },
+  {
+   "n": 4000,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 0.0,
+   "outside": 0
+  },
+  {
+   "n": 4000,
+   "smooth": true,
+   "fullError": 0.0,
+   "maxError": 0.0,
+   "outside": 0
+  },
+  {
+   "n": 10000,
+   "smooth": false,
+   "fullError": 0.0,
+   "maxError": 9.313225746154785e-10,
+   "outside": 0
+  },
+  {
+   "n": 10000,
+   "smooth": true,
+   "fullError": -1.3615936040878296e-06,
+   "maxError": 1.3615936040878296e-06,
+   "outside": 0
+  }
+ ],
+ "negative": 64
+}

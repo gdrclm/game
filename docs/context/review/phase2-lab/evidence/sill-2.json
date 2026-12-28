@@ -1,0 +1,799 @@
+{
+ "worlds": [
+  {
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "ledger": "5902eddefe0ac8494457d34205bbb179e38b5fb091c197a7ba2cf961b62d4c37",
+   "reference": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+   "version": "lab-layer-crossing-2",
+   "mode": "sill-2-16-1",
+   "steps": 671,
+   "source": "2f5c535386073cc40da489b6f34b7239cd277c260b392e66f5d464ac3859302a",
+   "old": {
+    "mean": 324.6081004112684,
+    "peak": 26358.908835897353,
+    "minimum": 1.723147952943629e-121,
+    "quantiles": [
+     8.057178069864648e-81,
+     5.440251387909881e-36,
+     3.287222797535012e-10,
+     13.559161002151408,
+     114.56345571157242,
+     244.7945100774451,
+     8674.22118400044,
+     18802.410326741734
+    ],
+    "fractionInTopPercent": 0.4193039430971241,
+    "areaToHalfMass": 0.01347605702965271,
+    "peakCell": 7715,
+    "elevationKm": 3.266480788915051,
+    "peakRate": 4.824839902866019,
+    "landMean": 1089.1996329529743,
+    "seaMean": 58.75892643300158,
+    "landCells": 8454,
+    "zeroCondensation": 15288,
+    "eventStarts": 0,
+    "annualSnowChange": 27.322683011335066
+   },
+   "current": {
+    "mean": 294.6821485422003,
+    "peak": 19878.41155361297,
+    "minimum": 3.2934042723806155e-102,
+    "quantiles": [
+     3.536535057120715e-72,
+     6.057964730282251e-31,
+     4.248732301883562e-07,
+     19.041112875051247,
+     130.36430068216558,
+     245.74575851742546,
+     6956.924363250955,
+     13931.433309876562
+    ],
+    "fractionInTopPercent": 0.36168689796074477,
+    "areaToHalfMass": 0.017157469245362766,
+    "peakCell": 13033,
+    "elevationKm": 2.496789603429557,
+    "peakRate": 5.1178338253746904,
+    "landMean": 811.1672603168394,
+    "seaMean": 115.0998035992539,
+    "landCells": 8454,
+    "zeroCondensation": 13549,
+    "eventStarts": 0,
+    "annualSnowChange": 12.334941191866143
+   },
+   "years": [
+    {
+     "year": 1,
+     "mean": 285.0108938331776,
+     "peak": 19430.059215828067,
+     "peakCell": 13033,
+     "peakRate": 5.115316916515846,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.072019791172214,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 15.922456234564155,
+     "snowfall": 22.34771340424506,
+     "melt": 5.391090850589813,
+     "sublimation": 1.034166319091094,
+     "wet": 6587,
+     "almostDry": 718,
+     "hash": "ab16d1ff73b8ad4c2694bdac96a7e13beea78a0c20c8b54d8d4008377e59fba0"
+    },
+    {
+     "year": 2,
+     "mean": 294.66517688224775,
+     "peak": 19878.411553656257,
+     "peakCell": 13033,
+     "peakRate": 5.115410410026253,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.072052856658648,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 28.25549606296072,
+     "snowfall": 23.471029289527845,
+     "melt": 9.760264240786327,
+     "sublimation": 1.3777252203449633,
+     "wet": 6587,
+     "almostDry": 718,
+     "hash": "a9a47eb29e03e286165992b89920122a4d0853239ab06b919901d60868fbe1a4"
+    },
+    {
+     "year": 3,
+     "mean": 294.6821485422003,
+     "peak": 19878.41155361297,
+     "peakCell": 13033,
+     "peakRate": 5.1178338253746904,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.072853688472845,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 40.59043725482686,
+     "snowfall": 23.474218216370062,
+     "melt": 9.761650082918372,
+     "sublimation": 1.3776269415855598,
+     "wet": 6587,
+     "almostDry": 718,
+     "hash": "211ffdb77f06fe73b9f7d0067b34d4d45de0968b718f6f295de9e08c8920e4f9"
+    }
+   ],
+   "cfl": 0.874343963260582,
+   "total": 5.015695049727862e-16,
+   "phases": 1.0758398616417253e-09,
+   "carrier": 1.4210854715202004e-14,
+   "ascents": 74279700,
+   "disjoint": 67433,
+   "changedSurface": 0,
+   "clock": "74f0576662bdd0c730cff47360c47fdabb5efb1dc17ad21f21497a73d6a6b38e",
+   "tcwv": [
+    32.086641490176476,
+    31.138954548531842,
+    32.232772775005444,
+    31.11608786834554
+   ],
+   "referenceLayer": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "faceBound": 0.8859057804929302,
+   "audit": {
+    "peakFraction": 0.8743439632605821,
+    "peakLayerExcess": 5.872151644861095,
+    "stepsWithExcess": 11087307,
+    "totalOver": 4224241.417743416,
+    "totalChange": 7216540.211019486,
+    "attempts": 74279700
+   },
+   "endStocks": {
+    "vapor": 10.95092445830429,
+    "liquid": 2785055.787358156,
+    "snow": 40.59043725482686,
+    "land": 0.7769803546938117,
+    "stream": 1.1976285569637386,
+    "upper": 21.098377982077977,
+    "cloud": 0.009582397715407438,
+    "falling": 0.003396008669981795,
+    "lake": 94.46057715865494
+   },
+   "highs": [
+    {
+     "cell": 7715,
+     "homogeneous": {
+      "precip": 23971.34987486092,
+      "rain": 17355.246221915477,
+      "snowfall": 6616.103652945443,
+      "condensation": 26730.85106760418,
+      "convective": 15.387880781733028,
+      "evap": 0.0,
+      "runoff": 18364.247721974803
+     },
+     "profile": {
+      "precip": 13839.48811305642,
+      "rain": 11841.123615697266,
+      "snowfall": 1998.364497359154,
+      "condensation": 14589.42668019532,
+      "convective": 15.387762503375733,
+      "evap": 0.0,
+      "runoff": 12850.125115756615
+     }
+    },
+    {
+     "cell": 13033,
+     "homogeneous": {
+      "precip": 19308.90808091675,
+      "rain": 19308.90808091675,
+      "snowfall": 0.0,
+      "condensation": 20018.011916442974,
+      "convective": 198.38963964098525,
+      "evap": 4.745836733292485,
+      "runoff": 22817.918709974114
+     },
+     "profile": {
+      "precip": 19878.41155361297,
+      "rain": 19878.41155361297,
+      "snowfall": 0.0,
+      "condensation": 20565.348989731527,
+      "convective": 198.38963964098525,
+      "evap": 4.745836733292485,
+      "runoff": 23265.31459518085
+     }
+    }
+   ],
+   "flux": "7342fce4d34d38b4f10d526cad3800527c4d1b1eda0220cbf3384bc7a1f6b3b9",
+   "carrierKey": "5ae99a2b48d4553c7eb5dd60eb95e7aaa844b97dc11071f88f09d31efb915f7f",
+   "fromHomogeneous": {
+    "meanAbsolute": 58.94093749453499,
+    "relativeL1": 0.19761663707919894,
+    "relativeGlobal": -0.011992382924311921,
+    "lower": 12539,
+    "higher": 20229,
+    "equal": 0,
+    "gained": 0,
+    "lost": 0
+   }
+  },
+  {
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "surface": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+   "ledger": "d84dd8ffeec09dd58917d835010dd564d53c236391948be5cc0158f4fbbba866",
+   "reference": "161d27f84e30d67fa3927cea730e15cf6cbae06f1d552adf8797e34ae8f17f21",
+   "version": "lab-layer-crossing-2",
+   "mode": "sill-2-16-1",
+   "steps": 758,
+   "source": "3a975cc23073d598ee4332a5d61312f20da068a0f70360ebe220561ab53dabfa",
+   "old": {
+    "mean": 316.78558059226674,
+    "peak": 32193.792352203287,
+    "minimum": 2.4870000532332845e-109,
+    "quantiles": [
+     8.37813799697431e-77,
+     2.547809375362532e-33,
+     4.456461552938761e-08,
+     20.96141407183517,
+     107.77809821395869,
+     232.72436915624772,
+     8419.513049482619,
+     24210.166494430825
+    ],
+    "fractionInTopPercent": 0.4924413607349472,
+    "areaToHalfMass": 0.010288018517806252,
+    "peakCell": 23382,
+    "elevationKm": 3.734650738414979,
+    "peakRate": 5.202432017071734,
+    "landMean": 1235.641611885418,
+    "seaMean": 58.67833952930901,
+    "landCells": 7186,
+    "zeroCondensation": 13606,
+    "eventStarts": 0,
+    "annualSnowChange": 38.752855749733854
+   },
+   "current": {
+    "mean": 290.21341618723244,
+    "peak": 24003.960462992625,
+    "minimum": 7.08094810491579e-109,
+    "quantiles": [
+     1.1737294534212038e-72,
+     6.808601842217606e-29,
+     3.734210432169555e-05,
+     25.12470150057657,
+     123.27618257458126,
+     240.35943066526104,
+     7047.539409438317,
+     17022.00084016499
+    ],
+    "fractionInTopPercent": 0.3951289429786601,
+    "areaToHalfMass": 0.01496749955627319,
+    "peakCell": 16712,
+    "elevationKm": 2.971866458789317,
+    "peakRate": 4.940109130401922,
+    "landMean": 806.8968505485025,
+    "seaMean": 145.07671228135777,
+    "landCells": 7186,
+    "zeroCondensation": 12226,
+    "eventStarts": 0,
+    "annualSnowChange": 16.912472074866965
+   },
+   "years": [
+    {
+     "year": 1,
+     "mean": 281.0588070604124,
+     "peak": 23194.987454277103,
+     "peakCell": 16712,
+     "peakRate": 5.47173899878034,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 5.2526216093487585,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 20.249721732377246,
+     "snowfall": 25.261324859974486,
+     "melt": 3.949853201889283,
+     "sublimation": 1.0617499257079457,
+     "wet": 6226,
+     "almostDry": 991,
+     "hash": "f2a6b608bb5c212c8f771f868f61050c2d45f0b4eb76f00ff5396c03ab86749b"
+    },
+    {
+     "year": 2,
+     "mean": 290.1950290467621,
+     "peak": 24004.180640635495,
+     "peakCell": 16712,
+     "peakRate": 4.940109122731291,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 4.988991525329066,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 37.16238395989471,
+     "snowfall": 26.49179900544242,
+     "melt": 8.125481714830084,
+     "sublimation": 1.4536550630948533,
+     "wet": 6226,
+     "almostDry": 991,
+     "hash": "6b32adb5494d2a05ae6d389ffb0c3249fe2920f3c69d4593d29cc1330a4264bc"
+    },
+    {
+     "year": 3,
+     "mean": 290.2134161872325,
+     "peak": 24003.960462992625,
+     "peakCell": 16712,
+     "peakRate": 4.940109130401922,
+     "maxWind": 3.9800000000000004,
+     "maxFallBound": 4.9889926149891854,
+     "warmStormHours": 0.0,
+     "heavyCells": 0,
+     "snowMean": 54.07485603476168,
+     "snowfall": 26.494162460958933,
+     "melt": 8.127890170939095,
+     "sublimation": 1.4538002151529141,
+     "wet": 6226,
+     "almostDry": 991,
+     "hash": "ae38608e9e05cca0b8ea72290fbd0b57a845d8fe67e10f1c62c5585b65b9fcb5"
+    }
+   ],
+   "cfl": 0.874191154637114,
+   "total": 3.7517496854065326e-16,
+   "phases": 6.526015283725428e-10,
+   "carrier": 1.4210854715202004e-14,
+   "ascents": 71303544,
+   "disjoint": 50239,
+   "changedSurface": 1,
+   "clock": "33e19d9c37056db04876225a26047ce206be2cf9892f1b9de8654ff9e6ad0402",
+   "tcwv": [
+    32.35851383705755,
+    31.411109295762728,
+    32.7364013331692,
+    31.477935293540682
+   ],
+   "referenceLayer": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "faceBound": 0.911350402251584,
+   "audit": {
+    "peakFraction": 0.8741911546371144,
+    "peakLayerExcess": 7.137527795008223,
+    "stepsWithExcess": 10451609,
+    "totalOver": 5181809.630828937,
+    "totalChange": 6910044.019491609,
+    "attempts": 71303544
+   },
+   "endStocks": {
+    "vapor": 11.005563785852585,
+    "liquid": 2482213.1824187553,
+    "snow": 54.07485603476168,
+    "land": 0.6853192667185887,
+    "stream": 0.9686127842891616,
+    "upper": 21.32348198486623,
+    "cloud": 0.009503333483635494,
+    "falling": 0.0034404648432495325,
+    "lake": 67.38199829292056
+   },
+   "highs": [
+    {
+     "cell": 16712,
+     "homogeneous": {
+      "precip": 20100.042054479618,
+      "rain": 20100.042054479618,
+      "snowfall": 0.0,
+      "condensation": 20863.767480111866,
+      "convective": 207.21927819307098,
+      "evap": 4.880446695088066,
+      "runoff": 27031.71673392098
+     },
+     "profile": {
+      "precip": 24003.960462992625,
+      "rain": 24003.960462992625,
+      "snowfall": 0.0,
+      "condensation": 25001.729272407738,
+      "convective": 207.21927819307098,
+      "evap": 4.880446695088066,
+      "runoff": 30542.999875888654
+     }
+    },
+    {
+     "cell": 23382,
+     "homogeneous": {
+      "precip": 24895.147464961577,
+      "rain": 16938.29243582578,
+      "snowfall": 7956.855029135799,
+      "condensation": 27454.41205104965,
+      "convective": 9.62125711999508,
+      "evap": 0.0,
+      "runoff": 17527.305070340553
+     },
+     "profile": {
+      "precip": 17666.660545122864,
+      "rain": 14156.791236402758,
+      "snowfall": 3509.8693087201054,
+      "condensation": 18842.91089642714,
+      "convective": 9.62125711999508,
+      "evap": 0.0,
+      "runoff": 14745.80369848973
+     }
+    },
+    {
+     "cell": 27750,
+     "homogeneous": {
+      "precip": 25796.85816427093,
+      "rain": 0.0,
+      "snowfall": 25796.85816427093,
+      "condensation": 30590.273576688935,
+      "convective": 0.0,
+      "evap": 0.0,
+      "runoff": 0.0
+     },
+     "profile": {
+      "precip": 16697.479318414258,
+      "rain": 0.0,
+      "snowfall": 16697.479318414258,
+      "condensation": 18875.221015974337,
+      "convective": 0.0,
+      "evap": 0.0,
+      "runoff": 0.0
+     }
+    }
+   ],
+   "flux": "614c3f78c8291f171af0d797ce807223ce4a0fbe1963ecf3f56999dc57820c96",
+   "carrierKey": "73032ddaee1090b45fe7fa8aee94a22f92e74ef677f670eccb6e7f5b5f01f5c5",
+   "fromHomogeneous": {
+    "meanAbsolute": 87.10467263439341,
+    "relativeL1": 0.2974859077539241,
+    "relativeGlobal": -0.008843051173618029,
+    "lower": 14064,
+    "higher": 18704,
+    "equal": 0,
+    "gained": 0,
+    "lost": 0
+   }
+  }
+ ],
+ "shadow": {
+  "cases": 21,
+  "residual": 8.433401435813548e-15,
+  "contrasts": [
+   {
+    "steps": 81,
+    "overturn": false,
+    "flat": 0.9999998306777825,
+    "ridge": 0.6285622639693955,
+    "summit": 0.3471335441168474,
+    "lee": 0.0,
+    "mirror": 1.8388068845354155e-16
+   },
+   {
+    "steps": 162,
+    "overturn": false,
+    "flat": 0.9999986640756775,
+    "ridge": 0.6536212447849613,
+    "summit": 0.342418572678149,
+    "lee": 0.0,
+    "mirror": 4.496403249731884e-15
+   },
+   {
+    "steps": 81,
+    "overturn": true,
+    "flat": 0.9757025019811734,
+    "ridge": 0.6228149315850765,
+    "summit": 0.3195477490680236,
+    "lee": 0.0,
+    "mirror": 3.3306690738754696e-16
+   },
+   {
+    "steps": 162,
+    "overturn": true,
+    "flat": 0.9798941843664405,
+    "ridge": 0.6482394528939397,
+    "summit": 0.3243323596833138,
+    "lee": 0.0,
+    "mirror": 1.5171197631502764e-13
+   }
+  ]
+ },
+ "replay": {
+  "seed": 2027808484,
+  "receipt": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "keys": {
+   "terrain": "9361f2c48e9d7e20f5bae7db81f40c2da9b0e039e71639dcf92c06c28c09d471",
+   "observations": "d4a656ae47571a515be7bb5b48dd2bf59d6d7f3b711a58106c594fb8e22ad28a",
+   "timing": "ca68dbe8afb09d21e91f9bfc63e84a41a0b635fc1743b48aec153a57f67705e7",
+   "chronology": "74f0576662bdd0c730cff47360c47fdabb5efb1dc17ad21f21497a73d6a6b38e",
+   "atmosphere": "2f5c535386073cc40da489b6f34b7239cd277c260b392e66f5d464ac3859302a",
+   "weather": "ef68ff4d9b6f54042884c1c8a4beca2a58798f8c27b42195a44a8844a6c2fb74"
+  }
+ },
+ "refined": {
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "ledger": "26e23f1c697b527736c4d4db5d3f0dae5e962280b5b65c2c52ad17d103e42f56",
+  "reference": "df09ecf9604b7e527728bc7ebcc52d9aec6ede0d487487afdf59ce0228c6afeb",
+  "version": "lab-layer-crossing-2",
+  "mode": "sill-2-16-2-ticks",
+  "steps": 1342,
+  "source": "17b415be3f95cc9b17da341d32d0aa8e2cd218990ae4d4094585a357869aa4d5",
+  "old": {
+   "mean": 324.6081004112684,
+   "peak": 26358.908835897353,
+   "minimum": 1.723147952943629e-121,
+   "quantiles": [
+    8.057178069864648e-81,
+    5.440251387909881e-36,
+    3.287222797535012e-10,
+    13.559161002151408,
+    114.56345571157242,
+    244.7945100774451,
+    8674.22118400044,
+    18802.410326741734
+   ],
+   "fractionInTopPercent": 0.4193039430971241,
+   "areaToHalfMass": 0.01347605702965271,
+   "peakCell": 7715,
+   "elevationKm": 3.266480788915051,
+   "peakRate": 4.824839902866019,
+   "landMean": 1089.1996329529743,
+   "seaMean": 58.75892643300158,
+   "landCells": 8454,
+   "zeroCondensation": 15288,
+   "eventStarts": 0,
+   "annualSnowChange": 27.322683011335066
+  },
+  "current": {
+   "mean": 294.2182596706872,
+   "peak": 19891.827498116996,
+   "minimum": 2.5268755594270343e-63,
+   "quantiles": [
+    3.7522305430972675e-45,
+    4.8444149509768297e-20,
+    1.8531061036012225e-05,
+    19.196310737628078,
+    131.1398969191655,
+    247.24588090695948,
+    7087.058678066674,
+    14673.160841741155
+   ],
+   "fractionInTopPercent": 0.37531849945539336,
+   "areaToHalfMass": 0.01626228526696938,
+   "peakCell": 13033,
+   "elevationKm": 2.496789603429557,
+   "peakRate": 4.675921087773914,
+   "landMean": 835.9584395949389,
+   "seaMean": 105.85470447287425,
+   "landCells": 8454,
+   "zeroCondensation": 13512,
+   "eventStarts": 0,
+   "annualSnowChange": 12.47264729921552
+  },
+  "years": [
+   {
+    "year": 1,
+    "mean": 284.50793099491455,
+    "peak": 19465.316456462773,
+    "peakCell": 13033,
+    "peakRate": 4.685486577057431,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 4.921693639438654,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 16.056986639052276,
+    "snowfall": 22.478748781472056,
+    "melt": 5.390606073316641,
+    "sublimation": 1.0311560691031403,
+    "wet": 6587,
+    "almostDry": 577,
+    "hash": "89037d76ad077e76e6cf2dd394caea4e26d470cf8ebd926b589e2e0158264408"
+   },
+   {
+    "year": 2,
+    "mean": 294.20217320846933,
+    "peak": 19891.82750510321,
+    "peakCell": 13033,
+    "peakRate": 4.675921086473127,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 4.9218037925023115,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 28.529257466091202,
+    "snowfall": 23.607279691157995,
+    "melt": 9.761703893297089,
+    "sublimation": 1.3733049708219438,
+    "wet": 6587,
+    "almostDry": 576,
+    "hash": "5244981b170f83cf198d3961c09b7bfd302982110c5d85ca4187cf5c7f94e73e"
+   },
+   {
+    "year": 3,
+    "mean": 294.2182596706872,
+    "peak": 19891.827498116996,
+    "peakCell": 13033,
+    "peakRate": 4.675921087773914,
+    "maxWind": 3.9800000000000004,
+    "maxFallBound": 4.921817000596286,
+    "warmStormHours": 0.0,
+    "heavyCells": 0,
+    "snowMean": 41.001904765306726,
+    "snowfall": 23.608896310026484,
+    "melt": 9.76302039884023,
+    "sublimation": 1.3732286119707275,
+    "wet": 6587,
+    "almostDry": 575,
+    "hash": "7cbd6c9823e225e48492894bfa0f4040b69fdf67a90f45ce9a95645d60801b5e"
+   }
+  ],
+  "cfl": 0.437171981630291,
+  "total": 5.015695049727862e-16,
+  "phases": 1.521990089514702e-09,
+  "carrier": 1.4210854715202004e-14,
+  "ascents": 148559400,
+  "disjoint": 137098,
+  "changedSurface": 0,
+  "clock": "80efa86f436bcb56bb4420a4a965501e514b8b7001d53c401b74978ec517c391",
+  "tcwv": [
+   32.12938429267951,
+   31.17735115442743,
+   32.27270958523572,
+   31.154945593571913
+  ],
+  "referenceLayer": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "faceBound": 0.4429528902464651,
+  "audit": {
+   "peakFraction": 0.43717198163029103,
+   "peakLayerExcess": 2.936909008690833,
+   "stepsWithExcess": 21924158,
+   "totalOver": 3856686.49230644,
+   "totalChange": 6756140.659275188,
+   "attempts": 148559400
+  },
+  "endStocks": {
+   "vapor": 10.968909159702909,
+   "liquid": 2785054.842637186,
+   "snow": 41.001904765306726,
+   "land": 0.8201954567201697,
+   "stream": 1.1995137412833288,
+   "upper": 21.123109671389578,
+   "cloud": 0.009561371999536735,
+   "falling": 0.0033898407047656008,
+   "lake": 94.9060411299157
+  },
+  "highs": [
+   {
+    "cell": 7715,
+    "homogeneous": {
+     "precip": 23971.34987486092,
+     "rain": 17355.246221915477,
+     "snowfall": 6616.103652945443,
+     "condensation": 26730.85106760418,
+     "convective": 15.387880781733028,
+     "evap": 0.0,
+     "runoff": 18364.247721974803
+    },
+    "profile": {
+     "precip": 14693.263811625595,
+     "rain": 12696.271883959847,
+     "snowfall": 1996.9919276657452,
+     "condensation": 15619.67686868857,
+     "convective": 15.615022685434033,
+     "evap": 0.0,
+     "runoff": 13705.424133897814
+    }
+   },
+   {
+    "cell": 13033,
+    "homogeneous": {
+     "precip": 19308.90808091675,
+     "rain": 19308.90808091675,
+     "snowfall": 0.0,
+     "condensation": 20018.011916442974,
+     "convective": 198.38963964098525,
+     "evap": 4.745836733292485,
+     "runoff": 22817.918709974114
+    },
+    "profile": {
+     "precip": 19891.827498116996,
+     "rain": 19891.827498116996,
+     "snowfall": 0.0,
+     "condensation": 20580.144489814116,
+     "convective": 201.18341136511447,
+     "evap": 2.42090009404793,
+     "runoff": 23346.482185423578
+    }
+   }
+  ],
+  "flux": "7342fce4d34d38b4f10d526cad3800527c4d1b1eda0220cbf3384bc7a1f6b3b9",
+  "carrierKey": "5ae99a2b48d4553c7eb5dd60eb95e7aaa844b97dc11071f88f09d31efb915f7f",
+  "activityClock": {
+   "version": "activity-integer-v1",
+   "source": "5a047d455ed395a2b38ad8ae5847a0599360423e532122899baf002a611a70aa",
+   "quarters": [
+    {
+     "difference": 9.313225746154785e-10,
+     "altered": 5607,
+     "full": 0,
+     "over": 0.0,
+     "ticks": 13879430
+    },
+    {
+     "difference": 1.2945383787155151e-07,
+     "altered": 14576,
+     "full": 8884,
+     "over": 1.2945383787155151e-07,
+     "ticks": 14762984
+    },
+    {
+     "difference": 9.313225746154785e-10,
+     "altered": 79,
+     "full": 11774,
+     "over": 0.0,
+     "ticks": 16060979
+    },
+    {
+     "difference": 1.2945383787155151e-07,
+     "altered": 14667,
+     "full": 8883,
+     "over": 1.2945383787155151e-07,
+     "ticks": 14824378
+    },
+    {
+     "difference": 9.313225746154785e-10,
+     "altered": 66,
+     "full": 11630,
+     "over": 0.0,
+     "ticks": 15795567
+    },
+    {
+     "difference": 1.2945383787155151e-07,
+     "altered": 14574,
+     "full": 8884,
+     "over": 1.2945383787155151e-07,
+     "ticks": 14764774
+    },
+    {
+     "difference": 9.313225746154785e-10,
+     "altered": 85,
+     "full": 11776,
+     "over": 0.0,
+     "ticks": 16061254
+    },
+    {
+     "difference": 1.2945383787155151e-07,
+     "altered": 14669,
+     "full": 8883,
+     "over": 1.2945383787155151e-07,
+     "ticks": 14824740
+    },
+    {
+     "difference": 9.313225746154785e-10,
+     "altered": 66,
+     "full": 11630,
+     "over": 0.0,
+     "ticks": 15795489
+    },
+    {
+     "difference": 1.2945383787155151e-07,
+     "altered": 14574,
+     "full": 8884,
+     "over": 1.2945383787155151e-07,
+     "ticks": 14764861
+    },
+    {
+     "difference": 9.313225746154785e-10,
+     "altered": 84,
+     "full": 11776,
+     "over": 0.0,
+     "ticks": 16061313
+    },
+    {
+     "difference": 1.2945383787155151e-07,
+     "altered": 14669,
+     "full": 8883,
+     "over": 1.2945383787155151e-07,
+     "ticks": 14824783
+    }
+   ]
+  },
+  "fromBaseStep": {
+   "meanAbsolute": 16.153735369250526,
+   "relativeL1": 0.05481748877277923,
+   "relativeGlobal": -0.0015742007916257894,
+   "lower": 5769,
+   "higher": 26999,
+   "equal": 0,
+   "gained": 0,
+   "lost": 0
+  }
+ }
+}

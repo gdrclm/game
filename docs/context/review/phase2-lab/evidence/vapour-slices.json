@@ -1,0 +1,122 @@
+[
+ {
+  "seed": 2027808484,
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "flow": "5ae99a2b48d4553c7eb5dd60eb95e7aaa844b97dc11071f88f09d31efb915f7f",
+  "n": 671,
+  "faceBound": 0.8859057804929302,
+  "cases": [
+   {
+    "phase": 0.0,
+    "integral": 7.105427357601002e-14,
+    "direct": 4.263256414560601e-14,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   },
+   {
+    "phase": 0.03125,
+    "integral": 3.339550858072471e-13,
+    "direct": 1.5631940186722204e-13,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   },
+   {
+    "phase": 0.2947,
+    "integral": 3.304023721284466e-13,
+    "direct": 1.5631940186722204e-13,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   },
+   {
+    "phase": 0.5,
+    "integral": 2.4158453015843406e-13,
+    "direct": 1.0658141036401503e-13,
+    "balance": 1.3877787807814457e-17,
+    "cases": 6
+   },
+   {
+    "phase": 0.884,
+    "integral": 2.9665159217984183e-13,
+    "direct": 1.2789769243681803e-13,
+    "balance": 7.105427357601002e-15,
+    "cases": 6
+   },
+   {
+    "phase": 1.0,
+    "integral": 5.3290705182007514e-14,
+    "direct": 4.973799150320701e-14,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   }
+  ],
+  "negative": 3,
+  "audit": {
+   "peakFraction": 0.8743439632605821,
+   "peakLayerExcess": 7.506800105789814,
+   "stepsWithExcess": 37335,
+   "totalOver": 13206.693312246653,
+   "totalChange": 17051.421069698903,
+   "attempts": 332100
+  }
+ },
+ {
+  "seed": 1168653571,
+  "surface": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "flow": "73032ddaee1090b45fe7fa8aee94a22f92e74ef677f670eccb6e7f5b5f01f5c5",
+  "n": 758,
+  "faceBound": 0.911350402251584,
+  "cases": [
+   {
+    "phase": 0.0,
+    "integral": 6.394884621840902e-14,
+    "direct": 3.907985046680551e-14,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   },
+   {
+    "phase": 0.03125,
+    "integral": 3.588240815588506e-13,
+    "direct": 1.0658141036401503e-13,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   },
+   {
+    "phase": 0.2947,
+    "integral": 2.984279490192421e-13,
+    "direct": 1.1191048088221578e-13,
+    "balance": 0.0,
+    "cases": 6
+   },
+   {
+    "phase": 0.5,
+    "integral": 2.3447910280083306e-13,
+    "direct": 6.750155989720952e-14,
+    "balance": 3.552713678800501e-15,
+    "cases": 6
+   },
+   {
+    "phase": 0.884,
+    "integral": 3.375077994860476e-13,
+    "direct": 9.947598300641403e-14,
+    "balance": 1.7763568394002505e-15,
+    "cases": 6
+   },
+   {
+    "phase": 1.0,
+    "integral": 7.460698725481052e-14,
+    "direct": 3.907985046680551e-14,
+    "balance": 1.3877787807814457e-17,
+    "cases": 6
+   }
+  ],
+  "negative": 3,
+  "audit": {
+   "peakFraction": 0.8741911546371143,
+   "peakLayerExcess": 8.907762071755727,
+   "stepsWithExcess": 28233,
+   "totalOver": 12723.221391350507,
+   "totalChange": 15678.26171957437,
+   "attempts": 282204
+  }
+ }
+]
