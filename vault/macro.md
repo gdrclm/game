@@ -1,5 +1,7 @@
 # macro
 
+[Берег, длина и время](../docs/context/review/phase2-lab/COAST_CLOCK.md) · `environment_shores.scan` → `approach_run.at_clock` → `coast_clock.sections`. Проверка `environment_coast_check.audit`. На стыке карт одной паре могут соответствовать две грани. Для конкретного маршрута сверяй его точки и время отдельно.
+
 `js/worldgen/macro/contracts.js` → `validateMacroRecordCollections` сверяет значения и связи. Общий вызов из `foundation/record-references.js` и [[phase2]]. [Причина](../docs/context/review/phase2-lab/RECORD_BOUNDARY.md).
 
 [Связность островов](../docs/context/review/phase2-lab/LOCAL_CONNECTIONS.md) · `docs/context/review/phase2-lab/local_water.py:geometry` → `alternative.py:explain` → `local_service.cjs:connect`. Временные окна 847 пар и 219 групп проверяет `local_check.py`. Обход между прежними высадками не меняет выбор стратегических терминалов.

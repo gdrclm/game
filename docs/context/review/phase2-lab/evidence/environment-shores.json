@@ -1,0 +1,422 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "version": "lab-synchronous-coast-1",
+  "sha": "d82cb88b0432755d29882969b1db7624b094fe3c72ffbc85eb4a477ed07c700f",
+  "environment": "a97746c0d5114b1d5784a62b211538049f448e41f024388b76585e4af0f39719",
+  "observations": "b4616e382a2a74e3197a92b233fa896965ccf312102c263610c8a02ae18ccbe8",
+  "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "mode": "sill-2-16-1",
+  "n": 671,
+  "contacts": 182,
+  "landings": 23263,
+  "macro": 2907,
+  "groups": 19,
+  "rank": 25,
+  "edges": 92,
+  "checks": 9,
+  "geologicalLinks": 0,
+  "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+  "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+  "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+  "counts": {
+   "open": {
+    "steps": 52773109,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169880648.94187778
+   },
+   "otherBody": {
+    "steps": 45679341,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147045270.58122206
+   },
+   "otherMainland": {
+    "steps": 44552571,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143418112.3099851
+   },
+   "nearestGroup": {
+    "steps": 33095885,
+    "ever": 14143,
+    "always": 10120,
+    "hours": 106538169.2995529
+   },
+   "localGroup": {
+    "steps": 29802733,
+    "ever": 12783,
+    "always": 9064,
+    "hours": 95937262.71236959
+   },
+   "dryCore": {
+    "steps": 52773109,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169880648.94187778
+   },
+   "coreToCore": {
+    "steps": 45679341,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147045270.58122206
+   },
+   "toMainlandCore": {
+    "steps": 44552571,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143418112.3099851
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 7093768,
+    "ever": 4000,
+    "always": 2192,
+    "hours": 22835378.360655736
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "version": "lab-synchronous-coast-1",
+  "sha": "ba4b0ae8ec4027dd13de734844d059ed93834664805b25ff37294a3e5806de6d",
+  "environment": "00732ad0fd8e848138be0e711dbf021abc549ad06bdcf065f9f8333372e22ab2",
+  "observations": "90a2702e3a40e3b2aac7ac1a580739703138f0608348169f0144ee33b6d8d3f0",
+  "source": "af1a4511eebcfe81ff2be17cbda179d288e2ce34833dc3bf6d068125b91deaa1",
+  "mode": "sill-2-16-1",
+  "n": 758,
+  "contacts": 189,
+  "landings": 20704,
+  "macro": 2588,
+  "groups": 40,
+  "rank": 51,
+  "edges": 180,
+  "checks": 9,
+  "geologicalLinks": 5,
+  "overlaps": "0b21897bcf5a86fdb46dbfeb41983d405ab82abcbbcacca3a8073153425e75ec",
+  "members": "577c64e6946a03ed43ac5f0658e08a820852481ac55dc5ddfee636ea9730d39d",
+  "geometry": "327ec0c4ba38b72c7805184e0abfba1cb8e8c5764b9fcd10551bf1502f2abf57",
+  "counts": {
+   "open": {
+    "steps": 53751920,
+    "ever": 20704,
+    "always": 14176,
+    "hours": 153171698.1530343
+   },
+   "otherBody": {
+    "steps": 53185424,
+    "ever": 20544,
+    "always": 13936,
+    "hours": 151557408.75989446
+   },
+   "otherMainland": {
+    "steps": 52942096,
+    "ever": 20464,
+    "always": 13856,
+    "hours": 150864020.26385227
+   },
+   "nearestGroup": {
+    "steps": 37782048,
+    "ever": 15200,
+    "always": 9432,
+    "hours": 107663883.48284961
+   },
+   "localGroup": {
+    "steps": 30298352,
+    "ever": 12384,
+    "always": 7384,
+    "hours": 86338311.76781003
+   },
+   "dryCore": {
+    "steps": 53751920,
+    "ever": 20704,
+    "always": 14176,
+    "hours": 153171698.1530343
+   },
+   "coreToCore": {
+    "steps": 53185424,
+    "ever": 20544,
+    "always": 13936,
+    "hours": 151557408.75989446
+   },
+   "toMainlandCore": {
+    "steps": 52942096,
+    "ever": 20464,
+    "always": 13856,
+    "hours": 150864020.26385227
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 566496,
+    "ever": 392,
+    "always": 160,
+    "hours": 1614289.3931398417
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "version": "lab-synchronous-coast-1",
+  "sha": "82a03f7e33b5891dc8ab2261ec7120463c94af1d186a1c2ad165af02d69f1cc0",
+  "environment": "022c979cd079598e3b823dd4df05babe78007a45586954becca87c9d963d89c6",
+  "observations": "d2f44b68e9322962da01e9affc7e820bd4026bc3c377268b746c544829fb1808",
+  "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "mode": "sill-2-16-2-ticks",
+  "n": 1342,
+  "contacts": 182,
+  "landings": 23263,
+  "macro": 2907,
+  "groups": 19,
+  "rank": 25,
+  "edges": 92,
+  "checks": 9,
+  "geologicalLinks": 0,
+  "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+  "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+  "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+  "counts": {
+   "open": {
+    "steps": 105545962,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169880236.90014902
+   },
+   "otherBody": {
+    "steps": 91358570,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147045090.31296572
+   },
+   "otherMainland": {
+    "steps": 89104294,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143416747.42175856
+   },
+   "nearestGroup": {
+    "steps": 66191850,
+    "ever": 14143,
+    "always": 10120,
+    "hours": 106538298.06259315
+   },
+   "localGroup": {
+    "steps": 59605418,
+    "ever": 12783,
+    "always": 9064,
+    "hours": 95937185.45454545
+   },
+   "dryCore": {
+    "steps": 105545962,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169880236.90014902
+   },
+   "coreToCore": {
+    "steps": 91358570,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147045090.31296572
+   },
+   "toMainlandCore": {
+    "steps": 89104294,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143416747.42175856
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 14187392,
+    "ever": 4000,
+    "always": 2192,
+    "hours": 22835146.587183308
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "version": "lab-synchronous-coast-1",
+  "sha": "c3aed3850355c04cb44df1e91b45f04eae5feec91e8f8c90fdfb446398bcb142",
+  "environment": "4c5f48c2cb5d4fca11d710003fd6f57f1c939e0284c8be630c09a9ecee56439c",
+  "observations": "b4616e382a2a74e3197a92b233fa896965ccf312102c263610c8a02ae18ccbe8",
+  "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "mode": "layer-2-16-1",
+  "n": 671,
+  "contacts": 182,
+  "landings": 23263,
+  "macro": 2907,
+  "groups": 19,
+  "rank": 25,
+  "edges": 92,
+  "checks": 9,
+  "geologicalLinks": 0,
+  "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+  "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+  "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+  "counts": {
+   "open": {
+    "steps": 52773109,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169880648.94187778
+   },
+   "otherBody": {
+    "steps": 45679341,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147045270.58122206
+   },
+   "otherMainland": {
+    "steps": 44552571,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143418112.3099851
+   },
+   "nearestGroup": {
+    "steps": 33095885,
+    "ever": 14143,
+    "always": 10120,
+    "hours": 106538169.2995529
+   },
+   "localGroup": {
+    "steps": 29802733,
+    "ever": 12783,
+    "always": 9064,
+    "hours": 95937262.71236959
+   },
+   "dryCore": {
+    "steps": 52773109,
+    "ever": 23263,
+    "always": 15376,
+    "hours": 169880648.94187778
+   },
+   "coreToCore": {
+    "steps": 45679341,
+    "ever": 20495,
+    "always": 12888,
+    "hours": 147045270.58122206
+   },
+   "toMainlandCore": {
+    "steps": 44552571,
+    "ever": 20095,
+    "always": 12464,
+    "hours": 143418112.3099851
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 7093768,
+    "ever": 4000,
+    "always": 2192,
+    "hours": 22835378.360655736
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "version": "lab-synchronous-coast-1",
+  "sha": "0c24b5245e5bdfeea7ad0b10200c5bbb725987625f55468646c733df546dcb6a",
+  "environment": "2825a875c3a52276d6c8b2dd308542bc4c5b9882493b6fb6c2be2a691667f568",
+  "observations": "90a2702e3a40e3b2aac7ac1a580739703138f0608348169f0144ee33b6d8d3f0",
+  "source": "af1a4511eebcfe81ff2be17cbda179d288e2ce34833dc3bf6d068125b91deaa1",
+  "mode": "layer-2-16-1",
+  "n": 758,
+  "contacts": 189,
+  "landings": 20704,
+  "macro": 2588,
+  "groups": 40,
+  "rank": 51,
+  "edges": 180,
+  "checks": 9,
+  "geologicalLinks": 5,
+  "overlaps": "0b21897bcf5a86fdb46dbfeb41983d405ab82abcbbcacca3a8073153425e75ec",
+  "members": "577c64e6946a03ed43ac5f0658e08a820852481ac55dc5ddfee636ea9730d39d",
+  "geometry": "327ec0c4ba38b72c7805184e0abfba1cb8e8c5764b9fcd10551bf1502f2abf57",
+  "counts": {
+   "open": {
+    "steps": 53751920,
+    "ever": 20704,
+    "always": 14176,
+    "hours": 153171698.1530343
+   },
+   "otherBody": {
+    "steps": 53185424,
+    "ever": 20544,
+    "always": 13936,
+    "hours": 151557408.75989446
+   },
+   "otherMainland": {
+    "steps": 52942096,
+    "ever": 20464,
+    "always": 13856,
+    "hours": 150864020.26385227
+   },
+   "nearestGroup": {
+    "steps": 37782048,
+    "ever": 15200,
+    "always": 9432,
+    "hours": 107663883.48284961
+   },
+   "localGroup": {
+    "steps": 30298352,
+    "ever": 12384,
+    "always": 7384,
+    "hours": 86338311.76781003
+   },
+   "dryCore": {
+    "steps": 53751920,
+    "ever": 20704,
+    "always": 14176,
+    "hours": 153171698.1530343
+   },
+   "coreToCore": {
+    "steps": 53185424,
+    "ever": 20544,
+    "always": 13936,
+    "hours": 151557408.75989446
+   },
+   "toMainlandCore": {
+    "steps": 52942096,
+    "ever": 20464,
+    "always": 13856,
+    "hours": 150864020.26385227
+   },
+   "otherWithoutCore": {
+    "steps": 0,
+    "ever": 0,
+    "always": 0,
+    "hours": 0.0
+   },
+   "openWithoutOther": {
+    "steps": 566496,
+    "ever": 392,
+    "always": 160,
+    "hours": 1614289.3931398417
+   }
+  }
+ }
+]

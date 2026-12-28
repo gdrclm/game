@@ -126,16 +126,10 @@ def aggregate(entries,grid,idx,rank,local,roots,t,dt,n):
     return out
 
 
-def calculate(p,q,out,s):
-    m,x,obs,w,tick=snapshot(p,q,s,tick=True)
-    t=surface(p,x,obs)
-    contraction(t,p)
-    src,rank,local,main,bank=registered(q,out,s,t)
-    active_mask=active(tick,t.liquid)
-    meta=time_ref(q,s)
-    n=meta['n']
-    dt=meta['modelSeconds']
-    assert n==m['steps'] and dt==m['forcing']['seconds']
+def at_clock(p,t,src,rank,local,main,bank,active_mask,n,dt):
+    if active_mask.shape!=(4*n,N) or not np.isclose(dt*n,90*86400.,rtol=1.e-14,atol=0.):
+        raise ValueError('incompatible coast clock')
+    verify_ports(src['coastContacts'],bank)
     roots,_=coastal_roots(t)
     cores=roots[t.hinterland]
     assert np.all(cores>=0) and np.all(t.access[t.parent[cores]]==t.hinterland)
@@ -159,16 +153,31 @@ def calculate(p,q,out,s):
     if not np.array_equal((grid[idx,n-1::n].T&1)>0,bank['wet']):
         raise ValueError('landing at wrong time')
     counts=summary_table(grid,mults,dt)
-    for ours,prev in [('ever','ever'),('always','always'),('steps','openSteps')]:
-        assert counts['open'][ours]==meta['contacts'][prev]
     entries=aggregate(src['coastContacts'],grid,idx,rank,local,roots,t,dt,n)
     tags=dict(root=roots,contacts=port,link=idx,signals=grid)
+    return tags,entries,counts,len(check)
+
+
+def calculate(p,q,out,s):
+    m,x,obs,w,tick=snapshot(p,q,s,tick=True)
+    t=surface(p,x,obs)
+    contraction(t,p)
+    src,rank,local,main,bank=registered(q,out,s,t)
+    active_mask=active(tick,t.liquid)
+    meta=time_ref(q,s)
+    n=meta['n']
+    dt=meta['modelSeconds']
+    assert n==m['steps'] and dt==m['forcing']['seconds']
+    tags,entries,counts,checks=at_clock(p,t,src,rank,local,main,bank,active_mask,n,dt)
+    idx,port=tags['link'],tags['contacts']
+    for ours,prev in [('ever','ever'),('always','always'),('steps','openSteps')]:
+        assert counts['open'][ours]==meta['contacts'][prev]
     source=dict(seed=s,origin=CONFIRMED[s]['origin'],ledger=CONFIRMED[s]['ledger'],
                 labels=list(KEYS),seconds=dt,steps=4*n,trace=content(tags),coasts=entries)
     np.savez_compressed(out/f'{s}-access.npz',**tags)
     (out/f'{s}-access.json').write_text(json.dumps(source,separators=(',',':'),allow_nan=False))
     result=dict(seed=s,origin=source['origin'],ledger=source['ledger'],record=fingerprint(source),
-        seconds=dt,steps=4*n,checks=len(check),ports=len(idx),macro=len(port),shorelines=len(entries),
+        seconds=dt,steps=4*n,checks=checks,ports=len(idx),macro=len(port),shorelines=len(entries),
         coastEver={k:sum(row[k]['count']>0 for row in entries) for k in KEYS},counts=counts)
     print(s,len(port),len(entries),counts['openWithoutOther']['ever'],counts['otherWithoutCore']['ever'],
           file=sys.stderr,flush=True)

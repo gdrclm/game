@@ -1,0 +1,62 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "mode": "sill-2-16-1",
+  "coast": "d82cb88b0432755d29882969b1db7624b094fe3c72ffbc85eb4a477ed07c700f",
+  "uniqueMasks": 1034,
+  "negative": 12,
+  "groupFlags": 3907904,
+  "landingTimes": 62437892,
+  "singleMaskSteps": 1650,
+  "tests": 24046704
+ },
+ {
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "mode": "sill-2-16-1",
+  "coast": "ba4b0ae8ec4027dd13de734844d059ed93834664805b25ff37294a3e5806de6d",
+  "uniqueMasks": 917,
+  "negative": 12,
+  "groupFlags": 4584384,
+  "landingTimes": 62774528,
+  "singleMaskSteps": 2115,
+  "tests": 18985568
+ },
+ {
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "mode": "sill-2-16-2-ticks",
+  "coast": "82a03f7e33b5891dc8ab2261ec7120463c94af1d186a1c2ad165af02d69f1cc0",
+  "uniqueMasks": 1520,
+  "negative": 12,
+  "groupFlags": 7815808,
+  "landingTimes": 124875784,
+  "singleMaskSteps": 3848,
+  "tests": 35349120
+ },
+ {
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "mode": "layer-2-16-1",
+  "coast": "c3aed3850355c04cb44df1e91b45f04eae5feec91e8f8c90fdfb446398bcb142",
+  "uniqueMasks": 1034,
+  "negative": 12,
+  "groupFlags": 3907904,
+  "landingTimes": 62437892,
+  "singleMaskSteps": 1650,
+  "tests": 24046704
+ },
+ {
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "mode": "layer-2-16-1",
+  "coast": "0c24b5245e5bdfeea7ad0b10200c5bbb725987625f55468646c733df546dcb6a",
+  "uniqueMasks": 932,
+  "negative": 12,
+  "groupFlags": 4584384,
+  "landingTimes": 62774528,
+  "singleMaskSteps": 2100,
+  "tests": 19296128
+ }
+]

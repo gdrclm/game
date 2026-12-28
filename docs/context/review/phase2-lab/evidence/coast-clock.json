@@ -1,0 +1,933 @@
+{
+ "control": {
+  "corners": 8,
+  "sides": 16,
+  "negative": 4
+ },
+ "states": [
+  {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "parent": "d82cb88b0432755d29882969b1db7624b094fe3c72ffbc85eb4a477ed07c700f",
+   "n": 671,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "sill-2-16-1",
+   "sha": "a4a92aa468bc238099c22789aa6fff3d9d8a063d40f3d3a07070f2814560a05a",
+   "summary": {
+    "open": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348489961850685,
+     "byPairs": 0.5300608963544124,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433486423106626,
+      0.5051463442184626,
+      0.5433486423106626
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.4822405112176792,
+     "byPairs": 0.4773180523134894,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.4898593506024192,
+      0.4537672605708891,
+      0.4898593506024192
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  {
+   "version": "lab-shoreline-length-1",
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "parent": "ba4b0ae8ec4027dd13de734844d059ed93834664805b25ff37294a3e5806de6d",
+   "n": 758,
+   "measure": "f66308e01e0a85b15e83c937fdcc9c09e7f67ea239130cd3c36176ea3deaa5c2",
+   "spatial": {
+    "fronts": 2588,
+    "sides": 20704,
+    "unique": 20704,
+    "km": 329778.9572186193,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 329778.50072709867,
+    "centreSumKm": 368344.9104867196,
+    "halfSegmentsKm": 329778.93547475623,
+    "maxChangeKm": 0.0001150638155458239
+   },
+   "mode": "sill-2-16-1",
+   "sha": "65b9106dba0096ed153e8abb0098e18fe713b9dcb6f7d05077de3d7623a70d38",
+   "summary": {
+    "open": {
+     "fraction": 0.859854703054542,
+     "byPairs": 0.8562696003066722,
+     "everKm": 329778.9572186192,
+     "wholeYearKm": 228315.4267496317,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8092031181087691,
+      0.8735450712539116,
+      0.8831255516015774,
+      0.8735450712539116
+     ],
+     "coastsEver": 189,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "otherBody": {
+     "fraction": 0.8502844676930261,
+     "byPairs": 0.8472453030630513,
+     "everKm": 327060.98623757384,
+     "wholeYearKm": 224297.80331194116,
+     "noneKm": 2717.9709810453933,
+     "quarters": [
+      0.7981571291419802,
+      0.8646168870811562,
+      0.8737469674678131,
+      0.8646168870811562
+     ],
+     "coastsEver": 184,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "otherMainland": {
+     "fraction": 0.8460025375832726,
+     "byPairs": 0.8433690811661698,
+     "everKm": 325653.3071965492,
+     "wholeYearKm": 222890.1242709165,
+     "noneKm": 4125.65002207004,
+     "quarters": [
+      0.7938885758877123,
+      0.8603215801159174,
+      0.8694784142135453,
+      0.8603215801159174
+     ],
+     "coastsEver": 179,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "nearestGroup": {
+     "fraction": 0.6124325771003807,
+     "byPairs": 0.6018690893223443,
+     "everKm": 245328.54391332358,
+     "wholeYearKm": 153776.1267110973,
+     "noneKm": 84450.41330529566,
+     "quarters": [
+      0.508843983080879,
+      0.6197557894455025,
+      0.7013747464296395,
+      0.6197557894455025
+     ],
+     "coastsEver": 172,
+     "anyOverstates": 33,
+     "peakExcess": 0.7991454622372933
+    },
+    "localGroup": {
+     "fraction": 0.4920900736267755,
+     "byPairs": 0.4826536011549143,
+     "everKm": 199447.00049984443,
+     "wholeYearKm": 121584.14020056435,
+     "noneKm": 130331.9567187748,
+     "quarters": [
+      0.40951219183888643,
+      0.49744329871717113,
+      0.5639615052338737,
+      0.49744329871717113
+     ],
+     "coastsEver": 110,
+     "anyOverstates": 18,
+     "peakExcess": 0.6398816652675967
+    },
+    "dryCore": {
+     "fraction": 0.859854703054542,
+     "byPairs": 0.8562696003066722,
+     "everKm": 329778.9572186192,
+     "wholeYearKm": 228315.4267496317,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8092031181087691,
+      0.8735450712539116,
+      0.8831255516015774,
+      0.8735450712539116
+     ],
+     "coastsEver": 189,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "coreToCore": {
+     "fraction": 0.8502844676930261,
+     "byPairs": 0.8472453030630513,
+     "everKm": 327060.98623757384,
+     "wholeYearKm": 224297.80331194116,
+     "noneKm": 2717.9709810453933,
+     "quarters": [
+      0.7981571291419802,
+      0.8646168870811562,
+      0.8737469674678131,
+      0.8646168870811562
+     ],
+     "coastsEver": 184,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "toMainlandCore": {
+     "fraction": 0.8460025375832726,
+     "byPairs": 0.8433690811661698,
+     "everKm": 325653.3071965492,
+     "wholeYearKm": 222890.1242709165,
+     "noneKm": 4125.65002207004,
+     "quarters": [
+      0.7938885758877123,
+      0.8603215801159174,
+      0.8694784142135453,
+      0.8603215801159174
+     ],
+     "coastsEver": 179,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    }
+   }
+  },
+  {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "parent": "82a03f7e33b5891dc8ab2261ec7120463c94af1d186a1c2ad165af02d69f1cc0",
+   "n": 1342,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "sill-2-16-2-ticks",
+   "sha": "6f468088747594055590cdb13920c2ae5cb194a6e228657b02f5fefa6a0c3439",
+   "summary": {
+    "open": {
+     "fraction": 0.8501324918538008,
+     "byPairs": 0.8452076024603778,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647939893057822,
+      0.8556591766535795,
+      0.8647939893057822
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318230110081603,
+     "byPairs": 0.7315955669996034,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.74583952171281,
+      0.7346406502375619,
+      0.74583952171281
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.7128286481083876,
+     "byPairs": 0.7135434200757451,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.7265533176524664,
+      0.71661583993043,
+      0.7265533176524664
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348496776557541,
+     "byPairs": 0.530061536991031,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433500052520337,
+      0.5051463442184626,
+      0.5433500052520337
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.48224024715342373,
+     "byPairs": 0.4773176679315182,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.48985882247390833,
+      0.4537672605708891,
+      0.48985882247390833
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501324918538008,
+     "byPairs": 0.8452076024603778,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647939893057822,
+      0.8556591766535795,
+      0.8647939893057822
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318230110081603,
+     "byPairs": 0.7315955669996034,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.74583952171281,
+      0.7346406502375619,
+      0.74583952171281
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.7128286481083876,
+     "byPairs": 0.7135434200757451,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.7265533176524664,
+      0.71661583993043,
+      0.7265533176524664
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "parent": "c3aed3850355c04cb44df1e91b45f04eae5feec91e8f8c90fdfb446398bcb142",
+   "n": 671,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "layer-2-16-1",
+   "sha": "af7390c14c94775b5c47245a62af81a1900cd594d459c61e1270487332fd0df0",
+   "summary": {
+    "open": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348489961850685,
+     "byPairs": 0.5300608963544124,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433486423106626,
+      0.5051463442184626,
+      0.5433486423106626
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.4822405112176792,
+     "byPairs": 0.4773180523134894,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.4898593506024192,
+      0.4537672605708891,
+      0.4898593506024192
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  {
+   "version": "lab-shoreline-length-1",
+   "seed": 1168653571,
+   "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "parent": "0c24b5245e5bdfeea7ad0b10200c5bbb725987625f55468646c733df546dcb6a",
+   "n": 758,
+   "measure": "f66308e01e0a85b15e83c937fdcc9c09e7f67ea239130cd3c36176ea3deaa5c2",
+   "spatial": {
+    "fronts": 2588,
+    "sides": 20704,
+    "unique": 20704,
+    "km": 329778.9572186193,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 329778.50072709867,
+    "centreSumKm": 368344.9104867196,
+    "halfSegmentsKm": 329778.93547475623,
+    "maxChangeKm": 0.0001150638155458239
+   },
+   "mode": "layer-2-16-1",
+   "sha": "9b12487f558869624aeb32f8ffa84f16ea6e51f48098fb8c03d489ab90f8203e",
+   "summary": {
+    "open": {
+     "fraction": 0.859854703054542,
+     "byPairs": 0.8562696003066722,
+     "everKm": 329778.9572186192,
+     "wholeYearKm": 228315.4267496317,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8092031181087691,
+      0.8735450712539116,
+      0.8831255516015774,
+      0.8735450712539116
+     ],
+     "coastsEver": 189,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "otherBody": {
+     "fraction": 0.8502844676930261,
+     "byPairs": 0.8472453030630513,
+     "everKm": 327060.98623757384,
+     "wholeYearKm": 224297.80331194116,
+     "noneKm": 2717.9709810453933,
+     "quarters": [
+      0.7981571291419802,
+      0.8646168870811562,
+      0.8737469674678131,
+      0.8646168870811562
+     ],
+     "coastsEver": 184,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "otherMainland": {
+     "fraction": 0.8460025375832726,
+     "byPairs": 0.8433690811661698,
+     "everKm": 325653.3071965492,
+     "wholeYearKm": 222890.1242709165,
+     "noneKm": 4125.65002207004,
+     "quarters": [
+      0.7938885758877123,
+      0.8603215801159174,
+      0.8694784142135453,
+      0.8603215801159174
+     ],
+     "coastsEver": 179,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "nearestGroup": {
+     "fraction": 0.6124325771003807,
+     "byPairs": 0.6018690893223443,
+     "everKm": 245328.54391332358,
+     "wholeYearKm": 153776.1267110973,
+     "noneKm": 84450.41330529566,
+     "quarters": [
+      0.508843983080879,
+      0.6197557894455025,
+      0.7013747464296395,
+      0.6197557894455025
+     ],
+     "coastsEver": 172,
+     "anyOverstates": 33,
+     "peakExcess": 0.7991454622372933
+    },
+    "localGroup": {
+     "fraction": 0.4920900736267755,
+     "byPairs": 0.4826536011549143,
+     "everKm": 199447.00049984443,
+     "wholeYearKm": 121584.14020056435,
+     "noneKm": 130331.9567187748,
+     "quarters": [
+      0.40951219183888643,
+      0.49744329871717113,
+      0.5639615052338737,
+      0.49744329871717113
+     ],
+     "coastsEver": 110,
+     "anyOverstates": 18,
+     "peakExcess": 0.6398816652675967
+    },
+    "dryCore": {
+     "fraction": 0.859854703054542,
+     "byPairs": 0.8562696003066722,
+     "everKm": 329778.9572186192,
+     "wholeYearKm": 228315.4267496317,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8092031181087691,
+      0.8735450712539116,
+      0.8831255516015774,
+      0.8735450712539116
+     ],
+     "coastsEver": 189,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "coreToCore": {
+     "fraction": 0.8502844676930261,
+     "byPairs": 0.8472453030630513,
+     "everKm": 327060.98623757384,
+     "wholeYearKm": 224297.80331194116,
+     "noneKm": 2717.9709810453933,
+     "quarters": [
+      0.7981571291419802,
+      0.8646168870811562,
+      0.8737469674678131,
+      0.8646168870811562
+     ],
+     "coastsEver": 184,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "toMainlandCore": {
+     "fraction": 0.8460025375832726,
+     "byPairs": 0.8433690811661698,
+     "everKm": 325653.3071965492,
+     "wholeYearKm": 222890.1242709165,
+     "noneKm": 4125.65002207004,
+     "quarters": [
+      0.7938885758877123,
+      0.8603215801159174,
+      0.8694784142135453,
+      0.8603215801159174
+     ],
+     "coastsEver": 179,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    }
+   }
+  }
+ ],
+ "contrasts": [
+  {
+   "a": 0,
+   "b": 3,
+   "metrics": {
+    "open": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "otherBody": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "otherMainland": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "nearestGroup": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "localGroup": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "dryCore": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "coreToCore": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "toMainlandCore": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    }
+   }
+  },
+  {
+   "a": 1,
+   "b": 4,
+   "metrics": {
+    "open": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "otherBody": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "otherMainland": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "nearestGroup": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "localGroup": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "dryCore": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "coreToCore": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    },
+    "toMainlandCore": {
+     "changed": 0,
+     "fraction": 0.0,
+     "largest": 0.0,
+     "signed": 0.0
+    }
+   }
+  },
+  {
+   "a": 0,
+   "b": 2,
+   "metrics": {
+    "open": {
+     "changed": 274,
+     "fraction": 3.42565163051217e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -1.8998051989349563e-06
+    },
+    "otherBody": {
+     "changed": 233,
+     "fraction": 2.8915553716486847e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -7.931856166321083e-07
+    },
+    "otherMainland": {
+     "changed": 267,
+     "fraction": 3.359460824395868e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -6.926636085369253e-06
+    },
+    "nearestGroup": {
+     "changed": 139,
+     "fraction": 1.704722868851e-05,
+     "largest": 0.00037257824143070045,
+     "signed": 6.814706855484687e-07
+    },
+    "localGroup": {
+     "changed": 119,
+     "fraction": 1.4389116284903543e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -2.6406425546188217e-07
+    },
+    "dryCore": {
+     "changed": 274,
+     "fraction": 3.42565163051217e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -1.8998051989349563e-06
+    },
+    "coreToCore": {
+     "changed": 233,
+     "fraction": 2.8915553716486847e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -7.931856166321083e-07
+    },
+    "toMainlandCore": {
+     "changed": 267,
+     "fraction": 3.359460824395868e-05,
+     "largest": 0.00037257824143070045,
+     "signed": -6.926636085369253e-06
+    }
+   }
+  }
+ ]
+}
