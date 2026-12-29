@@ -1,5 +1,7 @@
 # Источники погоды
 
+`docs/context/review/phase2-lab/SPELLS.md` · `spell_library.py`, `spell_test.py`, `spell_events.py:episode,compare`. Длительность и соседство отдельны. Комбинация пика и фазы разрывает стык. Основа новой проверки в `MEMORY_PLAN.md`.
+
 [Над морем и сушей](../docs/context/review/phase2-lab/WEATHER_RECORDS.md) · `docs/context/review/phase2-lab/` → `wind_parent.py:matched`, `weather_basin.py:geometry`, `weather_source.py:make`, `weather_owner.cjs:control,hazard`, `weather_records.cjs:linked`. Акватория и погодная нагрузка на суше измеряются раздельно. Переход в [[phase2]].
 
 [Испарение и два слоя](../docs/context/review/phase2-lab/MARINE_COLUMN.md) · `docs/context/review/phase2-lab/marine_column.py:Marine`, `marine_verify.py:run`, `marine_energy.py:view`. [Годовой напор](../docs/context/review/phase2-lab/WIND_TRANSFER.md) · `wind_coverage.py:held` → `wind_bridge.py:trial`. [[phase2]]

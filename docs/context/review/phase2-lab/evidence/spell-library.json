@@ -1,0 +1,25 @@
+{
+ "version": "lab-block-order-1",
+ "archive": [
+  {
+   "year": 2019,
+   "hash": "cfd222b863d350533e7375167429c154613941dc1e7699635e2892b1be51711f"
+  },
+  {
+   "year": 2020,
+   "hash": "e017f87eb549b43c37d8315193fdc400a138998c3b53e6c3fee4eddf820567cc"
+  }
+ ],
+ "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+ "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+ "summary": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+ "source": 442368,
+ "donor": 706585,
+ "uniqueGroups": 510,
+ "extra": 36,
+ "width": 40,
+ "hash": "e0dfb8aeb0096b2ef5e01c634bb05885147be765d3cd5a6d270facba92bbad6d",
+ "bands": 16435,
+ "low": 1,
+ "high": 475
+}
