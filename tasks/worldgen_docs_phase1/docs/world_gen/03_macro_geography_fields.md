@@ -1,5 +1,14 @@
 # MACRO GEOGRAPHY — FIELD SYSTEM
 
+## Spherical experiment · lab-spherical-weather-1
+
+Confined to the Phase 2 laboratory. Published generator versions retain their existing fields. Phase 1 owns the following sources and derives them before constructing records.
+
+- A cell's storm corridor load is the calendar mean of 36 conditional expectations of the capped squared 10 m wind peak relative to 24.5 m/s within ten days. The conditional law uses the measured physical background with the current interval omitted from the temperature and vapour baseline. The denominator includes closed periods. Retain the support of each estimate, a same-surface ancestor when the leaf lacks a donor, and separate exposure while open. This describes climate. Event occurrence, timing, duration and extremes require independent checks.
+- Every connected sea has an equal-area mean climate load and a separate hydrosphere hazard. All four faces have real neighbours, including across chart seams. Use measured coastline face count, wet perimeter bounded by dry neighbours as a fraction of all wet cell sides by length, spatial elongation from the two leading principal spreads of unit directions integrated over area, and actual connection to the largest wet component. There is no map edge. Use the existing hazard expression with a stable spatial index for its deterministic residual. Record that residual separately. Physical navigability remains a measured simultaneous opening fraction.
+- For dry material, verify the support of direct marine inundation from the signed surface and its subdivisions. Distinguish that direct contact from exposure through actual adjacent wet faces. Shore wear uses the original dry-cell expression on this topology. At the landing, average dry wear and wet approach pressure on corresponding sides by physical length. Preserve all original numerical supports and all five opportunity components.
+- Keep the measured state, source digests, calendar, support gaps, diagnostic bounds and physical addresses alongside records. Reject missing or cross-state inputs. These experimental quantities do not establish author acceptance, a route, or a storm event.
+
 ## Назначение
 Этот документ фиксирует, какие поля существуют в Phase 1 и что они значат.
 

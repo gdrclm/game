@@ -1,0 +1,2174 @@
+[
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "mode": "sill-2-16-1",
+   "bearing": "5e888372dc4c23228e21a01439125231bfcd59d1d3abe39adca43889e7ebc8e8",
+   "ground": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "clock": "74f0576662bdd0c730cff47360c47fdabb5efb1dc17ad21f21497a73d6a6b38e",
+   "state": "a97746c0d5114b1d5784a62b211538049f448e41f024388b76585e4af0f39719",
+   "coordinates": "a3c7595a307bd01fc9fbee90ba95348a2da91adbb08e0dbef6f294fed0682417",
+   "observations": "0f98279fdaeca9e1e423686194e233eccec62a742a55950d77856a989e210156",
+   "wind": "d1f018077c773576ef16d2ad5527a3fa6e58f13ff860efe6e55ffbbfff22c716",
+   "context": "92feee7688af45d1687f6526cfe43ed639dcdb9d1d8e8b5b48df3de8b820050c",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "2a2c006435b66be6e5992536cf382719a7b0f18750985a1337309c7667420112",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "d89d886fd840df5d5d21c9bb9864ef13ae141192dd23180f9d9079f820b3f5b7",
+   "records": "d59d6a044e7ba02b2ef65af1e26c571aeff7aa49859192ec19b6de4fa55e3914",
+   "water": "27d425e9ba1377ac04a7c565962bf75fcbf69835e8f9a8390e8e9704a17cf789",
+   "coast": "d7694ec9eb72c83d4f74656e1a6b26839b54b0ccad36fd52f208b81437c63148"
+  },
+  "i": 0,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_10",
+   "mean": 0.24508369684454118,
+   "real": 0.3458744263897532,
+   "residual": 0.03981228370215098,
+   "hazard": 0.385687,
+   "pressure": 0.2872646877911788,
+   "navigability": 0.8578650490946182,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005370401389753127,
+    "long": 0.0005040250000000025,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 317702.895021562,
+   "cells": 24204
+  },
+  "hazard": {
+   "n": 89,
+   "low": 0.385687,
+   "high": 0.599334,
+   "mean": 0.5155441235955055
+  },
+  "residual": {
+   "n": 89,
+   "low": 0.000019458588217259056,
+   "high": 0.0597090646018528,
+   "mean": 0.03060708951540927
+  },
+  "pressure": {
+   "n": 89,
+   "low": 0.21687568208715163,
+   "high": 0.41864827484098466,
+   "mean": 0.3099102115505888
+  },
+  "geometryError": {
+   "n": 89,
+   "low": 0,
+   "high": 0.00012779999999997793,
+   "mean": 0.000011069662921347597
+  },
+  "nudge": 0.0034647892603850016,
+  "wet": {
+   "n": 182,
+   "low": 0.09606930228515627,
+   "high": 0.4074344714439057,
+   "mean": 0.22814187304237674
+  },
+  "wear": {
+   "n": 182,
+   "low": 0.015567260428518673,
+   "high": 0.154959,
+   "mean": 0.06495238676181057
+  },
+  "coast": {
+   "n": 182,
+   "low": 0.314,
+   "high": 0.669,
+   "mean": 0.4819285714285713
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 8454,
+   "low": 0.164132,
+   "high": 0.497646,
+   "mean": 0.3021654483084943
+  },
+  "support": {
+   "sea": {
+    "n": 89,
+    "low": 0,
+    "high": 0.0004627334324907584,
+    "mean": 0.000005199252050457959,
+    "absolute": 0.000005199252050457959,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0000164835164835165,
+     "absolute": 0.0000164835164835165,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.000027472527472527496,
+     "absolute": 0.000027472527472527496,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 182,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   },
+   "wear": {
+    "n": 182,
+    "low": 0,
+    "high": 0.03697999999999997,
+    "mean": 0.00020318681318681303,
+    "absolute": 0.00020318681318681303,
+    "changed": 1
+   }
+  },
+  "isolate": {
+   "bank": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0011263736263736259,
+     "absolute": 0.0011263736263736259,
+     "changed": 137
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.0015494505494505493,
+     "absolute": 0.0015494505494505493,
+     "changed": 158
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.014000000000000012,
+     "mean": 0.0005219780219780218,
+     "absolute": 0.0005219780219780218,
+     "changed": 75
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.010000000000000009,
+     "mean": 0.0005219780219780221,
+     "absolute": 0.0005219780219780221,
+     "changed": 78
+    }
+   },
+   "approach": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0.009999999999999953,
+     "high": 0.04300000000000004,
+     "mean": 0.023670329670329678,
+     "absolute": 0.023670329670329678,
+     "changed": 182
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0.010000000000000009,
+     "high": 0.04500000000000004,
+     "mean": 0.02517032967032966,
+     "absolute": 0.02517032967032966,
+     "changed": 182
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0.0030000000000000027,
+     "high": 0.028000000000000025,
+     "mean": 0.011428571428571411,
+     "absolute": 0.011428571428571411,
+     "changed": 182
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0.0030000000000000027,
+     "high": 0.03200000000000003,
+     "mean": 0.011252747252747239,
+     "absolute": 0.011252747252747239,
+     "changed": 182
+    }
+   },
+   "wet": {
+    "n": 89,
+    "low": 0.06724851159960937,
+    "high": 0.25367437484098476,
+    "mean": 0.15524697447193728,
+    "absolute": 0.15524697447193728,
+    "changed": 89
+   },
+   "wear": {
+    "n": 182,
+    "low": 0.002379793318027989,
+    "high": 0.03291100000000001,
+    "mean": 0.012118586354544696,
+    "absolute": 0.012118586354544696,
+    "changed": 182
+   },
+   "replay": "d59d6a044e7ba02b2ef65af1e26c571aeff7aa49859192ec19b6de4fa55e3914"
+  },
+  "reject": [
+   "version",
+   "seed",
+   "origin",
+   "mode",
+   "bearing",
+   "ground",
+   "clock",
+   "state",
+   "coordinates",
+   "observations",
+   "wind",
+   "context",
+   "law",
+   "statistics",
+   "parent",
+   "load",
+   "mask",
+   "risk",
+   "duplicate",
+   "frame",
+   "missingSea",
+   "shape",
+   "perimeter",
+   "gap",
+   "swap",
+   "duplicateBank",
+   "contact",
+   "brokenPair"
+  ]
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "mode": "sill-2-16-1",
+   "bearing": "00725f5ce73d33a68874445d41b54f452431c928cfb0d078dd973fe56e5bb2cc",
+   "ground": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+   "clock": "33e19d9c37056db04876225a26047ce206be2cf9892f1b9de8654ff9e6ad0402",
+   "state": "00732ad0fd8e848138be0e711dbf021abc549ad06bdcf065f9f8333372e22ab2",
+   "coordinates": "8c0f3a9c84c63946652d02bebd2cd783f2d007df76c478af5f4b2abc201fc9e3",
+   "observations": "0d552ae8f0dc8c682c45673fa353f87dde79556d1b921d9ddbe4bcc8f7a0a154",
+   "wind": "38428f064a67fc76a0f26390433aef73f84fcca743d00d6ee697624c1915c63d",
+   "context": "58d6a553d0c5ca40d22b50d754ac5b745b527f328a15db5dfac2a6f969b8f11a",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "56bfdd4c573d82edcea7417a476dc6a24c23ad7b491e0780098f50adc351c52b",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "9c5b81311e212e16ee2118ac8d479cd37fd578937522fb9fbbf5e858d7afe0d2",
+   "records": "50ca83782e067839b8d4c7191b9eb5e574e924ec74428560433bc8f588f64f21",
+   "water": "e6a95741b3335765dfdd18bf355d61242a0322475908f3e706d78ba3571d5563",
+   "coast": "753eb0f0bd3376fe72fb4f3432b08cb44fa98c0e569e25bb6b427ea94fbe28ee"
+  },
+  "i": 1,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_25",
+   "mean": 0.2526641519934398,
+   "real": 0.3461030720246857,
+   "residual": 0.033471243780448856,
+   "hazard": 0.379574,
+   "pressure": 0.29073710639540784,
+   "navigability": 0.8594459598128293,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005206022024685661,
+    "long": 0.0008970499999999993,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 325653.30719655036,
+   "cells": 25574
+  },
+  "hazard": {
+   "n": 8,
+   "low": 0.379574,
+   "high": 0.578918,
+   "mean": 0.5094569999999999
+  },
+  "residual": {
+   "n": 8,
+   "low": 0.00940310870050525,
+   "high": 0.055829673999880834,
+   "mean": 0.03267880633302936
+  },
+  "pressure": {
+   "n": 8,
+   "low": 0.23078878208715162,
+   "high": 0.31799649298447363,
+   "mean": 0.2631417508320654
+  },
+  "geometryError": {
+   "n": 8,
+   "low": 0,
+   "high": 0.00013859999999998873,
+   "mean": 0.000021262499999999406
+  },
+  "nudge": 0.0034756227154046884,
+  "wet": {
+   "n": 189,
+   "low": 0.09606930228515627,
+   "high": 0.40743447144390565,
+   "mean": 0.2085563993085609
+  },
+  "wear": {
+   "n": 189,
+   "low": 0.015172038602308664,
+   "high": 0.15184900000000004,
+   "mean": 0.10987420921552457
+  },
+  "coast": {
+   "n": 189,
+   "low": 0.311,
+   "high": 0.616,
+   "mean": 0.4041111111111111
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 7186,
+   "low": 0.165145,
+   "high": 0.49092,
+   "mean": 0.30403188881157905
+  },
+  "support": {
+   "sea": {
+    "n": 8,
+    "low": 0,
+    "high": 0.0004379447876748377,
+    "mean": 0.00005474309845935471,
+    "absolute": 0.00005474309845935471,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.015000000000000013,
+     "mean": 0.00007936507936507943,
+     "absolute": 0.00007936507936507943,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.017000000000000015,
+     "mean": 0.00008994708994709003,
+     "absolute": 0.00008994708994709003,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.018000000000000016,
+     "mean": 0.00009523809523809532,
+     "absolute": 0.00009523809523809532,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.015000000000000013,
+     "mean": 0.00007936507936507943,
+     "absolute": 0.00007936507936507943,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 189,
+    "low": 0,
+    "high": 0.1445416284028042,
+    "mean": 0.0007647705206497577,
+    "absolute": 0.0007647705206497577,
+    "changed": 1
+   },
+   "wear": {
+    "n": 189,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   }
+  },
+  "isolate": {
+   "bank": {
+    "harborQualityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0015873015873015884,
+     "absolute": 0.0015873015873015884,
+     "changed": 185
+    },
+    "shoreDefenseScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.002201058201058202,
+     "absolute": 0.002201058201058202,
+     "changed": 186
+    },
+    "coastalOpportunityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.013000000000000012,
+     "mean": 0.0011164021164021167,
+     "absolute": 0.0011164021164021167,
+     "changed": 111
+    },
+    "exceptionalityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.010000000000000009,
+     "mean": 0.0009100529100529097,
+     "absolute": 0.0009100529100529097,
+     "changed": 101
+    }
+   },
+   "approach": {
+    "harborQualityScore": {
+     "n": 189,
+     "low": 0.010000000000000009,
+     "high": 0.04199999999999998,
+     "mean": 0.02164550264550267,
+     "absolute": 0.02164550264550267,
+     "changed": 189
+    },
+    "shoreDefenseScore": {
+     "n": 189,
+     "low": 0.010000000000000009,
+     "high": 0.04500000000000004,
+     "mean": 0.023042328042328034,
+     "absolute": 0.023042328042328034,
+     "changed": 189
+    },
+    "coastalOpportunityScore": {
+     "n": 189,
+     "low": 0.002999999999999947,
+     "high": 0.03600000000000003,
+     "mean": 0.012296296296296288,
+     "absolute": 0.012296296296296288,
+     "changed": 189
+    },
+    "exceptionalityScore": {
+     "n": 189,
+     "low": 0.0030000000000000027,
+     "high": 0.02899999999999997,
+     "mean": 0.010619047619047617,
+     "absolute": 0.010619047619047617,
+     "changed": 189
+    }
+   },
+   "wet": {
+    "n": 8,
+    "low": 0.07916248208715163,
+    "high": 0.17686490639540783,
+    "mean": 0.11030465083206539,
+    "absolute": 0.11030465083206539,
+    "changed": 8
+   },
+   "wear": {
+    "n": 189,
+    "low": 0.00355939659569475,
+    "high": 0.03291100000000004,
+    "mean": 0.01671997013639193,
+    "absolute": 0.01671997013639193,
+    "changed": 189
+   },
+   "replay": "50ca83782e067839b8d4c7191b9eb5e574e924ec74428560433bc8f588f64f21"
+  },
+  "reject": [
+   "version",
+   "seed",
+   "origin",
+   "mode",
+   "bearing",
+   "ground",
+   "clock",
+   "state",
+   "coordinates",
+   "observations",
+   "wind",
+   "context",
+   "law",
+   "statistics",
+   "parent",
+   "load",
+   "mask",
+   "risk",
+   "duplicate",
+   "frame",
+   "missingSea",
+   "shape",
+   "perimeter",
+   "gap",
+   "swap",
+   "duplicateBank",
+   "contact",
+   "brokenPair"
+  ]
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 2027808484,
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "mode": "sill-2-16-2-ticks",
+   "bearing": "fe8d07adc4ceb80bdc0231d15168a63d5cce98c38d94d5cbeceab1f96b9d0e0b",
+   "ground": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "clock": "80efa86f436bcb56bb4420a4a965501e514b8b7001d53c401b74978ec517c391",
+   "state": "022c979cd079598e3b823dd4df05babe78007a45586954becca87c9d963d89c6",
+   "coordinates": "ec2f75c13a602a2fff168c189e06d43de1606543f74ba1f490a29d81dfaf7227",
+   "observations": "71545416dd7f05d72f3f92c24554fb4571f8abedacc466b40844e7570aa4e107",
+   "wind": "274efcddc1ab6405ce767c8bbc176f90f53ce230b6738bd9dfa9bf01853504a3",
+   "context": "6c7f48de425f162d9bb095ce45da5ca98112b3603e8455ee2436e48412f10bda",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "145db50c1f301325d0744dd9667ecfe20c7df45a56cb2d8e1ab540d5824834c6",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "ca220cb1cb09e3fd19ceeaaad5f7d990759d58d226901e2a9bc8b20ce377c7a8",
+   "records": "3555c975d3d0528c507b61801316c5b2f7997f67b26077a633147b8b60b8d047",
+   "water": "5bea94f901ace7eaf33d824c48395967f2fd76d89b83563c06e298e7b2167a00",
+   "coast": "920fa6086fdbbe05b470dd08f959535060bb66527fb2497bc155f52aa8834586"
+  },
+  "i": 2,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_10",
+   "mean": 0.24508592653606348,
+   "real": 0.3458744263897532,
+   "residual": 0.03981228370215098,
+   "hazard": 0.385687,
+   "pressure": 0.2872662485752444,
+   "navigability": 0.857863386623536,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005370401389753127,
+    "long": 0.0005040250000000025,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 317702.895021562,
+   "cells": 24204
+  },
+  "hazard": {
+   "n": 89,
+   "low": 0.385687,
+   "high": 0.599334,
+   "mean": 0.5155441235955055
+  },
+  "residual": {
+   "n": 89,
+   "low": 0.000019458588217259056,
+   "high": 0.0597090646018528,
+   "mean": 0.03060708951540927
+  },
+  "pressure": {
+   "n": 89,
+   "low": 0.21687568208715163,
+   "high": 0.41864827484098466,
+   "mean": 0.3099200881050415
+  },
+  "geometryError": {
+   "n": 89,
+   "low": 0,
+   "high": 0.00012779999999997793,
+   "mean": 0.000011069662921347597
+  },
+  "nudge": 0.0034647847011144896,
+  "wet": {
+   "n": 182,
+   "low": 0.09606930228515627,
+   "high": 0.4074344714439057,
+   "mean": 0.22814991001176105
+  },
+  "wear": {
+   "n": 182,
+   "low": 0.015577016156789435,
+   "high": 0.15496400000000002,
+   "mean": 0.06495776778522172
+  },
+  "coast": {
+   "n": 182,
+   "low": 0.314,
+   "high": 0.669,
+   "mean": 0.48193956043956043
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 8454,
+   "low": 0.16406,
+   "high": 0.49766,
+   "mean": 0.30212399751597013
+  },
+  "support": {
+   "sea": {
+    "n": 89,
+    "low": 0,
+    "high": 0.0004627334324907584,
+    "mean": 0.000005199252050457959,
+    "absolute": 0.000005199252050457959,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0000164835164835165,
+     "absolute": 0.0000164835164835165,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.000027472527472527496,
+     "absolute": 0.000027472527472527496,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 182,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   },
+   "wear": {
+    "n": 182,
+    "low": 0,
+    "high": 0.03698000000000003,
+    "mean": 0.00020318681318681333,
+    "absolute": 0.00020318681318681333,
+    "changed": 1
+   }
+  }
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "mode": "coupled-2-16-1-ticks",
+   "bearing": "9b4df2c7c049c2e60e230609ab0970c0e4906bfb4999442f48a08363ee8df6f5",
+   "ground": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+   "state": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+   "coordinates": "6007f54b8aa84bd8207e765f386080d4a23203eb1468e8f00e4a51b868ce289f",
+   "observations": "f06199e88e7fa7b9c0479f657c1bb18be0400802bc760a83d50c4c14bcbb37f9",
+   "wind": "0a919591aff84963399409ce3e883e761ff37b69f85c9a6412420a8890444f54",
+   "context": "de29b270f01b1377410e716ab01d4ffaacdc36453db98a182d958cbdcf9c959d",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "4f34053b0efd69d4949ab838f942b8c6c274790f559f0553416a4b8c7e69cdc8",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "50170cc69ce0bb541f173c6e9f8e173f3bf27fde939083270d88b8a5887fa556",
+   "records": "eb63cedffef7e7bbef941e4afb1e4add8198e00e1b3394ba2019a793f2058e51",
+   "water": "d4df73b709f1a238d3c2f7c484323b820cc5231d60ea792578f5285f48471bd6",
+   "coast": "c42c7865418050f746bda415fb352418ffc3dd6a61b00f35df169472afd6990a"
+  },
+  "i": 5,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_10",
+   "mean": 0.2448939948777635,
+   "real": 0.3458744263897532,
+   "residual": 0.03981228370215098,
+   "hazard": 0.385687,
+   "pressure": 0.28713189641443443,
+   "navigability": 0.8578650490946182,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005370401389753127,
+    "long": 0.0005040250000000025,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 317702.895021562,
+   "cells": 24204
+  },
+  "hazard": {
+   "n": 89,
+   "low": 0.385687,
+   "high": 0.599334,
+   "mean": 0.5155441235955055
+  },
+  "residual": {
+   "n": 89,
+   "low": 0.000019458588217259056,
+   "high": 0.0597090646018528,
+   "mean": 0.03060708951540927
+  },
+  "pressure": {
+   "n": 89,
+   "low": 0.21687568208715163,
+   "high": 0.41864827484098466,
+   "mean": 0.3099185785302009
+  },
+  "geometryError": {
+   "n": 89,
+   "low": 0,
+   "high": 0.00012779999999997793,
+   "mean": 0.000011069662921347597
+  },
+  "nudge": 0.0034647892603850007,
+  "wet": {
+   "n": 182,
+   "low": 0.09606930228515627,
+   "high": 0.4074344714439057,
+   "mean": 0.22810226179760143
+  },
+  "wear": {
+   "n": 182,
+   "low": 0.015560590635438378,
+   "high": 0.153359,
+   "mean": 0.06305853867247484
+  },
+  "coast": {
+   "n": 182,
+   "low": 0.313,
+   "high": 0.669,
+   "mean": 0.481423076923077
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 8454,
+   "low": 0.164132,
+   "high": 0.505053,
+   "mean": 0.30330745694345906
+  },
+  "support": {
+   "sea": {
+    "n": 89,
+    "low": 0,
+    "high": 0.0004627334324908139,
+    "mean": 0.000005199252050458583,
+    "absolute": 0.000005199252050458583,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0000164835164835165,
+     "absolute": 0.0000164835164835165,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.000027472527472527496,
+     "absolute": 0.000027472527472527496,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 182,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   },
+   "wear": {
+    "n": 182,
+    "low": 0,
+    "high": 0.03698099999999997,
+    "mean": 0.00020319230769230755,
+    "absolute": 0.00020319230769230755,
+    "changed": 1
+   }
+  },
+  "isolate": {
+   "bank": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0040000000000000036,
+     "mean": 0.0011648351648351643,
+     "absolute": 0.0011648351648351643,
+     "changed": 141
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.0015549450549450544,
+     "absolute": 0.0015549450549450544,
+     "changed": 160
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.013000000000000012,
+     "mean": 0.000692307692307692,
+     "absolute": 0.000692307692307692,
+     "changed": 82
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.010000000000000009,
+     "mean": 0.000659340659340659,
+     "absolute": 0.000659340659340659,
+     "changed": 88
+    }
+   },
+   "approach": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0.010000000000000009,
+     "high": 0.04300000000000004,
+     "mean": 0.023686813186813187,
+     "absolute": 0.023686813186813187,
+     "changed": 182
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0.010000000000000009,
+     "high": 0.045999999999999985,
+     "mean": 0.025181318681318676,
+     "absolute": 0.025181318681318676,
+     "changed": 182
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0.0030000000000000027,
+     "high": 0.029000000000000026,
+     "mean": 0.011489010989010973,
+     "absolute": 0.011489010989010973,
+     "changed": 182
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0.0030000000000000027,
+     "high": 0.03200000000000003,
+     "mean": 0.01128021978021977,
+     "absolute": 0.01128021978021977,
+     "changed": 182
+    }
+   },
+   "wet": {
+    "n": 89,
+    "low": 0.06724851159960937,
+    "high": 0.25367437484098476,
+    "mean": 0.1552553414515494,
+    "absolute": 0.1552553414515494,
+    "changed": 89
+   },
+   "wear": {
+    "n": 182,
+    "low": 0.00237929305338027,
+    "high": 0.03291100000000004,
+    "mean": 0.012118579608826478,
+    "absolute": 0.012118579608826478,
+    "changed": 182
+   },
+   "replay": "eb63cedffef7e7bbef941e4afb1e4add8198e00e1b3394ba2019a793f2058e51"
+  },
+  "reject": [
+   "version",
+   "seed",
+   "origin",
+   "mode",
+   "bearing",
+   "ground",
+   "clock",
+   "state",
+   "coordinates",
+   "observations",
+   "wind",
+   "context",
+   "law",
+   "statistics",
+   "parent",
+   "load",
+   "mask",
+   "risk",
+   "duplicate",
+   "frame",
+   "missingSea",
+   "shape",
+   "perimeter",
+   "gap",
+   "swap",
+   "duplicateBank",
+   "contact",
+   "brokenPair"
+  ]
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "mode": "coupled-2-16-1-ticks",
+   "bearing": "2319af0acb4727353ca5f718e6bd41eb1138619e45b5c4aa8564730ea6e21edf",
+   "ground": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+   "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+   "state": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+   "coordinates": "2264463997df669801d19f689033d65ea11dca83d6e355b45258c1a389fd7738",
+   "observations": "b591df318d41a18d40d20c12d23d8e545d6ccd87ed9e9c828753c34bbb95bb5e",
+   "wind": "8b3ac62badc4a2e7f4b49679e21ff1c9db182ac50d460098976e5d6e4da4e73d",
+   "context": "b4c1b496b603bbee7ecc85c6587c3338719d07ed908f6220cc58e173294728e2",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "cf251b29c9406504518c6eb71e1597b9259abd3e03ae9fee8cc747ef8ac87f02",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "495804d652a90e1190c29ae8d79cea0d6e878462d01da889c99b59d51d6c0a65",
+   "records": "773fbec78ac1a4b1a8e28cacdcec49e6ae85fe3f456c4d690ef82808741b49c7",
+   "water": "048a9a8f25ba8ab1b2640558b0edfb72fcfbdfd98109b607277253831adb9711",
+   "coast": "6f7583e76b71becfe91250a6cb4caa3f3394bce5e1e0584d7dc73ccb7ffc4786"
+  },
+  "i": 6,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_25",
+   "mean": 0.2524723297614103,
+   "real": 0.3461030720246857,
+   "residual": 0.033471243780448856,
+   "hazard": 0.379574,
+   "pressure": 0.2906028308329872,
+   "navigability": 0.8594459598128293,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005206022024685661,
+    "long": 0.0008970499999999993,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 325653.30719655036,
+   "cells": 25574
+  },
+  "hazard": {
+   "n": 8,
+   "low": 0.379574,
+   "high": 0.578918,
+   "mean": 0.5094569999999999
+  },
+  "residual": {
+   "n": 8,
+   "low": 0.00940310870050525,
+   "high": 0.055829673999880834,
+   "mean": 0.03267880633302936
+  },
+  "pressure": {
+   "n": 8,
+   "low": 0.23078878208715162,
+   "high": 0.31799649298447363,
+   "mean": 0.26312496638676286
+  },
+  "geometryError": {
+   "n": 8,
+   "low": 0,
+   "high": 0.00013859999999998873,
+   "mean": 0.000021262499999999406
+  },
+  "nudge": 0.0034756187989556054,
+  "wet": {
+   "n": 189,
+   "low": 0.09606930228515627,
+   "high": 0.40743447144390565,
+   "mean": 0.2084084529988493
+  },
+  "wear": {
+   "n": 189,
+   "low": 0.01504887274689652,
+   "high": 0.148573,
+   "mean": 0.10472194838913365
+  },
+  "coast": {
+   "n": 189,
+   "low": 0.311,
+   "high": 0.616,
+   "mean": 0.402920634920635
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 7186,
+   "low": 0.165145,
+   "high": 0.496682,
+   "mean": 0.3049835144725861
+  },
+  "support": {
+   "sea": {
+    "n": 8,
+    "low": 0,
+    "high": 0.0004379447876750042,
+    "mean": 0.00005474309845937553,
+    "absolute": 0.00005474309845937553,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.015000000000000013,
+     "mean": 0.00007936507936507943,
+     "absolute": 0.00007936507936507943,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.016000000000000014,
+     "mean": 0.00008465608465608472,
+     "absolute": 0.00008465608465608472,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.018000000000000016,
+     "mean": 0.00009523809523809532,
+     "absolute": 0.00009523809523809532,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.015000000000000013,
+     "mean": 0.00007936507936507943,
+     "absolute": 0.00007936507936507943,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 189,
+    "low": 0,
+    "high": 0.1445416284028042,
+    "mean": 0.0007647705206497577,
+    "absolute": 0.0007647705206497577,
+    "changed": 1
+   },
+   "wear": {
+    "n": 189,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   }
+  },
+  "isolate": {
+   "bank": {
+    "harborQualityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0016243386243386254,
+     "absolute": 0.0016243386243386254,
+     "changed": 185
+    },
+    "shoreDefenseScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.0021587301587301594,
+     "absolute": 0.0021587301587301594,
+     "changed": 186
+    },
+    "coastalOpportunityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.014000000000000012,
+     "mean": 0.0009947089947089946,
+     "absolute": 0.0009947089947089946,
+     "changed": 110
+    },
+    "exceptionalityScore": {
+     "n": 189,
+     "low": 0,
+     "high": 0.01100000000000001,
+     "mean": 0.0008518518518518517,
+     "absolute": 0.0008518518518518517,
+     "changed": 104
+    }
+   },
+   "approach": {
+    "harborQualityScore": {
+     "n": 189,
+     "low": 0.010000000000000009,
+     "high": 0.04199999999999998,
+     "mean": 0.021714285714285724,
+     "absolute": 0.021714285714285724,
+     "changed": 189
+    },
+    "shoreDefenseScore": {
+     "n": 189,
+     "low": 0.010000000000000009,
+     "high": 0.04500000000000004,
+     "mean": 0.023010582010581992,
+     "absolute": 0.023010582010581992,
+     "changed": 189
+    },
+    "coastalOpportunityScore": {
+     "n": 189,
+     "low": 0.0030000000000000027,
+     "high": 0.03700000000000003,
+     "mean": 0.0123068783068783,
+     "absolute": 0.0123068783068783,
+     "changed": 189
+    },
+    "exceptionalityScore": {
+     "n": 189,
+     "low": 0.0030000000000000027,
+     "high": 0.030999999999999972,
+     "mean": 0.01068783068783068,
+     "absolute": 0.01068783068783068,
+     "changed": 189
+    }
+   },
+   "wet": {
+    "n": 8,
+    "low": 0.07916248208715163,
+    "high": 0.1767306308329872,
+    "mean": 0.11028786638676281,
+    "absolute": 0.11028786638676281,
+    "changed": 8
+   },
+   "wear": {
+    "n": 189,
+    "low": 0.0035588292430152567,
+    "high": 0.03291100000000004,
+    "mean": 0.016719953465195513,
+    "absolute": 0.016719953465195513,
+    "changed": 189
+   },
+   "replay": "773fbec78ac1a4b1a8e28cacdcec49e6ae85fe3f456c4d690ef82808741b49c7"
+  },
+  "reject": [
+   "version",
+   "seed",
+   "origin",
+   "mode",
+   "bearing",
+   "ground",
+   "clock",
+   "state",
+   "coordinates",
+   "observations",
+   "wind",
+   "context",
+   "law",
+   "statistics",
+   "parent",
+   "load",
+   "mask",
+   "risk",
+   "duplicate",
+   "frame",
+   "missingSea",
+   "shape",
+   "perimeter",
+   "gap",
+   "swap",
+   "duplicateBank",
+   "contact",
+   "brokenPair"
+  ]
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 2027808484,
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "mode": "partition-2-16-1-ticks",
+   "bearing": "db5c72b606329f10417b107d90f1aaad499cf41570c9d2d6a133e8896739ed23",
+   "ground": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "clock": "19d62414fe48a8a0c6acb83ae69e8912509bb90f15449de9a96e08e938319f97",
+   "state": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+   "coordinates": "64f6096941cf04f2aaf5f8213e407aa9f6f21abf5c9c14269337e6f4c60ff495",
+   "observations": "98aa8c9cbfdceb9c77f2dc9c01c6fd0f3848de8dfbeb0ccdae701ac21a32e8af",
+   "wind": "23e363f559ef6087132ac60bf39b595e962563346f30d143f62d2d91c65e2e0c",
+   "context": "9262a1d1cb4be5f74977f79a2df677e227c02488b79141fca0ce30571b0b92e7",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "c06c923504c626a29102c50cab7fddca5671cc4840e718f23b94259f56898067",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "0a0817f9671987ef154f70a28c9388175be650c5f50a3ba0c9ccb8d41560c2cd",
+   "records": "aceac1bac1dc4504c3c81a2340dd9fca20c86f2cab47c678f9da0ee2c2839867",
+   "water": "da07126f49ed9e7064707e7f55f19e7c854c0b3c75f71d96432190f061e904a9",
+   "coast": "e5526338b77552eab1aea86104c086384cd8d88ce78d044e3dfe3c5e67b2e0a3"
+  },
+  "i": 7,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_10",
+   "mean": 0.24508229209918264,
+   "real": 0.3458744263897532,
+   "residual": 0.03981228370215098,
+   "hazard": 0.385687,
+   "pressure": 0.28726370446942784,
+   "navigability": 0.8578650490946182,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005370401389753127,
+    "long": 0.0005040250000000025,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 317702.895021562,
+   "cells": 24204
+  },
+  "hazard": {
+   "n": 89,
+   "low": 0.385687,
+   "high": 0.599334,
+   "mean": 0.5155441235955055
+  },
+  "residual": {
+   "n": 89,
+   "low": 0.000019458588217259056,
+   "high": 0.0597090646018528,
+   "mean": 0.03060708951540927
+  },
+  "pressure": {
+   "n": 89,
+   "low": 0.21687568208715163,
+   "high": 0.41864827484098466,
+   "mean": 0.3099299185371359
+  },
+  "geometryError": {
+   "n": 89,
+   "low": 0,
+   "high": 0.00012779999999997793,
+   "mean": 0.000011069662921347597
+  },
+  "nudge": 0.0034647973657548118,
+  "wet": {
+   "n": 182,
+   "low": 0.09606930228515627,
+   "high": 0.4074344714439057,
+   "mean": 0.22815178442130685
+  },
+  "wear": {
+   "n": 182,
+   "low": 0.015563127129074856,
+   "high": 0.154959,
+   "mean": 0.06471017854764834
+  },
+  "coast": {
+   "n": 182,
+   "low": 0.314,
+   "high": 0.669,
+   "mean": 0.4820054945054943
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 8454,
+   "low": 0.164132,
+   "high": 0.503725,
+   "mean": 0.302557395197541
+  },
+  "support": {
+   "sea": {
+    "n": 89,
+    "low": 0,
+    "high": 0.0004627334324907584,
+    "mean": 0.000005199252050457959,
+    "absolute": 0.000005199252050457959,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0000164835164835165,
+     "absolute": 0.0000164835164835165,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.000027472527472527496,
+     "absolute": 0.000027472527472527496,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 182,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   },
+   "wear": {
+    "n": 182,
+    "low": 0,
+    "high": 0.03698099999999997,
+    "mean": 0.00020319230769230755,
+    "absolute": 0.00020319230769230755,
+    "changed": 1
+   }
+  }
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 2027808484,
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "mode": "contact-2-16-1-ticks",
+   "bearing": "a42dcea0c0fab51d45d4ef81dd333af1c105ae1db3639e2d5c4c5512107fd829",
+   "ground": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "clock": "74b2e2afe621d0fc678cc3ba3501b6a8483c96b4016b2bbb3575d114d4791cd4",
+   "state": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+   "coordinates": "933706c90ebbacdf2298b71ba4cd6b86c50af55614fa906da2a9525bf513840e",
+   "observations": "cebe3eb5f47641f637e1fc17ab51d2780405e70099d5f257ceade3de9232d7db",
+   "wind": "66652c4f310a051e9b1db6537261cdb97505a357f12986c21a67c3bea5ec733b",
+   "context": "60431c5eae2f5f73b22f7fcc509dbb238c823d67f0298e19086ce18d1c875428",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "78bb7baa2753f2dedd328364a01f2db54feee83a25f77df44cf9c0b22454223c",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "0f638e5bff7fd575485aab9526842fee9971faf75cd314d17cd378da94edeea5",
+   "records": "ec0f512f980096cbd0380466a7581f9ace1a96f63a64e2ec40577a52c6ac3551",
+   "water": "7016a20707637a5158798a5d5e3c005a0a0cfc04f581e84f766fbde8788e664a",
+   "coast": "ec672e33ab3daeb7d15e773ebc52c4136634ca1394d277843e05374fa87d6231"
+  },
+  "i": 8,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_10",
+   "mean": 0.24508016506597782,
+   "real": 0.3458744263897532,
+   "residual": 0.03981228370215098,
+   "hazard": 0.385687,
+   "pressure": 0.2872622155461845,
+   "navigability": 0.8578650490946182,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005370401389753127,
+    "long": 0.0005040250000000025,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 317702.895021562,
+   "cells": 24204
+  },
+  "hazard": {
+   "n": 89,
+   "low": 0.385687,
+   "high": 0.599334,
+   "mean": 0.5155441235955055
+  },
+  "residual": {
+   "n": 89,
+   "low": 0.000019458588217259056,
+   "high": 0.0597090646018528,
+   "mean": 0.03060708951540927
+  },
+  "pressure": {
+   "n": 89,
+   "low": 0.21687568208715163,
+   "high": 0.41864827484098466,
+   "mean": 0.30991018377255514
+  },
+  "geometryError": {
+   "n": 89,
+   "low": 0,
+   "high": 0.00012779999999997793,
+   "mean": 0.000011069662921347597
+  },
+  "nudge": 0.00346478622087132,
+  "wet": {
+   "n": 182,
+   "low": 0.09606930228515627,
+   "high": 0.4074344714439057,
+   "mean": 0.22814157654521885
+  },
+  "wear": {
+   "n": 182,
+   "low": 0.015567260428518673,
+   "high": 0.154959,
+   "mean": 0.0649101088349
+  },
+  "coast": {
+   "n": 182,
+   "low": 0.314,
+   "high": 0.669,
+   "mean": 0.48191208791208784
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 8454,
+   "low": 0.164132,
+   "high": 0.497703,
+   "mean": 0.3021823284835597
+  },
+  "support": {
+   "sea": {
+    "n": 89,
+    "low": 0,
+    "high": 0.0004627334324907584,
+    "mean": 0.000005199252050457959,
+    "absolute": 0.000005199252050457959,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0000164835164835165,
+     "absolute": 0.0000164835164835165,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.000027472527472527496,
+     "absolute": 0.000027472527472527496,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 182,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   },
+   "wear": {
+    "n": 182,
+    "low": 0,
+    "high": 0.03698000000000001,
+    "mean": 0.00020318681318681324,
+    "absolute": 0.00020318681318681324,
+    "changed": 1
+   }
+  }
+ },
+ {
+  "proof": {
+   "version": "lab-spherical-weather-1",
+   "seed": 2027808484,
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "mode": "coupled-2-16-2-ticks",
+   "bearing": "0b183591b41749b3956a7b1d924c86f7f6856d61a6401fdd9a7997a68464a115",
+   "ground": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+   "clock": "1fb0376a2386e839669f8b38245304120f40731adba5f3ee6b2c6be6a7afa02e",
+   "state": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+   "coordinates": "2c27f1c36303c72a07ca56baa416a77b46efa79b9d3bfb3014a6f4a60c0dfc43",
+   "observations": "697d0bd59255b56412159bf42a222ff3fac92677b5bb37b5839684d41810807f",
+   "wind": "078d8ba537b8e65f4855ccecbe6c9f378dca0ba5c4eae5a4bcc3f71424b7ed73",
+   "context": "18463c2765e80d7bfeb1520ab26a0c87db2f23d5361cef1fd9067bf3f06e3b6c",
+   "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+   "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+   "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+   "source": "de057770487cd31ee53e401a5f7094b13092c5d4689a2134ad7f85496ea35049",
+   "operator": "5eee39dda9601d20d2954beff762125e3471a478edb4d8c3473c3a0bc242f4c2",
+   "sha": "463e075d4a47e1d4da2da5266a951e889780c098c0bfe7ab2d96278cd23724c4",
+   "records": "c03ec462dd281c266d62a2881ceb41e9fa826712be9616622a99475feb821f95",
+   "water": "8bf50e9e66c53fbc836d9ed18950fc0512e0daddb276b35882fb8c6f50857917",
+   "coast": "4fc6fcfcd5618145720938157f1b48eb5b29bc09e3ad5c9bfeee8d074c263820"
+  },
+  "i": 9,
+  "strict": {
+   "available": [
+    "continents",
+    "seaRegions",
+    "mountainSystems",
+    "volcanicZones",
+    "riverBasins",
+    "climateBands",
+    "reliefRegions",
+    "coastalOpportunityMap"
+   ],
+   "missing": [
+    "archipelagoRegions",
+    "chokepoints",
+    "macroRoutes",
+    "isolatedZones",
+    "strategicRegions"
+   ],
+   "issues": 6,
+   "byCode": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 5
+   },
+   "strict": false,
+   "run": "Error"
+  },
+  "sea": {
+   "id": "sea_10",
+   "mean": 0.24489799459814438,
+   "real": 0.3458744263897532,
+   "residual": 0.03981228370215098,
+   "hazard": 0.385687,
+   "pressure": 0.287134696218701,
+   "navigability": 0.857863386623536,
+   "terms": {
+    "shore": 0.34,
+    "rim": 0.005370401389753127,
+    "long": 0.0005040250000000025,
+    "enclosed": 0
+   },
+   "refinement": 0,
+   "km": 317702.895021562,
+   "cells": 24204
+  },
+  "hazard": {
+   "n": 89,
+   "low": 0.385687,
+   "high": 0.599334,
+   "mean": 0.5155441235955055
+  },
+  "residual": {
+   "n": 89,
+   "low": 0.000019458588217259056,
+   "high": 0.0597090646018528,
+   "mean": 0.03060708951540927
+  },
+  "pressure": {
+   "n": 89,
+   "low": 0.21687568208715163,
+   "high": 0.41864827484098466,
+   "mean": 0.3099186099886759
+  },
+  "geometryError": {
+   "n": 89,
+   "low": 0,
+   "high": 0.00012779999999997793,
+   "mean": 0.000011069662921347597
+  },
+  "nudge": 0.003464776595744681,
+  "wet": {
+   "n": 182,
+   "low": 0.09606930228515627,
+   "high": 0.4074344714439057,
+   "mean": 0.22810545110244063
+  },
+  "wear": {
+   "n": 182,
+   "low": 0.015570346363709141,
+   "high": 0.153378,
+   "mean": 0.06309010441024744
+  },
+  "coast": {
+   "n": 182,
+   "low": 0.313,
+   "high": 0.669,
+   "mean": 0.48148351648351656
+  },
+  "classes": [
+   {
+    "classIndex": 0,
+    "envelopeType": "cold_wet_forest_envelope"
+   },
+   {
+    "classIndex": 1,
+    "envelopeType": "cold_steppe_envelope"
+   },
+   {
+    "classIndex": 2,
+    "envelopeType": "polar_barren_envelope"
+   },
+   {
+    "classIndex": 3,
+    "envelopeType": "seasonal_woodland_envelope"
+   },
+   {
+    "classIndex": 4,
+    "envelopeType": "temperate_mixed_forest_envelope"
+   },
+   {
+    "classIndex": 5,
+    "envelopeType": "temperate_wet_forest_envelope"
+   },
+   {
+    "classIndex": 6,
+    "envelopeType": "tropical_wet_forest_envelope"
+   },
+   {
+    "classIndex": 7,
+    "envelopeType": "warm_dry_scrub_envelope"
+   }
+  ],
+  "stress": {
+   "n": 8454,
+   "low": 0.16406,
+   "high": 0.50501,
+   "mean": 0.3032675330021301
+  },
+  "support": {
+   "sea": {
+    "n": 89,
+    "low": 0,
+    "high": 0.0004627334324907584,
+    "mean": 0.000005199252050457959,
+    "absolute": 0.000005199252050457959,
+    "changed": 1
+   },
+   "shore": {
+    "harborQualityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0030000000000000027,
+     "mean": 0.0000164835164835165,
+     "absolute": 0.0000164835164835165,
+     "changed": 1
+    },
+    "shoreDefenseScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0050000000000000044,
+     "mean": 0.000027472527472527496,
+     "absolute": 0.000027472527472527496,
+     "changed": 1
+    },
+    "coastalOpportunityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    },
+    "exceptionalityScore": {
+     "n": 182,
+     "low": 0,
+     "high": 0.0010000000000000009,
+     "mean": 0.000005494505494505499,
+     "absolute": 0.000005494505494505499,
+     "changed": 1
+    }
+   },
+   "wind": {
+    "n": 182,
+    "low": 0,
+    "high": 0,
+    "mean": 0,
+    "absolute": 0,
+    "changed": 0
+   },
+   "wear": {
+    "n": 182,
+    "low": 0,
+    "high": 0.03698099999999997,
+    "mean": 0.00020319230769230755,
+    "absolute": 0.00020319230769230755,
+    "changed": 1
+   }
+  }
+ }
+]

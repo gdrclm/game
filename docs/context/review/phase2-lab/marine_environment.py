@@ -18,6 +18,10 @@ from simulation import emit
 
 def advance(out,p,row,key,stop=None):
     identity(row,key)
+    return cascade(out,p,row,key,stop,authenticate)
+
+
+def cascade(out,p,row,key,stop,check):
     args=dict(seed=row['seed'],origin=row['origin'],mode=row['mode'],trial=key)
     started=time.perf_counter()
     base=out/row['mode']/'bound'
@@ -25,7 +29,7 @@ def advance(out,p,row,key,stop=None):
     tag=base/(str(row['seed'])+'-chain.json')
     before=read(tag) if tag.is_file() else {}
     if tag.is_file():
-        authenticate(out,p,before,row,key)
+        check(out,p,before,row,key)
     def step(name,f,*params):
         if name in before:
             obj=before[name]

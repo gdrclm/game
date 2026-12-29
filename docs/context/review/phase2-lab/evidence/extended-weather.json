@@ -1,0 +1,215 @@
+[
+ {
+  "version": "lab-spherical-weather-1",
+  "seed": 1541067307,
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "mode": "coupled-2-16-1-ticks",
+  "bearing": "5e548ce392fa32130d5b924cec8ae97664346ba263275c365784b65a7e44b846",
+  "ground": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "clock": "27e6058b50e68c507c99e6cd16ce25d69c55c24c5f9e6d06f18fb8511191bd68",
+  "state": "3d4e7aacf1029d79a1a6d3a64cb4ef2a0d21fe5bb0448d43acc7ab352b2f96d2",
+  "coordinates": "2ad660d846eed5677d7c5276d453d086c14cc9266144f5227ea130ede3d02cec",
+  "observations": "a73e164e1bd5628569f54cdd0db7c3d8634529237db96e6aae170983569bf992",
+  "wind": "60e88cc313d6456124a89e40eb28621e24959c3fcf26925fc39aeef125a537cd",
+  "context": "680ab4a74e23b8f930a05489388d4134a866f36bc2931257e7b0d1aefd6e7582",
+  "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+  "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+  "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+  "sha": "2bef167c654e710f44d2545523a209450b6f898fe3e20444eb8b4cd08336f038",
+  "i": 10,
+  "profile": {
+   "k": [
+    4,
+    8,
+    16
+   ],
+   "main": 0,
+   "basins": 1,
+   "edges": 2026,
+   "km": 241605.30258195862,
+   "single": 0,
+   "bankAtSeam": 32,
+   "dryCells": 7749,
+   "dryShore": 1470,
+   "rotation": 0.0,
+   "first": 2.3918804417559147e-06,
+   "last": 5.979584282431584e-07,
+   "hazard": 1.623516169280137e-08,
+   "maxShape": {
+    "anchor": 0,
+    "open": true,
+    "cells": 25019,
+    "boundary": 2026,
+    "areaKm2": 389444061.97238135,
+    "lengthKm": 241605.30258195847,
+    "sidesKm": 13450568.517845556,
+    "compactness": 0.019826121029281798,
+    "enclosure": 0.017962460267862163,
+    "samples": [
+     1.0860427391945762,
+     1.0860401415164027,
+     1.086039492109935
+    ]
+   }
+  },
+  "support": {
+   "gaps": [],
+   "polar": 576,
+   "edgeTest": [
+    0,
+    0
+   ],
+   "missing": 0,
+   "outside": 576,
+   "offLeaf": 574694,
+   "polarWater": 576,
+   "risk": 576,
+   "sites": 16,
+   "stormReference": "60e88cc313d6456124a89e40eb28621e24959c3fcf26925fc39aeef125a537cd",
+   "support": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d"
+  },
+  "faces": 44,
+  "total": 32768,
+  "landMean": 0.1824289049719547,
+  "seaMean": 0.24412740718155795,
+  "duringOpening": 0.21722913384749246,
+  "closed": 113650
+ },
+ {
+  "version": "lab-spherical-weather-1",
+  "seed": 2027109451,
+  "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "mode": "coupled-2-16-1-ticks",
+  "bearing": "db74df34e6066d3fc733f981fcae0c20e1bf8904d4e783dc09076e63cfe4b6d6",
+  "ground": "8f09255b282a10fd45e33ecb9241e6bd925973166d53406949b2d7a62fe6c8a9",
+  "clock": "fda3580427694526a7a9c398700d8d25a9a99aa4d17fdf957a31cb01edd7c067",
+  "state": "e91b89adbd3d4f811993f87cb4985431be85101dc23c648bc7fdf3c189105299",
+  "coordinates": "94f34d69e4fd38fd56d9d9a58602cdfed909785c94b2296da032471c83996168",
+  "observations": "37611cbc8d791533f9dbcafc39f75f32da69ac05ca9d92fe3ed824b468147afb",
+  "wind": "340cdbdecad7c4bd6e4b59e713997a70847cb0afdacec880dff4ead0d01e6ff1",
+  "context": "dc4a596c6339a3bed09ccc21fc1615752f506873d9a5ed41cfaf2c38d5d7423c",
+  "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+  "statistics": "3fadb3ea08e003413eccd74e72abd3cbf7dec77e89cfafd3f66d54ac9c73b6a8",
+  "parent": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d",
+  "sha": "fc36a32034ce40e89173ec6633dce578c6d19bafad7d3b31048c25f701ab4401",
+  "i": 11,
+  "profile": {
+   "k": [
+    4,
+    8,
+    16
+   ],
+   "main": 0,
+   "basins": 11,
+   "edges": 2732,
+   "km": 340769.62435212923,
+   "single": 7,
+   "bankAtSeam": 27,
+   "dryCells": 8957,
+   "dryShore": 1761,
+   "rotation": 1.7763568394002505e-15,
+   "first": 0.0018940185923060728,
+   "last": 0.0004579897007183318,
+   "hazard": 2.3739255089527678e-05,
+   "maxShape": {
+    "anchor": 4371,
+    "open": false,
+    "cells": 1,
+    "boundary": 4,
+    "areaKm2": 15565.93237029383,
+    "lengthKm": 564.791940152046,
+    "sidesKm": 564.791940152046,
+    "compactness": 0.613189583106189,
+    "enclosure": 1.0,
+    "samples": [
+     2.425020485941137,
+     2.4250207277817952,
+     2.4250207882063415
+    ]
+   }
+  },
+  "support": {
+   "gaps": [
+    {
+     "site": 28477,
+     "surface": "bank",
+     "leaf": 454,
+     "count": 9,
+     "old": 0.10050200568230222,
+     "updated": 0.08781613203634697,
+     "donors": 572,
+     "ascents": 1
+    },
+    {
+     "site": 29775,
+     "surface": "bank",
+     "leaf": 454,
+     "count": 9,
+     "old": 0.10050200568230222,
+     "updated": 0.08781613203634697,
+     "donors": 572,
+     "ascents": 1
+    },
+    {
+     "site": 31039,
+     "surface": "bank",
+     "leaf": 454,
+     "count": 9,
+     "old": 0.10050200568230222,
+     "updated": 0.08781613203634697,
+     "donors": 572,
+     "ascents": 1
+    },
+    {
+     "site": 31279,
+     "surface": "bank",
+     "leaf": 454,
+     "count": 9,
+     "old": 0.10050200568230222,
+     "updated": 0.08781613203634697,
+     "donors": 572,
+     "ascents": 1
+    },
+    {
+     "site": 31528,
+     "surface": "bank",
+     "leaf": 454,
+     "count": 9,
+     "old": 0.10050200568230222,
+     "updated": 0.08781613203634697,
+     "donors": 572,
+     "ascents": 1
+    },
+    {
+     "site": 31534,
+     "surface": "bank",
+     "leaf": 454,
+     "count": 9,
+     "old": 0.10050200568230222,
+     "updated": 0.08781613203634697,
+     "donors": 572,
+     "ascents": 1
+    }
+   ],
+   "polar": 576,
+   "edgeTest": [
+    0,
+    0
+   ],
+   "missing": 54,
+   "outside": 576,
+   "offLeaf": 531935,
+   "polarWater": 576,
+   "risk": 630,
+   "sites": 22,
+   "stormReference": "340cdbdecad7c4bd6e4b59e713997a70847cb0afdacec880dff4ead0d01e6ff1",
+   "support": "bf1c249cf30ba9f11b70cbb1d45d57e2a081a633a3b3e6c47273b82b5fd9673d"
+  },
+  "faces": 132,
+  "total": 32768,
+  "landMean": 0.18831723210856782,
+  "seaMean": 0.2442686062996256,
+  "duringOpening": 0.2207738128585212,
+  "closed": 105949
+ }
+]

@@ -210,6 +210,10 @@ If Phase 2 implementation needs some Phase 1 truth that is not available in the 
 Missing upstream truth must never be invented locally inside Phase 2.
 
 
+## Laboratory boundary · lab-spherical-weather-1
+
+The spherical Phase 1 owner supplies the annual storm corridor, the basin's physical domain and hazard descriptor, and the paired shore exposures. Read the resulting basin pressure through the existing 0.7 climate and 0.3 hydrography composition, preserving the original climate references, measured navigability and domain. Read actual landing profiles, including wet and dry sources on opposite sides. Preserve evidence of transfer uncertainty. Do not convert an annual expectation to a sampled storm, an opening, or historical experience. Do not complete missing fields downstream. All other mandatory records, strict validations and independent weather checks still apply. The laboratory version is separate from historical exports.
+
 ## Foundation Closure record links
 
 `seaRegions[].stormPressure` combines the actual Phase 1 storm corridor field

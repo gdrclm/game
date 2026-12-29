@@ -1,0 +1,906 @@
+[
+ {
+  "i": 5,
+  "seed": 2027808484,
+  "input": "eb63cedffef7e7bbef941e4afb1e4add8198e00e1b3394ba2019a793f2058e51",
+  "products": {
+   "pressure": "15a3ae921c600f777225bd6e8fbfff863c68af234a6ada35bd6151a25284a4ce",
+   "rhythm": "6661f0f9b1da63f5b6d92294f50a202b694281a066190716556cb88514230f5b"
+  },
+  "selected": "sea_10",
+  "linked": [
+   103,
+   1705
+  ],
+  "calm": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 192,
+     "changed": 103,
+     "mean": 0.002408572916666667,
+     "maximum": 0.0061169999999999974
+    },
+    "stormBreakRisk": {
+     "total": 192,
+     "changed": 89,
+     "mean": 0.010787588541666665,
+     "maximum": 0.03443499999999999
+    },
+    "volcanicInstability": {
+     "total": 192,
+     "changed": 18,
+     "mean": 0.00010334895833333318,
+     "maximum": 0.0018399999999999805
+    },
+    "floodBreakRisk": {
+     "total": 192,
+     "changed": 100,
+     "mean": 0.0005610520833333342,
+     "maximum": 0.0021820000000000173
+    },
+    "droughtBreakRisk": {
+     "total": 192,
+     "changed": 89,
+     "mean": 0.0008257812499999993,
+     "maximum": 0.003057000000000032
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.004825986159169549,
+     "maximum": 0.01775799999999994
+    },
+    "stormBurstClustering": {
+     "total": 3757,
+     "changed": 1414,
+     "mean": 0.018108930263508155,
+     "maximum": 0.091474
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.021573771360127753,
+     "maximum": 0.07465699999999997
+    }
+   }
+  },
+  "mean": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 192,
+     "changed": 103,
+     "mean": 0.0016281875,
+     "maximum": 0.00418300000000002
+    },
+    "stormBreakRisk": {
+     "total": 192,
+     "changed": 89,
+     "mean": 0.007178765625000001,
+     "maximum": 0.021112999999999996
+    },
+    "volcanicInstability": {
+     "total": 192,
+     "changed": 18,
+     "mean": 0.0000695833333333332,
+     "maximum": 0.0012329999999999841
+    },
+    "floodBreakRisk": {
+     "total": 192,
+     "changed": 98,
+     "mean": 0.0003708020833333349,
+     "maximum": 0.001472000000000001
+    },
+    "droughtBreakRisk": {
+     "total": 192,
+     "changed": 89,
+     "mean": 0.0005424427083333339,
+     "maximum": 0.0020620000000000083
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.003224874634016502,
+     "maximum": 0.01395500000000005
+    },
+    "stormBurstClustering": {
+     "total": 3757,
+     "changed": 1414,
+     "mean": 0.012570118977907909,
+     "maximum": 0.06534899999999999
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.014741362789459676,
+     "maximum": 0.052871
+    }
+   }
+  },
+  "shut": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.0012790598882086769,
+     "maximum": 0.010270000000000001
+    },
+    "stormBurstClustering": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.07325001250998144,
+     "maximum": 0.20306800000000008
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.041041683790258236,
+     "maximum": 0.12134200000000006
+    }
+   }
+  },
+  "names": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.0649622778812883,
+     "maximum": 0.177727
+    },
+    "stormBurstClustering": {
+     "total": 3757,
+     "changed": 1414,
+     "mean": 0.04361487250465798,
+     "maximum": 0.16602499999999998
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3757,
+     "changed": 1705,
+     "mean": 0.05667223343092891,
+     "maximum": 0.169985
+    }
+   }
+  },
+  "labels": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 192,
+     "changed": 71,
+     "mean": 0.001931359375000001,
+     "maximum": 0.010974000000000012
+    },
+    "stormBreakRisk": {
+     "total": 192,
+     "changed": 71,
+     "mean": 0.003891270833333333,
+     "maximum": 0.024799
+    },
+    "volcanicInstability": {
+     "total": 192,
+     "changed": 7,
+     "mean": 7.968749999998935e-7,
+     "maximum": 0.00005099999999999549
+    },
+    "floodBreakRisk": {
+     "total": 192,
+     "changed": 71,
+     "mean": 0.0010340208333333332,
+     "maximum": 0.004880000000000009
+    },
+    "droughtBreakRisk": {
+     "total": 192,
+     "changed": 71,
+     "mean": 0.0008155052083333314,
+     "maximum": 0.004462999999999995
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3757,
+     "changed": 2674,
+     "mean": 0.07377746313548031,
+     "maximum": 0.13255
+    },
+    "stormBurstClustering": {
+     "total": 3757,
+     "changed": 1663,
+     "mean": 0.0033006260314080394,
+     "maximum": 0.013280999999999987
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3757,
+     "changed": 2599,
+     "mean": 0.05365034815011979,
+     "maximum": 0.123817
+    }
+   }
+  },
+  "same": {
+   "pressure": {},
+   "rhythm": {}
+  }
+ },
+ {
+  "i": 6,
+  "seed": 1168653571,
+  "input": "773fbec78ac1a4b1a8e28cacdcec49e6ae85fe3f456c4d690ef82808741b49c7",
+  "products": {
+   "pressure": "38cbd27bec276d2a3db74d659b8b94095013803e32423ece5ed371bbf5f8542a",
+   "rhythm": "666e27a8fa7ba72eb63348db280390d5ba868788b69f0ca40ff438a70c64ffe4"
+  },
+  "selected": "sea_25",
+  "linked": [
+   208,
+   1486
+  ],
+  "calm": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 215,
+     "changed": 208,
+     "mean": 0.005219260465116277,
+     "maximum": 0.006286000000000014
+    },
+    "stormBreakRisk": {
+     "total": 215,
+     "changed": 193,
+     "mean": 0.02274079534883721,
+     "maximum": 0.036748
+    },
+    "volcanicInstability": {
+     "total": 215,
+     "changed": 16,
+     "mean": 0.00010066976744186048,
+     "maximum": 0.0018600000000000005
+    },
+    "floodBreakRisk": {
+     "total": 215,
+     "changed": 205,
+     "mean": 0.0011420883720930234,
+     "maximum": 0.002248
+    },
+    "droughtBreakRisk": {
+     "total": 215,
+     "changed": 192,
+     "mean": 0.001370776744186046,
+     "maximum": 0.003149999999999986
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.005595481980464806,
+     "maximum": 0.018193000000000015
+    },
+    "stormBurstClustering": {
+     "total": 2969,
+     "changed": 1077,
+     "mean": 0.01897003368137419,
+     "maximum": 0.093474
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.025614743684742303,
+     "maximum": 0.076372
+    }
+   }
+  },
+  "mean": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 215,
+     "changed": 208,
+     "mean": 0.00337341395348837,
+     "maximum": 0.004048000000000024
+    },
+    "stormBreakRisk": {
+     "total": 215,
+     "changed": 193,
+     "mean": 0.014527018604651156,
+     "maximum": 0.021571
+    },
+    "volcanicInstability": {
+     "total": 215,
+     "changed": 16,
+     "mean": 0.00006501860465116275,
+     "maximum": 0.0011990000000000056
+    },
+    "floodBreakRisk": {
+     "total": 215,
+     "changed": 204,
+     "mean": 0.0007334744186046523,
+     "maximum": 0.0014480000000000048
+    },
+    "droughtBreakRisk": {
+     "total": 215,
+     "changed": 192,
+     "mean": 0.0008620976744186062,
+     "maximum": 0.002029000000000003
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.003556872684405517,
+     "maximum": 0.013773999999999953
+    },
+    "stormBurstClustering": {
+     "total": 2969,
+     "changed": 1077,
+     "mean": 0.01260004850117884,
+     "maximum": 0.06539099999999998
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.016640962950488395,
+     "maximum": 0.05286599999999997
+    }
+   }
+  },
+  "shut": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.001416993937352644,
+     "maximum": 0.009508000000000016
+    },
+    "stormBurstClustering": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.0828720720781409,
+     "maximum": 0.20298800000000006
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.04642067261704273,
+     "maximum": 0.12129200000000001
+    }
+   }
+  },
+  "names": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.07181840619737298,
+     "maximum": 0.172324
+    },
+    "stormBurstClustering": {
+     "total": 2969,
+     "changed": 1077,
+     "mean": 0.04362019501515666,
+     "maximum": 0.166678
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 2969,
+     "changed": 1486,
+     "mean": 0.06271220714045132,
+     "maximum": 0.168426
+    }
+   }
+  },
+  "labels": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 215,
+     "changed": 133,
+     "mean": 0.003764781395348836,
+     "maximum": 0.011091000000000004
+    },
+    "stormBreakRisk": {
+     "total": 215,
+     "changed": 133,
+     "mean": 0.007570795348837215,
+     "maximum": 0.028718
+    },
+    "volcanicInstability": {
+     "total": 215,
+     "changed": 4,
+     "mean": 9.58139534883711e-7,
+     "maximum": 0.00015399999999998748
+    },
+    "floodBreakRisk": {
+     "total": 215,
+     "changed": 133,
+     "mean": 0.0019924837209302324,
+     "maximum": 0.0049919999999999964
+    },
+    "droughtBreakRisk": {
+     "total": 215,
+     "changed": 133,
+     "mean": 0.0016139023255813956,
+     "maximum": 0.004556999999999978
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 2969,
+     "changed": 2071,
+     "mean": 0.0735354018187942,
+     "maximum": 0.133411
+    },
+    "stormBurstClustering": {
+     "total": 2969,
+     "changed": 943,
+     "mean": 0.002192532839339846,
+     "maximum": 0.013217999999999952
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 2969,
+     "changed": 1992,
+     "mean": 0.047373751094644714,
+     "maximum": 0.12374
+    }
+   }
+  },
+  "same": {
+   "pressure": {},
+   "rhythm": {}
+  }
+ },
+ {
+  "i": 10,
+  "seed": 1541067307,
+  "input": "1a0c132977557afa318cfdf6032794b8150273eaa62e0440456b032043b5f9d5",
+  "products": {
+   "pressure": "9615c0f93c40ad17dd771a18fadd88a4174fc3e8fd2d45ab90cab2b88996fb0f",
+   "rhythm": "0244ac7aa8d4ea332d06d43d2a69d53773ed2be0747014f07012efb8d2ca09f1"
+  },
+  "selected": "sea_0",
+  "linked": [
+   67,
+   1351
+  ],
+  "calm": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 67,
+     "changed": 67,
+     "mean": 0.004642164179104479,
+     "maximum": 0.006080000000000002
+    },
+    "stormBreakRisk": {
+     "total": 67,
+     "changed": 56,
+     "mean": 0.020412626865671635,
+     "maximum": 0.03429
+    },
+    "volcanicInstability": {
+     "total": 67,
+     "changed": 14,
+     "mean": 0.00024229850746268727,
+     "maximum": 0.0017860000000000098
+    },
+    "floodBreakRisk": {
+     "total": 67,
+     "changed": 62,
+     "mean": 0.0006691791044776142,
+     "maximum": 0.0021700000000000053
+    },
+    "droughtBreakRisk": {
+     "total": 67,
+     "changed": 56,
+     "mean": 0.001722656716417905,
+     "maximum": 0.003043000000000018
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.00481018319604612,
+     "maximum": 0.017894999999999994
+    },
+    "stormBurstClustering": {
+     "total": 3035,
+     "changed": 1048,
+     "mean": 0.016979977594728177,
+     "maximum": 0.08827800000000002
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.021441526523887967,
+     "maximum": 0.07227299999999998
+    }
+   }
+  },
+  "mean": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 67,
+     "changed": 67,
+     "mean": 0.0029638507462686576,
+     "maximum": 0.003927999999999987
+    },
+    "stormBreakRisk": {
+     "total": 67,
+     "changed": 56,
+     "mean": 0.013011865671641788,
+     "maximum": 0.021713999999999997
+    },
+    "volcanicInstability": {
+     "total": 67,
+     "changed": 14,
+     "mean": 0.00015380597014925395,
+     "maximum": 0.001136000000000012
+    },
+    "floodBreakRisk": {
+     "total": 67,
+     "changed": 61,
+     "mean": 0.00041802985074626943,
+     "maximum": 0.0013799999999999923
+    },
+    "droughtBreakRisk": {
+     "total": 67,
+     "changed": 56,
+     "mean": 0.0010436865671641727,
+     "maximum": 0.0019340000000000468
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.0030369558484349265,
+     "maximum": 0.013240999999999947
+    },
+    "stormBurstClustering": {
+     "total": 3035,
+     "changed": 1048,
+     "mean": 0.011117701153212521,
+     "maximum": 0.061226999999999976
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.013822392092256993,
+     "maximum": 0.049512
+    }
+   }
+  },
+  "shut": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.001207206919275122,
+     "maximum": 0.00906499999999999
+    },
+    "stormBurstClustering": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.07361326029654035,
+     "maximum": 0.203457
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.041303721581548575,
+     "maximum": 0.121419
+    }
+   }
+  },
+  "names": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.06364309752883028,
+     "maximum": 0.16914099999999999
+    },
+    "stormBurstClustering": {
+     "total": 3035,
+     "changed": 1048,
+     "mean": 0.040889502471169646,
+     "maximum": 0.16328
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3035,
+     "changed": 1351,
+     "mean": 0.05487679637561769,
+     "maximum": 0.167937
+    }
+   }
+  },
+  "labels": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 67,
+     "changed": 51,
+     "mean": 0.0032174776119402986,
+     "maximum": 0.009921
+    },
+    "stormBreakRisk": {
+     "total": 67,
+     "changed": 51,
+     "mean": 0.006674014925373132,
+     "maximum": 0.026941
+    },
+    "volcanicInstability": {
+     "total": 67,
+     "changed": 5,
+     "mean": 0.0000011791044776119543,
+     "maximum": 0.00003699999999999537
+    },
+    "floodBreakRisk": {
+     "total": 67,
+     "changed": 51,
+     "mean": 0.0019115522388059695,
+     "maximum": 0.0046079999999999975
+    },
+    "droughtBreakRisk": {
+     "total": 67,
+     "changed": 51,
+     "mean": 0.0012654179104477645,
+     "maximum": 0.0034069999999999934
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3035,
+     "changed": 2117,
+     "mean": 0.07184740098846773,
+     "maximum": 0.12669200000000003
+    },
+    "stormBurstClustering": {
+     "total": 3035,
+     "changed": 1412,
+     "mean": 0.0036128876441515662,
+     "maximum": 0.012813000000000019
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3035,
+     "changed": 2094,
+     "mean": 0.05423990016474461,
+     "maximum": 0.124368
+    }
+   }
+  },
+  "same": {
+   "pressure": {},
+   "rhythm": {}
+  }
+ },
+ {
+  "i": 11,
+  "seed": 2027109451,
+  "input": "1ae4f1066e1ccf20a2f1e017f4f3b5fdf0f35670c0e781ca348178da5c2756c8",
+  "products": {
+   "pressure": "be0d4e0a310852fe57bfd483ab7f6b8db04f2f75adacd0dcaf0a6e0623b24262",
+   "rhythm": "29d79283bb8b4bce94131a8ff19319efd7f2ac0b15af9088d0afc61dcf9cc9a6"
+  },
+  "selected": "sea_0",
+  "linked": [
+   150,
+   1574
+  ],
+  "calm": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 160,
+     "changed": 150,
+     "mean": 0.004610731250000001,
+     "maximum": 0.006062000000000012
+    },
+    "stormBreakRisk": {
+     "total": 160,
+     "changed": 135,
+     "mean": 0.020287537499999998,
+     "maximum": 0.035945
+    },
+    "volcanicInstability": {
+     "total": 160,
+     "changed": 25,
+     "mean": 0.00016183125000000006,
+     "maximum": 0.0018849999999999978
+    },
+    "floodBreakRisk": {
+     "total": 160,
+     "changed": 145,
+     "mean": 0.001202325,
+     "maximum": 0.002269000000000021
+    },
+    "droughtBreakRisk": {
+     "total": 160,
+     "changed": 134,
+     "mean": 0.0017752000000000017,
+     "maximum": 0.0031879999999999686
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.004709238383282929,
+     "maximum": 0.017978999999999967
+    },
+    "stormBurstClustering": {
+     "total": 3637,
+     "changed": 1166,
+     "mean": 0.0161273929062414,
+     "maximum": 0.088787
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.02130056475116852,
+     "maximum": 0.07269500000000001
+    }
+   }
+  },
+  "mean": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 160,
+     "changed": 150,
+     "mean": 0.0029562250000000007,
+     "maximum": 0.0038810000000000233
+    },
+    "stormBreakRisk": {
+     "total": 160,
+     "changed": 135,
+     "mean": 0.012906575,
+     "maximum": 0.022081999999999997
+    },
+    "volcanicInstability": {
+     "total": 160,
+     "changed": 25,
+     "mean": 0.00010355000000000017,
+     "maximum": 0.0012069999999999859
+    },
+    "floodBreakRisk": {
+     "total": 160,
+     "changed": 145,
+     "mean": 0.0007751999999999994,
+     "maximum": 0.0014530000000000098
+    },
+    "droughtBreakRisk": {
+     "total": 160,
+     "changed": 134,
+     "mean": 0.0011208062500000005,
+     "maximum": 0.0020409999999999595
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.002985327192741274,
+     "maximum": 0.013433000000000028
+    },
+    "stormBurstClustering": {
+     "total": 3637,
+     "changed": 1166,
+     "mean": 0.010714940335441297,
+     "maximum": 0.06326900000000002
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.013836585097607938,
+     "maximum": 0.051053000000000015
+    }
+   }
+  },
+  "shut": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.0012146109430849594,
+     "maximum": 0.009289999999999965
+    },
+    "stormBurstClustering": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.07178670112730277,
+     "maximum": 0.20337999999999995
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.04042445477041526,
+     "maximum": 0.121421
+    }
+   }
+  },
+  "names": {
+   "pressure": {},
+   "rhythm": {
+    "stormCadence": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.06204336623590871,
+     "maximum": 0.17697500000000002
+    },
+    "stormBurstClustering": {
+     "total": 3637,
+     "changed": 1166,
+     "mean": 0.038267313995050845,
+     "maximum": 0.16376999999999997
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3637,
+     "changed": 1574,
+     "mean": 0.054408264228759926,
+     "maximum": 0.168896
+    }
+   }
+  },
+  "labels": {
+   "pressure": {
+    "catastrophePressure": {
+     "total": 160,
+     "changed": 115,
+     "mean": 0.004328106250000001,
+     "maximum": 0.011516000000000012
+    },
+    "stormBreakRisk": {
+     "total": 160,
+     "changed": 115,
+     "mean": 0.008731756249999998,
+     "maximum": 0.031665
+    },
+    "volcanicInstability": {
+     "total": 160,
+     "changed": 10,
+     "mean": 9.250000000000848e-7,
+     "maximum": 0.00003300000000000525
+    },
+    "floodBreakRisk": {
+     "total": 160,
+     "changed": 115,
+     "mean": 0.0021917625000000013,
+     "maximum": 0.005526000000000003
+    },
+    "droughtBreakRisk": {
+     "total": 160,
+     "changed": 115,
+     "mean": 0.0016502812500000022,
+     "maximum": 0.005035999999999985
+    }
+   },
+   "rhythm": {
+    "stormCadence": {
+     "total": 3637,
+     "changed": 2527,
+     "mean": 0.07328287847126765,
+     "maximum": 0.131138
+    },
+    "stormBurstClustering": {
+     "total": 3637,
+     "changed": 1355,
+     "mean": 0.0027103623865823486,
+     "maximum": 0.012921000000000016
+    },
+    "calmToStormTransitionSharpness": {
+     "total": 3637,
+     "changed": 2505,
+     "mean": 0.050038183667858206,
+     "maximum": 0.12357
+    }
+   }
+  },
+  "same": {
+   "pressure": {},
+   "rhythm": {}
+  }
+ }
+]
