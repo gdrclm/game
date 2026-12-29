@@ -1,0 +1,722 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "version": "lab-spherical-approach-2",
+  "mode": "sill-2-16-1",
+  "input": "a97746c0d5114b1d5784a62b211538049f448e41f024388b76585e4af0f39719",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "eed2c3783b6a118e7e3a0e5ba586d4d6bb5afe1a8c664db55f4b4bd6f1a7b4dc",
+  "coast": "d82cb88b0432755d29882969b1db7624b094fe3c72ffbc85eb4a477ed07c700f",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "74f0576662bdd0c730cff47360c47fdabb5efb1dc17ad21f21497a73d6a6b38e",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "ef730bc4b8084ef66e708c1f89c9ad60f64434fb83a62c53ff64ce2559a5a286",
+  "front": "a4a92aa468bc238099c22789aa6fff3d9d8a063d40f3d3a07070f2814560a05a",
+  "sha": "5e888372dc4c23228e21a01439125231bfcd59d1d3abe39adca43889e7ebc8e8",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 2684,
+   "now": 2684,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "version": "lab-spherical-approach-2",
+  "mode": "sill-2-16-1",
+  "input": "00732ad0fd8e848138be0e711dbf021abc549ad06bdcf065f9f8333372e22ab2",
+  "surface": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "profiles": "87688fc66beba1c8e261eecc9dcc3e5fc4d5b8257e0cbde21f6efa7579b30b10",
+  "coast": "ba4b0ae8ec4027dd13de734844d059ed93834664805b25ff37294a3e5806de6d",
+  "bank": "af1a4511eebcfe81ff2be17cbda179d288e2ce34833dc3bf6d068125b91deaa1",
+  "clock": "33e19d9c37056db04876225a26047ce206be2cf9892f1b9de8654ff9e6ad0402",
+  "measure": "c17e2e58537521790f698fb753ef14c567552ecf9cd51b9a9a283f5848be44ec",
+  "mouth": "a92cc6b68f98d39cb1b47748baa024ae9d68f46e174c4805fb83532d841b3bb5",
+  "front": "65b9106dba0096ed153e8abb0098e18fe713b9dcb6f7d05077de3d7623a70d38",
+  "sha": "00725f5ce73d33a68874445d41b54f452431c928cfb0d078dd973fe56e5bb2cc",
+  "records": 189,
+  "pairs": 20704,
+  "moved": {
+   "token": 107,
+   "bank": 7,
+   "pair": 34,
+   "rock": 0,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 73,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2588,
+   "sides": 20704,
+   "unique": 20704,
+   "km": 329778.9572186193,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_25_15678_19791",
+   "before": {
+    "index": 13431,
+    "tokens": [
+     1266680,
+     1266623
+    ],
+    "value": 0.32023207479833515,
+    "land": 19791,
+    "water": 19790,
+    "km": 21.881785420256453
+   },
+   "after": {
+    "index": 13424,
+    "tokens": [
+     1266624,
+     1266567
+    ],
+    "value": 0.040463863527343664,
+    "km": 21.43142053035192,
+    "land": 19791,
+    "water": 19790
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 3032,
+   "now": 3032,
+   "beforeGrade": 0.43439490395916736,
+   "grade": 0.05473672153529744,
+   "previous": 0.3951277709801412,
+   "updated": 0.05464480827063362
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "version": "lab-spherical-approach-2",
+  "mode": "sill-2-16-2-ticks",
+  "input": "022c979cd079598e3b823dd4df05babe78007a45586954becca87c9d963d89c6",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "5bf0216dfdd325708161325e8223bd452ed9b8cd17b58fd7efc99f8d11b585a9",
+  "coast": "82a03f7e33b5891dc8ab2261ec7120463c94af1d186a1c2ad165af02d69f1cc0",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "80efa86f436bcb56bb4420a4a965501e514b8b7001d53c401b74978ec517c391",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "ae69ee6a6a5c8ac9f095c36ce0aaed7aa15df0a398dd2e6693f41f7c9931340f",
+  "front": "6f468088747594055590cdb13920c2ae5cb194a6e228657b02f5fefa6a0c3439",
+  "sha": "fe8d07adc4ceb80bdc0231d15168a63d5cce98c38d94d5cbeceab1f96b9d0e0b",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 5368,
+   "now": 5368,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "version": "lab-spherical-approach-2",
+  "mode": "layer-2-16-1",
+  "input": "4c5f48c2cb5d4fca11d710003fd6f57f1c939e0284c8be630c09a9ecee56439c",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "60352cea63184217528d4a3d1ac722714e8f6292c738c353ede8c72533501c85",
+  "coast": "c3aed3850355c04cb44df1e91b45f04eae5feec91e8f8c90fdfb446398bcb142",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "e85f6b99e611e563143ed9d836bc113b064375236a661d08353fd6e880dc8ddf",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "925e420c43bce384e6ea3011cf9154c0a3c1080cc8f2304574f43c56be9ca665",
+  "front": "af7390c14c94775b5c47245a62af81a1900cd594d459c61e1270487332fd0df0",
+  "sha": "e11cb910024bff91678b7eeb6d5862440bc4244a7700504acc4b36641befd8b6",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 2684,
+   "now": 2684,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "version": "lab-spherical-approach-2",
+  "mode": "layer-2-16-1",
+  "input": "2825a875c3a52276d6c8b2dd308542bc4c5b9882493b6fb6c2be2a691667f568",
+  "surface": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "profiles": "5ec29e44cfa234ae5531a47c250b43d91a1249463cd073839dc4dfe75ec7e8d5",
+  "coast": "0c24b5245e5bdfeea7ad0b10200c5bbb725987625f55468646c733df546dcb6a",
+  "bank": "af1a4511eebcfe81ff2be17cbda179d288e2ce34833dc3bf6d068125b91deaa1",
+  "clock": "a3ac961c1ac59d6003132ad9505569e115ba3bde4c8c95213732c511cdb5546a",
+  "measure": "c17e2e58537521790f698fb753ef14c567552ecf9cd51b9a9a283f5848be44ec",
+  "mouth": "8218e6140b1f938de8a71dc022db2efdaed524097c53a52c1cd73d6f98501eec",
+  "front": "9b12487f558869624aeb32f8ffa84f16ea6e51f48098fb8c03d489ab90f8203e",
+  "sha": "a651ba01b4350f799f287ab72dc346d432599e8a6dbdb48f4609198e39c4ef9e",
+  "records": 189,
+  "pairs": 20704,
+  "moved": {
+   "token": 107,
+   "bank": 7,
+   "pair": 34,
+   "rock": 0,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 73,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2588,
+   "sides": 20704,
+   "unique": 20704,
+   "km": 329778.9572186193,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_25_15678_19791",
+   "before": {
+    "index": 13431,
+    "tokens": [
+     1266680,
+     1266623
+    ],
+    "value": 0.32023207479833515,
+    "land": 19791,
+    "water": 19790,
+    "km": 21.881785420256453
+   },
+   "after": {
+    "index": 13424,
+    "tokens": [
+     1266624,
+     1266567
+    ],
+    "value": 0.040463863527343664,
+    "km": 21.43142053035192,
+    "land": 19791,
+    "water": 19790
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 3032,
+   "now": 3032,
+   "beforeGrade": 0.43439490395916736,
+   "grade": 0.05473672153529744,
+   "previous": 0.3951277709801412,
+   "updated": 0.05464480827063362
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "version": "lab-spherical-approach-2",
+  "mode": "coupled-2-16-1-ticks",
+  "input": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "891d6f784bbd58772b701d549322648b6ebd6e7e4e725d3bff28d42a4927ab53",
+  "coast": "d566d93d9061b20ec40339cafe35f3a1f5abe31bc3dc65dc56c4cf35ca091a73",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "2fde62af843f3dc475cacbba4a110baf154479e7b991450a7bc53ef4d1153559",
+  "front": "86f4e4d4665e03400e2c6d66ad4cd6af81af2db5bb5dc17b4cf1ba00ce92e6db",
+  "sha": "9b4df2c7c049c2e60e230609ab0970c0e4906bfb4999442f48a08363ee8df6f5",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 2684,
+   "now": 2684,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "version": "lab-spherical-approach-2",
+  "mode": "coupled-2-16-1-ticks",
+  "input": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+  "surface": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "profiles": "885c3e94719443056685f4c5b827224a40e502d25a53fcbd64ada409824edcc8",
+  "coast": "bf54fcc0c3408c46049c8d0bad409ef914f2dde129e87b3697c4e58a55ca11ac",
+  "bank": "af1a4511eebcfe81ff2be17cbda179d288e2ce34833dc3bf6d068125b91deaa1",
+  "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+  "measure": "c17e2e58537521790f698fb753ef14c567552ecf9cd51b9a9a283f5848be44ec",
+  "mouth": "17a3f92bcd856e69e57cab228221333798e8d96f43807c5ccb20a2fb3ab496c8",
+  "front": "6e4b51e325c92c8ec99f5dd948994ba95809d34c3497aa1d94b12feb4786b02c",
+  "sha": "2319af0acb4727353ca5f718e6bd41eb1138619e45b5c4aa8564730ea6e21edf",
+  "records": 189,
+  "pairs": 20704,
+  "moved": {
+   "token": 107,
+   "bank": 7,
+   "pair": 34,
+   "rock": 0,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 73,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2588,
+   "sides": 20704,
+   "unique": 20704,
+   "km": 329778.9572186193,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_25_15678_19791",
+   "before": {
+    "index": 13431,
+    "tokens": [
+     1266680,
+     1266623
+    ],
+    "value": 0.32023207479833515,
+    "land": 19791,
+    "water": 19790,
+    "km": 21.881785420256453
+   },
+   "after": {
+    "index": 13424,
+    "tokens": [
+     1266624,
+     1266567
+    ],
+    "value": 0.040463863527343664,
+    "km": 21.43142053035192,
+    "land": 19791,
+    "water": 19790
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 3032,
+   "now": 3032,
+   "beforeGrade": 0.43439490395916736,
+   "grade": 0.05473672153529744,
+   "previous": 0.3951277709801412,
+   "updated": 0.05464480827063362
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+  "version": "lab-spherical-approach-2",
+  "mode": "partition-2-16-1-ticks",
+  "input": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "1bda6b479836d443a17dba6487b6e31e36b326fe4a2ef3fcc411d32146a81754",
+  "coast": "cfc5794c7be84fa07e31145d6d183100382bcf7b176f8d0e059242a6fd04584a",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "19d62414fe48a8a0c6acb83ae69e8912509bb90f15449de9a96e08e938319f97",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "d7a2dfdaa2862ecb486270243aff5e9cd7bb8624d916fbe7cd48c9c800d9b808",
+  "front": "64bed71404e09738ae2084f8685649c01d84981136f1d59e9fb931e616930974",
+  "sha": "db5c72b606329f10417b107d90f1aaad499cf41570c9d2d6a133e8896739ed23",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 2684,
+   "now": 2684,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+  "version": "lab-spherical-approach-2",
+  "mode": "contact-2-16-1-ticks",
+  "input": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "fb8e18a47bb8e513f0c46ad72ae43ead2d6543d28052df836e5e87c770f43664",
+  "coast": "658eeab32743c40b2df974754f830579ee00d7403bd9735d839b2d953c2dd0df",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "74b2e2afe621d0fc678cc3ba3501b6a8483c96b4016b2bbb3575d114d4791cd4",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "63ddc6bf6762a32bb491623b635c90cc8b454291d1d7e8ea9b4abc83432e75a3",
+  "front": "c7aef82fa4458c602903b38584cd98487050e2768fc7cb5bb6492764e76e9f0e",
+  "sha": "a42dcea0c0fab51d45d4ef81dd333af1c105ae1db3639e2d5c4c5512107fd829",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 2684,
+   "now": 2684,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+  "version": "lab-spherical-approach-2",
+  "mode": "coupled-2-16-2-ticks",
+  "input": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+  "surface": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "profiles": "612646176d1f7c193e5652760076e581086baff45b6d20992c64804161920555",
+  "coast": "d53bf533f1173e67fc7578762be9403e645b25aee5396199ccd074d8aaaca248",
+  "bank": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+  "clock": "1fb0376a2386e839669f8b38245304120f40731adba5f3ee6b2c6be6a7afa02e",
+  "measure": "c63a4eb7e19d5b3ad7613a666cc62b095128184bcd0be4dce29bbe28fc0c5e86",
+  "mouth": "963b8127bcd9fd061484f3dc12d827ecad13a9fb0d8d7696bcc17e246132b25f",
+  "front": "e47e750a48dcee8db53a8fcafa5f0e1f06a2a3eafe0701d5cd1b1e283c1561c9",
+  "sha": "0b183591b41749b3956a7b1d924c86f7f6856d61a6401fdd9a7997a68464a115",
+  "records": 182,
+  "pairs": 23263,
+  "moved": {
+   "token": 132,
+   "bank": 33,
+   "pair": 43,
+   "rock": 4,
+   "wasClosed": 0,
+   "nowClosed": 0,
+   "sameParent": 89,
+   "ties": 0
+  },
+  "scope": {
+   "fronts": 2908,
+   "sides": 23264,
+   "unique": 23263,
+   "km": 370201.6577558507,
+   "errorKm": 1.1368683772161603e-13,
+   "seams": 224
+  },
+  "closed": [],
+  "extreme": {
+   "id": "coast_10_18426_18426",
+   "before": {
+    "index": 11813,
+    "tokens": [
+     1179327,
+     1179384
+    ],
+    "value": 0.25686233427567423,
+    "land": 18426,
+    "water": 18427,
+    "km": 23.24831800339349
+   },
+   "after": {
+    "index": 11799,
+    "tokens": [
+     1179271,
+     1179328
+    ],
+    "value": 0.03224635048820586,
+    "km": 23.239408248716558,
+    "land": 18426,
+    "water": 18427
+   },
+   "tie": {
+    "pairs": 8,
+    "parents": 1
+   },
+   "was": 5368,
+   "now": 5368,
+   "beforeGrade": 0.4796955269047098,
+   "grade": 0.059980409434930944,
+   "previous": 0.42317673838460784,
+   "updated": 0.059844276824690075
+  }
+ }
+]

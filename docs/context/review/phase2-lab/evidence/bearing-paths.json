@@ -1,0 +1,164 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "initial": {
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "mesh": "5909f3a5eb0b3c8bac61422addc6f0c263c401096b9322469bbef4c30f081032",
+   "method": "fine",
+   "paths": "67c86eef02d477bf382aec81ba60a74cd89a6802e77dc9e6bac872fcd847e305",
+   "input": "1d7cb6471fdde8be0324963fff27198e83cf1a100b72479426886143903d607f",
+   "routes": "b798a16bf2f00e979647e49ed3f401060f0256925267b2a877f9355a72706610",
+   "sha": "fa3688724abd2292530ae717181647f488652930e51ae8d89a9c77fef25b9f97",
+   "all": 23263,
+   "one": 170,
+   "spread": 176,
+   "chosen": 16,
+   "bodies": 10,
+   "seaPaths": 120,
+   "samples": 45,
+   "omitted": 9,
+   "separate": 0,
+   "closed": 0,
+   "snapshots": 0,
+   "used": 77,
+   "distances": 740813.4969454001
+  },
+  "resolved": {
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "mesh": "5909f3a5eb0b3c8bac61422addc6f0c263c401096b9322469bbef4c30f081032",
+   "method": "support",
+   "paths": "acc9a30ceae124cc6cafe53b72f66bf39c26a13f9385534816b72eecfd162fff",
+   "input": "d4ee82853583f739ab333233d8f72ef45cedc76fde91c20ec960ad36fa8abc95",
+   "routes": "2e158a188362414d5fce6971282ca31a2efdf29ad8865a05fa151940c7cdf9b7",
+   "sha": "e4ff79529308c498d08df5cc05f196064ef4834423803b32df10b68a5222cacc",
+   "all": 23263,
+   "one": 170,
+   "spread": 176,
+   "chosen": 16,
+   "bodies": 10,
+   "seaPaths": 120,
+   "samples": 45,
+   "omitted": 9,
+   "separate": 0,
+   "closed": 0,
+   "snapshots": 0,
+   "used": 75,
+   "distances": 740396.0174411527
+  },
+  "representative": {
+   "shared": 70,
+   "lost": 100,
+   "new": 100
+  },
+  "sample": {
+   "shared": 71,
+   "lost": 105,
+   "new": 105
+  },
+  "selected": {
+   "shared": 1,
+   "lost": 15,
+   "new": 15
+  },
+  "connections": {
+   "shared": 10,
+   "lost": 35,
+   "new": 35
+  },
+  "samePath": 0,
+  "differentDistance": 10,
+  "differentPrice": 10,
+  "maxChangeKm": {
+   "bodies": [
+    0,
+    16072
+   ],
+   "original": 19276.460346115953,
+   "new": 11464.140036794846
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "initial": {
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "mesh": "d2042d7e694afe5b8ea80647532f68df3c513db0fe82614e87f345e391901f7d",
+   "method": "fine",
+   "paths": "f0da39a20a98667cc1c87bce2a0d3175da2f78cc7a79be3a74009232f59c3abc",
+   "input": "ad692465333125d3b38e7f4cec7ae9737568692d0f1439d1f6bb42c8aa68de7e",
+   "routes": "96aeffa24aaf676a50ab7c7335f57f3ab6c6e0b6a1bd45745ec6329c66707f05",
+   "sha": "5bf5be19e4e07b62a3d5fe90fff988bd124cfbb5455f6cfd096969b8fc6eed22",
+   "all": 20704,
+   "one": 185,
+   "spread": 189,
+   "chosen": 14,
+   "bodies": 10,
+   "seaPaths": 91,
+   "samples": 45,
+   "omitted": 7,
+   "separate": 0,
+   "closed": 0,
+   "snapshots": 0,
+   "used": 73,
+   "distances": 810503.6170726186
+  },
+  "resolved": {
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "mesh": "d2042d7e694afe5b8ea80647532f68df3c513db0fe82614e87f345e391901f7d",
+   "method": "support",
+   "paths": "a24d2e8c220254e9617c55c587b8c850c501881586fdd20cae2df39f5e57eb5d",
+   "input": "18fed9b05551a5d5249fda90a5b061ea3bbf8075408cd36a39776863c3ce1ebc",
+   "routes": "5d4f026c59e3a29216ef79c8a50067ba083c207d080a6885f2d9c9de1b338a5f",
+   "sha": "188dbe177159967f9913f02926cb640d23527040ea22ffdeefb77b15e0cac8df",
+   "all": 20704,
+   "one": 185,
+   "spread": 189,
+   "chosen": 14,
+   "bodies": 10,
+   "seaPaths": 91,
+   "samples": 45,
+   "omitted": 7,
+   "separate": 0,
+   "closed": 0,
+   "snapshots": 0,
+   "used": 73,
+   "distances": 806160.9884042846
+  },
+  "representative": {
+   "shared": 68,
+   "lost": 117,
+   "new": 117
+  },
+  "sample": {
+   "shared": 71,
+   "lost": 118,
+   "new": 118
+  },
+  "selected": {
+   "shared": 4,
+   "lost": 10,
+   "new": 10
+  },
+  "connections": {
+   "shared": 45,
+   "lost": 0,
+   "new": 0
+  },
+  "samePath": 1,
+  "differentDistance": 44,
+  "differentPrice": 35,
+  "maxChangeKm": {
+   "bodies": [
+    2379,
+    7374
+   ],
+   "original": 17367.14308599647,
+   "new": 19919.451377882706
+  }
+ }
+]

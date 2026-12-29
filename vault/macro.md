@@ -1,5 +1,7 @@
 # macro
 
+[Уклон и выбор выхода](../docs/context/review/phase2-lab/REGIONAL_BEARING.md) · `regional_bearing.py:study` → `bearing_source.py:measure, anchor` → `bearing_cost.cjs:get` и `bearing_paths.py:assess`. Уклон измеряется на исходном пролёте, длина пути по точным адресам. [[phase2]]
+
 [Ветви и устья](../docs/context/review/phase2-lab/OUTLETS.md) · `coast_outlets.reach` → `coast_physics.build` → `opportunity.cjs:apply` в `docs/context/review/phase2-lab/`. [Пределы пяти компонент](../docs/context/review/phase2-lab/COAST_OPPORTUNITY.md) измерены отдельно от погодной нагрузки. Вход строителя `records.coastalOpportunityMap`.
 
 [Берег, длина и время](../docs/context/review/phase2-lab/COAST_CLOCK.md) · `environment_shores.scan` → `approach_run.at_clock` → `coast_clock.sections`. Проверка `environment_coast_check.audit`. На стыке карт одной паре могут соответствовать две грани. Для конкретного маршрута сверяй его точки и время отдельно.

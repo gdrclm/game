@@ -1,0 +1,1762 @@
+[
+ {
+  "i": 0,
+  "mode": "sill-2-16-1",
+  "seed": 2027808484,
+  "source": "5e888372dc4c23228e21a01439125231bfcd59d1d3abe39adca43889e7ebc8e8",
+  "clock": "74f0576662bdd0c730cff47360c47fdabb5efb1dc17ad21f21497a73d6a6b38e",
+  "before": "e8427ac97ca19fdfa4a979044141b60ce2c9abeab589b0eca6de7645177ce02c",
+  "signature": "a39ba6ae71c854ff8d31d499a4f818acd018189dd7b08ea09b603010a5885d49",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.0067032967032967065,
+     "absolute": 0.0067032967032967065,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013230769230769228,
+     "absolute": 0.013230769230769228,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.371,
+     "after": 0.398
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.493,
+     "after": 0.493
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006499999999999999,
+     "absolute": 0.006499999999999999,
+     "maximum": 0.022999999999999965,
+     "at": "coast_10_19451_19451",
+     "before": 0.274,
+     "after": 0.297
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.006401098901098904,
+     "absolute": 0.00711538461538462,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.326,
+     "after": 0.353
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006697802197802204,
+     "absolute": 0.006697802197802204,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013230769230769228,
+     "absolute": 0.013230769230769228,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.371,
+     "after": 0.398
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.493,
+     "after": 0.493
+    },
+    "coastalOpportunityScore": {
+     "increase": 181,
+     "decrease": 0,
+     "mean": 0.006137362637362639,
+     "absolute": 0.006137362637362639,
+     "maximum": 0.02100000000000002,
+     "at": "coast_10_19451_19451",
+     "before": 0.38,
+     "after": 0.401
+    },
+    "exceptionalityScore": {
+     "increase": 179,
+     "decrease": 2,
+     "mean": 0.005467032967032966,
+     "absolute": 0.0056978021978021974,
+     "maximum": 0.043999999999999984,
+     "at": "coast_10_895_895",
+     "before": 0.442,
+     "after": 0.486
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 1,
+  "mode": "sill-2-16-1",
+  "seed": 1168653571,
+  "source": "00725f5ce73d33a68874445d41b54f452431c928cfb0d078dd973fe56e5bb2cc",
+  "clock": "33e19d9c37056db04876225a26047ce206be2cf9892f1b9de8654ff9e6ad0402",
+  "before": "edd0ae66dcb36ee376070c0c94c80382095486228db8992b82e970ff1e84e545",
+  "signature": "63aba80aad95c3f643d2798205b243228e03caf024bae020d95ee0fe7b6563b0",
+  "nodes": 189,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0057248677248677255,
+     "absolute": 0.0057248677248677255,
+     "maximum": 0.012999999999999984,
+     "at": "coast_25_15678_19791",
+     "before": 0.229,
+     "after": 0.242
+    },
+    "landingEaseScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.01455026455026454,
+     "absolute": 0.01455026455026454,
+     "maximum": 0.03300000000000003,
+     "at": "coast_25_15678_19791",
+     "before": 0.486,
+     "after": 0.519
+    },
+    "fishingPotentialScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0113068783068783,
+     "absolute": 0.0113068783068783,
+     "maximum": 0.026000000000000023,
+     "at": "coast_25_15678_19791",
+     "before": 0.36,
+     "after": 0.386
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 189,
+     "mean": -0.007164021164021157,
+     "absolute": 0.007164021164021157,
+     "maximum": 0.016000000000000014,
+     "at": "coast_25_15678_19791",
+     "before": 0.256,
+     "after": 0.24
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_25_0_0",
+     "before": 0.489,
+     "after": 0.489
+    },
+    "coastalOpportunityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.007,
+     "absolute": 0.007,
+     "maximum": 0.032999999999999974,
+     "at": "coast_25_2379_2379",
+     "before": 0.342,
+     "after": 0.375
+    },
+    "exceptionalityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.007920634920634925,
+     "absolute": 0.007920634920634925,
+     "maximum": 0.03600000000000003,
+     "at": "coast_25_21353_21353",
+     "before": 0.299,
+     "after": 0.335
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0057248677248677255,
+     "absolute": 0.0057248677248677255,
+     "maximum": 0.013000000000000012,
+     "at": "coast_25_15678_19791",
+     "before": 0.429,
+     "after": 0.442
+    },
+    "landingEaseScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.01455026455026454,
+     "absolute": 0.01455026455026454,
+     "maximum": 0.03300000000000003,
+     "at": "coast_25_15678_19791",
+     "before": 0.486,
+     "after": 0.519
+    },
+    "fishingPotentialScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0113068783068783,
+     "absolute": 0.0113068783068783,
+     "maximum": 0.026000000000000023,
+     "at": "coast_25_15678_19791",
+     "before": 0.36,
+     "after": 0.386
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 189,
+     "mean": -0.007174603174603176,
+     "absolute": 0.007174603174603176,
+     "maximum": 0.016000000000000014,
+     "at": "coast_25_15678_19791",
+     "before": 0.496,
+     "after": 0.48
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_25_0_0",
+     "before": 0.489,
+     "after": 0.489
+    },
+    "coastalOpportunityScore": {
+     "increase": 188,
+     "decrease": 1,
+     "mean": 0.006349206349206353,
+     "absolute": 0.006444444444444449,
+     "maximum": 0.030999999999999972,
+     "at": "coast_25_2379_2379",
+     "before": 0.443,
+     "after": 0.474
+    },
+    "exceptionalityScore": {
+     "increase": 188,
+     "decrease": 1,
+     "mean": 0.0065132275132275125,
+     "absolute": 0.0065661375661375644,
+     "maximum": 0.04099999999999998,
+     "at": "coast_25_22534_22534",
+     "before": 0.431,
+     "after": 0.472
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 2,
+  "mode": "sill-2-16-2-ticks",
+  "seed": 2027808484,
+  "source": "fe8d07adc4ceb80bdc0231d15168a63d5cce98c38d94d5cbeceab1f96b9d0e0b",
+  "clock": "80efa86f436bcb56bb4420a4a965501e514b8b7001d53c401b74978ec517c391",
+  "before": "d030aca695e06d1361936eecb02c44cc0964560f3a7c13c41aae1d6f1360ee74",
+  "signature": "49b6044071c9740466d37d2a5fa94b82ff0a4272a21f0a515a26a56857d09798",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006708791208791211,
+     "absolute": 0.006708791208791211,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013219780219780214,
+     "absolute": 0.013219780219780214,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.372,
+     "after": 0.399
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.494,
+     "after": 0.494
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006521978021978021,
+     "absolute": 0.006521978021978021,
+     "maximum": 0.022999999999999965,
+     "at": "coast_10_0_0",
+     "before": 0.398,
+     "after": 0.421
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.006428571428571433,
+     "absolute": 0.007131868131868139,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.326,
+     "after": 0.353
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006703296703296709,
+     "absolute": 0.006703296703296709,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013219780219780214,
+     "absolute": 0.013219780219780214,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.372,
+     "after": 0.399
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.494,
+     "after": 0.494
+    },
+    "coastalOpportunityScore": {
+     "increase": 181,
+     "decrease": 0,
+     "mean": 0.006120879120879121,
+     "absolute": 0.006120879120879121,
+     "maximum": 0.02100000000000002,
+     "at": "coast_10_19451_19451",
+     "before": 0.38,
+     "after": 0.401
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 2,
+     "mean": 0.00543956043956044,
+     "absolute": 0.00567032967032967,
+     "maximum": 0.043999999999999984,
+     "at": "coast_10_895_895",
+     "before": 0.442,
+     "after": 0.486
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 3,
+  "mode": "layer-2-16-1",
+  "seed": 2027808484,
+  "source": "e11cb910024bff91678b7eeb6d5862440bc4244a7700504acc4b36641befd8b6",
+  "clock": "e85f6b99e611e563143ed9d836bc113b064375236a661d08353fd6e880dc8ddf",
+  "before": "4a805e1ea8fef61c01013495be2c5aba10d7e410cb09c61c40bc76ab05873b19",
+  "signature": "4db41d1cdb0c3f0df3a206d08d9a91e8b3a10b6c4252a564d1c43c56a544343a",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.0067032967032967065,
+     "absolute": 0.0067032967032967065,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013247252747252743,
+     "absolute": 0.013247252747252743,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.37,
+     "after": 0.397
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.495
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006516483516483518,
+     "absolute": 0.006516483516483518,
+     "maximum": 0.022999999999999965,
+     "at": "coast_10_0_0",
+     "before": 0.398,
+     "after": 0.421
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.006747252747252748,
+     "absolute": 0.007461538461538462,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.326,
+     "after": 0.353
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006697802197802204,
+     "absolute": 0.006697802197802204,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013247252747252743,
+     "absolute": 0.013247252747252743,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.37,
+     "after": 0.397
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.495
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006104395604395608,
+     "absolute": 0.006104395604395608,
+     "maximum": 0.020000000000000018,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.515
+    },
+    "exceptionalityScore": {
+     "increase": 179,
+     "decrease": 2,
+     "mean": 0.005769230769230769,
+     "absolute": 0.005999999999999998,
+     "maximum": 0.043999999999999984,
+     "at": "coast_10_895_895",
+     "before": 0.442,
+     "after": 0.486
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 4,
+  "mode": "layer-2-16-1",
+  "seed": 1168653571,
+  "source": "a651ba01b4350f799f287ab72dc346d432599e8a6dbdb48f4609198e39c4ef9e",
+  "clock": "a3ac961c1ac59d6003132ad9505569e115ba3bde4c8c95213732c511cdb5546a",
+  "before": "3e00bf3833e1e94b91167299d004f8a4611330546e18f41502ce8a7de4704790",
+  "signature": "6f8f1abd9a6952f9c079b3b93d2a1b12f91f63a34b375d7630ae4b818d4c68f5",
+  "nodes": 189,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0057248677248677255,
+     "absolute": 0.0057248677248677255,
+     "maximum": 0.012999999999999984,
+     "at": "coast_25_15678_19791",
+     "before": 0.229,
+     "after": 0.242
+    },
+    "landingEaseScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.01455026455026454,
+     "absolute": 0.01455026455026454,
+     "maximum": 0.03300000000000003,
+     "at": "coast_25_15678_19791",
+     "before": 0.486,
+     "after": 0.519
+    },
+    "fishingPotentialScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.011232804232804233,
+     "absolute": 0.011232804232804233,
+     "maximum": 0.026000000000000023,
+     "at": "coast_25_15678_19791",
+     "before": 0.36,
+     "after": 0.386
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 189,
+     "mean": -0.007164021164021157,
+     "absolute": 0.007164021164021157,
+     "maximum": 0.016000000000000014,
+     "at": "coast_25_15678_19791",
+     "before": 0.256,
+     "after": 0.24
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_25_0_0",
+     "before": 0.491,
+     "after": 0.491
+    },
+    "coastalOpportunityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.006994708994708995,
+     "absolute": 0.006994708994708995,
+     "maximum": 0.03199999999999997,
+     "at": "coast_25_2379_2379",
+     "before": 0.342,
+     "after": 0.374
+    },
+    "exceptionalityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.007920634920634929,
+     "absolute": 0.007920634920634929,
+     "maximum": 0.03600000000000003,
+     "at": "coast_25_21353_21353",
+     "before": 0.299,
+     "after": 0.335
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0057248677248677255,
+     "absolute": 0.0057248677248677255,
+     "maximum": 0.013000000000000012,
+     "at": "coast_25_15678_19791",
+     "before": 0.429,
+     "after": 0.442
+    },
+    "landingEaseScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.01455026455026454,
+     "absolute": 0.01455026455026454,
+     "maximum": 0.03300000000000003,
+     "at": "coast_25_15678_19791",
+     "before": 0.486,
+     "after": 0.519
+    },
+    "fishingPotentialScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.011232804232804233,
+     "absolute": 0.011232804232804233,
+     "maximum": 0.026000000000000023,
+     "at": "coast_25_15678_19791",
+     "before": 0.36,
+     "after": 0.386
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 189,
+     "mean": -0.007174603174603176,
+     "absolute": 0.007174603174603176,
+     "maximum": 0.016000000000000014,
+     "at": "coast_25_15678_19791",
+     "before": 0.496,
+     "after": 0.48
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_25_0_0",
+     "before": 0.491,
+     "after": 0.491
+    },
+    "coastalOpportunityScore": {
+     "increase": 188,
+     "decrease": 1,
+     "mean": 0.0063227513227513245,
+     "absolute": 0.006417989417989418,
+     "maximum": 0.02999999999999997,
+     "at": "coast_25_2379_2379",
+     "before": 0.443,
+     "after": 0.473
+    },
+    "exceptionalityScore": {
+     "increase": 188,
+     "decrease": 1,
+     "mean": 0.006497354497354501,
+     "absolute": 0.006550264550264553,
+     "maximum": 0.04099999999999998,
+     "at": "coast_25_22534_22534",
+     "before": 0.431,
+     "after": 0.472
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 5,
+  "mode": "coupled-2-16-1-ticks",
+  "seed": 2027808484,
+  "source": "9b4df2c7c049c2e60e230609ab0970c0e4906bfb4999442f48a08363ee8df6f5",
+  "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+  "before": "5ba8927392844c22f582cafa318a0daf15712050b0f4961f75233756d920e24e",
+  "signature": "8d10055575fe07cfb22876a2b8a7a7534ff01b89f7a7e9631322e73d89dface8",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.0067032967032967065,
+     "absolute": 0.0067032967032967065,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013214285714285725,
+     "absolute": 0.013214285714285725,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.369,
+     "after": 0.396
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.494,
+     "after": 0.494
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006505494505494504,
+     "absolute": 0.006505494505494504,
+     "maximum": 0.03200000000000003,
+     "at": "coast_10_22773_22773",
+     "before": 0.349,
+     "after": 0.381
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.006373626373626374,
+     "absolute": 0.0070769230769230805,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.325,
+     "after": 0.352
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006697802197802204,
+     "absolute": 0.006697802197802204,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013214285714285725,
+     "absolute": 0.013214285714285725,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.369,
+     "after": 0.396
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.494,
+     "after": 0.494
+    },
+    "coastalOpportunityScore": {
+     "increase": 181,
+     "decrease": 0,
+     "mean": 0.006120879120879121,
+     "absolute": 0.006120879120879121,
+     "maximum": 0.02999999999999997,
+     "at": "coast_10_22773_22773",
+     "before": 0.454,
+     "after": 0.484
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 2,
+     "mean": 0.005439560439560438,
+     "absolute": 0.00567032967032967,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.394,
+     "after": 0.421
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 6,
+  "mode": "coupled-2-16-1-ticks",
+  "seed": 1168653571,
+  "source": "2319af0acb4727353ca5f718e6bd41eb1138619e45b5c4aa8564730ea6e21edf",
+  "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+  "before": "89e68ed61892b2b820d3c722e9a0e23b723e4c1c28d78f161b54a98058521d94",
+  "signature": "3c25ac3f84d5735733970f0630138a03c1fa53be19b36b8e8feba2e8c973e498",
+  "nodes": 189,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0057248677248677255,
+     "absolute": 0.0057248677248677255,
+     "maximum": 0.012999999999999984,
+     "at": "coast_25_15678_19791",
+     "before": 0.229,
+     "after": 0.242
+    },
+    "landingEaseScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.01455026455026454,
+     "absolute": 0.01455026455026454,
+     "maximum": 0.03300000000000003,
+     "at": "coast_25_15678_19791",
+     "before": 0.486,
+     "after": 0.519
+    },
+    "fishingPotentialScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.011190476190476193,
+     "absolute": 0.011190476190476193,
+     "maximum": 0.026000000000000023,
+     "at": "coast_25_15678_19791",
+     "before": 0.357,
+     "after": 0.383
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 189,
+     "mean": -0.007164021164021157,
+     "absolute": 0.007164021164021157,
+     "maximum": 0.016000000000000014,
+     "at": "coast_25_15678_19791",
+     "before": 0.256,
+     "after": 0.24
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_25_0_0",
+     "before": 0.487,
+     "after": 0.487
+    },
+    "coastalOpportunityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.006470899470899467,
+     "absolute": 0.006470899470899467,
+     "maximum": 0.03199999999999997,
+     "at": "coast_25_2379_2379",
+     "before": 0.342,
+     "after": 0.374
+    },
+    "exceptionalityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.007486772486772494,
+     "absolute": 0.007486772486772494,
+     "maximum": 0.03500000000000003,
+     "at": "coast_25_21353_21353",
+     "before": 0.298,
+     "after": 0.333
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.0057248677248677255,
+     "absolute": 0.0057248677248677255,
+     "maximum": 0.013000000000000012,
+     "at": "coast_25_15678_19791",
+     "before": 0.429,
+     "after": 0.442
+    },
+    "landingEaseScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.01455026455026454,
+     "absolute": 0.01455026455026454,
+     "maximum": 0.03300000000000003,
+     "at": "coast_25_15678_19791",
+     "before": 0.486,
+     "after": 0.519
+    },
+    "fishingPotentialScore": {
+     "increase": 189,
+     "decrease": 0,
+     "mean": 0.011190476190476193,
+     "absolute": 0.011190476190476193,
+     "maximum": 0.026000000000000023,
+     "at": "coast_25_15678_19791",
+     "before": 0.357,
+     "after": 0.383
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 189,
+     "mean": -0.007174603174603176,
+     "absolute": 0.007174603174603176,
+     "maximum": 0.016000000000000014,
+     "at": "coast_25_15678_19791",
+     "before": 0.496,
+     "after": 0.48
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_25_0_0",
+     "before": 0.487,
+     "after": 0.487
+    },
+    "coastalOpportunityScore": {
+     "increase": 188,
+     "decrease": 1,
+     "mean": 0.005878306878306882,
+     "absolute": 0.005973544973544976,
+     "maximum": 0.030999999999999972,
+     "at": "coast_25_2379_2379",
+     "before": 0.442,
+     "after": 0.473
+    },
+    "exceptionalityScore": {
+     "increase": 187,
+     "decrease": 1,
+     "mean": 0.006164021164021167,
+     "absolute": 0.006216931216931218,
+     "maximum": 0.04199999999999998,
+     "at": "coast_25_22534_22534",
+     "before": 0.43,
+     "after": 0.472
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 7,
+  "mode": "partition-2-16-1-ticks",
+  "seed": 2027808484,
+  "source": "db5c72b606329f10417b107d90f1aaad499cf41570c9d2d6a133e8896739ed23",
+  "clock": "19d62414fe48a8a0c6acb83ae69e8912509bb90f15449de9a96e08e938319f97",
+  "before": "94f6415a15876d9179429a6366cf6fd0786329c84bd3e69751f126691d56fa7a",
+  "signature": "0cbb14c77b64a3004f180cd00c16683e9935783e82f2ea0d6edd885b76670f2e",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.0067032967032967065,
+     "absolute": 0.0067032967032967065,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.01318131868131868,
+     "absolute": 0.01318131868131868,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.373,
+     "after": 0.4
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.495
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006521978021978021,
+     "absolute": 0.006521978021978021,
+     "maximum": 0.022999999999999965,
+     "at": "coast_10_19451_19451",
+     "before": 0.273,
+     "after": 0.296
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.006192307692307695,
+     "absolute": 0.006906593406593411,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.326,
+     "after": 0.353
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006697802197802204,
+     "absolute": 0.006697802197802204,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.01318131868131868,
+     "absolute": 0.01318131868131868,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.373,
+     "after": 0.4
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.495
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006076923076923078,
+     "absolute": 0.006076923076923078,
+     "maximum": 0.020000000000000018,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.515
+    },
+    "exceptionalityScore": {
+     "increase": 179,
+     "decrease": 2,
+     "mean": 0.005192307692307692,
+     "absolute": 0.005423076923076923,
+     "maximum": 0.02799999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.394,
+     "after": 0.422
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 8,
+  "mode": "contact-2-16-1-ticks",
+  "seed": 2027808484,
+  "source": "a42dcea0c0fab51d45d4ef81dd333af1c105ae1db3639e2d5c4c5512107fd829",
+  "clock": "74b2e2afe621d0fc678cc3ba3501b6a8483c96b4016b2bbb3575d114d4791cd4",
+  "before": "008fb7f39b297e6c280a85a5e92d272a322fddc8d9fd59cb35f38dbb59adb05f",
+  "signature": "c5523d584cfeb7cde5337dbc30b2bb29d3650999a3fe51873ba1654d33fe5607",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.0067032967032967065,
+     "absolute": 0.0067032967032967065,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013225274725274721,
+     "absolute": 0.013225274725274721,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.371,
+     "after": 0.398
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.493,
+     "after": 0.493
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006527472527472526,
+     "absolute": 0.006527472527472526,
+     "maximum": 0.023999999999999966,
+     "at": "coast_10_19451_19451",
+     "before": 0.273,
+     "after": 0.297
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.0064230769230769254,
+     "absolute": 0.007126373626373629,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.326,
+     "after": 0.353
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006697802197802204,
+     "absolute": 0.006697802197802204,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013225274725274721,
+     "absolute": 0.013225274725274721,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.371,
+     "after": 0.398
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.493,
+     "after": 0.493
+    },
+    "coastalOpportunityScore": {
+     "increase": 181,
+     "decrease": 0,
+     "mean": 0.006131868131868131,
+     "absolute": 0.006131868131868131,
+     "maximum": 0.02100000000000002,
+     "at": "coast_10_19451_19451",
+     "before": 0.38,
+     "after": 0.401
+    },
+    "exceptionalityScore": {
+     "increase": 179,
+     "decrease": 2,
+     "mean": 0.00545054945054945,
+     "absolute": 0.005681318681318681,
+     "maximum": 0.043999999999999984,
+     "at": "coast_10_895_895",
+     "before": 0.442,
+     "after": 0.486
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ },
+ {
+  "i": 9,
+  "mode": "coupled-2-16-2-ticks",
+  "seed": 2027808484,
+  "source": "0b183591b41749b3956a7b1d924c86f7f6856d61a6401fdd9a7997a68464a115",
+  "clock": "1fb0376a2386e839669f8b38245304120f40731adba5f3ee6b2c6be6a7afa02e",
+  "before": "1f067a4569ed492164a3344428cf3d9bb4e3b6b856345c5450924548c3e872fe",
+  "signature": "928c4168c1aa18e9558f0870fb1a5ec36740094972f5a3ee69fcd1e5e047f33b",
+  "nodes": 182,
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006708791208791211,
+     "absolute": 0.006708791208791211,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.237,
+     "after": 0.252
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013208791208791218,
+     "absolute": 0.013208791208791218,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.37,
+     "after": 0.397
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.008384615384615376,
+     "absolute": 0.008384615384615376,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.279,
+     "after": 0.262
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.495
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006554945054945053,
+     "absolute": 0.006554945054945053,
+     "maximum": 0.03200000000000003,
+     "at": "coast_10_22773_22773",
+     "before": 0.349,
+     "after": 0.381
+    },
+    "exceptionalityScore": {
+     "increase": 178,
+     "decrease": 4,
+     "mean": 0.0064230769230769254,
+     "absolute": 0.007137362637362642,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.325,
+     "after": 0.352
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.006703296703296709,
+     "absolute": 0.006703296703296709,
+     "maximum": 0.015000000000000013,
+     "at": "coast_10_18426_18426",
+     "before": 0.437,
+     "after": 0.452
+    },
+    "landingEaseScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.017032967032967042,
+     "absolute": 0.017032967032967042,
+     "maximum": 0.034999999999999976,
+     "at": "coast_10_18426_18426",
+     "before": 0.465,
+     "after": 0.5
+    },
+    "fishingPotentialScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.013208791208791218,
+     "absolute": 0.013208791208791218,
+     "maximum": 0.027000000000000024,
+     "at": "coast_10_18426_18426",
+     "before": 0.37,
+     "after": 0.397
+    },
+    "shoreDefenseScore": {
+     "increase": 0,
+     "decrease": 182,
+     "mean": -0.00838461538461538,
+     "absolute": 0.00838461538461538,
+     "maximum": 0.017000000000000015,
+     "at": "coast_10_18426_18426",
+     "before": 0.519,
+     "after": 0.502
+    },
+    "inlandLinkBonusScore": {
+     "increase": 0,
+     "decrease": 0,
+     "mean": 0,
+     "absolute": 0,
+     "maximum": 0,
+     "at": "coast_10_0_0",
+     "before": 0.495,
+     "after": 0.495
+    },
+    "coastalOpportunityScore": {
+     "increase": 182,
+     "decrease": 0,
+     "mean": 0.00618681318681319,
+     "absolute": 0.00618681318681319,
+     "maximum": 0.02999999999999997,
+     "at": "coast_10_22773_22773",
+     "before": 0.454,
+     "after": 0.484
+    },
+    "exceptionalityScore": {
+     "increase": 179,
+     "decrease": 2,
+     "mean": 0.005483516483516482,
+     "absolute": 0.005714285714285714,
+     "maximum": 0.02699999999999997,
+     "at": "coast_10_6025_6025",
+     "before": 0.394,
+     "after": 0.421
+    }
+   }
+  },
+  "rejected": [
+   "mode",
+   "origin",
+   "input",
+   "clock",
+   "surface",
+   "profiles",
+   "bank",
+   "coast",
+   "measure",
+   "front",
+   "mouth",
+   "version",
+   "bank",
+   "slope",
+   "foreign",
+   "alter",
+   "trace",
+   "port"
+  ]
+ }
+]
