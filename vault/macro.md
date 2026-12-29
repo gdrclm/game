@@ -1,5 +1,7 @@
 # macro
 
+[Ветви и устья](../docs/context/review/phase2-lab/OUTLETS.md) · `coast_outlets.reach` → `coast_physics.build` → `opportunity.cjs:apply` в `docs/context/review/phase2-lab/`. [Пределы пяти компонент](../docs/context/review/phase2-lab/COAST_OPPORTUNITY.md) измерены отдельно от погодной нагрузки. Вход строителя `records.coastalOpportunityMap`.
+
 [Берег, длина и время](../docs/context/review/phase2-lab/COAST_CLOCK.md) · `environment_shores.scan` → `approach_run.at_clock` → `coast_clock.sections`. Проверка `environment_coast_check.audit`. На стыке карт одной паре могут соответствовать две грани. Для конкретного маршрута сверяй его точки и время отдельно.
 
 `js/worldgen/macro/contracts.js` → `validateMacroRecordCollections` сверяет значения и связи. Общий вызов из `foundation/record-references.js` и [[phase2]]. [Причина](../docs/context/review/phase2-lab/RECORD_BOUNDARY.md).

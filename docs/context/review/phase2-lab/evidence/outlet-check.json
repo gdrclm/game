@@ -1,0 +1,112 @@
+[
+ {
+  "sha": "ef730bc4b8084ef66e708c1f89c9ad60f64434fb83a62c53ff64ce2559a5a286",
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "cells": 3111,
+  "chain": 6,
+  "residualKm": 6.821210263296962e-13,
+  "ticks": 5091548,
+  "rejected": [
+   "loop",
+   "basin",
+   "missing",
+   "repeated",
+   "kg",
+   "warmKg",
+   "renewalKg",
+   "duplicate contact",
+   "core",
+   "swapped",
+   "wet window"
+  ]
+ },
+ {
+  "sha": "a92cc6b68f98d39cb1b47748baa024ae9d68f46e174c4805fb83532d841b3bb5",
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "cells": 2262,
+  "chain": 7,
+  "residualKm": 7.958078640513122e-13,
+  "ticks": 4596512,
+  "rejected": [
+   "loop",
+   "basin",
+   "missing",
+   "repeated",
+   "kg",
+   "warmKg",
+   "renewalKg",
+   "duplicate contact",
+   "core",
+   "swapped",
+   "wet window"
+  ]
+ },
+ {
+  "sha": "ae69ee6a6a5c8ac9f095c36ce0aaed7aa15df0a398dd2e6693f41f7c9931340f",
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "cells": 3111,
+  "chain": 6,
+  "residualKm": 6.821210263296962e-13,
+  "ticks": 10183096,
+  "rejected": [
+   "loop",
+   "basin",
+   "missing",
+   "repeated",
+   "kg",
+   "warmKg",
+   "renewalKg",
+   "duplicate contact",
+   "core",
+   "swapped",
+   "wet window"
+  ]
+ },
+ {
+  "sha": "925e420c43bce384e6ea3011cf9154c0a3c1080cc8f2304574f43c56be9ca665",
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "cells": 3111,
+  "chain": 6,
+  "residualKm": 6.821210263296962e-13,
+  "ticks": 5091548,
+  "rejected": [
+   "loop",
+   "basin",
+   "missing",
+   "repeated",
+   "kg",
+   "warmKg",
+   "renewalKg",
+   "duplicate contact",
+   "core",
+   "swapped",
+   "wet window"
+  ]
+ },
+ {
+  "sha": "8218e6140b1f938de8a71dc022db2efdaed524097c53a52c1cd73d6f98501eec",
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "cells": 2262,
+  "chain": 7,
+  "residualKm": 7.958078640513122e-13,
+  "ticks": 4596512,
+  "rejected": [
+   "loop",
+   "basin",
+   "missing",
+   "repeated",
+   "kg",
+   "warmKg",
+   "renewalKg",
+   "duplicate contact",
+   "core",
+   "swapped",
+   "wet window"
+  ]
+ }
+]

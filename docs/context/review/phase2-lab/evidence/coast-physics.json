@@ -1,0 +1,622 @@
+[
+ {
+  "mode": "sill-2-16-1",
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "seed": 2027808484,
+  "steps": 671,
+  "clock": "74f0576662bdd0c730cff47360c47fdabb5efb1dc17ad21f21497a73d6a6b38e",
+  "input": "a97746c0d5114b1d5784a62b211538049f448e41f024388b76585e4af0f39719",
+  "coast": "d82cb88b0432755d29882969b1db7624b094fe3c72ffbc85eb4a477ed07c700f",
+  "front": "a4a92aa468bc238099c22789aa6fff3d9d8a063d40f3d3a07070f2814560a05a",
+  "mouth": "ef730bc4b8084ef66e708c1f89c9ad60f64434fb83a62c53ff64ce2559a5a286",
+  "measure": "ce0f0240fef6dc9a9930ababe39fe15233faca7e6a5f1753c8a3fe0985d48814",
+  "version": "lab-spherical-approach-1",
+  "sha": "eed2c3783b6a118e7e3a0e5ba586d4d6bb5afe1a8c664db55f4b4bd6f1a7b4dc",
+  "records": 182,
+  "pairs": 23263,
+  "ranges": {
+   "km": {
+    "min": 9.772991599618477,
+    "max": 26.66561671533055,
+    "mean": 17.600033068998677
+   },
+   "depthKm": {
+    "min": 8.353333405083368e-18,
+    "max": 4.134870522138833,
+    "mean": 2.577099727223693
+   },
+   "groundKm": {
+    "min": 1.6706666810166735e-18,
+    "max": 4.728532033701116,
+    "mean": 1.624656393496487
+   },
+   "slope": {
+    "min": 2.969600014818091e-17,
+    "max": 0.812911229864239,
+    "mean": 0.28690970614542793
+   },
+   "hazardRoughness": {
+    "min": 2.969600014818091e-17,
+    "max": 0.6307848147868663,
+    "mean": 0.26888492356339655
+   },
+   "enclosureScore": {
+    "min": 0.13572851798953361,
+    "max": 1.0,
+    "mean": 0.46723407197194944
+   },
+   "edgeExposure": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.49887543509680116
+   },
+   "shorelineComplexity": {
+    "min": 0.0,
+    "max": 0.999046943821806,
+    "mean": 0.2584144196561279
+   },
+   "adjacentLandEdgeRatio": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.46890332858116257
+   },
+   "shorelineAdjacency": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.4522104345191045
+   },
+   "navigabilitySupport": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501343916590001
+   },
+   "open": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501343916590001
+   },
+   "otherBody": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.7318238041937769
+   },
+   "toCore": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501343916590001
+   },
+   "coreTransfer": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.7318238041937769
+   },
+   "meanTemperatureBias": {
+    "min": 0.35294117647058826,
+    "max": 1.0,
+    "mean": 0.7353066638470349
+   },
+   "meanHumidityBias": {
+    "min": 0.31527877705791585,
+    "max": 0.8367940331781967,
+    "mean": 0.6530586871348616
+   },
+   "meanSeasonalityBias": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.45176716337163864
+   },
+   "bankWetness": {
+    "min": 0.3283384961930072,
+    "max": 0.8390298012280692,
+    "mean": 0.6931904405809297
+   },
+   "bankCold": {
+    "min": 0.0019102373983648224,
+    "max": 1.0,
+    "mean": 0.477287204911474
+   }
+  },
+  "belowHistoricalMask": {
+   "0.1": 0,
+   "0.2": 0,
+   "0.3": 0
+  },
+  "seaEnclosed": 107
+ },
+ {
+  "mode": "sill-2-16-1",
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "seed": 1168653571,
+  "steps": 758,
+  "clock": "33e19d9c37056db04876225a26047ce206be2cf9892f1b9de8654ff9e6ad0402",
+  "input": "00732ad0fd8e848138be0e711dbf021abc549ad06bdcf065f9f8333372e22ab2",
+  "coast": "ba4b0ae8ec4027dd13de734844d059ed93834664805b25ff37294a3e5806de6d",
+  "front": "65b9106dba0096ed153e8abb0098e18fe713b9dcb6f7d05077de3d7623a70d38",
+  "mouth": "a92cc6b68f98d39cb1b47748baa024ae9d68f46e174c4805fb83532d841b3bb5",
+  "measure": "47e1191d7fb9cc9dac5628b2fe7dcb21fcd0f4a127c35919ff048e9b4f7f3321",
+  "version": "lab-spherical-approach-1",
+  "sha": "87688fc66beba1c8e261eecc9dcc3e5fc4d5b8257e0cbde21f6efa7579b30b10",
+  "records": 189,
+  "pairs": 20704,
+  "ranges": {
+   "km": {
+    "min": 9.772991599618727,
+    "max": 26.66561671533055,
+    "mean": 17.716301599727334
+   },
+   "depthKm": {
+    "min": 1.6706666810166735e-18,
+    "max": 3.6118870778560295,
+    "mean": 2.2957535306748773
+   },
+   "groundKm": {
+    "min": 6.682666724066694e-18,
+    "max": 4.940360871232497,
+    "mean": 1.6897177072737377
+   },
+   "slope": {
+    "min": 7.637971168394702e-18,
+    "max": 0.7124068143286919,
+    "mean": 0.2696355319876789
+   },
+   "hazardRoughness": {
+    "min": 7.637971168394702e-18,
+    "max": 0.5802244478992135,
+    "mean": 0.25366015167715755
+   },
+   "enclosureScore": {
+    "min": 0.13432116824912307,
+    "max": 1.0,
+    "mean": 0.3781681723813195
+   },
+   "edgeExposure": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.6098452626428665
+   },
+   "shorelineComplexity": {
+    "min": 0.0,
+    "max": 0.9997186397307221,
+    "mean": 0.14766733064545506
+   },
+   "adjacentLandEdgeRatio": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.37459480503991627
+   },
+   "shorelineAdjacency": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.5638258471678442
+   },
+   "navigabilitySupport": {
+    "min": 0.4901055408970976,
+    "max": 1.0,
+    "mean": 0.8598547030545421
+   },
+   "open": {
+    "min": 0.4901055408970976,
+    "max": 1.0,
+    "mean": 0.8598547030545421
+   },
+   "otherBody": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.850284467693026
+   },
+   "toCore": {
+    "min": 0.4901055408970976,
+    "max": 1.0,
+    "mean": 0.8598547030545421
+   },
+   "coreTransfer": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.850284467693026
+   },
+   "meanTemperatureBias": {
+    "min": 0.35294117647058826,
+    "max": 1.0,
+    "mean": 0.7644093281893116
+   },
+   "meanHumidityBias": {
+    "min": 0.33453510012138554,
+    "max": 0.838640835435275,
+    "mean": 0.6598899538144584
+   },
+   "meanSeasonalityBias": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.39926106297831937
+   },
+   "bankWetness": {
+    "min": 0.25018960213396924,
+    "max": 0.839138036012972,
+    "mean": 0.7088471697192573
+   },
+   "bankCold": {
+    "min": 0.0009391426097181688,
+    "max": 1.0,
+    "mean": 0.45324651260855875
+   }
+  },
+  "belowHistoricalMask": {
+   "0.1": 0,
+   "0.2": 0,
+   "0.3": 0
+  },
+  "seaEnclosed": 10
+ },
+ {
+  "mode": "sill-2-16-2-ticks",
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "seed": 2027808484,
+  "steps": 1342,
+  "clock": "80efa86f436bcb56bb4420a4a965501e514b8b7001d53c401b74978ec517c391",
+  "input": "022c979cd079598e3b823dd4df05babe78007a45586954becca87c9d963d89c6",
+  "coast": "82a03f7e33b5891dc8ab2261ec7120463c94af1d186a1c2ad165af02d69f1cc0",
+  "front": "6f468088747594055590cdb13920c2ae5cb194a6e228657b02f5fefa6a0c3439",
+  "mouth": "ae69ee6a6a5c8ac9f095c36ce0aaed7aa15df0a398dd2e6693f41f7c9931340f",
+  "measure": "c2f974c05b682bd14f25b15ce114ae0211cb4a2cab011e591f655fed88f4e3a3",
+  "version": "lab-spherical-approach-1",
+  "sha": "5bf0216dfdd325708161325e8223bd452ed9b8cd17b58fd7efc99f8d11b585a9",
+  "records": 182,
+  "pairs": 23263,
+  "ranges": {
+   "km": {
+    "min": 9.772991599618477,
+    "max": 26.66561671533055,
+    "mean": 17.600033068998677
+   },
+   "depthKm": {
+    "min": 8.353333405083368e-18,
+    "max": 4.134870522138833,
+    "mean": 2.577099727223693
+   },
+   "groundKm": {
+    "min": 1.6706666810166735e-18,
+    "max": 4.728532033701116,
+    "mean": 1.624656393496487
+   },
+   "slope": {
+    "min": 2.969600014818091e-17,
+    "max": 0.812911229864239,
+    "mean": 0.28690970614542793
+   },
+   "hazardRoughness": {
+    "min": 2.969600014818091e-17,
+    "max": 0.6307848147868663,
+    "mean": 0.26888492356339655
+   },
+   "enclosureScore": {
+    "min": 0.13572851798953361,
+    "max": 1.0,
+    "mean": 0.46723407197194944
+   },
+   "edgeExposure": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.49887543509680116
+   },
+   "shorelineComplexity": {
+    "min": 0.0,
+    "max": 0.999046943821806,
+    "mean": 0.2584144196561279
+   },
+   "adjacentLandEdgeRatio": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.46890332858116257
+   },
+   "shorelineAdjacency": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.4522104345191045
+   },
+   "navigabilitySupport": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501324918538009
+   },
+   "open": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501324918538009
+   },
+   "otherBody": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.7318230110081606
+   },
+   "toCore": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501324918538009
+   },
+   "coreTransfer": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.7318230110081606
+   },
+   "meanTemperatureBias": {
+    "min": 0.35294117647058826,
+    "max": 1.0,
+    "mean": 0.7353066638470349
+   },
+   "meanHumidityBias": {
+    "min": 0.31706495791644757,
+    "max": 0.8374502727672867,
+    "mean": 0.6546694640460363
+   },
+   "meanSeasonalityBias": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.45176716337163864
+   },
+   "bankWetness": {
+    "min": 0.3281722011239454,
+    "max": 0.8393941022874623,
+    "mean": 0.6936400972852313
+   },
+   "bankCold": {
+    "min": 0.0019102373983648224,
+    "max": 1.0,
+    "mean": 0.477287204911474
+   }
+  },
+  "belowHistoricalMask": {
+   "0.1": 0,
+   "0.2": 0,
+   "0.3": 0
+  },
+  "seaEnclosed": 107
+ },
+ {
+  "mode": "layer-2-16-1",
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "seed": 2027808484,
+  "steps": 671,
+  "clock": "e85f6b99e611e563143ed9d836bc113b064375236a661d08353fd6e880dc8ddf",
+  "input": "4c5f48c2cb5d4fca11d710003fd6f57f1c939e0284c8be630c09a9ecee56439c",
+  "coast": "c3aed3850355c04cb44df1e91b45f04eae5feec91e8f8c90fdfb446398bcb142",
+  "front": "af7390c14c94775b5c47245a62af81a1900cd594d459c61e1270487332fd0df0",
+  "mouth": "925e420c43bce384e6ea3011cf9154c0a3c1080cc8f2304574f43c56be9ca665",
+  "measure": "54a0f9450db89bee1f6938cab32e7d503258b6f0be8b0b076d82c9ca0ce8c5cb",
+  "version": "lab-spherical-approach-1",
+  "sha": "60352cea63184217528d4a3d1ac722714e8f6292c738c353ede8c72533501c85",
+  "records": 182,
+  "pairs": 23263,
+  "ranges": {
+   "km": {
+    "min": 9.772991599618477,
+    "max": 26.66561671533055,
+    "mean": 17.600033068998677
+   },
+   "depthKm": {
+    "min": 8.353333405083368e-18,
+    "max": 4.134870522138833,
+    "mean": 2.577099727223693
+   },
+   "groundKm": {
+    "min": 1.6706666810166735e-18,
+    "max": 4.728532033701116,
+    "mean": 1.624656393496487
+   },
+   "slope": {
+    "min": 2.969600014818091e-17,
+    "max": 0.812911229864239,
+    "mean": 0.28690970614542793
+   },
+   "hazardRoughness": {
+    "min": 2.969600014818091e-17,
+    "max": 0.6307848147868663,
+    "mean": 0.26888492356339655
+   },
+   "enclosureScore": {
+    "min": 0.13572851798953361,
+    "max": 1.0,
+    "mean": 0.46723407197194944
+   },
+   "edgeExposure": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.49887543509680116
+   },
+   "shorelineComplexity": {
+    "min": 0.0,
+    "max": 0.999046943821806,
+    "mean": 0.2584144196561279
+   },
+   "adjacentLandEdgeRatio": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.46890332858116257
+   },
+   "shorelineAdjacency": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.4522104345191045
+   },
+   "navigabilitySupport": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501343916590001
+   },
+   "open": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501343916590001
+   },
+   "otherBody": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.7318238041937769
+   },
+   "toCore": {
+    "min": 0.4899403874813711,
+    "max": 1.0,
+    "mean": 0.8501343916590001
+   },
+   "coreTransfer": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.7318238041937769
+   },
+   "meanTemperatureBias": {
+    "min": 0.35294117647058826,
+    "max": 1.0,
+    "mean": 0.7353066638470349
+   },
+   "meanHumidityBias": {
+    "min": 0.33698091061928837,
+    "max": 0.8367940331781967,
+    "mean": 0.6356130452600501
+   },
+   "meanSeasonalityBias": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.45176716337163864
+   },
+   "bankWetness": {
+    "min": 0.32808342908955623,
+    "max": 0.8390298012280692,
+    "mean": 0.6992425354502596
+   },
+   "bankCold": {
+    "min": 0.0019102373983648224,
+    "max": 1.0,
+    "mean": 0.477287204911474
+   }
+  },
+  "belowHistoricalMask": {
+   "0.1": 0,
+   "0.2": 0,
+   "0.3": 0
+  },
+  "seaEnclosed": 107
+ },
+ {
+  "mode": "layer-2-16-1",
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "seed": 1168653571,
+  "steps": 758,
+  "clock": "a3ac961c1ac59d6003132ad9505569e115ba3bde4c8c95213732c511cdb5546a",
+  "input": "2825a875c3a52276d6c8b2dd308542bc4c5b9882493b6fb6c2be2a691667f568",
+  "coast": "0c24b5245e5bdfeea7ad0b10200c5bbb725987625f55468646c733df546dcb6a",
+  "front": "9b12487f558869624aeb32f8ffa84f16ea6e51f48098fb8c03d489ab90f8203e",
+  "mouth": "8218e6140b1f938de8a71dc022db2efdaed524097c53a52c1cd73d6f98501eec",
+  "measure": "e196e5ec7a0cd4c836757127923676d2d7b6fd5a0791b586763246fa1b82b948",
+  "version": "lab-spherical-approach-1",
+  "sha": "5ec29e44cfa234ae5531a47c250b43d91a1249463cd073839dc4dfe75ec7e8d5",
+  "records": 189,
+  "pairs": 20704,
+  "ranges": {
+   "km": {
+    "min": 9.772991599618727,
+    "max": 26.66561671533055,
+    "mean": 17.716301599727334
+   },
+   "depthKm": {
+    "min": 1.6706666810166735e-18,
+    "max": 3.6118870778560295,
+    "mean": 2.2957535306748773
+   },
+   "groundKm": {
+    "min": 6.682666724066694e-18,
+    "max": 4.940360871232497,
+    "mean": 1.6897177072737377
+   },
+   "slope": {
+    "min": 7.637971168394702e-18,
+    "max": 0.7124068143286919,
+    "mean": 0.2696355319876789
+   },
+   "hazardRoughness": {
+    "min": 7.637971168394702e-18,
+    "max": 0.5802244478992135,
+    "mean": 0.25366015167715755
+   },
+   "enclosureScore": {
+    "min": 0.13432116824912307,
+    "max": 1.0,
+    "mean": 0.3781681723813195
+   },
+   "edgeExposure": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.6098452626428665
+   },
+   "shorelineComplexity": {
+    "min": 0.0,
+    "max": 0.9997186397307221,
+    "mean": 0.14766733064545506
+   },
+   "adjacentLandEdgeRatio": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.37459480503991627
+   },
+   "shorelineAdjacency": {
+    "min": 0.25,
+    "max": 1.0,
+    "mean": 0.5638258471678442
+   },
+   "navigabilitySupport": {
+    "min": 0.4901055408970976,
+    "max": 1.0,
+    "mean": 0.8598547030545421
+   },
+   "open": {
+    "min": 0.4901055408970976,
+    "max": 1.0,
+    "mean": 0.8598547030545421
+   },
+   "otherBody": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.850284467693026
+   },
+   "toCore": {
+    "min": 0.4901055408970976,
+    "max": 1.0,
+    "mean": 0.8598547030545421
+   },
+   "coreTransfer": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.850284467693026
+   },
+   "meanTemperatureBias": {
+    "min": 0.35294117647058826,
+    "max": 1.0,
+    "mean": 0.7644093281893116
+   },
+   "meanHumidityBias": {
+    "min": 0.3363195407017102,
+    "max": 0.838640835435275,
+    "mean": 0.6503775360114654
+   },
+   "meanSeasonalityBias": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.39926106297831937
+   },
+   "bankWetness": {
+    "min": 0.24985793896138514,
+    "max": 0.839138036012972,
+    "mean": 0.7163243504334245
+   },
+   "bankCold": {
+    "min": 0.0009391426097181688,
+    "max": 1.0,
+    "mean": 0.45324651260855875
+   }
+  },
+  "belowHistoricalMask": {
+   "0.1": 0,
+   "0.2": 0,
+   "0.3": 0
+  },
+  "seaEnclosed": 10
+ }
+]

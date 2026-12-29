@@ -1,0 +1,507 @@
+[
+ {
+  "version": "lab-physical-opportunity-1",
+  "seed": 2027808484,
+  "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+  "source": "eed2c3783b6a118e7e3a0e5ba586d4d6bb5afe1a8c664db55f4b4bd6f1a7b4dc",
+  "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+  "blocks": {
+   "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+   "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+   "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+   "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+   "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+   "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+  },
+  "mode": "sill-2-16-1",
+  "signature": "e8427ac97ca19fdfa4a979044141b60ce2c9abeab589b0eca6de7645177ce02c",
+  "sha": "0b0ff0a90388b16a3b77de385c933f944279fbe52dd8a7f1e3357506099127d3",
+  "records": 182,
+  "withRiver": 86,
+  "scores": {
+   "harborQualityScore": {
+    "low": 0.166,
+    "high": 0.986,
+    "meanLow": 0.4325824175824178,
+    "meanHigh": 0.6325824175824174,
+    "different": 182,
+    "range": 0.20000000000000007
+   },
+   "landingEaseScore": {
+    "low": 0.226,
+    "high": 0.62,
+    "meanLow": 0.3933736263736263,
+    "meanHigh": 0.3933736263736263,
+    "different": 0,
+    "range": 0
+   },
+   "fishingPotentialScore": {
+    "low": 0.342,
+    "high": 0.725,
+    "meanLow": 0.4748736263736262,
+    "meanHigh": 0.4748736263736262,
+    "different": 0,
+    "range": 0
+   },
+   "shoreDefenseScore": {
+    "low": 0.164,
+    "high": 0.887,
+    "meanLow": 0.431868131868132,
+    "meanHigh": 0.6718681318681317,
+    "different": 182,
+    "range": 0.2400000000000001
+   },
+   "inlandLinkBonusScore": {
+    "low": 0.026,
+    "high": 0.603,
+    "meanLow": 0.22810989010989022,
+    "meanHigh": 0.22810989010989022,
+    "different": 0,
+    "range": 0
+   },
+   "coastalOpportunityScore": {
+    "low": 0.24,
+    "high": 0.675,
+    "meanLow": 0.39947252747252743,
+    "meanHigh": 0.49049450549450546,
+    "different": 182,
+    "range": 0.10900000000000004
+   },
+   "exceptionalityScore": {
+    "low": 0.235,
+    "high": 0.692,
+    "meanLow": 0.38678021978022,
+    "meanHigh": 0.4962472527472528,
+    "different": 182,
+    "range": 0.14300000000000002
+   }
+  },
+  "changes": {
+   "lower": {
+    "packet": "8502b5837e83862ec8cc0b68d77dd3eb2242177330254bef9cace33f8b5e7ad5",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 89
+    }
+   },
+   "upper": {
+    "packet": "e5e47266ecc6fd4ce1d042dd8d0b8a9f49dd321bbd340ad6d68c8ba7f6493573",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 89
+    }
+   }
+  },
+  "before": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 6,
+   "invalid_macro_record": 89
+  }
+ },
+ {
+  "version": "lab-physical-opportunity-1",
+  "seed": 1168653571,
+  "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+  "source": "87688fc66beba1c8e261eecc9dcc3e5fc4d5b8257e0cbde21f6efa7579b30b10",
+  "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+  "blocks": {
+   "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+   "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+   "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+   "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+   "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+   "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+  },
+  "mode": "sill-2-16-1",
+  "signature": "edd0ae66dcb36ee376070c0c94c80382095486228db8992b82e970ff1e84e545",
+  "sha": "cd7b1554c402ccdc4cf7a3fc7ec94eba48e5bf628e7658a79af5095a14683fef",
+  "records": 189,
+  "withRiver": 21,
+  "scores": {
+   "harborQualityScore": {
+    "low": 0.163,
+    "high": 0.82,
+    "meanLow": 0.28268253968253965,
+    "meanHigh": 0.4826825396825397,
+    "different": 189,
+    "range": 0.20000000000000007
+   },
+   "landingEaseScore": {
+    "low": 0.315,
+    "high": 0.692,
+    "meanLow": 0.506825396825397,
+    "meanHigh": 0.506825396825397,
+    "different": 0,
+    "range": 0
+   },
+   "fishingPotentialScore": {
+    "low": 0.335,
+    "high": 0.572,
+    "meanLow": 0.4335343915343917,
+    "meanHigh": 0.4335343915343917,
+    "different": 0,
+    "range": 0
+   },
+   "shoreDefenseScore": {
+    "low": 0.141,
+    "high": 0.84,
+    "meanLow": 0.2574497354497355,
+    "meanHigh": 0.49746560846560883,
+    "different": 189,
+    "range": 0.241
+   },
+   "inlandLinkBonusScore": {
+    "low": 0.049,
+    "high": 0.583,
+    "meanLow": 0.14822222222222217,
+    "meanHigh": 0.14822222222222217,
+    "different": 0,
+    "range": 0
+   },
+   "coastalOpportunityScore": {
+    "low": 0.236,
+    "high": 0.62,
+    "meanLow": 0.3238465608465609,
+    "meanHigh": 0.41596296296296303,
+    "different": 189,
+    "range": 0.10900000000000004
+   },
+   "exceptionalityScore": {
+    "low": 0.236,
+    "high": 0.632,
+    "meanLow": 0.3196296296296295,
+    "meanHigh": 0.39885185185185185,
+    "different": 189,
+    "range": 0.14599999999999996
+   }
+  },
+  "changes": {
+   "lower": {
+    "packet": "b2d5c564d2df79e7bce6954add5167f6c307bbdd16582ebcff17ed53d844d486",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 8
+    }
+   },
+   "upper": {
+    "packet": "581e31658cf5c5f22dd01743be58f66a5244f15ef6d55f681035fc338249f15c",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 8
+    }
+   }
+  },
+  "before": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 6,
+   "invalid_macro_record": 8
+  }
+ },
+ {
+  "version": "lab-physical-opportunity-1",
+  "seed": 2027808484,
+  "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+  "source": "5bf0216dfdd325708161325e8223bd452ed9b8cd17b58fd7efc99f8d11b585a9",
+  "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+  "blocks": {
+   "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+   "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+   "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+   "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+   "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+   "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+  },
+  "mode": "sill-2-16-2-ticks",
+  "signature": "d030aca695e06d1361936eecb02c44cc0964560f3a7c13c41aae1d6f1360ee74",
+  "sha": "932d295a22578663ad3e91fd20faaf91cca03042a4325773394481f8987521c6",
+  "records": 182,
+  "withRiver": 86,
+  "scores": {
+   "harborQualityScore": {
+    "low": 0.166,
+    "high": 0.986,
+    "meanLow": 0.43257692307692325,
+    "meanHigh": 0.6325769230769228,
+    "different": 182,
+    "range": 0.20000000000000007
+   },
+   "landingEaseScore": {
+    "low": 0.226,
+    "high": 0.62,
+    "meanLow": 0.3933736263736263,
+    "meanHigh": 0.3933736263736263,
+    "different": 0,
+    "range": 0
+   },
+   "fishingPotentialScore": {
+    "low": 0.342,
+    "high": 0.725,
+    "meanLow": 0.47495604395604385,
+    "meanHigh": 0.47495604395604385,
+    "different": 0,
+    "range": 0
+   },
+   "shoreDefenseScore": {
+    "low": 0.164,
+    "high": 0.887,
+    "meanLow": 0.431868131868132,
+    "meanHigh": 0.6718681318681317,
+    "different": 182,
+    "range": 0.2400000000000001
+   },
+   "inlandLinkBonusScore": {
+    "low": 0.026,
+    "high": 0.604,
+    "meanLow": 0.22814835164835173,
+    "meanHigh": 0.22814835164835173,
+    "different": 0,
+    "range": 0
+   },
+   "coastalOpportunityScore": {
+    "low": 0.24,
+    "high": 0.675,
+    "meanLow": 0.399467032967033,
+    "meanHigh": 0.4905219780219779,
+    "different": 182,
+    "range": 0.10900000000000004
+   },
+   "exceptionalityScore": {
+    "low": 0.235,
+    "high": 0.692,
+    "meanLow": 0.38687912087912096,
+    "meanHigh": 0.49639010989010984,
+    "different": 182,
+    "range": 0.14300000000000007
+   }
+  },
+  "changes": {
+   "lower": {
+    "packet": "2493231f7110fc35ef7258c1d252c1cb6d02ebab24039c5d9d5f8e71d85156ca",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 89
+    }
+   },
+   "upper": {
+    "packet": "ccc6d0688275993d2cb1a10580b6c0f207f2dbdea11995e8c85251aab53f79c7",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 89
+    }
+   }
+  },
+  "before": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 6,
+   "invalid_macro_record": 89
+  }
+ },
+ {
+  "version": "lab-physical-opportunity-1",
+  "seed": 2027808484,
+  "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+  "source": "60352cea63184217528d4a3d1ac722714e8f6292c738c353ede8c72533501c85",
+  "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+  "blocks": {
+   "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+   "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+   "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+   "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+   "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+   "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+  },
+  "mode": "layer-2-16-1",
+  "signature": "4a805e1ea8fef61c01013495be2c5aba10d7e410cb09c61c40bc76ab05873b19",
+  "sha": "52d76f98fb12e57fd9c6f08ad1afd0895ca2246780d8512d7e929013cc13de2e",
+  "records": 182,
+  "withRiver": 86,
+  "scores": {
+   "harborQualityScore": {
+    "low": 0.166,
+    "high": 0.986,
+    "meanLow": 0.4325824175824178,
+    "meanHigh": 0.6325824175824174,
+    "different": 182,
+    "range": 0.20000000000000007
+   },
+   "landingEaseScore": {
+    "low": 0.226,
+    "high": 0.62,
+    "meanLow": 0.3933736263736263,
+    "meanHigh": 0.3933736263736263,
+    "different": 0,
+    "range": 0
+   },
+   "fishingPotentialScore": {
+    "low": 0.342,
+    "high": 0.724,
+    "meanLow": 0.47286813186813187,
+    "meanHigh": 0.47286813186813187,
+    "different": 0,
+    "range": 0
+   },
+   "shoreDefenseScore": {
+    "low": 0.164,
+    "high": 0.887,
+    "meanLow": 0.431868131868132,
+    "meanHigh": 0.6718681318681317,
+    "different": 182,
+    "range": 0.2400000000000001
+   },
+   "inlandLinkBonusScore": {
+    "low": 0.026,
+    "high": 0.605,
+    "meanLow": 0.22825274725274733,
+    "meanHigh": 0.22825274725274733,
+    "different": 0,
+    "range": 0
+   },
+   "coastalOpportunityScore": {
+    "low": 0.239,
+    "high": 0.674,
+    "meanLow": 0.3991538461538463,
+    "meanHigh": 0.4902417582417582,
+    "different": 182,
+    "range": 0.10900000000000004
+   },
+   "exceptionalityScore": {
+    "low": 0.234,
+    "high": 0.691,
+    "meanLow": 0.38613186813186795,
+    "meanHigh": 0.49574725274725256,
+    "different": 182,
+    "range": 0.14300000000000007
+   }
+  },
+  "changes": {
+   "lower": {
+    "packet": "6d507c549527ea04a5ea3cdefd7fc33adc88473180b00c0fb4f4dddbd9fbba3f",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 89
+    }
+   },
+   "upper": {
+    "packet": "f33ea9ca50a8065eb08789dcbc884b607be6612ae78c51e08ecfc141b35441fa",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 89
+    }
+   }
+  },
+  "before": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 6,
+   "invalid_macro_record": 89
+  }
+ },
+ {
+  "version": "lab-physical-opportunity-1",
+  "seed": 1168653571,
+  "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+  "source": "5ec29e44cfa234ae5531a47c250b43d91a1249463cd073839dc4dfe75ec7e8d5",
+  "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+  "blocks": {
+   "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+   "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+   "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+   "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+   "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+   "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+  },
+  "mode": "layer-2-16-1",
+  "signature": "3e00bf3833e1e94b91167299d004f8a4611330546e18f41502ce8a7de4704790",
+  "sha": "df69f747d1300f081576e1c28bc633226d92e5adfcc1ecb142893223815888bb",
+  "records": 189,
+  "withRiver": 21,
+  "scores": {
+   "harborQualityScore": {
+    "low": 0.163,
+    "high": 0.82,
+    "meanLow": 0.28268253968253965,
+    "meanHigh": 0.4826825396825397,
+    "different": 189,
+    "range": 0.20000000000000007
+   },
+   "landingEaseScore": {
+    "low": 0.315,
+    "high": 0.692,
+    "meanLow": 0.506825396825397,
+    "meanHigh": 0.506825396825397,
+    "different": 0,
+    "range": 0
+   },
+   "fishingPotentialScore": {
+    "low": 0.335,
+    "high": 0.572,
+    "meanLow": 0.43336507936507956,
+    "meanHigh": 0.43336507936507956,
+    "different": 0,
+    "range": 0
+   },
+   "shoreDefenseScore": {
+    "low": 0.141,
+    "high": 0.84,
+    "meanLow": 0.2574497354497355,
+    "meanHigh": 0.49746560846560883,
+    "different": 189,
+    "range": 0.241
+   },
+   "inlandLinkBonusScore": {
+    "low": 0.049,
+    "high": 0.587,
+    "meanLow": 0.1483915343915343,
+    "meanHigh": 0.1483915343915343,
+    "different": 0,
+    "range": 0
+   },
+   "coastalOpportunityScore": {
+    "low": 0.235,
+    "high": 0.619,
+    "meanLow": 0.323873015873016,
+    "meanHigh": 0.4159841269841269,
+    "different": 189,
+    "range": 0.10900000000000004
+   },
+   "exceptionalityScore": {
+    "low": 0.235,
+    "high": 0.631,
+    "meanLow": 0.3196402116402115,
+    "meanHigh": 0.3988677248677249,
+    "different": 189,
+    "range": 0.14599999999999996
+   }
+  },
+  "changes": {
+   "lower": {
+    "packet": "83d0cb4d10df7fe1581e26b98a5e96f89f71239457ed231c8db8fda2690361d3",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 8
+    }
+   },
+   "upper": {
+    "packet": "8318fb92e27308dbf0155efcaf0473cc2eb08b46086cb713a7f86979ab7dd41d",
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 5,
+     "invalid_macro_record": 8
+    }
+   }
+  },
+  "before": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 6,
+   "invalid_macro_record": 8
+  }
+ }
+]

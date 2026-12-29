@@ -1,0 +1,297 @@
+{
+ "controls": [
+  {
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "sha": "ef730bc4b8084ef66e708c1f89c9ad60f64434fb83a62c53ff64ce2559a5a286",
+   "repeatBasin": 0.23344194692380338,
+   "repeatWetCell": 0.4034164154436495,
+   "first": "drain_17563",
+   "receiver": 17565,
+   "kg": 926934172443559.0,
+   "arms": [
+    {
+     "bank": 17564,
+     "area": 3,
+     "kg": 449811517991868.6,
+     "warmKg": 449811517991868.6,
+     "open": 2680,
+     "cross": 2680,
+     "share": 0.48526802804786834
+    },
+    {
+     "bank": 17821,
+     "area": 3,
+     "kg": 477122654451690.44,
+     "warmKg": 477122654451690.44,
+     "open": 2680,
+     "cross": 2680,
+     "share": 0.5147319719521317
+    }
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "sha": "a92cc6b68f98d39cb1b47748baa024ae9d68f46e174c4805fb83532d841b3bb5",
+   "repeatBasin": 0.23298551200876516,
+   "repeatWetCell": 0.36101250601884183,
+   "first": "drain_15065",
+   "receiver": 15067,
+   "kg": 671067449678851.6,
+   "arms": [
+    {
+     "bank": 15066,
+     "area": 3,
+     "kg": 533971031864413.9,
+     "warmKg": 533971031864413.9,
+     "open": 3028,
+     "cross": 3028,
+     "share": 0.7957039670452694
+    },
+    {
+     "bank": 15323,
+     "area": 2,
+     "kg": 137096417814437.7,
+     "warmKg": 137096417814437.7,
+     "open": 3028,
+     "cross": 3028,
+     "share": 0.20429603295473062
+    }
+   ]
+  },
+  {
+   "seed": 2027808484,
+   "origin": "c42d237ca379c6f55263de1fbac92f5fbdb83107148e68256973a6ce36a2bd60",
+   "sha": "ae69ee6a6a5c8ac9f095c36ce0aaed7aa15df0a398dd2e6693f41f7c9931340f",
+   "repeatBasin": 0.22922681326439975,
+   "repeatWetCell": 0.3979290745677344,
+   "first": "drain_17563",
+   "receiver": 17565,
+   "kg": 934257827437586.5,
+   "arms": [
+    {
+     "bank": 17564,
+     "area": 3,
+     "kg": 452181160547482.9,
+     "warmKg": 452181160547482.9,
+     "open": 5364,
+     "cross": 5364,
+     "share": 0.4840003982494768
+    },
+    {
+     "bank": 17821,
+     "area": 3,
+     "kg": 482076666890103.6,
+     "warmKg": 482076666890103.6,
+     "open": 5364,
+     "cross": 5364,
+     "share": 0.5159996017505232
+    }
+   ]
+  },
+  {
+   "seed": 2027808484,
+   "origin": "b4e4c25184077024ad43216e6987aa5cc05b72600b457915f50af15baddbdf35",
+   "sha": "925e420c43bce384e6ea3011cf9154c0a3c1080cc8f2304574f43c56be9ca665",
+   "repeatBasin": 0.22097022561569646,
+   "repeatWetCell": 0.3931480448629934,
+   "first": "drain_17563",
+   "receiver": 17565,
+   "kg": 975663514737544.1,
+   "arms": [
+    {
+     "bank": 17564,
+     "area": 3,
+     "kg": 449418054882746.7,
+     "warmKg": 449418054882746.7,
+     "open": 2680,
+     "cross": 2680,
+     "share": 0.4606281244447695
+    },
+    {
+     "bank": 17821,
+     "area": 3,
+     "kg": 526245459854797.44,
+     "warmKg": 526245459854797.44,
+     "open": 2680,
+     "cross": 2680,
+     "share": 0.5393718755552305
+    }
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "origin": "48b433a85799160cb55864620733344c8a797b01ecb30e897d954838c6ee9a3f",
+   "sha": "8218e6140b1f938de8a71dc022db2efdaed524097c53a52c1cd73d6f98501eec",
+   "repeatBasin": 0.21578407315560555,
+   "repeatWetCell": 0.3531285397411845,
+   "first": "drain_15065",
+   "receiver": 15067,
+   "kg": 824496407285857.0,
+   "arms": [
+    {
+     "bank": 15066,
+     "area": 3,
+     "kg": 502622088996292.25,
+     "warmKg": 502622088996292.25,
+     "open": 3028,
+     "cross": 3028,
+     "share": 0.6096110117093945
+    },
+    {
+     "bank": 15323,
+     "area": 2,
+     "kg": 321874318289564.7,
+     "warmKg": 321874318289564.7,
+     "open": 3028,
+     "cross": 3028,
+     "share": 0.3903889882906054
+    }
+   ]
+  }
+ ],
+ "changes": [
+  {
+   "seed": 2027808484,
+   "before": "925e420c43bce384e6ea3011cf9154c0a3c1080cc8f2304574f43c56be9ca665",
+   "after": "ef730bc4b8084ef66e708c1f89c9ad60f64434fb83a62c53ff64ce2559a5a286",
+   "differences": {
+    "kg": {
+     "relative": -0.1104228458435413,
+     "relativeL1": 0.1317174901470472,
+     "quarterL1": 0.13395046974904637,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1750
+    },
+    "warmKg": {
+     "relative": -0.10990482281554148,
+     "relativeL1": 0.13125229965513696,
+     "quarterL1": 0.13349095966269958,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1750
+    },
+    "renewalKg": {
+     "relative": -0.10992358848313794,
+     "relativeL1": 0.13110965249262835,
+     "quarterL1": 0.13338948791445016,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1750
+    },
+    "newOpen": {
+     "relative": -0.0015200809462366876,
+     "relativeL1": 0.002420461984630231,
+     "quarterL1": 0.0024793499865300586,
+     "gained": 0,
+     "lost": 0,
+     "changed": 121
+    },
+    "newAccess": {
+     "relative": -0.0018986595813309144,
+     "relativeL1": 0.002742508284144591,
+     "quarterL1": 0.002801934249131475,
+     "gained": 0,
+     "lost": 0,
+     "changed": 106
+    }
+   }
+  },
+  {
+   "seed": 1168653571,
+   "before": "8218e6140b1f938de8a71dc022db2efdaed524097c53a52c1cd73d6f98501eec",
+   "after": "a92cc6b68f98d39cb1b47748baa024ae9d68f46e174c4805fb83532d841b3bb5",
+   "differences": {
+    "kg": {
+     "relative": -0.186102959903589,
+     "relativeL1": 0.2063863103562055,
+     "quarterL1": 0.20779931984889685,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1317
+    },
+    "warmKg": {
+     "relative": -0.18573374142965185,
+     "relativeL1": 0.20609416826644555,
+     "quarterL1": 0.2074885803546618,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1317
+    },
+    "renewalKg": {
+     "relative": -0.18576330875008035,
+     "relativeL1": 0.20591544736763578,
+     "quarterL1": 0.20735396036087522,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1317
+    },
+    "newOpen": {
+     "relative": 6.381344093378233e-05,
+     "relativeL1": 0.0013658591175261267,
+     "quarterL1": 0.0013696313406355199,
+     "gained": 0,
+     "lost": 0,
+     "changed": 77
+    },
+    "newAccess": {
+     "relative": 5.063127262999258e-05,
+     "relativeL1": 0.0013779396981542988,
+     "quarterL1": 0.0013817851112654265,
+     "gained": 0,
+     "lost": 0,
+     "changed": 75
+    }
+   }
+  },
+  {
+   "seed": 2027808484,
+   "before": "ef730bc4b8084ef66e708c1f89c9ad60f64434fb83a62c53ff64ce2559a5a286",
+   "after": "ae69ee6a6a5c8ac9f095c36ce0aaed7aa15df0a398dd2e6693f41f7c9931340f",
+   "differences": {
+    "kg": {
+     "relative": 0.038898997097737156,
+     "relativeL1": 0.04694477744230992,
+     "quarterL1": 0.04783267892551159,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1750
+    },
+    "warmKg": {
+     "relative": 0.03894432108912826,
+     "relativeL1": 0.04700028863282509,
+     "quarterL1": 0.04788637467484612,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1750
+    },
+    "renewalKg": {
+     "relative": 0.03888611537154558,
+     "relativeL1": 0.04677786559813593,
+     "quarterL1": 0.04771752513843958,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1750
+    },
+    "newOpen": {
+     "relative": 0.003080755564362628,
+     "relativeL1": 0.0033902504428146387,
+     "quarterL1": 0.0034164321110719477,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1719
+    },
+    "newAccess": {
+     "relative": 0.003599133112024743,
+     "relativeL1": 0.0037261496651922526,
+     "quarterL1": 0.0037552576252931702,
+     "gained": 0,
+     "lost": 0,
+     "changed": 1440
+    }
+   }
+  }
+ ]
+}
