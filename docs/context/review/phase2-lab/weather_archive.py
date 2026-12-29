@@ -14,13 +14,14 @@ E=Path(__file__).parent/'evidence'
 FEATURES=('2m_temperature','total_column_water_vapour','mean_sea_level_pressure',
     '10m_u_component_of_wind','10m_v_component_of_wind')
 HOLDOUT=2017
+TRANSFER=2015
 FEATURE_NAMES=(*KEYS,'landFraction','surroundingLand')
 SITES=np.arange(128*64)
 TRAIN=(2019,2020)
 
 
 def offset(year):
-    if year not in (*TRAIN,2018,2021,HOLDOUT):
+    if year not in (*TRAIN,2018,2021,HOLDOUT,TRANSFER):
         raise ValueError('unregistered observation year')
     return int(np.datetime64(f'{year}-01-01').astype(int)-BASE.astype(int))*4
 
@@ -30,7 +31,7 @@ def chunks(year,name):
     return [f'{name}/{j}.0.0' for j in range(start//40,(start+SAMPLES+39)//40)]
 
 
-def collect(folder):
+def collect(folder,year=HOLDOUT):
     meta=acquire(folder,'.zmetadata')
     if sha(meta)!=META:
         raise ValueError('changed reanalysis schema')
@@ -40,7 +41,7 @@ def collect(folder):
         attr=table[k+'/.zattrs']
         assert attr['units']==UNITS[k] and attr['_ARRAY_DIMENSIONS']==['time','longitude','latitude']
         assert table[k+'/.zarray']['chunks']==[40,128,64]
-        keys.extend(chunks(HOLDOUT,k))
+        keys.extend(chunks(year,k))
     def record(key):
         raw=acquire(folder,key)
         decode(table,key,raw)
@@ -96,7 +97,7 @@ def source(out,year):
           np.array([1.,0.,-1.,0.])[None,:,None],np.array([0.,1.,0.,-1.])[None,:,None],
           dry[:,None,None],vicinity[:,None,None])
     x=np.stack((t,water,p,vector,*[np.broadcast_to(z,t.shape) for z in meta]),3)
-    if year!=HOLDOUT:
+    if year not in (HOLDOUT,TRANSFER):
         idx=dry==0
         with np.load(out/f'blocks-{year}.npz') as prev:
             assert np.array_equal(prev['x'],x[idx,:,:,:len(KEYS)].reshape(-1,len(KEYS)))
@@ -114,8 +115,9 @@ def split(data,first,last):
 if __name__=='__main__':
     out=Path(sys.argv[1])
     if '--enroll' in sys.argv:
-        info=collect(out/'era')
-        receipt=E/f'arco-{HOLDOUT}.json'
+        year=TRANSFER if '--transfer' in sys.argv else HOLDOUT
+        info=collect(out/'era',year)
+        receipt=E/f'arco-{year}.json'
         if receipt.is_file():
             assert read(receipt)==info
         else:

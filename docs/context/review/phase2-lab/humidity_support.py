@@ -60,6 +60,12 @@ def training(out):
 
 def inspect(out,row,p,ref):
     m,x,obs,_,tick,atm,_=bind(p,out,row)
+    return inspect_fields(p,ref,row,m,x,obs,tick,atm)
+
+
+def inspect_fields(p,ref,row,m,x,obs,tick,atm):
+    if row["source"]!=content(atm) or row["mode"]!=m["mode"] or row["seed"]!=m["seed"]:
+        raise ValueError("unbound source")
     mask=x['z']<=0
     n=m['steps']
     sea=np.flatnonzero(mask)

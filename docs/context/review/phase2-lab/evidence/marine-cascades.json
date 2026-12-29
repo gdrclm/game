@@ -1,0 +1,3157 @@
+[
+ {
+  "seed": 2027808484,
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "mode": "coupled-2-16-1-ticks",
+  "trial": 0,
+  "access": {
+   "seed": 2027808484,
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "clock": "f49b5016d909a771c2c8d426efff2197e70a4be509533a9b53a023443b69a830",
+   "fields": "13022d967c56ec0b6eb5f11accbfd972abdf2be3c50c8692ff687a8c580fc890",
+   "checks": {
+    "shortestPaths": {
+     "network": 1206,
+     "newPath": 1302
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 671,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 7379,
+     "ticks": 19809142,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3735,
+     "ticks": 14261915,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3414,
+     "ticks": 13466519,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 1885,
+     "ticks": 7023198,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 44,
+     "ticks": 3786522,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 6014,
+     "ticks": 18048437,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4920,
+      6650,
+      5157,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 3299,
+     "ticks": 13399349,
+     "everySeason": 3412
+    },
+    "newPath": {
+     "any": [
+      6488,
+      7381,
+      6905,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 6006,
+     "ticks": 17995254,
+     "everySeason": 6012
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 22,
+   "laterMovingWithoutProof": 47007
+  },
+  "environment": {
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "version": "lab-spherical-environment-1",
+   "certificate": {
+    "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+    "access": "5685b94c0ea8e1cb58ebe97046786210181a86673e744f41daa074d71c2ec348",
+    "seed": 2027808484,
+    "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+    "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+    "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+    "ledger": "f49b5016d909a771c2c8d426efff2197e70a4be509533a9b53a023443b69a830",
+    "source": "lab-marine-partition-1",
+    "mode": "coupled-2-16-1-ticks",
+    "steps": 671,
+    "seas": "a9f3ea45d0dca2189980dcb526b097bdb6afff37d7e477bc41fcb06e2e398b4c",
+    "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+    "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+   },
+   "input": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+   "support": "43f11fd353b9ca7c47fed8617d0a44e24bbc74e2ee82aa8c0170e235fb7615a5",
+   "coordinates": "6007f54b8aa84bd8207e765f386080d4a23203eb1468e8f00e4a51b868ce289f",
+   "local": "f06199e88e7fa7b9c0479f657c1bb18be0400802bc760a83d50c4c14bcbb37f9",
+   "integralError": 8.465450562766819e-15,
+   "climate": 3757,
+   "seas": 89,
+   "checks": [
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    }
+   ],
+   "regions": 2768,
+   "land": 8454,
+   "n": 671,
+   "areaM2": 15565932370.29383,
+   "positive": 25960,
+   "exposed": 22143,
+   "noDry": 96,
+   "noDemand": 230,
+   "noDroughtExposure": 372,
+   "overlap": 6196496,
+   "onlyInitialOrUnknown": 35864
+  },
+  "scope": {
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "mode": "coupled-2-16-1-ticks",
+   "pairs": {
+    "seed": 2027808484,
+    "sha": "fa00c08cd2f5d0d6352df66c2dd3b3071cbdbdc4171ab473c34e1a1bb07638f8",
+    "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+    "support": "43f11fd353b9ca7c47fed8617d0a44e24bbc74e2ee82aa8c0170e235fb7615a5",
+    "pairs": 5795,
+    "land": 8454,
+    "crossingBasins": 1396,
+    "multiCells": 6762
+   },
+   "dry": {
+    "seed": 2027808484,
+    "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+    "support": "fa00c08cd2f5d0d6352df66c2dd3b3071cbdbdc4171ab473c34e1a1bb07638f8",
+    "sha": "25d04a09ae6face67774d08bbad4ca6b4df48a0b92e66a7aed96ec727a76d8db",
+    "land": 8454,
+    "permanent": 7379,
+    "allClosed": 1073,
+    "someOpen": 2,
+    "dryAmbiguous": 0,
+    "partlyWet": 2,
+    "anyTimeDry": 7381,
+    "lakeDeficit": 1912.676692317957,
+    "lakePositive": 2226
+   }
+  },
+  "shores": {
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "version": "lab-synchronous-coast-1",
+   "sha": "d566d93d9061b20ec40339cafe35f3a1f5abe31bc3dc65dc56c4cf35ca091a73",
+   "environment": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+   "observations": "b4616e382a2a74e3197a92b233fa896965ccf312102c263610c8a02ae18ccbe8",
+   "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+   "mode": "coupled-2-16-1-ticks",
+   "n": 671,
+   "contacts": 182,
+   "landings": 23263,
+   "macro": 2907,
+   "groups": 19,
+   "rank": 25,
+   "edges": 92,
+   "checks": 9,
+   "geologicalLinks": 0,
+   "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+   "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+   "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+   "counts": {
+    "open": {
+     "steps": 52773109,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880648.94187778
+    },
+    "otherBody": {
+     "steps": 45679341,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045270.58122206
+    },
+    "otherMainland": {
+     "steps": 44552571,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143418112.3099851
+    },
+    "nearestGroup": {
+     "steps": 33095885,
+     "ever": 14143,
+     "always": 10120,
+     "hours": 106538169.2995529
+    },
+    "localGroup": {
+     "steps": 29802733,
+     "ever": 12783,
+     "always": 9064,
+     "hours": 95937262.71236959
+    },
+    "dryCore": {
+     "steps": 52773109,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880648.94187778
+    },
+    "coreToCore": {
+     "steps": 45679341,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045270.58122206
+    },
+    "toMainlandCore": {
+     "steps": 44552571,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143418112.3099851
+    },
+    "otherWithoutCore": {
+     "steps": 0,
+     "ever": 0,
+     "always": 0,
+     "hours": 0.0
+    },
+    "openWithoutOther": {
+     "steps": 7093768,
+     "ever": 4000,
+     "always": 2192,
+     "hours": 22835378.360655736
+    }
+   }
+  },
+  "front": {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "parent": "d566d93d9061b20ec40339cafe35f3a1f5abe31bc3dc65dc56c4cf35ca091a73",
+   "n": 671,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "coupled-2-16-1-ticks",
+   "sha": "86f4e4d4665e03400e2c6d66ad4cd6af81af2db5bb5dc17b4cf1ba00ce92e6db",
+   "summary": {
+    "open": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348489961850685,
+     "byPairs": 0.5300608963544124,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433486423106626,
+      0.5051463442184626,
+      0.5433486423106626
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.4822405112176792,
+     "byPairs": 0.4773180523134894,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.4898593506024192,
+      0.4537672605708891,
+      0.4898593506024192
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  "mouth": {
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "seed": 2027808484,
+   "steps": 671,
+   "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+   "input": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+   "coast": "d566d93d9061b20ec40339cafe35f3a1f5abe31bc3dc65dc56c4cf35ca091a73",
+   "signature": "e8c3bc94e870f498c59e5d577f55cd0fe1ca0e6e1d8e795736153330a3708085",
+   "version": "lab-coastal-mouth-1",
+   "sha": "2fde62af843f3dc475cacbba4a110baf154479e7b991450a7bc53ef4d1153559",
+   "basins": 1663,
+   "area": 3111,
+   "totalKg": 5.757315896389935e+16,
+   "warmKg": 5.747921145891982e+16,
+   "renewedKg": 5.580168920117886e+16,
+   "relative": 4.427255025005662e-16,
+   "mouths": 1897,
+   "destinations": 1452,
+   "sharedSeaCell": 336,
+   "sharedCatchment": 195,
+   "upstream": 643,
+   "sharedMax": 4,
+   "destMax": 4,
+   "linked": 167,
+   "flux": 1750,
+   "current": 1750,
+   "renewed": 1750,
+   "simultaneous": 1750,
+   "newCrossing": 1470,
+   "newCore": 1750,
+   "active": 3618848,
+   "open": 3618827,
+   "crossing": 3013905,
+   "shifted": 3364935,
+   "overstated": 12,
+   "shiftedCells": 992
+  },
+  "physics": {
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "seed": 2027808484,
+   "steps": 671,
+   "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+   "input": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+   "coast": "d566d93d9061b20ec40339cafe35f3a1f5abe31bc3dc65dc56c4cf35ca091a73",
+   "front": "86f4e4d4665e03400e2c6d66ad4cd6af81af2db5bb5dc17b4cf1ba00ce92e6db",
+   "mouth": "2fde62af843f3dc475cacbba4a110baf154479e7b991450a7bc53ef4d1153559",
+   "measure": "159c7932c304d107ee8c04e6c42b1c3f9c21b9089baa7256e4865d071db6570c",
+   "version": "lab-spherical-approach-1",
+   "sha": "891d6f784bbd58772b701d549322648b6ebd6e7e4e725d3bff28d42a4927ab53",
+   "records": 182,
+   "pairs": 23263,
+   "ranges": {
+    "km": {
+     "min": 9.772991599618477,
+     "max": 26.66561671533055,
+     "mean": 17.600033068998677
+    },
+    "depthKm": {
+     "min": 8.353333405083368e-18,
+     "max": 4.134870522138833,
+     "mean": 2.577099727223693
+    },
+    "groundKm": {
+     "min": 1.6706666810166735e-18,
+     "max": 4.728532033701116,
+     "mean": 1.624656393496487
+    },
+    "slope": {
+     "min": 2.969600014818091e-17,
+     "max": 0.812911229864239,
+     "mean": 0.28690970614542793
+    },
+    "hazardRoughness": {
+     "min": 2.969600014818091e-17,
+     "max": 0.6307848147868663,
+     "mean": 0.26888492356339655
+    },
+    "enclosureScore": {
+     "min": 0.13572851798953361,
+     "max": 1.0,
+     "mean": 0.46723407197194944
+    },
+    "edgeExposure": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.49887543509680116
+    },
+    "shorelineComplexity": {
+     "min": 0.0,
+     "max": 0.999046943821806,
+     "mean": 0.2584144196561279
+    },
+    "adjacentLandEdgeRatio": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.46890332858116257
+    },
+    "shorelineAdjacency": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.4522104345191045
+    },
+    "navigabilitySupport": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "open": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "otherBody": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318238041937769
+    },
+    "toCore": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "coreTransfer": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318238041937769
+    },
+    "meanTemperatureBias": {
+     "min": 0.35294117647058826,
+     "max": 1.0,
+     "mean": 0.7353066638470349
+    },
+    "meanHumidityBias": {
+     "min": 0.2751261769406355,
+     "max": 0.8374838844961524,
+     "mean": 0.6159657630856828
+    },
+    "meanSeasonalityBias": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.45176716337163864
+    },
+    "bankWetness": {
+     "min": 0.3009962748510834,
+     "max": 0.8390298012280692,
+     "mean": 0.6761800131202921
+    },
+    "bankCold": {
+     "min": 0.0019102373983648224,
+     "max": 1.0,
+     "mean": 0.477287204911474
+    }
+   },
+   "belowHistoricalMask": {
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "seaEnclosed": 107
+  }
+ },
+ {
+  "seed": 1168653571,
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "mode": "coupled-2-16-1-ticks",
+  "trial": 1,
+  "access": {
+   "seed": 1168653571,
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "clock": "af51bdbd41c88543c579a74648ff8a101002a6af5b6cfb7e9ecac5965a90af4e",
+   "fields": "d75c87f6dfd578037de96e892581c95deb71ae729360159c7451d58b1e2229ac",
+   "checks": {
+    "shortestPaths": {
+     "network": 1336,
+     "newPath": 1363
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 586,
+   "n": 758,
+   "totalLand": 7186,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      6229,
+      6228,
+      6228,
+      6228
+     ],
+     "perennial": 6227,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 6227,
+     "ticks": 18883148,
+     "everySeason": 6228
+    },
+    "local": {
+     "any": [
+      4614,
+      5503,
+      4376,
+      5503
+     ],
+     "perennial": 3485,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 3485,
+     "ticks": 13408632,
+     "everySeason": 3486
+    },
+    "movement": {
+     "any": [
+      4302,
+      5125,
+      4105,
+      5125
+     ],
+     "perennial": 3280,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 3280,
+     "ticks": 12612896,
+     "everySeason": 3281
+    },
+    "direct": {
+     "any": [
+      2464,
+      2921,
+      2299,
+      2923
+     ],
+     "perennial": 1839,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 1839,
+     "ticks": 7059638,
+     "everySeason": 1841
+    },
+    "near": {
+     "any": [
+      913,
+      2679,
+      1723,
+      2679
+     ],
+     "perennial": 351,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 351,
+     "ticks": 4295732,
+     "everySeason": 351
+    },
+    "network": {
+     "any": [
+      5527,
+      6228,
+      6099,
+      6228
+     ],
+     "perennial": 5396,
+     "observableStepsPerSeason": 758,
+     "fullObserved": 5396,
+     "ticks": 17704364,
+     "everySeason": 5397
+    },
+    "newLocal": {
+     "any": [
+      4300,
+      5120,
+      4104,
+      5124
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 757,
+     "fullObserved": 3219,
+     "ticks": 12572730,
+     "everySeason": 3279
+    },
+    "newPath": {
+     "any": [
+      5521,
+      6222,
+      6098,
+      6226
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 757,
+     "fullObserved": 5380,
+     "ticks": 17651663,
+     "everySeason": 5392
+    }
+   },
+   "initialMoving": 16813,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 9,
+   "laterMovingWithoutProof": 23353
+  },
+  "environment": {
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "version": "lab-spherical-environment-1",
+   "certificate": {
+    "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+    "access": "8ec9430bdff701c48f99322ffd9820d1715a4aae745bbcf0359e1994663848b7",
+    "seed": 1168653571,
+    "ground": "2b211e4d8e9b7137849cc57951c98cbc70ff8cc9bef69257b31cc9e0c876b1ab",
+    "kinship": "8f8319ab28ccbf4e4a9c871f24675c957e07276e108ffda8b0f694e5171a7ab9",
+    "stone": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+    "ledger": "af51bdbd41c88543c579a74648ff8a101002a6af5b6cfb7e9ecac5965a90af4e",
+    "source": "lab-marine-partition-1",
+    "mode": "coupled-2-16-1-ticks",
+    "steps": 758,
+    "seas": "e73217bff39af0fcdf2f7d40705da3e8c64f928e7655f9728d8a8af2522ac181",
+    "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+    "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2"
+   },
+   "input": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+   "support": "2c6771b0bac1bfed7952b06b68241fae53a2c76134f10a31e5dfa6d1cb0c0ef2",
+   "coordinates": "2264463997df669801d19f689033d65ea11dca83d6e355b45258c1a389fd7738",
+   "local": "b591df318d41a18d40d20c12d23d8e545d6ccd87ed9e9c828753c34bbb95bb5e",
+   "integralError": 5.6066262743570405e-15,
+   "climate": 2969,
+   "seas": 8,
+   "checks": [
+    {
+     "components": 11,
+     "largest": 21665,
+     "parentCells": 21677,
+     "traversable": 231908,
+     "mixedEdges": 464417
+    },
+    {
+     "components": 9,
+     "largest": 21617,
+     "parentCells": 21627,
+     "traversable": 253971,
+     "mixedEdges": 509237
+    },
+    {
+     "components": 9,
+     "largest": 21617,
+     "parentCells": 21627,
+     "traversable": 253971,
+     "mixedEdges": 509237
+    },
+    {
+     "components": 11,
+     "largest": 21665,
+     "parentCells": 21677,
+     "traversable": 231908,
+     "mixedEdges": 464417
+    }
+   ],
+   "regions": 2402,
+   "land": 7186,
+   "n": 758,
+   "areaM2": 15565932370.29383,
+   "positive": 21067,
+   "exposed": 17610,
+   "noDry": 87,
+   "noDemand": 328,
+   "noDroughtExposure": 488,
+   "overlap": 6252008,
+   "onlyInitialOrUnknown": 28272
+  },
+  "scope": {
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "mode": "coupled-2-16-1-ticks",
+   "pairs": {
+    "seed": 1168653571,
+    "sha": "71bead7939e90971d7331613dca6394adce8dbed9e2cc37da10eee2ab5241765",
+    "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+    "support": "2c6771b0bac1bfed7952b06b68241fae53a2c76134f10a31e5dfa6d1cb0c0ef2",
+    "pairs": 4757,
+    "land": 7186,
+    "crossingBasins": 1134,
+    "multiCells": 5594
+   },
+   "dry": {
+    "seed": 1168653571,
+    "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+    "support": "71bead7939e90971d7331613dca6394adce8dbed9e2cc37da10eee2ab5241765",
+    "sha": "97b3187163c90460c0a04bb82517bf83b256c4d89dc023fd33701072f34fbdc9",
+    "land": 7186,
+    "permanent": 6227,
+    "allClosed": 958,
+    "someOpen": 1,
+    "dryAmbiguous": 0,
+    "partlyWet": 2,
+    "anyTimeDry": 6229,
+    "lakeDeficit": 1773.8257876980392,
+    "lakePositive": 2036
+   }
+  },
+  "shores": {
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "version": "lab-synchronous-coast-1",
+   "sha": "bf54fcc0c3408c46049c8d0bad409ef914f2dde129e87b3697c4e58a55ca11ac",
+   "environment": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+   "observations": "90a2702e3a40e3b2aac7ac1a580739703138f0608348169f0144ee33b6d8d3f0",
+   "source": "af1a4511eebcfe81ff2be17cbda179d288e2ce34833dc3bf6d068125b91deaa1",
+   "mode": "coupled-2-16-1-ticks",
+   "n": 758,
+   "contacts": 189,
+   "landings": 20704,
+   "macro": 2588,
+   "groups": 40,
+   "rank": 51,
+   "edges": 180,
+   "checks": 9,
+   "geologicalLinks": 5,
+   "overlaps": "0b21897bcf5a86fdb46dbfeb41983d405ab82abcbbcacca3a8073153425e75ec",
+   "members": "577c64e6946a03ed43ac5f0658e08a820852481ac55dc5ddfee636ea9730d39d",
+   "geometry": "327ec0c4ba38b72c7805184e0abfba1cb8e8c5764b9fcd10551bf1502f2abf57",
+   "counts": {
+    "open": {
+     "steps": 53751920,
+     "ever": 20704,
+     "always": 14176,
+     "hours": 153171698.1530343
+    },
+    "otherBody": {
+     "steps": 53185424,
+     "ever": 20544,
+     "always": 13936,
+     "hours": 151557408.75989446
+    },
+    "otherMainland": {
+     "steps": 52942096,
+     "ever": 20464,
+     "always": 13856,
+     "hours": 150864020.26385227
+    },
+    "nearestGroup": {
+     "steps": 37782048,
+     "ever": 15200,
+     "always": 9432,
+     "hours": 107663883.48284961
+    },
+    "localGroup": {
+     "steps": 30298352,
+     "ever": 12384,
+     "always": 7384,
+     "hours": 86338311.76781003
+    },
+    "dryCore": {
+     "steps": 53751920,
+     "ever": 20704,
+     "always": 14176,
+     "hours": 153171698.1530343
+    },
+    "coreToCore": {
+     "steps": 53185424,
+     "ever": 20544,
+     "always": 13936,
+     "hours": 151557408.75989446
+    },
+    "toMainlandCore": {
+     "steps": 52942096,
+     "ever": 20464,
+     "always": 13856,
+     "hours": 150864020.26385227
+    },
+    "otherWithoutCore": {
+     "steps": 0,
+     "ever": 0,
+     "always": 0,
+     "hours": 0.0
+    },
+    "openWithoutOther": {
+     "steps": 566496,
+     "ever": 392,
+     "always": 160,
+     "hours": 1614289.3931398417
+    }
+   }
+  },
+  "front": {
+   "version": "lab-shoreline-length-1",
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "parent": "bf54fcc0c3408c46049c8d0bad409ef914f2dde129e87b3697c4e58a55ca11ac",
+   "n": 758,
+   "measure": "f66308e01e0a85b15e83c937fdcc9c09e7f67ea239130cd3c36176ea3deaa5c2",
+   "spatial": {
+    "fronts": 2588,
+    "sides": 20704,
+    "unique": 20704,
+    "km": 329778.9572186193,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 329778.50072709867,
+    "centreSumKm": 368344.9104867196,
+    "halfSegmentsKm": 329778.93547475623,
+    "maxChangeKm": 0.0001150638155458239
+   },
+   "mode": "coupled-2-16-1-ticks",
+   "sha": "6e4b51e325c92c8ec99f5dd948994ba95809d34c3497aa1d94b12feb4786b02c",
+   "summary": {
+    "open": {
+     "fraction": 0.859854703054542,
+     "byPairs": 0.8562696003066722,
+     "everKm": 329778.9572186192,
+     "wholeYearKm": 228315.4267496317,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8092031181087691,
+      0.8735450712539116,
+      0.8831255516015774,
+      0.8735450712539116
+     ],
+     "coastsEver": 189,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "otherBody": {
+     "fraction": 0.8502844676930261,
+     "byPairs": 0.8472453030630513,
+     "everKm": 327060.98623757384,
+     "wholeYearKm": 224297.80331194116,
+     "noneKm": 2717.9709810453933,
+     "quarters": [
+      0.7981571291419802,
+      0.8646168870811562,
+      0.8737469674678131,
+      0.8646168870811562
+     ],
+     "coastsEver": 184,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "otherMainland": {
+     "fraction": 0.8460025375832726,
+     "byPairs": 0.8433690811661698,
+     "everKm": 325653.3071965492,
+     "wholeYearKm": 222890.1242709165,
+     "noneKm": 4125.65002207004,
+     "quarters": [
+      0.7938885758877123,
+      0.8603215801159174,
+      0.8694784142135453,
+      0.8603215801159174
+     ],
+     "coastsEver": 179,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "nearestGroup": {
+     "fraction": 0.6124325771003807,
+     "byPairs": 0.6018690893223443,
+     "everKm": 245328.54391332358,
+     "wholeYearKm": 153776.1267110973,
+     "noneKm": 84450.41330529566,
+     "quarters": [
+      0.508843983080879,
+      0.6197557894455025,
+      0.7013747464296395,
+      0.6197557894455025
+     ],
+     "coastsEver": 172,
+     "anyOverstates": 33,
+     "peakExcess": 0.7991454622372933
+    },
+    "localGroup": {
+     "fraction": 0.4920900736267755,
+     "byPairs": 0.4826536011549143,
+     "everKm": 199447.00049984443,
+     "wholeYearKm": 121584.14020056435,
+     "noneKm": 130331.9567187748,
+     "quarters": [
+      0.40951219183888643,
+      0.49744329871717113,
+      0.5639615052338737,
+      0.49744329871717113
+     ],
+     "coastsEver": 110,
+     "anyOverstates": 18,
+     "peakExcess": 0.6398816652675967
+    },
+    "dryCore": {
+     "fraction": 0.859854703054542,
+     "byPairs": 0.8562696003066722,
+     "everKm": 329778.9572186192,
+     "wholeYearKm": 228315.4267496317,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8092031181087691,
+      0.8735450712539116,
+      0.8831255516015774,
+      0.8735450712539116
+     ],
+     "coastsEver": 189,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "coreToCore": {
+     "fraction": 0.8502844676930261,
+     "byPairs": 0.8472453030630513,
+     "everKm": 327060.98623757384,
+     "wholeYearKm": 224297.80331194116,
+     "noneKm": 2717.9709810453933,
+     "quarters": [
+      0.7981571291419802,
+      0.8646168870811562,
+      0.8737469674678131,
+      0.8646168870811562
+     ],
+     "coastsEver": 184,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    },
+    "toMainlandCore": {
+     "fraction": 0.8460025375832726,
+     "byPairs": 0.8433690811661698,
+     "everKm": 325653.3071965492,
+     "wholeYearKm": 222890.1242709165,
+     "noneKm": 4125.65002207004,
+     "quarters": [
+      0.7938885758877123,
+      0.8603215801159174,
+      0.8694784142135453,
+      0.8603215801159174
+     ],
+     "coastsEver": 179,
+     "anyOverstates": 45,
+     "peakExcess": 0.8171444983686874
+    }
+   }
+  },
+  "mouth": {
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "seed": 1168653571,
+   "steps": 758,
+   "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+   "input": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+   "coast": "bf54fcc0c3408c46049c8d0bad409ef914f2dde129e87b3697c4e58a55ca11ac",
+   "signature": "fe66bbb1d04d67c625a2a6a9f732a1c5935d6c65f6ac55cb1c5fb6e9005b1101",
+   "version": "lab-coastal-mouth-1",
+   "sha": "17a3f92bcd856e69e57cab228221333798e8d96f43807c5ccb20a2fb3ab496c8",
+   "basins": 1385,
+   "area": 2262,
+   "totalKg": 5.228776529558088e+16,
+   "warmKg": 5.2188305939166536e+16,
+   "renewedKg": 5.0569732515999976e+16,
+   "relative": 3.412807282066944e-16,
+   "mouths": 1516,
+   "destinations": 1289,
+   "sharedSeaCell": 216,
+   "sharedCatchment": 125,
+   "upstream": 410,
+   "sharedMax": 4,
+   "destMax": 4,
+   "linked": 185,
+   "flux": 1317,
+   "current": 1317,
+   "renewed": 1317,
+   "simultaneous": 1317,
+   "newCrossing": 1297,
+   "newCore": 1317,
+   "active": 3177273,
+   "open": 3177183,
+   "crossing": 3116591,
+   "shifted": 3023990,
+   "overstated": 7,
+   "shiftedCells": 586
+  },
+  "physics": {
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "seed": 1168653571,
+   "steps": 758,
+   "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+   "input": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+   "coast": "bf54fcc0c3408c46049c8d0bad409ef914f2dde129e87b3697c4e58a55ca11ac",
+   "front": "6e4b51e325c92c8ec99f5dd948994ba95809d34c3497aa1d94b12feb4786b02c",
+   "mouth": "17a3f92bcd856e69e57cab228221333798e8d96f43807c5ccb20a2fb3ab496c8",
+   "measure": "54f8b8ab503aa0ce9fc06944db31d2ade3a35a403319314fe2f7941cccc0ae40",
+   "version": "lab-spherical-approach-1",
+   "sha": "885c3e94719443056685f4c5b827224a40e502d25a53fcbd64ada409824edcc8",
+   "records": 189,
+   "pairs": 20704,
+   "ranges": {
+    "km": {
+     "min": 9.772991599618727,
+     "max": 26.66561671533055,
+     "mean": 17.716301599727334
+    },
+    "depthKm": {
+     "min": 1.6706666810166735e-18,
+     "max": 3.6118870778560295,
+     "mean": 2.2957535306748773
+    },
+    "groundKm": {
+     "min": 6.682666724066694e-18,
+     "max": 4.940360871232497,
+     "mean": 1.6897177072737377
+    },
+    "slope": {
+     "min": 7.637971168394702e-18,
+     "max": 0.7124068143286919,
+     "mean": 0.2696355319876789
+    },
+    "hazardRoughness": {
+     "min": 7.637971168394702e-18,
+     "max": 0.5802244478992135,
+     "mean": 0.25366015167715755
+    },
+    "enclosureScore": {
+     "min": 0.13432116824912307,
+     "max": 1.0,
+     "mean": 0.3781681723813195
+    },
+    "edgeExposure": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.6098452626428665
+    },
+    "shorelineComplexity": {
+     "min": 0.0,
+     "max": 0.9997186397307221,
+     "mean": 0.14766733064545506
+    },
+    "adjacentLandEdgeRatio": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.37459480503991627
+    },
+    "shorelineAdjacency": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.5638258471678442
+    },
+    "navigabilitySupport": {
+     "min": 0.4901055408970976,
+     "max": 1.0,
+     "mean": 0.8598547030545421
+    },
+    "open": {
+     "min": 0.4901055408970976,
+     "max": 1.0,
+     "mean": 0.8598547030545421
+    },
+    "otherBody": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.850284467693026
+    },
+    "toCore": {
+     "min": 0.4901055408970976,
+     "max": 1.0,
+     "mean": 0.8598547030545421
+    },
+    "coreTransfer": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.850284467693026
+    },
+    "meanTemperatureBias": {
+     "min": 0.35294117647058826,
+     "max": 1.0,
+     "mean": 0.7644093281893116
+    },
+    "meanHumidityBias": {
+     "min": 0.2959395565287136,
+     "max": 0.8392561726665296,
+     "mean": 0.612986279955682
+    },
+    "meanSeasonalityBias": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.39926106297831937
+    },
+    "bankWetness": {
+     "min": 0.24811451617123842,
+     "max": 0.839138036012972,
+     "mean": 0.6811274309108551
+    },
+    "bankCold": {
+     "min": 0.0009391426097181688,
+     "max": 1.0,
+     "mean": 0.45324651260855875
+    }
+   },
+   "belowHistoricalMask": {
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "seaEnclosed": 10
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+  "mode": "partition-2-16-1-ticks",
+  "trial": 2,
+  "access": {
+   "seed": 2027808484,
+   "mode": "partition-2-16-1-ticks",
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "clock": "713a0e6986568532b067bcee1fc4763d9be8b2dcd10202b2d17530b323827be9",
+   "fields": "0b8533cf53c97a92b3467b40d7061fc6a8b4c921744a4f39a3403d1fdd84d214",
+   "checks": {
+    "shortestPaths": {
+     "network": 1206,
+     "newPath": 1292
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 671,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 7379,
+     "ticks": 19809000,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3735,
+     "ticks": 14261773,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3414,
+     "ticks": 13466377,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 1885,
+     "ticks": 7023430,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 44,
+     "ticks": 3786522,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 6014,
+     "ticks": 18048295,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4923,
+      6652,
+      5158,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 3298,
+     "ticks": 13410337,
+     "everySeason": 3415
+    },
+    "newPath": {
+     "any": [
+      6489,
+      7381,
+      6906,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 6008,
+     "ticks": 17999734,
+     "everySeason": 6013
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 16,
+   "laterMovingWithoutProof": 35877
+  },
+  "environment": {
+   "seed": 2027808484,
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "version": "lab-spherical-environment-1",
+   "certificate": {
+    "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+    "access": "5c31bb20bf9874c03bb512899b8b19520a98cfac1c40a4534780c8488688b77d",
+    "seed": 2027808484,
+    "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+    "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+    "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+    "ledger": "713a0e6986568532b067bcee1fc4763d9be8b2dcd10202b2d17530b323827be9",
+    "source": "lab-marine-partition-1",
+    "mode": "partition-2-16-1-ticks",
+    "steps": 671,
+    "seas": "a9f3ea45d0dca2189980dcb526b097bdb6afff37d7e477bc41fcb06e2e398b4c",
+    "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+    "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+   },
+   "input": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+   "support": "f1d54f42ca059bb1e64e253911b63a5307769f780e0d4dfc8cfecc008fd35c92",
+   "coordinates": "64f6096941cf04f2aaf5f8213e407aa9f6f21abf5c9c14269337e6f4c60ff495",
+   "local": "98aa8c9cbfdceb9c77f2dc9c01c6fd0f3848de8dfbeb0ccdae701ac21a32e8af",
+   "integralError": 7.466249840604178e-15,
+   "climate": 3653,
+   "seas": 89,
+   "checks": [
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    }
+   ],
+   "regions": 2768,
+   "land": 8454,
+   "n": 671,
+   "areaM2": 15565932370.29383,
+   "positive": 25850,
+   "exposed": 22035,
+   "noDry": 96,
+   "noDemand": 238,
+   "noDroughtExposure": 381,
+   "overlap": 6202479,
+   "onlyInitialOrUnknown": 30485
+  },
+  "scope": {
+   "seed": 2027808484,
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "mode": "partition-2-16-1-ticks",
+   "pairs": {
+    "seed": 2027808484,
+    "sha": "7084133c1b91a422afda9191260037cf337a1b281ea043ced3417d6deb576f03",
+    "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+    "support": "f1d54f42ca059bb1e64e253911b63a5307769f780e0d4dfc8cfecc008fd35c92",
+    "pairs": 5792,
+    "land": 8454,
+    "crossingBasins": 1396,
+    "multiCells": 6767
+   },
+   "dry": {
+    "seed": 2027808484,
+    "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+    "support": "7084133c1b91a422afda9191260037cf337a1b281ea043ced3417d6deb576f03",
+    "sha": "74219a35d402ce95f9c3237bbc9f19f461199b899c6220e95c3b2bca802a16a2",
+    "land": 8454,
+    "permanent": 7379,
+    "allClosed": 1073,
+    "someOpen": 2,
+    "dryAmbiguous": 0,
+    "partlyWet": 2,
+    "anyTimeDry": 7381,
+    "lakeDeficit": 1865.2264791728167,
+    "lakePositive": 2173
+   }
+  },
+  "shores": {
+   "seed": 2027808484,
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "version": "lab-synchronous-coast-1",
+   "sha": "cfc5794c7be84fa07e31145d6d183100382bcf7b176f8d0e059242a6fd04584a",
+   "environment": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+   "observations": "b4616e382a2a74e3197a92b233fa896965ccf312102c263610c8a02ae18ccbe8",
+   "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+   "mode": "partition-2-16-1-ticks",
+   "n": 671,
+   "contacts": 182,
+   "landings": 23263,
+   "macro": 2907,
+   "groups": 19,
+   "rank": 25,
+   "edges": 92,
+   "checks": 9,
+   "geologicalLinks": 0,
+   "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+   "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+   "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+   "counts": {
+    "open": {
+     "steps": 52773109,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880648.94187778
+    },
+    "otherBody": {
+     "steps": 45679341,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045270.58122206
+    },
+    "otherMainland": {
+     "steps": 44552571,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143418112.3099851
+    },
+    "nearestGroup": {
+     "steps": 33095885,
+     "ever": 14143,
+     "always": 10120,
+     "hours": 106538169.2995529
+    },
+    "localGroup": {
+     "steps": 29802733,
+     "ever": 12783,
+     "always": 9064,
+     "hours": 95937262.71236959
+    },
+    "dryCore": {
+     "steps": 52773109,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880648.94187778
+    },
+    "coreToCore": {
+     "steps": 45679341,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045270.58122206
+    },
+    "toMainlandCore": {
+     "steps": 44552571,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143418112.3099851
+    },
+    "otherWithoutCore": {
+     "steps": 0,
+     "ever": 0,
+     "always": 0,
+     "hours": 0.0
+    },
+    "openWithoutOther": {
+     "steps": 7093768,
+     "ever": 4000,
+     "always": 2192,
+     "hours": 22835378.360655736
+    }
+   }
+  },
+  "front": {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "parent": "cfc5794c7be84fa07e31145d6d183100382bcf7b176f8d0e059242a6fd04584a",
+   "n": 671,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "partition-2-16-1-ticks",
+   "sha": "64bed71404e09738ae2084f8685649c01d84981136f1d59e9fb931e616930974",
+   "summary": {
+    "open": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348489961850685,
+     "byPairs": 0.5300608963544124,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433486423106626,
+      0.5051463442184626,
+      0.5433486423106626
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.4822405112176792,
+     "byPairs": 0.4773180523134894,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.4898593506024192,
+      0.4537672605708891,
+      0.4898593506024192
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  "mouth": {
+   "mode": "partition-2-16-1-ticks",
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "seed": 2027808484,
+   "steps": 671,
+   "clock": "19d62414fe48a8a0c6acb83ae69e8912509bb90f15449de9a96e08e938319f97",
+   "input": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+   "coast": "cfc5794c7be84fa07e31145d6d183100382bcf7b176f8d0e059242a6fd04584a",
+   "signature": "e8c3bc94e870f498c59e5d577f55cd0fe1ca0e6e1d8e795736153330a3708085",
+   "version": "lab-coastal-mouth-1",
+   "sha": "d7a2dfdaa2862ecb486270243aff5e9cd7bb8624d916fbe7cd48c9c800d9b808",
+   "basins": 1663,
+   "area": 3111,
+   "totalKg": 8.177973559126363e+16,
+   "warmKg": 8.1674199174668e+16,
+   "renewedKg": 7.920100743184952e+16,
+   "relative": 4.160036550604953e-16,
+   "mouths": 1897,
+   "destinations": 1452,
+   "sharedSeaCell": 336,
+   "sharedCatchment": 195,
+   "upstream": 643,
+   "sharedMax": 4,
+   "destMax": 4,
+   "linked": 167,
+   "flux": 1750,
+   "current": 1750,
+   "renewed": 1750,
+   "simultaneous": 1750,
+   "newCrossing": 1470,
+   "newCore": 1750,
+   "active": 3626960,
+   "open": 3626939,
+   "crossing": 3022301,
+   "shifted": 3370605,
+   "overstated": 3,
+   "shiftedCells": 998
+  },
+  "physics": {
+   "mode": "partition-2-16-1-ticks",
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "seed": 2027808484,
+   "steps": 671,
+   "clock": "19d62414fe48a8a0c6acb83ae69e8912509bb90f15449de9a96e08e938319f97",
+   "input": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+   "coast": "cfc5794c7be84fa07e31145d6d183100382bcf7b176f8d0e059242a6fd04584a",
+   "front": "64bed71404e09738ae2084f8685649c01d84981136f1d59e9fb931e616930974",
+   "mouth": "d7a2dfdaa2862ecb486270243aff5e9cd7bb8624d916fbe7cd48c9c800d9b808",
+   "measure": "89d9fe5346a0820e04e7484087ed719bf00d091449475a5beb2c369651fdcabc",
+   "version": "lab-spherical-approach-1",
+   "sha": "1bda6b479836d443a17dba6487b6e31e36b326fe4a2ef3fcc411d32146a81754",
+   "records": 182,
+   "pairs": 23263,
+   "ranges": {
+    "km": {
+     "min": 9.772991599618477,
+     "max": 26.66561671533055,
+     "mean": 17.600033068998677
+    },
+    "depthKm": {
+     "min": 8.353333405083368e-18,
+     "max": 4.134870522138833,
+     "mean": 2.577099727223693
+    },
+    "groundKm": {
+     "min": 1.6706666810166735e-18,
+     "max": 4.728532033701116,
+     "mean": 1.624656393496487
+    },
+    "slope": {
+     "min": 2.969600014818091e-17,
+     "max": 0.812911229864239,
+     "mean": 0.28690970614542793
+    },
+    "hazardRoughness": {
+     "min": 2.969600014818091e-17,
+     "max": 0.6307848147868663,
+     "mean": 0.26888492356339655
+    },
+    "enclosureScore": {
+     "min": 0.13572851798953361,
+     "max": 1.0,
+     "mean": 0.46723407197194944
+    },
+    "edgeExposure": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.49887543509680116
+    },
+    "shorelineComplexity": {
+     "min": 0.0,
+     "max": 0.999046943821806,
+     "mean": 0.2584144196561279
+    },
+    "adjacentLandEdgeRatio": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.46890332858116257
+    },
+    "shorelineAdjacency": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.4522104345191045
+    },
+    "navigabilitySupport": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "open": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "otherBody": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318238041937769
+    },
+    "toCore": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "coreTransfer": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318238041937769
+    },
+    "meanTemperatureBias": {
+     "min": 0.35294117647058826,
+     "max": 1.0,
+     "mean": 0.7353066638470349
+    },
+    "meanHumidityBias": {
+     "min": 0.3101702044298349,
+     "max": 0.8367940331781967,
+     "mean": 0.6523799682549216
+    },
+    "meanSeasonalityBias": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.45176716337163864
+    },
+    "bankWetness": {
+     "min": 0.3169331878535446,
+     "max": 0.8390298012280692,
+     "mean": 0.6885106177849318
+    },
+    "bankCold": {
+     "min": 0.0019102373983648224,
+     "max": 1.0,
+     "mean": 0.477287204911474
+    }
+   },
+   "belowHistoricalMask": {
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "seaEnclosed": 107
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+  "mode": "contact-2-16-1-ticks",
+  "trial": 3,
+  "access": {
+   "seed": 2027808484,
+   "mode": "contact-2-16-1-ticks",
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "clock": "599ce2f5d6068cef2a153062a88183e34a18ed57fd537aa549012ef6b8afcbbb",
+   "fields": "90056450f3d8f67ae78eb435fc8cb6fcf2197b4d3397e741cecccd6462f3a24e",
+   "checks": {
+    "shortestPaths": {
+     "network": 1206,
+     "newPath": 1294
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 671,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 7379,
+     "ticks": 19808974,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3735,
+     "ticks": 14261747,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 3414,
+     "ticks": 13466351,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 1885,
+     "ticks": 7023490,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 44,
+     "ticks": 3786522,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 671,
+     "fullObserved": 6014,
+     "ticks": 18048269,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4923,
+      6649,
+      5159,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 3299,
+     "ticks": 13411624,
+     "everySeason": 3415
+    },
+    "newPath": {
+     "any": [
+      6489,
+      7381,
+      6906,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 670,
+     "fullObserved": 6006,
+     "ticks": 17998717,
+     "everySeason": 6013
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 18,
+   "laterMovingWithoutProof": 34564
+  },
+  "environment": {
+   "seed": 2027808484,
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "version": "lab-spherical-environment-1",
+   "certificate": {
+    "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+    "access": "305912e6975d223d0a170b979e861fdbdec820b2815a724823416817743f550d",
+    "seed": 2027808484,
+    "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+    "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+    "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+    "ledger": "599ce2f5d6068cef2a153062a88183e34a18ed57fd537aa549012ef6b8afcbbb",
+    "source": "lab-marine-partition-1",
+    "mode": "contact-2-16-1-ticks",
+    "steps": 671,
+    "seas": "a9f3ea45d0dca2189980dcb526b097bdb6afff37d7e477bc41fcb06e2e398b4c",
+    "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+    "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+   },
+   "input": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+   "support": "91a64911fd72bec6898656597116108d41f1b478cbf577ff1c51990521541b04",
+   "coordinates": "933706c90ebbacdf2298b71ba4cd6b86c50af55614fa906da2a9525bf513840e",
+   "local": "cebe3eb5f47641f637e1fc17ab51d2780405e70099d5f257ceade3de9232d7db",
+   "integralError": 6.744604874597826e-15,
+   "climate": 3661,
+   "seas": 89,
+   "checks": [
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    }
+   ],
+   "regions": 2768,
+   "land": 8454,
+   "n": 671,
+   "areaM2": 15565932370.29383,
+   "positive": 25848,
+   "exposed": 22034,
+   "noDry": 96,
+   "noDemand": 238,
+   "noDroughtExposure": 381,
+   "overlap": 6203298,
+   "onlyInitialOrUnknown": 29931
+  },
+  "scope": {
+   "seed": 2027808484,
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "mode": "contact-2-16-1-ticks",
+   "pairs": {
+    "seed": 2027808484,
+    "sha": "a71ecd6970f57fa8ef7cecfd0074e09236e17e2e4f573f753a22ae8e62dde5a7",
+    "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+    "support": "91a64911fd72bec6898656597116108d41f1b478cbf577ff1c51990521541b04",
+    "pairs": 5803,
+    "land": 8454,
+    "crossingBasins": 1396,
+    "multiCells": 6766
+   },
+   "dry": {
+    "seed": 2027808484,
+    "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+    "support": "a71ecd6970f57fa8ef7cecfd0074e09236e17e2e4f573f753a22ae8e62dde5a7",
+    "sha": "5e2e1a55fa8cced8e10eb74222f5759c4890256ba141fd136770fbae2050f7b1",
+    "land": 8454,
+    "permanent": 7379,
+    "allClosed": 1073,
+    "someOpen": 2,
+    "dryAmbiguous": 0,
+    "partlyWet": 2,
+    "anyTimeDry": 7381,
+    "lakeDeficit": 1857.094851604989,
+    "lakePositive": 2166
+   }
+  },
+  "shores": {
+   "seed": 2027808484,
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "version": "lab-synchronous-coast-1",
+   "sha": "658eeab32743c40b2df974754f830579ee00d7403bd9735d839b2d953c2dd0df",
+   "environment": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+   "observations": "b4616e382a2a74e3197a92b233fa896965ccf312102c263610c8a02ae18ccbe8",
+   "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+   "mode": "contact-2-16-1-ticks",
+   "n": 671,
+   "contacts": 182,
+   "landings": 23263,
+   "macro": 2907,
+   "groups": 19,
+   "rank": 25,
+   "edges": 92,
+   "checks": 9,
+   "geologicalLinks": 0,
+   "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+   "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+   "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+   "counts": {
+    "open": {
+     "steps": 52773109,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880648.94187778
+    },
+    "otherBody": {
+     "steps": 45679341,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045270.58122206
+    },
+    "otherMainland": {
+     "steps": 44552571,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143418112.3099851
+    },
+    "nearestGroup": {
+     "steps": 33095885,
+     "ever": 14143,
+     "always": 10120,
+     "hours": 106538169.2995529
+    },
+    "localGroup": {
+     "steps": 29802733,
+     "ever": 12783,
+     "always": 9064,
+     "hours": 95937262.71236959
+    },
+    "dryCore": {
+     "steps": 52773109,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880648.94187778
+    },
+    "coreToCore": {
+     "steps": 45679341,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045270.58122206
+    },
+    "toMainlandCore": {
+     "steps": 44552571,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143418112.3099851
+    },
+    "otherWithoutCore": {
+     "steps": 0,
+     "ever": 0,
+     "always": 0,
+     "hours": 0.0
+    },
+    "openWithoutOther": {
+     "steps": 7093768,
+     "ever": 4000,
+     "always": 2192,
+     "hours": 22835378.360655736
+    }
+   }
+  },
+  "front": {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "parent": "658eeab32743c40b2df974754f830579ee00d7403bd9735d839b2d953c2dd0df",
+   "n": 671,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "contact-2-16-1-ticks",
+   "sha": "c7aef82fa4458c602903b38584cd98487050e2768fc7cb5bb6492764e76e9f0e",
+   "summary": {
+    "open": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348489961850685,
+     "byPairs": 0.5300608963544124,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433486423106626,
+      0.5051463442184626,
+      0.5433486423106626
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.4822405112176792,
+     "byPairs": 0.4773180523134894,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.4898593506024192,
+      0.4537672605708891,
+      0.4898593506024192
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501343916589997,
+     "byPairs": 0.8452096524975571,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647977889161804,
+      0.8556591766535795,
+      0.8647977889161804
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318238041937769,
+     "byPairs": 0.7315964638908693,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.745841108084043,
+      0.7346406502375619,
+      0.745841108084043
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.712835574744473,
+     "byPairs": 0.7135502108239015,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.726567170924637,
+      0.71661583993043,
+      0.726567170924637
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  "mouth": {
+   "mode": "contact-2-16-1-ticks",
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "seed": 2027808484,
+   "steps": 671,
+   "clock": "74b2e2afe621d0fc678cc3ba3501b6a8483c96b4016b2bbb3575d114d4791cd4",
+   "input": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+   "coast": "658eeab32743c40b2df974754f830579ee00d7403bd9735d839b2d953c2dd0df",
+   "signature": "e8c3bc94e870f498c59e5d577f55cd0fe1ca0e6e1d8e795736153330a3708085",
+   "version": "lab-coastal-mouth-1",
+   "sha": "63ddc6bf6762a32bb491623b635c90cc8b454291d1d7e8ea9b4abc83432e75a3",
+   "basins": 1663,
+   "area": 3111,
+   "totalKg": 7.957296568600058e+16,
+   "warmKg": 7.946833956955222e+16,
+   "renewedKg": 7.707594165895272e+16,
+   "relative": 3.862969372658168e-16,
+   "mouths": 1897,
+   "destinations": 1452,
+   "sharedSeaCell": 336,
+   "sharedCatchment": 195,
+   "upstream": 643,
+   "sharedMax": 4,
+   "destMax": 4,
+   "linked": 167,
+   "flux": 1750,
+   "current": 1750,
+   "renewed": 1750,
+   "simultaneous": 1750,
+   "newCrossing": 1470,
+   "newCore": 1750,
+   "active": 3627593,
+   "open": 3627572,
+   "crossing": 3022317,
+   "shifted": 3371712,
+   "overstated": 3,
+   "shiftedCells": 993
+  },
+  "physics": {
+   "mode": "contact-2-16-1-ticks",
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "seed": 2027808484,
+   "steps": 671,
+   "clock": "74b2e2afe621d0fc678cc3ba3501b6a8483c96b4016b2bbb3575d114d4791cd4",
+   "input": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+   "coast": "658eeab32743c40b2df974754f830579ee00d7403bd9735d839b2d953c2dd0df",
+   "front": "c7aef82fa4458c602903b38584cd98487050e2768fc7cb5bb6492764e76e9f0e",
+   "mouth": "63ddc6bf6762a32bb491623b635c90cc8b454291d1d7e8ea9b4abc83432e75a3",
+   "measure": "0d421872bc2e86510a7a3253367e6df5fa9810b4777fbc5d5500eb144af46d6b",
+   "version": "lab-spherical-approach-1",
+   "sha": "fb8e18a47bb8e513f0c46ad72ae43ead2d6543d28052df836e5e87c770f43664",
+   "records": 182,
+   "pairs": 23263,
+   "ranges": {
+    "km": {
+     "min": 9.772991599618477,
+     "max": 26.66561671533055,
+     "mean": 17.600033068998677
+    },
+    "depthKm": {
+     "min": 8.353333405083368e-18,
+     "max": 4.134870522138833,
+     "mean": 2.577099727223693
+    },
+    "groundKm": {
+     "min": 1.6706666810166735e-18,
+     "max": 4.728532033701116,
+     "mean": 1.624656393496487
+    },
+    "slope": {
+     "min": 2.969600014818091e-17,
+     "max": 0.812911229864239,
+     "mean": 0.28690970614542793
+    },
+    "hazardRoughness": {
+     "min": 2.969600014818091e-17,
+     "max": 0.6307848147868663,
+     "mean": 0.26888492356339655
+    },
+    "enclosureScore": {
+     "min": 0.13572851798953361,
+     "max": 1.0,
+     "mean": 0.46723407197194944
+    },
+    "edgeExposure": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.49887543509680116
+    },
+    "shorelineComplexity": {
+     "min": 0.0,
+     "max": 0.999046943821806,
+     "mean": 0.2584144196561279
+    },
+    "adjacentLandEdgeRatio": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.46890332858116257
+    },
+    "shorelineAdjacency": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.4522104345191045
+    },
+    "navigabilitySupport": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "open": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "otherBody": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318238041937769
+    },
+    "toCore": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501343916590001
+    },
+    "coreTransfer": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318238041937769
+    },
+    "meanTemperatureBias": {
+     "min": 0.35294117647058826,
+     "max": 1.0,
+     "mean": 0.7353066638470349
+    },
+    "meanHumidityBias": {
+     "min": 0.3130332978770803,
+     "max": 0.8374838844961524,
+     "mean": 0.6520143303367014
+    },
+    "meanSeasonalityBias": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.45176716337163864
+    },
+    "bankWetness": {
+     "min": 0.3275810383347333,
+     "max": 0.8390298012280692,
+     "mean": 0.6929164955667094
+    },
+    "bankCold": {
+     "min": 0.0019102373983648224,
+     "max": 1.0,
+     "mean": 0.477287204911474
+    }
+   },
+   "belowHistoricalMask": {
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "seaEnclosed": 107
+  }
+ },
+ {
+  "seed": 2027808484,
+  "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+  "mode": "coupled-2-16-2-ticks",
+  "trial": 4,
+  "access": {
+   "seed": 2027808484,
+   "mode": "coupled-2-16-2-ticks",
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "clock": "9c49b7716987e3951f8095cbbb2bbad19afef94bf30dc3a7ca14a6e403f7ceab",
+   "fields": "b9b07eab9d15f6c023dbd94ee8dd1106a6554349c26ca0a449284f3cd9d10a84",
+   "checks": {
+    "shortestPaths": {
+     "network": 2132,
+     "newPath": 2169
+    },
+    "reference": 24,
+    "maxErrorKm": 0.0
+   },
+   "subnormal": 0,
+   "n": 1342,
+   "totalLand": 8454,
+   "version": "lab-synchronous-water-1",
+   "counts": {
+    "dry": {
+     "any": [
+      7381,
+      7381,
+      7381,
+      7380
+     ],
+     "perennial": 7379,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 7379,
+     "ticks": 39618210,
+     "everySeason": 7380
+    },
+    "local": {
+     "any": [
+      5174,
+      6908,
+      5470,
+      6907
+     ],
+     "perennial": 3735,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 3735,
+     "ticks": 28523686,
+     "everySeason": 3736
+    },
+    "movement": {
+     "any": [
+      4923,
+      6667,
+      5159,
+      6666
+     ],
+     "perennial": 3414,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 3414,
+     "ticks": 26932929,
+     "everySeason": 3415
+    },
+    "direct": {
+     "any": [
+      2515,
+      3321,
+      2693,
+      3324
+     ],
+     "perennial": 1885,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 1885,
+     "ticks": 14046432,
+     "everySeason": 1886
+    },
+    "near": {
+     "any": [
+      1316,
+      3612,
+      1437,
+      3611
+     ],
+     "perennial": 44,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 44,
+     "ticks": 7573322,
+     "everySeason": 44
+    },
+    "network": {
+     "any": [
+      6490,
+      7381,
+      6907,
+      7380
+     ],
+     "perennial": 6014,
+     "observableStepsPerSeason": 1342,
+     "fullObserved": 6014,
+     "ticks": 36097008,
+     "everySeason": 6015
+    },
+    "newLocal": {
+     "any": [
+      4923,
+      6667,
+      5158,
+      6666
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 1341,
+     "fullObserved": 3369,
+     "ticks": 26883658,
+     "everySeason": 3415
+    },
+    "newPath": {
+     "any": [
+      6489,
+      7381,
+      6906,
+      7380
+     ],
+     "perennial": null,
+     "observableStepsPerSeason": 1341,
+     "fullObserved": 6008,
+     "ticks": 36025406,
+     "everySeason": 6013
+    }
+   },
+   "initialMoving": 20163,
+   "windowsOnlyInitial": 0,
+   "testedPositiveWithoutProof": 1,
+   "laterMovingWithoutProof": 29108
+  },
+  "environment": {
+   "seed": 2027808484,
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "version": "lab-spherical-environment-1",
+   "certificate": {
+    "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+    "access": "a3a15343dfec6ed79ed6c5074bc37a51ed40266afd4e3f58fb6aa8e88d10d39e",
+    "seed": 2027808484,
+    "ground": "852d37ef077ed6cb757351d49d4a09fd2cbaf54614206fcb4433b7aa3901c29e",
+    "kinship": "dbf1ba37c6d709149464dbbd75a064c48a30196a56674bd1694f105c406b63ce",
+    "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+    "ledger": "9c49b7716987e3951f8095cbbb2bbad19afef94bf30dc3a7ca14a6e403f7ceab",
+    "source": "lab-marine-partition-1",
+    "mode": "coupled-2-16-2-ticks",
+    "steps": 1342,
+    "seas": "6296f6aa58d8f8e181dfc7e70d3c4e767766dc07b40027b72145bdc9cd18bd06",
+    "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+    "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c"
+   },
+   "input": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+   "support": "37633e747ca0d97a304f047626821618d325a32e1d4ce8440bfc715a68c16732",
+   "coordinates": "2c27f1c36303c72a07ca56baa416a77b46efa79b9d3bfb3014a6f4a60c0dfc43",
+   "local": "697d0bd59255b56412159bf42a222ff3fac92677b5bb37b5839684d41810807f",
+   "integralError": 7.077671781985373e-15,
+   "climate": 3746,
+   "seas": 89,
+   "checks": [
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20164,
+     "parentCells": 20313,
+     "traversable": 226008,
+     "mixedEdges": 450346
+    },
+    {
+     "components": 84,
+     "largest": 20701,
+     "parentCells": 20806,
+     "traversable": 218248,
+     "mixedEdges": 435223
+    }
+   ],
+   "regions": 2768,
+   "land": 8454,
+   "n": 1342,
+   "areaM2": 15565932370.29383,
+   "positive": 25950,
+   "exposed": 22131,
+   "noDry": 96,
+   "noDemand": 231,
+   "noDroughtExposure": 373,
+   "overlap": 12434474,
+   "onlyInitialOrUnknown": 28070
+  },
+  "scope": {
+   "seed": 2027808484,
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "mode": "coupled-2-16-2-ticks",
+   "pairs": {
+    "seed": 2027808484,
+    "sha": "1b3ec6b701d80ccf74ad38343b8ce59e9ab488c35c0a32b0f00e2d89d5a80cb3",
+    "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+    "support": "37633e747ca0d97a304f047626821618d325a32e1d4ce8440bfc715a68c16732",
+    "pairs": 5791,
+    "land": 8454,
+    "crossingBasins": 1397,
+    "multiCells": 6764
+   },
+   "dry": {
+    "seed": 2027808484,
+    "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+    "support": "1b3ec6b701d80ccf74ad38343b8ce59e9ab488c35c0a32b0f00e2d89d5a80cb3",
+    "sha": "678d7b575026eabbc86585a21863014fde06ae67c54a58f88fba9bdaf40b3c3b",
+    "land": 8454,
+    "permanent": 7379,
+    "allClosed": 1073,
+    "someOpen": 2,
+    "dryAmbiguous": 0,
+    "partlyWet": 2,
+    "anyTimeDry": 7381,
+    "lakeDeficit": 1917.6796310020363,
+    "lakePositive": 2227
+   }
+  },
+  "shores": {
+   "seed": 2027808484,
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "version": "lab-synchronous-coast-1",
+   "sha": "d53bf533f1173e67fc7578762be9403e645b25aee5396199ccd074d8aaaca248",
+   "environment": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+   "observations": "d2f44b68e9322962da01e9affc7e820bd4026bc3c377268b746c544829fb1808",
+   "source": "1ed21e0d451a865f6661bec401bf1d6308bc2ecaff34ac4ab6ff5e4a6f870d16",
+   "mode": "coupled-2-16-2-ticks",
+   "n": 1342,
+   "contacts": 182,
+   "landings": 23263,
+   "macro": 2907,
+   "groups": 19,
+   "rank": 25,
+   "edges": 92,
+   "checks": 9,
+   "geologicalLinks": 0,
+   "overlaps": "57bcfdf7e9f5f8401250764eb8d3bbf95c58589ca5109b2d1fd0d9705336a74d",
+   "members": "0bc0ce992ead7b7472cbc7e58d07a047f81369e3adae15dc4894cda9ef52392a",
+   "geometry": "ca1b0e62ef8d8b431906f61aafaea9f2c5b4837fa9d4ae713efc42d8ee4f8a1e",
+   "counts": {
+    "open": {
+     "steps": 105545962,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880236.90014902
+    },
+    "otherBody": {
+     "steps": 91358570,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045090.31296572
+    },
+    "otherMainland": {
+     "steps": 89104294,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143416747.42175856
+    },
+    "nearestGroup": {
+     "steps": 66191850,
+     "ever": 14143,
+     "always": 10120,
+     "hours": 106538298.06259315
+    },
+    "localGroup": {
+     "steps": 59605418,
+     "ever": 12783,
+     "always": 9064,
+     "hours": 95937185.45454545
+    },
+    "dryCore": {
+     "steps": 105545962,
+     "ever": 23263,
+     "always": 15376,
+     "hours": 169880236.90014902
+    },
+    "coreToCore": {
+     "steps": 91358570,
+     "ever": 20495,
+     "always": 12888,
+     "hours": 147045090.31296572
+    },
+    "toMainlandCore": {
+     "steps": 89104294,
+     "ever": 20095,
+     "always": 12464,
+     "hours": 143416747.42175856
+    },
+    "otherWithoutCore": {
+     "steps": 0,
+     "ever": 0,
+     "always": 0,
+     "hours": 0.0
+    },
+    "openWithoutOther": {
+     "steps": 14187392,
+     "ever": 4000,
+     "always": 2192,
+     "hours": 22835146.587183308
+    }
+   }
+  },
+  "front": {
+   "version": "lab-shoreline-length-1",
+   "seed": 2027808484,
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "parent": "d53bf533f1173e67fc7578762be9403e645b25aee5396199ccd074d8aaaca248",
+   "n": 1342,
+   "measure": "00eb44236c82d987e61daa85370ddace17e4b549c8069503f77fd101340e51a8",
+   "spatial": {
+    "fronts": 2908,
+    "sides": 23264,
+    "unique": 23263,
+    "km": 370201.6577558507,
+    "errorKm": 1.1368683772161603e-13,
+    "seams": 224,
+    "parentKm": 370201.37676804577,
+    "centreSumKm": 412391.5795119278,
+    "halfSegmentsKm": 370201.6443752449,
+    "maxChangeKm": 6.447440001444704e-05
+   },
+   "mode": "coupled-2-16-2-ticks",
+   "sha": "e47e750a48dcee8db53a8fcafa5f0e1f06a2a3eafe0701d5cd1b1e283c1561c9",
+   "summary": {
+    "open": {
+     "fraction": 0.8501324918538008,
+     "byPairs": 0.8452076024603778,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647939893057822,
+      0.8556591766535795,
+      0.8647939893057822
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherBody": {
+     "fraction": 0.7318230110081603,
+     "byPairs": 0.7315955669996034,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.74583952171281,
+      0.7346406502375619,
+      0.74583952171281
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "otherMainland": {
+     "fraction": 0.7128286481083876,
+     "byPairs": 0.7135434200757451,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.7265533176524664,
+      0.71661583993043,
+      0.7265533176524664
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    },
+    "nearestGroup": {
+     "fraction": 0.5348496776557541,
+     "byPairs": 0.530061536991031,
+     "everKm": 225585.7893454605,
+     "wholeYearKm": 164125.01455600324,
+     "noneKm": 144615.8684103902,
+     "quarters": [
+      0.5475523559004858,
+      0.5433500052520337,
+      0.5051463442184626,
+      0.5433500052520337
+     ],
+     "coastsEver": 92,
+     "anyOverstates": 21,
+     "peakExcess": 0.7128772338844076
+    },
+    "localGroup": {
+     "fraction": 0.48224024715342373,
+     "byPairs": 0.4773176679315182,
+     "everKm": 203841.7660774207,
+     "wholeYearKm": 147569.69336139402,
+     "noneKm": 166359.89167843,
+     "quarters": [
+      0.4954760830949893,
+      0.48985882247390833,
+      0.4537672605708891,
+      0.48985882247390833
+     ],
+     "coastsEver": 70,
+     "anyOverstates": 13,
+     "peakExcess": 0.7128772338844076
+    },
+    "dryCore": {
+     "fraction": 0.8501324918538008,
+     "byPairs": 0.8452076024603778,
+     "everKm": 370201.6577558507,
+     "wholeYearKm": 248383.83651311474,
+     "noneKm": 0.0,
+     "quarters": [
+      0.8152828121500598,
+      0.8647939893057822,
+      0.8556591766535795,
+      0.8647939893057822
+     ],
+     "coastsEver": 182,
+     "anyOverstates": 29,
+     "peakExcess": 0.7128772338844076
+    },
+    "coreToCore": {
+     "fraction": 0.7318230110081603,
+     "byPairs": 0.7315955669996034,
+     "everKm": 324375.70967799687,
+     "wholeYearKm": 207090.60304257387,
+     "noneKm": 45825.94807785383,
+     "quarters": [
+      0.7009723503694605,
+      0.74583952171281,
+      0.7346406502375619,
+      0.74583952171281
+     ],
+     "coastsEver": 101,
+     "anyOverstates": 26,
+     "peakExcess": 0.7128772338844076
+    },
+    "toMainlandCore": {
+     "fraction": 0.7128286481083876,
+     "byPairs": 0.7135434200757451,
+     "everKm": 317702.8950215619,
+     "wholeYearKm": 199916.00859487418,
+     "noneKm": 52498.762734288815,
+     "quarters": [
+      0.6815921171981889,
+      0.7265533176524664,
+      0.71661583993043,
+      0.7265533176524664
+     ],
+     "coastsEver": 75,
+     "anyOverstates": 27,
+     "peakExcess": 0.683620375894215
+    }
+   }
+  },
+  "mouth": {
+   "mode": "coupled-2-16-2-ticks",
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "seed": 2027808484,
+   "steps": 1342,
+   "clock": "1fb0376a2386e839669f8b38245304120f40731adba5f3ee6b2c6be6a7afa02e",
+   "input": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+   "coast": "d53bf533f1173e67fc7578762be9403e645b25aee5396199ccd074d8aaaca248",
+   "signature": "e8c3bc94e870f498c59e5d577f55cd0fe1ca0e6e1d8e795736153330a3708085",
+   "version": "lab-coastal-mouth-1",
+   "sha": "963b8127bcd9fd061484f3dc12d827ecad13a9fb0d8d7696bcc17e246132b25f",
+   "basins": 1663,
+   "area": 3111,
+   "totalKg": 5.785122012490346e+16,
+   "warmKg": 5.775709912423322e+16,
+   "renewedKg": 5.608012406442499e+16,
+   "relative": 3.817335977917921e-16,
+   "mouths": 1897,
+   "destinations": 1452,
+   "sharedSeaCell": 336,
+   "sharedCatchment": 195,
+   "upstream": 643,
+   "sharedMax": 4,
+   "destMax": 4,
+   "linked": 167,
+   "flux": 1750,
+   "current": 1750,
+   "renewed": 1750,
+   "simultaneous": 1750,
+   "newCrossing": 1470,
+   "newCore": 1750,
+   "active": 7272097,
+   "open": 7272052,
+   "crossing": 6060398,
+   "shifted": 6755328,
+   "overstated": 3,
+   "shiftedCells": 1000
+  },
+  "physics": {
+   "mode": "coupled-2-16-2-ticks",
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "seed": 2027808484,
+   "steps": 1342,
+   "clock": "1fb0376a2386e839669f8b38245304120f40731adba5f3ee6b2c6be6a7afa02e",
+   "input": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+   "coast": "d53bf533f1173e67fc7578762be9403e645b25aee5396199ccd074d8aaaca248",
+   "front": "e47e750a48dcee8db53a8fcafa5f0e1f06a2a3eafe0701d5cd1b1e283c1561c9",
+   "mouth": "963b8127bcd9fd061484f3dc12d827ecad13a9fb0d8d7696bcc17e246132b25f",
+   "measure": "f7bf433d166d879c59276b3f6f292bec70e2d6957e101f6a0b7121fbb8e52f0e",
+   "version": "lab-spherical-approach-1",
+   "sha": "612646176d1f7c193e5652760076e581086baff45b6d20992c64804161920555",
+   "records": 182,
+   "pairs": 23263,
+   "ranges": {
+    "km": {
+     "min": 9.772991599618477,
+     "max": 26.66561671533055,
+     "mean": 17.600033068998677
+    },
+    "depthKm": {
+     "min": 8.353333405083368e-18,
+     "max": 4.134870522138833,
+     "mean": 2.577099727223693
+    },
+    "groundKm": {
+     "min": 1.6706666810166735e-18,
+     "max": 4.728532033701116,
+     "mean": 1.624656393496487
+    },
+    "slope": {
+     "min": 2.969600014818091e-17,
+     "max": 0.812911229864239,
+     "mean": 0.28690970614542793
+    },
+    "hazardRoughness": {
+     "min": 2.969600014818091e-17,
+     "max": 0.6307848147868663,
+     "mean": 0.26888492356339655
+    },
+    "enclosureScore": {
+     "min": 0.13572851798953361,
+     "max": 1.0,
+     "mean": 0.46723407197194944
+    },
+    "edgeExposure": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.49887543509680116
+    },
+    "shorelineComplexity": {
+     "min": 0.0,
+     "max": 0.999046943821806,
+     "mean": 0.2584144196561279
+    },
+    "adjacentLandEdgeRatio": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.46890332858116257
+    },
+    "shorelineAdjacency": {
+     "min": 0.25,
+     "max": 1.0,
+     "mean": 0.4522104345191045
+    },
+    "navigabilitySupport": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501324918538009
+    },
+    "open": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501324918538009
+    },
+    "otherBody": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318230110081606
+    },
+    "toCore": {
+     "min": 0.4899403874813711,
+     "max": 1.0,
+     "mean": 0.8501324918538009
+    },
+    "coreTransfer": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.7318230110081606
+    },
+    "meanTemperatureBias": {
+     "min": 0.35294117647058826,
+     "max": 1.0,
+     "mean": 0.7353066638470349
+    },
+    "meanHumidityBias": {
+     "min": 0.27738325241527517,
+     "max": 0.8378068351122149,
+     "mean": 0.617634977724324
+    },
+    "meanSeasonalityBias": {
+     "min": 0.0,
+     "max": 1.0,
+     "mean": 0.45176716337163864
+    },
+    "bankWetness": {
+     "min": 0.3012041700958739,
+     "max": 0.8393941022874623,
+     "mean": 0.6768355690286759
+    },
+    "bankCold": {
+     "min": 0.0019102373983648224,
+     "max": 1.0,
+     "mean": 0.477287204911474
+    }
+   },
+   "belowHistoricalMask": {
+    "0.1": 0,
+    "0.2": 0,
+    "0.3": 0
+   },
+   "seaEnclosed": 107
+  }
+ }
+]

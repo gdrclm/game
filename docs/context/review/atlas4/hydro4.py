@@ -22,7 +22,10 @@ def integrate(s,g,c,b,n,basins,forcing,air,clock,snowExchange=True,fast=False,co
     if dt>g.flow.limit:
         raise ValueError('CFL')
     kernel=None if fast else transfer(dt,c.t)
-    op=Overturn(c,b,dt,forcing,g)
+    # An explicitly supplied laboratory column owns both uptake and partition.
+    # Historical simulations have neither a column override nor a change of arithmetic.
+    column=getattr(g,'column_operation',None)
+    op=(Overturn if column is None else column)(c,b,dt,forcing,g)
     ice=Snow(c,air,dt)
     total=sum(s.stocks().values())
     warm=c.t>=ZERO
@@ -46,7 +49,8 @@ def integrate(s,g,c,b,n,basins,forcing,air,clock,snowExchange=True,fast=False,co
         sublimating,energy,ts=ice.request(s.vapor,s.snow) if snowExchange else (np.zeros_like(s.snow),ice.heat,None)
         if snowExchange:
             assert np.all(ts<=ZERO) and np.all(sublimating*LS<=energy+1e-8)
-        deficit=np.maximum(c.capacity-(s.vapor+s.upper),0)*frac*(~covered)
+        deficit=(np.maximum(c.capacity-(s.vapor+s.upper),0)*frac if column is None
+                 else op.request(s.vapor,s.upper,frac))*(~covered)
         sums['demand']+=c.potential*dt*warm*(~covered)
         sums['airDeficit']+=deficit
         ocean=np.minimum(s.liquid,area*deficit)

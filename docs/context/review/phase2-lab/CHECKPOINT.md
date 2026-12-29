@@ -324,3 +324,32 @@ node "$I/opportunity_check.cjs" "$O" | cmp - "$I/evidence/opportunity-check.json
 ```
 
 Контроль без повторного запуска атмосферы. Проверено 29 559 216 моментов на действительных выходах. Независимый обход пяти состояний 86,9 с, проверка 23 100 подстановок 24,7 с при параллельной работе. В полном пакете по-прежнему нет подтверждённых погодных компонент. Открытый дефект масштаба — велик перепад через берег при дискретизации в двух центрах. Следующее действие — довести вмешательства в колонку до измерений давления и ритма, проверить применимость климатического напора и происхождение перепада через берег. Строгий расчёт, F8/F9, Foundation Closure и внешняя приёмка открыты.
+## Морской обмен и перенос до семи групп природных показателей
+
+Отправная точка 977cb59. [Два независимых вмешательства](MARINE_COLUMN.md) · [четыре проверенные страницы](marine-column.pdf) · [независимый год напора](WIND_TRANSFER.md). Входы — сохранённые `stone`, базовые и уточнённый `sill`, прежние привязки и W4. Только для нового внешнего каталога требуются затратные пять прогонов и повтор. Уже полученные миры загружаются с контрольными суммами. Atlas‑5 не перезапускать.
+
+```bash
+python "$I/marine_observer_test.py"
+python "$I/marine_tests.py" | cmp - "$I/evidence/marine-tests.json"
+# Для чистой реплики с подготовленной поверхностью
+python "$I/run_air.py" "$O" --profile --ticks --arm coupled 2027808484 1168653571
+for a in partition contact; do python "$I/run_air.py" "$O" --profile --ticks --arm "$a" 2027808484; done
+python "$I/run_air.py" "$O" --profile --ticks --refinement 2 --arm coupled 2027808484
+python "$I/run_air.py" "$O" --profile --ticks --arm coupled --destination "$O/coupled-replay" 2027808484
+python "$I/marine_verify.py" "$O" -1 | cmp - "$I/evidence/marine-replay.json"
+# Далее только подготовленные состояния
+python "$I/marine_verify.py" "$O" | cmp - "$I/evidence/marine-column.json"
+python "$I/marine_effect.py" "$O" | cmp - "$I/evidence/marine-effect.json"
+python "$I/marine_energy.py" "$O" | cmp - "$I/evidence/marine-energy.json"
+python "$I/marine_environment.py" "$O" --fixed 0 1 2 3 4 | cmp - "$I/evidence/marine-cascades.json"
+python "$I/marine_seal.py" "$O" | cmp - "$I/evidence/marine-seal.json"
+node "$I/marine_receipt.cjs" "$O" "$I/evidence/marine-cascades.json" | cmp - "$I/evidence/marine-domains.json"
+python "$I/marine_contrast.py" "$O" | cmp - "$I/evidence/marine-contrast.json"
+python "$I/marine_contrast.py" "$O" --outlets | cmp - "$I/evidence/marine-outlets.json"
+python "$I/marine_map.py" "$O"
+python "$I/weather_archive.py" "$O" --enroll --transfer
+python "$I/wind_coverage.py" "$O" | cmp - "$I/evidence/wind-coverage.json"
+python "$I/wind_bridge.py" "$O" | cmp - "$I/evidence/wind-bridge.json"
+```
+
+Пересчёт пяти атмосферных свидетельств из сохранённых массивов 47,5 с. Половинный шаг 1 744 с и пик 2 312 876 КиБ при параллельной работе. Проверка повторного чтения пяти цепочек 25,4 с, JS 90,3 с. Воспроизведены влияние обоих механизмов и взаимодействие, проверены пересечения, отсутствие скрытой смены времени и источника. Прежняя сумма допустимого запаса конвекции повторно считает остатки при уточнении. Её чтение исправлено отдельным представлением потенциала и реального изъятия. Сохраняются избыток пара, неустойчивость отдельных экстремумов, накопление снега и слабые данные о редких событиях. Следующее действие — отделить перепад реконструкции у границы клеток от измеренного уклона, проверить передачу годового напора с флагами поддержки до моря, берега и действительных маршрутов. Статус инженерный. Полный строгий вход нового мира, F8/F9, Foundation Closure и внешняя приёмка открыты.

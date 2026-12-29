@@ -1,5 +1,7 @@
 # phase2
 
+[Вмешательства в морской обмен](../docs/context/review/phase2-lab/MARINE_COLUMN.md) · `marine_environment.py:advance` → `marine_seal.py:authenticate` → `marine_receipt.cjs:assess` → `marine_contrast.py:cross`. Сопоставлять общие адреса и синхронные интервалы. Эффекты на владельцах ещё не означают строгий экспорт. [[weather_sources]]
+
 [Островные измерения](../docs/context/review/phase2-lab/ISLAND_GUARD.md) · `js/worldgen/phase2/intake/index.js:validateIslands` → `js/worldgen/macro/regional-island-environment.js:validateIslandEvidence`. Первичная карта нужна для проверки места высадки. Тест `island_guard.cjs`.
 
 [Площади и водная опора](../docs/context/review/phase2-lab/COVERAGE_GUARD.md) · `js/worldgen/phase2/intake/index.js:validateSourceCoverage` → `js/worldgen/macro/environmental-coverage.js:validateProjectedEnvironmentalCoverage`. Для проекции нет первичных ветвей дренажа. Проверка `coverage_guard.cjs`.

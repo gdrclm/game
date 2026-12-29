@@ -15,7 +15,7 @@ from air_record import Witness
 from duration import Measure
 
 
-def prepare(p,base,s,*,r,segments,refinement,profile=False):
+def prepare(p,base,s,*,r,segments,refinement,profile=False,arm=None):
     m,x=read_solid(base,s)
     inp=inputs(s)
     if not (inp['W']==m['W'] and inp['streams']==m['streams'] and m['mesh']==p.hash
@@ -24,14 +24,22 @@ def prepare(p,base,s,*,r,segments,refinement,profile=False):
     z=x['z'].reshape(SHAPE)
     cls=Limited if profile else Transit
     label='sill' if profile else 'layer'
-    driver=cls(p,z,inp['wind'],r=r,segments=segments,refinement=refinement)
+    kwargs={}
+    observer=Witness
+    if arm is not None:
+        from marine_column import Transport,PartitionWitness
+        if not profile:
+            raise ValueError('column tests require measured face transport')
+        cls,observer,label=Transport,PartitionWitness,arm
+        kwargs['arm']=arm
+    driver=cls(p,z,inp['wind'],r=r,segments=segments,refinement=refinement,**kwargs)
     g=grid(p,z,driver.flow,(z<=0).astype(float))
     basin=Basins(p,z,g.down,g.wet)
     state=State.initial(np.maximum(-z,0)*KGM)
     total=inp['W']['equivalentDepth']*KGM*N
     state.check(total)
     clock=Clock(SHAPE)
-    witness=Witness()
+    witness=observer()
     active=witness.attach(state,clock,g,driver)
     fixed=dict(**x,down=g.down.ravel(),basins=basin.labels.ravel())
     manifest=dict(**{k:m[k] for k in ('seed','profile','streams','W','area','mesh','geology','centres')},
@@ -42,9 +50,11 @@ def prepare(p,base,s,*,r,segments,refinement,profile=False):
     return manifest,active,clock,g,basin,driver,fixed,witness
 
 
-def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None,profile=False,ticks=False):
+def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None,profile=False,ticks=False,arm=None):
+    if arm is not None and not ticks:
+        raise ValueError('observed marine runs require the exact activity clock')
     start=time.monotonic()
-    m,state,clock,g,basin,driver,x,witness=prepare(p,base,s,r=r,segments=segments,refinement=refinement,profile=profile)
+    m,state,clock,g,basin,driver,x,witness=prepare(p,base,s,r=r,segments=segments,refinement=refinement,profile=profile,arm=arm)
     if ticks:
         if not profile:
             raise ValueError('use the separately versioned profile experiment')
@@ -95,6 +105,8 @@ def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None,profile=False,t
     save(str(tag)+'-timing.npz',**timeline)
     save(str(tag)+'-chronology.npz',**fields)
     save(str(tag)+'-atmosphere.npz',**atm)
+    if arm is not None:
+        save(str(tag)+'-parts.npz',**witness.parts)
     emit(str(tag)+'-chronology.json',proof)
     emit(tag.with_suffix('.json'),m)
     print(s,m['mode'],'seconds',round(time.monotonic()-start,3),'rssKiB',
@@ -113,6 +125,7 @@ if __name__=='__main__':
     parser.add_argument('--destination',type=Path)
     parser.add_argument('--profile',action='store_true')
     parser.add_argument('--ticks',action='store_true')
+    parser.add_argument('--arm',choices=('partition','contact','coupled'))
     args=vars(parser.parse_args())
     seeds=args.pop('seeds')
     assert all(0<=s<2**32 for s in seeds) and len(seeds)==len(set(seeds))

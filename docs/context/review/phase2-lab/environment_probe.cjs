@@ -10,16 +10,16 @@ const {recordSource,supportAt,items,scopes,portsOfSea,links}=require('./environm
 const {summarize}=require('./environment_domains.cjs');
 const seals=require('./evidence/environment-domains.json');
 
-function source(out,i){
-    const w=recordSource(out,items[i]);
+function source(out,i,records=items,receipts=seals){
+    const w=recordSource(out,records[i]);
     const p=H.sources(w,w.coverage);
     const h=W.interpret(w,w.coverage);
-    assert.equal(h.ledger,seals[i].ledger);
+    assert.equal(h.ledger,receipts[i].ledger);
     const saved=w.blob('domains');
-    assert.equal(C.rawHash(saved),seals[i].hash);
+    assert.equal(C.rawHash(saved),receipts[i].hash);
     const doc=JSON.parse(saved);
     assert.deepEqual(doc.raw,h.decisions);
-    assert.equal(doc.origin,items[i].origin);
+    assert.equal(doc.origin,records[i].origin);
     return {w,p,h,doc};
 }
 

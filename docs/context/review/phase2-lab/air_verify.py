@@ -57,6 +57,12 @@ def verify(p,out,s,base=None,*,version=VERSION,mode=MODE):
     events(m,o,unpack(str(tag)+'-weather.npz')['events'])
     confirm_version(proof,fields,m,o,w,version,FORMAT)
     fields_check(atm,o)
+    from condensable import VERSION as PROFILE
+    if version not in (VERSION,PROFILE):
+        from marine_column import check
+        check(m,unpack(str(tag)+'-parts.npz'),atm)
+    elif 'columnFields' in m or 'exchange' in m['forcing']:
+        raise ValueError('unexpected vertical override')
     assert m['flow']['carrier']==m['forcing']['flow']
     assert m['flow']['maxCFL']<=7/8 and m['flow']['massResidual']<=1.e-11
     t=m['transport']

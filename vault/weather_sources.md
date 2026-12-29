@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Испарение и два слоя](../docs/context/review/phase2-lab/MARINE_COLUMN.md) · `docs/context/review/phase2-lab/marine_column.py:Marine`, `marine_verify.py:run`, `marine_energy.py:view`. [Годовой напор](../docs/context/review/phase2-lab/WIND_TRANSFER.md) · `wind_coverage.py:held` → `wind_bridge.py:trial`. [[phase2]]
+
 [Пар по высоте](../docs/context/review/phase2-lab/COLUMN_TEST.md) · `humidity_support.inspect` сверяет опору, `profile_ratio.decompose` разделяет давление, `profile_holdout.accepted` проверяет коэффициент и независимый год. Быстро проверить через `python docs/context/review/phase2-lab/profile_check.py`. Общий запас здесь задан.
 
 [Воздушный перенос до нагрузки и ритма](../docs/context/review/phase2-lab/ENVIRONMENT.md) · `docs/context/review/phase2-lab/environment_join.py` → `environment_scope.py` на часах конкретного варианта. Сверка адресов `environment_contrast.py` → [[phase2]].

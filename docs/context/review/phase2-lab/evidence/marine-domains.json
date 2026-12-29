@@ -1,0 +1,3332 @@
+[
+ {
+  "seed": 2027808484,
+  "mode": "coupled-2-16-1-ticks",
+  "key": 0,
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "packet": "19e1b0338112b987cf1ce10ae21bf84801d5793a884d50870ae5734c8cbf76b0",
+  "domains": {
+   "seed": 2027808484,
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "input": "8675d040d0e762a19858a153065cffe22d1345f2d30eb7daa579adeb3ba7723a",
+   "areas": "0322959bf4bc53a2a6de5426ae7097b3bf5be739eccf3f485db5b313247d17a9",
+   "hash": "aa7e6300d9251bf2bd20c010d4ff059243b1eb65122d868b3bf29838847bc7cf",
+   "ledger": "4413a94517ece4f0bc7a134056ccc7f43a80423b1f22a6dbe2ac4c3dfc8af62e",
+   "fields": {
+    "climate": [
+     "coldPressure",
+     "heatPressure",
+     "humidityPressure",
+     "climateExposurePressure"
+    ],
+    "season": [
+     "seasonalityStrength",
+     "annualSwingStrength",
+     "environmentalCycleClarity"
+    ],
+    "terrain": [
+     "terrainHarshness",
+     "slopeBurden",
+     "fragmentationBurden",
+     "mobilityTerrainPenalty"
+    ],
+    "historical": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "measured": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "food": [
+     "foodStress",
+     "foodReliabilityInverse",
+     "fertilitySupportInverse",
+     "scarcityBaseline"
+    ],
+    "scarcity": [
+     "scarcityCadence",
+     "deficitPersistence",
+     "shortageRecurrence"
+    ]
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2991,
+     "changed": 2991,
+     "mean": 0.15565571882313606,
+     "maximum": 0.343878
+    },
+    "foodReliabilityInverse": {
+     "total": 2991,
+     "changed": 2991,
+     "mean": 0.1657461755265795,
+     "maximum": 0.326169
+    },
+    "fertilitySupportInverse": {
+     "total": 2991,
+     "changed": 2991,
+     "mean": 0.09491842861919084,
+     "maximum": 0.225763
+    },
+    "scarcityBaseline": {
+     "total": 2991,
+     "changed": 2991,
+     "mean": 0.15115806586425917,
+     "maximum": 0.323525
+    },
+    "scarcityCadence": {
+     "total": 2991,
+     "changed": 2990,
+     "mean": 0.1604353273152789,
+     "maximum": 0.36358300000000005
+    },
+    "deficitPersistence": {
+     "total": 2991,
+     "changed": 2991,
+     "mean": 0.3745939090605142,
+     "maximum": 0.739693
+    },
+    "shortageRecurrence": {
+     "total": 2991,
+     "changed": 2991,
+     "mean": 0.18515426178535604,
+     "maximum": 0.391193
+    }
+   },
+   "change": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 2761,
+     "mean": 0.5867617406069339,
+     "maximum": 1
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.38250246423410583,
+     "maximum": 0.879017
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.4804748544075181,
+     "maximum": 0.865176
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 126,
+     "mean": 0.0007422424132947983,
+     "maximum": 0.134889
+    }
+   },
+   "physical": {
+    "exposed": 5795,
+    "marine": 766,
+    "bandsWithoutDryApproach": 13
+   },
+   "timing": {
+    "lake": 357,
+    "continuous": 2316,
+    "mixed": 675,
+    "sea": 766,
+    "missing": 358,
+    "all": "0f998c5af3ec7f0c6db88a9d7e0163021d7a466fbf58ecc710acfcc31b2a584f",
+    "dry": "dc81b79642dd9392e2d7a6f608ba45e0808471f67e247ec0969926987d41b3f8"
+   },
+   "gate": {
+    "available": [
+     "continents",
+     "seaRegions",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "missing": [
+     "archipelagoRegions",
+     "coastalOpportunityMap",
+     "chokepoints",
+     "macroRoutes",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "blockingField": "seaRegions[].stormPressure",
+    "incomplete": 89,
+    "accepted": [
+     "continents",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "block": {
+     "macro": false,
+     "macroErrors": 94,
+     "examples": [
+      "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+      "[macroGeographyPackage] Missing required key \"chokepoints\".",
+      "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+      "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+      "[macroGeographyPackage] Missing required key \"validationReport\".",
+      "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+     ],
+     "intake": false,
+     "issues": 96,
+     "byCode": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 6,
+      "invalid_macro_record": 89
+     },
+     "first": {
+      "severity": "error",
+      "code": "missing_required_root_support",
+      "path": "macroGeographyPackage.validationReport",
+      "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+     },
+     "failure": {
+      "name": "Error",
+      "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+     },
+     "export": false,
+     "import": false,
+     "handoff": null
+    }
+   },
+   "unreadStorm": true
+  },
+  "ports": {
+   "version": "lab-physical-opportunity-1",
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "source": "891d6f784bbd58772b701d549322648b6ebd6e7e4e725d3bff28d42a4927ab53",
+   "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+   "blocks": {
+    "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+    "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+    "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+    "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+    "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+    "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+   },
+   "mode": "coupled-2-16-1-ticks",
+   "signature": "5ba8927392844c22f582cafa318a0daf15712050b0f4961f75233756d920e24e",
+   "sha": "d3c196c12225c860c78143e364aa87c06f62d6ebd68089fddfed13b4a889289c",
+   "records": 182,
+   "withRiver": 86,
+   "scores": {
+    "harborQualityScore": {
+     "low": 0.166,
+     "high": 0.986,
+     "meanLow": 0.4325824175824178,
+     "meanHigh": 0.6325824175824174,
+     "different": 182,
+     "range": 0.20000000000000007
+    },
+    "landingEaseScore": {
+     "low": 0.226,
+     "high": 0.62,
+     "meanLow": 0.3933736263736263,
+     "meanHigh": 0.3933736263736263,
+     "different": 0,
+     "range": 0
+    },
+    "fishingPotentialScore": {
+     "low": 0.338,
+     "high": 0.725,
+     "meanLow": 0.4721758241758242,
+     "meanHigh": 0.4721758241758242,
+     "different": 0,
+     "range": 0
+    },
+    "shoreDefenseScore": {
+     "low": 0.164,
+     "high": 0.887,
+     "meanLow": 0.431868131868132,
+     "meanHigh": 0.6718681318681317,
+     "different": 182,
+     "range": 0.2400000000000001
+    },
+    "inlandLinkBonusScore": {
+     "low": 0.026,
+     "high": 0.601,
+     "meanLow": 0.22795054945054957,
+     "meanHigh": 0.22795054945054957,
+     "different": 0,
+     "range": 0
+    },
+    "coastalOpportunityScore": {
+     "low": 0.24,
+     "high": 0.675,
+     "meanLow": 0.39882967032967026,
+     "meanHigh": 0.48996153846153845,
+     "different": 182,
+     "range": 0.10900000000000004
+    },
+    "exceptionalityScore": {
+     "low": 0.235,
+     "high": 0.692,
+     "meanLow": 0.38595604395604405,
+     "meanHigh": 0.49559340659340656,
+     "different": 182,
+     "range": 0.14300000000000007
+    }
+   },
+   "changes": {
+    "lower": {
+     "packet": "45ce0f5567d308525dce22bd7a2e70d1dfef827a1aa6db26b573d8a00963cae8",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    },
+    "upper": {
+     "packet": "9f1bb92785639e4d988884a420b2274dfd66c68cff7d1822a6574732c2600324",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    }
+   },
+   "before": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 6,
+    "invalid_macro_record": 89
+   }
+  },
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 163,
+     "max": 0.009000000000000008,
+     "average": 0.0027747252747252747
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 34,
+     "max": 0.015000000000000013,
+     "average": 0.00045604395604395553
+    },
+    "coastalOpportunityScore": {
+     "changed": 93,
+     "max": 0.016000000000000014,
+     "average": 0.0007967032967032974
+    },
+    "exceptionalityScore": {
+     "changed": 91,
+     "max": 0.021999999999999964,
+     "average": 0.0009560439560439566
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 163,
+     "max": 0.009000000000000008,
+     "average": 0.0027747252747252747
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 34,
+     "max": 0.015000000000000013,
+     "average": 0.00045604395604395553
+    },
+    "coastalOpportunityScore": {
+     "changed": 76,
+     "max": 0.01599999999999996,
+     "average": 0.0006758241758241752
+    },
+    "exceptionalityScore": {
+     "changed": 67,
+     "max": 0.020999999999999963,
+     "average": 0.0007747252747252739
+    }
+   }
+  },
+  "rejected": [
+   "different calendar in coverage",
+   "different certificate",
+   "different intersection",
+   "different clock",
+   "different approach",
+   "different domains"
+  ],
+  "changes": {
+   "seed": 2027808484,
+   "start": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "finish": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "land": 8454,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 159,
+     "mean": 0.0013224161849710982,
+     "maximum": 0.311666
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 1364,
+     "mean": 0.025244265173410368,
+     "maximum": 0.901991
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 1219,
+     "mean": 0.02161916582369941,
+     "maximum": 0.889723
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "d8e407a86037a5ac0fa7d71477cb0f02dab558c5dd8fd80486f406a3a99e0f27",
+    "c7047d2f76952da261296d0725ea59b729fbb39ea10d8ea512f4ae35f0242081",
+    "7a0fb4f53bab7868b5a093e3d86dc268531905ca11fd92e532190306cb4abd7e",
+    "fa1b9d5b78ff8f705efe7d1580c6685c11354ec232019b2ca171a1adda16f1d2"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      2847,
+      34,
+      2,
+      4,
+      18,
+      666,
+      649,
+      4234
+     ],
+     "nonAdditive": 3093,
+     "beyondFinalRounding": 1961,
+     "peak": 174401,
+     "site": {
+      "i": 25614,
+      "x": 13580,
+      "y": 198107,
+      "z": 105747,
+      "t": 115873
+     },
+     "absolute": [
+      0.0037604168440974685,
+      0.0037612154009936125,
+      0.003105753844334043,
+      0.0027037955997161107,
+      0.005310017033356991,
+      0.0010689615566595694
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      3955,
+      9,
+      2,
+      4,
+      7,
+      413,
+      615,
+      3449
+     ],
+     "nonAdditive": 2596,
+     "beyondFinalRounding": 1713,
+     "peak": 109239,
+     "site": {
+      "i": 25614,
+      "x": 0,
+      "y": 118608,
+      "z": 31964,
+      "t": 41333
+     },
+     "absolute": [
+      0.0024693152353915306,
+      0.002598341850011829,
+      0.00224809285545304,
+      0.001984969008753253,
+      0.003663878519044239,
+      0.0007755636385143128
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      2439,
+      20,
+      5,
+      8,
+      6,
+      699,
+      712,
+      4565
+     ],
+     "nonAdditive": 3683,
+     "beyondFinalRounding": 2071,
+     "peak": 133596,
+     "site": {
+      "i": 25614,
+      "x": 17925,
+      "y": 159264,
+      "z": 82745,
+      "t": 90488
+     },
+     "absolute": [
+      0.0029757007333806483,
+      0.003070609179086823,
+      0.002558690442394133,
+      0.002225080080435297,
+      0.004116970783061273,
+      0.0007776098888100307
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4105,
+      11,
+      9,
+      3,
+      14,
+      586,
+      271,
+      3455
+     ],
+     "nonAdditive": 2520,
+     "beyondFinalRounding": 1649,
+     "peak": 181851,
+     "site": {
+      "i": 25614,
+      "x": 0,
+      "y": 193669,
+      "z": 93099,
+      "t": 104917
+     },
+     "absolute": [
+      0.003556103737875562,
+      0.003708388573456352,
+      0.0027426262124438136,
+      0.0022684352969008755,
+      0.004806520818547433,
+      0.0011111329548142892
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3550,
+      8,
+      1,
+      3,
+      5,
+      299,
+      939,
+      3649
+     ],
+     "nonAdditive": 2666,
+     "beyondFinalRounding": 1991,
+     "peak": 152449,
+     "site": {
+      "i": 5149,
+      "x": 11519,
+      "y": 214597,
+      "z": 147078,
+      "t": 197707
+     },
+     "absolute": [
+      0.0030155460137213153,
+      0.003053423468180743,
+      0.0034240378519044237,
+      0.0030800915542938253,
+      0.005194413532055832,
+      0.0010775512183581737
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1521,
+      13,
+      2,
+      6,
+      4,
+      1330,
+      548,
+      5030
+     ],
+     "nonAdditive": 3590,
+     "beyondFinalRounding": 2091,
+     "peak": 379193,
+     "site": {
+      "i": 25614,
+      "x": 196927,
+      "y": 596979,
+      "z": 368834,
+      "t": 389693
+     },
+     "absolute": [
+      0.009680284244144783,
+      0.009545685947480483,
+      0.007079669387272297,
+      0.005964396853560445,
+      0.013004866335462504,
+      0.0025169633309675894
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      2846,
+      1,
+      4,
+      0,
+      13,
+      467,
+      856,
+      4267
+     ],
+     "nonAdditive": 2892,
+     "beyondFinalRounding": 1819,
+     "peak": 210738,
+     "site": {
+      "i": 24114,
+      "x": 0,
+      "y": 0,
+      "z": 17,
+      "t": 210755
+     },
+     "absolute": [
+      0.003966997634255973,
+      0.00401131428909392,
+      0.004035651289330495,
+      0.003554810622190679,
+      0.006398640998343979,
+      0.00122536160397445
+     ]
+    }
+   }
+  }
+ },
+ {
+  "seed": 1168653571,
+  "mode": "coupled-2-16-1-ticks",
+  "key": 1,
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "packet": "62e13c1743d62c81e1d9db56ef3629f9bbe5a023478582449b1208b2ea3e1969",
+  "domains": {
+   "seed": 1168653571,
+   "mode": "coupled-2-16-1-ticks",
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "input": "03603402a7473a85e946d9bb84e46c3aa2c287a9edbdc079cb6a421168fed3b8",
+   "areas": "666f1c4458b61f2c0d790845d743ff3407833264a81f5e1a3bcfe1391b992ceb",
+   "hash": "e27fe9d71395eb3f716504f48a9c0023f4b5b15d53467933bd7c98712b02b7fa",
+   "ledger": "b5d7929687261458a3bbb902204cb338267a3c8c980cac6465adcb0f48a49ace",
+   "fields": {
+    "climate": [
+     "coldPressure",
+     "heatPressure",
+     "humidityPressure",
+     "climateExposurePressure"
+    ],
+    "season": [
+     "seasonalityStrength",
+     "annualSwingStrength",
+     "environmentalCycleClarity"
+    ],
+    "terrain": [
+     "terrainHarshness",
+     "slopeBurden",
+     "fragmentationBurden",
+     "mobilityTerrainPenalty"
+    ],
+    "historical": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "measured": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "food": [
+     "foodStress",
+     "foodReliabilityInverse",
+     "fertilitySupportInverse",
+     "scarcityBaseline"
+    ],
+    "scarcity": [
+     "scarcityCadence",
+     "deficitPersistence",
+     "shortageRecurrence"
+    ]
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.16479725688851224,
+     "maximum": 0.34130000000000005
+    },
+    "foodReliabilityInverse": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.173274094107673,
+     "maximum": 0.327474
+    },
+    "fertilitySupportInverse": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.10319167231877888,
+     "maximum": 0.232608
+    },
+    "scarcityBaseline": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.15969160576515493,
+     "maximum": 0.314954
+    },
+    "scarcityCadence": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.16556860703687984,
+     "maximum": 0.367187
+    },
+    "deficitPersistence": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.3983986121237817,
+     "maximum": 0.746744
+    },
+    "shortageRecurrence": {
+     "total": 2359,
+     "changed": 2359,
+     "mean": 0.1934527592200085,
+     "maximum": 0.40030200000000005
+    }
+   },
+   "change": {
+    "waterReliabilityInverse": {
+     "total": 2402,
+     "changed": 2379,
+     "mean": 0.5955383430474603,
+     "maximum": 1
+    },
+    "waterStress": {
+     "total": 2402,
+     "changed": 2402,
+     "mean": 0.41520299542047895,
+     "maximum": 0.904345
+    },
+    "droughtPressure": {
+     "total": 2402,
+     "changed": 2402,
+     "mean": 0.5033686294754418,
+     "maximum": 0.865155
+    },
+    "floodInstability": {
+     "total": 2402,
+     "changed": 85,
+     "mean": 0.0006913971690258125,
+     "maximum": 0.194846
+    }
+   },
+   "physical": {
+    "exposed": 4757,
+    "marine": 610,
+    "bandsWithoutDryApproach": 20
+   },
+   "timing": {
+    "lake": 263,
+    "continuous": 1771,
+    "mixed": 588,
+    "sea": 610,
+    "missing": 263,
+    "all": "54da325ff75eb6a27793658b649288ca1137f2ec77c1c6de9610e77407d1b900",
+    "dry": "0c4aeabd9c86e74e8497878be361aa3c192690566a70e4dc497d5599e731f462"
+   },
+   "gate": {
+    "available": [
+     "continents",
+     "seaRegions",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "missing": [
+     "archipelagoRegions",
+     "coastalOpportunityMap",
+     "chokepoints",
+     "macroRoutes",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "blockingField": "seaRegions[].stormPressure",
+    "incomplete": 8,
+    "accepted": [
+     "continents",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "block": {
+     "macro": false,
+     "macroErrors": 13,
+     "examples": [
+      "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+      "[macroGeographyPackage] Missing required key \"chokepoints\".",
+      "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+      "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+      "[macroGeographyPackage] Missing required key \"validationReport\".",
+      "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+     ],
+     "intake": false,
+     "issues": 15,
+     "byCode": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 6,
+      "invalid_macro_record": 8
+     },
+     "first": {
+      "severity": "error",
+      "code": "missing_required_root_support",
+      "path": "macroGeographyPackage.validationReport",
+      "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+     },
+     "failure": {
+      "name": "Error",
+      "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+     },
+     "export": false,
+     "import": false,
+     "handoff": null
+    }
+   },
+   "unreadStorm": true
+  },
+  "ports": {
+   "version": "lab-physical-opportunity-1",
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "source": "885c3e94719443056685f4c5b827224a40e502d25a53fcbd64ada409824edcc8",
+   "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+   "blocks": {
+    "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+    "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+    "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+    "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+    "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+    "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+   },
+   "mode": "coupled-2-16-1-ticks",
+   "signature": "89e68ed61892b2b820d3c722e9a0e23b723e4c1c28d78f161b54a98058521d94",
+   "sha": "c1021b0c12d3ae71a5513a730b2f478717fa884e8830bce7c41fe311330c3cfc",
+   "records": 189,
+   "withRiver": 21,
+   "scores": {
+    "harborQualityScore": {
+     "low": 0.163,
+     "high": 0.82,
+     "meanLow": 0.28268253968253965,
+     "meanHigh": 0.4826825396825397,
+     "different": 189,
+     "range": 0.20000000000000007
+    },
+    "landingEaseScore": {
+     "low": 0.315,
+     "high": 0.692,
+     "meanLow": 0.506825396825397,
+     "meanHigh": 0.506825396825397,
+     "different": 0,
+     "range": 0
+    },
+    "fishingPotentialScore": {
+     "low": 0.331,
+     "high": 0.569,
+     "meanLow": 0.4285396825396824,
+     "meanHigh": 0.4285396825396824,
+     "different": 0,
+     "range": 0
+    },
+    "shoreDefenseScore": {
+     "low": 0.141,
+     "high": 0.84,
+     "meanLow": 0.2574497354497355,
+     "meanHigh": 0.49746560846560883,
+     "different": 189,
+     "range": 0.241
+    },
+    "inlandLinkBonusScore": {
+     "low": 0.049,
+     "high": 0.578,
+     "meanLow": 0.14813227513227506,
+     "meanHigh": 0.14813227513227506,
+     "different": 0,
+     "range": 0
+    },
+    "coastalOpportunityScore": {
+     "low": 0.235,
+     "high": 0.62,
+     "meanLow": 0.32264021164021184,
+     "meanHigh": 0.414888888888889,
+     "different": 189,
+     "range": 0.11000000000000004
+    },
+    "exceptionalityScore": {
+     "low": 0.235,
+     "high": 0.632,
+     "meanLow": 0.3182486772486774,
+     "meanHigh": 0.39790476190476187,
+     "different": 189,
+     "range": 0.14699999999999996
+    }
+   },
+   "changes": {
+    "lower": {
+     "packet": "d13fe197649efeef460f79a4aa4b42a4d685e1ed0fc1709c4dc0a210588c1d90",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 8
+     }
+    },
+    "upper": {
+     "packet": "59caf26035117fdc0d14afba0856247b76f2f306b56c4b0075e94ae43841f209",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 8
+     }
+    }
+   },
+   "before": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 6,
+    "invalid_macro_record": 8
+   }
+  },
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 187,
+     "max": 0.009000000000000008,
+     "average": 0.0050264550264550265
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 11,
+     "max": 0.0050000000000000044,
+     "average": 0.0001322751322751324
+    },
+    "coastalOpportunityScore": {
+     "changed": 151,
+     "max": 0.014000000000000012,
+     "average": 0.0012063492063492062
+    },
+    "exceptionalityScore": {
+     "changed": 153,
+     "max": 0.021999999999999964,
+     "average": 0.001380952380952381
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 187,
+     "max": 0.009000000000000008,
+     "average": 0.0050264550264550265
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 11,
+     "max": 0.0050000000000000044,
+     "average": 0.0001322751322751324
+    },
+    "coastalOpportunityScore": {
+     "changed": 139,
+     "max": 0.014000000000000012,
+     "average": 0.001074074074074074
+    },
+    "exceptionalityScore": {
+     "changed": 111,
+     "max": 0.021999999999999964,
+     "average": 0.0009470899470899464
+    }
+   }
+  },
+  "rejected": [
+   "different calendar in coverage",
+   "different certificate",
+   "different intersection",
+   "different clock",
+   "different approach",
+   "different domains"
+  ],
+  "changes": {
+   "seed": 1168653571,
+   "start": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "finish": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "land": 7186,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2402,
+     "changed": 82,
+     "mean": 0.0014637164862614492,
+     "maximum": 0.319476
+    },
+    "waterStress": {
+     "total": 2402,
+     "changed": 1032,
+     "mean": 0.04517495503746869,
+     "maximum": 0.982832
+    },
+    "droughtPressure": {
+     "total": 2402,
+     "changed": 892,
+     "mean": 0.04320766319733555,
+     "maximum": 0.994721
+    },
+    "floodInstability": {
+     "total": 2402,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "c60a7768a40a77e4d74eac38dd590dbdd06212ff584b4d8c70fd9361a316ae7f",
+    "4aa2874423550a2749b6754f212044e538055275e1a2f3addfe60a58b9230e86",
+    "aa396368ce449338187f19a4f6ed15c0a255963ed35fea1f8ff6125387fad9c2",
+    "d0bbb46f6c9d438177958f3af445ea9d31ad86418ae212e4f6349001d9b1dde3"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      2782,
+      17,
+      3,
+      66,
+      12,
+      605,
+      814,
+      2887
+     ],
+     "nonAdditive": 2122,
+     "beyondFinalRounding": 1394,
+     "peak": 142612,
+     "site": {
+      "i": 31356,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 142612
+     },
+     "absolute": [
+      0.004842144169217924,
+      0.004877121764542166,
+      0.0022944014750904537,
+      0.0023212989145560813,
+      0.006408763707208461,
+      0.0004771228778179794
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      3809,
+      59,
+      4,
+      13,
+      20,
+      405,
+      755,
+      2121
+     ],
+     "nonAdditive": 1657,
+     "beyondFinalRounding": 1140,
+     "peak": 104919,
+     "site": {
+      "i": 19716,
+      "x": 0,
+      "y": 146682,
+      "z": 154194,
+      "t": 195957
+     },
+     "absolute": [
+      0.0029009411355413305,
+      0.002900705538547175,
+      0.0015013254940161424,
+      0.0015733762872251601,
+      0.004047993459504592,
+      0.0003539397439465628
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      2532,
+      22,
+      10,
+      8,
+      10,
+      517,
+      844,
+      3243
+     ],
+     "nonAdditive": 2195,
+     "beyondFinalRounding": 1409,
+     "peak": 97720,
+     "site": {
+      "i": 17671,
+      "x": 91893,
+      "y": 220617,
+      "z": 0,
+      "t": 226444
+     },
+     "absolute": [
+      0.0038891333147787364,
+      0.003950543974394656,
+      0.001903362927915391,
+      0.0019095729195658224,
+      0.00508134581129975,
+      0.00038177971054828834
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4311,
+      6,
+      11,
+      6,
+      23,
+      515,
+      275,
+      2039
+     ],
+     "nonAdditive": 1521,
+     "beyondFinalRounding": 1002,
+     "peak": 142625,
+     "site": {
+      "i": 19716,
+      "x": 37853,
+      "y": 228774,
+      "z": 236720,
+      "t": 285016
+     },
+     "absolute": [
+      0.004451794043974395,
+      0.004453612719176176,
+      0.0017358108822710828,
+      0.0017428711383245198,
+      0.005571213192318397,
+      0.0006188927080434177
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3602,
+      3,
+      0,
+      2,
+      5,
+      413,
+      1048,
+      2113
+     ],
+     "nonAdditive": 1718,
+     "beyondFinalRounding": 1155,
+     "peak": 155615,
+     "site": {
+      "i": 31356,
+      "x": 8505,
+      "y": 52015,
+      "z": 8922,
+      "t": 208047
+     },
+     "absolute": [
+      0.0023875613693292515,
+      0.0024242463122738657,
+      0.001735522682994712,
+      0.0018610283885332592,
+      0.0037896459782911216,
+      0.0004989023100473142
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1912,
+      8,
+      0,
+      5,
+      1,
+      1046,
+      724,
+      3490
+     ],
+     "nonAdditive": 2499,
+     "beyondFinalRounding": 1528,
+     "peak": 408549,
+     "site": {
+      "i": 13856,
+      "x": 64861,
+      "y": 80484,
+      "z": 0,
+      "t": 424172
+     },
+     "absolute": [
+      0.011988863484553297,
+      0.011855427776231562,
+      0.004851618285555246,
+      0.005173030893403841,
+      0.015354671444475368,
+      0.0013732570275535763
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      3024,
+      1,
+      8,
+      1,
+      12,
+      503,
+      960,
+      2677
+     ],
+     "nonAdditive": 1811,
+     "beyondFinalRounding": 1208,
+     "peak": 162578,
+     "site": {
+      "i": 31356,
+      "x": 7409,
+      "y": 55173,
+      "z": 7647,
+      "t": 217989
+     },
+     "absolute": [
+      0.003872692735875313,
+      0.0038063728082382412,
+      0.0022225339549123294,
+      0.0023821895352073475,
+      0.005634686334539382,
+      0.0006282645421653214
+     ]
+    }
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "mode": "partition-2-16-1-ticks",
+  "key": 2,
+  "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+  "packet": "b040fb758de738ca6f88a0ede4d3e5985d40b401abeba04062644ba2f4603baf",
+  "domains": {
+   "seed": 2027808484,
+   "mode": "partition-2-16-1-ticks",
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "input": "6d3e7efa76faa7baa03ebc0a0e28cd2f22d13d87775c89eb29a5810c620f2e1e",
+   "areas": "b62bf15565ea5e958c227602a274352cdeed0a6564700e18417af6dbe4656ef1",
+   "hash": "3a7daf4a4e1229728d473a2234f33dc1dcd6db0e0987855cbe7c16de00ad8173",
+   "ledger": "5d726153510f1b061dba057684d52d2ba1c925c2b9e7a17976ebce3152d623aa",
+   "fields": {
+    "climate": [
+     "coldPressure",
+     "heatPressure",
+     "humidityPressure",
+     "climateExposurePressure"
+    ],
+    "season": [
+     "seasonalityStrength",
+     "annualSwingStrength",
+     "environmentalCycleClarity"
+    ],
+    "terrain": [
+     "terrainHarshness",
+     "slopeBurden",
+     "fragmentationBurden",
+     "mobilityTerrainPenalty"
+    ],
+    "historical": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "measured": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "food": [
+     "foodStress",
+     "foodReliabilityInverse",
+     "fertilitySupportInverse",
+     "scarcityBaseline"
+    ],
+    "scarcity": [
+     "scarcityCadence",
+     "deficitPersistence",
+     "shortageRecurrence"
+    ]
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2999,
+     "changed": 2999,
+     "mean": 0.15771709069689863,
+     "maximum": 0.344233
+    },
+    "foodReliabilityInverse": {
+     "total": 2999,
+     "changed": 2999,
+     "mean": 0.16768082860953634,
+     "maximum": 0.32621
+    },
+    "fertilitySupportInverse": {
+     "total": 2999,
+     "changed": 2999,
+     "mean": 0.09611106702234112,
+     "maximum": 0.226007
+    },
+    "scarcityBaseline": {
+     "total": 2999,
+     "changed": 2999,
+     "mean": 0.15254170990330132,
+     "maximum": 0.324237
+    },
+    "scarcityCadence": {
+     "total": 2999,
+     "changed": 2998,
+     "mean": 0.16267787495831926,
+     "maximum": 0.36357100000000003
+    },
+    "deficitPersistence": {
+     "total": 2999,
+     "changed": 2999,
+     "mean": 0.3807336002000671,
+     "maximum": 0.739693
+    },
+    "shortageRecurrence": {
+     "total": 2999,
+     "changed": 2999,
+     "mean": 0.187842818272757,
+     "maximum": 0.391642
+    }
+   },
+   "change": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 2761,
+     "mean": 0.5874372615606911,
+     "maximum": 1
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.38896004335260315,
+     "maximum": 0.879017
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.49081486452312506,
+     "maximum": 0.865176
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 126,
+     "mean": 0.0007422424132947983,
+     "maximum": 0.134889
+    }
+   },
+   "physical": {
+    "exposed": 5792,
+    "marine": 654,
+    "bandsWithoutDryApproach": 12
+   },
+   "timing": {
+    "lake": 357,
+    "continuous": 2317,
+    "mixed": 682,
+    "sea": 654,
+    "missing": 358,
+    "all": "5de62c470de147c26d6e52905ee84f860d466dabddafbcd8ec67d089324513f9",
+    "dry": "4edc198c4ea8d7649edc54e94f7631dfebc7ad5429d2d1950a77533cd7d38683"
+   },
+   "gate": {
+    "available": [
+     "continents",
+     "seaRegions",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "missing": [
+     "archipelagoRegions",
+     "coastalOpportunityMap",
+     "chokepoints",
+     "macroRoutes",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "blockingField": "seaRegions[].stormPressure",
+    "incomplete": 89,
+    "accepted": [
+     "continents",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "block": {
+     "macro": false,
+     "macroErrors": 94,
+     "examples": [
+      "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+      "[macroGeographyPackage] Missing required key \"chokepoints\".",
+      "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+      "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+      "[macroGeographyPackage] Missing required key \"validationReport\".",
+      "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+     ],
+     "intake": false,
+     "issues": 96,
+     "byCode": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 6,
+      "invalid_macro_record": 89
+     },
+     "first": {
+      "severity": "error",
+      "code": "missing_required_root_support",
+      "path": "macroGeographyPackage.validationReport",
+      "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+     },
+     "failure": {
+      "name": "Error",
+      "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+     },
+     "export": false,
+     "import": false,
+     "handoff": null
+    }
+   },
+   "unreadStorm": true
+  },
+  "ports": {
+   "version": "lab-physical-opportunity-1",
+   "seed": 2027808484,
+   "origin": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "source": "1bda6b479836d443a17dba6487b6e31e36b326fe4a2ef3fcc411d32146a81754",
+   "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+   "blocks": {
+    "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+    "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+    "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+    "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+    "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+    "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+   },
+   "mode": "partition-2-16-1-ticks",
+   "signature": "94f6415a15876d9179429a6366cf6fd0786329c84bd3e69751f126691d56fa7a",
+   "sha": "2386c3b7ae40c8173dcb177268f83417699ae49777a5ace529c92c58ba98e215",
+   "records": 182,
+   "withRiver": 86,
+   "scores": {
+    "harborQualityScore": {
+     "low": 0.166,
+     "high": 0.986,
+     "meanLow": 0.4325824175824178,
+     "meanHigh": 0.6325824175824174,
+     "different": 182,
+     "range": 0.20000000000000007
+    },
+    "landingEaseScore": {
+     "low": 0.226,
+     "high": 0.62,
+     "meanLow": 0.3933736263736263,
+     "meanHigh": 0.3933736263736263,
+     "different": 0,
+     "range": 0
+    },
+    "fishingPotentialScore": {
+     "low": 0.342,
+     "high": 0.727,
+     "meanLow": 0.4751043956043957,
+     "meanHigh": 0.4751043956043957,
+     "different": 0,
+     "range": 0
+    },
+    "shoreDefenseScore": {
+     "low": 0.164,
+     "high": 0.887,
+     "meanLow": 0.431868131868132,
+     "meanHigh": 0.6718681318681317,
+     "different": 182,
+     "range": 0.2400000000000001
+    },
+    "inlandLinkBonusScore": {
+     "low": 0.026,
+     "high": 0.605,
+     "meanLow": 0.22824175824175835,
+     "meanHigh": 0.22824175824175835,
+     "different": 0,
+     "range": 0
+    },
+    "coastalOpportunityScore": {
+     "low": 0.24,
+     "high": 0.675,
+     "meanLow": 0.3995054945054945,
+     "meanHigh": 0.4905934065934065,
+     "different": 182,
+     "range": 0.10900000000000004
+    },
+    "exceptionalityScore": {
+     "low": 0.235,
+     "high": 0.692,
+     "meanLow": 0.3870384615384617,
+     "meanHigh": 0.49656043956043955,
+     "different": 182,
+     "range": 0.14300000000000002
+    }
+   },
+   "changes": {
+    "lower": {
+     "packet": "306aa5f7cf061be440130947d91cfd22a1a7126d56549a351b83376dc69946ad",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    },
+    "upper": {
+     "packet": "123fa9e78178a44bc4ad64d17227c696fa980ff07f24f485de4831712ba58ddb",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    }
+   },
+   "before": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 6,
+    "invalid_macro_record": 89
+   }
+  },
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 111,
+     "max": 0.0040000000000000036,
+     "average": 0.0009450549450549459
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 24,
+     "max": 0.003999999999999948,
+     "average": 0.00019780219780219768
+    },
+    "coastalOpportunityScore": {
+     "changed": 30,
+     "max": 0.0010000000000000009,
+     "average": 0.00016483516483516497
+    },
+    "exceptionalityScore": {
+     "changed": 29,
+     "max": 0.019999999999999962,
+     "average": 0.00036813186813186756
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 111,
+     "max": 0.0040000000000000036,
+     "average": 0.0009450549450549459
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 24,
+     "max": 0.003999999999999948,
+     "average": 0.00019780219780219768
+    },
+    "coastalOpportunityScore": {
+     "changed": 32,
+     "max": 0.0010000000000000009,
+     "average": 0.00017582417582417598
+    },
+    "exceptionalityScore": {
+     "changed": 28,
+     "max": 0.02100000000000002,
+     "average": 0.00036813186813186723
+    }
+   }
+  },
+  "rejected": [
+   "different calendar in coverage",
+   "different certificate",
+   "different intersection",
+   "different clock",
+   "different approach",
+   "different domains"
+  ],
+  "changes": {
+   "seed": 2027808484,
+   "start": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "finish": "bc40565da9eac461ceaf6485237fb29c465ffbeac28094dbb27c85f03f83f5e3",
+   "land": 8454,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 106,
+     "mean": 0.00020229046242774563,
+     "maximum": 0.056946
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 1231,
+     "mean": 0.005176318280346823,
+     "maximum": 0.5993280000000001
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 1083,
+     "mean": 0.0043680755057803515,
+     "maximum": 0.516084
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "d8e407a86037a5ac0fa7d71477cb0f02dab558c5dd8fd80486f406a3a99e0f27",
+    "8b11ed7bf92c8442c7af2c9e351bd908ea854f227c213107dbecf0481b6e86af",
+    "b60b37f06bee06c45658c0471a735b7cccc2803e6f7c0514b3e9351801e5e273",
+    "93e6cea64b367437d429251c0c938e414cd42b71f03fa828f8b455e623325efe"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      3100,
+      12,
+      4,
+      21,
+      2,
+      725,
+      669,
+      3921
+     ],
+     "nonAdditive": 2393,
+     "beyondFinalRounding": 880,
+     "peak": 71528,
+     "site": {
+      "i": 2434,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 71528
+     },
+     "absolute": [
+      0.0008025637568015141,
+      0.0008090454222853087,
+      0.0012908828956706884,
+      0.0012536472675656494,
+      0.0018858396025550036,
+      0.00009975017743080198
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      4198,
+      5,
+      1,
+      6,
+      6,
+      395,
+      654,
+      3189
+     ],
+     "nonAdditive": 2010,
+     "beyondFinalRounding": 733,
+     "peak": 52976,
+     "site": {
+      "i": 18421,
+      "x": 0,
+      "y": 0,
+      "z": 79145,
+      "t": 132121
+     },
+     "absolute": [
+      0.0005112889756328365,
+      0.0005194551691506979,
+      0.0009247864916016087,
+      0.0008850184528034066,
+      0.0012740400993612492,
+      0.0000778541518807665
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      2727,
+      18,
+      8,
+      8,
+      1,
+      725,
+      845,
+      4122
+     ],
+     "nonAdditive": 2264,
+     "beyondFinalRounding": 926,
+     "peak": 77423,
+     "site": {
+      "i": 2434,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 77423
+     },
+     "absolute": [
+      0.000635699550508635,
+      0.0006290861130825644,
+      0.001077526969481902,
+      0.0010619251242015614,
+      0.0014896736456115449,
+      0.00009005985332387036
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4362,
+      8,
+      7,
+      6,
+      1,
+      541,
+      265,
+      3264
+     ],
+     "nonAdditive": 1821,
+     "beyondFinalRounding": 790,
+     "peak": 52671,
+     "site": {
+      "i": 18931,
+      "x": 45678,
+      "y": 112745,
+      "z": 150742,
+      "t": 165138
+     },
+     "absolute": [
+      0.0008224161343742607,
+      0.0008253372368109771,
+      0.0010927638987461557,
+      0.0010336071682044002,
+      0.001720362313697658,
+      0.00010977229713744973
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3706,
+      26,
+      19,
+      9,
+      3,
+      319,
+      1028,
+      3344
+     ],
+     "nonAdditive": 1744,
+     "beyondFinalRounding": 672,
+     "peak": 88136,
+     "site": {
+      "i": 2434,
+      "x": 0,
+      "y": 0,
+      "z": 1057,
+      "t": 89193
+     },
+     "absolute": [
+      0.000568443931866572,
+      0.0005932621244381358,
+      0.0012342668559261888,
+      0.0012056473858528508,
+      0.0016951892595221197,
+      0.00009380352495859948
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1758,
+      10,
+      2,
+      5,
+      41,
+      1446,
+      566,
+      4626
+     ],
+     "nonAdditive": 2232,
+     "beyondFinalRounding": 719,
+     "peak": 245231,
+     "site": {
+      "i": 2434,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 245231
+     },
+     "absolute": [
+      0.001970027206056305,
+      0.0019505288620771232,
+      0.0025542849538679915,
+      0.0025154289093920036,
+      0.004136018216229004,
+      0.00024882008516678494
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      3005,
+      5,
+      1,
+      7,
+      3,
+      600,
+      988,
+      3845
+     ],
+     "nonAdditive": 2246,
+     "beyondFinalRounding": 750,
+     "peak": 118384,
+     "site": {
+      "i": 2434,
+      "x": 0,
+      "y": 0,
+      "z": 906,
+      "t": 119290
+     },
+     "absolute": [
+      0.0007510346581499882,
+      0.0007736301159214573,
+      0.0014708455169150697,
+      0.001441301868937781,
+      0.0020821628814762243,
+      0.00010078377099597823
+     ]
+    }
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "mode": "contact-2-16-1-ticks",
+  "key": 3,
+  "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+  "packet": "1177fffbe4eb093f6b21b489025f8be0676132f13f491b03273ab5bab4128896",
+  "domains": {
+   "seed": 2027808484,
+   "mode": "contact-2-16-1-ticks",
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "input": "2f8581f00c635991ff4ef24a5cbf417e5f86745c6541cf58c8748b78e3281718",
+   "areas": "e66d251a11de748806c15b5f8f0d5e865ea94f932724a2f5f73c4b7b462fcdfa",
+   "hash": "b351a3fb12c24709ee387829423fce7a3ca879d38aa777b431f92d346113a64f",
+   "ledger": "c424ce305269f741c27267ad011665b76beed5b3c97ef73bfbdf2d3ab68d0c56",
+   "fields": {
+    "climate": [
+     "coldPressure",
+     "heatPressure",
+     "humidityPressure",
+     "climateExposurePressure"
+    ],
+    "season": [
+     "seasonalityStrength",
+     "annualSwingStrength",
+     "environmentalCycleClarity"
+    ],
+    "terrain": [
+     "terrainHarshness",
+     "slopeBurden",
+     "fragmentationBurden",
+     "mobilityTerrainPenalty"
+    ],
+    "historical": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "measured": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "food": [
+     "foodStress",
+     "foodReliabilityInverse",
+     "fertilitySupportInverse",
+     "scarcityBaseline"
+    ],
+    "scarcity": [
+     "scarcityCadence",
+     "deficitPersistence",
+     "shortageRecurrence"
+    ]
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 3006,
+     "changed": 3006,
+     "mean": 0.15855866067864266,
+     "maximum": 0.344466
+    },
+    "foodReliabilityInverse": {
+     "total": 3006,
+     "changed": 3006,
+     "mean": 0.16868032900864965,
+     "maximum": 0.326219
+    },
+    "fertilitySupportInverse": {
+     "total": 3006,
+     "changed": 3006,
+     "mean": 0.09649392381902866,
+     "maximum": 0.226273
+    },
+    "scarcityBaseline": {
+     "total": 3006,
+     "changed": 3006,
+     "mean": 0.15325263805721903,
+     "maximum": 0.324691
+    },
+    "scarcityCadence": {
+     "total": 3006,
+     "changed": 3005,
+     "mean": 0.16355752395209577,
+     "maximum": 0.36357500000000004
+    },
+    "deficitPersistence": {
+     "total": 3006,
+     "changed": 3006,
+     "mean": 0.38261405189620845,
+     "maximum": 0.739693
+    },
+    "shortageRecurrence": {
+     "total": 3006,
+     "changed": 3006,
+     "mean": 0.18883679075182938,
+     "maximum": 0.391648
+    }
+   },
+   "change": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 2761,
+     "mean": 0.5873356997832342,
+     "maximum": 1
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.3887336058526026,
+     "maximum": 0.879017
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.49111378901734487,
+     "maximum": 0.865176
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 126,
+     "mean": 0.0007422424132947983,
+     "maximum": 0.134889
+    }
+   },
+   "physical": {
+    "exposed": 5803,
+    "marine": 655,
+    "bandsWithoutDryApproach": 13
+   },
+   "timing": {
+    "lake": 360,
+    "continuous": 2322,
+    "mixed": 684,
+    "sea": 655,
+    "missing": 361,
+    "all": "dac526b753f82a2bc0a86df110bca7a813863646b5b33c10efa231386f57d887",
+    "dry": "ae7880c2883833f5238b987c21adbb86b7a0d3185188183f9727b4415f6654ac"
+   },
+   "gate": {
+    "available": [
+     "continents",
+     "seaRegions",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "missing": [
+     "archipelagoRegions",
+     "coastalOpportunityMap",
+     "chokepoints",
+     "macroRoutes",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "blockingField": "seaRegions[].stormPressure",
+    "incomplete": 89,
+    "accepted": [
+     "continents",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "block": {
+     "macro": false,
+     "macroErrors": 94,
+     "examples": [
+      "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+      "[macroGeographyPackage] Missing required key \"chokepoints\".",
+      "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+      "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+      "[macroGeographyPackage] Missing required key \"validationReport\".",
+      "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+     ],
+     "intake": false,
+     "issues": 96,
+     "byCode": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 6,
+      "invalid_macro_record": 89
+     },
+     "first": {
+      "severity": "error",
+      "code": "missing_required_root_support",
+      "path": "macroGeographyPackage.validationReport",
+      "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+     },
+     "failure": {
+      "name": "Error",
+      "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+     },
+     "export": false,
+     "import": false,
+     "handoff": null
+    }
+   },
+   "unreadStorm": true
+  },
+  "ports": {
+   "version": "lab-physical-opportunity-1",
+   "seed": 2027808484,
+   "origin": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "source": "fb8e18a47bb8e513f0c46ad72ae43ead2d6543d28052df836e5e87c770f43664",
+   "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+   "blocks": {
+    "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+    "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+    "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+    "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+    "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+    "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+   },
+   "mode": "contact-2-16-1-ticks",
+   "signature": "008fb7f39b297e6c280a85a5e92d272a322fddc8d9fd59cb35f38dbb59adb05f",
+   "sha": "a9643279d676c7db311b4943ffeec4ccc5ac9005c9146a4a433b93837bb92bcc",
+   "records": 182,
+   "withRiver": 86,
+   "scores": {
+    "harborQualityScore": {
+     "low": 0.166,
+     "high": 0.986,
+     "meanLow": 0.4325824175824178,
+     "meanHigh": 0.6325824175824174,
+     "different": 182,
+     "range": 0.20000000000000007
+    },
+    "landingEaseScore": {
+     "low": 0.226,
+     "high": 0.62,
+     "meanLow": 0.3933736263736263,
+     "meanHigh": 0.3933736263736263,
+     "different": 0,
+     "range": 0
+    },
+    "fishingPotentialScore": {
+     "low": 0.342,
+     "high": 0.725,
+     "meanLow": 0.4747802197802196,
+     "meanHigh": 0.4747802197802196,
+     "different": 0,
+     "range": 0
+    },
+    "shoreDefenseScore": {
+     "low": 0.164,
+     "high": 0.887,
+     "meanLow": 0.431868131868132,
+     "meanHigh": 0.6718681318681317,
+     "different": 182,
+     "range": 0.2400000000000001
+    },
+    "inlandLinkBonusScore": {
+     "low": 0.026,
+     "high": 0.603,
+     "meanLow": 0.2280934065934067,
+     "meanHigh": 0.2280934065934067,
+     "different": 0,
+     "range": 0
+    },
+    "coastalOpportunityScore": {
+     "low": 0.24,
+     "high": 0.675,
+     "meanLow": 0.3994285714285714,
+     "meanHigh": 0.49047802197802204,
+     "different": 182,
+     "range": 0.10900000000000004
+    },
+    "exceptionalityScore": {
+     "low": 0.235,
+     "high": 0.692,
+     "meanLow": 0.3867417582417584,
+     "meanHigh": 0.49624175824175826,
+     "different": 182,
+     "range": 0.14300000000000002
+    }
+   },
+   "changes": {
+    "lower": {
+     "packet": "b9264f80f5923d43157283b3adbc0d6a63ffb66c65998808f12f99445ed23342",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    },
+    "upper": {
+     "packet": "cda212c121096503f5dfdf7f09eea175108231720b6ca0c05df28ff8d39a5439",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    }
+   },
+   "before": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 6,
+    "invalid_macro_record": 89
+   }
+  },
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 17,
+     "max": 0.0010000000000000009,
+     "average": 0.0000934065934065935
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 3,
+     "max": 0.0010000000000000009,
+     "average": 0.0000164835164835165
+    },
+    "coastalOpportunityScore": {
+     "changed": 8,
+     "max": 0.0010000000000000009,
+     "average": 0.000043956043956043995
+    },
+    "exceptionalityScore": {
+     "changed": 7,
+     "max": 0.0010000000000000009,
+     "average": 0.0000384615384615385
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 17,
+     "max": 0.0010000000000000009,
+     "average": 0.0000934065934065935
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 3,
+     "max": 0.0010000000000000009,
+     "average": 0.0000164835164835165
+    },
+    "coastalOpportunityScore": {
+     "changed": 3,
+     "max": 0.0010000000000000009,
+     "average": 0.0000164835164835165
+    },
+    "exceptionalityScore": {
+     "changed": 1,
+     "max": 0.0010000000000000009,
+     "average": 0.000005494505494505499
+    }
+   }
+  },
+  "rejected": [
+   "different calendar in coverage",
+   "different certificate",
+   "different intersection",
+   "different clock",
+   "different approach",
+   "different domains"
+  ],
+  "changes": {
+   "seed": 2027808484,
+   "start": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "finish": "56403dcceefdfeb09692403f94cfdc57a2504ee6a8fe0a7513b5aeaa3648d2f3",
+   "land": 8454,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 50,
+     "mean": 0.00009520267341040463,
+     "maximum": 0.17940299999999998
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 976,
+     "mean": 0.0005350686416184964,
+     "maximum": 0.259065
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 832,
+     "mean": 0.0004847875722543356,
+     "maximum": 0.123737
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "d8e407a86037a5ac0fa7d71477cb0f02dab558c5dd8fd80486f406a3a99e0f27",
+    "d94c8167ae32e78afc94a3012672d1a25bac856f1ab2678b51ab40b0c40aa9a4",
+    "64b13f24c15066953ad0807a6ac8bbd63645510550d2c4f47796a32716fe1230",
+    "d7723f0779729fa959f52fb973d0b49fa2b8645ba253ba620e618833bee52f6a"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      3628,
+      26,
+      10,
+      296,
+      12,
+      945,
+      839,
+      2698
+     ],
+     "nonAdditive": 1591,
+     "beyondFinalRounding": 36,
+     "peak": 1080,
+     "site": {
+      "i": 18936,
+      "x": 197254,
+      "y": 198998,
+      "z": 249030,
+      "t": 249694
+     },
+     "absolute": [
+      0.00008300437662644902,
+      0.00008296061036195884,
+      0.000024818902294771707,
+      0.000024479418026969482,
+      0.00009836669032410693,
+      6.354388455169151e-7
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      4611,
+      26,
+      14,
+      8,
+      9,
+      529,
+      852,
+      2405
+     ],
+     "nonAdditive": 906,
+     "beyondFinalRounding": 30,
+     "peak": 941,
+     "site": {
+      "i": 18936,
+      "x": 106388,
+      "y": 107904,
+      "z": 147663,
+      "t": 148238
+     },
+     "absolute": [
+      0.000059194109297374024,
+      0.000059232197776200614,
+      0.000012301277501774307,
+      0.00001205476697421339,
+      0.00006574426307073574,
+      3.787556186420629e-7
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      3388,
+      15,
+      25,
+      330,
+      16,
+      990,
+      1096,
+      2594
+     ],
+     "nonAdditive": 998,
+     "beyondFinalRounding": 37,
+     "peak": 860,
+     "site": {
+      "i": 18936,
+      "x": 162374,
+      "y": 163776,
+      "z": 209691,
+      "t": 210233
+     },
+     "absolute": [
+      0.000060496924532765556,
+      0.00006044464158977999,
+      0.000027453276555476697,
+      0.00002723799384906553,
+      0.0000751815708540336,
+      4.1353205583155905e-7
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      4725,
+      9,
+      12,
+      296,
+      0,
+      1050,
+      425,
+      1937
+     ],
+     "nonAdditive": 869,
+     "beyondFinalRounding": 26,
+     "peak": 1185,
+     "site": {
+      "i": 18936,
+      "x": 182279,
+      "y": 184177,
+      "z": 232206,
+      "t": 232919
+     },
+     "absolute": [
+      0.00007408895197539626,
+      0.00007387532528980364,
+      0.000014181215992429619,
+      0.000014117577478116869,
+      0.00008197161107168204,
+      6.058670451857109e-7
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      4131,
+      5,
+      8,
+      5,
+      16,
+      726,
+      1184,
+      2379
+     ],
+     "nonAdditive": 966,
+     "beyondFinalRounding": 11,
+     "peak": 1257,
+     "site": {
+      "i": 18936,
+      "x": 52418,
+      "y": 54354,
+      "z": 91237,
+      "t": 91916
+     },
+     "absolute": [
+      0.00006374378992193044,
+      0.00006372178850248403,
+      0.000011897090134847409,
+      0.000011597350366690324,
+      0.00007442867281760114,
+      3.988644428672818e-7
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      2542,
+      4,
+      4,
+      120,
+      0,
+      2381,
+      645,
+      2758
+     ],
+     "nonAdditive": 1456,
+     "beyondFinalRounding": 9,
+     "peak": 2633,
+     "site": {
+      "i": 18936,
+      "x": 521469,
+      "y": 525614,
+      "z": 611719,
+      "t": 613231
+     },
+     "absolute": [
+      0.0002013184291459664,
+      0.0002009575348947244,
+      0.00004900082801040927,
+      0.000048436006624083276,
+      0.00024399739768157086,
+      0.0000010710906079962148
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      3499,
+      4,
+      13,
+      19,
+      11,
+      863,
+      1152,
+      2893
+     ],
+     "nonAdditive": 1510,
+     "beyondFinalRounding": 9,
+     "peak": 1383,
+     "site": {
+      "i": 18936,
+      "x": 134340,
+      "y": 136522,
+      "z": 179693,
+      "t": 180492
+     },
+     "absolute": [
+      0.00007784468890466051,
+      0.00007778495386799148,
+      0.000021032528980364324,
+      0.00002063733144073811,
+      0.00009745079252424887,
+      4.976342559735036e-7
+     ]
+    }
+   }
+  }
+ },
+ {
+  "seed": 2027808484,
+  "mode": "coupled-2-16-2-ticks",
+  "key": 4,
+  "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+  "packet": "96f1afb8ec9c1562e0314d224c5ce882a186c0d265182369f2a136f4a0289415",
+  "domains": {
+   "seed": 2027808484,
+   "mode": "coupled-2-16-2-ticks",
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "input": "0d0c76e8745d5fdb57db1e32229ade6c9ce8b0525ce3dc1259546b447a26a85e",
+   "areas": "19672838269b9db48eae6b169fd34b598db284e267f1cdcf1d6bc8141c99c750",
+   "hash": "65e7dda2943c9d0a5510117cc9bdac6f4284acfa57037227265596ead593f353",
+   "ledger": "6ab6090ee55f4c072d3147850cac80751f4f05731e1f00b59d42f196117cb371",
+   "fields": {
+    "climate": [
+     "coldPressure",
+     "heatPressure",
+     "humidityPressure",
+     "climateExposurePressure"
+    ],
+    "season": [
+     "seasonalityStrength",
+     "annualSwingStrength",
+     "environmentalCycleClarity"
+    ],
+    "terrain": [
+     "terrainHarshness",
+     "slopeBurden",
+     "fragmentationBurden",
+     "mobilityTerrainPenalty"
+    ],
+    "historical": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "measured": [
+     "waterReliabilityInverse",
+     "waterStress",
+     "droughtPressure",
+     "floodInstability"
+    ],
+    "food": [
+     "foodStress",
+     "foodReliabilityInverse",
+     "fertilitySupportInverse",
+     "scarcityBaseline"
+    ],
+    "scarcity": [
+     "scarcityCadence",
+     "deficitPersistence",
+     "shortageRecurrence"
+    ]
+   },
+   "sourceChange": {
+    "foodStress": {
+     "total": 2987,
+     "changed": 2987,
+     "mean": 0.15597996049548,
+     "maximum": 0.343888
+    },
+    "foodReliabilityInverse": {
+     "total": 2987,
+     "changed": 2987,
+     "mean": 0.16589500401740853,
+     "maximum": 0.326174
+    },
+    "fertilitySupportInverse": {
+     "total": 2987,
+     "changed": 2987,
+     "mean": 0.09530132373619037,
+     "maximum": 0.225783
+    },
+    "scarcityBaseline": {
+     "total": 2987,
+     "changed": 2987,
+     "mean": 0.15137957582859043,
+     "maximum": 0.323552
+    },
+    "scarcityCadence": {
+     "total": 2987,
+     "changed": 2986,
+     "mean": 0.16043460395045184,
+     "maximum": 0.363537
+    },
+    "deficitPersistence": {
+     "total": 2987,
+     "changed": 2987,
+     "mean": 0.3755639768998992,
+     "maximum": 0.739728
+    },
+    "shortageRecurrence": {
+     "total": 2987,
+     "changed": 2987,
+     "mean": 0.18527286943421464,
+     "maximum": 0.391136
+    }
+   },
+   "change": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 2761,
+     "mean": 0.5879737210982637,
+     "maximum": 1
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.3835757257947999,
+     "maximum": 0.879017
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 2768,
+     "mean": 0.48129867666185416,
+     "maximum": 0.865176
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 126,
+     "mean": 0.0007422424132947983,
+     "maximum": 0.134889
+    }
+   },
+   "physical": {
+    "exposed": 5791,
+    "marine": 759,
+    "bandsWithoutDryApproach": 13
+   },
+   "timing": {
+    "lake": 357,
+    "continuous": 2312,
+    "mixed": 675,
+    "sea": 759,
+    "missing": 358,
+    "all": "3481a56fc5ece729c7d0e7dede8c661b784462d96684d0d7ea8b4443d61450bd",
+    "dry": "71d85fde49c84f44d1a86e31bbacf96c5432635cef3803c883d912efa3580dea"
+   },
+   "gate": {
+    "available": [
+     "continents",
+     "seaRegions",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "missing": [
+     "archipelagoRegions",
+     "coastalOpportunityMap",
+     "chokepoints",
+     "macroRoutes",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "blockingField": "seaRegions[].stormPressure",
+    "incomplete": 89,
+    "accepted": [
+     "continents",
+     "mountainSystems",
+     "volcanicZones",
+     "riverBasins",
+     "climateBands",
+     "reliefRegions"
+    ],
+    "block": {
+     "macro": false,
+     "macroErrors": 94,
+     "examples": [
+      "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+      "[macroGeographyPackage] Missing required key \"chokepoints\".",
+      "[macroGeographyPackage] Missing required key \"macroRoutes\".",
+      "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+      "[macroGeographyPackage] Missing required key \"validationReport\".",
+      "[macroGeographyPackage] seaRegions[0] [seaRegionRecord] \"stormPressure\" must be a number in the 0..1 range."
+     ],
+     "intake": false,
+     "issues": 96,
+     "byCode": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 6,
+      "invalid_macro_record": 89
+     },
+     "first": {
+      "severity": "error",
+      "code": "missing_required_root_support",
+      "path": "macroGeographyPackage.validationReport",
+      "message": "MacroGeographyPackage missing required Phase 2 root support field: validationReport."
+     },
+     "failure": {
+      "name": "Error",
+      "message": "[worldgen/phase2] Invalid MacroGeographyPackage intake: missing_required_root_support:macroGeographyPackage.validationReport, missing_required_root_record_collection:macroGeographyPackage.archipelagoRegions, missing_required_root_record_collection:macroGeographyPackage.coastalOpportunityMap, missing_required_root_record_collection:macroGeographyPackage.chokepoints, missing_required_root_record_collection:macroGeographyPackage.macroRoutes, missing_required_root_record_collection:macroGeographyPackage.isolatedZones, missing_required_root_record_collection:macroGeographyPackage.strategicRegions, invalid_macro_record:macroGeographyPackage.seaRegions[0], invalid_macro_record:macroGeographyPackage.seaRegions[1], invalid_macro_record:macroGeographyPackage.seaRegions[2], invalid_macro_record:macroGeographyPackage.sea"
+     },
+     "export": false,
+     "import": false,
+     "handoff": null
+    }
+   },
+   "unreadStorm": true
+  },
+  "ports": {
+   "version": "lab-physical-opportunity-1",
+   "seed": 2027808484,
+   "origin": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "source": "612646176d1f7c193e5652760076e581086baff45b6d20992c64804161920555",
+   "owner": "d1ae91bc7c3d5431ccb03d175da38731e5796b13127f37297c33933561bacb2d",
+   "blocks": {
+    "harbor": "faff6990a426d12a5d8f586f7fbe5ef66b3c0abe5d6c239d820438251a7ae866",
+    "landing": "a2756e53659f289a54d981b9499cfe586a84db7ebb231fde79a6d457fb2fca14",
+    "fishing": "5d9e55eaca6c90af189232ed4cb234f75c76a0a0eeaf9af07470c8a956db12d2",
+    "defense": "d03e9478e0a677d4c5ecb15142d559aa0dfd31236b8fd57fa627c82db060715b",
+    "inland": "254a12ceded1f058c22852da163f43b3ef7837328ed94082a7911e79409f0003",
+    "composite": "93878bccecb16e739ba054454eb9f8e64d19f09ef71370367e39e4cc6a044e3c"
+   },
+   "mode": "coupled-2-16-2-ticks",
+   "signature": "1f067a4569ed492164a3344428cf3d9bb4e3b6b856345c5450924548c3e872fe",
+   "sha": "263b1e3e2a7e1cfafe6a2a98bddb2805ca935e1b9441a381de1f530de80e8583",
+   "records": 182,
+   "withRiver": 86,
+   "scores": {
+    "harborQualityScore": {
+     "low": 0.166,
+     "high": 0.986,
+     "meanLow": 0.43257692307692325,
+     "meanHigh": 0.6325769230769228,
+     "different": 182,
+     "range": 0.20000000000000007
+    },
+    "landingEaseScore": {
+     "low": 0.226,
+     "high": 0.62,
+     "meanLow": 0.3933736263736263,
+     "meanHigh": 0.3933736263736263,
+     "different": 0,
+     "range": 0
+    },
+    "fishingPotentialScore": {
+     "low": 0.338,
+     "high": 0.725,
+     "meanLow": 0.4722857142857142,
+     "meanHigh": 0.4722857142857142,
+     "different": 0,
+     "range": 0
+    },
+    "shoreDefenseScore": {
+     "low": 0.164,
+     "high": 0.887,
+     "meanLow": 0.431868131868132,
+     "meanHigh": 0.6718681318681317,
+     "different": 182,
+     "range": 0.2400000000000001
+    },
+    "inlandLinkBonusScore": {
+     "low": 0.026,
+     "high": 0.6,
+     "meanLow": 0.22795054945054954,
+     "meanHigh": 0.22795054945054954,
+     "different": 0,
+     "range": 0
+    },
+    "coastalOpportunityScore": {
+     "low": 0.24,
+     "high": 0.675,
+     "meanLow": 0.3988571428571428,
+     "meanHigh": 0.48998351648351646,
+     "different": 182,
+     "range": 0.10900000000000004
+    },
+    "exceptionalityScore": {
+     "low": 0.235,
+     "high": 0.692,
+     "meanLow": 0.3859725274725275,
+     "meanHigh": 0.49561538461538446,
+     "different": 182,
+     "range": 0.14300000000000007
+    }
+   },
+   "changes": {
+    "lower": {
+     "packet": "2295f9cc300471b06381cdc64008afdad58a21f3acf6396ff7c07996eeaf9901",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    },
+    "upper": {
+     "packet": "9191b027b1f5c32b5bf4b82865d2c8c1343d975e400de1e194b31f1400886404",
+     "issues": {
+      "missing_required_root_support": 1,
+      "missing_required_root_record_collection": 5,
+      "invalid_macro_record": 89
+     }
+    }
+   },
+   "before": {
+    "missing_required_root_support": 1,
+    "missing_required_root_record_collection": 6,
+    "invalid_macro_record": 89
+   }
+  },
+  "pairs": {
+   "lower": {
+    "harborQualityScore": {
+     "changed": 1,
+     "max": 0.0010000000000000009,
+     "average": 0.000005494505494505499
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 164,
+     "max": 0.008000000000000007,
+     "average": 0.002686813186813187
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 34,
+     "max": 0.015000000000000013,
+     "average": 0.0004890109890109886
+    },
+    "coastalOpportunityScore": {
+     "changed": 92,
+     "max": 0.016000000000000014,
+     "average": 0.0007802197802197809
+    },
+    "exceptionalityScore": {
+     "changed": 92,
+     "max": 0.021999999999999964,
+     "average": 0.0009505494505494511
+    }
+   },
+   "upper": {
+    "harborQualityScore": {
+     "changed": 1,
+     "max": 0.0010000000000000009,
+     "average": 0.000005494505494505499
+    },
+    "landingEaseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "fishingPotentialScore": {
+     "changed": 164,
+     "max": 0.008000000000000007,
+     "average": 0.002686813186813187
+    },
+    "shoreDefenseScore": {
+     "changed": 0,
+     "max": 0,
+     "average": 0
+    },
+    "inlandLinkBonusScore": {
+     "changed": 34,
+     "max": 0.015000000000000013,
+     "average": 0.0004890109890109886
+    },
+    "coastalOpportunityScore": {
+     "changed": 75,
+     "max": 0.01599999999999996,
+     "average": 0.0006758241758241752
+    },
+    "exceptionalityScore": {
+     "changed": 66,
+     "max": 0.020999999999999963,
+     "average": 0.0007747252747252739
+    }
+   }
+  },
+  "rejected": [
+   "different calendar in coverage",
+   "different certificate",
+   "different intersection",
+   "different clock",
+   "different approach",
+   "different domains"
+  ],
+  "changes": {
+   "seed": 2027808484,
+   "start": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "finish": "03775b9a645c5d5e3454e77aac6e81d318cb633db669a84f8719924eb71430cd",
+   "land": 8454,
+   "prior": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "measured": {
+    "waterReliabilityInverse": {
+     "total": 2768,
+     "changed": 1010,
+     "mean": 0.00141376950867052,
+     "maximum": 0.20146299999999998
+    },
+    "waterStress": {
+     "total": 2768,
+     "changed": 1537,
+     "mean": 0.02550653684971095,
+     "maximum": 0.897503
+    },
+    "droughtPressure": {
+     "total": 2768,
+     "changed": 1379,
+     "mean": 0.021639969291907507,
+     "maximum": 0.890237
+    },
+    "floodInstability": {
+     "total": 2768,
+     "changed": 0,
+     "mean": 0,
+     "maximum": 0
+    }
+   },
+   "corners": [
+    "d8e407a86037a5ac0fa7d71477cb0f02dab558c5dd8fd80486f406a3a99e0f27",
+    "c0746364d16c40a10ef28bd607b04d03360c424713d6aa89a1862b149a517d62",
+    "58e871dbb5c3faa0bd705284ee515da081c6a6a8bfef7939f0afc72bb8d9465b",
+    "19e327950a53991265bd34d954cc4a50b61adf8d0ccd4f6ccd90fcdf3132392e"
+   ],
+   "unchanged": true,
+   "results": {
+    "foodStress": {
+     "counts": [
+      2710,
+      32,
+      0,
+      0,
+      10,
+      110,
+      204,
+      5388
+     ],
+     "nonAdditive": 3868,
+     "beyondFinalRounding": 2272,
+     "peak": 173079,
+     "site": {
+      "i": 25614,
+      "x": 13580,
+      "y": 196663,
+      "z": 105781,
+      "t": 115785
+     },
+     "absolute": [
+      0.003762187248639697,
+      0.00375386160397445,
+      0.0030268312041637096,
+      0.0026324073811213626,
+      0.005334004849775254,
+      0.0009915643482375208
+     ]
+    },
+    "foodReliabilityInverse": {
+     "counts": [
+      3864,
+      12,
+      0,
+      1,
+      7,
+      159,
+      199,
+      4212
+     ],
+     "nonAdditive": 3333,
+     "beyondFinalRounding": 1982,
+     "peak": 108170,
+     "site": {
+      "i": 25614,
+      "x": 0,
+      "y": 117483,
+      "z": 31990,
+      "t": 41303
+     },
+     "absolute": [
+      0.0023864636858291935,
+      0.002500036077596404,
+      0.0021904771705701445,
+      0.0019227770286255027,
+      0.003596781523539153,
+      0.000709847764371895
+     ]
+    },
+    "fertilitySupportInverse": {
+     "counts": [
+      2242,
+      0,
+      1,
+      1,
+      6,
+      144,
+      446,
+      5614
+     ],
+     "nonAdditive": 3782,
+     "beyondFinalRounding": 2355,
+     "peak": 132544,
+     "site": {
+      "i": 25614,
+      "x": 17925,
+      "y": 158135,
+      "z": 82795,
+      "t": 90461
+     },
+     "absolute": [
+      0.003022484977525432,
+      0.003103633309675893,
+      0.0024966497515968773,
+      0.002181918500118287,
+      0.004195761887863733,
+      0.0007272966643009226
+     ]
+    },
+    "scarcityBaseline": {
+     "counts": [
+      3992,
+      10,
+      0,
+      0,
+      13,
+      156,
+      69,
+      4214
+     ],
+     "nonAdditive": 2956,
+     "beyondFinalRounding": 1932,
+     "peak": 180417,
+     "site": {
+      "i": 25614,
+      "x": 0,
+      "y": 192073,
+      "z": 93125,
+      "t": 104781
+     },
+     "absolute": [
+      0.0035695559498462267,
+      0.003715029926661935,
+      0.0026424284362431983,
+      0.0021838629051336646,
+      0.004836923704755146,
+      0.0010173928317955996
+     ]
+    },
+    "scarcityCadence": {
+     "counts": [
+      3472,
+      11,
+      0,
+      4,
+      3,
+      130,
+      341,
+      4493
+     ],
+     "nonAdditive": 3019,
+     "beyondFinalRounding": 1878,
+     "peak": 148870,
+     "site": {
+      "i": 5149,
+      "x": 11519,
+      "y": 208909,
+      "z": 147019,
+      "t": 195539
+     },
+     "absolute": [
+      0.0028885427016796784,
+      0.0029118403122782117,
+      0.00332643482375207,
+      0.0029772602318429145,
+      0.005042495150224746,
+      0.0009959694819020582
+     ]
+    },
+    "deficitPersistence": {
+     "counts": [
+      1355,
+      4,
+      0,
+      2,
+      2,
+      228,
+      158,
+      6705
+     ],
+     "nonAdditive": 4612,
+     "beyondFinalRounding": 2341,
+     "peak": 376388,
+     "site": {
+      "i": 25614,
+      "x": 196927,
+      "y": 594076,
+      "z": 368849,
+      "t": 389610
+     },
+     "absolute": [
+      0.00963940809084457,
+      0.009478189141234918,
+      0.0067802165838656255,
+      0.0057780671871303525,
+      0.013084760350130117,
+      0.002332500236574403
+     ]
+    },
+    "shortageRecurrence": {
+     "counts": [
+      2742,
+      0,
+      0,
+      5,
+      6,
+      126,
+      291,
+      5284
+     ],
+     "nonAdditive": 3645,
+     "beyondFinalRounding": 2028,
+     "peak": 208283,
+     "site": {
+      "i": 24114,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "t": 208283
+     },
+     "absolute": [
+      0.003871182872013248,
+      0.003903248994558789,
+      0.003910255855216466,
+      0.003457719895907263,
+      0.006272903477643719,
+      0.0011466542465105275
+     ]
+    }
+   }
+  }
+ }
+]

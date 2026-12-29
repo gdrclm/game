@@ -1,0 +1,2282 @@
+[
+ {
+  "before": {
+   "seed": 2027808484,
+   "origin": "735fd130c1203801a6495d877df81b7433b48f535e7f89972ff01bbecbc7f086",
+   "calendar": "sill-2-16-1",
+   "wind": "d1f018077c773576ef16d2ad5527a3fa6e58f13ff860efe6e55ffbbfff22c716",
+   "full": {
+    "blocks": 875304.0,
+    "groups": 39,
+    "predicted": 0.24496087705359898,
+    "source": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.24833886620782536,
+      "estimate": 0.24496087705359898,
+      "bias": -0.0033779891542263796,
+      "groupRMSE": 0.028383004676108155,
+      "blockRMSE": 0.1060439739778856,
+      "mae": 0.02090586027387961
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.24737985618204353,
+      "estimate": 0.24496087705359898,
+      "bias": -0.0024189791284445483,
+      "groupRMSE": 0.023756017876368603,
+      "blockRMSE": 0.10643930260504335,
+      "mae": 0.018210753477177894
+     }
+    },
+    "sector": {
+     "missing": 0.03871226453894876,
+     "used": 36,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.2507969344958156,
+      "estimate": 0.24603671595013815,
+      "bias": -0.00476021854567743,
+      "groupRMSE": 0.04086712323685687,
+      "blockRMSE": 0.10441990618336591,
+      "mae": 0.029711181959557173
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.24496087705359898,
+      "change": -0.0026287731106699633,
+      "meanAbsolute": 0.004852371926292497,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.24496087705359898,
+      "change": 0.0016746535956778774,
+      "meanAbsolute": 0.008431113051410213,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.24496087705359898,
+      "change": -1.7954898066041455e-06,
+      "meanAbsolute": 5.000051266823377e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 24314,
+    "matchedOff": 0.7149675998281739,
+    "missing": 0,
+    "outside": 576
+   },
+   "exposed": {
+    "blocks": 751142.4008941879,
+    "groups": 36,
+    "predicted": 0.21894866652841039,
+    "source": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22175408181363476,
+      "estimate": 0.21894866652841044,
+      "bias": -0.002805415285224322,
+      "groupRMSE": 0.025278941505178183,
+      "blockRMSE": 0.0977645474172385,
+      "mae": 0.01869447867442551
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22075676282317874,
+      "estimate": 0.2189486665284104,
+      "bias": -0.00180809629476833,
+      "groupRMSE": 0.02228439382483759,
+      "blockRMSE": 0.09800445435003771,
+      "mae": 0.017044011950335794
+     }
+    },
+    "sector": {
+     "missing": 0.040594291912449516,
+     "used": 33,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.22014145825461062,
+      "estimate": 0.21914863361344383,
+      "bias": -0.0009928246411667896,
+      "groupRMSE": 0.03746030731556898,
+      "blockRMSE": 0.0940052440742904,
+      "mae": 0.027111172324289196
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.21894866652841039,
+      "change": -0.002430555487541958,
+      "meanAbsolute": 0.004477674038923449,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2189486665284104,
+      "change": 0.001937084252540547,
+      "meanAbsolute": 0.009136300527073564,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.21894866652841039,
+      "change": 9.171101376338684e-07,
+      "meanAbsolute": 2.8171557765744086e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 24314,
+    "matchedOff": 0.7178654039874972,
+    "missing": 0,
+    "outside": 304
+   },
+   "waterEdge": {
+    "blocks": 70992.0,
+    "groups": 28,
+    "predicted": 0.24622677617707778,
+    "source": {
+     "missing": 0.0,
+     "used": 28,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.24946662458682156,
+      "estimate": 0.24622677617707778,
+      "bias": -0.003239848409743784,
+      "groupRMSE": 0.039459746234770554,
+      "blockRMSE": 0.11770507285306094,
+      "mae": 0.03211993790798506
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 28,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2547001426920108,
+      "estimate": 0.24622677617707778,
+      "bias": -0.008473366514933023,
+      "groupRMSE": 0.025429474211362317,
+      "blockRMSE": 0.1257676641171322,
+      "mae": 0.019221401576032873
+     }
+    },
+    "sector": {
+     "missing": 0.026186049132296597,
+     "used": 26,
+     "missingGroups": [
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.25152782922929423,
+      "estimate": 0.24847165613347302,
+      "bias": -0.0030561730958212074,
+      "groupRMSE": 0.05724034827187175,
+      "blockRMSE": 0.11731206070065338,
+      "mae": 0.04714656578630509
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.24622677617707778,
+      "change": -0.0033454385635367147,
+      "meanAbsolute": 0.004746730689835026,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.24622677617707778,
+      "change": -0.001183804725504549,
+      "meanAbsolute": 0.006277395206175245,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.24622677617707778,
+      "change": 1.375731468691387e-08,
+      "meanAbsolute": 1.375731468691387e-08,
+      "worst": 0.0001085176982503766
+     }
+    },
+    "cells": 1972,
+    "matchedOff": 0.7011635113815641,
+    "missing": 0,
+    "outside": 0
+   },
+   "exposedEdge": {
+    "blocks": 59328.214605067034,
+    "groups": 26,
+    "predicted": 0.22794206411757467,
+    "source": {
+     "missing": 0.0,
+     "used": 26,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22895936352476137,
+      "estimate": 0.2279420641175747,
+      "bias": -0.0010172994071866726,
+      "groupRMSE": 0.03428797053980773,
+      "blockRMSE": 0.10835425599185931,
+      "mae": 0.027373460325915994
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 26,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.23347014292275564,
+      "estimate": 0.22794206411757467,
+      "bias": -0.005528078805180969,
+      "groupRMSE": 0.02406567382732992,
+      "blockRMSE": 0.11594309125948893,
+      "mae": 0.0182669993847581
+     }
+    },
+    "sector": {
+     "missing": 0.031334163894445405,
+     "used": 24,
+     "missingGroups": [
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.22862996686567622,
+      "estimate": 0.23005108904752683,
+      "bias": 0.0014211221818506148,
+      "groupRMSE": 0.04976222574663255,
+      "blockRMSE": 0.10624945088754172,
+      "mae": 0.04065241074197465
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.22794206411757467,
+      "change": -0.002688551029761246,
+      "meanAbsolute": 0.004329676534468753,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.22794206411757467,
+      "change": -0.0014093396854165038,
+      "meanAbsolute": 0.006816909312371272,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.22794206411757467,
+      "change": 1.6461969920294487e-08,
+      "meanAbsolute": 1.6461969920294487e-08,
+      "worst": 0.0001085176982503766
+     }
+    },
+    "cells": 1972,
+    "matchedOff": 0.7035747888831415,
+    "missing": 0,
+    "outside": 0
+   },
+   "bank": {
+    "blocks": 71064.0,
+    "groups": 8,
+    "predicted": 0.1883850441640456,
+    "source": {
+     "missing": 0.00012664640324214793,
+     "used": 7,
+     "missingGroups": [
+      454
+     ],
+     "comparison": {
+      "archive": 0.18150084517599646,
+      "estimate": 0.18839617564453728,
+      "bias": 0.006895330468540822,
+      "groupRMSE": 0.014387192109794963,
+      "blockRMSE": 0.11674019454381254,
+      "mae": 0.014053184900958261
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 8,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.19414402320710178,
+      "estimate": 0.1883850441640456,
+      "bias": -0.005758979043056167,
+      "groupRMSE": 0.008774150682868386,
+      "blockRMSE": 0.11426286116687466,
+      "mae": 0.006224177494254499
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.1883850441640456,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.1883850441640456,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.1883850441640456,
+      "change": -2.5679586968604257e-06,
+      "meanAbsolute": 3.0266645937003196e-06,
+      "worst": 0.00016240862317010163
+     }
+    },
+    "cells": 1974,
+    "matchedOff": 0.1993836541708882,
+    "missing": 9,
+    "outside": 0
+   },
+   "allDry": {
+    "blocks": 304344.0,
+    "groups": 9,
+    "predicted": 0.18703945752808204,
+    "source": {
+     "missing": 2.9571800331204164e-05,
+     "used": 8,
+     "missingGroups": [
+      454
+     ],
+     "comparison": {
+      "archive": 0.18733879017964927,
+      "estimate": 0.18704201667200765,
+      "bias": -0.00029677350764162336,
+      "groupRMSE": 0.015875886831587156,
+      "blockRMSE": 0.1231887596880603,
+      "mae": 0.01485976884862691
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 9,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.1912637319568673,
+      "estimate": 0.18703945752808204,
+      "bias": -0.004224274428785257,
+      "groupRMSE": 0.00948659562600561,
+      "blockRMSE": 0.11694625971970522,
+      "mae": 0.007318633113494357
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.18703945752808204,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.18703945752808204,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.18703945752808204,
+      "change": 6.287454136509153e-05,
+      "meanAbsolute": 6.818634457144748e-05,
+      "worst": 0.0007674900549063529
+     }
+    },
+    "cells": 8454,
+    "matchedOff": 0.41898641011487003,
+    "missing": 9,
+    "outside": 288
+   },
+   "north": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.2872706211900645,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.3217642452356539,
+      "estimate": 0.2872706211900645,
+      "bias": -0.034493624045589366,
+      "groupRMSE": 0.05508425381688363,
+      "blockRMSE": 0.1465545126274152,
+      "mae": 0.0480582562376246
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.3110139950983981,
+      "estimate": 0.2872706211900645,
+      "bias": -0.023743373908333587,
+      "groupRMSE": 0.04209313296119393,
+      "blockRMSE": 0.14049169104624296,
+      "mae": 0.037767811738549664
+     }
+    },
+    "sector": {
+     "missing": 0.25,
+     "used": 4,
+     "missingGroups": [
+      167
+     ],
+     "comparison": {
+      "archive": 0.3766788561106332,
+      "estimate": 0.2982259465497473,
+      "bias": -0.07845290956088585,
+      "groupRMSE": 0.08798579043676379,
+      "blockRMSE": 0.17482135182519817,
+      "mae": 0.07845290956088585
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.2872706211900645,
+      "change": -0.010531104119252767,
+      "meanAbsolute": 0.010531104119252767,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2872706211900645,
+      "change": 0.008856369610114594,
+      "meanAbsolute": 0.008856369610114594,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.2872706211900645,
+      "change": -0.00015299454745591745,
+      "meanAbsolute": 0.0001801239720185116,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   },
+   "south": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.40628825944314906,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.4158363705074385,
+      "estimate": 0.40628825944314906,
+      "bias": -0.009548111064289433,
+      "groupRMSE": 0.01573889287105633,
+      "blockRMSE": 0.13467846035090336,
+      "mae": 0.013030902672863923
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41460261139755317,
+      "estimate": 0.40628825944314906,
+      "bias": -0.008314351954404109,
+      "groupRMSE": 0.013587032499766873,
+      "blockRMSE": 0.13390821417655813,
+      "mae": 0.011724876920276382
+     }
+    },
+    "sector": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.4158492075275069,
+      "estimate": 0.40628825944314906,
+      "bias": -0.009560948084357868,
+      "groupRMSE": 0.021870067290541032,
+      "blockRMSE": 0.1329934809390946,
+      "mae": 0.018144038861184406
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.40628825944314906,
+      "change": -0.00014847361690793295,
+      "meanAbsolute": 0.005500010969621892,
+      "worst": 0.009219144356283404
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.40628825944314906,
+      "change": 0.00186824781487753,
+      "meanAbsolute": 0.0026601911473946166,
+      "worst": 0.0070258539263948205
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.40628825944314906,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   }
+  },
+  "after": {
+   "seed": 2027808484,
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "calendar": "coupled-2-16-1-ticks",
+   "wind": "0a919591aff84963399409ce3e883e761ff37b69f85c9a6412420a8890444f54",
+   "full": {
+    "blocks": 875304.0,
+    "groups": 39,
+    "predicted": 0.24477208488035646,
+    "source": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.24834100927198427,
+      "estimate": 0.24477208488035648,
+      "bias": -0.003568924391627787,
+      "groupRMSE": 0.028668989176264266,
+      "blockRMSE": 0.10605820933435517,
+      "mae": 0.021046381824910063
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2473453441049164,
+      "estimate": 0.24477208488035646,
+      "bias": -0.0025732592245599484,
+      "groupRMSE": 0.023975046488878635,
+      "blockRMSE": 0.10642747986693668,
+      "mae": 0.018314619886922345
+     }
+    },
+    "sector": {
+     "missing": 0.03871226453894876,
+     "used": 36,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.2507028556246127,
+      "estimate": 0.24584032087894547,
+      "bias": -0.004862534745667224,
+      "groupRMSE": 0.041099749659413695,
+      "blockRMSE": 0.10460377870863428,
+      "mae": 0.029813498159547
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.24477208488035646,
+      "change": -0.0026185379287155756,
+      "meanAbsolute": 0.004842136744338109,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.24477208488035646,
+      "change": 0.0017647179914681045,
+      "meanAbsolute": 0.00836117273379778,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.24477208488035646,
+      "change": -1.7954898066041455e-06,
+      "meanAbsolute": 5.000051266823377e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 24314,
+    "matchedOff": 0.45313970917532653,
+    "missing": 0,
+    "outside": 576
+   },
+   "exposed": {
+    "blocks": 751142.4008941881,
+    "groups": 36,
+    "predicted": 0.21881910766775936,
+    "source": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22175491098801503,
+      "estimate": 0.21881910766775936,
+      "bias": -0.00293580332025567,
+      "groupRMSE": 0.025501057246312867,
+      "blockRMSE": 0.0977745583483377,
+      "mae": 0.018791653042448696
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22073232812786828,
+      "estimate": 0.2188191076677594,
+      "bias": -0.0019132204601088887,
+      "groupRMSE": 0.022446124145323702,
+      "blockRMSE": 0.097994975381815,
+      "mae": 0.0171159224486682
+     }
+    },
+    "sector": {
+     "missing": 0.0405942919124495,
+     "used": 33,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.22007754828572923,
+      "estimate": 0.21901359286940936,
+      "bias": -0.0010639554163198728,
+      "groupRMSE": 0.03763676230460099,
+      "blockRMSE": 0.09414604128006257,
+      "mae": 0.027182303099442227
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.21881910766775942,
+      "change": -0.0024234276654264086,
+      "meanAbsolute": 0.0044705462168078995,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2188191076677594,
+      "change": 0.0020002971791675166,
+      "meanAbsolute": 0.009088018008806327,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.21881910766775942,
+      "change": 9.171101376338681e-07,
+      "meanAbsolute": 2.8171557765744078e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 24314,
+    "matchedOff": 0.4186520930341433,
+    "missing": 0,
+    "outside": 304
+   },
+   "waterEdge": {
+    "blocks": 70992.0,
+    "groups": 28,
+    "predicted": 0.24605451477142537,
+    "source": {
+     "missing": 0.0,
+     "used": 28,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.24944723983343792,
+      "estimate": 0.24605451477142537,
+      "bias": -0.003392725062012547,
+      "groupRMSE": 0.03968239435089266,
+      "blockRMSE": 0.1177005950748203,
+      "mae": 0.03227281456025381
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 28,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2546436785969901,
+      "estimate": 0.24605451477142537,
+      "bias": -0.008589163825564738,
+      "groupRMSE": 0.02565520371087564,
+      "blockRMSE": 0.12574123302376172,
+      "mae": 0.019337198886664603
+     }
+    },
+    "sector": {
+     "missing": 0.026186049132296597,
+     "used": 26,
+     "missingGroups": [
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.2514686037340885,
+      "estimate": 0.2482947625846602,
+      "bias": -0.0031738411494283136,
+      "groupRMSE": 0.05743023996962983,
+      "blockRMSE": 0.11746847554335013,
+      "mae": 0.04726423383991219
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.24605451477142537,
+      "change": -0.003332642740970174,
+      "meanAbsolute": 0.004733934867268486,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.24605451477142537,
+      "change": -0.0010548506647374977,
+      "meanAbsolute": 0.006204068586555511,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.24605451477142537,
+      "change": 1.375731468691387e-08,
+      "meanAbsolute": 1.375731468691387e-08,
+      "worst": 0.0001085176982503766
+     }
+    },
+    "cells": 1972,
+    "matchedOff": 0.6576656524678837,
+    "missing": 0,
+    "outside": 0
+   },
+   "exposedEdge": {
+    "blocks": 59328.214605067034,
+    "groups": 26,
+    "predicted": 0.22783126094688302,
+    "source": {
+     "missing": 0.0,
+     "used": 26,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2289468947298514,
+      "estimate": 0.22783126094688302,
+      "bias": -0.0011156337829683893,
+      "groupRMSE": 0.03445285369277196,
+      "blockRMSE": 0.10835112721926816,
+      "mae": 0.027471794701697676
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 26,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.23343382369771026,
+      "estimate": 0.22783126094688302,
+      "bias": -0.005602562750827239,
+      "groupRMSE": 0.024219288000375705,
+      "blockRMSE": 0.11592464992471194,
+      "mae": 0.01834148333040437
+     }
+    },
+    "sector": {
+     "missing": 0.031334163894445405,
+     "used": 24,
+     "missingGroups": [
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.2285916689700524,
+      "estimate": 0.22993670164315924,
+      "bias": 0.001345032673106844,
+      "groupRMSE": 0.04990350499410106,
+      "blockRMSE": 0.10636114270631093,
+      "mae": 0.04072850025071839
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.22783126094688302,
+      "change": -0.0026803204124235375,
+      "meanAbsolute": 0.004321445917131045,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.22783126094688302,
+      "change": -0.0013263929641097755,
+      "meanAbsolute": 0.006769743657828995,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.22783126094688302,
+      "change": 1.6461969920294487e-08,
+      "meanAbsolute": 1.6461969920294487e-08,
+      "worst": 0.0001085176982503766
+     }
+    },
+    "cells": 1972,
+    "matchedOff": 0.6537961094049741,
+    "missing": 0,
+    "outside": 0
+   },
+   "bank": {
+    "blocks": 71064.0,
+    "groups": 8,
+    "predicted": 0.1883850441640456,
+    "source": {
+     "missing": 0.00012664640324214793,
+     "used": 7,
+     "missingGroups": [
+      454
+     ],
+     "comparison": {
+      "archive": 0.18150084517599646,
+      "estimate": 0.18839617564453728,
+      "bias": 0.006895330468540822,
+      "groupRMSE": 0.014387192109794963,
+      "blockRMSE": 0.11674019454381254,
+      "mae": 0.014053184900958261
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 8,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.19414402320710178,
+      "estimate": 0.1883850441640456,
+      "bias": -0.005758979043056167,
+      "groupRMSE": 0.008774150682868386,
+      "blockRMSE": 0.11426286116687466,
+      "mae": 0.006224177494254499
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.1883850441640456,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.1883850441640456,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.1883850441640456,
+      "change": -2.5679586968604257e-06,
+      "meanAbsolute": 3.0266645937003196e-06,
+      "worst": 0.00016240862317010163
+     }
+    },
+    "cells": 1974,
+    "matchedOff": 0.19623156591241697,
+    "missing": 9,
+    "outside": 0
+   },
+   "allDry": {
+    "blocks": 304344.0,
+    "groups": 9,
+    "predicted": 0.18703945752808204,
+    "source": {
+     "missing": 2.9571800331204164e-05,
+     "used": 8,
+     "missingGroups": [
+      454
+     ],
+     "comparison": {
+      "archive": 0.18733879017964927,
+      "estimate": 0.18704201667200765,
+      "bias": -0.00029677350764162336,
+      "groupRMSE": 0.015875886831587156,
+      "blockRMSE": 0.1231887596880603,
+      "mae": 0.01485976884862691
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 9,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.1912637319568673,
+      "estimate": 0.18703945752808204,
+      "bias": -0.004224274428785257,
+      "groupRMSE": 0.00948659562600561,
+      "blockRMSE": 0.11694625971970522,
+      "mae": 0.007318633113494357
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.18703945752808204,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.18703945752808204,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.18703945752808204,
+      "change": 6.287454136509153e-05,
+      "meanAbsolute": 6.818634457144748e-05,
+      "worst": 0.0007674900549063529
+     }
+    },
+    "cells": 8454,
+    "matchedOff": 0.4179185395473543,
+    "missing": 9,
+    "outside": 288
+   },
+   "north": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.2872706211900645,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.3217642452356539,
+      "estimate": 0.2872706211900645,
+      "bias": -0.034493624045589366,
+      "groupRMSE": 0.05508425381688363,
+      "blockRMSE": 0.1465545126274152,
+      "mae": 0.0480582562376246
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.3110139950983981,
+      "estimate": 0.2872706211900645,
+      "bias": -0.023743373908333587,
+      "groupRMSE": 0.04209313296119393,
+      "blockRMSE": 0.14049169104624296,
+      "mae": 0.037767811738549664
+     }
+    },
+    "sector": {
+     "missing": 0.25,
+     "used": 4,
+     "missingGroups": [
+      167
+     ],
+     "comparison": {
+      "archive": 0.3766788561106332,
+      "estimate": 0.2982259465497473,
+      "bias": -0.07845290956088585,
+      "groupRMSE": 0.08798579043676379,
+      "blockRMSE": 0.17482135182519817,
+      "mae": 0.07845290956088585
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.2872706211900645,
+      "change": -0.010531104119252767,
+      "meanAbsolute": 0.010531104119252767,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2872706211900645,
+      "change": 0.008856369610114594,
+      "meanAbsolute": 0.008856369610114594,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.2872706211900645,
+      "change": -0.00015299454745591745,
+      "meanAbsolute": 0.0001801239720185116,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   },
+   "south": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.40628825944314906,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.4158363705074385,
+      "estimate": 0.40628825944314906,
+      "bias": -0.009548111064289433,
+      "groupRMSE": 0.01573889287105633,
+      "blockRMSE": 0.13467846035090336,
+      "mae": 0.013030902672863923
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41460261139755317,
+      "estimate": 0.40628825944314906,
+      "bias": -0.008314351954404109,
+      "groupRMSE": 0.013587032499766873,
+      "blockRMSE": 0.13390821417655813,
+      "mae": 0.011724876920276382
+     }
+    },
+    "sector": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.4158492075275069,
+      "estimate": 0.40628825944314906,
+      "bias": -0.009560948084357868,
+      "groupRMSE": 0.021870067290541032,
+      "blockRMSE": 0.1329934809390946,
+      "mae": 0.018144038861184406
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.40628825944314906,
+      "change": -0.00014847361690793295,
+      "meanAbsolute": 0.005500010969621892,
+      "worst": 0.009219144356283404
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.40628825944314906,
+      "change": 0.00186824781487753,
+      "meanAbsolute": 0.0026601911473946166,
+      "worst": 0.0070258539263948205
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.40628825944314906,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   }
+  }
+ },
+ {
+  "before": {
+   "seed": 1168653571,
+   "origin": "2d4342700001b885a4b58ee2cf38756f0087a1d592c1a25af7919670f4e314df",
+   "calendar": "sill-2-16-1",
+   "wind": "38428f064a67fc76a0f26390433aef73f84fcca743d00d6ee697624c1915c63d",
+   "full": {
+    "blocks": 920952.0,
+    "groups": 39,
+    "predicted": 0.2526289607055049,
+    "source": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2545373483154538,
+      "estimate": 0.2526289607055049,
+      "bias": -0.001908387609948936,
+      "groupRMSE": 0.02888501872654184,
+      "blockRMSE": 0.10697188869472186,
+      "mae": 0.021231670342319906
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2535019172916788,
+      "estimate": 0.2526289607055049,
+      "bias": -0.000872956586173923,
+      "groupRMSE": 0.02467507660462484,
+      "blockRMSE": 0.10726456933844875,
+      "mae": 0.018786678773922795
+     }
+    },
+    "sector": {
+     "missing": 0.03928977840321754,
+     "used": 36,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.25948428351208463,
+      "estimate": 0.2538919095538241,
+      "bias": -0.00559237395826051,
+      "groupRMSE": 0.04094921543417008,
+      "blockRMSE": 0.10553613725007635,
+      "mae": 0.029609552803125466
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.2526289607055049,
+      "change": -0.003038758184515801,
+      "meanAbsolute": 0.005239218043691354,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2526289607055049,
+      "change": 0.0014279609682567216,
+      "meanAbsolute": 0.008297229539272795,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.2526289607055049,
+      "change": -2.3798652790835566e-06,
+      "meanAbsolute": 5.849784643042906e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 25582,
+    "matchedOff": 0.7334833954429764,
+    "missing": 0,
+    "outside": 576
+   },
+   "exposed": {
+    "blocks": 791548.9551451171,
+    "groups": 36,
+    "predicted": 0.22734459680269886,
+    "source": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22900272738339678,
+      "estimate": 0.22734459680269892,
+      "bias": -0.0016581305806978586,
+      "groupRMSE": 0.025934790524263313,
+      "blockRMSE": 0.09941437337273687,
+      "mae": 0.01905290829938369
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22786522343351795,
+      "estimate": 0.22734459680269892,
+      "bias": -0.0005206266308190322,
+      "groupRMSE": 0.02320091355028167,
+      "blockRMSE": 0.0994668851977662,
+      "mae": 0.017578176503214672
+     }
+    },
+    "sector": {
+     "missing": 0.04025236861159319,
+     "used": 33,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.22985639053305656,
+      "estimate": 0.22776514934795383,
+      "bias": -0.0020912411851027324,
+      "groupRMSE": 0.03794761797388365,
+      "blockRMSE": 0.0960776948413296,
+      "mae": 0.02726102787087557
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.22734459680269892,
+      "change": -0.002937429841727482,
+      "meanAbsolute": 0.004939808867792272,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2273445968026989,
+      "change": 0.0016548182312233462,
+      "meanAbsolute": 0.008951849251575357,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.22734459680269892,
+      "change": 8.690822276853683e-07,
+      "meanAbsolute": 3.1681022791038883e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 25582,
+    "matchedOff": 0.7345734801782421,
+    "missing": 0,
+    "outside": 304
+   },
+   "waterEdge": {
+    "blocks": 72540.0,
+    "groups": 29,
+    "predicted": 0.22894153984266372,
+    "source": {
+     "missing": 0.0,
+     "used": 29,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.23101465239157806,
+      "estimate": 0.22894153984266374,
+      "bias": -0.0020731125489143187,
+      "groupRMSE": 0.03703022914296727,
+      "blockRMSE": 0.11123737642638049,
+      "mae": 0.02908430753785968
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 29,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.23519569248374783,
+      "estimate": 0.2289415398426637,
+      "bias": -0.006254152641084143,
+      "groupRMSE": 0.024502946015815874,
+      "blockRMSE": 0.11816813271610871,
+      "mae": 0.018268298632363608
+     }
+    },
+    "sector": {
+     "missing": 0.027998345740281223,
+     "used": 26,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.23251237670500097,
+      "estimate": 0.2304501270826226,
+      "bias": -0.0020622496223783593,
+      "groupRMSE": 0.053833054768409515,
+      "blockRMSE": 0.11080999715802702,
+      "mae": 0.042964991279743486
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.22894153984266374,
+      "change": -0.003196240599324494,
+      "meanAbsolute": 0.004335676044809168,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2289415398426637,
+      "change": 2.2917625207279297e-05,
+      "meanAbsolute": 0.0059168584597801815,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.22894153984266374,
+      "change": -1.2261087014712543e-06,
+      "meanAbsolute": 2.4109173176043983e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 2015,
+    "matchedOff": 0.7060242624758754,
+    "missing": 0,
+    "outside": 36
+   },
+   "exposedEdge": {
+    "blocks": 61773.07915567274,
+    "groups": 27,
+    "predicted": 0.20929958904006365,
+    "source": {
+     "missing": 0.0,
+     "used": 27,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2092079884840552,
+      "estimate": 0.20929958904006365,
+      "bias": 9.160055600845873e-05,
+      "groupRMSE": 0.031826709511712375,
+      "blockRMSE": 0.10164149077786323,
+      "mae": 0.024481867900681412
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 27,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2125990053887866,
+      "estimate": 0.20929958904006363,
+      "bias": -0.0032994163487229666,
+      "groupRMSE": 0.022888111585828222,
+      "blockRMSE": 0.10779783822808257,
+      "mae": 0.01718357436952033
+     }
+    },
+    "sector": {
+     "missing": 0.030442725582102245,
+     "used": 24,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.20833182996357996,
+      "estimate": 0.21052282392082086,
+      "bias": 0.0021909939572409,
+      "groupRMSE": 0.04644002254825819,
+      "blockRMSE": 0.09950566441899596,
+      "mae": 0.036611000120656156
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.20929958904006365,
+      "change": -0.0026472142693181357,
+      "meanAbsolute": 0.0039565693182351536,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.20929958904006363,
+      "change": -3.7385069377923676e-05,
+      "meanAbsolute": 0.006345153299422226,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.20929958904006365,
+      "change": 1.8291952012589986e-07,
+      "meanAbsolute": 1.2083988047662095e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 2015,
+    "matchedOff": 0.715786568740804,
+    "missing": 0,
+    "outside": 19
+   },
+   "bank": {
+    "blocks": 55152.0,
+    "groups": 8,
+    "predicted": 0.19050263223749955,
+    "source": {
+     "missing": 0.0,
+     "used": 8,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.18280280580957972,
+      "estimate": 0.19050263223749955,
+      "bias": 0.007699826427919831,
+      "groupRMSE": 0.014377130909437931,
+      "blockRMSE": 0.11728928661919824,
+      "mae": 0.014013721849222439
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 8,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.1965683862015589,
+      "estimate": 0.19050263223749958,
+      "bias": -0.006065753964059312,
+      "groupRMSE": 0.009098261045914137,
+      "blockRMSE": 0.11508025195665986,
+      "mae": 0.006410223075306191
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.19050263223749955,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.19050263223749958,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.19050263223749955,
+      "change": -2.162485432672929e-06,
+      "meanAbsolute": 2.767019121772062e-06,
+      "worst": 0.00016240862317010163
+     }
+    },
+    "cells": 1532,
+    "matchedOff": 0.24140557006092253,
+    "missing": 0,
+    "outside": 0
+   },
+   "allDry": {
+    "blocks": 258696.0,
+    "groups": 9,
+    "predicted": 0.18779424132979264,
+    "source": {
+     "missing": 0.0,
+     "used": 9,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.18846841507990056,
+      "estimate": 0.18779424132979267,
+      "bias": -0.0006741737501078926,
+      "groupRMSE": 0.01629082247109036,
+      "blockRMSE": 0.12379604976798658,
+      "mae": 0.01515128027037828
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 9,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.19194000484939708,
+      "estimate": 0.18779424132979264,
+      "bias": -0.0041457635196044396,
+      "groupRMSE": 0.009479492524937544,
+      "blockRMSE": 0.11711834613033126,
+      "mae": 0.007384140828638595
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.18779424132979264,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.18779424132979264,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.18779424132979264,
+      "change": 7.809505413114118e-05,
+      "meanAbsolute": 8.162076317852998e-05,
+      "worst": 0.0007674900549063529
+     }
+    },
+    "cells": 7186,
+    "matchedOff": 0.42685236725732134,
+    "missing": 0,
+    "outside": 468
+   },
+   "north": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.27872131575175096,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.30605381041433927,
+      "estimate": 0.27872131575175096,
+      "bias": -0.027332494662588303,
+      "groupRMSE": 0.05221329591953361,
+      "blockRMSE": 0.1403811839160129,
+      "mae": 0.04428828490263242
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2970826287453948,
+      "estimate": 0.27872131575175096,
+      "bias": -0.018361312993643852,
+      "groupRMSE": 0.040864820972797186,
+      "blockRMSE": 0.13515562445262413,
+      "mae": 0.03589186028141399
+     }
+    },
+    "sector": {
+     "missing": 0.3125,
+     "used": 4,
+     "missingGroups": [
+      167
+     ],
+     "comparison": {
+      "archive": 0.3650479332265168,
+      "estimate": 0.28977434786117584,
+      "bias": -0.07527358536534096,
+      "groupRMSE": 0.08604690004373677,
+      "blockRMSE": 0.16997644140501283,
+      "mae": 0.07527358536534093
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.27872131575175096,
+      "change": -0.010412934969148508,
+      "meanAbsolute": 0.010412934969148508,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.27872131575175096,
+      "change": 0.009919012907802453,
+      "meanAbsolute": 0.009919012907802453,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.27872131575175096,
+      "change": -0.00019124318431989681,
+      "meanAbsolute": 0.0002251549650231395,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   },
+   "south": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.4224209034771657,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41792724982460233,
+      "estimate": 0.4224209034771657,
+      "bias": 0.0044936536525633786,
+      "groupRMSE": 0.013875307495654101,
+      "blockRMSE": 0.13570534300299356,
+      "mae": 0.010365753331873876
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41710186749180733,
+      "estimate": 0.4224209034771657,
+      "bias": 0.005319035985358378,
+      "groupRMSE": 0.014405927354664972,
+      "blockRMSE": 0.13470394525856005,
+      "mae": 0.010628450341131765
+     }
+    },
+    "sector": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41054649615069694,
+      "estimate": 0.4224209034771657,
+      "bias": 0.011874407326468772,
+      "groupRMSE": 0.018367369970318608,
+      "blockRMSE": 0.13179917987959575,
+      "mae": 0.012606085680874821
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.4224209034771657,
+      "change": 0.0008382813392441755,
+      "meanAbsolute": 0.005399916203063107,
+      "worst": 0.010549380203408232
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.4224209034771657,
+      "change": -0.0007925180176548141,
+      "meanAbsolute": 0.002523152681781382,
+      "worst": 0.0070258539263948205
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.4224209034771657,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   }
+  },
+  "after": {
+   "seed": 1168653571,
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "calendar": "coupled-2-16-1-ticks",
+   "wind": "8b3ac62badc4a2e7f4b49679e21ff1c9db182ac50d460098976e5d6e4da4e73d",
+   "full": {
+    "blocks": 920952.0,
+    "groups": 39,
+    "predicted": 0.2524371984601011,
+    "source": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2545543283562701,
+      "estimate": 0.2524371984601011,
+      "bias": -0.0021171298961690233,
+      "groupRMSE": 0.02913796146926052,
+      "blockRMSE": 0.10699857054311747,
+      "mae": 0.021357296921991207
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 39,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.25348418619486696,
+      "estimate": 0.2524371984601011,
+      "bias": -0.0010469877347658585,
+      "groupRMSE": 0.02486154376238967,
+      "blockRMSE": 0.10726672373498386,
+      "mae": 0.01887759421596588
+     }
+    },
+    "sector": {
+     "missing": 0.03928977840321754,
+     "used": 36,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.2593707288786917,
+      "estimate": 0.25369230488522276,
+      "bias": -0.005678423993468962,
+      "groupRMSE": 0.04114586944125011,
+      "blockRMSE": 0.10571403594343659,
+      "mae": 0.029695602838333984
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.2524371984601011,
+      "change": -0.0030307599258904234,
+      "meanAbsolute": 0.005231219785065977,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2524371984601011,
+      "change": 0.001486994813608119,
+      "meanAbsolute": 0.00823278604935862,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.2524371984601011,
+      "change": -2.3798652790835566e-06,
+      "meanAbsolute": 5.849784643042906e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 25582,
+    "matchedOff": 0.5006591005828751,
+    "missing": 0,
+    "outside": 576
+   },
+   "exposed": {
+    "blocks": 791548.9551451171,
+    "groups": 36,
+    "predicted": 0.22721737668795045,
+    "source": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22901366167670714,
+      "estimate": 0.2272173766879505,
+      "bias": -0.0017962849887566412,
+      "groupRMSE": 0.0261226432718577,
+      "blockRMSE": 0.09943312420165819,
+      "mae": 0.0191366344235395
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 36,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.22785307313281317,
+      "estimate": 0.2272173766879505,
+      "bias": -0.0006356964448626656,
+      "groupRMSE": 0.023333265976202642,
+      "blockRMSE": 0.09946808756267755,
+      "mae": 0.01763881803335532
+     }
+    },
+    "sector": {
+     "missing": 0.04025236861159319,
+     "used": 33,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.2297813809975922,
+      "estimate": 0.22763259354829601,
+      "bias": -0.0021487874492961967,
+      "groupRMSE": 0.03808957030725947,
+      "blockRMSE": 0.09620766016334255,
+      "mae": 0.02731857413506903
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.2272173766879505,
+      "change": -0.002932070015471035,
+      "meanAbsolute": 0.004934449041535824,
+      "worst": 0.05562175101266181
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2272173766879505,
+      "change": 0.0016947077279060646,
+      "meanAbsolute": 0.008908948363195624,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.2272173766879505,
+      "change": 8.690822276853683e-07,
+      "meanAbsolute": 3.1681022791038883e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 25582,
+    "matchedOff": 0.468635520334143,
+    "missing": 0,
+    "outside": 304
+   },
+   "waterEdge": {
+    "blocks": 72540.0,
+    "groups": 29,
+    "predicted": 0.2288121459164372,
+    "source": {
+     "missing": 0.0,
+     "used": 29,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2310000915598019,
+      "estimate": 0.22881214591643728,
+      "bias": -0.0021879456433646083,
+      "groupRMSE": 0.03720851713452315,
+      "blockRMSE": 0.11123381739665135,
+      "mae": 0.02919914063230995
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 29,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.23515327955371348,
+      "estimate": 0.22881214591643717,
+      "bias": -0.006341133637276314,
+      "groupRMSE": 0.02467906194025804,
+      "blockRMSE": 0.11814700255306314,
+      "mae": 0.018355279628555782
+     }
+    },
+    "sector": {
+     "missing": 0.027998345740281223,
+     "used": 26,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.23246780660660935,
+      "estimate": 0.23031700598590488,
+      "bias": -0.0021508006207044683,
+      "groupRMSE": 0.053985039953545054,
+      "blockRMSE": 0.11093462694274851,
+      "mae": 0.043053542278069575
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.22881214591643723,
+      "change": -0.0031866290341865462,
+      "meanAbsolute": 0.0043260644796712195,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.22881214591643717,
+      "change": 0.00011978129680166073,
+      "meanAbsolute": 0.00586177926677359,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.22881214591643723,
+      "change": -1.2261087014712543e-06,
+      "meanAbsolute": 2.4109173176043983e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 2015,
+    "matchedOff": 0.5636752136752137,
+    "missing": 0,
+    "outside": 36
+   },
+   "exposedEdge": {
+    "blocks": 61773.07915567274,
+    "groups": 27,
+    "predicted": 0.20921772804463462,
+    "source": {
+     "missing": 0.0,
+     "used": 27,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.20919877658193398,
+      "estimate": 0.2092177280446346,
+      "bias": 1.8951462700617094e-05,
+      "groupRMSE": 0.031957989745020725,
+      "blockRMSE": 0.10163902659590167,
+      "mae": 0.024554516993989223
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 27,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.21257217287220004,
+      "estimate": 0.2092177280446346,
+      "bias": -0.003354444827565445,
+      "groupRMSE": 0.023007509505922116,
+      "blockRMSE": 0.10778318453846678,
+      "mae": 0.0172386028483628
+     }
+    },
+    "sector": {
+     "missing": 0.030442725582102245,
+     "used": 24,
+     "missingGroups": [
+      167,
+      191,
+      192
+     ],
+     "comparison": {
+      "archive": 0.20830356162670732,
+      "estimate": 0.2104383926060456,
+      "bias": 0.0021348309793382814,
+      "groupRMSE": 0.04655178730442227,
+      "blockRMSE": 0.09959370070947696,
+      "mae": 0.0366671630985588
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.20921772804463462,
+      "change": -0.0026411335179817403,
+      "meanAbsolute": 0.003950488566898757,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.2092177280446346,
+      "change": 2.3895678558770602e-05,
+      "meanAbsolute": 0.006310307478614116,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.20921772804463462,
+      "change": 1.8291952012589986e-07,
+      "meanAbsolute": 1.2083988047662095e-06,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 2015,
+    "matchedOff": 0.5522709361358623,
+    "missing": 0,
+    "outside": 19
+   },
+   "bank": {
+    "blocks": 55152.0,
+    "groups": 8,
+    "predicted": 0.19050263223749955,
+    "source": {
+     "missing": 0.0,
+     "used": 8,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.18280280580957972,
+      "estimate": 0.19050263223749955,
+      "bias": 0.007699826427919831,
+      "groupRMSE": 0.014377130909437931,
+      "blockRMSE": 0.11728928661919824,
+      "mae": 0.014013721849222439
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 8,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.1965683862015589,
+      "estimate": 0.19050263223749958,
+      "bias": -0.006065753964059312,
+      "groupRMSE": 0.009098261045914137,
+      "blockRMSE": 0.11508025195665986,
+      "mae": 0.006410223075306191
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.19050263223749955,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.19050263223749958,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.19050263223749955,
+      "change": -2.162485432672929e-06,
+      "meanAbsolute": 2.767019121772062e-06,
+      "worst": 0.00016240862317010163
+     }
+    },
+    "cells": 1532,
+    "matchedOff": 0.2397374528575573,
+    "missing": 0,
+    "outside": 0
+   },
+   "allDry": {
+    "blocks": 258696.0,
+    "groups": 9,
+    "predicted": 0.18779424132979264,
+    "source": {
+     "missing": 0.0,
+     "used": 9,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.18846841507990056,
+      "estimate": 0.18779424132979267,
+      "bias": -0.0006741737501078926,
+      "groupRMSE": 0.01629082247109036,
+      "blockRMSE": 0.12379604976798658,
+      "mae": 0.01515128027037828
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 9,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.19194000484939708,
+      "estimate": 0.18779424132979264,
+      "bias": -0.0041457635196044396,
+      "groupRMSE": 0.009479492524937544,
+      "blockRMSE": 0.11711834613033126,
+      "mae": 0.007384140828638595
+     }
+    },
+    "sector": null,
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.18779424132979264,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.18779424132979264,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.18779424132979264,
+      "change": 7.809505413114118e-05,
+      "meanAbsolute": 8.162076317852998e-05,
+      "worst": 0.0007674900549063529
+     }
+    },
+    "cells": 7186,
+    "matchedOff": 0.4263227881374277,
+    "missing": 0,
+    "outside": 468
+   },
+   "north": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.27872131575175096,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.30605381041433927,
+      "estimate": 0.27872131575175096,
+      "bias": -0.027332494662588303,
+      "groupRMSE": 0.05221329591953361,
+      "blockRMSE": 0.1403811839160129,
+      "mae": 0.04428828490263242
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.2970826287453948,
+      "estimate": 0.27872131575175096,
+      "bias": -0.018361312993643852,
+      "groupRMSE": 0.040864820972797186,
+      "blockRMSE": 0.13515562445262413,
+      "mae": 0.03589186028141399
+     }
+    },
+    "sector": {
+     "missing": 0.3125,
+     "used": 4,
+     "missingGroups": [
+      167
+     ],
+     "comparison": {
+      "archive": 0.3650479332265168,
+      "estimate": 0.28977434786117584,
+      "bias": -0.07527358536534096,
+      "groupRMSE": 0.08604690004373677,
+      "blockRMSE": 0.16997644140501283,
+      "mae": 0.07527358536534093
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.27872131575175096,
+      "change": -0.010412934969148508,
+      "meanAbsolute": 0.010412934969148508,
+      "worst": 0.030877024914405582
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.27872131575175096,
+      "change": 0.009919012907802453,
+      "meanAbsolute": 0.009919012907802453,
+      "worst": 0.04473977095561038
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.27872131575175096,
+      "change": -0.00019124318431989681,
+      "meanAbsolute": 0.0002251549650231395,
+      "worst": 0.0006662370389488581
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   },
+   "south": {
+    "blocks": 288.0,
+    "groups": 5,
+    "predicted": 0.4224209034771657,
+    "source": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41792724982460233,
+      "estimate": 0.4224209034771657,
+      "bias": 0.0044936536525633786,
+      "groupRMSE": 0.013875307495654101,
+      "blockRMSE": 0.13570534300299356,
+      "mae": 0.010365753331873876
+     }
+    },
+    "allSurfaces": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41710186749180733,
+      "estimate": 0.4224209034771657,
+      "bias": 0.005319035985358378,
+      "groupRMSE": 0.014405927354664972,
+      "blockRMSE": 0.13470394525856005,
+      "mae": 0.010628450341131765
+     }
+    },
+    "sector": {
+     "missing": 0.0,
+     "used": 5,
+     "missingGroups": [],
+     "comparison": {
+      "archive": 0.41054649615069694,
+      "estimate": 0.4224209034771657,
+      "bias": 0.011874407326468772,
+      "groupRMSE": 0.018367369970318608,
+      "blockRMSE": 0.13179917987959575,
+      "mae": 0.012606085680874821
+     }
+    },
+    "sensitivity": {
+     "low": {
+      "missing": 0.0,
+      "original": 0.4224209034771657,
+      "change": 0.0008382813392441755,
+      "meanAbsolute": 0.005399916203063107,
+      "worst": 0.010549380203408232
+     },
+     "high": {
+      "missing": 0.0,
+      "original": 0.4224209034771657,
+      "change": -0.0007925180176548141,
+      "meanAbsolute": 0.002523152681781382,
+      "worst": 0.0070258539263948205
+     },
+     "edge": {
+      "missing": 0.0,
+      "original": 0.4224209034771657,
+      "change": 0.0,
+      "meanAbsolute": 0.0,
+      "worst": 0.0
+     }
+    },
+    "cells": 8,
+    "matchedOff": 1.0,
+    "missing": 0,
+    "outside": 288
+   }
+  }
+ }
+]

@@ -89,7 +89,8 @@ class Witness(Ledger):
             raise ValueError('incompatible carrier')
         if version!=VERSION:
             from condensable import VERSION as LIMITED
-            if (version!=LIMITED or f.audit['attempts']!=counts or
+            expected=getattr(self,'column_version',LIMITED)
+            if (version!=expected or f.audit['attempts']!=counts or
                     f.audit['peakFraction']>1.+1.e-13 or manifest['flow']['faceBound']>1.+1.e-13):
                 raise ValueError('profile support')
             manifest['saturationTransfer']=f.audit.copy()
