@@ -1,5 +1,7 @@
 # transport
 
+[Сеть и календарь](../docs/context/review/phase2-lab/ALL_SHORES.md) · `docs/context/review/phase2-lab/route_state.py:load` → `axis_reach.py:reach,frontier` → `route_origins.py:describe` → `axis_endpoints.cjs:targets` → `axis_price.cjs:price` → `axis_routes.py:setup,previous`. Поиск `axis_search.py:CalendarSearch.solve`. Весь граф доступен для замены портов. 4 мира, 180 линий. [[phase2]] [[weather_sources]]
+
 [Карты 10–12](../docs/context/review/atlas5/atlas.pdf) · `atlas5.py:View.witness` восстанавливает адреса обоих путей. `join5.py:load` различает обходы, новые берега и физическую недостижимость.
 
 [Atlas-5](../docs/context/review/atlas5/HOURS.md) · `docs/context/review/atlas5/network5.py:run` строит две выборки на полной карте. `sailing5.py:sample` проверяет одновременность. `witness5.py:recover` и `certify_links5.py:verify` восстанавливают и проверяют линии. Источник времени в [[water_cycle]].

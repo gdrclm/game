@@ -1,0 +1,27 @@
+{
+ "sizes": [
+  1,
+  31,
+  32,
+  33,
+  63,
+  64,
+  65,
+  127,
+  128,
+  129,
+  193
+ ],
+ "frontiers": 18,
+ "reject": [
+  "duplicate",
+  "wet core",
+  "missing",
+  "foreign",
+  "loop",
+  "type",
+  "holes"
+ ],
+ "opposed": 0,
+ "aligned": 1
+}

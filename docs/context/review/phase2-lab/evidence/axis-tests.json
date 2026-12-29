@@ -1,0 +1,26 @@
+{
+ "union": 3.0,
+ "coincident": 5.0,
+ "closed": null,
+ "subdivisions": [
+  0.9965555555555554,
+  0.9965555555555556,
+  0.9965555555555554,
+  0.9965555555555555,
+  0.9965555555555556
+ ],
+ "queries": 900,
+ "finite": 572,
+ "branches": 86,
+ "reverse": 900,
+ "rejected": [
+  "endpoint",
+  "source",
+  "repeat",
+  "mask",
+  "cut",
+  "fake",
+  "negative",
+  "missing"
+ ]
+}

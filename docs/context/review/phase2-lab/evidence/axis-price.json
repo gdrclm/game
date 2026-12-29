@@ -1,0 +1,570 @@
+[
+ {
+  "version": "lab-route-price-1",
+  "seed": 2027808484,
+  "i": 5,
+  "source": "73f6de932c4eadde677b182abd43d024b38bb27c67c76ce378362f817b56974b",
+  "pressure": "eb63cedffef7e7bbef941e4afb1e4add8198e00e1b3394ba2019a793f2058e51",
+  "reach": "d89218dae419847be340db9559c64457b7bb3cf668b3af91297fb4ea3ac67f7d",
+  "referenceKm": 20015.086796020572,
+  "limit": 10,
+  "sha": "006a89fea33a25261587622436b977900853b3f2d39d01e5e8ae002917903ce8",
+  "pool": {
+   "cores": 77,
+   "usable": 76,
+   "mainland": 3,
+   "allMainland": 3,
+   "missed": [],
+   "island": 66,
+   "shores": 182,
+   "transfer": 101,
+   "limit": 10
+  },
+  "ends": [
+   -19538,
+   -106,
+   -4600,
+   237752,
+   237631,
+   1244864,
+   583416,
+   1261063,
+   1222407,
+   601223
+  ],
+  "cores": "a44325a971b1a7a162bdbf7c60f0ae56128a1665a8ad663c2ea139f0041e0577",
+  "price": "f4f4390b26c11e09c45ec5fb71abd3b63dc27a7104965e859f342bd691192eba",
+  "checks": {
+   "ties": 204,
+   "slopes": [
+    0.2799999999999999,
+    0.88
+   ],
+   "error": 9.877107977063204e-7,
+   "symmetric": true,
+   "reversed": true,
+   "changes": [
+    {
+     "name": "previous composite",
+     "move": {
+      "changed": 8454,
+      "range": [
+       0,
+       0.01200000000000001
+      ]
+     },
+     "land": {
+      "changed": 2907,
+      "range": [
+       0.0009999999999999454,
+       0.006000000000000005
+      ]
+     }
+    },
+    {
+     "name": "without storm",
+     "move": {
+      "changed": 32768,
+      "range": [
+       -0.07699999999999996,
+       -0.007000000000000006
+      ]
+     },
+     "land": {
+      "changed": 2907,
+      "range": [
+       -0.056999999999999995,
+       -0.01599999999999996
+      ]
+     }
+    },
+    {
+     "name": "without choke",
+     "move": {
+      "changed": 1972,
+      "range": [
+       -0.1070000000000002,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2907,
+      "range": [
+       -0.05400000000000005,
+       -0.012999999999999956
+      ]
+     }
+    },
+    {
+     "name": "without thermal",
+     "move": {
+      "changed": 8454,
+      "range": [
+       -0.09500000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2907,
+      "range": [
+       -0.046999999999999986,
+       -0.013999999999999957
+      ]
+     }
+    },
+    {
+     "name": "without wear",
+     "move": {
+      "changed": 1965,
+      "range": [
+       -0.009000000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2905,
+      "range": [
+       -0.012999999999999956,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  "movement": [
+   0.597,
+   1.132
+  ],
+  "transfer": [
+   0.404,
+   0.629
+  ],
+  "inactive": 0
+ },
+ {
+  "version": "lab-route-price-1",
+  "seed": 1168653571,
+  "i": 6,
+  "source": "8afdd5c3a944ee619c4bae78252a9602fb1f1a959905cc53e46ec3cfb1eba523",
+  "pressure": "773fbec78ac1a4b1a8e28cacdcec49e6ae85fe3f456c4d690ef82808741b49c7",
+  "reach": "a8dbf6e51a5dcc3cd97969308e4de02d0a0d4d13d29b399a0e46fc39fc721009",
+  "referenceKm": 20015.086796020572,
+  "limit": 10,
+  "sha": "26bbe0d27eb484f98f6f40799b147882c6d5b33340a27a7201f592272e49b528",
+  "pool": {
+   "cores": 179,
+   "usable": 179,
+   "mainland": 2,
+   "allMainland": 2,
+   "missed": [],
+   "island": 173,
+   "shores": 189,
+   "transfer": 184,
+   "limit": 10
+  },
+  "ends": [
+   -26613,
+   -14272,
+   1549703,
+   951416,
+   697336,
+   481528,
+   1052416,
+   1154688,
+   1066240,
+   1277824
+  ],
+  "cores": "ae74b05605ec2727828b4ddd4934a62d4f5d598ce1409d298cd8c6c46b06a259",
+  "price": "144d3847a2992193822f9b87418fdf574db3a436220caaba479006529668d144",
+  "checks": {
+   "ties": 250,
+   "slopes": [
+    0.2799999999999999,
+    0.88
+   ],
+   "error": 9.870803432954212e-7,
+   "symmetric": true,
+   "reversed": true,
+   "changes": [
+    {
+     "name": "previous composite",
+     "move": {
+      "changed": 7186,
+      "range": [
+       0,
+       0.01100000000000001
+      ]
+     },
+     "land": {
+      "changed": 2588,
+      "range": [
+       0.0009999999999999454,
+       0.006000000000000005
+      ]
+     }
+    },
+    {
+     "name": "without storm",
+     "move": {
+      "changed": 32768,
+      "range": [
+       -0.07699999999999996,
+       -0.007000000000000006
+      ]
+     },
+     "land": {
+      "changed": 2588,
+      "range": [
+       -0.056999999999999995,
+       -0.01599999999999996
+      ]
+     }
+    },
+    {
+     "name": "without choke",
+     "move": {
+      "changed": 2015,
+      "range": [
+       -0.1070000000000002,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2588,
+      "range": [
+       -0.05400000000000005,
+       -0.012999999999999956
+      ]
+     }
+    },
+    {
+     "name": "without thermal",
+     "move": {
+      "changed": 7186,
+      "range": [
+       -0.09300000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2588,
+      "range": [
+       -0.04700000000000004,
+       -0.014999999999999958
+      ]
+     }
+    },
+    {
+     "name": "without wear",
+     "move": {
+      "changed": 1530,
+      "range": [
+       -0.009000000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2588,
+      "range": [
+       -0.01200000000000001,
+       -0.0009999999999999454
+      ]
+     }
+    }
+   ]
+  },
+  "movement": [
+   0.597,
+   1.108
+  ],
+  "transfer": [
+   0.406,
+   0.583
+  ],
+  "inactive": 0
+ },
+ {
+  "version": "lab-route-price-1",
+  "seed": 1541067307,
+  "i": 10,
+  "source": "cd0e6d14be985e92774f853c860ba9471304e3207d188dd8fb367866ab28313c",
+  "pressure": "1a0c132977557afa318cfdf6032794b8150273eaa62e0440456b032043b5f9d5",
+  "reach": "574f7f48c6278c5c8b9555f4716957462d58d5b6985f0e286b17103194a2c281",
+  "referenceKm": 20015.086796020572,
+  "limit": 10,
+  "sha": "4684d9f96f2e40d8fa56d67afebd9823c133f11a26c71f38f1068ad25d76fa2f",
+  "pool": {
+   "cores": 44,
+   "usable": 44,
+   "mainland": 4,
+   "allMainland": 4,
+   "missed": [],
+   "island": 37,
+   "shores": 44,
+   "transfer": 44,
+   "limit": 10
+  },
+  "ends": [
+   -8450,
+   -1688,
+   -8616,
+   -29078,
+   1283591,
+   659776,
+   1399488,
+   965496,
+   945152,
+   615039
+  ],
+  "cores": "667f2aa913a095339f46f038074a82095cbcc333a131e0fa493696770a0699f0",
+  "price": "3fcfe5f1eb541ab9e01219037cd96178782fdda2a3f433187b4413a6a867ab96",
+  "checks": {
+   "ties": 178,
+   "slopes": [
+    0.2799999999999999,
+    0.88
+   ],
+   "error": 9.870803433509323e-7,
+   "symmetric": true,
+   "reversed": true,
+   "changes": [
+    {
+     "name": "previous composite",
+     "move": {
+      "changed": 7749,
+      "range": [
+       0,
+       0.01200000000000001
+      ]
+     },
+     "land": {
+      "changed": 2026,
+      "range": [
+       0.0009999999999999454,
+       0.0050000000000000044
+      ]
+     }
+    },
+    {
+     "name": "without storm",
+     "move": {
+      "changed": 32768,
+      "range": [
+       -0.07699999999999996,
+       -0.007000000000000006
+      ]
+     },
+     "land": {
+      "changed": 2026,
+      "range": [
+       -0.05399999999999999,
+       -0.016000000000000014
+      ]
+     }
+    },
+    {
+     "name": "without choke",
+     "move": {
+      "changed": 1606,
+      "range": [
+       -0.08000000000000007,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2026,
+      "range": [
+       -0.040000000000000036,
+       -0.012999999999999956
+      ]
+     }
+    },
+    {
+     "name": "without thermal",
+     "move": {
+      "changed": 7749,
+      "range": [
+       -0.08500000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2026,
+      "range": [
+       -0.04300000000000004,
+       -0.013999999999999957
+      ]
+     }
+    },
+    {
+     "name": "without wear",
+     "move": {
+      "changed": 1465,
+      "range": [
+       -0.009000000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2026,
+      "range": [
+       -0.01200000000000001,
+       -0.0009999999999999454
+      ]
+     }
+    }
+   ]
+  },
+  "movement": [
+   0.596,
+   1.105
+  ],
+  "transfer": [
+   0.404,
+   0.507
+  ],
+  "inactive": 0
+ },
+ {
+  "version": "lab-route-price-1",
+  "seed": 2027109451,
+  "i": 11,
+  "source": "479506c025ad884f4e89c2530b959e849cb449c578336d581e5e5a87f421662c",
+  "pressure": "1ae4f1066e1ccf20a2f1e017f4f3b5fdf0f35670c0e781ca348178da5c2756c8",
+  "reach": "dad7d3b5c64db94c430967589b67138fd91a435a1c1021358531505f8e5e078f",
+  "referenceKm": 20015.086796020572,
+  "limit": 10,
+  "sha": "5deae02892e7a594c1e3402ef19544682466ba5eb71240260d8633abdbd07d77",
+  "pool": {
+   "cores": 121,
+   "usable": 120,
+   "mainland": 3,
+   "allMainland": 3,
+   "missed": [],
+   "island": 114,
+   "shores": 132,
+   "transfer": 120,
+   "limit": 10
+  },
+  "ends": [
+   -10464,
+   -26076,
+   -29285,
+   1138247,
+   1704135,
+   590975,
+   981816,
+   743359,
+   737272,
+   1328768
+  ],
+  "cores": "b9156dfb95a600072ea425b68eddb398bf483a53748cebc99860ce9637eb7378",
+  "price": "68e95d36e94ce43938a018d0aaf93d5efed3107c2f9420fbb4eaf15339f69b67",
+  "checks": {
+   "ties": 214,
+   "slopes": [
+    0.2799999999999999,
+    0.88
+   ],
+   "error": 9.920842205246583e-7,
+   "symmetric": true,
+   "reversed": true,
+   "changes": [
+    {
+     "name": "previous composite",
+     "move": {
+      "changed": 8957,
+      "range": [
+       0,
+       0.01100000000000001
+      ]
+     },
+     "land": {
+      "changed": 2732,
+      "range": [
+       0.0010000000000000009,
+       0.006000000000000005
+      ]
+     }
+    },
+    {
+     "name": "without storm",
+     "move": {
+      "changed": 32768,
+      "range": [
+       -0.07699999999999996,
+       -0.007000000000000006
+      ]
+     },
+     "land": {
+      "changed": 2732,
+      "range": [
+       -0.056999999999999995,
+       -0.016000000000000014
+      ]
+     }
+    },
+    {
+     "name": "without choke",
+     "move": {
+      "changed": 2066,
+      "range": [
+       -0.10699999999999998,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2732,
+      "range": [
+       -0.05400000000000005,
+       -0.012999999999999956
+      ]
+     }
+    },
+    {
+     "name": "without thermal",
+     "move": {
+      "changed": 8957,
+      "range": [
+       -0.08900000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2732,
+      "range": [
+       -0.043999999999999984,
+       -0.013999999999999957
+      ]
+     }
+    },
+    {
+     "name": "without wear",
+     "move": {
+      "changed": 1757,
+      "range": [
+       -0.009000000000000008,
+       0
+      ]
+     },
+     "land": {
+      "changed": 2732,
+      "range": [
+       -0.01200000000000001,
+       -0.0009999999999999454
+      ]
+     }
+    }
+   ]
+  },
+  "movement": [
+   0.596,
+   1.132
+  ],
+  "transfer": [
+   0.406,
+   0.629
+  ],
+  "inactive": 0
+ }
+]

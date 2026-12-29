@@ -57,14 +57,14 @@ function control(land,macroSeed){
             temperatureBias:temperature,wetnessBias:wetness,seasonalityBias:seasonality,predictabilityBias:predictability,
             maritimeContextAvailable:n>0,oceanExposure:0,shelfExposure:0,marinePenetration:0};
     });
-    function climateFields(storm,perturb=false){
+    function climateFields(storm,perturb=false,omitMaritime=false){
         const decay=Array(N).fill(null),stress=Array(N).fill(null);
         let atCoast=0,nudge=0,total=0;
         for(const v of local){
             const stormPressure=metric(storm[v.id],'storm');
             const w=wear({...v,stormPressure});
             assert(v.shorelineAdjacency>0||w.burden===0);
-            const t=thermal({...v,stormStress:stormPressure,coastalDecayStress:w.burden,
+            const t=thermal({...v,stormStress:omitMaritime?0:stormPressure,coastalDecayStress:omitMaritime?0:w.burden,
                 biomeEnvelopeClassification,worldBounds});
             assert(t.biomeEnvelopeStress!==.35&&t.biomeEnvelopeStress>0,'unresolved climate class');
             decay[v.id]=metric(w.burden,'decay');
