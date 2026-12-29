@@ -89,7 +89,7 @@ class CalendarSearch:
         assert path[0]==src and path[-1]==dst and np.all(mask[self.parent[path]])
         return float(total[0]),path
 
-    def solve(self,src,dst,block=()):
+    def solve(self,src,dst,block=(),eligible=None):
         parent,active=self.parent,self.front
         if src==dst or not all(isinstance(j,(int,np.integer)) and 0<=j<len(parent) for j in (src,dst)):
             raise ValueError("invalid endpoints")
@@ -101,6 +101,9 @@ class CalendarSearch:
                 raise ValueError('invalid closure')
             ok[raw]=False
         work=[active[:,parent[src]]&active[:,parent[dst]]]
+        if eligible is not None:
+            vec(eligible,len(active),"b")
+            work[0] &= eligible
         best=np.inf
         path=None
         while work:

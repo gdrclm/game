@@ -1,0 +1,406 @@
+[
+ {
+  "version": "lab-sections-1",
+  "i": 5,
+  "seed": 2027808484,
+  "receipts": {
+   "prices": "006a89fea33a25261587622436b977900853b3f2d39d01e5e8ae002917903ce8",
+   "routes": "3d430d910e66850d8c753431ef8b6f019a354aac4c478868d3e7e9c6fa7d9e98",
+   "sill-clock": "34404014a9edef9828bd0dc5485bd9a2f1f686d7fd6048574029a9fedb6e11a0",
+   "detours": "bd99f7914bbb599ec6377c2d185dce9464b7d8e377567638374ba59ee9264b3e",
+   "detour-check": "0cb2036fd32c34ba49a16fdb184292e92c14eb296c9e50a106c44986494d9a60"
+  },
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "pressure": "eb63cedffef7e7bbef941e4afb1e4add8198e00e1b3394ba2019a793f2058e51",
+  "sha": "119850fb08d485a5a0e29e084bfaad9b7aa90d2defdfee623d8735fff2c8cb29",
+  "records": "cc91821bd5c6978db1ab7046bee25d7897cb9d333b85fa1b5855ccfe3e05dde8",
+  "why": {
+   "no qualifying disruption": 14,
+   "primary approach": 10,
+   "no geographic family": 13,
+   "sampled terminal": 14,
+   "confirmed": 5,
+   "same affected routes": 24,
+   "same opening": 9,
+   "unproven basin division": 1
+  },
+  "metrics": {
+   "scoreKey": "chokeValue",
+   "label": "choke usefulness",
+   "rawScore": 0.3878033597395052,
+   "score": 0.3878,
+   "band": "weak",
+   "componentScores": {
+    "chokepoint_count": 1,
+    "chokepoint_type_diversity": 0.3333,
+    "control_trade_strength": 0.158,
+    "structural_resilience": 0.4839,
+    "disputed_region_support": 0
+   },
+   "dominantDriverIds": [
+    "chokepoint_count",
+    "structural_resilience",
+    "chokepoint_type_diversity"
+   ],
+   "minimum": 0.3,
+   "provisional": true
+  },
+  "fields": [
+   {
+    "id": "survey_10_1431_2455",
+    "type": "island_chain_lock",
+    "km": 571.845233366619,
+    "count": 2,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.026
+   },
+   {
+    "id": "survey_10_5157_6949",
+    "type": "island_chain_lock",
+    "km": 1021.837872484862,
+    "count": 1,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.037
+   },
+   {
+    "id": "survey_10_12008_12017",
+    "type": "island_chain_lock",
+    "km": 1333.5069938644313,
+    "count": 4,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.039
+   },
+   {
+    "id": "survey_10_1153_1168",
+    "type": "island_chain_lock",
+    "km": 1473.9734589002512,
+    "count": 3,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.023
+   },
+   {
+    "id": "survey_10_12020_17140",
+    "type": "island_chain_lock",
+    "km": 1711.2775124655207,
+    "count": 4,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.001
+   }
+  ],
+  "tested": [
+   "geological ID as group",
+   "missing crossing",
+   "wrong site",
+   "foreign basin",
+   "missing route",
+   "duplicate",
+   "invented impact",
+   "no disruption",
+   "synthetic disconnection"
+  ],
+  "missing": [
+   "archipelagoRegions",
+   "macroRoutes",
+   "isolatedZones",
+   "strategicRegions"
+  ],
+  "issues": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 4
+  }
+ },
+ {
+  "version": "lab-sections-1",
+  "i": 6,
+  "seed": 1168653571,
+  "receipts": {
+   "prices": "26bbe0d27eb484f98f6f40799b147882c6d5b33340a27a7201f592272e49b528",
+   "routes": "8d87b5676f6833ad9f2789a30b1d2c26ff0c3e29f5e4c039f80cfba9592a7cef",
+   "sill-clock": "6632063fdddab0a3cc4e72740c6f37c14d11da30150a34463b7886fcb8e54601",
+   "detours": "f72ded9a223d3f60f71178378c069fbec4ed89fa00a0cc8b9be27e9b3b9fed5a",
+   "detour-check": "516520023b623d3b7b01338380b83daa083891497789f08b2b11cdc7d60e1aa6"
+  },
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "pressure": "773fbec78ac1a4b1a8e28cacdcec49e6ae85fe3f456c4d690ef82808741b49c7",
+  "sha": "7ff05b8863b263db9e48ab2c83d1328589f2c4e8b48cfbfa0f55c51f31f34ae4",
+  "records": "7f1d153431d023c75080eeb28d05917ee1be3245aba46b6f850447eaee0033f0",
+  "why": {
+   "confirmed": 3,
+   "no qualifying disruption": 14,
+   "sampled terminal": 14,
+   "primary approach": 45,
+   "no geographic family": 49,
+   "same affected routes": 3,
+   "same opening": 1
+  },
+  "metrics": {
+   "scoreKey": "chokeValue",
+   "label": "choke usefulness",
+   "rawScore": 0.4568220348129612,
+   "score": 0.4568,
+   "band": "thin",
+   "componentScores": {
+    "chokepoint_count": 1,
+    "chokepoint_type_diversity": 0.6667,
+    "control_trade_strength": 0.1938,
+    "structural_resilience": 0.5284,
+    "disputed_region_support": 0
+   },
+   "dominantDriverIds": [
+    "chokepoint_count",
+    "chokepoint_type_diversity",
+    "structural_resilience"
+   ],
+   "minimum": 0.3,
+   "provisional": true
+  },
+  "fields": [
+   {
+    "id": "survey_25_16652_17164",
+    "type": "island_chain_lock",
+    "km": 90.92474645021963,
+    "count": 2,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.005
+   },
+   {
+    "id": "survey_25_24984_24992",
+    "type": "island_chain_lock",
+    "km": 1144.7027382553554,
+    "count": 3,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0
+   },
+   {
+    "id": "survey_25_10972_15580",
+    "type": "coastal_inlet",
+    "km": 1784.0147959839876,
+    "count": 1,
+    "blocked": 0,
+    "bypass": false,
+    "meanPenalty": 0.002
+   }
+  ],
+  "tested": [
+   "geological ID as group",
+   "missing crossing",
+   "wrong site",
+   "foreign basin",
+   "missing route",
+   "duplicate",
+   "invented impact",
+   "no disruption",
+   "synthetic disconnection"
+  ],
+  "missing": [
+   "archipelagoRegions",
+   "macroRoutes",
+   "isolatedZones",
+   "strategicRegions"
+  ],
+  "issues": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 4
+  }
+ },
+ {
+  "version": "lab-sections-1",
+  "i": 10,
+  "seed": 1541067307,
+  "receipts": {
+   "prices": "4684d9f96f2e40d8fa56d67afebd9823c133f11a26c71f38f1068ad25d76fa2f",
+   "routes": "2a473c2c50efd176610cc76522595c84e37e0d60ca6ce5794348fc02f325c1c4",
+   "sill-clock": "776db6ad6f2bf9fc70ad5054a6cc25ddb94de8ff0d9ec695f2e1e3258b81e980",
+   "detours": "f41c10235de73b5a4fb8b98a2ea1f77dd861e7e55e504d79a2ab2b9ae3794f7c",
+   "detour-check": "62397203b3579ab56803bbac3a2d259706802659cfb046c573f082d2689178d0"
+  },
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "pressure": "1a0c132977557afa318cfdf6032794b8150273eaa62e0440456b032043b5f9d5",
+  "sha": "088d8da8408714d290f3ead04ec7de24fef069163c8c1a9b492f4077795a75d2",
+  "records": "0eff78df40d34708852efc05d042cc7804e29c79e5983ee9979c5b9500b42a38",
+  "why": {
+   "sampled terminal": 8,
+   "primary approach": 1,
+   "no qualifying disruption": 1,
+   "no geographic family": 8,
+   "confirmed": 2,
+   "same affected routes": 2,
+   "no independent impact": 1
+  },
+  "metrics": {
+   "scoreKey": "chokeValue",
+   "label": "choke usefulness",
+   "rawScore": 0.41720291865533804,
+   "score": 0.4172,
+   "band": "thin",
+   "componentScores": {
+    "chokepoint_count": 0.6667,
+    "chokepoint_type_diversity": 0.3333,
+    "control_trade_strength": 0.2202,
+    "structural_resilience": 0.8413,
+    "disputed_region_support": 0
+   },
+   "dominantDriverIds": [
+    "structural_resilience",
+    "chokepoint_count",
+    "chokepoint_type_diversity"
+   ],
+   "minimum": 0.3,
+   "provisional": true
+  },
+  "fields": [
+   {
+    "id": "survey_0_21125_21132",
+    "type": "island_chain_lock",
+    "km": 1079.2613978086617,
+    "count": 6,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.084
+   },
+   {
+    "id": "survey_0_9766_9783",
+    "type": "island_chain_lock",
+    "km": 1697.389214567084,
+    "count": 1,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.009
+   }
+  ],
+  "tested": [
+   "geological ID as group",
+   "missing crossing",
+   "wrong site",
+   "foreign basin",
+   "missing route",
+   "duplicate",
+   "invented impact",
+   "no disruption",
+   "synthetic disconnection"
+  ],
+  "missing": [
+   "archipelagoRegions",
+   "macroRoutes",
+   "isolatedZones",
+   "strategicRegions"
+  ],
+  "issues": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 4
+  }
+ },
+ {
+  "version": "lab-sections-1",
+  "i": 11,
+  "seed": 2027109451,
+  "receipts": {
+   "prices": "5deae02892e7a594c1e3402ef19544682466ba5eb71240260d8633abdbd07d77",
+   "routes": "61d0c6747e71c9893fdf8fdae75a4474ace20539f6838f3971b3d7e60ea41e8e",
+   "sill-clock": "3cbe3d1c254b18fbf00468ae61c6ea2922a23638d26244750e2f539a3a3d4228",
+   "detours": "3c0605ed2614a292cfc447cfa473cbfc1425ed0a7713e3c9a8b79d063c9917a0",
+   "detour-check": "fc8095e087935abfbb0931409c28e95ce2af0de9b9d38a5e237a63a8a16b7a45"
+  },
+  "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "pressure": "1ae4f1066e1ccf20a2f1e017f4f3b5fdf0f35670c0e781ca348178da5c2756c8",
+  "sha": "691c385c476de5a78d3500119441ce9b74e22d74a5fff6bc00e5b6fb899ee16f",
+  "records": "3965d528933fdf21456bf33daa84b42cf4d9ab82d35c850b3b7ca4df242ff9da",
+  "why": {
+   "no geographic family": 41,
+   "primary approach": 23,
+   "sampled terminal": 23,
+   "no qualifying disruption": 17,
+   "confirmed": 4,
+   "same affected routes": 11,
+   "same opening": 3,
+   "unproven basin division": 15
+  },
+  "metrics": {
+   "scoreKey": "chokeValue",
+   "label": "choke usefulness",
+   "rawScore": 0.40463289992873364,
+   "score": 0.4046,
+   "band": "thin",
+   "componentScores": {
+    "chokepoint_count": 1,
+    "chokepoint_type_diversity": 0.3333,
+    "control_trade_strength": 0.2053,
+    "structural_resilience": 0.5015,
+    "disputed_region_support": 0
+   },
+   "dominantDriverIds": [
+    "chokepoint_count",
+    "structural_resilience",
+    "chokepoint_type_diversity"
+   ],
+   "minimum": 0.3,
+   "provisional": true
+  },
+  "fields": [
+   {
+    "id": "survey_0_10844_12636",
+    "type": "island_chain_lock",
+    "km": 629.6522809355249,
+    "count": 4,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.018
+   },
+   {
+    "id": "survey_0_13825_16385",
+    "type": "island_chain_lock",
+    "km": 719.7695316123203,
+    "count": 5,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.037
+   },
+   {
+    "id": "survey_0_13322_16394",
+    "type": "island_chain_lock",
+    "km": 981.0322602447925,
+    "count": 5,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.076
+   },
+   {
+    "id": "survey_0_13058_13066",
+    "type": "island_chain_lock",
+    "km": 1284.4371194955866,
+    "count": 2,
+    "blocked": 0,
+    "bypass": true,
+    "meanPenalty": 0.003
+   }
+  ],
+  "tested": [
+   "geological ID as group",
+   "missing crossing",
+   "wrong site",
+   "foreign basin",
+   "missing route",
+   "duplicate",
+   "invented impact",
+   "no disruption",
+   "synthetic disconnection"
+  ],
+  "missing": [
+   "archipelagoRegions",
+   "macroRoutes",
+   "isolatedZones",
+   "strategicRegions"
+  ],
+  "issues": {
+   "missing_required_root_support": 1,
+   "missing_required_root_record_collection": 4
+  }
+ }
+]

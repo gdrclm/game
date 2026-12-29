@@ -1,0 +1,102 @@
+[
+ {
+  "seed": 2027808484,
+  "i": 5,
+  "version": "lab-detour-check-1",
+  "source": "bd99f7914bbb599ec6377c2d185dce9464b7d8e377567638374ba59ee9264b3e",
+  "paths": "1f2abc0e3c9e3fdfb19dd63fb28365e102c47d6676a5e0f727103885358d0f63",
+  "sha": "0cb2036fd32c34ba49a16fdb184292e92c14eb296c9e50a106c44986494d9a60",
+  "recovered": 517,
+  "pressure": {
+   "shorter": 51,
+   "higherTransfer": 47,
+   "transferDominates": 45
+  },
+  "peak": [
+   0.5137409155057264,
+   373,
+   4
+  ],
+  "relative": [
+   6.11935452480175e-05,
+   0.014173137314755252,
+   0.3871520509340063,
+   0.5137409155057264
+  ]
+ },
+ {
+  "seed": 1168653571,
+  "i": 6,
+  "version": "lab-detour-check-1",
+  "source": "f72ded9a223d3f60f71178378c069fbec4ed89fa00a0cc8b9be27e9b3b9fed5a",
+  "paths": "55b42b37447bf839233d6891180b341a46f437262d906cda522f8411f264b751",
+  "sha": "516520023b623d3b7b01338380b83daa083891497789f08b2b11cdc7d60e1aa6",
+  "recovered": 651,
+  "pressure": {
+   "shorter": 59,
+   "higherTransfer": 53,
+   "transferDominates": 42
+  },
+  "peak": [
+   0.04597230991840312,
+   260,
+   23
+  ],
+  "relative": [
+   6.363832269259237e-06,
+   0.0034603223609734994,
+   0.0188146242321743,
+   0.04597230991840312
+  ]
+ },
+ {
+  "seed": 1541067307,
+  "i": 10,
+  "version": "lab-detour-check-1",
+  "source": "f41c10235de73b5a4fb8b98a2ea1f77dd861e7e55e504d79a2ab2b9ae3794f7c",
+  "paths": "2e5d0b18a052eb6e9d81313f98fa30896b63be49458a29d39d88519fd1365520",
+  "sha": "62397203b3579ab56803bbac3a2d259706802659cfb046c573f082d2689178d0",
+  "recovered": 156,
+  "pressure": {
+   "shorter": 5,
+   "higherTransfer": 5,
+   "transferDominates": 3
+  },
+  "peak": [
+   0.2521276268348032,
+   52,
+   40
+  ],
+  "relative": [
+   1.4901071622024228e-05,
+   0.002409615395525383,
+   0.03569861672728652,
+   0.2521276268348032
+  ]
+ },
+ {
+  "seed": 2027109451,
+  "i": 11,
+  "version": "lab-detour-check-1",
+  "source": "3c0605ed2614a292cfc447cfa473cbfc1425ed0a7713e3c9a8b79d063c9917a0",
+  "paths": "90a14e8c40f6e9059b3c6bcf2e3889dbaa5b10f2e1e51548166b4b115c466364",
+  "sha": "fc8095e087935abfbb0931409c28e95ce2af0de9b9d38a5e237a63a8a16b7a45",
+  "recovered": 599,
+  "pressure": {
+   "shorter": 44,
+   "higherTransfer": 36,
+   "transferDominates": 31
+  },
+  "peak": [
+   0.12658247339179354,
+   324,
+   41
+  ],
+  "relative": [
+   1.3844605123990433e-05,
+   0.012198495293766258,
+   0.09144303269534512,
+   0.12658247339179354
+  ]
+ }
+]

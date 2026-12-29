@@ -1,0 +1,31 @@
+{
+ "examined": 50220,
+ "outcomes": [
+  21045,
+  19973,
+  0,
+  0,
+  1634,
+  2306,
+  0,
+  66,
+  2991,
+  2205,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "reversed": 50220,
+ "rejected": [
+  "dry",
+  "duplicate",
+  "missing",
+  "foreign",
+  "type",
+  "false port",
+  "bad node"
+ ]
+}
