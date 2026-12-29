@@ -1,5 +1,7 @@
 # transport
 
+[Десятая коллекция](../docs/context/review/phase2-lab/ROUTE_WINDOWS.md) · `docs/context/review/phase2-lab/approach_loss.py`, `route_cells.py` → `route_metric.cjs:trace` → `route_output.cjs:build` → `route_survey.cjs:project` → `route_guard.cjs:load`. `riverBasinIds` отделены от `through`. Формат 3 только с физическим эталоном. [[phase2]]
+
 `docs/context/review/phase2-lab/DETOURS.md` · `cut_clock.py`, `cut_routes.py`, `cut_verify.py`, `cut_owner.cjs:project`, `cut_records.cjs:load`. Различать потерю пристани и полный обход, сверять SHA и `cut-*.json`. Полезность до ролей предварительная.
 
 [Сеть и календарь](../docs/context/review/phase2-lab/ALL_SHORES.md) · `docs/context/review/phase2-lab/route_state.py:load` → `axis_reach.py:reach,frontier` → `route_origins.py:describe` → `axis_endpoints.cjs:targets` → `axis_price.cjs:price` → `axis_routes.py:setup,previous`. Поиск `axis_search.py:CalendarSearch.solve`. Весь граф доступен для замены портов. 4 мира, 180 линий. [[phase2]] [[weather_sources]]

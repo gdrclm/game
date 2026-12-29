@@ -1,0 +1,90 @@
+[
+ {
+  "seed": 2027808484,
+  "i": 5,
+  "version": "lab-real-lanes-1",
+  "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+  "cross": "119850fb08d485a5a0e29e084bfaad9b7aa90d2defdfee623d8735fff2c8cb29",
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "routes": "3d430d910e66850d8c753431ef8b6f019a354aac4c478868d3e7e9c6fa7d9e98",
+  "coordinates": "6007f54b8aa84bd8207e765f386080d4a23203eb1468e8f00e4a51b868ce289f",
+  "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "prices": "006a89fea33a25261587622436b977900853b3f2d39d01e5e8ae002917903ce8",
+  "sha": "54fb839286f0d3edc6938d8864d1372e2dd4736abbcb87db296c6f45e34261dd",
+  "checks": {
+   "cells": 46,
+   "trials": 90,
+   "lostTime": 0,
+   "oracle": 1,
+   "interrupted": 0,
+   "edges": 14699,
+   "fine": 7579
+  }
+ },
+ {
+  "seed": 1168653571,
+  "i": 6,
+  "version": "lab-real-lanes-1",
+  "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+  "cross": "7ff05b8863b263db9e48ab2c83d1328589f2c4e8b48cfbfa0f55c51f31f34ae4",
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "routes": "8d87b5676f6833ad9f2789a30b1d2c26ff0c3e29f5e4c039f80cfba9592a7cef",
+  "coordinates": "2264463997df669801d19f689033d65ea11dca83d6e355b45258c1a389fd7738",
+  "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "prices": "26bbe0d27eb484f98f6f40799b147882c6d5b33340a27a7201f592272e49b528",
+  "sha": "46f648b793923474223097236004d26d17d752cec839ffa23ff8f033b4f346bd",
+  "checks": {
+   "cells": 49,
+   "trials": 90,
+   "lostTime": 0,
+   "oracle": 1,
+   "interrupted": 0,
+   "edges": 13852,
+   "fine": 6979
+  }
+ },
+ {
+  "seed": 1541067307,
+  "i": 10,
+  "version": "lab-real-lanes-1",
+  "clock": "27e6058b50e68c507c99e6cd16ce25d69c55c24c5f9e6d06f18fb8511191bd68",
+  "cross": "088d8da8408714d290f3ead04ec7de24fef069163c8c1a9b492f4077795a75d2",
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "routes": "2a473c2c50efd176610cc76522595c84e37e0d60ca6ce5794348fc02f325c1c4",
+  "coordinates": "2ad660d846eed5677d7c5276d453d086c14cc9266144f5227ea130ede3d02cec",
+  "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "prices": "4684d9f96f2e40d8fa56d67afebd9823c133f11a26c71f38f1068ad25d76fa2f",
+  "sha": "fe24bd513d1743dff3670c253dddf9f7b0e8f22ba625a386a9b7ca15e04e88e2",
+  "checks": {
+   "cells": 58,
+   "trials": 90,
+   "lostTime": 0,
+   "oracle": 1,
+   "interrupted": 0,
+   "edges": 13113,
+   "fine": 6144
+  }
+ },
+ {
+  "seed": 2027109451,
+  "i": 11,
+  "version": "lab-real-lanes-1",
+  "clock": "fda3580427694526a7a9c398700d8d25a9a99aa4d17fdf957a31cb01edd7c067",
+  "cross": "691c385c476de5a78d3500119441ce9b74e22d74a5fff6bc00e5b6fb899ee16f",
+  "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "routes": "61d0c6747e71c9893fdf8fdae75a4474ace20539f6838f3971b3d7e60ea41e8e",
+  "coordinates": "94f34d69e4fd38fd56d9d9a58602cdfed909785c94b2296da032471c83996168",
+  "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "prices": "5deae02892e7a594c1e3402ef19544682466ba5eb71240260d8633abdbd07d77",
+  "sha": "af6605f5ed7d3bc62763518cc55853ce3600cdde4c28814eb904ee21a5ff79ba",
+  "checks": {
+   "cells": 53,
+   "trials": 90,
+   "lostTime": 0,
+   "oracle": 1,
+   "interrupted": 0,
+   "edges": 13437,
+   "fine": 7605
+  }
+ }
+]

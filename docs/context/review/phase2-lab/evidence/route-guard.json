@@ -1,0 +1,6486 @@
+{
+ "fold": {
+  "valid": 6176,
+  "invalid": 6148
+ },
+ "worlds": [
+  {
+   "tag": "lab-route-validation-1",
+   "seed": 2027808484,
+   "i": 5,
+   "roots": "3a64241021a6041659a0fbb5968c98602f5ad9251400ea79322385c0cd67c8ab",
+   "definition": "5e5d39c14b866e191a6d6b0d3bd3be9544b538481b21a4310046aa1446307bbe",
+   "weather": "343999d066d4a05def323815e176f2e423bddff741930ad208886f14900c97bb",
+   "records": "773436ba56f3fc1f33235ba4324dc8fcffaf79e60a29403f5132e49bd60860ac",
+   "owner": "8af865795d775f2b03fdc9da933eee500d785a5ff014ea196628c2e939e0f619",
+   "ticks": 2684,
+   "strict": {
+    "missing": [
+     "archipelagoRegions",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 3
+    },
+    "macro": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\"."
+    ],
+    "strict": false
+   },
+   "checked": {
+    "tests": [
+     "wrong format",
+     "downgrade all",
+     "removed survey",
+     "wrong calendar",
+     "foreign chronology",
+     "missing leg",
+     "duplicate route",
+     "renamed route",
+     "lost route",
+     "different seed",
+     "invented dry link",
+     "missing basin",
+     "missing measured region",
+     "ignored outage",
+     "invented service",
+     "altered weight",
+     "changed weather",
+     "dropped reference",
+     "detached landing",
+     "reversed geometry",
+     "wrong extent",
+     "forged cost",
+     "cycle",
+     "short cut",
+     "destination",
+     "bank ID",
+     "foreign profile",
+     "inverted resolution",
+     "charged twice",
+     "impossible date",
+     "blocked primary",
+     "overlapping windows",
+     "changed medium",
+     "wet landing"
+    ],
+    "wrongThrough": 823
+   },
+   "sha": "9c966be0bde03f7c379c6047a42063af225868e4eb3278561797ba07523a7e24",
+   "total": 7572,
+   "reused": 3759,
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "passes": [],
+     "fragility": 0.45268256333830104,
+     "service": 0.9982324471224393,
+     "price": 0.5805874011564787,
+     "share": 0.35982549820203313,
+     "potential": 0.13141956648705355,
+     "available": 1469,
+     "reachable": 1577,
+     "wet": 5729.66715806132,
+     "km": 12976.725093030367,
+     "storm": 0.2543926731876574,
+     "reference": 0.2448939948777635,
+     "season": 0.41884551501889417,
+     "basins": 36,
+     "transitions": 10,
+     "folds": 0,
+     "hops": 250,
+     "alternatives": [
+      [
+       3425,
+       1467,
+       0.9997860792316384,
+       1577
+      ],
+      [
+       13920,
+       1467,
+       0.9995933638874324,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_002",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.999930913702406,
+     "price": 0.6180414235862839,
+     "share": 0.49490848561711037,
+     "potential": 0.11738138287379007,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 11527.43909302242,
+     "km": 18592.484620798416,
+     "storm": 0.10839010256256723,
+     "reference": 0.2448939948777635,
+     "season": 0.0017058513630548524,
+     "basins": 27,
+     "transitions": 26,
+     "folds": 1,
+     "hops": 258,
+     "alternatives": [
+      [
+       9731,
+       2684,
+       0.999930913702406,
+       2684
+      ],
+      [
+       18496,
+       2684,
+       0.999930913702406,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_003",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9989463204541109,
+     "price": 0.5811670114675208,
+     "share": 0.9724951591496487,
+     "potential": 0.15738099488955093,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 7566.374988147357,
+     "km": 12889.051281578035,
+     "storm": 0.14194042768649395,
+     "reference": 0.2448939948777635,
+     "season": 0.07107603750365338,
+     "basins": 27,
+     "transitions": 15,
+     "folds": 1,
+     "hops": 251,
+     "alternatives": [
+      [
+       4480,
+       2684,
+       0.9996328438363075,
+       2684
+      ],
+      [
+       14694,
+       2684,
+       0.9989463204541109,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_004",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9955928076401307,
+     "price": 0.5810063734019241,
+     "share": 1.0000000000000007,
+     "potential": 0.1602343146007749,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 7595.97635688962,
+     "km": 12655.56298207141,
+     "storm": 0.14305683342364073,
+     "reference": 0.2448939948777635,
+     "season": 0.0731626620716683,
+     "basins": 25,
+     "transitions": 15,
+     "folds": 1,
+     "hops": 242,
+     "alternatives": [
+      [
+       3711,
+       2684,
+       0.9955928076401307,
+       2684
+      ],
+      [
+       14694,
+       2684,
+       0.9989456256264685,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_005",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9985497310779533,
+     "price": 0.5996822409521023,
+     "share": 0.8385974947977537,
+     "potential": 0.12944389239227783,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 11265.135960857271,
+     "km": 14164.062697323909,
+     "storm": 0.11094752721415047,
+     "reference": 0.2448939948777635,
+     "season": 0,
+     "basins": 11,
+     "transitions": 29,
+     "folds": 1,
+     "hops": 283,
+     "alternatives": [
+      [
+       19008,
+       2684,
+       0.9985497310779533,
+       2684
+      ],
+      [
+       19452,
+       2684,
+       0.9999174739555763,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_006",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9913581282416853,
+     "price": 0.6004379274016579,
+     "share": 0.6778378041845824,
+     "potential": 0.1442469268089757,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 10784.573775544046,
+     "km": 15661.591896234288,
+     "storm": 0.12066606748393893,
+     "reference": 0.2448939948777635,
+     "season": 0.05367526797945752,
+     "basins": 25,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 241,
+     "alternatives": [
+      [
+       9114,
+       2684,
+       0.9913581282416853,
+       2684
+      ],
+      [
+       14694,
+       2684,
+       0.999026984337721,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_007",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9917290651214258,
+     "price": 0.5856690178142538,
+     "share": 0.582660824044404,
+     "potential": 0.12109378447028377,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 8014.125523778933,
+     "km": 14519.638787117337,
+     "storm": 0.11007871176768297,
+     "reference": 0.2448939948777635,
+     "season": 0,
+     "basins": 28,
+     "transitions": 11,
+     "folds": 1,
+     "hops": 272,
+     "alternatives": [
+      [
+       18956,
+       2684,
+       0.9917290651214258,
+       2684
+      ],
+      [
+       19008,
+       2684,
+       0.9984631821832359,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_008",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9916468451032505,
+     "price": 0.5754269700981614,
+     "share": 0.030466904171266837,
+     "potential": 0.1100640339158198,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 6961.995669507159,
+     "km": 13407.394634322105,
+     "storm": 0.11000677519242831,
+     "reference": 0.2448939948777635,
+     "season": 0,
+     "basins": 23,
+     "transitions": 17,
+     "folds": 1,
+     "hops": 227,
+     "alternatives": [
+      [
+       18022,
+       2684,
+       0.9997187598962795,
+       2684
+      ],
+      [
+       19084,
+       2684,
+       0.9916468451032505,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_009",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9970076327793975,
+     "price": 0.6258130202947602,
+     "share": 0.7126412127567866,
+     "potential": 0.13969587803006714,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 13688.382397882913,
+     "km": 18868.30105824979,
+     "storm": 0.12642254667969605,
+     "reference": 0.2448939948777635,
+     "season": 0.058324606753651906,
+     "basins": 26,
+     "transitions": 25,
+     "folds": 1,
+     "hops": 273,
+     "alternatives": [
+      [
+       9649,
+       2684,
+       0.9970076327793975,
+       2684
+      ],
+      [
+       14694,
+       2684,
+       0.9991256392520634,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_010",
+     "passes": [],
+     "fragility": 0.510059612518629,
+     "service": 0.9958641780163463,
+     "price": 0.5871785744157759,
+     "share": 0.344696509391167,
+     "potential": 0.1278405655680159,
+     "available": 1315,
+     "reachable": 1577,
+     "wet": 1218.146694513546,
+     "km": 14816.418955486879,
+     "storm": 0.3071387742289344,
+     "reference": 0.2448939948777635,
+     "season": 0.9313256245018858,
+     "basins": 67,
+     "transitions": 28,
+     "folds": 1,
+     "hops": 545,
+     "alternatives": [
+      [
+       1762,
+       1315,
+       0.9958641780163463,
+       1577
+      ],
+      [
+       2284,
+       1315,
+       0.9995896833551599,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_011",
+     "passes": [
+      "chk_survey_10_1153_1168"
+     ],
+     "fragility": 0.4124441132637854,
+     "service": 0.9920312075443665,
+     "price": 0.5158662323482587,
+     "share": 0.20257210867203934,
+     "potential": 0.1288858605560978,
+     "available": 1577,
+     "reachable": 1577,
+     "wet": 899.1451971386447,
+     "km": 4239.7280038404315,
+     "storm": 0.3081664354388376,
+     "reference": 0.2448939948777635,
+     "season": 0.7535766119428138,
+     "basins": 15,
+     "transitions": 3,
+     "folds": 1,
+     "hops": 190,
+     "alternatives": [
+      [
+       649,
+       1577,
+       0.9972209521075109,
+       1577
+      ],
+      [
+       1410,
+       1577,
+       0.9920312075443665,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_012",
+     "passes": [],
+     "fragility": 0.4131892697466468,
+     "service": 0.9966835143723741,
+     "price": 0.5158501388521934,
+     "share": 0.8432954710722983,
+     "potential": 0.1482587903108428,
+     "available": 1575,
+     "reachable": 1577,
+     "wet": 1829.9062893461619,
+     "km": 3813.092432234298,
+     "storm": 0.30793488013152154,
+     "reference": 0.2448939948777635,
+     "season": 0.6829860349986042,
+     "basins": 10,
+     "transitions": 3,
+     "folds": 1,
+     "hops": 228,
+     "alternatives": [
+      [
+       630,
+       1575,
+       0.9979028758671904,
+       1577
+      ],
+      [
+       3199,
+       1575,
+       0.9966835143723741,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_013",
+     "passes": [],
+     "fragility": 0.510059612518629,
+     "service": 0.9980034863766252,
+     "price": 0.6473556133537529,
+     "share": 0.4050312276162908,
+     "potential": 0.11938407754043043,
+     "available": 1315,
+     "reachable": 1577,
+     "wet": 14279.108980429372,
+     "km": 20898.815993762568,
+     "storm": 0.2076595322971117,
+     "reference": 0.2448939948777635,
+     "season": 0.3704770867045651,
+     "basins": 34,
+     "transitions": 41,
+     "folds": 1,
+     "hops": 630,
+     "alternatives": [
+      [
+       2878,
+       1315,
+       0.9980034863766252,
+       1577
+      ],
+      [
+       19452,
+       1315,
+       0.9999326545885526,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_014",
+     "passes": [],
+     "fragility": 0.4131892697466468,
+     "service": 0.9889851599411025,
+     "price": 0.567305222768852,
+     "share": 0.9999999999999992,
+     "potential": 0.14261935101890544,
+     "available": 1575,
+     "reachable": 1577,
+     "wet": 7542.684078325012,
+     "km": 9118.303613533675,
+     "storm": 0.259369194567844,
+     "reference": 0.2448939948777635,
+     "season": 0.4247147591607991,
+     "basins": 9,
+     "transitions": 33,
+     "folds": 1,
+     "hops": 284,
+     "alternatives": [
+      [
+       630,
+       1575,
+       0.9982950823492777,
+       1577
+      ],
+      [
+       9114,
+       1575,
+       0.9889851599411025,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_015",
+     "passes": [
+      "chk_survey_10_12008_12017",
+      "chk_survey_10_12020_17140"
+     ],
+     "fragility": 0.510059612518629,
+     "service": 0.9987757082790014,
+     "price": 0.6300179558561652,
+     "share": 1.000000000000002,
+     "potential": 0.14485067897927678,
+     "available": 1315,
+     "reachable": 1577,
+     "wet": 14547.910224084328,
+     "km": 17739.750840660192,
+     "storm": 0.2694006386976041,
+     "reference": 0.2448939948777635,
+     "season": 0.6256119781309626,
+     "basins": 14,
+     "transitions": 37,
+     "folds": 1,
+     "hops": 555,
+     "alternatives": [
+      [
+       1436,
+       1315,
+       0.999035287582118,
+       1577
+      ],
+      [
+       17142,
+       1315,
+       0.9987757082790014,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_016",
+     "passes": [],
+     "fragility": 0.4131892697466468,
+     "service": 0.9974178330586961,
+     "price": 0.59062402413015,
+     "share": 1.0000000000000004,
+     "potential": 0.13644937264166773,
+     "available": 1575,
+     "reachable": 1577,
+     "wet": 8776.756256611685,
+     "km": 13028.307135579043,
+     "storm": 0.18573984588063963,
+     "reference": 0.2448939948777635,
+     "season": 0.2347675417169153,
+     "basins": 19,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 352,
+     "alternatives": [
+      [
+       630,
+       1575,
+       0.9984504080663683,
+       1577
+      ],
+      [
+       17295,
+       1575,
+       0.9974178330586961,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_017",
+     "passes": [],
+     "fragility": 0.510059612518629,
+     "service": 0.9959095555903659,
+     "price": 0.5665618260910984,
+     "share": 0.5280941530363409,
+     "potential": 0.11883811428616557,
+     "available": 1315,
+     "reachable": 1577,
+     "wet": 6719.519202288458,
+     "km": 8780.598657186549,
+     "storm": 0.3253436466780118,
+     "reference": 0.2448939948777635,
+     "season": 0.8801834786044824,
+     "basins": 7,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 199,
+     "alternatives": [
+      [
+       1436,
+       1315,
+       0.9987436137228145,
+       1577
+      ],
+      [
+       9393,
+       1315,
+       0.9959095555903659,
+       1577
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_018",
+     "passes": [],
+     "fragility": 0.510059612518629,
+     "service": 0.9987503036282583,
+     "price": 0.5903010039540895,
+     "share": 0.6522176240039297,
+     "potential": 0.13841844650618088,
+     "available": 1315,
+     "reachable": 2684,
+     "wet": 5061.308884845493,
+     "km": 13675.010543103781,
+     "storm": 0.34975998731548924,
+     "reference": 0.2448939948777635,
+     "season": 0.9745114804969875,
+     "basins": 44,
+     "transitions": 15,
+     "folds": 0,
+     "hops": 537,
+     "alternatives": [
+      [
+       3249,
+       1315,
+       0.9992808347320637,
+       2684
+      ],
+      [
+       3304,
+       1315,
+       0.9987503036282583,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_019",
+     "passes": [
+      "chk_survey_10_1431_2455",
+      "chk_survey_10_1153_1168"
+     ],
+     "fragility": 0.510059612518629,
+     "service": 0.9970084913575323,
+     "price": 0.6137739671777344,
+     "share": 0.8925201159803089,
+     "potential": 0.12995095906115084,
+     "available": 1315,
+     "reachable": 2684,
+     "wet": 11635.8868102602,
+     "km": 14569.098602314945,
+     "storm": 0.32959116215916695,
+     "reference": 0.2448939948777635,
+     "season": 0.8968249514443258,
+     "basins": 10,
+     "transitions": 17,
+     "folds": 2,
+     "hops": 612,
+     "alternatives": [
+      [
+       3199,
+       1315,
+       0.9977739760309792,
+       2684
+      ],
+      [
+       3304,
+       1315,
+       0.9970084913575323,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_020",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9997066257682847,
+     "price": 0.5802367511421344,
+     "share": 0.8934606077664982,
+     "potential": 0.13242518847285076,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 7650.600223615842,
+     "km": 12194.750083133791,
+     "storm": 0.11227397709468635,
+     "reference": 0.2448939948777635,
+     "season": 0.002570268621364508,
+     "basins": 17,
+     "transitions": 33,
+     "folds": 2,
+     "hops": 385,
+     "alternatives": [
+      [
+       9731,
+       2684,
+       0.9997066257682847,
+       2684
+      ],
+      [
+       19452,
+       2684,
+       0.9999105658179012,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_021",
+     "passes": [],
+     "fragility": 0.4497019374068555,
+     "service": 0.9886550502542557,
+     "price": 0.5908590304435488,
+     "share": 0.7901037891395533,
+     "potential": 0.11879580916833754,
+     "available": 1477,
+     "reachable": 2684,
+     "wet": 9948.049808936683,
+     "km": 12205.788767294507,
+     "storm": 0.34076887982000853,
+     "reference": 0.2448939948777635,
+     "season": 0.6953634196244739,
+     "basins": 10,
+     "transitions": 13,
+     "folds": 0,
+     "hops": 191,
+     "alternatives": [
+      [
+       5357,
+       1477,
+       0.9970228610436026,
+       2684
+      ],
+      [
+       9114,
+       1477,
+       0.9886550502542557,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_022",
+     "passes": [
+      "chk_survey_10_12020_17140"
+     ],
+     "fragility": 0.001,
+     "service": 0.9897923847607281,
+     "price": 0.524523159697487,
+     "share": 0.588217610393765,
+     "potential": 0.14747710540104886,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 2037.0783712744899,
+     "km": 7407.156371111518,
+     "storm": 0.11308926012450232,
+     "reference": 0.2448939948777635,
+     "season": 0,
+     "basins": 28,
+     "transitions": 9,
+     "folds": 0,
+     "hops": 193,
+     "alternatives": [
+      [
+       12275,
+       2684,
+       0.9987844963960771,
+       2684
+      ],
+      [
+       17142,
+       2684,
+       0.9897923847607281,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_023",
+     "passes": [],
+     "fragility": 0.4497019374068555,
+     "service": 0.9973281870539932,
+     "price": 0.6168098373004737,
+     "share": 0.6524516822524954,
+     "potential": 0.11752783795878531,
+     "available": 1477,
+     "reachable": 2684,
+     "wet": 12742.129211663065,
+     "km": 16390.80063863977,
+     "storm": 0.29110955470603117,
+     "reference": 0.2448939948777635,
+     "season": 0.5561881630158203,
+     "basins": 15,
+     "transitions": 23,
+     "folds": 0,
+     "hops": 282,
+     "alternatives": [
+      [
+       5357,
+       1477,
+       0.9973281870539932,
+       2684
+      ],
+      [
+       16025,
+       1477,
+       0.9999670616242147,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_024",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9990644225625005,
+     "price": 0.5717284288898533,
+     "share": 0.1450815162022578,
+     "potential": 0.11435070063006865,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 5744.743145695178,
+     "km": 10678.771332047068,
+     "storm": 0.31062660485618426,
+     "reference": 0.2448939948777635,
+     "season": 0.47654899948480356,
+     "basins": 26,
+     "transitions": 21,
+     "folds": 0,
+     "hops": 173,
+     "alternatives": [
+      [
+       6638,
+       2684,
+       0.9990644225625005,
+       2684
+      ],
+      [
+       9157,
+       2684,
+       0.9996470423533476,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_025",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9900020803536339,
+     "price": 0.4799614479792754,
+     "share": 0.7194962808299041,
+     "potential": 0.13241829181130685,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 97.09291432345253,
+     "km": 409.52455004147447,
+     "storm": 0.27998974695449724,
+     "reference": 0.2448939948777635,
+     "season": 0.4702030854412808,
+     "basins": 3,
+     "transitions": 0,
+     "folds": 0,
+     "hops": 27,
+     "alternatives": [
+      [
+       3968,
+       2684,
+       0.9954677186744425,
+       2684
+      ],
+      [
+       4224,
+       2684,
+       0.9900020803536339,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_026",
+     "passes": [
+      "chk_survey_10_12008_12017"
+     ],
+     "fragility": 0.510059612518629,
+     "service": 0.9938902539157413,
+     "price": 0.6600102679912844,
+     "share": 0.8295799063227259,
+     "potential": 0.13987644513519937,
+     "available": 1315,
+     "reachable": 2684,
+     "wet": 16689.685346756658,
+     "km": 23213.40927423601,
+     "storm": 0.22955806859183284,
+     "reference": 0.2448939948777635,
+     "season": 0.39745661630050266,
+     "basins": 38,
+     "transitions": 40,
+     "folds": 0,
+     "hops": 950,
+     "alternatives": [
+      [
+       4020,
+       1315,
+       0.9997315214332464,
+       2684
+      ],
+      [
+       19707,
+       1315,
+       0.9938902539157413,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_027",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9869725882843698,
+     "price": 0.5252324379651476,
+     "share": 0.9999999999999993,
+     "potential": 0.1398844258178692,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 4223.549541757177,
+     "km": 5319.363134834736,
+     "storm": 0.23753216046960743,
+     "reference": 0.2448939948777635,
+     "season": 0.3257091062690677,
+     "basins": 6,
+     "transitions": 22,
+     "folds": 0,
+     "hops": 123,
+     "alternatives": [
+      [
+       5253,
+       2684,
+       0.9978372535228498,
+       2684
+      ],
+      [
+       9114,
+       2684,
+       0.9869725882843698,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_028",
+     "passes": [
+      "chk_survey_10_12008_12017",
+      "chk_survey_10_12020_17140"
+     ],
+     "fragility": 0.510059612518629,
+     "service": 0.9987607336104604,
+     "price": 0.6271762371341549,
+     "share": 1.0000000000000007,
+     "potential": 0.15040927092928064,
+     "available": 1315,
+     "reachable": 2684,
+     "wet": 11393.155197920492,
+     "km": 19067.69064878173,
+     "storm": 0.2568671096176947,
+     "reference": 0.2448939948777635,
+     "season": 0.5210782460802617,
+     "basins": 45,
+     "transitions": 30,
+     "folds": 0,
+     "hops": 787,
+     "alternatives": [
+      [
+       4020,
+       1315,
+       0.999690193483733,
+       2684
+      ],
+      [
+       17142,
+       1315,
+       0.9987607336104604,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_029",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9980718254110421,
+     "price": 0.5538048113938925,
+     "share": 0.6093841800597862,
+     "potential": 0.12944865410242576,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 5493.978234325648,
+     "km": 9265.723171161906,
+     "storm": 0.15428165124911722,
+     "reference": 0.2448939948777635,
+     "season": 0.1189943721864607,
+     "basins": 16,
+     "transitions": 14,
+     "folds": 0,
+     "hops": 191,
+     "alternatives": [
+      [
+       5253,
+       2684,
+       0.9980718254110421,
+       2684
+      ],
+      [
+       17295,
+       2684,
+       0.9995960146843434,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_030",
+     "passes": [],
+     "fragility": 0.434053651266766,
+     "service": 0.9953903210489623,
+     "price": 0.5559139786577071,
+     "share": 0.45586047541465163,
+     "potential": 0.13494228862253052,
+     "available": 1519,
+     "reachable": 2684,
+     "wet": 2736.8297193388303,
+     "km": 9479.468769817953,
+     "storm": 0.3297589926308016,
+     "reference": 0.2448939948777635,
+     "season": 0.692672294679242,
+     "basins": 37,
+     "transitions": 14,
+     "folds": 0,
+     "hops": 346,
+     "alternatives": [
+      [
+       5803,
+       1519,
+       0.9999274286398432,
+       2684
+      ],
+      [
+       9393,
+       1519,
+       0.9953903210489623,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_031",
+     "passes": [
+      "chk_survey_10_5157_6949"
+     ],
+     "fragility": 0.45864381520119224,
+     "service": 0.9992484033623159,
+     "price": 0.6689181402288277,
+     "share": 0.23450048904914325,
+     "potential": 0.10919716224790878,
+     "available": 1453,
+     "reachable": 2684,
+     "wet": 22137.28148840589,
+     "km": 22735.458412966713,
+     "storm": 0.2432774051697678,
+     "reference": 0.2448939948777635,
+     "season": 0.4442997904784403,
+     "basins": 3,
+     "transitions": 54,
+     "folds": 2,
+     "hops": 532,
+     "alternatives": [
+      [
+       3199,
+       1453,
+       0.9992484033623159,
+       2684
+      ],
+      [
+       19452,
+       1453,
+       0.9999388101991729,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_032",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9875103865849635,
+     "price": 0.5358679508181865,
+     "share": 1,
+     "potential": 0.14899278088200496,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 5559.65225171357,
+     "km": 5763.745861963468,
+     "storm": 0.2431630525428293,
+     "reference": 0.2448939948777635,
+     "season": 0.3431264002432878,
+     "basins": 2,
+     "transitions": 26,
+     "folds": 2,
+     "hops": 99,
+     "alternatives": [
+      [
+       3711,
+       2684,
+       0.9993568511107985,
+       2684
+      ],
+      [
+       9114,
+       2684,
+       0.9875103865849635,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_033",
+     "passes": [
+      "chk_survey_10_1431_2455",
+      "chk_survey_10_12008_12017",
+      "chk_survey_10_1153_1168",
+      "chk_survey_10_12020_17140"
+     ],
+     "fragility": 0.510059612518629,
+     "service": 0.9980853015293205,
+     "price": 0.6488920836414981,
+     "share": 0.9999999999999997,
+     "potential": 0.14027206594504613,
+     "available": 1315,
+     "reachable": 2684,
+     "wet": 18542.485010975026,
+     "km": 20190.171858629034,
+     "storm": 0.27702850776765403,
+     "reference": 0.2448939948777635,
+     "season": 0.6487084750549073,
+     "basins": 10,
+     "transitions": 38,
+     "folds": 2,
+     "hops": 850,
+     "alternatives": [
+      [
+       3199,
+       1315,
+       0.9980853015293205,
+       2684
+      ],
+      [
+       17142,
+       1315,
+       0.9988718492389395,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_034",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9971044778604313,
+     "price": 0.5625936374310986,
+     "share": 1.0000000000000007,
+     "potential": 0.13810718705994093,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 6793.724430000244,
+     "km": 9673.749384008837,
+     "storm": 0.1509857344572022,
+     "reference": 0.2448939948777635,
+     "season": 0.11255559604680934,
+     "basins": 12,
+     "transitions": 12,
+     "folds": 2,
+     "hops": 167,
+     "alternatives": [
+      [
+       3711,
+       2684,
+       0.9994226400985452,
+       2684
+      ],
+      [
+       17295,
+       2684,
+       0.9971044778604313,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_035",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9962153149813976,
+     "price": 0.5701345031512011,
+     "share": 0.3774504446313078,
+     "potential": 0.12155613692976956,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 8416.012129177998,
+     "km": 8707.93971196628,
+     "storm": 0.2556198177483562,
+     "reference": 0.2448939948777635,
+     "season": 0.36508739671246715,
+     "basins": 2,
+     "transitions": 32,
+     "folds": 2,
+     "hops": 144,
+     "alternatives": [
+      [
+       3711,
+       2684,
+       0.9994400887621859,
+       2684
+      ],
+      [
+       9393,
+       2684,
+       0.9962153149813976,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_036",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9933853711669122,
+     "price": 0.6418570457792393,
+     "share": 0.9357618757637396,
+     "potential": 0.12993037149606912,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 18081.21931750141,
+     "km": 19289.796283210744,
+     "storm": 0.15021660736835668,
+     "reference": 0.2448939948777635,
+     "season": 0.14878296896557403,
+     "basins": 6,
+     "transitions": 58,
+     "folds": 0,
+     "hops": 423,
+     "alternatives": [
+      [
+       9889,
+       2684,
+       0.9981581672833654,
+       2684
+      ],
+      [
+       19707,
+       2684,
+       0.9933853711669122,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_037",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9779194918078828,
+     "price": 0.4668806359658917,
+     "share": 0.2596461537140057,
+     "potential": 0.1332115819605167,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 100.67961033993345,
+     "km": 645.3596437244245,
+     "storm": 0.11308926012450232,
+     "reference": 0.2448939948777635,
+     "season": 0,
+     "basins": 5,
+     "transitions": 0,
+     "folds": 0,
+     "hops": 41,
+     "alternatives": [
+      [
+       19707,
+       2684,
+       0.9829508503980857,
+       2684
+      ],
+      [
+       19963,
+       2684,
+       0.9779194918078828,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_038",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.5826631887385462,
+     "price": 0.636547538915186,
+     "share": 0.9999999999999961,
+     "potential": 0.13107169358372708,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 17815.963477774374,
+     "km": 18478.12417246458,
+     "storm": 0.1446547047224889,
+     "reference": 0.2448939948777635,
+     "season": 0.08243692149189333,
+     "basins": 6,
+     "transitions": 66,
+     "folds": 0,
+     "hops": 471,
+     "alternatives": [
+      [
+       17822,
+       1565,
+       0.9992766764052766,
+       2684
+      ],
+      [
+       19707,
+       2684,
+       0.9932323599490656,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_039",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9928100631082308,
+     "price": 0.6223313334488287,
+     "share": 0.9709566206541254,
+     "potential": 0.13383138700205705,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 14603.861318843463,
+     "km": 16601.785656654378,
+     "storm": 0.154171366524327,
+     "reference": 0.2448939948777635,
+     "season": 0.13255835480535716,
+     "basins": 11,
+     "transitions": 48,
+     "folds": 0,
+     "hops": 413,
+     "alternatives": [
+      [
+       11196,
+       2684,
+       0.9945744072241964,
+       2684
+      ],
+      [
+       19707,
+       2684,
+       0.9928100631082308,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_040",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9978721871164539,
+     "price": 0.6079762324287955,
+     "share": 0.7704826972317546,
+     "potential": 0.12183543048924829,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 13031.450425103025,
+     "km": 15752.805747559816,
+     "storm": 0.12046823222905008,
+     "reference": 0.2448939948777635,
+     "season": 0.10145349443237414,
+     "basins": 14,
+     "transitions": 40,
+     "folds": 0,
+     "hops": 402,
+     "alternatives": [
+      [
+       9889,
+       2684,
+       0.9978721871164539,
+       2684
+      ],
+      [
+       18928,
+       2684,
+       0.9996772977542094,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_041",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9949176450512394,
+     "price": 0.5012175522411346,
+     "share": 0.30316286319589575,
+     "potential": 0.11513869098983594,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 2787.263367563024,
+     "km": 4201.167378183745,
+     "storm": 0.11147920815414153,
+     "reference": 0.2448939948777635,
+     "season": 0.05314502900958933,
+     "basins": 7,
+     "transitions": 6,
+     "folds": 0,
+     "hops": 126,
+     "alternatives": [
+      [
+       9114,
+       2684,
+       0.9949176450512394,
+       2684
+      ],
+      [
+       16026,
+       2684,
+       0.9988865672896103,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_042",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9972138433358567,
+     "price": 0.4999713274776466,
+     "share": 0.22294464292848393,
+     "potential": 0.11593599799411047,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 2071.151548209992,
+     "km": 3369.1666983926434,
+     "storm": 0.20163773272254132,
+     "reference": 0.2448939948777635,
+     "season": 0.29763941211508205,
+     "basins": 5,
+     "transitions": 4,
+     "folds": 0,
+     "hops": 103,
+     "alternatives": [
+      [
+       9377,
+       2684,
+       0.9979196292607521,
+       2684
+      ],
+      [
+       9649,
+       2684,
+       0.9972138433358567,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_043",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9977474215825646,
+     "price": 0.6051772574774753,
+     "share": 0.7281419708447416,
+     "potential": 0.12056488558334469,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 13236.155945921984,
+     "km": 15411.094997359653,
+     "storm": 0.10850910918742107,
+     "reference": 0.2448939948777635,
+     "season": 0,
+     "basins": 14,
+     "transitions": 32,
+     "folds": 0,
+     "hops": 331,
+     "alternatives": [
+      [
+       17822,
+       2684,
+       0.9977474215825646,
+       2684
+      ],
+      [
+       18928,
+       2684,
+       0.9996734917945665,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_044",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9936757895167191,
+     "price": 0.5829585572421991,
+     "share": 0.7422200288597278,
+     "potential": 0.12452256576528056,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 9367.453155272196,
+     "km": 12878.155849830551,
+     "storm": 0.12187931752589322,
+     "reference": 0.2448939948777635,
+     "season": 0.06108521695579252,
+     "basins": 19,
+     "transitions": 30,
+     "folds": 0,
+     "hops": 357,
+     "alternatives": [
+      [
+       11196,
+       2684,
+       0.9936757895167191,
+       2684
+      ],
+      [
+       18928,
+       2684,
+       0.9996419840442767,
+       2684
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_045",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.99564147991396,
+     "price": 0.5341609581571677,
+     "share": 0.5739495769825926,
+     "potential": 0.11522583097566491,
+     "available": 2684,
+     "reachable": 2684,
+     "wet": 5458.529940712289,
+     "km": 6635.8920111352545,
+     "storm": 0.13390519950668126,
+     "reference": 0.2448939948777635,
+     "season": 0.12014953975957644,
+     "basins": 9,
+     "transitions": 12,
+     "folds": 0,
+     "hops": 163,
+     "alternatives": [
+      [
+       9649,
+       2684,
+       0.99564147991396,
+       2684
+      ],
+      [
+       17053,
+       2684,
+       0.9975234270353198,
+       2684
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "lab-route-validation-1",
+   "seed": 1168653571,
+   "i": 6,
+   "roots": "785f61f5e6fdbd0eb9c66afe45ffc651c4ef4b89f558eb285413d5259ccfc37c",
+   "definition": "5e5d39c14b866e191a6d6b0d3bd3be9544b538481b21a4310046aa1446307bbe",
+   "weather": "4ef4a33938b26c78984494649f437d0382bd84d9f50cd3308198e6899caaad8e",
+   "records": "acfc2aa52f5026101626c86dcb79a45ea1cdee64b2ef39cc2c85186fd1e4ff92",
+   "owner": "0cfcbb8eefc9f97a04a5d296dc4735b2cf24ce9ff1472115416fdb95a835b67e",
+   "ticks": 3032,
+   "strict": {
+    "missing": [
+     "archipelagoRegions",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 3
+    },
+    "macro": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\"."
+    ],
+    "strict": false
+   },
+   "checked": {
+    "tests": [
+     "wrong format",
+     "downgrade all",
+     "removed survey",
+     "wrong calendar",
+     "foreign chronology",
+     "missing leg",
+     "duplicate route",
+     "renamed route",
+     "lost route",
+     "different seed",
+     "invented dry link",
+     "missing basin",
+     "missing measured region",
+     "ignored outage",
+     "invented service",
+     "altered weight",
+     "changed weather",
+     "dropped reference",
+     "detached landing",
+     "reversed geometry",
+     "wrong extent",
+     "forged cost",
+     "cycle",
+     "short cut",
+     "destination",
+     "bank ID",
+     "foreign profile",
+     "inverted resolution",
+     "charged twice",
+     "impossible date",
+     "blocked primary",
+     "overlapping windows",
+     "changed medium",
+     "wet landing"
+    ],
+    "wrongThrough": 855
+   },
+   "sha": "6518f0b4750f03710ae8c5dfad14d456e685c6d34877040466bb17f7f8d9324d",
+   "total": 8358,
+   "reused": 3154,
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.997043376410563,
+     "price": 0.5660666382295045,
+     "share": 0.5679103780027948,
+     "potential": 0.13385715618045646,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 3375.1186444069867,
+     "km": 12431.753532132472,
+     "storm": 0.16314303652421144,
+     "reference": 0.2524723297614103,
+     "season": 0.08941836491870743,
+     "basins": 39,
+     "transitions": 20,
+     "folds": 0,
+     "hops": 224,
+     "alternatives": [
+      [
+       17893,
+       3032,
+       0.9999799625143171,
+       3032
+      ],
+      [
+       24302,
+       3032,
+       0.997043376410563,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_002",
+     "passes": [],
+     "fragility": 0.5098944591029024,
+     "service": 0.9991038653859798,
+     "price": 0.5873950489139093,
+     "share": 0.5555357564958898,
+     "potential": 0.12436732673503263,
+     "available": 1486,
+     "reachable": 3032,
+     "wet": 3801.646307425532,
+     "km": 13499.780645847219,
+     "storm": 0.39586550500020795,
+     "reference": 0.2524723297614103,
+     "season": 0.8571240998331658,
+     "basins": 54,
+     "transitions": 15,
+     "folds": 0,
+     "hops": 465,
+     "alternatives": [
+      [
+       27289,
+       1486,
+       0.999340111479619,
+       3032
+      ],
+      [
+       28856,
+       1486,
+       0.9991038653859798,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_003",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9971260641621528,
+     "price": 0.5463533557430875,
+     "share": 1.0000000000000038,
+     "potential": 0.15536860633506397,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 4190.037307778176,
+     "km": 9186.223544090526,
+     "storm": 0.11227805496586117,
+     "reference": 0.2524723297614103,
+     "season": 0.001252343115092939,
+     "basins": 24,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 357,
+     "alternatives": [
+      [
+       16136,
+       3032,
+       0.9999904130721919,
+       3032
+      ],
+      [
+       22009,
+       3032,
+       0.9971260641621528,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_004",
+     "passes": [],
+     "fragility": 0.5098944591029024,
+     "service": 0.999892423871603,
+     "price": 0.6227941537102272,
+     "share": 0.42381594573677,
+     "potential": 0.11718204421348666,
+     "available": 1486,
+     "reachable": 3032,
+     "wet": 9662.10864485812,
+     "km": 18376.212645585405,
+     "storm": 0.26924559770043127,
+     "reference": 0.2524723297614103,
+     "season": 0.44273654342309493,
+     "basins": 53,
+     "transitions": 9,
+     "folds": 0,
+     "hops": 598,
+     "alternatives": [
+      [
+       12942,
+       1486,
+       0.9999582108682336,
+       3032
+      ],
+      [
+       29366,
+       1486,
+       0.999892423871603,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_005",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9967711220940747,
+     "price": 0.6461529633849387,
+     "share": 1.000000000000001,
+     "potential": 0.1301700030100173,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 17722.70051947133,
+     "km": 20294.363970041974,
+     "storm": 0.20240781415793854,
+     "reference": 0.2524723297614103,
+     "season": 0.26003862845170017,
+     "basins": 14,
+     "transitions": 35,
+     "folds": 1,
+     "hops": 411,
+     "alternatives": [
+      [
+       7778,
+       3032,
+       0.997698505373809,
+       3032
+      ],
+      [
+       22009,
+       3032,
+       0.9967711220940747,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_006",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9953148278671503,
+     "price": 0.6031351806023845,
+     "share": 0.433524684458149,
+     "potential": 0.12114034566430257,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 12087.85715574288,
+     "km": 14517.299983819383,
+     "storm": 0.1598966121875492,
+     "reference": 0.2524723297614103,
+     "season": 0.0697536450165275,
+     "basins": 14,
+     "transitions": 35,
+     "folds": 1,
+     "hops": 211,
+     "alternatives": [
+      [
+       16187,
+       3032,
+       0.9953148278671503,
+       3032
+      ],
+      [
+       24061,
+       3032,
+       0.9986935940004547,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_007",
+     "passes": [],
+     "fragility": 0.5098944591029024,
+     "service": 0.9997191317981493,
+     "price": 0.6225316437667076,
+     "share": 0.25018897410936886,
+     "potential": 0.11394878229464059,
+     "available": 1486,
+     "reachable": 3032,
+     "wet": 9041.350593422894,
+     "km": 18584.202805273384,
+     "storm": 0.3279895184076644,
+     "reference": 0.2524723297614103,
+     "season": 0.6385269397862448,
+     "basins": 55,
+     "transitions": 17,
+     "folds": 1,
+     "hops": 690,
+     "alternatives": [
+      [
+       19840,
+       1486,
+       0.9997191317981493,
+       3032
+      ],
+      [
+       31162,
+       1486,
+       0.9998116410160114,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_008",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9947025699974847,
+     "price": 0.5498811480138016,
+     "share": 0.6712119806005544,
+     "potential": 0.13308199245032795,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 5513.73855979517,
+     "km": 8369.673999112583,
+     "storm": 0.13365134955797456,
+     "reference": 0.2524723297614103,
+     "season": 0.030507231720015276,
+     "basins": 16,
+     "transitions": 23,
+     "folds": 1,
+     "hops": 301,
+     "alternatives": [
+      [
+       17170,
+       3032,
+       0.9947025699974847,
+       3032
+      ],
+      [
+       24061,
+       3032,
+       0.9982162333198451,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_009",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9854983638137695,
+     "price": 0.497373654095968,
+     "share": 0.9999999999999992,
+     "potential": 0.16134048087273717,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 1173.0017134629036,
+     "km": 3956.9695718419234,
+     "storm": 0.1101915833010524,
+     "reference": 0.2524723297614103,
+     "season": 0.004473449880041033,
+     "basins": 14,
+     "transitions": 5,
+     "folds": 0,
+     "hops": 136,
+     "alternatives": [
+      [
+       20734,
+       3032,
+       0.9854983638137695,
+       3032
+      ],
+      [
+       22009,
+       3032,
+       0.9940577619439446,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_010",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9885972945886606,
+     "price": 0.5374398931664521,
+     "share": 0.4332057119524509,
+     "potential": 0.13028413685368112,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 1096.8624733757624,
+     "km": 8846.773044177913,
+     "storm": 0.20104025183172047,
+     "reference": 0.2524723297614103,
+     "season": 0.20156996877293695,
+     "basins": 36,
+     "transitions": 27,
+     "folds": 0,
+     "hops": 241,
+     "alternatives": [
+      [
+       22684,
+       3032,
+       0.9998556012871213,
+       3032
+      ],
+      [
+       23958,
+       3032,
+       0.9885972945886606,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_011",
+     "passes": [
+      "chk_survey_25_10972_15580"
+     ],
+     "fragility": 0.002,
+     "service": 0.997527811324406,
+     "price": 0.5867391067020984,
+     "share": 0.20450578409159767,
+     "potential": 0.11914433356404573,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 7325.759811572679,
+     "km": 14300.769929348877,
+     "storm": 0.11017899873699966,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 31,
+     "transitions": 9,
+     "folds": 1,
+     "hops": 221,
+     "alternatives": [
+      [
+       14597,
+       3032,
+       0.9990777175335513,
+       3032
+      ],
+      [
+       14811,
+       3032,
+       0.997527811324406,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_012",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9966594463484716,
+     "price": 0.542555286153802,
+     "share": 0.1836151307473077,
+     "potential": 0.11167056299329932,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 5007.911546675318,
+     "km": 8480.160203870644,
+     "storm": 0.12198301853358946,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 17,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 166,
+     "alternatives": [
+      [
+       12690,
+       3032,
+       0.9994223334810669,
+       3032
+      ],
+      [
+       12976,
+       3032,
+       0.9966594463484716,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_013",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.99308080583892,
+     "price": 0.6129176735116444,
+     "share": 0.3858668913734467,
+     "potential": 0.11962771154884268,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 12224.187100569685,
+     "km": 17237.773817993686,
+     "storm": 0.11770484858394402,
+     "reference": 0.2524723297614103,
+     "season": 0.08063679633856347,
+     "basins": 20,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 216,
+     "alternatives": [
+      [
+       9070,
+       3032,
+       0.99308080583892,
+       3032
+      ],
+      [
+       12464,
+       3032,
+       0.9996218222027647,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_014",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9965764242453472,
+     "price": 0.6372228924546559,
+     "share": 0.48015603942338325,
+     "potential": 0.12341440562817375,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 11500.043655259593,
+     "km": 23083.267523415896,
+     "storm": 0.1100463744707658,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 53,
+     "transitions": 59,
+     "folds": 1,
+     "hops": 419,
+     "alternatives": [
+      [
+       17573,
+       3032,
+       0.9965764242453472,
+       3032
+      ],
+      [
+       20068,
+       3032,
+       0.9998154457036994,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_015",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9931949929952307,
+     "price": 0.5662772510209818,
+     "share": 0.4605270789948679,
+     "potential": 0.1225376772331867,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 5924.628499018794,
+     "km": 11910.576795828612,
+     "storm": 0.11151721190205281,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 21,
+     "transitions": 23,
+     "folds": 1,
+     "hops": 231,
+     "alternatives": [
+      [
+       17538,
+       3032,
+       0.999499664612161,
+       3032
+      ],
+      [
+       17573,
+       3032,
+       0.9931949929952307,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_016",
+     "passes": [
+      "chk_survey_25_16652_17164"
+     ],
+     "fragility": 0.006,
+     "service": 0.9965422976712471,
+     "price": 0.5943923555131128,
+     "share": 0.5294206361874614,
+     "potential": 0.12730677131495421,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 8050.512570665461,
+     "km": 14985.41845620121,
+     "storm": 0.11024003816904186,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 32,
+     "transitions": 7,
+     "folds": 1,
+     "hops": 269,
+     "alternatives": [
+      [
+       17125,
+       3032,
+       0.9993793311146757,
+       3032
+      ],
+      [
+       17170,
+       3032,
+       0.9965422976712471,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_017",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9987966252186952,
+     "price": 0.5659722282928352,
+     "share": 0.6289724231688376,
+     "potential": 0.1343942357861913,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 4696.629537749916,
+     "km": 11770.884481947665,
+     "storm": 0.1089532220325645,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 30,
+     "transitions": 9,
+     "folds": 0,
+     "hops": 250,
+     "alternatives": [
+      [
+       17637,
+       3032,
+       0.9999993809695283,
+       3032
+      ],
+      [
+       20220,
+       3032,
+       0.9987966252186952,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_018",
+     "passes": [
+      "chk_survey_25_24984_24992"
+     ],
+     "fragility": 0.3766490765171504,
+     "service": 0.9995799660224624,
+     "price": 0.6446780297505115,
+     "share": 0.999999999999996,
+     "potential": 0.13803861741760928,
+     "available": 1890,
+     "reachable": 3032,
+     "wet": 17595.61649785396,
+     "km": 20050.406982515502,
+     "storm": 0.2524242184338267,
+     "reference": 0.2524723297614103,
+     "season": 0.35755999375045017,
+     "basins": 13,
+     "transitions": 56,
+     "folds": 1,
+     "hops": 643,
+     "alternatives": [
+      [
+       16136,
+       1890,
+       0.9999936362082289,
+       3032
+      ],
+      [
+       23958,
+       1890,
+       0.9995799660224624,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_019",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9981027056421443,
+     "price": 0.5283603189187501,
+     "share": 0.3977761605995937,
+     "potential": 0.11545064004177873,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 4407.935622686817,
+     "km": 5991.831695651452,
+     "storm": 0.13308992133580322,
+     "reference": 0.2524723297614103,
+     "season": 0.03836975041816192,
+     "basins": 12,
+     "transitions": 12,
+     "folds": 0,
+     "hops": 258,
+     "alternatives": [
+      [
+       13202,
+       3032,
+       0.9981027056421443,
+       3032
+      ],
+      [
+       23957,
+       3032,
+       0.9993496457927123,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_020",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9926646486026808,
+     "price": 0.597833299491308,
+     "share": 0.49582520493193843,
+     "potential": 0.12254887596849726,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 11314.448105165658,
+     "km": 13962.140179753145,
+     "storm": 0.12245032034615393,
+     "reference": 0.2524723297614103,
+     "season": 0.06206482195563136,
+     "basins": 10,
+     "transitions": 40,
+     "folds": 1,
+     "hops": 238,
+     "alternatives": [
+      [
+       9070,
+       3032,
+       0.9926646486026808,
+       3032
+      ],
+      [
+       23957,
+       3032,
+       0.9988613850396465,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_021",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9992495418009079,
+     "price": 0.6098968315934258,
+     "share": 0.628303530939882,
+     "potential": 0.1242934982592485,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 9319.185341972227,
+     "km": 17314.156088663578,
+     "storm": 0.11793409986866364,
+     "reference": 0.2524723297614103,
+     "season": 0.03349537309837073,
+     "basins": 42,
+     "transitions": 28,
+     "folds": 1,
+     "hops": 334,
+     "alternatives": [
+      [
+       20838,
+       3032,
+       0.9997332286082609,
+       3032
+      ],
+      [
+       23957,
+       3032,
+       0.9992495418009079,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_022",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9987639167600102,
+     "price": 0.5384677566656608,
+     "share": 0.5535329308360522,
+     "potential": 0.11648729479884087,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 5053.467305059561,
+     "km": 7072.8524469142385,
+     "storm": 0.13034170283033691,
+     "reference": 0.2524723297614103,
+     "season": 0.041191298656506836,
+     "basins": 10,
+     "transitions": 10,
+     "folds": 1,
+     "hops": 136,
+     "alternatives": [
+      [
+       19840,
+       3032,
+       0.9996030138519617,
+       3032
+      ],
+      [
+       23957,
+       3032,
+       0.9987639167600102,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_023",
+     "passes": [],
+     "fragility": 0.3766490765171504,
+     "service": 0.9949730838055784,
+     "price": 0.6481023508962912,
+     "share": 0.9260993070723744,
+     "potential": 0.1317441723148746,
+     "available": 1890,
+     "reachable": 3032,
+     "wet": 19149.572245094703,
+     "km": 19604.83899754828,
+     "storm": 0.24099414224135882,
+     "reference": 0.2524723297614103,
+     "season": 0.3287033527397583,
+     "basins": 5,
+     "transitions": 52,
+     "folds": 1,
+     "hops": 617,
+     "alternatives": [
+      [
+       17170,
+       1890,
+       0.9949730838055784,
+       3032
+      ],
+      [
+       23958,
+       1890,
+       0.9995862093124581,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_024",
+     "passes": [],
+     "fragility": 0.3766490765171504,
+     "service": 0.9910372750967779,
+     "price": 0.6153304756614586,
+     "share": 0.9678508907960073,
+     "potential": 0.13269073764641057,
+     "available": 1890,
+     "reachable": 3032,
+     "wet": 14580.511080855735,
+     "km": 14823.083187583934,
+     "storm": 0.2812373090892895,
+     "reference": 0.2524723297614103,
+     "season": 0.4314998623929395,
+     "basins": 3,
+     "transitions": 42,
+     "folds": 0,
+     "hops": 415,
+     "alternatives": [
+      [
+       20734,
+       1890,
+       0.9910372750967779,
+       3032
+      ],
+      [
+       23958,
+       1890,
+       0.9995236127804223,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_025",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9942070167677801,
+     "price": 0.6358310233345376,
+     "share": 0.19880558032214596,
+     "potential": 0.11260456285373596,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 15680.709190453288,
+     "km": 20454.626669926183,
+     "storm": 0.1197289907480592,
+     "reference": 0.2524723297614103,
+     "season": 0.06923189233605789,
+     "basins": 24,
+     "transitions": 12,
+     "folds": 1,
+     "hops": 286,
+     "alternatives": [
+      [
+       11405,
+       3032,
+       0.9993227207647506,
+       3032
+      ],
+      [
+       14124,
+       3032,
+       0.9942070167677801,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_026",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9989886384270509,
+     "price": 0.5836302375446221,
+     "share": 0.4408130801866206,
+     "potential": 0.12221511899310275,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 8911.366960944557,
+     "km": 12073.120715556131,
+     "storm": 0.2812202415165771,
+     "reference": 0.2524723297614103,
+     "season": 0.43192660297358093,
+     "basins": 17,
+     "transitions": 16,
+     "folds": 0,
+     "hops": 253,
+     "alternatives": [
+      [
+       7778,
+       3032,
+       0.9989886384270509,
+       3032
+      ],
+      [
+       12833,
+       3032,
+       0.999533376024105,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_027",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.989818307921859,
+     "price": 0.5224619183587221,
+     "share": 0.772544950126085,
+     "potential": 0.1407428692303231,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 2741.22019076554,
+     "km": 7243.639216539423,
+     "storm": 0.1130892601245023,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 22,
+     "transitions": 22,
+     "folds": 0,
+     "hops": 185,
+     "alternatives": [
+      [
+       14124,
+       3032,
+       0.9985501369001968,
+       3032
+      ],
+      [
+       16187,
+       3032,
+       0.989818307921859,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_028",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.992147531332652,
+     "price": 0.6091752614688352,
+     "share": 0.3513064294161322,
+     "potential": 0.11693178696708514,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 12218.434228330867,
+     "km": 16709.712260886634,
+     "storm": 0.11087104706978797,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 21,
+     "transitions": 40,
+     "folds": 0,
+     "hops": 302,
+     "alternatives": [
+      [
+       14124,
+       3032,
+       0.9940628780034755,
+       3032
+      ],
+      [
+       18041,
+       3032,
+       0.992147531332652,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_029",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.991828583544864,
+     "price": 0.47445907020843975,
+     "share": 0,
+     "potential": 0.10340809618810012,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 747.756389173497,
+     "km": 1002.33229289966,
+     "storm": 0.11308926012450232,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 3,
+     "transitions": 2,
+     "folds": 0,
+     "hops": 59,
+     "alternatives": [
+      [
+       15122,
+       3032,
+       0.9999149429479013,
+       3032
+      ],
+      [
+       16404,
+       3032,
+       0.991828583544864,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_030",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9996106468957433,
+     "price": 0.5141127848972904,
+     "share": 0.7227509466314473,
+     "potential": 0.14310671328352886,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 2392.489549332135,
+     "km": 5775.731758721613,
+     "storm": 0.11308926012450235,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 17,
+     "transitions": 10,
+     "folds": 1,
+     "hops": 311,
+     "alternatives": [
+      [
+       16136,
+       3032,
+       0.9996106468957433,
+       3032
+      ],
+      [
+       20226,
+       3032,
+       0.999621550826486,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_031",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9911354096797684,
+     "price": 0.5522750085831003,
+     "share": 0.6676420235820598,
+     "potential": 0.13251835178245674,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 6415.515996704753,
+     "km": 9013.31858652594,
+     "storm": 0.11899967128654856,
+     "reference": 0.2524723297614103,
+     "season": 0.10348832270639854,
+     "basins": 9,
+     "transitions": 8,
+     "folds": 1,
+     "hops": 122,
+     "alternatives": [
+      [
+       9070,
+       3032,
+       0.9911354096797684,
+       3032
+      ],
+      [
+       11149,
+       3032,
+       0.9961462141459073,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_032",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9957817891682239,
+     "price": 0.6041824665333018,
+     "share": 0.24139422435533553,
+     "potential": 0.1059862917868184,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 13294.00679051705,
+     "km": 14728.298137045807,
+     "storm": 0.11003197430751221,
+     "reference": 0.2524723297614103,
+     "season": 0.000007147503222984246,
+     "basins": 11,
+     "transitions": 14,
+     "folds": 1,
+     "hops": 259,
+     "alternatives": [
+      [
+       11661,
+       3032,
+       0.9997477332376807,
+       3032
+      ],
+      [
+       15424,
+       3032,
+       0.9957817891682239,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_033",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9977834344356005,
+     "price": 0.5210411225946425,
+     "share": 0.6246766764346942,
+     "potential": 0.12123145984145745,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 3355.732588283613,
+     "km": 5931.66195226878,
+     "storm": 0.118916074129202,
+     "reference": 0.2524723297614103,
+     "season": 0.000028315413663576597,
+     "basins": 13,
+     "transitions": 6,
+     "folds": 1,
+     "hops": 161,
+     "alternatives": [
+      [
+       11661,
+       3032,
+       0.9995705180369941,
+       3032
+      ],
+      [
+       15746,
+       3032,
+       0.9977834344356005,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_034",
+     "passes": [
+      "chk_survey_25_16652_17164"
+     ],
+     "fragility": 0.3990765171503958,
+     "service": 0.9976826330944778,
+     "price": 0.6621730357480804,
+     "share": 0.8144299124305232,
+     "potential": 0.11468724412967164,
+     "available": 1822,
+     "reachable": 3032,
+     "wet": 21768.370860036768,
+     "km": 22547.110343384964,
+     "storm": 0.20534251682538565,
+     "reference": 0.2524723297614103,
+     "season": 0.30035312780232887,
+     "basins": 6,
+     "transitions": 26,
+     "folds": 1,
+     "hops": 360,
+     "alternatives": [
+      [
+       10897,
+       1822,
+       0.999189904607855,
+       3032
+      ],
+      [
+       17170,
+       1822,
+       0.9976826330944778,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_035",
+     "passes": [],
+     "fragility": 0.3990765171503958,
+     "service": 0.9983511991835997,
+     "price": 0.6466212484103165,
+     "share": 0.8708190020660223,
+     "potential": 0.11579057874036204,
+     "available": 1822,
+     "reachable": 3032,
+     "wet": 19061.35209670638,
+     "km": 19760.36386074454,
+     "storm": 0.21787072073816266,
+     "reference": 0.2524723297614103,
+     "season": 0.343008105710552,
+     "basins": 4,
+     "transitions": 18,
+     "folds": 0,
+     "hops": 350,
+     "alternatives": [
+      [
+       10897,
+       1822,
+       0.9991322816987962,
+       3032
+      ],
+      [
+       20220,
+       1822,
+       0.9983511991835997,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_036",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.98998602447116,
+     "price": 0.5553230820998806,
+     "share": 0.7248931705488202,
+     "potential": 0.11557741132527997,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 7438.11113564644,
+     "km": 8626.589488312678,
+     "storm": 0.17035038618231674,
+     "reference": 0.2524723297614103,
+     "season": 0.20743699076673494,
+     "basins": 10,
+     "transitions": 14,
+     "folds": 0,
+     "hops": 172,
+     "alternatives": [
+      [
+       8034,
+       3032,
+       0.9998616090285831,
+       3032
+      ],
+      [
+       15424,
+       3032,
+       0.98998602447116,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_037",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9906289384347327,
+     "price": 0.5344582970273856,
+     "share": 0.4053212161981954,
+     "potential": 0.12506594103592164,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 4976.205214651884,
+     "km": 7390.441243937978,
+     "storm": 0.11490632383195043,
+     "reference": 0.2524723297614103,
+     "season": 0.06045243797101182,
+     "basins": 9,
+     "transitions": 12,
+     "folds": 0,
+     "hops": 176,
+     "alternatives": [
+      [
+       9070,
+       3032,
+       0.9907829235503628,
+       3032
+      ],
+      [
+       18041,
+       3032,
+       0.9906289384347327,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_038",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9998971289120197,
+     "price": 0.6268773640209815,
+     "share": 0.7847478271960973,
+     "potential": 0.12126972120746633,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 16226.51263428897,
+     "km": 16933.01184543825,
+     "storm": 0.13639391309737275,
+     "reference": 0.2524723297614103,
+     "season": 0.10229087289472084,
+     "basins": 6,
+     "transitions": 38,
+     "folds": 0,
+     "hops": 338,
+     "alternatives": [
+      [
+       8034,
+       3032,
+       0.9998971289120197,
+       3032
+      ],
+      [
+       16918,
+       3032,
+       0.9999579551057486,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_039",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9974992009933382,
+     "price": 0.626895243732581,
+     "share": 0.9511654094432147,
+     "potential": 0.12223440151843264,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 16056.258486791397,
+     "km": 16534.93295776297,
+     "storm": 0.211889672758042,
+     "reference": 0.2524723297614103,
+     "season": 0.2867006267341857,
+     "basins": 4,
+     "transitions": 28,
+     "folds": 1,
+     "hops": 312,
+     "alternatives": [
+      [
+       7778,
+       3032,
+       0.9974992009933382,
+       3032
+      ],
+      [
+       19967,
+       3032,
+       0.9989182532832209,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_040",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9865320404077886,
+     "price": 0.5559387817994759,
+     "share": 0.4922376345403268,
+     "potential": 0.12641079159847993,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 4771.84383813802,
+     "km": 10589.045044056838,
+     "storm": 0.10803521983863998,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 33,
+     "transitions": 14,
+     "folds": 0,
+     "hops": 244,
+     "alternatives": [
+      [
+       18012,
+       3032,
+       0.9923628466099516,
+       3032
+      ],
+      [
+       18041,
+       3032,
+       0.9865320404077886,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_041",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9944032847132721,
+     "price": 0.5596772178885011,
+     "share": 1.000000000000001,
+     "potential": 0.13412810632105654,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 8538.701279635357,
+     "km": 9052.760502359997,
+     "storm": 0.10969512222863247,
+     "reference": 0.2524723297614103,
+     "season": 0.004206568928129208,
+     "basins": 5,
+     "transitions": 20,
+     "folds": 0,
+     "hops": 245,
+     "alternatives": [
+      [
+       16187,
+       3032,
+       0.9944032847132721,
+       3032
+      ],
+      [
+       16918,
+       3032,
+       0.9999444259679586,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_042",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9949199181707794,
+     "price": 0.5835160600432726,
+     "share": 0.44494923101241235,
+     "potential": 0.1212190311974671,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 10929.22384298019,
+     "km": 11955.97069227125,
+     "storm": 0.10788250885227216,
+     "reference": 0.2524723297614103,
+     "season": 0.009123426057856193,
+     "basins": 7,
+     "transitions": 18,
+     "folds": 1,
+     "hops": 276,
+     "alternatives": [
+      [
+       16187,
+       3032,
+       0.9949199181707794,
+       3032
+      ],
+      [
+       20226,
+       3032,
+       0.9999071777620494,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_043",
+     "passes": [],
+     "fragility": 0.3766490765171504,
+     "service": 0.9920037224593167,
+     "price": 0.6368320618237114,
+     "share": 0.15741214295199943,
+     "potential": 0.10246911479146992,
+     "available": 1890,
+     "reachable": 3032,
+     "wet": 17958.98715591744,
+     "km": 18412.62469950922,
+     "storm": 0.2482062865111948,
+     "reference": 0.2524723297614103,
+     "season": 0.33555882709370033,
+     "basins": 4,
+     "transitions": 14,
+     "folds": 0,
+     "hops": 378,
+     "alternatives": [
+      [
+       17173,
+       1890,
+       0.9997726531649695,
+       3032
+      ],
+      [
+       18041,
+       1890,
+       0.9920037224593167,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_044",
+     "passes": [],
+     "fragility": 0.5098944591029024,
+     "service": 0.9937223824611424,
+     "price": 0.6483834715771649,
+     "share": 0.04449208557766113,
+     "potential": 0.09930504686671669,
+     "available": 1486,
+     "reachable": 3032,
+     "wet": 19622.519496445915,
+     "km": 19944.62891501328,
+     "storm": 0.31844118538882377,
+     "reference": 0.2524723297614103,
+     "season": 0.6463619199974221,
+     "basins": 3,
+     "transitions": 20,
+     "folds": 1,
+     "hops": 761,
+     "alternatives": [
+      [
+       18041,
+       1486,
+       0.9937223824611424,
+       3032
+      ],
+      [
+       20734,
+       1486,
+       0.996551610179432,
+       3032
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_045",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9904001483469851,
+     "price": 0.5188696594832124,
+     "share": 1.0000000000000004,
+     "potential": 0.14097476426741562,
+     "available": 3032,
+     "reachable": 3032,
+     "wet": 3806.149943396626,
+     "km": 5189.868420578165,
+     "storm": 0.11308926012450231,
+     "reference": 0.2524723297614103,
+     "season": 0,
+     "basins": 9,
+     "transitions": 6,
+     "folds": 1,
+     "hops": 255,
+     "alternatives": [
+      [
+       17170,
+       3032,
+       0.9904001483469851,
+       3032
+      ],
+      [
+       20226,
+       3032,
+       0.9953399795127149,
+       3032
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "lab-route-validation-1",
+   "seed": 1541067307,
+   "i": 10,
+   "roots": "bb7a2a698424cb943cfc132d6fd234490a5a9c02cebaa898e25d3287c0f09d69",
+   "definition": "5e5d39c14b866e191a6d6b0d3bd3be9544b538481b21a4310046aa1446307bbe",
+   "weather": "83ce122af9851f2861eb682e155b9f01cdec851f59ba85ed2eca958786711c2a",
+   "records": "6d11880011f905b29a3e3a9e6a8fb6650717dc9445cbda7108aa7091334710e0",
+   "owner": "a4cb49df6bf0bb9538e98614d939afd514cc9afbf294f09b75be7df2611b1199",
+   "ticks": 2636,
+   "strict": {
+    "missing": [
+     "archipelagoRegions",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 3
+    },
+    "macro": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\"."
+    ],
+    "strict": false
+   },
+   "checked": {
+    "tests": [
+     "wrong format",
+     "downgrade all",
+     "removed survey",
+     "wrong calendar",
+     "foreign chronology",
+     "missing leg",
+     "duplicate route",
+     "renamed route",
+     "lost route",
+     "different seed",
+     "invented dry link",
+     "missing basin",
+     "missing measured region",
+     "ignored outage",
+     "invented service",
+     "altered weight",
+     "changed weather",
+     "dropped reference",
+     "detached landing",
+     "reversed geometry",
+     "wrong extent",
+     "forged cost",
+     "cycle",
+     "short cut",
+     "destination",
+     "bank ID",
+     "foreign profile",
+     "inverted resolution",
+     "charged twice",
+     "impossible date",
+     "blocked primary",
+     "overlapping windows",
+     "changed medium",
+     "wet landing"
+    ],
+    "wrongThrough": 1017
+   },
+   "sha": "0e5551b1dda066606729b5fab26b4fa95d3398668a1fb0b5fe9e1cce04034022",
+   "total": 8996,
+   "reused": 2506,
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.9999695529638966,
+     "price": 0.5899729019067137,
+     "share": 0.5652267498464089,
+     "potential": 0.12625667258377893,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 4057.8408215974664,
+     "km": 14211.639674577751,
+     "storm": 0.3680281372805147,
+     "reference": 0.2441274071816062,
+     "season": 0.9526697656830942,
+     "basins": 44,
+     "transitions": 14,
+     "folds": 1,
+     "hops": 318,
+     "alternatives": [
+      [
+       1990,
+       1291,
+       0.9999695529638966,
+       2636
+      ],
+      [
+       2036,
+       1291,
+       0.9999695529638966,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_002",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.998690100076781,
+     "price": 0.5817955391606465,
+     "share": 0.26156475355712167,
+     "potential": 0.11826674452118383,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 5641.522053299842,
+     "km": 13354.947689541441,
+     "storm": 0.23110582047474337,
+     "reference": 0.2441274071816062,
+     "season": 0.2944461957875635,
+     "basins": 36,
+     "transitions": 8,
+     "folds": 1,
+     "hops": 256,
+     "alternatives": [
+      [
+       8407,
+       2636,
+       0.998690100076781,
+       2636
+      ],
+      [
+       8697,
+       2636,
+       0.9994025502575044,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_003",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.9986830140521846,
+     "price": 0.6341360717797574,
+     "share": 0.18371760102669749,
+     "potential": 0.11251590931325496,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 12139.883022182024,
+     "km": 20135.992959107956,
+     "storm": 0.2895924237480077,
+     "reference": 0.2441274071816062,
+     "season": 0.5583696986326488,
+     "basins": 31,
+     "transitions": 20,
+     "folds": 1,
+     "hops": 496,
+     "alternatives": [
+      [
+       12539,
+       1291,
+       0.9992706173193865,
+       2636
+      ],
+      [
+       31670,
+       1291,
+       0.9986830140521846,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_004",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9990273858635217,
+     "price": 0.5947841970688003,
+     "share": 0.8961083026331995,
+     "potential": 0.12483980507141577,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 8250.038037426102,
+     "km": 16293.73737889682,
+     "storm": 0.12495854936180448,
+     "reference": 0.2441274071816062,
+     "season": 0.015857441602490443,
+     "basins": 37,
+     "transitions": 29,
+     "folds": 0,
+     "hops": 381,
+     "alternatives": [
+      [
+       17681,
+       2636,
+       0.9990866302524354,
+       2636
+      ],
+      [
+       20040,
+       2636,
+       0.9990273858635217,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_005",
+     "passes": [
+      "chk_survey_0_9766_9783"
+     ],
+     "fragility": 0.009,
+     "service": 0.992829777848035,
+     "price": 0.5577729750062076,
+     "share": 0.04306048594578239,
+     "potential": 0.10834403236866387,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 4990.058246309354,
+     "km": 9944.058347406655,
+     "storm": 0.1566751724966516,
+     "reference": 0.2441274071816062,
+     "season": 0.2675801582375976,
+     "basins": 20,
+     "transitions": 15,
+     "folds": 0,
+     "hops": 243,
+     "alternatives": [
+      [
+       8979,
+       2636,
+       0.9967323887725791,
+       2636
+      ],
+      [
+       10037,
+       2636,
+       0.992829777848035,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_006",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9992039788491559,
+     "price": 0.6274777268068802,
+     "share": 0.49586167865369246,
+     "potential": 0.11311673492051144,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 13717.082687139326,
+     "km": 19157.45376986526,
+     "storm": 0.17562769467524994,
+     "reference": 0.2441274071816062,
+     "season": 0.13165236298071042,
+     "basins": 26,
+     "transitions": 29,
+     "folds": 0,
+     "hops": 456,
+     "alternatives": [
+      [
+       17681,
+       2636,
+       0.9992039788491559,
+       2636
+      ],
+      [
+       21866,
+       2636,
+       0.9998469343694169,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_007",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.996663480606784,
+     "price": 0.5114569686954176,
+     "share": 0.5766360568495835,
+     "potential": 0.1320304683584854,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 2989.699578308141,
+     "km": 5652.9325147242325,
+     "storm": 0.1130892601245023,
+     "reference": 0.2441274071816062,
+     "season": 0,
+     "basins": 9,
+     "transitions": 3,
+     "folds": 1,
+     "hops": 122,
+     "alternatives": [
+      [
+       12539,
+       2636,
+       0.996663480606784,
+       2636
+      ],
+      [
+       14830,
+       2636,
+       0.9991079590340464,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_008",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9977579742146092,
+     "price": 0.5933583612384963,
+     "share": 0.18501186359142208,
+     "potential": 0.11065064056272535,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 11291.528380896249,
+     "km": 14157.270906858994,
+     "storm": 0.12192989083536479,
+     "reference": 0.2441274071816062,
+     "season": 0,
+     "basins": 11,
+     "transitions": 3,
+     "folds": 1,
+     "hops": 161,
+     "alternatives": [
+      [
+       12539,
+       2636,
+       0.9977579742146092,
+       2636
+      ],
+      [
+       14515,
+       2636,
+       0.9998536929407565,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_009",
+     "passes": [],
+     "fragility": 0.501896813353566,
+     "service": 0.9924012898222819,
+     "price": 0.6205470751567448,
+     "share": 0.18098821159498055,
+     "potential": 0.10786390427555724,
+     "available": 1313,
+     "reachable": 2636,
+     "wet": 12551.929696143165,
+     "km": 17181.309805182813,
+     "storm": 0.32504084352575224,
+     "reference": 0.2441274071816062,
+     "season": 0.6852496746177991,
+     "basins": 21,
+     "transitions": 17,
+     "folds": 1,
+     "hops": 378,
+     "alternatives": [
+      [
+       5359,
+       1313,
+       0.9979881748539442,
+       2636
+      ],
+      [
+       9610,
+       1313,
+       0.9924012898222819,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_010",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.9998080545088261,
+     "price": 0.5404085692541738,
+     "share": 0.25912208133808207,
+     "potential": 0.12313590380009079,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 3069.6209747291496,
+     "km": 6851.862412205104,
+     "storm": 0.35321631916254126,
+     "reference": 0.2441274071816062,
+     "season": 0.8524290289308404,
+     "basins": 18,
+     "transitions": 6,
+     "folds": 0,
+     "hops": 128,
+     "alternatives": [
+      [
+       2728,
+       1291,
+       0.9998105009291804,
+       2636
+      ],
+      [
+       7080,
+       1291,
+       0.9998080545088261,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_011",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9959225754130954,
+     "price": 0.5809968153254745,
+     "share": 0.25543637495050037,
+     "potential": 0.1259229984621273,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 5457.132896724651,
+     "km": 13330.986477927672,
+     "storm": 0.13524214631747278,
+     "reference": 0.2441274071816062,
+     "season": 0.0892022868364318,
+     "basins": 27,
+     "transitions": 6,
+     "folds": 0,
+     "hops": 192,
+     "alternatives": [
+      [
+       6030,
+       2636,
+       0.9959225754130954,
+       2636
+      ],
+      [
+       20878,
+       2636,
+       0.9965053214730721,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_012",
+     "passes": [],
+     "fragility": 0.47382397572078905,
+     "service": 0.9956121549427723,
+     "price": 0.60898038162989,
+     "share": 0.02697791102320001,
+     "potential": 0.10339528426875295,
+     "available": 1387,
+     "reachable": 2636,
+     "wet": 12681.987078587128,
+     "km": 14623.911928056492,
+     "storm": 0.17911280119340486,
+     "reference": 0.2441274071816062,
+     "season": 0.25235690593193566,
+     "basins": 8,
+     "transitions": 11,
+     "folds": 1,
+     "hops": 319,
+     "alternatives": [
+      [
+       112,
+       1387,
+       0.998850397002486,
+       2636
+      ],
+      [
+       20057,
+       1387,
+       0.9956121549427723,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_013",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.9940458681564464,
+     "price": 0.574850670783794,
+     "share": 0.02679605610859936,
+     "potential": 0.10637109319991443,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 6835.813814959893,
+     "km": 10340.950496917758,
+     "storm": 0.32333188995231105,
+     "reference": 0.2441274071816062,
+     "season": 0.8551394658138447,
+     "basins": 27,
+     "transitions": 15,
+     "folds": 3,
+     "hops": 273,
+     "alternatives": [
+      [
+       77,
+       1291,
+       0.998295079936431,
+       2636
+      ],
+      [
+       10310,
+       1291,
+       0.9940458681564464,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_014",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.5260367436198279,
+     "price": 0.5913629522687636,
+     "share": 0.31331429647961784,
+     "potential": 0.1181491259695026,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 9298.198176160151,
+     "km": 12903.366385089514,
+     "storm": 0.15356682731990562,
+     "reference": 0.2441274071816062,
+     "season": 0.14519323275978907,
+     "basins": 20,
+     "transitions": 23,
+     "folds": 1,
+     "hops": 362,
+     "alternatives": [
+      [
+       1411,
+       1387,
+       0.9997352964541213,
+       2636
+      ],
+      [
+       21361,
+       2636,
+       0.9998004571205212,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_015",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.9910950100982946,
+     "price": 0.6003631877672614,
+     "share": 0.3742527187869879,
+     "potential": 0.11553035332327476,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 8679.296577130119,
+     "km": 14964.606296635462,
+     "storm": 0.2800543577640144,
+     "reference": 0.2441274071816062,
+     "season": 0.5852688286998575,
+     "basins": 29,
+     "transitions": 19,
+     "folds": 0,
+     "hops": 310,
+     "alternatives": [
+      [
+       2502,
+       1291,
+       0.9999084977849096,
+       2636
+      ],
+      [
+       14830,
+       1291,
+       0.9910950100982946,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_016",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9977027734079942,
+     "price": 0.6035378253176248,
+     "share": 0.3941166671899942,
+     "potential": 0.13491916711080557,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 10098.107553726748,
+     "km": 15040.908613192518,
+     "storm": 0.14049430217661055,
+     "reference": 0.2441274071816062,
+     "season": 0.07934509306411086,
+     "basins": 16,
+     "transitions": 23,
+     "folds": 0,
+     "hops": 307,
+     "alternatives": [
+      [
+       5268,
+       2636,
+       0.9981740686815812,
+       2636
+      ],
+      [
+       17321,
+       2636,
+       0.9977027734079942,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_017",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9876540065176743,
+     "price": 0.5122742563887648,
+     "share": 0.2935259111785126,
+     "potential": 0.1230891582832117,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 1755.6397480556277,
+     "km": 4947.024523168741,
+     "storm": 0.22234378385669049,
+     "reference": 0.2441274071816062,
+     "season": 0.3368808400715427,
+     "basins": 14,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 133,
+     "alternatives": [
+      [
+       4746,
+       2636,
+       0.9941969793504786,
+       2636
+      ],
+      [
+       9610,
+       2636,
+       0.9876540065176743,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_018",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9954681286816355,
+     "price": 0.5489900545381733,
+     "share": 0.9602989440809976,
+     "potential": 0.1529290114807606,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 942.3005550456704,
+     "km": 11442.957274315206,
+     "storm": 0.10412219299312085,
+     "reference": 0.2441274071816062,
+     "season": 0.011844949563728642,
+     "basins": 52,
+     "transitions": 16,
+     "folds": 0,
+     "hops": 274,
+     "alternatives": [
+      [
+       20889,
+       2636,
+       0.9994607850646849,
+       2636
+      ],
+      [
+       21139,
+       2636,
+       0.9954681286816355,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_019",
+     "passes": [
+      "chk_survey_0_21125_21132"
+     ],
+     "fragility": 0.037,
+     "service": 0.9990238965827283,
+     "price": 0.6116654333706228,
+     "share": 1.0000000000000004,
+     "potential": 0.1378134931620456,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 11100.520689050183,
+     "km": 17599.770299161406,
+     "storm": 0.11194394685174554,
+     "reference": 0.2441274071816062,
+     "season": 0.0000777797127966887,
+     "basins": 32,
+     "transitions": 31,
+     "folds": 1,
+     "hops": 253,
+     "alternatives": [
+      [
+       20057,
+       2636,
+       0.9990238965827283,
+       2636
+      ],
+      [
+       20376,
+       2636,
+       0.9991644797682937,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_020",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.9992062339563729,
+     "price": 0.6173046401382017,
+     "share": 0.18630210712855813,
+     "potential": 0.10870844486960701,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 10685.66931598151,
+     "km": 16047.027258877824,
+     "storm": 0.34482812064942003,
+     "reference": 0.2441274071816062,
+     "season": 0.9403120146669668,
+     "basins": 31,
+     "transitions": 23,
+     "folds": 1,
+     "hops": 371,
+     "alternatives": [
+      [
+       7361,
+       1291,
+       0.9992062339563729,
+       2636
+      ],
+      [
+       8252,
+       1291,
+       0.9992173926729048,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_021",
+     "passes": [
+      "chk_survey_0_21125_21132"
+     ],
+     "fragility": 0.059,
+     "service": 0.9987879077224686,
+     "price": 0.5891702463032943,
+     "share": 1,
+     "potential": 0.14148250515597827,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 7212.2341322340135,
+     "km": 14953.365532619213,
+     "storm": 0.1085311702073513,
+     "reference": 0.2441274071816062,
+     "season": 0.008441876191745627,
+     "basins": 39,
+     "transitions": 29,
+     "folds": 1,
+     "hops": 235,
+     "alternatives": [
+      [
+       20376,
+       2636,
+       0.9990824066310487,
+       2636
+      ],
+      [
+       21361,
+       2636,
+       0.9987879077224686,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_022",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.997339838627889,
+     "price": 0.5702485715811528,
+     "share": 0.13977699230276916,
+     "potential": 0.1142305287079043,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 6152.912228385593,
+     "km": 11732.02083781093,
+     "storm": 0.13064523475060694,
+     "reference": 0.2441274071816062,
+     "season": 0.07127944271241578,
+     "basins": 25,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 222,
+     "alternatives": [
+      [
+       10187,
+       2636,
+       0.997339838627889,
+       2636
+      ],
+      [
+       15848,
+       2636,
+       0.9996119740367,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_023",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9893726142186263,
+     "price": 0.4981899225602592,
+     "share": 0.08443469617773519,
+     "potential": 0.11531727954473645,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 2461.094314897778,
+     "km": 4083.6615508865148,
+     "storm": 0.11014382392018933,
+     "reference": 0.2441274071816062,
+     "season": 0.010792941220210246,
+     "basins": 7,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 75,
+     "alternatives": [
+      [
+       10921,
+       2636,
+       0.9893726142186263,
+       2636
+      ],
+      [
+       14512,
+       2636,
+       0.990270219169721,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_024",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9918861635764201,
+     "price": 0.5153825397824762,
+     "share": 0.15908582371535374,
+     "potential": 0.11806932977471783,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 3305.1601761225284,
+     "km": 5465.684723803715,
+     "storm": 0.10882899070187584,
+     "reference": 0.2441274071816062,
+     "season": 0.18283520423270647,
+     "basins": 8,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 85,
+     "alternatives": [
+      [
+       9610,
+       2636,
+       0.9918861635764201,
+       2636
+      ],
+      [
+       9884,
+       2636,
+       0.9998885927158154,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_025",
+     "passes": [],
+     "fragility": 0.5102427921092565,
+     "service": 0.997053134451025,
+     "price": 0.5815734825502878,
+     "share": 0.06477060726389731,
+     "potential": 0.10981069840803302,
+     "available": 1291,
+     "reachable": 2636,
+     "wet": 6876.715080890932,
+     "km": 12429.54406340544,
+     "storm": 0.3245798936646662,
+     "reference": 0.2441274071816062,
+     "season": 0.6493612485484257,
+     "basins": 27,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 270,
+     "alternatives": [
+      [
+       20825,
+       1291,
+       0.997053134451025,
+       2636
+      ],
+      [
+       31581,
+       1291,
+       0.9997500733719599,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_026",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.990720782952561,
+     "price": 0.6246916675488804,
+     "share": 0.9101106160146176,
+     "potential": 0.13469076348733075,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 13470.940208932623,
+     "km": 18661.718043568042,
+     "storm": 0.11821557507378165,
+     "reference": 0.2441274071816062,
+     "season": 0.023627363268211164,
+     "basins": 27,
+     "transitions": 25,
+     "folds": 1,
+     "hops": 477,
+     "alternatives": [
+      [
+       11079,
+       2636,
+       0.990720782952561,
+       2636
+      ],
+      [
+       22152,
+       2636,
+       0.9984198463987334,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_027",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9990093793626648,
+     "price": 0.55571328294898,
+     "share": 0.5260087998639599,
+     "potential": 0.1365849483458404,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 4326.217670503588,
+     "km": 10056.52462889729,
+     "storm": 0.14119599642123265,
+     "reference": 0.2441274071816062,
+     "season": 0.04982079808139252,
+     "basins": 30,
+     "transitions": 5,
+     "folds": 1,
+     "hops": 205,
+     "alternatives": [
+      [
+       21874,
+       2636,
+       0.9993692090480377,
+       2636
+      ],
+      [
+       22152,
+       2636,
+       0.9990093793626648,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_028",
+     "passes": [],
+     "fragility": 0.4639605462822458,
+     "service": 0.997361278977719,
+     "price": 0.6078527251319547,
+     "share": 0.07636421837201661,
+     "potential": 0.10639531898475854,
+     "available": 1413,
+     "reachable": 2636,
+     "wet": 10513.240133883593,
+     "km": 14686.25278593316,
+     "storm": 0.33454750685546664,
+     "reference": 0.2441274071816062,
+     "season": 0.583482951349445,
+     "basins": 22,
+     "transitions": 7,
+     "folds": 0,
+     "hops": 241,
+     "alternatives": [
+      [
+       17896,
+       1413,
+       0.9993051144483258,
+       2636
+      ],
+      [
+       27299,
+       1413,
+       0.997361278977719,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_029",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9971450111185257,
+     "price": 0.5504040837837071,
+     "share": 0.8290682516333835,
+     "potential": 0.1616838459869881,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 4358.884094936964,
+     "km": 9961.27602724641,
+     "storm": 0.10656036769157687,
+     "reference": 0.2441274071816062,
+     "season": 0.013526370273870464,
+     "basins": 28,
+     "transitions": 25,
+     "folds": 0,
+     "hops": 287,
+     "alternatives": [
+      [
+       17321,
+       2636,
+       0.9971450111185257,
+       2636
+      ],
+      [
+       21139,
+       2636,
+       0.9988783233052425,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_030",
+     "passes": [
+      "chk_survey_0_21125_21132"
+     ],
+     "fragility": 0.008,
+     "service": 0.9990397136987854,
+     "price": 0.5340779557699873,
+     "share": 0.6066284299188252,
+     "potential": 0.14487898599053808,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 674.7906051749345,
+     "km": 9668.689350588244,
+     "storm": 0.11277373232988312,
+     "reference": 0.2441274071816062,
+     "season": 0.000280973890126497,
+     "basins": 59,
+     "transitions": 7,
+     "folds": 0,
+     "hops": 455,
+     "alternatives": [
+      [
+       20615,
+       2636,
+       0.9994002618100334,
+       2636
+      ],
+      [
+       21385,
+       2636,
+       0.9990397136987854,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_031",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9871258992756129,
+     "price": 0.5266674746506067,
+     "share": 0.9057922479167503,
+     "potential": 0.13909380226369247,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 5196.163069910458,
+     "km": 6419.895401017238,
+     "storm": 0.11272698724203778,
+     "reference": 0.2441274071816062,
+     "season": 0.05310748625982137,
+     "basins": 6,
+     "transitions": 6,
+     "folds": 0,
+     "hops": 199,
+     "alternatives": [
+      [
+       11079,
+       2636,
+       0.9871258992756129,
+       2636
+      ],
+      [
+       19286,
+       2636,
+       0.9996852175271782,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_032",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9965587037634515,
+     "price": 0.499343869464341,
+     "share": 0.3245398834034596,
+     "potential": 0.10768852555128734,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 2953.6219953854943,
+     "km": 3483.459743973224,
+     "storm": 0.13039244178573095,
+     "reference": 0.2441274071816062,
+     "season": 0.04303866430739755,
+     "basins": 6,
+     "transitions": 4,
+     "folds": 0,
+     "hops": 82,
+     "alternatives": [
+      [
+       20825,
+       2636,
+       0.9965587037634515,
+       2636
+      ],
+      [
+       21610,
+       2636,
+       0.9990914094078982,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_033",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9988277160743982,
+     "price": 0.6196064805403625,
+     "share": 0.7095087484755753,
+     "potential": 0.12369128038632557,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 13182.439419361173,
+     "km": 18422.285703948663,
+     "storm": 0.11921098601398582,
+     "reference": 0.2441274071816062,
+     "season": 0.009924149259101931,
+     "basins": 23,
+     "transitions": 18,
+     "folds": 1,
+     "hops": 359,
+     "alternatives": [
+      [
+       17655,
+       2636,
+       0.9988277160743982,
+       2636
+      ],
+      [
+       20040,
+       2636,
+       0.9991234583738927,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_034",
+     "passes": [
+      "chk_survey_0_21125_21132"
+     ],
+     "fragility": 0.142,
+     "service": 0.9978081272373135,
+     "price": 0.6147397463335896,
+     "share": 1.0000000000000004,
+     "potential": 0.14852941523569746,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 14610.506939890876,
+     "km": 16394.837930861686,
+     "storm": 0.11097780135034281,
+     "reference": 0.2441274071816062,
+     "season": 0.001773879200626819,
+     "basins": 9,
+     "transitions": 36,
+     "folds": 1,
+     "hops": 357,
+     "alternatives": [
+      [
+       17321,
+       2636,
+       0.9978081272373135,
+       2636
+      ],
+      [
+       20057,
+       2636,
+       0.9990364547973798,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_035",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9949164788943754,
+     "price": 0.5638642484070174,
+     "share": 0.04134230175364845,
+     "potential": 0.10864953966124832,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 6726.105716362752,
+     "km": 11439.970498722996,
+     "storm": 0.11161138885317858,
+     "reference": 0.2441274071816062,
+     "season": 0,
+     "basins": 25,
+     "transitions": 12,
+     "folds": 1,
+     "hops": 251,
+     "alternatives": [
+      [
+       18815,
+       2636,
+       0.9950344952373276,
+       2636
+      ],
+      [
+       20057,
+       2636,
+       0.9949164788943754,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_036",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9880542873048039,
+     "price": 0.5632148927355688,
+     "share": 0.8901407399943839,
+     "potential": 0.13395157848643371,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 8595.78968518522,
+     "km": 9390.915967612444,
+     "storm": 0.11514546332036278,
+     "reference": 0.2441274071816062,
+     "season": 0.03595249886707212,
+     "basins": 5,
+     "transitions": 18,
+     "folds": 0,
+     "hops": 197,
+     "alternatives": [
+      [
+       11079,
+       2636,
+       0.9880542873048039,
+       2636
+      ],
+      [
+       21610,
+       2636,
+       0.9992970709346712,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_037",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9988268574748109,
+     "price": 0.6194336996958465,
+     "share": 0.45669355683591084,
+     "potential": 0.11995507431250485,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 13255.131767802068,
+     "km": 17909.281835785827,
+     "storm": 0.11016888818578656,
+     "reference": 0.2441274071816062,
+     "season": 0.008549958193483944,
+     "basins": 20,
+     "transitions": 50,
+     "folds": 1,
+     "hops": 346,
+     "alternatives": [
+      [
+       11574,
+       2636,
+       0.9995650283749354,
+       2636
+      ],
+      [
+       17655,
+       2636,
+       0.9988268574748109,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_038",
+     "passes": [
+      "chk_survey_0_21125_21132"
+     ],
+     "fragility": 0.003,
+     "service": 0.4881958404279161,
+     "price": 0.6510950380895869,
+     "share": 0.9999999999999969,
+     "potential": 0.1442411708874338,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 19628.02854861332,
+     "km": 22089.951428363485,
+     "storm": 0.1158115079532815,
+     "reference": 0.2441274071816062,
+     "season": 0.015335673532048373,
+     "basins": 11,
+     "transitions": 44,
+     "folds": 1,
+     "hops": 626,
+     "alternatives": [
+      [
+       11079,
+       1291,
+       0.9968119561332198,
+       2636
+      ],
+      [
+       17321,
+       2636,
+       0.9981252076436828,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_039",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9986499071511618,
+     "price": 0.574120029270465,
+     "share": 0.08457445887397848,
+     "potential": 0.10928085258580335,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 8768.994551324351,
+     "km": 11821.532897273144,
+     "storm": 0.11898560879745544,
+     "reference": 0.2441274071816062,
+     "season": 0.1031444786494918,
+     "basins": 10,
+     "transitions": 4,
+     "folds": 1,
+     "hops": 189,
+     "alternatives": [
+      [
+       10109,
+       2636,
+       0.9986499071511618,
+       2636
+      ],
+      [
+       11079,
+       2636,
+       0.9990232571188814,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_040",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9989542346986974,
+     "price": 0.6461617309791295,
+     "share": 0.30778703928834933,
+     "potential": 0.11250730314264186,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 17996.069420289907,
+     "km": 21008.105871974796,
+     "storm": 0.16991214680680583,
+     "reference": 0.2441274071816062,
+     "season": 0.1423146335757893,
+     "basins": 14,
+     "transitions": 26,
+     "folds": 1,
+     "hops": 341,
+     "alternatives": [
+      [
+       17655,
+       2636,
+       0.9989542346986974,
+       2636
+      ],
+      [
+       22633,
+       2636,
+       0.9990194915754727,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_041",
+     "passes": [
+      "chk_survey_0_21125_21132"
+     ],
+     "fragility": 0.252,
+     "service": 0.9975961768936398,
+     "price": 0.5926094716822178,
+     "share": 1.0000000000000009,
+     "potential": 0.15458266826808195,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 10722.220383074706,
+     "km": 13748.43316431949,
+     "storm": 0.10833185734324077,
+     "reference": 0.2441274071816062,
+     "season": 0.008015006556483023,
+     "basins": 16,
+     "transitions": 34,
+     "folds": 1,
+     "hops": 339,
+     "alternatives": [
+      [
+       17321,
+       2636,
+       0.9975961768936398,
+       2636
+      ],
+      [
+       21361,
+       2636,
+       0.9988050097088177,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_042",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9989440889848983,
+     "price": 0.5405654192976462,
+     "share": 0.6635647393007716,
+     "potential": 0.1354487830174036,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 3246.1678173662344,
+     "km": 9370.472237138838,
+     "storm": 0.11083588095141186,
+     "reference": 0.2441274071816062,
+     "season": 0.0030956926369858917,
+     "basins": 41,
+     "transitions": 18,
+     "folds": 1,
+     "hops": 313,
+     "alternatives": [
+      [
+       19840,
+       2636,
+       0.9989440889848983,
+       2636
+      ],
+      [
+       21361,
+       2636,
+       0.999754581044804,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_043",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9963246016602645,
+     "price": 0.5553270262903934,
+     "share": 0.10414787386330236,
+     "potential": 0.10758928790808248,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 7634.0312329333265,
+     "km": 9343.356572557674,
+     "storm": 0.10909564362960017,
+     "reference": 0.2441274071816062,
+     "season": 0,
+     "basins": 12,
+     "transitions": 2,
+     "folds": 0,
+     "hops": 173,
+     "alternatives": [
+      [
+       15029,
+       2636,
+       0.9999023531198384,
+       2636
+      ],
+      [
+       15848,
+       2636,
+       0.9963246016602645,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_044",
+     "passes": [],
+     "fragility": 0.3767071320182094,
+     "service": 0.8380885462751817,
+     "price": 0.6191170764129208,
+     "share": 0.07751516597053418,
+     "potential": 0.10181146000118724,
+     "available": 1643,
+     "reachable": 2636,
+     "wet": 15384.581711400358,
+     "km": 16329.130763497733,
+     "storm": 0.22320918030803694,
+     "reference": 0.2441274071816062,
+     "season": 0.39873505844149704,
+     "basins": 8,
+     "transitions": 8,
+     "folds": 0,
+     "hops": 567,
+     "alternatives": [
+      [
+       9610,
+       1643,
+       0.9924647644954735,
+       2636
+      ],
+      [
+       15848,
+       1377,
+       0.9999850991504166,
+       2636
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_045",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9973699173041544,
+     "price": 0.5706691229108332,
+     "share": 0.5955056064563184,
+     "potential": 0.14569532679746422,
+     "available": 2636,
+     "reachable": 2636,
+     "wet": 7806.4466093188985,
+     "km": 11924.627985929412,
+     "storm": 0.11151975483432204,
+     "reference": 0.2441274071816062,
+     "season": 0.0021695468656709005,
+     "basins": 30,
+     "transitions": 22,
+     "folds": 0,
+     "hops": 489,
+     "alternatives": [
+      [
+       15753,
+       2636,
+       0.9990869190051415,
+       2636
+      ],
+      [
+       17321,
+       2636,
+       0.9973699173041544,
+       2636
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "lab-route-validation-1",
+   "seed": 2027109451,
+   "i": 11,
+   "roots": "9cfbb34c124496a763e8683176b90db5d17fd1cd5798fa6ab0e4f31a8028f3f0",
+   "definition": "5e5d39c14b866e191a6d6b0d3bd3be9544b538481b21a4310046aa1446307bbe",
+   "weather": "e4f19fa76cb8865adbd7407dd96d499a8dd716dfbf586f52712418246a2e08f2",
+   "records": "9a28295f03884dbd24a4e60cc7d478a514258ed6aab52f7d2b0268efde427504",
+   "owner": "49812698bc4f2ef0d8b541f08f39ed923b105365b54f2c0a607b78f8a4de6008",
+   "ticks": 2792,
+   "strict": {
+    "missing": [
+     "archipelagoRegions",
+     "isolatedZones",
+     "strategicRegions"
+    ],
+    "issues": {
+     "missing_required_root_support": 1,
+     "missing_required_root_record_collection": 3
+    },
+    "macro": [
+     "[macroGeographyPackage] Missing required key \"archipelagoRegions\".",
+     "[macroGeographyPackage] Missing required key \"strategicRegions\".",
+     "[macroGeographyPackage] Missing required key \"validationReport\"."
+    ],
+    "strict": false
+   },
+   "checked": {
+    "tests": [
+     "wrong format",
+     "downgrade all",
+     "removed survey",
+     "wrong calendar",
+     "foreign chronology",
+     "missing leg",
+     "duplicate route",
+     "renamed route",
+     "lost route",
+     "different seed",
+     "invented dry link",
+     "missing basin",
+     "missing measured region",
+     "ignored outage",
+     "invented service",
+     "altered weight",
+     "changed weather",
+     "dropped reference",
+     "detached landing",
+     "reversed geometry",
+     "wrong extent",
+     "forged cost",
+     "cycle",
+     "short cut",
+     "destination",
+     "bank ID",
+     "foreign profile",
+     "inverted resolution",
+     "charged twice",
+     "impossible date",
+     "blocked primary",
+     "overlapping windows",
+     "changed medium",
+     "wet landing"
+    ],
+    "wrongThrough": 976
+   },
+   "sha": "20752a3fd650e21d3a59b45403e3e8d84a38bd5f83b19c0fb04b8e0b92928aff",
+   "total": 8268,
+   "reused": 3083,
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9930341533448902,
+     "price": 0.5318890542439004,
+     "share": 0.5719872928284322,
+     "potential": 0.14791324186854837,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 1736.0087010741856,
+     "km": 8452.362102305386,
+     "storm": 0.11308926012450238,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 35,
+     "transitions": 8,
+     "folds": 0,
+     "hops": 274,
+     "alternatives": [
+      [
+       15583,
+       2792,
+       0.9960977848346887,
+       2792
+      ],
+      [
+       19680,
+       2792,
+       0.9930341533448902,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_002",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9977591624316402,
+     "price": 0.6378766771505359,
+     "share": 0.35950177534554684,
+     "potential": 0.1213668059677257,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 11217.060188401045,
+     "km": 23225.62915934503,
+     "storm": 0.1442120567472256,
+     "reference": 0.24401703423069857,
+     "season": 0.10393224441323953,
+     "basins": 51,
+     "transitions": 32,
+     "folds": 1,
+     "hops": 418,
+     "alternatives": [
+      [
+       10703,
+       2792,
+       0.9977591624316402,
+       2792
+      ],
+      [
+       17804,
+       2792,
+       0.9991593912367851,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_003",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9975753373391811,
+     "price": 0.6194308538940392,
+     "share": 0.9999999999999998,
+     "potential": 0.1294773749941444,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 14335.959390603939,
+     "km": 17141.926947656146,
+     "storm": 0.14618882851012815,
+     "reference": 0.24401703423069857,
+     "season": 0.08132097820136215,
+     "basins": 16,
+     "transitions": 17,
+     "folds": 1,
+     "hops": 261,
+     "alternatives": [
+      [
+       10703,
+       2792,
+       0.9975753373391811,
+       2792
+      ],
+      [
+       17273,
+       2792,
+       0.9987677226028645,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_004",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9932802197950523,
+     "price": 0.568908565170417,
+     "share": 0.7956318140911024,
+     "potential": 0.13947701912596694,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 5821.363610683075,
+     "km": 12380.530077555075,
+     "storm": 0.11210787568198531,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 31,
+     "transitions": 19,
+     "folds": 1,
+     "hops": 318,
+     "alternatives": [
+      [
+       13798,
+       2792,
+       0.9990584234121135,
+       2792
+      ],
+      [
+       19454,
+       2792,
+       0.9932802197950523,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_005",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9993564988896115,
+     "price": 0.5649056818127994,
+     "share": 0.05573480496555345,
+     "potential": 0.11138512643483271,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 6117.361214882211,
+     "km": 11043.54337875913,
+     "storm": 0.10748039193486233,
+     "reference": 0.24401703423069857,
+     "season": 0.15728338971773234,
+     "basins": 22,
+     "transitions": 5,
+     "folds": 1,
+     "hops": 145,
+     "alternatives": [
+      [
+       9451,
+       2792,
+       0.9993564988896115,
+       2792
+      ],
+      [
+       9483,
+       2792,
+       0.9993564988896115,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_006",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9872488113009784,
+     "price": 0.5034178313503478,
+     "share": 0.6737035811584812,
+     "potential": 0.1477197246599118,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 1394.568259305625,
+     "km": 4863.195042465191,
+     "storm": 0.1130892601245023,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 14,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 87,
+     "alternatives": [
+      [
+       13798,
+       2792,
+       0.9989228258419064,
+       2792
+      ],
+      [
+       15339,
+       2792,
+       0.9872488113009784,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_007",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9950463010534244,
+     "price": 0.6344686779815247,
+     "share": 0.3584959177277948,
+     "potential": 0.11813476414387215,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 15062.949557708536,
+     "km": 20265.390432812826,
+     "storm": 0.14522332583364975,
+     "reference": 0.24401703423069857,
+     "season": 0.11036917773596858,
+     "basins": 31,
+     "transitions": 9,
+     "folds": 1,
+     "hops": 298,
+     "alternatives": [
+      [
+       10703,
+       2792,
+       0.9965802621912188,
+       2792
+      ],
+      [
+       11115,
+       2792,
+       0.9950463010534244,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_008",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.99850555256929,
+     "price": 0.5322335636410389,
+     "share": 0.19025250642539623,
+     "potential": 0.12182521994315094,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 4040.980661688836,
+     "km": 7277.620822706405,
+     "storm": 0.117584483598951,
+     "reference": 0.24401703423069857,
+     "season": 0.01049953064617157,
+     "basins": 12,
+     "transitions": 3,
+     "folds": 0,
+     "hops": 104,
+     "alternatives": [
+      [
+       11751,
+       2792,
+       0.9994354573134069,
+       2792
+      ],
+      [
+       12029,
+       2792,
+       0.99850555256929,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_009",
+     "passes": [
+      "chk_survey_0_13825_16385",
+      "chk_survey_0_13322_16394"
+     ],
+     "fragility": 0.088,
+     "service": 0.9897642732789257,
+     "price": 0.5933814475234327,
+     "share": 0.8990156841214998,
+     "potential": 0.13990210492302407,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 10621.917423596502,
+     "km": 13918.225960564243,
+     "storm": 0.11356961493955378,
+     "reference": 0.24401703423069857,
+     "season": 0.000022921312064137426,
+     "basins": 14,
+     "transitions": 31,
+     "folds": 1,
+     "hops": 183,
+     "alternatives": [
+      [
+       13798,
+       2792,
+       0.9993610006575409,
+       2792
+      ],
+      [
+       20761,
+       2792,
+       0.9897642732789257,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_010",
+     "passes": [],
+     "fragility": 0.5100286532951289,
+     "service": 0.9986421994129822,
+     "price": 0.5755636222792947,
+     "share": 0.06701003201614986,
+     "potential": 0.11753455711265952,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 2302.277280710242,
+     "km": 12241.62816571103,
+     "storm": 0.3884643480755987,
+     "reference": 0.24401703423069857,
+     "season": 1,
+     "basins": 36,
+     "transitions": 26,
+     "folds": 1,
+     "hops": 190,
+     "alternatives": [
+      [
+       31545,
+       1368,
+       0.9986421994129822,
+       2792
+      ],
+      [
+       31572,
+       1368,
+       0.9986421994129822,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_011",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9979636157974944,
+     "price": 0.6005828278277805,
+     "share": 0.7738329028155568,
+     "potential": 0.12287341561899451,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 7717.966572758776,
+     "km": 16971.320127624553,
+     "storm": 0.11265390443940439,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 47,
+     "transitions": 25,
+     "folds": 1,
+     "hops": 497,
+     "alternatives": [
+      [
+       18042,
+       2792,
+       0.9991923780972818,
+       2792
+      ],
+      [
+       20386,
+       2792,
+       0.9979636157974944,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_012",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.997877033048703,
+     "price": 0.5425977120383961,
+     "share": 0.16671510813302276,
+     "potential": 0.11465301425985494,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 3878.0043717746903,
+     "km": 7583.610277293711,
+     "storm": 0.23953523141565208,
+     "reference": 0.24401703423069857,
+     "season": 0.3484228229301624,
+     "basins": 12,
+     "transitions": 5,
+     "folds": 1,
+     "hops": 142,
+     "alternatives": [
+      [
+       25577,
+       2792,
+       0.998159419458525,
+       2792
+      ],
+      [
+       25853,
+       2792,
+       0.997877033048703,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_013",
+     "passes": [
+      "chk_survey_0_13825_16385",
+      "chk_survey_0_13058_13066"
+     ],
+     "fragility": 0.026,
+     "service": 0.9974116312795125,
+     "price": 0.5915561533776721,
+     "share": 0.651617188125728,
+     "potential": 0.13131845123382158,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 8552.70188766579,
+     "km": 14784.375195193397,
+     "storm": 0.11161234725351761,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 34,
+     "transitions": 33,
+     "folds": 1,
+     "hops": 338,
+     "alternatives": [
+      [
+       12552,
+       2792,
+       0.9981567082780578,
+       2792
+      ],
+      [
+       19680,
+       2792,
+       0.9974116312795125,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_014",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9963613742686819,
+     "price": 0.5259091020925017,
+     "share": 0.8502125403970922,
+     "potential": 0.14678369264834046,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 2914.4050078638707,
+     "km": 7153.654895016918,
+     "storm": 0.1113807689258982,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 27,
+     "transitions": 9,
+     "folds": 0,
+     "hops": 231,
+     "alternatives": [
+      [
+       16620,
+       2792,
+       0.9963613742686819,
+       2792
+      ],
+      [
+       19680,
+       2792,
+       0.9965134777629867,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_015",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.998200089555919,
+     "price": 0.6298492037970979,
+     "share": 0.741528518978203,
+     "potential": 0.12483459733091652,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 9902.83228542046,
+     "km": 22619.175784080966,
+     "storm": 0.1146585413343512,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 61,
+     "transitions": 47,
+     "folds": 1,
+     "hops": 488,
+     "alternatives": [
+      [
+       14192,
+       2792,
+       0.9992859365638164,
+       2792
+      ],
+      [
+       20386,
+       2792,
+       0.998200089555919,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_016",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.993350020807068,
+     "price": 0.5647913865173367,
+     "share": 0.6539994831829623,
+     "potential": 0.13171186985135394,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 6654.660240524059,
+     "km": 11005.228320396483,
+     "storm": 0.11388737595671643,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 27,
+     "transitions": 23,
+     "folds": 0,
+     "hops": 305,
+     "alternatives": [
+      [
+       13309,
+       2792,
+       0.993350020807068,
+       2792
+      ],
+      [
+       19680,
+       2792,
+       0.99701825253257,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_017",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9928990443690145,
+     "price": 0.5730626672939317,
+     "share": 0.05138475619121593,
+     "potential": 0.11236949915070214,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 3217.099091183311,
+     "km": 12672.00516919782,
+     "storm": 0.2483944001528259,
+     "reference": 0.24401703423069857,
+     "season": 0.3364728466851051,
+     "basins": 36,
+     "transitions": 21,
+     "folds": 1,
+     "hops": 252,
+     "alternatives": [
+      [
+       20761,
+       2792,
+       0.9928990443690145,
+       2792
+      ],
+      [
+       27671,
+       2792,
+       0.9990899910369727,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_018",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9871860112673061,
+     "price": 0.5214778372035767,
+     "share": 0.12165801889191388,
+     "potential": 0.11742758542109258,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 1387.9711381296845,
+     "km": 7486.30111232962,
+     "storm": 0.11115636301644682,
+     "reference": 0.24401703423069857,
+     "season": 0.002940594921707595,
+     "basins": 28,
+     "transitions": 13,
+     "folds": 0,
+     "hops": 212,
+     "alternatives": [
+      [
+       18554,
+       2792,
+       0.9987591659204547,
+       2792
+      ],
+      [
+       22139,
+       2792,
+       0.9871860112673061,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_019",
+     "passes": [],
+     "fragility": 0.5100286532951289,
+     "service": 0.9997156345740259,
+     "price": 0.6015212651847639,
+     "share": 0.7487490267200708,
+     "potential": 0.13539067358853443,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 10111.05576418617,
+     "km": 12873.828531133557,
+     "storm": 0.3578070080903103,
+     "reference": 0.24401703423069857,
+     "season": 0.7548899813389414,
+     "basins": 13,
+     "transitions": 21,
+     "folds": 0,
+     "hops": 469,
+     "alternatives": [
+      [
+       26628,
+       1368,
+       0.9997156345740259,
+       2792
+      ],
+      [
+       28758,
+       1368,
+       0.9999861555865465,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_020",
+     "passes": [],
+     "fragility": 0.5100286532951289,
+     "service": 0.99587813584761,
+     "price": 0.620039071680726,
+     "share": 0.5153409628801244,
+     "potential": 0.12980611256852204,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 11937.638649960876,
+     "km": 16894.045090295596,
+     "storm": 0.2948263660367154,
+     "reference": 0.24401703423069857,
+     "season": 0.567247162672189,
+     "basins": 24,
+     "transitions": 25,
+     "folds": 0,
+     "hops": 520,
+     "alternatives": [
+      [
+       14100,
+       1368,
+       0.99587813584761,
+       2792
+      ],
+      [
+       28758,
+       1368,
+       0.9988621477399492,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_021",
+     "passes": [],
+     "fragility": 0.5100286532951289,
+     "service": 0.9999492861489626,
+     "price": 0.6473761783788783,
+     "share": 0.14010048486798915,
+     "potential": 0.11204129973138184,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 16094.497778961468,
+     "km": 20482.20889041394,
+     "storm": 0.2899596362231737,
+     "reference": 0.24401703423069857,
+     "season": 0.5321602488923683,
+     "basins": 21,
+     "transitions": 41,
+     "folds": 1,
+     "hops": 691,
+     "alternatives": [
+      [
+       17137,
+       1368,
+       0.9999533784059034,
+       2792
+      ],
+      [
+       29012,
+       1368,
+       0.9999492861489626,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_022",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9947079491470543,
+     "price": 0.5515960354804401,
+     "share": 0.20761768154013557,
+     "potential": 0.12013390446825893,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 3330.6696105087917,
+     "km": 9581.588525085856,
+     "storm": 0.19220458103812665,
+     "reference": 0.24401703423069857,
+     "season": 0.19169921206939522,
+     "basins": 33,
+     "transitions": 9,
+     "folds": 0,
+     "hops": 225,
+     "alternatives": [
+      [
+       18533,
+       2792,
+       0.9965153065734953,
+       2792
+      ],
+      [
+       26471,
+       2792,
+       0.9947079491470543,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_023",
+     "passes": [
+      "chk_survey_0_13322_16394"
+     ],
+     "fragility": 0.5100286532951289,
+     "service": 0.9996903614789217,
+     "price": 0.633703255967218,
+     "share": 0.8421439903935186,
+     "potential": 0.13931436820946155,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 14364.679570346238,
+     "km": 18261.441442998468,
+     "storm": 0.26580312386193894,
+     "reference": 0.24401703423069857,
+     "season": 0.4773551466017565,
+     "basins": 17,
+     "transitions": 43,
+     "folds": 1,
+     "hops": 638,
+     "alternatives": [
+      [
+       13570,
+       1368,
+       0.9996903614789217,
+       2792
+      ],
+      [
+       28758,
+       1368,
+       0.9997856054211577,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_024",
+     "passes": [],
+     "fragility": 0.5100286532951289,
+     "service": 0.9969911368849542,
+     "price": 0.587615747032434,
+     "share": 0.37995615906430236,
+     "potential": 0.12691493252628605,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 8680.981519153278,
+     "km": 11820.833214800663,
+     "storm": 0.3429679428762997,
+     "reference": 0.24401703423069857,
+     "season": 0.6917471472149754,
+     "basins": 15,
+     "transitions": 27,
+     "folds": 0,
+     "hops": 306,
+     "alternatives": [
+      [
+       21274,
+       1368,
+       0.9969911368849542,
+       2792
+      ],
+      [
+       28758,
+       1368,
+       0.999475320118516,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_025",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9983981873878013,
+     "price": 0.6350239509474028,
+     "share": 0.9999999999999988,
+     "potential": 0.127599176573649,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 15179.909203649557,
+     "km": 20179.556049663075,
+     "storm": 0.13668101488714085,
+     "reference": 0.24401703423069857,
+     "season": 0.032646306619219544,
+     "basins": 26,
+     "transitions": 44,
+     "folds": 0,
+     "hops": 432,
+     "alternatives": [
+      [
+       18291,
+       2792,
+       0.9983981873878013,
+       2792
+      ],
+      [
+       21264,
+       2792,
+       0.9994268536721648,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_026",
+     "passes": [
+      "chk_survey_0_10844_12636"
+     ],
+     "fragility": 0.029,
+     "service": 0.9993165192258702,
+     "price": 0.6202229576534577,
+     "share": 0.6831446616349871,
+     "potential": 0.11661658933552041,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 14701.206213634321,
+     "km": 17319.081285854834,
+     "storm": 0.1382261106090643,
+     "reference": 0.24401703423069857,
+     "season": 0.1349606074324515,
+     "basins": 12,
+     "transitions": 22,
+     "folds": 0,
+     "hops": 366,
+     "alternatives": [
+      [
+       10521,
+       2792,
+       0.9993165192258702,
+       2792
+      ],
+      [
+       17012,
+       2792,
+       0.9999399531901735,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_027",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9928113539913848,
+     "price": 0.6439121548696555,
+     "share": 0.4889638192607366,
+     "potential": 0.10910728619190413,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 19807.97092115781,
+     "km": 20108.40219396725,
+     "storm": 0.11398363437491,
+     "reference": 0.24401703423069857,
+     "season": 0.021809075680849197,
+     "basins": 3,
+     "transitions": 52,
+     "folds": 1,
+     "hops": 462,
+     "alternatives": [
+      [
+       15339,
+       2792,
+       0.9928113539913848,
+       2792
+      ],
+      [
+       17273,
+       2792,
+       0.9988906930475363,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_028",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9996879408459406,
+     "price": 0.5106511175298859,
+     "share": 0.8642196334911793,
+     "potential": 0.13807341768896636,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 1699.2075957280474,
+     "km": 6479.949339481349,
+     "storm": 0.11308926012450232,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 20,
+     "transitions": 6,
+     "folds": 0,
+     "hops": 163,
+     "alternatives": [
+      [
+       14192,
+       2792,
+       0.9996879408459406,
+       2792
+      ],
+      [
+       17012,
+       2792,
+       0.9999060301249699,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_029",
+     "passes": [],
+     "fragility": 0.5100286532951289,
+     "service": 0.9969983380033878,
+     "price": 0.6435514080644833,
+     "share": 0.066785614589482,
+     "potential": 0.10141064675087648,
+     "available": 1368,
+     "reachable": 2792,
+     "wet": 18578.5450312548,
+     "km": 19896.399086133555,
+     "storm": 0.28674855694293744,
+     "reference": 0.24401703423069857,
+     "season": 0.6347224747388878,
+     "basins": 6,
+     "transitions": 10,
+     "folds": 1,
+     "hops": 365,
+     "alternatives": [
+      [
+       10755,
+       1368,
+       0.9992574599222601,
+       2792
+      ],
+      [
+       17273,
+       1368,
+       0.9969983380033878,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_030",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9949763984097965,
+     "price": 0.60127405937872,
+     "share": 0.9999999999999998,
+     "potential": 0.12224684705943643,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 12268.916433676814,
+     "km": 14703.03898423041,
+     "storm": 0.11929683165821922,
+     "reference": 0.24401703423069857,
+     "season": 0.015773525742920617,
+     "basins": 10,
+     "transitions": 28,
+     "folds": 0,
+     "hops": 264,
+     "alternatives": [
+      [
+       18291,
+       2792,
+       0.9981522955757001,
+       2792
+      ],
+      [
+       21025,
+       2792,
+       0.9949763984097965,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_031",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.997564999552859,
+     "price": 0.5276504884489566,
+     "share": 0.32492932715319217,
+     "potential": 0.13218562125380248,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 972.428509398956,
+     "km": 8699.501583575955,
+     "storm": 0.11308926012450238,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 39,
+     "transitions": 10,
+     "folds": 0,
+     "hops": 203,
+     "alternatives": [
+      [
+       14349,
+       2792,
+       0.997564999552859,
+       2792
+      ],
+      [
+       16909,
+       2792,
+       0.997564999552859,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_032",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9922735501192627,
+     "price": 0.5306000913384499,
+     "share": 0.6264526463243215,
+     "potential": 0.13622321542086863,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 3258.035794757455,
+     "km": 7727.69450766028,
+     "storm": 0.11013603310421695,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 22,
+     "transitions": 12,
+     "folds": 1,
+     "hops": 315,
+     "alternatives": [
+      [
+       16114,
+       2792,
+       0.9994005330139447,
+       2792
+      ],
+      [
+       19454,
+       2792,
+       0.9922735501192627,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_033",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9996064499865981,
+     "price": 0.6165243663318257,
+     "share": 1,
+     "potential": 0.13107286657369194,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 11161.382683921267,
+     "km": 18035.97650837665,
+     "storm": 0.1423932869221908,
+     "reference": 0.24401703423069857,
+     "season": 0.039991352215306065,
+     "basins": 40,
+     "transitions": 44,
+     "folds": 0,
+     "hops": 541,
+     "alternatives": [
+      [
+       17239,
+       2792,
+       0.9998715823359703,
+       2792
+      ],
+      [
+       21264,
+       2792,
+       0.9996064499865981,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_034",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9961970177759687,
+     "price": 0.5121358792223647,
+     "share": 0.8973597494101035,
+     "potential": 0.14494496956994138,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 1809.777702939951,
+     "km": 5808.825450816297,
+     "storm": 0.11308926012450228,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 23,
+     "transitions": 10,
+     "folds": 1,
+     "hops": 320,
+     "alternatives": [
+      [
+       13822,
+       2792,
+       0.9961970177759687,
+       2792
+      ],
+      [
+       19454,
+       2792,
+       0.9961970177759687,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_035",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9875584272452579,
+     "price": 0.5100128650918913,
+     "share": 0.6275496487440193,
+     "potential": 0.1401945608425889,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 1674.0776360641892,
+     "km": 5606.134233746174,
+     "storm": 0.09791666004913258,
+     "reference": 0.24401703423069857,
+     "season": 0.027444247718452254,
+     "basins": 22,
+     "transitions": 10,
+     "folds": 0,
+     "hops": 214,
+     "alternatives": [
+      [
+       20761,
+       2792,
+       0.9875584272452579,
+       2792
+      ],
+      [
+       21264,
+       2792,
+       0.9996634936546293,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_036",
+     "passes": [
+      "chk_survey_0_13825_16385",
+      "chk_survey_0_13058_13066"
+     ],
+     "fragility": 0.021,
+     "service": 0.9975655842565261,
+     "price": 0.5387558159550937,
+     "share": 0.830322805201718,
+     "potential": 0.13266844580538434,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 4756.422188280541,
+     "km": 8425.529615513642,
+     "storm": 0.11477126492120467,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 15,
+     "transitions": 14,
+     "folds": 1,
+     "hops": 221,
+     "alternatives": [
+      [
+       12552,
+       2792,
+       0.9976790978558663,
+       2792
+      ],
+      [
+       14320,
+       2792,
+       0.9975655842565261,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_037",
+     "passes": [
+      "chk_survey_0_10844_12636"
+     ],
+     "fragility": 0.021,
+     "service": 0.9957624530176477,
+     "price": 0.5727732948447639,
+     "share": 0.9999999999999994,
+     "potential": 0.12347778790295716,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 9161.002674852434,
+     "km": 10878.896641411204,
+     "storm": 0.15908416039922116,
+     "reference": 0.24401703423069857,
+     "season": 0.19153687471610872,
+     "basins": 8,
+     "transitions": 12,
+     "folds": 0,
+     "hops": 182,
+     "alternatives": [
+      [
+       10521,
+       2792,
+       0.999167553524166,
+       2792
+      ],
+      [
+       11358,
+       2792,
+       0.9957624530176477,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_038",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9926082342517877,
+     "price": 0.49475815177851773,
+     "share": 0.5430044036401085,
+     "potential": 0.1370661812814376,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 944.7603564424146,
+     "km": 4123.938393794624,
+     "storm": 0.11227484523261068,
+     "reference": 0.24401703423069857,
+     "season": 0.002225303780324487,
+     "basins": 13,
+     "transitions": 8,
+     "folds": 1,
+     "hops": 105,
+     "alternatives": [
+      [
+       11272,
+       2792,
+       0.9926082342517877,
+       2792
+      ],
+      [
+       11524,
+       2792,
+       0.9994208498491288,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_039",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9858499468144228,
+     "price": 0.5125386465641456,
+     "share": 0.23792949087763235,
+     "potential": 0.11734415650610408,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 3186.2089404580443,
+     "km": 5383.804908317921,
+     "storm": 0.11302369615165307,
+     "reference": 0.24401703423069857,
+     "season": 0.00007641315699489357,
+     "basins": 10,
+     "transitions": 8,
+     "folds": 0,
+     "hops": 166,
+     "alternatives": [
+      [
+       12824,
+       2792,
+       0.9968072498371428,
+       2792
+      ],
+      [
+       20761,
+       2792,
+       0.9858499468144228,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_040",
+     "passes": [
+      "chk_survey_0_10844_12636",
+      "chk_survey_0_13825_16385",
+      "chk_survey_0_13322_16394"
+     ],
+     "fragility": 0.016,
+     "service": 0.9985769196187323,
+     "price": 0.6302773650193529,
+     "share": 0.10320383043784509,
+     "potential": 0.10485935217270306,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 17153.40843205857,
+     "km": 18417.810866019834,
+     "storm": 0.11676660334346399,
+     "reference": 0.24401703423069857,
+     "season": 0.04080983275780715,
+     "basins": 4,
+     "transitions": 20,
+     "folds": 1,
+     "hops": 293,
+     "alternatives": [
+      [
+       11358,
+       2792,
+       0.9985769196187323,
+       2792
+      ],
+      [
+       14320,
+       2792,
+       0.9995787759893008,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_041",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9908925071700256,
+     "price": 0.5010924122109682,
+     "share": 0.9442631798333682,
+     "potential": 0.1351822164058403,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 2604.8585033588956,
+     "km": 4392.860702936803,
+     "storm": 0.11616056895970907,
+     "reference": 0.24401703423069857,
+     "season": 0,
+     "basins": 8,
+     "transitions": 6,
+     "folds": 0,
+     "hops": 146,
+     "alternatives": [
+      [
+       13309,
+       2792,
+       0.9910647020304998,
+       2792
+      ],
+      [
+       14320,
+       2792,
+       0.9908925071700256,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_042",
+     "passes": [
+      "chk_survey_0_13825_16385",
+      "chk_survey_0_13322_16394"
+     ],
+     "fragility": 0.127,
+     "service": 0.9883389104331458,
+     "price": 0.5612280116996512,
+     "share": 0.611835186164416,
+     "potential": 0.1327288931893807,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 8387.884017803883,
+     "km": 9400.645166853936,
+     "storm": 0.11215185434620084,
+     "reference": 0.24401703423069857,
+     "season": 0.00002902618627880109,
+     "basins": 3,
+     "transitions": 24,
+     "folds": 1,
+     "hops": 173,
+     "alternatives": [
+      [
+       15602,
+       2792,
+       0.9985371986194267,
+       2792
+      ],
+      [
+       20761,
+       2792,
+       0.9883389104331458,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_043",
+     "passes": [
+      "chk_survey_0_10844_12636"
+     ],
+     "fragility": 0.019,
+     "service": 0.9963000190790888,
+     "price": 0.6057236499847876,
+     "share": 0.1582177913128005,
+     "potential": 0.10464175788407794,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 13459.846965310802,
+     "km": 14651.446255470137,
+     "storm": 0.14660909849745005,
+     "reference": 0.24401703423069857,
+     "season": 0.20043514151065447,
+     "basins": 5,
+     "transitions": 28,
+     "folds": 1,
+     "hops": 344,
+     "alternatives": [
+      [
+       10755,
+       2792,
+       0.9981796603685287,
+       2792
+      ],
+      [
+       11358,
+       2792,
+       0.9963000190790888,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_044",
+     "passes": [],
+     "fragility": 0,
+     "service": 0.9944964221532137,
+     "price": 0.5790909407261399,
+     "share": 0.999999999999999,
+     "potential": 0.12632172364355795,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 8250.38991394853,
+     "km": 12559.459442943986,
+     "storm": 0.11855723665543431,
+     "reference": 0.24401703423069857,
+     "season": 0.017491886628123406,
+     "basins": 24,
+     "transitions": 28,
+     "folds": 0,
+     "hops": 373,
+     "alternatives": [
+      [
+       17239,
+       2792,
+       0.9998499384808927,
+       2792
+      ],
+      [
+       21025,
+       2792,
+       0.9944964221532137,
+       2792
+      ]
+     ]
+    },
+    {
+     "id": "macro_route_045",
+     "passes": [
+      "chk_survey_0_13322_16394"
+     ],
+     "fragility": 0.114,
+     "service": 0.9872046313157461,
+     "price": 0.537970103259373,
+     "share": 0.9999999999999994,
+     "potential": 0.14407628413037524,
+     "available": 2792,
+     "reachable": 2792,
+     "wet": 5873.894398663243,
+     "km": 7102.625218328156,
+     "storm": 0.11305369589704342,
+     "reference": 0.24401703423069857,
+     "season": 0.000041449210261791826,
+     "basins": 6,
+     "transitions": 24,
+     "folds": 1,
+     "hops": 197,
+     "alternatives": [
+      [
+       13570,
+       2792,
+       0.9995400035529108,
+       2792
+      ],
+      [
+       20761,
+       2792,
+       0.9872046313157461,
+       2792
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
