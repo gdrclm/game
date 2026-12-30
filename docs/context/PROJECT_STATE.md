@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Изоляция](review/phase2-lab/ISOLATION.md) даёт 11 коллекций. На пяти годах и четырёх сферах [установлено различие погоды](review/phase2-lab/WIND_GAUGES.md) при использовании широтной опоры. Частота редких событий для экспорта не подтверждена. Технический допуск, F8/F9 и Foundation Closure открыты.
+[Изоляция](review/phase2-lab/ISOLATION.md) даёт 11 коллекций. [Измерено влияние пространственного масштаба](review/phase2-lab/WIND_AREA.md) без смены географии. Подтверждения локальной частоты редких событий нет. Строгий итог, F8/F9 и Foundation Closure открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

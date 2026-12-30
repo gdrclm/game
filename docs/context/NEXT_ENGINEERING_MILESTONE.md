@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Проверить [локальную водную обеспеченность](review/phase2-lab/SITE_PLAN.md) с `route_state.py:load`, `water_support.py:contact` и `isolation_checks.cjs:load`. Собрать привязки географических групп. Параллельно измерить [эффект площади](review/phase2-lab/WIND_AREA_PLAN.md) через `wind_gauge_fit.py:check`. Сохраняются решения B/B/B/B/B/B, строгий вход и отдельная проверка потребителей.
+Завершить [адресный расчёт](review/phase2-lab/SITE_PLAN.md) для секторов, внутренних территорий и островов. На том же входе собрать архипелаги. Для погодных условий проверить [реальные физические аналоги](review/phase2-lab/WIND_NEIGHBOR_PLAN.md). Сохраняются решения B/B/B/B/B/B и проверка независимости получателей от подписи.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
