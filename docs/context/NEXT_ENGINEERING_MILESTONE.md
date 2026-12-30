@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Сверить [прямые местные пути](review/phase2-lab/ARCHIPELAGO_PLAN.md) с измерениями через `site_checks.cjs:load`, включая пересадки и сезонную доступность. Отдельно выполнить [проверку ритма](review/phase2-lab/WIND_TIMING_PLAN.md). Сохранять независимые B/B/B/B/B/B и все строгие требования.
+Передать [прямые местные пути](review/phase2-lab/ISLAND_LINES.md) от `island_checks.cjs:load` в реальный расчёт значимости. Проверить участие в конкретной стратегической линии независимо от общего моря, ролей и названий. Отдельно выполнить [проверку ритма](review/phase2-lab/WIND_TIMING_PLAN.md). Сохранять независимые B/B/B/B/B/B и все строгие требования.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

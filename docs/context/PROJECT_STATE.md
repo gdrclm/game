@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Опора на измерения](review/phase2-lab/WIND_NEIGHBORS.md) проверена для 180 линий. Редкий хвост ветровых событий остаётся неопределённым. [Вода](review/phase2-lab/SITE_RESOURCE.md) привязана к 421 центру, 399 зонам и 86 архипелагам. Пока 11 коллекций. Строгий итог, F8/F9 и Foundation Closure открыты.
+[Измеренные переправы](review/phase2-lab/ISLAND_LINES.md) и [вода](review/phase2-lab/SITE_RESOURCE.md) проверены для 86 групп, 322 пар, 754 разных путей. Прямой доступ, обход и пересадка разделены. 11 коллекций. [Погода](review/phase2-lab/WIND_NEIGHBORS.md), строгий итог, F8/F9 и Foundation Closure открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

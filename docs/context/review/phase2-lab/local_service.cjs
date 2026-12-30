@@ -166,4 +166,4 @@ if(require.main===module){
     const input=require('./evidence/water-physical.json');
     console.log(JSON.stringify(ids.map(Number).map(s=>test(C.source(q,out,input.find(t=>t.seed===s)),out)),null,1));
 }
-module.exports={load,connect,intervals};
+module.exports={load,connect,intervals,pairTruth};
