@@ -1,0 +1,93 @@
+{
+ "version": "lab-surface-wind-1",
+ "sklearn": "1.8.0",
+ "features": [
+  "temperatureK",
+  "vapourKgM2",
+  "pressurePa",
+  "vectorMps",
+  "sinLat",
+  "cosSeason",
+  "sinSeason",
+  "landFraction",
+  "surroundingLand"
+ ],
+ "train": [
+  {
+   "year": 2019,
+   "hash": "cfd222b863d350533e7375167429c154613941dc1e7699635e2892b1be51711f"
+  },
+  {
+   "year": 2020,
+   "hash": "e017f87eb549b43c37d8315193fdc400a138998c3b53e6c3fee4eddf820567cc"
+  }
+ ],
+ "n": 442368,
+ "groups": 819,
+ "observations": {
+  "water": {
+   "n": 225288,
+   "min": 475,
+   "smallest": 475,
+   "largest": 945,
+   "groups": 363,
+   "depth": 15,
+   "splits": [
+    56,
+    48,
+    59,
+    51,
+    61,
+    22,
+    28,
+    0,
+    37
+   ],
+   "inside": 0.8474673238425122,
+   "across": 0.8315314427334135
+  },
+  "mixed": {
+   "n": 195120,
+   "min": 442,
+   "smallest": 442,
+   "largest": 881,
+   "groups": 344,
+   "depth": 16,
+   "splits": [
+    41,
+    45,
+    40,
+    56,
+    60,
+    8,
+    10,
+    45,
+    38
+   ],
+   "inside": 0.7278338539258676,
+   "across": 0.7507465010618175
+  },
+  "land": {
+   "n": 21960,
+   "min": 149,
+   "smallest": 149,
+   "largest": 296,
+   "groups": 112,
+   "depth": 13,
+   "splits": [
+    23,
+    16,
+    21,
+    24,
+    5,
+    8,
+    5,
+    0,
+    9
+   ],
+   "inside": 0.743158455764524,
+   "across": 0.7576902740824458
+  }
+ },
+ "hash": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97"
+}

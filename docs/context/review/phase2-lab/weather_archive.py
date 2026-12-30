@@ -15,13 +15,14 @@ FEATURES=('2m_temperature','total_column_water_vapour','mean_sea_level_pressure'
     '10m_u_component_of_wind','10m_v_component_of_wind')
 HOLDOUT=2017
 TRANSFER=2015
+SURFACE_CHECK=2014
 FEATURE_NAMES=(*KEYS,'landFraction','surroundingLand')
 SITES=np.arange(128*64)
 TRAIN=(2019,2020)
 
 
 def offset(year):
-    if year not in (*TRAIN,2018,2021,HOLDOUT,TRANSFER):
+    if year not in (*TRAIN,2018,2021,HOLDOUT,TRANSFER,SURFACE_CHECK):
         raise ValueError('unregistered observation year')
     return int(np.datetime64(f'{year}-01-01').astype(int)-BASE.astype(int))*4
 
@@ -97,7 +98,7 @@ def source(out,year):
           np.array([1.,0.,-1.,0.])[None,:,None],np.array([0.,1.,0.,-1.])[None,:,None],
           dry[:,None,None],vicinity[:,None,None])
     x=np.stack((t,water,p,vector,*[np.broadcast_to(z,t.shape) for z in meta]),3)
-    if year not in (HOLDOUT,TRANSFER):
+    if year not in (HOLDOUT,TRANSFER,SURFACE_CHECK):
         idx=dry==0
         with np.load(out/f'blocks-{year}.npz') as prev:
             assert np.array_equal(prev['x'],x[idx,:,:,:len(KEYS)].reshape(-1,len(KEYS)))
@@ -115,7 +116,7 @@ def split(data,first,last):
 if __name__=='__main__':
     out=Path(sys.argv[1])
     if '--enroll' in sys.argv:
-        year=TRANSFER if '--transfer' in sys.argv else HOLDOUT
+        year=SURFACE_CHECK if "--surface-check" in sys.argv else TRANSFER if '--transfer' in sys.argv else HOLDOUT
         info=collect(out/'era',year)
         receipt=E/f'arco-{year}.json'
         if receipt.is_file():

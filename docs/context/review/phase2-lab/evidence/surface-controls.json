@@ -1,0 +1,68 @@
+{
+ "version": "lab-surface-wind-1",
+ "year": 2014,
+ "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+ "subset": 482,
+ "seed": 1690824539,
+ "realization": "daf135c7cff59c990e29697e7f88168874fb166e9cc8cad45e2572e393d2c7bd",
+ "effects": {
+  "temperatureK": {
+   "sites": 129,
+   "blocks": 261,
+   "peak": 159
+  },
+  "vapourKgM2": {
+   "sites": 60,
+   "blocks": 110,
+   "peak": 63
+  },
+  "pressurePa": {
+   "sites": 53,
+   "blocks": 96,
+   "peak": 66
+  },
+  "vectorMps": {
+   "sites": 186,
+   "blocks": 367,
+   "peak": 224
+  },
+  "sinLat": {
+   "sites": 158,
+   "blocks": 316,
+   "peak": 186
+  },
+  "season": {
+   "sites": 70,
+   "blocks": 140,
+   "peak": 85
+  },
+  "landFraction": {
+   "sites": 148,
+   "blocks": 5036,
+   "peak": 4893
+  },
+  "surroundingLand": {
+   "sites": 52,
+   "blocks": 96,
+   "peak": 59
+  }
+ },
+ "negative": [
+  "bad temperatureK",
+  "bad vapourKgM2",
+  "bad pressurePa",
+  "bad vectorMps",
+  "bad sinLat",
+  "bad cosSeason",
+  "bad sinSeason",
+  "bad landFraction",
+  "bad surroundingLand",
+  "single-slot land change",
+  "unknown memory",
+  "truncated clock",
+  "changed observation count",
+  "nonfinite noise"
+ ],
+ "restored": true,
+ "endpointPairs": 819
+}

@@ -1,0 +1,139 @@
+{
+ "version": "lab-rank-memory-1",
+ "source": "ac32ea24db65a56e9b4d9a1cc0d327acd55b78ee34834260f45c26870f407e27",
+ "law": "feb29ea381d61df6a6675aa087fc92cfdf6ae1c304c03aad605e47daead943e7",
+ "negative": [
+  "temperature",
+  "vapour",
+  "pressure",
+  "speed",
+  "latitude",
+  "season",
+  "medium",
+  "neighbour",
+  "shifted class",
+  "incomplete",
+  "unknown policy",
+  "unordered years",
+  "nan",
+  "explosive",
+  "bad inverse",
+  "unsigned address"
+ ],
+ "controls": {
+  "all": {
+   "effected": {
+    "temperatureK": [
+     127,
+     120
+    ],
+    "vapourKgM2": [
+     65,
+     54
+    ],
+    "pressurePa": [
+     60,
+     58
+    ],
+    "vectorMps": [
+     181,
+     189
+    ],
+    "sinLat": [
+     140,
+     125
+    ],
+    "season": [
+     71,
+     68
+    ],
+    "surroundingLand": [
+     58,
+     54
+    ]
+   },
+   "surface": 9970,
+   "restored": true,
+   "stamp": "af04dac29270a145e8d70d64e89f9b524fe9627843ed6b43ce23c5a2a67d8682"
+  },
+  "present": {
+   "effected": {
+    "temperatureK": [
+     127,
+     125
+    ],
+    "vapourKgM2": [
+     65,
+     57
+    ],
+    "pressurePa": [
+     60,
+     57
+    ],
+    "vectorMps": [
+     181,
+     169
+    ],
+    "sinLat": [
+     139,
+     124
+    ],
+    "season": [
+     71,
+     66
+    ],
+    "surroundingLand": [
+     58,
+     57
+    ]
+   },
+   "surface": 10263,
+   "restored": true,
+   "stamp": "b7e9ff91794b654412d3c2fc027541d6b8747ecf2ee425bf49e83997c0713bff"
+  },
+  "sufficient": {
+   "effected": {
+    "temperatureK": [
+     123,
+     114
+    ],
+    "vapourKgM2": [
+     64,
+     50
+    ],
+    "pressurePa": [
+     48,
+     50
+    ],
+    "vectorMps": [
+     181,
+     191
+    ],
+    "sinLat": [
+     138,
+     121
+    ],
+    "season": [
+     63,
+     61
+    ],
+    "surroundingLand": [
+     57,
+     53
+    ]
+   },
+   "surface": 10262,
+   "restored": true,
+   "stamp": "90ed343f9c17a565371ac69cbafa08813fcb8975b6ea70d43c40cc25ac2cebb2"
+  }
+ },
+ "sites": 432,
+ "sampler": "c656421999c8fadfedeea2272048b4b5dd17f42a07bfa940044feee6ef8ec2fe",
+ "radiusDelta": 7.547922268980045e-06,
+ "varianceError": 2.220446049250313e-16,
+ "impulse": [
+  0.8660254037844386,
+  0.21650635094610965,
+  0.10825317547305482
+ ]
+}

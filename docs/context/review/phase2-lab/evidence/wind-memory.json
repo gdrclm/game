@@ -1,0 +1,107 @@
+{
+ "version": "lab-rank-memory-1",
+ "training": [
+  {
+   "year": 2019,
+   "hash": "cfd222b863d350533e7375167429c154613941dc1e7699635e2892b1be51711f"
+  },
+  {
+   "year": 2020,
+   "hash": "e017f87eb549b43c37d8315193fdc400a138998c3b53e6c3fee4eddf820567cc"
+  }
+ ],
+ "law": "3da9d94a9094d534606a81e36af81bb5eb36ea8a0ef86ca6fa81749703c6d456",
+ "summary": {
+  "all": {
+   "water": {
+    "mean": 0.8474414767263381,
+    "cross": 0.8321843371551689,
+    "train": 225288,
+    "lift": 0,
+    "highest": 0,
+    "minDonors": 666,
+    "n": 308
+   },
+   "mixed": {
+    "mean": 0.7322295107837898,
+    "cross": 0.7532038587367043,
+    "train": 195120,
+    "lift": 0,
+    "highest": 0,
+    "minDonors": 666,
+    "n": 470
+   },
+   "land": {
+    "mean": 0.7598397449823074,
+    "cross": 0.7589639114754636,
+    "train": 21960,
+    "lift": 0,
+    "highest": 0,
+    "minDonors": 666,
+    "n": 78
+   }
+  },
+  "present": {
+   "water": {
+    "mean": 0.8482826767377298,
+    "cross": 0.8326598191940529,
+    "train": 225288,
+    "lift": 0,
+    "highest": 0,
+    "minDonors": 59,
+    "n": 308
+   },
+   "mixed": {
+    "mean": 0.7302994495422277,
+    "cross": 0.7514317158833325,
+    "train": 195120,
+    "lift": 0,
+    "highest": 0,
+    "minDonors": 1,
+    "n": 470
+   },
+   "land": {
+    "mean": 0.748518507188738,
+    "cross": 0.7632085729810621,
+    "train": 21960,
+    "lift": 0,
+    "highest": 0,
+    "minDonors": 1,
+    "n": 78
+   }
+  },
+  "sufficient": {
+   "water": {
+    "mean": 0.8486286109149952,
+    "cross": 0.8339576091159236,
+    "train": 225288,
+    "lift": 70138,
+    "highest": 3,
+    "minDonors": 666,
+    "n": 287
+   },
+   "mixed": {
+    "mean": 0.7320502890915102,
+    "cross": 0.7537926395139457,
+    "train": 195120,
+    "lift": 61261,
+    "highest": 9,
+    "minDonors": 666,
+    "n": 262
+   },
+   "land": {
+    "mean": 0.7582310902437228,
+    "cross": 0.771881608458819,
+    "train": 21960,
+    "lift": 20543,
+    "highest": 6,
+    "minDonors": 708,
+    "n": 41
+   }
+  }
+ },
+ "groups": 1688,
+ "minRho": 0.3365244658455448,
+ "maxRho": 0.9457268966861256,
+ "hash": "feb29ea381d61df6a6675aa087fc92cfdf6ae1c304c03aad605e47daead943e7"
+}
