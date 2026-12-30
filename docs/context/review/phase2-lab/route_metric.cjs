@@ -149,7 +149,7 @@ function prepare(x){
     return {ports,map};
 }
 
-function trace(c,r,src,dst,blocked=null) {
+function trace(c,r,src,dst,blocked=null,allowDry=false) {
     const {lanes,cells,mesh,price,v,ports,map}=c;
     const {tokens}=r;
     assert(tokens.length>=2&&new Set(tokens).size===tokens.length,'loop or trivial path');
@@ -187,7 +187,7 @@ function trace(c,r,src,dst,blocked=null) {
         exits.push(j-1);
         tolls.push(price.transfer[id.contact]);
     }
-    assert(landfall.length>0&&landfall.length%2===0);
+    assert(landfall.length%2===0&&(landfall.length>0||(allowDry&&!water.some(Boolean))));
     assert.deepEqual(landfall,r.landfall);
     assert.deepEqual(profile,r.profile);
     const amounts=mass.map((k,j)=>k*price.movement[m[j]]/price.referenceKm);

@@ -1,0 +1,58 @@
+[
+ {
+  "i": 5,
+  "changed": 44,
+  "lost": 0,
+  "swaps": 99029,
+  "raised": 99029,
+  "difference": 0.27587411139884277,
+  "denominator": 2.4210846835574795,
+  "withdrawalDenominator": 2.567944321165709,
+  "extraPaths": 596,
+  "transits": 5,
+  "traversals": 122011,
+  "receipt": "c27e7bcec91452a927ffe5361b49fd42a5aa470201e1b9ce273e51a79b2414a8"
+ },
+ {
+  "i": 6,
+  "changed": 100,
+  "lost": 0,
+  "swaps": 229768,
+  "raised": 229768,
+  "difference": 0.3634639546693693,
+  "denominator": 1.876419976877351,
+  "withdrawalDenominator": 2.0869502166226357,
+  "extraPaths": 1509,
+  "transits": 0,
+  "traversals": 256409,
+  "receipt": "64b2461ff5da6af6dc8e9e45146cdd92998cd5d4b1b892bc6cd0392cf87123c1"
+ },
+ {
+  "i": 10,
+  "changed": 4,
+  "lost": 0,
+  "swaps": 9199,
+  "raised": 9199,
+  "difference": 0.3961758559421002,
+  "denominator": 2.19861578296489,
+  "withdrawalDenominator": 2.19861578296489,
+  "extraPaths": 7,
+  "transits": 1,
+  "traversals": 30798,
+  "receipt": "36f43a545757a9ff231162b1cced5890d2bae0e64e0970dd3acd44ff7464dff1"
+ },
+ {
+  "i": 11,
+  "changed": 8,
+  "lost": 0,
+  "swaps": 19960,
+  "raised": 19960,
+  "difference": 0.28210656823899255,
+  "denominator": 1.5590022175250267,
+  "withdrawalDenominator": 1.7520903609889724,
+  "extraPaths": 30,
+  "transits": 0,
+  "traversals": 203722,
+  "receipt": "8d3413529dc4c6240cc7696f9448cc0727dcd7dd9f0fa5edbeaa63ee3e2cb3d5"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "version": "lab-primary-core-reference-1",
+  "seed": 2027808484,
+  "i": 5,
+  "reach": "d89218dae419847be340db9559c64457b7bb3cf668b3af91297fb4ea3ac67f7d",
+  "calendar": "a88edf144a4932cca6c685d38b2bf57e6329d270586059052713bc2c94899061",
+  "source": "9c966be0bde03f7c379c6047a42063af225868e4eb3278561797ba07523a7e24",
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "prices": "006a89fea33a25261587622436b977900853b3f2d39d01e5e8ae002917903ce8",
+  "keys": "92616d82959e720632685de5e2e93245466205a75eeddb6ab4f623068569637f",
+  "sha": "5c77e1033702eeb1f70c0e77cc021b0e1d519bb60890f735a6131bd71d2dbcbf",
+  "main": [
+   0,
+   1,
+   32
+  ],
+  "selected": 69,
+  "islands": 66,
+  "single": 41,
+  "count": 3,
+  "large": [
+   0,
+   44,
+   14175
+  ],
+  "fallback": false
+ },
+ {
+  "version": "lab-primary-core-reference-1",
+  "seed": 1168653571,
+  "i": 6,
+  "reach": "a8dbf6e51a5dcc3cd97969308e4de02d0a0d4d13d29b399a0e46fc39fc721009",
+  "calendar": "6823b5a7c38ffd8c4a2bd7edeee04840bdbda97117698eb97addcac848c5ae0f",
+  "source": "6518f0b4750f03710ae8c5dfad14d456e685c6d34877040466bb17f7f8d9324d",
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "prices": "26bbe0d27eb484f98f6f40799b147882c6d5b33340a27a7201f592272e49b528",
+  "keys": "69adb18d858859bb04a3ad59e1d36f3cac2a26817a07bfd39069a4da9ed404a8",
+  "sha": "5d331fe483b5b4c93052501e5ea3924898a46dbf65fe396e8d68b528a7b59b73",
+  "main": [
+   54,
+   150
+  ],
+  "selected": 175,
+  "islands": 173,
+  "single": 134,
+  "count": 2,
+  "large": [
+   7374,
+   22263
+  ],
+  "fallback": false
+ },
+ {
+  "version": "lab-primary-core-reference-1",
+  "seed": 1541067307,
+  "i": 10,
+  "reach": "574f7f48c6278c5c8b9555f4716957462d58d5b6985f0e286b17103194a2c281",
+  "calendar": "00188e10e848422e449efb8642cc2fd64c9f25ac71636ac31710b3a2cd1aab6b",
+  "source": "0e5551b1dda066606729b5fab26b4fa95d3398668a1fb0b5fe9e1cce04034022",
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "prices": "4684d9f96f2e40d8fa56d67afebd9823c133f11a26c71f38f1068ad25d76fa2f",
+  "keys": "201de4f57bb5fc0ca34d3346808f7e6e64c5cefc99dd713c8dfbe9f0cca4f162",
+  "sha": "f20cc87c48b8311be680bff9f6144cae50c63d6edb3725c6085009958ebc8236",
+  "main": [
+   0,
+   2,
+   9,
+   24
+  ],
+  "selected": 41,
+  "islands": 37,
+  "single": 21,
+  "count": 4,
+  "large": [
+   80,
+   1785,
+   7330,
+   21132
+  ],
+  "fallback": false
+ },
+ {
+  "version": "lab-primary-core-reference-1",
+  "seed": 2027109451,
+  "i": 11,
+  "reach": "dad7d3b5c64db94c430967589b67138fd91a435a1c1021358531505f8e5e078f",
+  "calendar": "50d256a9aacfe03ca2a74a35de9099dadaa0bbf86b8ff9f00d77e48271689de9",
+  "source": "20752a3fd650e21d3a59b45403e3e8d84a38bd5f83b19c0fb04b8e0b92928aff",
+  "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "prices": "5deae02892e7a594c1e3402ef19544682466ba5eb71240260d8633abdbd07d77",
+  "keys": "db22c674acf1058f251020fa97e2b7770ed6281b8e9fcd95d78b42fab1cf1dc8",
+  "sha": "f8a16d48628092a492b6941a1c546d867b120b80e9c1a48dfd3c107c009ee9f8",
+  "main": [
+   4,
+   11,
+   31
+  ],
+  "selected": 117,
+  "islands": 114,
+  "single": 89,
+  "count": 3,
+  "large": [
+   3562,
+   11437,
+   18056
+  ],
+  "fallback": false
+ }
+]

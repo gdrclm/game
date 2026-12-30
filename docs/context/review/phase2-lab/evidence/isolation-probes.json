@@ -1,0 +1,5531 @@
+[
+ {
+  "i": 5,
+  "seed": 2027808484,
+  "proof": "9b987f88cc1a9fa53a0586d5b42bec14236d759d58270b9ea01e6f7cb7459da4",
+  "pair": {
+   "i": 0,
+   "j": 1,
+   "steps": 2684,
+   "km": 78.79000953144768,
+   "priceDistance": 0.0025154433055271635
+  },
+  "hydrology": "4413a94517ece4f0bc7a134056ccc7f43a80423b1f22a6dbe2ac4c3dfc8af62e",
+  "tiny": {
+   "count": 39,
+   "weak": 20,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "only": {
+   "count": 23,
+   "weak": 4,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "rows": [
+   {
+    "zone": "iso_003",
+    "cell": 1153,
+    "sole": true,
+    "potential": 0.8863,
+    "local": 0.5886736214605067,
+    "unserved": 1,
+    "renewed": 1580,
+    "pathways": 1580,
+    "exchanged": 4.675459870265366,
+    "opportunity": 106.44813337838994,
+    "realized": 0.04392242232792907,
+    "pressure": [
+     0.309158,
+     0.629421,
+     0.616323,
+     0
+    ]
+   },
+   {
+    "zone": "iso_005",
+    "cell": 129,
+    "sole": false,
+    "potential": 0.8888,
+    "local": 0.5938897168405365,
+    "unserved": 1,
+    "renewed": 1594,
+    "pathways": 1594,
+    "exchanged": 2.267029420405487,
+    "opportunity": 29.901711107586298,
+    "realized": 0.07581604317721884,
+    "pressure": [
+     0.303292,
+     0.194979,
+     0.026268,
+     0
+    ]
+   },
+   {
+    "zone": "iso_007",
+    "cell": 1412,
+    "sole": true,
+    "potential": 0.8851,
+    "local": 0.5678092399403875,
+    "unserved": 1,
+    "renewed": 1524,
+    "pathways": 1524,
+    "exchanged": 2.6913939433166028,
+    "opportunity": 16.001290053299467,
+    "realized": 0.16819855988809085,
+    "pressure": [
+     0.332418,
+     0.100552,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_009",
+    "cell": 16142,
+    "sole": true,
+    "potential": 0.9043,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 35.3337683197167,
+    "opportunity": 661.8624185390444,
+    "realized": 0.053385367305958165,
+    "pressure": [
+     0,
+     0.901991,
+     0.889723,
+     0
+    ]
+   },
+   {
+    "zone": "iso_014",
+    "cell": 18169,
+    "sole": true,
+    "potential": 0.9148,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 1.8121926117314915,
+    "opportunity": 779.0343588522541,
+    "realized": 0.002326203704803704,
+    "pressure": [
+     0,
+     0.991754,
+     0.990644,
+     0
+    ]
+   },
+   {
+    "zone": "iso_015",
+    "cell": 18426,
+    "sole": true,
+    "potential": 0.904,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 1.5679534075988388,
+    "opportunity": 656.385304984962,
+    "realized": 0.0023887698211567383,
+    "pressure": [
+     0,
+     0.991579,
+     0.990433,
+     0
+    ]
+   },
+   {
+    "zone": "iso_018",
+    "cell": 19451,
+    "sole": true,
+    "potential": 0.7893,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 17.999616920615193,
+    "opportunity": 351.891717791892,
+    "realized": 0.05115101041184529,
+    "pressure": [
+     0,
+     0.905246,
+     0.892208,
+     0
+    ]
+   },
+   {
+    "zone": "iso_020",
+    "cell": 21006,
+    "sole": true,
+    "potential": 0.9045,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 2.8425392028533002e-11,
+    "opportunity": 1403.860671665724,
+    "realized": 2.0248015064632727e-14,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_021",
+    "cell": 21253,
+    "sole": true,
+    "potential": 0.9033,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 1.8110128797763188,
+    "opportunity": 1212.5187722199398,
+    "realized": 0.0014935957457059622,
+    "pressure": [
+     0,
+     0.994188,
+     0.993398,
+     0
+    ]
+   },
+   {
+    "zone": "iso_022",
+    "cell": 21260,
+    "sole": true,
+    "potential": 0.9039,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 0.006164531977333031,
+    "opportunity": 1424.4444833876194,
+    "realized": 0.000004327674436754823,
+    "pressure": [
+     0,
+     0.999943,
+     0.999936,
+     0
+    ]
+   },
+   {
+    "zone": "iso_023",
+    "cell": 21519,
+    "sole": true,
+    "potential": 0.8954,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 6.244097039288532e-26,
+    "opportunity": 2073.6460697540588,
+    "realized": 3.011168169131728e-29,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_024",
+    "cell": 22281,
+    "sole": true,
+    "potential": 0.903,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 0.027665688595035733,
+    "opportunity": 1328.703292298224,
+    "realized": 0.00002082156998887472,
+    "pressure": [
+     0,
+     0.999811,
+     0.999786,
+     0
+    ]
+   },
+   {
+    "zone": "iso_026",
+    "cell": 23561,
+    "sole": true,
+    "potential": 0.9062,
+    "local": 0.9646050670640834,
+    "unserved": 0,
+    "renewed": 2589,
+    "pathways": 2589,
+    "exchanged": 0.018521420252497863,
+    "opportunity": 1049.9959517710113,
+    "realized": 0.000017639515867902234,
+    "pressure": [
+     0,
+     0.99984,
+     0.999819,
+     0
+    ]
+   },
+   {
+    "zone": "iso_027",
+    "cell": 23563,
+    "sole": true,
+    "potential": 0.9042,
+    "local": 0.960134128166915,
+    "unserved": 0,
+    "renewed": 2577,
+    "pathways": 2577,
+    "exchanged": 8.586750156745848e-7,
+    "opportunity": 1211.8405300957563,
+    "realized": 7.085709665171329e-10,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_029",
+    "cell": 24072,
+    "sole": true,
+    "potential": 0.9102,
+    "local": 0.9109538002980626,
+    "unserved": 0,
+    "renewed": 2445,
+    "pathways": 2445,
+    "exchanged": 0.6821212291402152,
+    "opportunity": 525.3745644467612,
+    "realized": 0.0012983522144025266,
+    "pressure": [
+     0,
+     0.995106,
+     0.994461,
+     0
+    ]
+   },
+   {
+    "zone": "iso_030",
+    "cell": 2411,
+    "sole": false,
+    "potential": 0.8839,
+    "local": 0.4157973174366617,
+    "unserved": 1,
+    "renewed": 1116,
+    "pathways": 1116,
+    "exchanged": 0.0018933288857450514,
+    "opportunity": 182.77432612305864,
+    "realized": 0.000010358833901377961,
+    "pressure": [
+     0.494055,
+     0.668094,
+     0.41126,
+     0
+    ]
+   },
+   {
+    "zone": "iso_033",
+    "cell": 25351,
+    "sole": true,
+    "potential": 0.9065,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 0.32918602038477407,
+    "opportunity": 622.4367309327595,
+    "realized": 0.0005288666366001066,
+    "pressure": [
+     0,
+     0.997745,
+     0.997445,
+     0
+    ]
+   },
+   {
+    "zone": "iso_034",
+    "cell": 27739,
+    "sole": false,
+    "potential": 0.8851,
+    "local": 0.5856929955290611,
+    "unserved": 1,
+    "renewed": 1572,
+    "pathways": 1572,
+    "exchanged": 1.2722172555848611e-26,
+    "opportunity": 309.99777029882625,
+    "realized": 4.103956148970011e-29,
+    "pressure": [
+     0.312501,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_035",
+    "cell": 27988,
+    "sole": false,
+    "potential": 0.8758,
+    "local": 0.5283159463487332,
+    "unserved": 1,
+    "renewed": 1418,
+    "pathways": 1418,
+    "exchanged": 1.2663734628789933e-62,
+    "opportunity": 311.2683354095266,
+    "realized": 4.068430093324022e-65,
+    "pressure": [
+     0.375628,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_036",
+    "cell": 28503,
+    "sole": false,
+    "potential": 0.8746,
+    "local": 0.5216095380029806,
+    "unserved": 1,
+    "renewed": 1400,
+    "pathways": 1400,
+    "exchanged": 3.799650396868359e-62,
+    "opportunity": 302.03511775454217,
+    "realized": 1.258016095981348e-64,
+    "pressure": [
+     0.38287,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_037",
+    "cell": 29258,
+    "sole": false,
+    "potential": 0.8677,
+    "local": 0.4839791356184799,
+    "unserved": 1,
+    "renewed": 1299,
+    "pathways": 1299,
+    "exchanged": 1.1884280658183332e-16,
+    "opportunity": 327.2888988300622,
+    "realized": 3.631128553600589e-19,
+    "pressure": [
+     0.423038,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_038",
+    "cell": 29261,
+    "sole": false,
+    "potential": 0.8675,
+    "local": 0.4873323397913562,
+    "unserved": 1,
+    "renewed": 1308,
+    "pathways": 1308,
+    "exchanged": 5.068029124222128e-35,
+    "opportunity": 342.0505350636843,
+    "realized": 1.4816609257104487e-37,
+    "pressure": [
+     0.419489,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_039",
+    "cell": 2931,
+    "sole": true,
+    "potential": 0.8928,
+    "local": 0.5413561847988078,
+    "unserved": 1,
+    "renewed": 1453,
+    "pathways": 1453,
+    "exchanged": 0.11061141159618292,
+    "opportunity": 160.82930664249227,
+    "realized": 0.0006877565656740733,
+    "pressure": [
+     0.361471,
+     0.667492,
+     0.410679,
+     0
+    ]
+   },
+   {
+    "zone": "iso_041",
+    "cell": 29458,
+    "sole": false,
+    "potential": 0.8912,
+    "local": 0.650521609538003,
+    "unserved": 1,
+    "renewed": 1746,
+    "pathways": 1746,
+    "exchanged": 1.3152503575493921,
+    "opportunity": 86.20369210765031,
+    "realized": 0.0152574712914491,
+    "pressure": [
+     0.238061,
+     0.658545,
+     0.232852,
+     0
+    ]
+   },
+   {
+    "zone": "iso_044",
+    "cell": 30433,
+    "sole": false,
+    "potential": 0.8727,
+    "local": 0.29284649776453053,
+    "unserved": 1,
+    "renewed": 786,
+    "pathways": 786,
+    "exchanged": 1.591937796817404,
+    "opportunity": 41.24384822161644,
+    "realized": 0.03859818774095499,
+    "pressure": [
+     0.623115,
+     0.652164,
+     0.274025,
+     0
+    ]
+   },
+   {
+    "zone": "iso_045",
+    "cell": 30728,
+    "sole": false,
+    "potential": 0.8909,
+    "local": 0.4992548435171386,
+    "unserved": 1,
+    "renewed": 1340,
+    "pathways": 1340,
+    "exchanged": 0.01561780061673308,
+    "opportunity": 275.9521492958099,
+    "realized": 0.00005659604629493721,
+    "pressure": [
+     0.406824,
+     0.667978,
+     0.506483,
+     0
+    ]
+   },
+   {
+    "zone": "iso_047",
+    "cell": 31746,
+    "sole": false,
+    "potential": 0.8917,
+    "local": 0.5305514157973175,
+    "unserved": 1,
+    "renewed": 1424,
+    "pathways": 1424,
+    "exchanged": 9.782775902846699e-34,
+    "opportunity": 239.07178053771156,
+    "realized": 4.091982701113295e-36,
+    "pressure": [
+     0.373209,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_048",
+    "cell": 31764,
+    "sole": false,
+    "potential": 0.8742,
+    "local": 0.45007451564828616,
+    "unserved": 1,
+    "renewed": 1208,
+    "pathways": 1208,
+    "exchanged": 1.7768089292194773,
+    "opportunity": 27.54406908771258,
+    "realized": 0.06450785915331997,
+    "pressure": [
+     0.458614,
+     0.405928,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_049",
+    "cell": 32520,
+    "sole": false,
+    "potential": 0.885,
+    "local": 0.4146795827123696,
+    "unserved": 1,
+    "renewed": 1113,
+    "pathways": 1113,
+    "exchanged": 1.061765686027627e-23,
+    "opportunity": 173.02448130070474,
+    "realized": 6.136505528268862e-26,
+    "pressure": [
+     0.495202,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_050",
+    "cell": 3799,
+    "sole": false,
+    "potential": 0.8746,
+    "local": 0.19113263785394932,
+    "unserved": 2,
+    "renewed": 513,
+    "pathways": 513,
+    "exchanged": 1.8262347913279684,
+    "opportunity": 26.746441840878326,
+    "realized": 0.06827954171222936,
+    "pressure": [
+     0.736638,
+     0.638974,
+     0.123737,
+     0
+    ]
+   },
+   {
+    "zone": "iso_051",
+    "cell": 4753,
+    "sole": true,
+    "potential": 0.8927,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 2.137797121667912e-40,
+    "opportunity": 650.605703618328,
+    "realized": 3.2858567174843455e-43,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_052",
+    "cell": 5256,
+    "sole": true,
+    "potential": 0.8956,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 1.3272399223799708e-14,
+    "opportunity": 603.8047071510391,
+    "realized": 2.1981278162642205e-17,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_053",
+    "cell": 5336,
+    "sole": false,
+    "potential": 0.8857,
+    "local": 0.47950819672131145,
+    "unserved": 1,
+    "renewed": 1287,
+    "pathways": 1287,
+    "exchanged": 2.4164160592515805e-23,
+    "opportunity": 163.810692019311,
+    "realized": 1.4751271907005427e-25,
+    "pressure": [
+     0.427761,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_054",
+    "cell": 5340,
+    "sole": false,
+    "potential": 0.8891,
+    "local": 0.48248882265275705,
+    "unserved": 1,
+    "renewed": 1295,
+    "pathways": 1295,
+    "exchanged": 2.2856329454148843e-15,
+    "opportunity": 203.78376629279504,
+    "realized": 1.1215971649728484e-17,
+    "pressure": [
+     0.424613,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_055",
+    "cell": 6025,
+    "sole": true,
+    "potential": 0.9004,
+    "local": 0.8710879284649776,
+    "unserved": 0,
+    "renewed": 2338,
+    "pathways": 2338,
+    "exchanged": 13.111275824056351,
+    "opportunity": 115.04227717086303,
+    "realized": 0.11396919590337411,
+    "pressure": [
+     0,
+     0.769856,
+     0.549762,
+     0
+    ]
+   },
+   {
+    "zone": "iso_057",
+    "cell": 6542,
+    "sole": true,
+    "potential": 0.9048,
+    "local": 0.5864381520119225,
+    "unserved": 1,
+    "renewed": 1574,
+    "pathways": 1574,
+    "exchanged": 5.498899842559099,
+    "opportunity": 202.78691574532124,
+    "realized": 0.02711664025436992,
+    "pressure": [
+     0.311666,
+     0.931911,
+     0.647234,
+     0
+    ]
+   },
+   {
+    "zone": "iso_058",
+    "cell": 6620,
+    "sole": true,
+    "potential": 0.8939,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 0.04515182214847244,
+    "opportunity": 374.3678555335202,
+    "realized": 0.00012060817049617025,
+    "pressure": [
+     0,
+     0.99941,
+     0.999342,
+     0
+    ]
+   },
+   {
+    "zone": "iso_060",
+    "cell": 7828,
+    "sole": true,
+    "potential": 0.9023,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 2.6140443062401473,
+    "opportunity": 5.118069290651275,
+    "realized": 0.5107481274266824,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_064",
+    "cell": 9623,
+    "sole": true,
+    "potential": 0.9007,
+    "local": 0.9985096870342772,
+    "unserved": 0,
+    "renewed": 2680,
+    "pathways": 2680,
+    "exchanged": 2.4876433102661748e-14,
+    "opportunity": 1452.4049495598692,
+    "realized": 1.712775291092212e-17,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "unchanged": true,
+  "foreignAccepted": true,
+  "foreignIssues": []
+ },
+ {
+  "i": 6,
+  "seed": 1168653571,
+  "proof": "881e2c890e5ca666ee0ba2287d8c0918d2db0a879e18d3d0f4a6c71a2d14c836",
+  "pair": {
+   "i": 0,
+   "j": 1,
+   "steps": 3032,
+   "km": 78.79000953144768,
+   "priceDistance": 0.0025213481020190114
+  },
+  "hydrology": "b5d7929687261458a3bbb902204cb338267a3c8c980cac6465adcb0f48a49ace",
+  "tiny": {
+   "count": 134,
+   "weak": 49,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "only": {
+   "count": 59,
+   "weak": 1,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "rows": [
+   {
+    "zone": "iso_002",
+    "cell": 103,
+    "sole": false,
+    "potential": 0.8761,
+    "local": 0.4884564643799472,
+    "unserved": 1,
+    "renewed": 1481,
+    "pathways": 1481,
+    "exchanged": 4.871371484024656e-10,
+    "opportunity": 169.0219306868236,
+    "realized": 2.8820943319187943e-12,
+    "pressure": [
+     0.418298,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_004",
+    "cell": 10763,
+    "sole": false,
+    "potential": 0.9042,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 38.145399429687956,
+    "opportunity": 476.7621941510521,
+    "realized": 0.08000927904447555,
+    "pressure": [
+     0,
+     0.864826,
+     0.849258,
+     0
+    ]
+   },
+   {
+    "zone": "iso_005",
+    "cell": 1093,
+    "sole": false,
+    "potential": 0.8674,
+    "local": 0.48449868073878627,
+    "unserved": 1,
+    "renewed": 1469,
+    "pathways": 1469,
+    "exchanged": 5.820850472460394e-34,
+    "opportunity": 272.75338599139343,
+    "realized": 2.1341075020216497e-36,
+    "pressure": [
+     0.422488,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_006",
+    "cell": 1110,
+    "sole": false,
+    "potential": 0.8659,
+    "local": 0.46602902374670185,
+    "unserved": 1,
+    "renewed": 1413,
+    "pathways": 1413,
+    "exchanged": 9.385868921060159e-49,
+    "opportunity": 193.25947379965567,
+    "realized": 4.8566151695052797e-51,
+    "pressure": [
+     0.441941,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_008",
+    "cell": 115,
+    "sole": false,
+    "potential": 0.8784,
+    "local": 0.508575197889182,
+    "unserved": 1,
+    "renewed": 1542,
+    "pathways": 1542,
+    "exchanged": 1.3227941656393747e-44,
+    "opportunity": 137.4641129652401,
+    "realized": 9.622832731433427e-47,
+    "pressure": [
+     0.39687,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_010",
+    "cell": 121,
+    "sole": false,
+    "potential": 0.8867,
+    "local": 0.4172163588390501,
+    "unserved": 2,
+    "renewed": 1265,
+    "pathways": 1265,
+    "exchanged": 1.6430063731148764e-71,
+    "opportunity": 166.3538229608434,
+    "realized": 9.87657718874071e-74,
+    "pressure": [
+     0.492597,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_011",
+    "cell": 126,
+    "sole": false,
+    "potential": 0.8906,
+    "local": 0.4429419525065963,
+    "unserved": 1,
+    "renewed": 1343,
+    "pathways": 1343,
+    "exchanged": 1.443940057498578e-20,
+    "opportunity": 196.54639621829511,
+    "realized": 7.346560838972899e-23,
+    "pressure": [
+     0.466031,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_012",
+    "cell": 12601,
+    "sole": false,
+    "potential": 0.9052,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 47.70244713540609,
+    "opportunity": 426.18409577505355,
+    "realized": 0.11192920526200059,
+    "pressure": [
+     0,
+     0.823055,
+     0.805754,
+     0
+    ]
+   },
+   {
+    "zone": "iso_013",
+    "cell": 1365,
+    "sole": false,
+    "potential": 0.8682,
+    "local": 0.48713720316622694,
+    "unserved": 1,
+    "renewed": 1477,
+    "pathways": 1477,
+    "exchanged": 3.292302051208126e-49,
+    "opportunity": 278.9151408313516,
+    "realized": 1.180395600394761e-51,
+    "pressure": [
+     0.419696,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_014",
+    "cell": 1380,
+    "sole": false,
+    "potential": 0.8665,
+    "local": 0.4884564643799472,
+    "unserved": 1,
+    "renewed": 1481,
+    "pathways": 1481,
+    "exchanged": 1.8768537985114682e-15,
+    "opportunity": 221.18616604607226,
+    "realized": 8.485403188011888e-18,
+    "pressure": [
+     0.418298,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_015",
+    "cell": 1386,
+    "sole": false,
+    "potential": 0.8739,
+    "local": 0.5194591029023746,
+    "unserved": 1,
+    "renewed": 1575,
+    "pathways": 1575,
+    "exchanged": 5.021808244765652e-43,
+    "opportunity": 270.65271094337623,
+    "realized": 1.8554435413788537e-45,
+    "pressure": [
+     0.385186,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_016",
+    "cell": 14042,
+    "sole": true,
+    "potential": 0.9038,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 33.269923626976244,
+    "opportunity": 702.3148062199227,
+    "realized": 0.04737181009474276,
+    "pressure": [
+     0,
+     0.910821,
+     0.901865,
+     0
+    ]
+   },
+   {
+    "zone": "iso_018",
+    "cell": 14860,
+    "sole": false,
+    "potential": 0.9055,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.21836660066133e-11,
+    "opportunity": 1348.646765238613,
+    "realized": 1.6448833436892125e-14,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_019",
+    "cell": 150,
+    "sole": false,
+    "potential": 0.8702,
+    "local": 0.45217678100263853,
+    "unserved": 1,
+    "renewed": 1371,
+    "pathways": 1371,
+    "exchanged": 4.3715332992219154e-38,
+    "opportunity": 124.88354624074604,
+    "realized": 3.500487799084941e-40,
+    "pressure": [
+     0.456424,
+     0.668124,
+     0.476852,
+     0
+    ]
+   },
+   {
+    "zone": "iso_020",
+    "cell": 15119,
+    "sole": false,
+    "potential": 0.9068,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 0.21382660251016827,
+    "opportunity": 1257.62755845509,
+    "realized": 0.00017002378889727874,
+    "pressure": [
+     0,
+     0.998956,
+     0.998839,
+     0
+    ]
+   },
+   {
+    "zone": "iso_021",
+    "cell": 15505,
+    "sole": true,
+    "potential": 0.9084,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 15.090997664987922,
+    "opportunity": 640.6468518595376,
+    "realized": 0.02355587578583253,
+    "pressure": [
+     0,
+     0.948648,
+     0.942992,
+     0
+    ]
+   },
+   {
+    "zone": "iso_022",
+    "cell": 15517,
+    "sole": true,
+    "potential": 0.907,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 0.9564967706246883,
+    "opportunity": 1069.5971112103293,
+    "realized": 0.0008942589322650101,
+    "pressure": [
+     0,
+     0.996125,
+     0.995725,
+     0
+    ]
+   },
+   {
+    "zone": "iso_023",
+    "cell": 15632,
+    "sole": false,
+    "potential": 0.9116,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 41.63566038161413,
+    "opportunity": 363.2935458318162,
+    "realized": 0.11460611084153151,
+    "pressure": [
+     0,
+     0.820784,
+     0.800914,
+     0
+    ]
+   },
+   {
+    "zone": "iso_025",
+    "cell": 15762,
+    "sole": true,
+    "potential": 0.9071,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 5.534429848389964,
+    "opportunity": 713.7105123049128,
+    "realized": 0.007754446309774311,
+    "pressure": [
+     0,
+     0.978652,
+     0.976317,
+     0
+    ]
+   },
+   {
+    "zone": "iso_026",
+    "cell": 16015,
+    "sole": true,
+    "potential": 0.9124,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 60.88091894609359,
+    "opportunity": 284.70613624117965,
+    "realized": 0.21383774775588354,
+    "pressure": [
+     0,
+     0.706661,
+     0.673909,
+     0
+    ]
+   },
+   {
+    "zone": "iso_031",
+    "cell": 16403,
+    "sole": false,
+    "potential": 0.9054,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.7328684861313763,
+    "opportunity": 942.3215984976343,
+    "realized": 0.0029001441657375286,
+    "pressure": [
+     0,
+     0.990184,
+     0.989117,
+     0
+    ]
+   },
+   {
+    "zone": "iso_032",
+    "cell": 1650,
+    "sole": false,
+    "potential": 0.8868,
+    "local": 0.5794854881266491,
+    "unserved": 1,
+    "renewed": 1757,
+    "pathways": 1757,
+    "exchanged": 0.0031032250758091465,
+    "opportunity": 171.473299928529,
+    "realized": 0.000018097424363458263,
+    "pressure": [
+     0.319441,
+     0.668075,
+     0.535508,
+     0
+    ]
+   },
+   {
+    "zone": "iso_033",
+    "cell": 16652,
+    "sole": true,
+    "potential": 0.9114,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 16.184552739215206,
+    "opportunity": 526.0975955000183,
+    "realized": 0.030763403744191117,
+    "pressure": [
+     0,
+     0.936591,
+     0.929348,
+     0
+    ]
+   },
+   {
+    "zone": "iso_034",
+    "cell": 16658,
+    "sole": false,
+    "potential": 0.9165,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.8331525984112886,
+    "opportunity": 2.8331525984112886,
+    "realized": 1,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_036",
+    "cell": 16792,
+    "sole": true,
+    "potential": 0.9073,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.19996258307084,
+    "opportunity": 847.8031172516006,
+    "realized": 0.0025948979642852173,
+    "pressure": [
+     0,
+     0.99101,
+     0.99006,
+     0
+    ]
+   },
+   {
+    "zone": "iso_037",
+    "cell": 1688,
+    "sole": false,
+    "potential": 0.8735,
+    "local": 0.3690633245382586,
+    "unserved": 2,
+    "renewed": 1119,
+    "pathways": 1119,
+    "exchanged": 3.531013535562712e-49,
+    "opportunity": 123.44140558561193,
+    "realized": 2.860477421503275e-51,
+    "pressure": [
+     0.542284,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_038",
+    "cell": 16910,
+    "sole": false,
+    "potential": 0.9034,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.0238897307184303,
+    "opportunity": 1124.0466568149375,
+    "realized": 0.0018005388997403891,
+    "pressure": [
+     0,
+     0.993264,
+     0.992507,
+     0
+    ]
+   },
+   {
+    "zone": "iso_039",
+    "cell": 17044,
+    "sole": true,
+    "potential": 0.9078,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 4.226066259916131,
+    "opportunity": 695.6365282418844,
+    "realized": 0.0060751068817459465,
+    "pressure": [
+     0,
+     0.982396,
+     0.980494,
+     0
+    ]
+   },
+   {
+    "zone": "iso_040",
+    "cell": 17164,
+    "sole": false,
+    "potential": 0.9053,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 3.489563641057682,
+    "opportunity": 823.5839284925348,
+    "realized": 0.004237046790659068,
+    "pressure": [
+     0,
+     0.986757,
+     0.985244,
+     0
+    ]
+   },
+   {
+    "zone": "iso_041",
+    "cell": 17298,
+    "sole": true,
+    "potential": 0.9051,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.8667446382315203,
+    "opportunity": 910.6822247806223,
+    "realized": 0.0031479088536312447,
+    "pressure": [
+     0,
+     0.989528,
+     0.988382,
+     0
+    ]
+   },
+   {
+    "zone": "iso_042",
+    "cell": 17301,
+    "sole": true,
+    "potential": 0.9039,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.2526328406264007,
+    "opportunity": 1075.6051149600798,
+    "realized": 0.0020942935370012678,
+    "pressure": [
+     0,
+     0.99241,
+     0.991595,
+     0
+    ]
+   },
+   {
+    "zone": "iso_044",
+    "cell": 17419,
+    "sole": true,
+    "potential": 0.9086,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 17.303078453720705,
+    "opportunity": 614.7684734135057,
+    "realized": 0.028145682809082997,
+    "pressure": [
+     0,
+     0.940893,
+     0.934085,
+     0
+    ]
+   },
+   {
+    "zone": "iso_047",
+    "cell": 17683,
+    "sole": false,
+    "potential": 0.9095,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 9.807509394337684,
+    "opportunity": 617.1753740628454,
+    "realized": 0.015890960343694804,
+    "pressure": [
+     0,
+     0.962372,
+     0.958281,
+     0
+    ]
+   },
+   {
+    "zone": "iso_048",
+    "cell": 17810,
+    "sole": true,
+    "potential": 0.9103,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 29.087525641694825,
+    "opportunity": 487.0682419225967,
+    "realized": 0.0597196103915092,
+    "pressure": [
+     0,
+     0.892913,
+     0.881197,
+     0
+    ]
+   },
+   {
+    "zone": "iso_049",
+    "cell": 17823,
+    "sole": true,
+    "potential": 0.9016,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 0.4706869492095575,
+    "opportunity": 1528.1064316123286,
+    "realized": 0.0003080197422590051,
+    "pressure": [
+     0,
+     0.998331,
+     0.998159,
+     0
+    ]
+   },
+   {
+    "zone": "iso_050",
+    "cell": 17923,
+    "sole": true,
+    "potential": 0.9077,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 31.492022685083032,
+    "opportunity": 549.9026998470789,
+    "realized": 0.05726835437221998,
+    "pressure": [
+     0,
+     0.896401,
+     0.883474,
+     0
+    ]
+   },
+   {
+    "zone": "iso_051",
+    "cell": 17933,
+    "sole": true,
+    "potential": 0.9049,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 3.81942096417041,
+    "opportunity": 834.8828574390271,
+    "realized": 0.004574798644071272,
+    "pressure": [
+     0,
+     0.98593,
+     0.984335,
+     0
+    ]
+   },
+   {
+    "zone": "iso_052",
+    "cell": 18171,
+    "sole": true,
+    "potential": 0.9049,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 16.70627373826825,
+    "opportunity": 765.3800703566164,
+    "realized": 0.0218274219375535,
+    "pressure": [
+     0,
+     0.951648,
+     0.945684,
+     0
+    ]
+   },
+   {
+    "zone": "iso_055",
+    "cell": 18195,
+    "sole": false,
+    "potential": 0.9091,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 16.120699250552484,
+    "opportunity": 581.650422416689,
+    "realized": 0.0277154432099832,
+    "pressure": [
+     0,
+     0.941608,
+     0.935259,
+     0
+    ]
+   },
+   {
+    "zone": "iso_056",
+    "cell": 18330,
+    "sole": true,
+    "potential": 0.9042,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 1.1798334831716897,
+    "opportunity": 1169.4511032418561,
+    "realized": 0.0010088779940444301,
+    "pressure": [
+     0,
+     0.995738,
+     0.995292,
+     0
+    ]
+   },
+   {
+    "zone": "iso_057",
+    "cell": 18433,
+    "sole": true,
+    "potential": 0.9057,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 46.42397406239716,
+    "opportunity": 533.571595063016,
+    "realized": 0.08700608220517132,
+    "pressure": [
+     0,
+     0.855839,
+     0.837398,
+     0
+    ]
+   },
+   {
+    "zone": "iso_058",
+    "cell": 18437,
+    "sole": true,
+    "potential": 0.9087,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 86.16057264679505,
+    "opportunity": 309.3954586861516,
+    "realized": 0.2784804050217029,
+    "pressure": [
+     0,
+     0.638598,
+     0.594514,
+     0
+    ]
+   },
+   {
+    "zone": "iso_059",
+    "cell": 185,
+    "sole": false,
+    "potential": 0.8674,
+    "local": 0.4732849604221636,
+    "unserved": 1,
+    "renewed": 1435,
+    "pathways": 1435,
+    "exchanged": 2.678223316091995e-8,
+    "opportunity": 278.854398577504,
+    "realized": 9.604378951001618e-11,
+    "pressure": [
+     0.434319,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_060",
+    "cell": 18684,
+    "sole": true,
+    "potential": 0.9087,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 79.85666681181408,
+    "opportunity": 326.7241858370817,
+    "realized": 0.24441614754419788,
+    "pressure": [
+     0,
+     0.673994,
+     0.633316,
+     0
+    ]
+   },
+   {
+    "zone": "iso_061",
+    "cell": 18688,
+    "sole": true,
+    "potential": 0.9077,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 41.64270878811234,
+    "opportunity": 489.60871303280993,
+    "realized": 0.08505303864010638,
+    "pressure": [
+     0,
+     0.858402,
+     0.840045,
+     0
+    ]
+   },
+   {
+    "zone": "iso_062",
+    "cell": 18690,
+    "sole": true,
+    "potential": 0.9047,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 12.77447852986559,
+    "opportunity": 785.0692831561214,
+    "realized": 0.01627178492898087,
+    "pressure": [
+     0,
+     0.961661,
+     0.956819,
+     0
+    ]
+   },
+   {
+    "zone": "iso_065",
+    "cell": 1882,
+    "sole": false,
+    "potential": 0.8734,
+    "local": 0.48647757255936674,
+    "unserved": 1,
+    "renewed": 1475,
+    "pathways": 1475,
+    "exchanged": 1.2378461476922173e-63,
+    "opportunity": 183.34138004251037,
+    "realized": 6.75159174325624e-66,
+    "pressure": [
+     0.420394,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_067",
+    "cell": 18954,
+    "sole": true,
+    "potential": 0.9085,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 49.141834711375495,
+    "opportunity": 417.840273872077,
+    "realized": 0.11760913866914707,
+    "pressure": [
+     0,
+     0.817084,
+     0.795834,
+     0
+    ]
+   },
+   {
+    "zone": "iso_068",
+    "cell": 1904,
+    "sole": false,
+    "potential": 0.8855,
+    "local": 0.5636543535620053,
+    "unserved": 1,
+    "renewed": 1709,
+    "pathways": 1709,
+    "exchanged": 1.691478871305911e-23,
+    "opportunity": 135.67398428465376,
+    "realized": 1.2467230768111499e-25,
+    "pressure": [
+     0.337012,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_069",
+    "cell": 19101,
+    "sole": true,
+    "potential": 0.9,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 0.05586771833945533,
+    "opportunity": 1643.8537545664221,
+    "realized": 0.000033985820322678784,
+    "pressure": [
+     0,
+     0.999707,
+     0.999677,
+     0
+    ]
+   },
+   {
+    "zone": "iso_070",
+    "cell": 1917,
+    "sole": false,
+    "potential": 0.8955,
+    "local": 0.6982189973614775,
+    "unserved": 1,
+    "renewed": 2117,
+    "pathways": 2117,
+    "exchanged": 0.03502782872761713,
+    "opportunity": 216.9185856834268,
+    "realized": 0.00016147914950329382,
+    "pressure": [
+     0.180351,
+     0.668019,
+     0.661624,
+     0
+    ]
+   },
+   {
+    "zone": "iso_071",
+    "cell": 19194,
+    "sole": true,
+    "potential": 0.9075,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 49.62540175494128,
+    "opportunity": 450.3422633717149,
+    "realized": 0.1101948579806737,
+    "pressure": [
+     0,
+     0.826256,
+     0.805063,
+     0
+    ]
+   },
+   {
+    "zone": "iso_072",
+    "cell": 19198,
+    "sole": true,
+    "potential": 0.9081,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 49.774619738556616,
+    "opportunity": 426.1247901251922,
+    "realized": 0.11680761338464542,
+    "pressure": [
+     0,
+     0.81807,
+     0.794798,
+     0
+    ]
+   },
+   {
+    "zone": "iso_073",
+    "cell": 1920,
+    "sole": false,
+    "potential": 0.8936,
+    "local": 0.6062005277044855,
+    "unserved": 0,
+    "renewed": 1838,
+    "pathways": 1838,
+    "exchanged": 3.303791786198412e-11,
+    "opportunity": 434.7155154672185,
+    "realized": 7.599893881513755e-14,
+    "pressure": [
+     0.289359,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_074",
+    "cell": 19206,
+    "sole": true,
+    "potential": 0.9063,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 31.58672762156817,
+    "opportunity": 594.8494411606379,
+    "realized": 0.05310037370118036,
+    "pressure": [
+     0,
+     0.902404,
+     0.890625,
+     0
+    ]
+   },
+   {
+    "zone": "iso_077",
+    "cell": 1922,
+    "sole": false,
+    "potential": 0.8932,
+    "local": 0.5359498680738787,
+    "unserved": 1,
+    "renewed": 1625,
+    "pathways": 1625,
+    "exchanged": 1.682354685164987e-21,
+    "opportunity": 326.70935861045365,
+    "realized": 5.149392390595441e-24,
+    "pressure": [
+     0.367353,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_078",
+    "cell": 1933,
+    "sole": false,
+    "potential": 0.8875,
+    "local": 0.28133245382585753,
+    "unserved": 2,
+    "renewed": 853,
+    "pathways": 853,
+    "exchanged": 1.9763753659469396,
+    "opportunity": 103.49084545865142,
+    "realized": 0.01909710329631598,
+    "pressure": [
+     0.635602,
+     0.657911,
+     0.162135,
+     0
+    ]
+   },
+   {
+    "zone": "iso_080",
+    "cell": 19456,
+    "sole": true,
+    "potential": 0.9042,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 21.592847038243164,
+    "opportunity": 753.8749640327443,
+    "realized": 0.02864247795514441,
+    "pressure": [
+     0,
+     0.94007,
+     0.932301,
+     0
+    ]
+   },
+   {
+    "zone": "iso_084",
+    "cell": 19714,
+    "sole": true,
+    "potential": 0.9048,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 6.868186357704623,
+    "opportunity": 804.6682697100437,
+    "realized": 0.008535425859627252,
+    "pressure": [
+     0,
+     0.976971,
+     0.974063,
+     0
+    ]
+   },
+   {
+    "zone": "iso_085",
+    "cell": 19718,
+    "sole": true,
+    "potential": 0.911,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 48.33003613411512,
+    "opportunity": 342.12862222805137,
+    "realized": 0.1412627678426155,
+    "pressure": [
+     0,
+     0.78859,
+     0.763075,
+     0
+    ]
+   },
+   {
+    "zone": "iso_089",
+    "cell": 20232,
+    "sole": true,
+    "potential": 0.9071,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 13.097520720687069,
+    "opportunity": 693.8627719518336,
+    "realized": 0.018876240735388912,
+    "pressure": [
+     0,
+     0.95689,
+     0.951789,
+     0
+    ]
+   },
+   {
+    "zone": "iso_090",
+    "cell": 20476,
+    "sole": true,
+    "potential": 0.9045,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 42.20045343623636,
+    "opportunity": 629.5917447129784,
+    "realized": 0.06702828267780882,
+    "pressure": [
+     0,
+     0.882686,
+     0.868048,
+     0
+    ]
+   },
+   {
+    "zone": "iso_091",
+    "cell": 20631,
+    "sole": true,
+    "potential": 0.9047,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 0.18716137574847902,
+    "opportunity": 1315.8116826337875,
+    "realized": 0.00014224024472396266,
+    "pressure": [
+     0,
+     0.999093,
+     0.998996,
+     0
+    ]
+   },
+   {
+    "zone": "iso_092",
+    "cell": 20729,
+    "sole": true,
+    "potential": 0.904,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 33.596358637028814,
+    "opportunity": 697.9846669343744,
+    "realized": 0.048133376316972294,
+    "pressure": [
+     0,
+     0.909672,
+     0.89877,
+     0
+    ]
+   },
+   {
+    "zone": "iso_093",
+    "cell": 20741,
+    "sole": true,
+    "potential": 0.9112,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 63.84430926508941,
+    "opportunity": 302.8572808557103,
+    "realized": 0.2108065854804614,
+    "pressure": [
+     0,
+     0.709853,
+     0.674461,
+     0
+    ]
+   },
+   {
+    "zone": "iso_094",
+    "cell": 20882,
+    "sole": true,
+    "potential": 0.9031,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 0.8178305185420931,
+    "opportunity": 1303.6182553931378,
+    "realized": 0.0006273543003549427,
+    "pressure": [
+     0,
+     0.99707,
+     0.996749,
+     0
+    ]
+   },
+   {
+    "zone": "iso_095",
+    "cell": 21246,
+    "sole": true,
+    "potential": 0.9086,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 63.63455201603199,
+    "opportunity": 362.16091080938253,
+    "realized": 0.1757079522298998,
+    "pressure": [
+     0,
+     0.748567,
+     0.716404,
+     0
+    ]
+   },
+   {
+    "zone": "iso_096",
+    "cell": 21257,
+    "sole": true,
+    "potential": 0.9049,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 28.547877259586198,
+    "opportunity": 652.801190056678,
+    "realized": 0.043731349903188124,
+    "pressure": [
+     0,
+     0.916101,
+     0.906267,
+     0
+    ]
+   },
+   {
+    "zone": "iso_098",
+    "cell": 21353,
+    "sole": false,
+    "potential": 0.9069,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 40.617996457947996,
+    "opportunity": 396.2998901171753,
+    "realized": 0.1024930802931546,
+    "pressure": [
+     0,
+     0.836199,
+     0.818701,
+     0
+    ]
+   },
+   {
+    "zone": "iso_099",
+    "cell": 21501,
+    "sole": true,
+    "potential": 0.9056,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 56.98382468845463,
+    "opportunity": 479.44262943673124,
+    "realized": 0.11885431371716268,
+    "pressure": [
+     0,
+     0.815135,
+     0.791786,
+     0
+    ]
+   },
+   {
+    "zone": "iso_100",
+    "cell": 21504,
+    "sole": true,
+    "potential": 0.9141,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 97.99732701497524,
+    "opportunity": 106.17322135482841,
+    "realized": 0.9229947604911645,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_101",
+    "cell": 2159,
+    "sole": false,
+    "potential": 0.8865,
+    "local": 0.5860817941952506,
+    "unserved": 1,
+    "renewed": 1777,
+    "pathways": 1777,
+    "exchanged": 4.5200946878094514e-12,
+    "opportunity": 191.34795288178628,
+    "realized": 2.3622383306091292e-14,
+    "pressure": [
+     0.312065,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_102",
+    "cell": 21764,
+    "sole": true,
+    "potential": 0.9075,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 55.770446311798146,
+    "opportunity": 356.80150832013135,
+    "realized": 0.15630664392191831,
+    "pressure": [
+     0,
+     0.770863,
+     0.742604,
+     0
+    ]
+   },
+   {
+    "zone": "iso_103",
+    "cell": 21771,
+    "sole": true,
+    "potential": 0.9107,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 88.40423096604071,
+    "opportunity": 136.57435367478095,
+    "realized": 0.6472974507099201,
+    "pressure": [
+     0,
+     0.241984,
+     0.109283,
+     0
+    ]
+   },
+   {
+    "zone": "iso_104",
+    "cell": 22011,
+    "sole": true,
+    "potential": 0.9063,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 31.240800195883793,
+    "opportunity": 563.047055293036,
+    "realized": 0.05548523858210149,
+    "pressure": [
+     0,
+     0.898692,
+     0.886199,
+     0
+    ]
+   },
+   {
+    "zone": "iso_105",
+    "cell": 22014,
+    "sole": true,
+    "potential": 0.9123,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 93.78985565118376,
+    "opportunity": 188.37547480176778,
+    "realized": 0.49788782616145316,
+    "pressure": [
+     0,
+     0.414539,
+     0.329319,
+     0
+    ]
+   },
+   {
+    "zone": "iso_107",
+    "cell": 22029,
+    "sole": true,
+    "potential": 0.913,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 63.44771897089343,
+    "opportunity": 80.90357044203911,
+    "realized": 0.7842387996503641,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_108",
+    "cell": 22213,
+    "sole": true,
+    "potential": 0.9058,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 3.505635019373394,
+    "opportunity": 321.66912048174953,
+    "realized": 0.01089826407372632,
+    "pressure": [
+     0,
+     0.936515,
+     0.930212,
+     0
+    ]
+   },
+   {
+    "zone": "iso_109",
+    "cell": 22221,
+    "sole": true,
+    "potential": 0.9088,
+    "local": 0.9231530343007915,
+    "unserved": 0,
+    "renewed": 2799,
+    "pathways": 2799,
+    "exchanged": 3.2441723314003896,
+    "opportunity": 298.3608027925906,
+    "realized": 0.010873319487800206,
+    "pressure": [
+     0,
+     0.976016,
+     0.97365,
+     0
+    ]
+   },
+   {
+    "zone": "iso_110",
+    "cell": 22245,
+    "sole": true,
+    "potential": 0.9044,
+    "local": 0.8717018469656992,
+    "unserved": 0,
+    "renewed": 2643,
+    "pathways": 2643,
+    "exchanged": 0.3553905795720577,
+    "opportunity": 1103.5672376583861,
+    "realized": 0.0003220379941018785,
+    "pressure": [
+     0,
+     0.998357,
+     0.998185,
+     0
+    ]
+   },
+   {
+    "zone": "iso_111",
+    "cell": 22269,
+    "sole": true,
+    "potential": 0.9123,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 86.92185857178707,
+    "opportunity": 89.71153342729221,
+    "realized": 0.968903944131486,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_112",
+    "cell": 22276,
+    "sole": true,
+    "potential": 0.9141,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 48.83726692347885,
+    "opportunity": 50.51360112149581,
+    "realized": 0.9668142013081779,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_113",
+    "cell": 22534,
+    "sole": true,
+    "potential": 0.9084,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 38.355162657722,
+    "opportunity": 289.9285092132043,
+    "realized": 0.13229179414542094,
+    "pressure": [
+     0,
+     0.79816,
+     0.773814,
+     0
+    ]
+   },
+   {
+    "zone": "iso_114",
+    "cell": 22781,
+    "sole": true,
+    "potential": 0.908,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 48.47380952776831,
+    "opportunity": 288.26685817322095,
+    "realized": 0.16815602679736483,
+    "pressure": [
+     0,
+     0.75701,
+     0.726333,
+     0
+    ]
+   },
+   {
+    "zone": "iso_115",
+    "cell": 22789,
+    "sole": true,
+    "potential": 0.909,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 45.05355577359039,
+    "opportunity": 219.06651383639846,
+    "realized": 0.20566153623660133,
+    "pressure": [
+     0,
+     0.70633,
+     0.670545,
+     0
+    ]
+   },
+   {
+    "zone": "iso_116",
+    "cell": 22792,
+    "sole": true,
+    "potential": 0.9068,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 18.372401163000074,
+    "opportunity": 391.2119486955155,
+    "realized": 0.04696278123473042,
+    "pressure": [
+     0,
+     0.915952,
+     0.906023,
+     0
+    ]
+   },
+   {
+    "zone": "iso_117",
+    "cell": 22935,
+    "sole": false,
+    "potential": 0.9018,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 2.9083836837748763e-22,
+    "opportunity": 1456.2245347444696,
+    "realized": 1.9972082700043395e-25,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_119",
+    "cell": 23107,
+    "sole": false,
+    "potential": 0.9014,
+    "local": 0.6104881266490765,
+    "unserved": 0,
+    "renewed": 1851,
+    "pathways": 1851,
+    "exchanged": 5.344629178124202,
+    "opportunity": 184.13514502131477,
+    "realized": 0.029025578889383275,
+    "pressure": [
+     0.284477,
+     0.922138,
+     0.629709,
+     0
+    ]
+   },
+   {
+    "zone": "iso_120",
+    "cell": 23274,
+    "sole": true,
+    "potential": 0.9031,
+    "local": 0.9943931398416886,
+    "unserved": 0,
+    "renewed": 3015,
+    "pathways": 3015,
+    "exchanged": 0.03288166578047101,
+    "opportunity": 1245.927436815921,
+    "realized": 0.000026391316868744017,
+    "pressure": [
+     0,
+     0.999779,
+     0.999755,
+     0
+    ]
+   },
+   {
+    "zone": "iso_121",
+    "cell": 23550,
+    "sole": true,
+    "potential": 0.9088,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 36.09306384171088,
+    "opportunity": 242.84722303232707,
+    "realized": 0.148624568941051,
+    "pressure": [
+     0,
+     0.775018,
+     0.746279,
+     0
+    ]
+   },
+   {
+    "zone": "iso_122",
+    "cell": 23776,
+    "sole": true,
+    "potential": 0.9083,
+    "local": 0.9215039577836411,
+    "unserved": 0,
+    "renewed": 2794,
+    "pathways": 2794,
+    "exchanged": 8.07129695531776,
+    "opportunity": 300.511204791156,
+    "realized": 0.026858555776404437,
+    "pressure": [
+     0,
+     0.944199,
+     0.938514,
+     0
+    ]
+   },
+   {
+    "zone": "iso_125",
+    "cell": 2422,
+    "sole": false,
+    "potential": 0.8917,
+    "local": 0.695580474934037,
+    "unserved": 1,
+    "renewed": 2109,
+    "pathways": 2109,
+    "exchanged": 3.6199116847409394e-40,
+    "opportunity": 297.93235699101865,
+    "realized": 1.2150112600391584e-42,
+    "pressure": [
+     0.183628,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_126",
+    "cell": 24801,
+    "sole": true,
+    "potential": 0.9033,
+    "local": 0.695580474934037,
+    "unserved": 0,
+    "renewed": 2109,
+    "pathways": 2109,
+    "exchanged": 18.728064774027203,
+    "opportunity": 92.7010724050588,
+    "realized": 0.20202640906023858,
+    "pressure": [
+     0.183628,
+     0.674468,
+     0.450827,
+     0
+    ]
+   },
+   {
+    "zone": "iso_128",
+    "cell": 25281,
+    "sole": false,
+    "potential": 0.891,
+    "local": 0.45844327176781,
+    "unserved": 1,
+    "renewed": 1390,
+    "pathways": 1390,
+    "exchanged": 4.226252280582915e-43,
+    "opportunity": 167.21327111420584,
+    "realized": 2.5274622357554417e-45,
+    "pressure": [
+     0.449883,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_129",
+    "cell": 25472,
+    "sole": false,
+    "potential": 0.9075,
+    "local": 0.9976912928759895,
+    "unserved": 0,
+    "renewed": 3025,
+    "pathways": 3025,
+    "exchanged": 0.719338403474628,
+    "opportunity": 534.359503092814,
+    "realized": 0.0013461693846767513,
+    "pressure": [
+     0,
+     0.994998,
+     0.994351,
+     0
+    ]
+   },
+   {
+    "zone": "iso_130",
+    "cell": 25487,
+    "sole": false,
+    "potential": 0.9062,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 6.520636043943751,
+    "opportunity": 248.90284792417447,
+    "realized": 0.02619751480678193,
+    "pressure": [
+     0,
+     0.942233,
+     0.935847,
+     0
+    ]
+   },
+   {
+    "zone": "iso_131",
+    "cell": 25524,
+    "sole": false,
+    "potential": 0.8901,
+    "local": 0.6170844327176781,
+    "unserved": 1,
+    "renewed": 1871,
+    "pathways": 1871,
+    "exchanged": 1.335903174948477,
+    "opportunity": 94.76337468121318,
+    "realized": 0.014097252017907713,
+    "pressure": [
+     0.276934,
+     0.652537,
+     0.404445,
+     0
+    ]
+   },
+   {
+    "zone": "iso_132",
+    "cell": 26494,
+    "sole": false,
+    "potential": 0.9028,
+    "local": 0.8357519788918206,
+    "unserved": 0,
+    "renewed": 2534,
+    "pathways": 2534,
+    "exchanged": 0.4837183741444785,
+    "opportunity": 354.55325248842917,
+    "realized": 0.0013643038690225092,
+    "pressure": [
+     0,
+     0.995317,
+     0.994721,
+     0
+    ]
+   },
+   {
+    "zone": "iso_134",
+    "cell": 2661,
+    "sole": false,
+    "potential": 0.8761,
+    "local": 0.5346306068601583,
+    "unserved": 1,
+    "renewed": 1621,
+    "pathways": 1621,
+    "exchanged": 5.722680545439739e-26,
+    "opportunity": 342.30020750480105,
+    "realized": 1.6718308724248943e-28,
+    "pressure": [
+     0.368785,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_136",
+    "cell": 27564,
+    "sole": false,
+    "potential": 0.8815,
+    "local": 0.3634564643799472,
+    "unserved": 2,
+    "renewed": 1102,
+    "pathways": 1102,
+    "exchanged": 2.1021194568535206e-16,
+    "opportunity": 174.57987136696457,
+    "realized": 1.2041018477066542e-18,
+    "pressure": [
+     0.548132,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_137",
+    "cell": 27613,
+    "sole": false,
+    "potential": 0.8866,
+    "local": 0.6322559366754618,
+    "unserved": 1,
+    "renewed": 1917,
+    "pathways": 1917,
+    "exchanged": 2.8038458952021984e-15,
+    "opportunity": 495.18079634857315,
+    "realized": 5.662267026261019e-18,
+    "pressure": [
+     0.259434,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_138",
+    "cell": 2916,
+    "sole": false,
+    "potential": 0.8773,
+    "local": 0.5385883905013192,
+    "unserved": 1,
+    "renewed": 1633,
+    "pathways": 1633,
+    "exchanged": 9.708515262224905e-25,
+    "opportunity": 343.00893431190275,
+    "realized": 2.830397197000361e-27,
+    "pressure": [
+     0.364484,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_139",
+    "cell": 29564,
+    "sole": false,
+    "potential": 0.8907,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 9.808092726915516e-54,
+    "opportunity": 835.5675043909125,
+    "realized": 1.173824098636427e-56,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_140",
+    "cell": 29580,
+    "sole": false,
+    "potential": 0.8901,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 1.5506950888905982e-70,
+    "opportunity": 601.5728954967616,
+    "realized": 2.5777343036874673e-73,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_145",
+    "cell": 319,
+    "sole": false,
+    "potential": 0.8737,
+    "local": 0.4726253298153034,
+    "unserved": 1,
+    "renewed": 1433,
+    "pathways": 1433,
+    "exchanged": 1.9734052184717103e-12,
+    "opportunity": 141.86009462260412,
+    "realized": 1.3910925575805065e-14,
+    "pressure": [
+     0.435013,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_146",
+    "cell": 3222,
+    "sole": false,
+    "potential": 0.8874,
+    "local": 0.4188654353562005,
+    "unserved": 2,
+    "renewed": 1270,
+    "pathways": 1270,
+    "exchanged": 5.656006920107778e-35,
+    "opportunity": 167.57574650052493,
+    "realized": 3.3751942260272494e-37,
+    "pressure": [
+     0.490902,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_147",
+    "cell": 32403,
+    "sole": false,
+    "potential": 0.8682,
+    "local": 0.49505277044854884,
+    "unserved": 1,
+    "renewed": 1501,
+    "pathways": 1501,
+    "exchanged": 3.046320282107715e-25,
+    "opportunity": 247.67465817617006,
+    "realized": 1.2299685016384998e-27,
+    "pressure": [
+     0.411296,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_148",
+    "cell": 333,
+    "sole": false,
+    "potential": 0.8652,
+    "local": 0.4877968337730871,
+    "unserved": 1,
+    "renewed": 1479,
+    "pathways": 1479,
+    "exchanged": 2.9381998544878283e-23,
+    "opportunity": 375.6459165796664,
+    "realized": 7.82172712335261e-26,
+    "pressure": [
+     0.418997,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_149",
+    "cell": 344,
+    "sole": false,
+    "potential": 0.8632,
+    "local": 0.4726253298153034,
+    "unserved": 1,
+    "renewed": 1433,
+    "pathways": 1433,
+    "exchanged": 6.482841816620425e-43,
+    "opportunity": 260.19450343482833,
+    "realized": 2.4915368045982572e-45,
+    "pressure": [
+     0.435013,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_150",
+    "cell": 3689,
+    "sole": false,
+    "potential": 0.8903,
+    "local": 0.6309366754617414,
+    "unserved": 1,
+    "renewed": 1913,
+    "pathways": 1913,
+    "exchanged": 1.637064180675457,
+    "opportunity": 143.28449475289221,
+    "realized": 0.011425270986220318,
+    "pressure": [
+     0.260965,
+     0.659982,
+     0.123712,
+     0
+    ]
+   },
+   {
+    "zone": "iso_152",
+    "cell": 4710,
+    "sole": false,
+    "potential": 0.8928,
+    "local": 0.6863456464379947,
+    "unserved": 1,
+    "renewed": 2081,
+    "pathways": 2081,
+    "exchanged": 11.511040178853484,
+    "opportunity": 31.31482721353393,
+    "realized": 0.3675907294764998,
+    "pressure": [
+     0.19501,
+     0.301722,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_153",
+    "cell": 5721,
+    "sole": false,
+    "potential": 0.8897,
+    "local": 0.6217018469656992,
+    "unserved": 1,
+    "renewed": 1885,
+    "pathways": 1885,
+    "exchanged": 3.4379232726783844,
+    "opportunity": 59.43681489550241,
+    "realized": 0.057841647112529454,
+    "pressure": [
+     0.271631,
+     0.625321,
+     0.114813,
+     0
+    ]
+   },
+   {
+    "zone": "iso_154",
+    "cell": 5723,
+    "sole": false,
+    "potential": 0.8915,
+    "local": 0.6731530343007915,
+    "unserved": 1,
+    "renewed": 2041,
+    "pathways": 2041,
+    "exchanged": 1.6666701705829947,
+    "opportunity": 163.40008388847195,
+    "realized": 0.010199934607870664,
+    "pressure": [
+     0.211056,
+     0.65371,
+     0.491613,
+     0
+    ]
+   },
+   {
+    "zone": "iso_156",
+    "cell": 635,
+    "sole": false,
+    "potential": 0.89,
+    "local": 0.628957783641161,
+    "unserved": 1,
+    "renewed": 1907,
+    "pathways": 1907,
+    "exchanged": 2.7369040764763046e-28,
+    "opportunity": 273.78292892029344,
+    "realized": 9.996620633980802e-31,
+    "pressure": [
+     0.263257,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_157",
+    "cell": 641,
+    "sole": false,
+    "potential": 0.8897,
+    "local": 0.5794854881266491,
+    "unserved": 1,
+    "renewed": 1757,
+    "pathways": 1757,
+    "exchanged": 0.25066419894074365,
+    "opportunity": 139.21949073565312,
+    "realized": 0.0018004964507211082,
+    "pressure": [
+     0.319441,
+     0.667046,
+     0.409327,
+     0
+    ]
+   },
+   {
+    "zone": "iso_158",
+    "cell": 651,
+    "sole": false,
+    "potential": 0.8839,
+    "local": 0.40897097625329815,
+    "unserved": 2,
+    "renewed": 1240,
+    "pathways": 1240,
+    "exchanged": 1.1638610086001074e-44,
+    "opportunity": 170.81253457306514,
+    "realized": 6.813674485359652e-47,
+    "pressure": [
+     0.501054,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_159",
+    "cell": 659,
+    "sole": false,
+    "potential": 0.874,
+    "local": 0.46866754617414247,
+    "unserved": 1,
+    "renewed": 1421,
+    "pathways": 1421,
+    "exchanged": 1.939986880082989e-81,
+    "opportunity": 111.6362524267297,
+    "realized": 1.7377749950503415e-83,
+    "pressure": [
+     0.439172,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_160",
+    "cell": 7070,
+    "sole": false,
+    "potential": 0.9023,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 1.0671824360049225,
+    "opportunity": 351.3820408922975,
+    "realized": 0.003037100112728942,
+    "pressure": [
+     0,
+     0.989609,
+     0.988542,
+     0
+    ]
+   },
+   {
+    "zone": "iso_161",
+    "cell": 7234,
+    "sole": false,
+    "potential": 0.8895,
+    "local": 0.6005936675461742,
+    "unserved": 1,
+    "renewed": 1821,
+    "pathways": 1821,
+    "exchanged": 1.1608192617720534,
+    "opportunity": 158.50662865644347,
+    "realized": 0.00732347455504893,
+    "pressure": [
+     0.29572,
+     0.6635,
+     0.388869,
+     0
+    ]
+   },
+   {
+    "zone": "iso_162",
+    "cell": 734,
+    "sole": false,
+    "potential": 0.874,
+    "local": 0.47130606860158314,
+    "unserved": 1,
+    "renewed": 1429,
+    "pathways": 1429,
+    "exchanged": 1.3897688137149694e-38,
+    "opportunity": 65.56729287392139,
+    "realized": 2.1196068234620273e-40,
+    "pressure": [
+     0.4364,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_163",
+    "cell": 7492,
+    "sole": false,
+    "potential": 0.8912,
+    "local": 0.600263852242744,
+    "unserved": 1,
+    "renewed": 1820,
+    "pathways": 1820,
+    "exchanged": 0.0009396942891542715,
+    "opportunity": 227.21945411865292,
+    "realized": 0.000004135624270374172,
+    "pressure": [
+     0.296093,
+     0.668122,
+     0.41109,
+     0
+    ]
+   },
+   {
+    "zone": "iso_164",
+    "cell": 7508,
+    "sole": false,
+    "potential": 0.8963,
+    "local": 0.841688654353562,
+    "unserved": 0,
+    "renewed": 2552,
+    "pathways": 2552,
+    "exchanged": 0.6096750585072572,
+    "opportunity": 174.5103602713989,
+    "realized": 0.003493632455741248,
+    "pressure": [
+     0,
+     0.979345,
+     0.409302,
+     0
+    ]
+   },
+   {
+    "zone": "iso_165",
+    "cell": 7743,
+    "sole": false,
+    "potential": 0.8924,
+    "local": 0.7140501319261213,
+    "unserved": 1,
+    "renewed": 2165,
+    "pathways": 2165,
+    "exchanged": 0.0000968181739450936,
+    "opportunity": 227.2202425507473,
+    "realized": 4.2609836543709466e-7,
+    "pressure": [
+     0.160441,
+     0.668123,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_166",
+    "cell": 8278,
+    "sole": false,
+    "potential": 0.9,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 16.805409411576285,
+    "opportunity": 76.68806729996881,
+    "realized": 0.21913982192094075,
+    "pressure": [
+     0,
+     0.411624,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_168",
+    "cell": 8513,
+    "sole": false,
+    "potential": 0.8955,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 9.263834836961575,
+    "opportunity": 85.20030398427902,
+    "realized": 0.10873006789589529,
+    "pressure": [
+     0,
+     0.496292,
+     0.300259,
+     0
+    ]
+   },
+   {
+    "zone": "iso_169",
+    "cell": 857,
+    "sole": false,
+    "potential": 0.8684,
+    "local": 0.48647757255936674,
+    "unserved": 1,
+    "renewed": 1475,
+    "pathways": 1475,
+    "exchanged": 1.1250216785465008e-51,
+    "opportunity": 260.5132834932841,
+    "realized": 4.318481051947983e-54,
+    "pressure": [
+     0.420394,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_170",
+    "cell": 868,
+    "sole": false,
+    "potential": 0.8729,
+    "local": 0.3654353562005277,
+    "unserved": 2,
+    "renewed": 1108,
+    "pathways": 1108,
+    "exchanged": 8.199386216920226e-41,
+    "opportunity": 114.73243855645792,
+    "realized": 7.146528322838222e-43,
+    "pressure": [
+     0.546066,
+     0.668124,
+     0.617092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_171",
+    "cell": 885,
+    "sole": false,
+    "potential": 0.8859,
+    "local": 0.5293535620052771,
+    "unserved": 1,
+    "renewed": 1605,
+    "pathways": 1605,
+    "exchanged": 8.64055788943463e-37,
+    "opportunity": 192.50169976064868,
+    "realized": 4.488561867338347e-39,
+    "pressure": [
+     0.374505,
+     0.668124,
+     0.438858,
+     0
+    ]
+   },
+   {
+    "zone": "iso_172",
+    "cell": 902,
+    "sole": false,
+    "potential": 0.8884,
+    "local": 0.5682717678100264,
+    "unserved": 1,
+    "renewed": 1723,
+    "pathways": 1723,
+    "exchanged": 1.6607593418721307,
+    "opportunity": 98.91973230409914,
+    "realized": 0.01678895912057892,
+    "pressure": [
+     0.331905,
+     0.659145,
+     0.172842,
+     0
+    ]
+   },
+   {
+    "zone": "iso_173",
+    "cell": 9029,
+    "sole": false,
+    "potential": 0.898,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 1.5777156937940342,
+    "opportunity": 181.87778672513113,
+    "realized": 0.008674592550317372,
+    "pressure": [
+     0,
+     0.966197,
+     0.407451,
+     0
+    ]
+   },
+   {
+    "zone": "iso_174",
+    "cell": 9051,
+    "sole": false,
+    "potential": 0.9103,
+    "local": 0.9571240105540897,
+    "unserved": 0,
+    "renewed": 2902,
+    "pathways": 2902,
+    "exchanged": 15.501612878707427,
+    "opportunity": 255.2641044382632,
+    "realized": 0.060727742793372515,
+    "pressure": [
+     0,
+     0.885874,
+     0.87442,
+     0
+    ]
+   },
+   {
+    "zone": "iso_175",
+    "cell": 9386,
+    "sole": true,
+    "potential": 0.9068,
+    "local": 0.5996042216358839,
+    "unserved": 1,
+    "renewed": 1818,
+    "pathways": 1818,
+    "exchanged": 15.456650142209966,
+    "opportunity": 233.3858610605537,
+    "realized": 0.06622787718146997,
+    "pressure": [
+     0.29684,
+     0.831492,
+     0.60957,
+     0
+    ]
+   },
+   {
+    "zone": "iso_176",
+    "cell": 94,
+    "sole": false,
+    "potential": 0.8651,
+    "local": 0.4812005277044855,
+    "unserved": 1,
+    "renewed": 1459,
+    "pathways": 1459,
+    "exchanged": 9.062326643792911e-46,
+    "opportunity": 257.59368011358214,
+    "realized": 3.518070256924398e-48,
+    "pressure": [
+     0.425974,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_177",
+    "cell": 9800,
+    "sole": false,
+    "potential": 0.9048,
+    "local": 0.9986807387862797,
+    "unserved": 0,
+    "renewed": 3028,
+    "pathways": 3028,
+    "exchanged": 8.618409212670572,
+    "opportunity": 155.6451360851176,
+    "realized": 0.055372171784137385,
+    "pressure": [
+     0,
+     0.898398,
+     0.279344,
+     0
+    ]
+   }
+  ],
+  "unchanged": true,
+  "foreignAccepted": true,
+  "foreignIssues": []
+ },
+ {
+  "i": 10,
+  "seed": 1541067307,
+  "proof": "ecfd3a827c7330a1c7f57898906c41cb5bc10e543236c37f8e396b7a403b4f95",
+  "pair": {
+   "i": 401,
+   "j": 657,
+   "steps": 2636,
+   "km": 202.46915354983298,
+   "priceDistance": 0.006534824181686635
+  },
+  "hydrology": "50fca4a8ffba953dbc09367da4ac2126102b5631a02396dadb5d8cb41d510e09",
+  "tiny": {
+   "count": 21,
+   "weak": 12,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "only": {
+   "count": 12,
+   "weak": 4,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "rows": [
+   {
+    "zone": "iso_001",
+    "cell": 1255,
+    "sole": false,
+    "potential": 0.8715,
+    "local": 0.36874051593323215,
+    "unserved": 1,
+    "renewed": 972,
+    "pathways": 972,
+    "exchanged": 1.3558078635120183,
+    "opportunity": 35.589103486694846,
+    "realized": 0.038096151087899516,
+    "pressure": [
+     0.54262,
+     0.451942,
+     0.355803,
+     0
+    ]
+   },
+   {
+    "zone": "iso_008",
+    "cell": 18214,
+    "sole": true,
+    "potential": 0.9074,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 80.71047320059954,
+    "opportunity": 371.93980293565886,
+    "realized": 0.21699875238833066,
+    "pressure": [
+     0,
+     0.703241,
+     0.669757,
+     0
+    ]
+   },
+   {
+    "zone": "iso_009",
+    "cell": 18465,
+    "sole": true,
+    "potential": 0.9057,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 58.76346752336685,
+    "opportunity": 476.25250275622426,
+    "realized": 0.12338720990080687,
+    "pressure": [
+     0,
+     0.810021,
+     0.78823,
+     0
+    ]
+   },
+   {
+    "zone": "iso_011",
+    "cell": 19830,
+    "sole": true,
+    "potential": 0.9068,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 3.0039617095910467,
+    "opportunity": 824.181907611935,
+    "realized": 0.0036447799713233433,
+    "pressure": [
+     0,
+     0.988242,
+     0.986681,
+     0
+    ]
+   },
+   {
+    "zone": "iso_013",
+    "cell": 21863,
+    "sole": true,
+    "potential": 0.9006,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 4.1723483170351716e-15,
+    "opportunity": 1593.6823014216977,
+    "realized": 2.6180552506061516e-18,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_014",
+    "cell": 22557,
+    "sole": true,
+    "potential": 0.9077,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 6.4568059536082965,
+    "opportunity": 400.32132879803106,
+    "realized": 0.01612905805692373,
+    "pressure": [
+     0,
+     0.966429,
+     0.962526,
+     0
+    ]
+   },
+   {
+    "zone": "iso_015",
+    "cell": 22970,
+    "sole": true,
+    "potential": 0.9047,
+    "local": 0.65402124430956,
+    "unserved": 1,
+    "renewed": 1724,
+    "pathways": 1724,
+    "exchanged": 0.40149545823519434,
+    "opportunity": 420.5371480412559,
+    "realized": 0.000954720552287111,
+    "pressure": [
+     0.233924,
+     0.996821,
+     0.996465,
+     0
+    ]
+   },
+   {
+    "zone": "iso_016",
+    "cell": 23031,
+    "sole": true,
+    "potential": 0.9079,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 23.950945775655104,
+    "opportunity": 345.2213705654207,
+    "realized": 0.06937851424558987,
+    "pressure": [
+     0,
+     0.881476,
+     0.865626,
+     0
+    ]
+   },
+   {
+    "zone": "iso_017",
+    "cell": 23343,
+    "sole": true,
+    "potential": 0.9055,
+    "local": 0.6581942336874052,
+    "unserved": 1,
+    "renewed": 1735,
+    "pathways": 1735,
+    "exchanged": 3.823938995017577,
+    "opportunity": 227.8538814962389,
+    "realized": 0.016782417617409326,
+    "pressure": [
+     0.228974,
+     0.957455,
+     0.653288,
+     0
+    ]
+   },
+   {
+    "zone": "iso_019",
+    "cell": 25391,
+    "sole": false,
+    "potential": 0.8906,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 2.5818660234926805e-25,
+    "opportunity": 491.0510473329923,
+    "realized": 5.257836303405461e-28,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_020",
+    "cell": 25623,
+    "sole": true,
+    "potential": 0.905,
+    "local": 0.5690440060698028,
+    "unserved": 1,
+    "renewed": 1500,
+    "pathways": 1500,
+    "exchanged": 0.2774131524293898,
+    "opportunity": 399.85209124979576,
+    "realized": 0.0006937894248903256,
+    "pressure": [
+     0.33105,
+     0.997291,
+     0.996969,
+     0
+    ]
+   },
+   {
+    "zone": "iso_021",
+    "cell": 25889,
+    "sole": true,
+    "potential": 0.8953,
+    "local": 0.9901365705614568,
+    "unserved": 0,
+    "renewed": 2610,
+    "pathways": 2610,
+    "exchanged": 2.1826026180151356e-11,
+    "opportunity": 542.7217445430005,
+    "realized": 4.021586825958114e-14,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_022",
+    "cell": 25911,
+    "sole": false,
+    "potential": 0.8836,
+    "local": 0.6115326251896813,
+    "unserved": 1,
+    "renewed": 1612,
+    "pathways": 1612,
+    "exchanged": 5.485953148991643e-51,
+    "opportunity": 507.20203169921126,
+    "realized": 1.0816110358652913e-53,
+    "pressure": [
+     0.283285,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_023",
+    "cell": 26159,
+    "sole": false,
+    "potential": 0.8826,
+    "local": 0.6236722306525038,
+    "unserved": 1,
+    "renewed": 1644,
+    "pathways": 1644,
+    "exchanged": 1.228665084731508e-7,
+    "opportunity": 577.0739998621068,
+    "realized": 2.1291291671867049e-10,
+    "pressure": [
+     0.269362,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_025",
+    "cell": 26421,
+    "sole": false,
+    "potential": 0.8766,
+    "local": 0.5735963581183612,
+    "unserved": 1,
+    "renewed": 1512,
+    "pathways": 1512,
+    "exchanged": 8.303389582339077e-29,
+    "opportunity": 548.2751668418217,
+    "realized": 1.5144566240649413e-31,
+    "pressure": [
+     0.325998,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_029",
+    "cell": 3028,
+    "sole": false,
+    "potential": 0.8782,
+    "local": 0.20182094081942337,
+    "unserved": 2,
+    "renewed": 532,
+    "pathways": 532,
+    "exchanged": 1.8776359869832868,
+    "opportunity": 29.582775831057223,
+    "realized": 0.06347058158795453,
+    "pressure": [
+     0.724321,
+     0.64728,
+     0.189274,
+     0
+    ]
+   },
+   {
+    "zone": "iso_031",
+    "cell": 31450,
+    "sole": false,
+    "potential": 0.8775,
+    "local": 0.40705614567526555,
+    "unserved": 1,
+    "renewed": 1073,
+    "pathways": 1073,
+    "exchanged": 1.3933737225201936e-39,
+    "opportunity": 110.42511357549506,
+    "realized": 1.2618268411991052e-41,
+    "pressure": [
+     0.503017,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_034",
+    "cell": 4133,
+    "sole": false,
+    "potential": 0.8816,
+    "local": 0.4802731411229135,
+    "unserved": 1,
+    "renewed": 1266,
+    "pathways": 1266,
+    "exchanged": 1.5378053177055773,
+    "opportunity": 75.53632722349661,
+    "realized": 0.020358486760357362,
+    "pressure": [
+     0.426954,
+     0.659568,
+     0.363522,
+     0
+    ]
+   },
+   {
+    "zone": "iso_035",
+    "cell": 4886,
+    "sole": true,
+    "potential": 0.8936,
+    "local": 0.9984825493171472,
+    "unserved": 0,
+    "renewed": 2632,
+    "pathways": 2632,
+    "exchanged": 1.0729390501988936e-32,
+    "opportunity": 472.6272056849274,
+    "realized": 2.2701593079983605e-35,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_036",
+    "cell": 5344,
+    "sole": true,
+    "potential": 0.8891,
+    "local": 0.5588012139605463,
+    "unserved": 1,
+    "renewed": 1473,
+    "pathways": 1473,
+    "exchanged": 1.4878254258941303e-45,
+    "opportunity": 302.16368362734977,
+    "realized": 4.923905507218481e-48,
+    "pressure": [
+     0.342363,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_037",
+    "cell": 6357,
+    "sole": false,
+    "potential": 0.888,
+    "local": 0.6509863429438544,
+    "unserved": 1,
+    "renewed": 1716,
+    "pathways": 1716,
+    "exchanged": 1.3434767392083427e-45,
+    "opportunity": 400.08086924502396,
+    "realized": 3.3580129480911246e-48,
+    "pressure": [
+     0.237512,
+     0.668124,
+     0.661746,
+     0
+    ]
+   }
+  ],
+  "unchanged": true,
+  "foreignAccepted": true,
+  "foreignIssues": []
+ },
+ {
+  "i": 11,
+  "seed": 2027109451,
+  "proof": "3a4e25f234619a58b8a2b43027e20ca5210e52d087d6c441632fba8da36952ec",
+  "pair": {
+   "i": 23,
+   "j": 232,
+   "steps": 2792,
+   "km": 198.32404749244552,
+   "priceDistance": 0.00635644890092102
+  },
+  "hydrology": "4873624c37389c90f7f8e632fe2ed48f573c655204c03629985165b9497377ed",
+  "tiny": {
+   "count": 89,
+   "weak": 61,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "only": {
+   "count": 0,
+   "weak": 0,
+   "none": 0,
+   "noExchange": 0,
+   "noOpportunity": 0,
+   "noRenewal": 0,
+   "noReach": 0,
+   "missing": 0
+  },
+  "rows": [
+   {
+    "zone": "iso_003",
+    "cell": 13375,
+    "sole": false,
+    "potential": 0.9055,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 8.171675313012102,
+    "opportunity": 795.1596489358152,
+    "realized": 0.010276773128450982,
+    "pressure": [
+     0,
+     0.973094,
+     0.970286,
+     0
+    ]
+   },
+   {
+    "zone": "iso_006",
+    "cell": 15059,
+    "sole": false,
+    "potential": 0.9039,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 2.0525207548842723,
+    "opportunity": 1145.4470385640998,
+    "realized": 0.0017918949421330337,
+    "pressure": [
+     0,
+     0.99329,
+     0.99258,
+     0
+    ]
+   },
+   {
+    "zone": "iso_009",
+    "cell": 16000,
+    "sole": false,
+    "potential": 0.9054,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 46.986131987108884,
+    "opportunity": 541.0033081001947,
+    "realized": 0.08684999016384384,
+    "pressure": [
+     0,
+     0.856044,
+     0.835937,
+     0
+    ]
+   },
+   {
+    "zone": "iso_010",
+    "cell": 16516,
+    "sole": false,
+    "potential": 0.9052,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 43.5729390986271,
+    "opportunity": 584.0691496843423,
+    "realized": 0.07460236364508538,
+    "pressure": [
+     0,
+     0.872333,
+     0.855383,
+     0
+    ]
+   },
+   {
+    "zone": "iso_012",
+    "cell": 17030,
+    "sole": false,
+    "potential": 0.9042,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 35.99424866851331,
+    "opportunity": 670.4590177709065,
+    "realized": 0.053685978880833575,
+    "pressure": [
+     0,
+     0.901555,
+     0.88877,
+     0
+    ]
+   },
+   {
+    "zone": "iso_013",
+    "cell": 17036,
+    "sole": false,
+    "potential": 0.9057,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 52.675485165746316,
+    "opportunity": 489.5670990525486,
+    "realized": 0.10759604815701125,
+    "pressure": [
+     0,
+     0.829501,
+     0.808563,
+     0
+    ]
+   },
+   {
+    "zone": "iso_014",
+    "cell": 17279,
+    "sole": false,
+    "potential": 0.9045,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 41.369855605349656,
+    "opportunity": 619.2777472616385,
+    "realized": 0.06680339441919478,
+    "pressure": [
+     0,
+     0.882998,
+     0.866656,
+     0
+    ]
+   },
+   {
+    "zone": "iso_015",
+    "cell": 17284,
+    "sole": false,
+    "potential": 0.9064,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 59.54380068021322,
+    "opportunity": 430.41273724879073,
+    "realized": 0.13834116773778285,
+    "pressure": [
+     0,
+     0.792052,
+     0.764443,
+     0
+    ]
+   },
+   {
+    "zone": "iso_016",
+    "cell": 17530,
+    "sole": false,
+    "potential": 0.9113,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 123.75404285554515,
+    "opportunity": 123.75404285554515,
+    "realized": 1,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_017",
+    "cell": 17534,
+    "sole": false,
+    "potential": 0.913,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 22.69377051641749,
+    "opportunity": 22.69377051641749,
+    "realized": 1,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_018",
+    "cell": 17544,
+    "sole": false,
+    "potential": 0.9035,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 37.01772880326127,
+    "opportunity": 673.0583728292052,
+    "realized": 0.05499928430821983,
+    "pressure": [
+     0,
+     0.899657,
+     0.886887,
+     0
+    ]
+   },
+   {
+    "zone": "iso_019",
+    "cell": 17690,
+    "sole": false,
+    "potential": 0.9039,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 1.0782346510601595,
+    "opportunity": 1226.8076596714727,
+    "realized": 0.0008788946193479916,
+    "pressure": [
+     0,
+     0.996178,
+     0.995748,
+     0
+    ]
+   },
+   {
+    "zone": "iso_021",
+    "cell": 18044,
+    "sole": false,
+    "potential": 0.9065,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 50.09129758801653,
+    "opportunity": 494.28898890453775,
+    "realized": 0.10134010409382331,
+    "pressure": [
+     0,
+     0.837381,
+     0.815534,
+     0
+    ]
+   },
+   {
+    "zone": "iso_022",
+    "cell": 18144,
+    "sole": false,
+    "potential": 0.9094,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 49.536551287730546,
+    "opportunity": 389.645726026798,
+    "realized": 0.1271322844801938,
+    "pressure": [
+     0,
+     0.80548,
+     0.78409,
+     0
+    ]
+   },
+   {
+    "zone": "iso_023",
+    "cell": 18263,
+    "sole": false,
+    "potential": 0.8999,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 0.10928342178945795,
+    "opportunity": 1727.9266078892192,
+    "realized": 0.00006324540712001371,
+    "pressure": [
+     0,
+     0.999522,
+     0.999471,
+     0
+    ]
+   },
+   {
+    "zone": "iso_024",
+    "cell": 18301,
+    "sole": false,
+    "potential": 0.9037,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 9.493790975677157,
+    "opportunity": 833.2454504881093,
+    "realized": 0.011393750749092914,
+    "pressure": [
+     0,
+     0.971069,
+     0.967134,
+     0
+    ]
+   },
+   {
+    "zone": "iso_025",
+    "cell": 18334,
+    "sole": false,
+    "potential": 0.9161,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 3.124436020224972,
+    "opportunity": 3.124436020224972,
+    "realized": 1,
+    "pressure": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_027",
+    "cell": 18556,
+    "sole": false,
+    "potential": 0.9072,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 11.54972612165683,
+    "opportunity": 677.849629085489,
+    "realized": 0.01703877324125555,
+    "pressure": [
+     0,
+     0.960241,
+     0.954899,
+     0
+    ]
+   },
+   {
+    "zone": "iso_029",
+    "cell": 18654,
+    "sole": false,
+    "potential": 0.9096,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 62.8090739352053,
+    "opportunity": 340.5096855866692,
+    "realized": 0.18445605688716493,
+    "pressure": [
+     0,
+     0.738989,
+     0.710504,
+     0
+    ]
+   },
+   {
+    "zone": "iso_033",
+    "cell": 21652,
+    "sole": false,
+    "potential": 0.9082,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 1.1104503149029057,
+    "opportunity": 765.3546624026114,
+    "realized": 0.001450896387587116,
+    "pressure": [
+     0,
+     0.994324,
+     0.993665,
+     0
+    ]
+   },
+   {
+    "zone": "iso_034",
+    "cell": 22173,
+    "sole": false,
+    "potential": 0.9074,
+    "local": 0.8406160458452722,
+    "unserved": 0,
+    "renewed": 2347,
+    "pathways": 2347,
+    "exchanged": 0.10480442806932164,
+    "opportunity": 1062.3208056265878,
+    "realized": 0.00009865610041168771,
+    "pressure": [
+     0,
+     0.999337,
+     0.999264,
+     0
+    ]
+   },
+   {
+    "zone": "iso_038",
+    "cell": 24124,
+    "sole": false,
+    "potential": 0.8892,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 7.103902704714515e-8,
+    "opportunity": 733.5649529035229,
+    "realized": 9.684081384472586e-11,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_039",
+    "cell": 24235,
+    "sole": false,
+    "potential": 0.9004,
+    "local": 0.6783667621776505,
+    "unserved": 1,
+    "renewed": 1894,
+    "pathways": 1894,
+    "exchanged": 4.491872964092367,
+    "opportunity": 241.23157689649656,
+    "realized": 0.018620584510043895,
+    "pressure": [
+     0.204744,
+     0.941669,
+     0.649883,
+     0
+    ]
+   },
+   {
+    "zone": "iso_040",
+    "cell": 24384,
+    "sole": false,
+    "potential": 0.8924,
+    "local": 0.7002148997134671,
+    "unserved": 1,
+    "renewed": 1955,
+    "pathways": 1955,
+    "exchanged": 0.0000016824211644193926,
+    "opportunity": 460.04150927881665,
+    "realized": 3.6571073055056215e-9,
+    "pressure": [
+     0.177865,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_041",
+    "cell": 24638,
+    "sole": false,
+    "potential": 0.893,
+    "local": 0.6511461318051576,
+    "unserved": 1,
+    "renewed": 1818,
+    "pathways": 1818,
+    "exchanged": 2.970914980735799e-8,
+    "opportunity": 259.84077561900926,
+    "realized": 1.1433598031942045e-10,
+    "pressure": [
+     0.237324,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_042",
+    "cell": 24841,
+    "sole": false,
+    "potential": 0.9057,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 0.4622895355274447,
+    "opportunity": 635.52751904313,
+    "realized": 0.0007274107283717346,
+    "pressure": [
+     0,
+     0.997132,
+     0.996771,
+     0
+    ]
+   },
+   {
+    "zone": "iso_043",
+    "cell": 24885,
+    "sole": false,
+    "potential": 0.8936,
+    "local": 0.4899713467048711,
+    "unserved": 1,
+    "renewed": 1368,
+    "pathways": 1368,
+    "exchanged": 1.8868554841235604e-36,
+    "opportunity": 202.3638474501916,
+    "realized": 9.32407397812486e-39,
+    "pressure": [
+     0.416692,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_044",
+    "cell": 24892,
+    "sole": false,
+    "potential": 0.8925,
+    "local": 0.4040114613180516,
+    "unserved": 2,
+    "renewed": 1128,
+    "pathways": 1128,
+    "exchanged": 0.0021997956568185237,
+    "opportunity": 161.61446743286555,
+    "realized": 0.000013611378311365076,
+    "pressure": [
+     0.506142,
+     0.668116,
+     0.411085,
+     0
+    ]
+   },
+   {
+    "zone": "iso_045",
+    "cell": 24978,
+    "sole": false,
+    "potential": 0.9066,
+    "local": 0.7424785100286533,
+    "unserved": 1,
+    "renewed": 2073,
+    "pathways": 2073,
+    "exchanged": 0.43234639218283705,
+    "opportunity": 373.64752141837084,
+    "realized": 0.0011570969092519188,
+    "pressure": [
+     0.123409,
+     0.995856,
+     0.995371,
+     0
+    ]
+   },
+   {
+    "zone": "iso_046",
+    "cell": 25152,
+    "sole": false,
+    "potential": 0.8905,
+    "local": 0.629297994269341,
+    "unserved": 1,
+    "renewed": 1757,
+    "pathways": 1757,
+    "exchanged": 1.1487066066042102,
+    "opportunity": 167.1623838190804,
+    "realized": 0.006871800822411421,
+    "pressure": [
+     0.262863,
+     0.66331,
+     0.374718,
+     0
+    ]
+   },
+   {
+    "zone": "iso_047",
+    "cell": 25322,
+    "sole": false,
+    "potential": 0.9,
+    "local": 0.9842406876790831,
+    "unserved": 0,
+    "renewed": 2748,
+    "pathways": 2748,
+    "exchanged": 5.552717472430808e-10,
+    "opportunity": 1041.4812799068195,
+    "realized": 5.331557637721155e-13,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_048",
+    "cell": 25658,
+    "sole": false,
+    "potential": 0.8871,
+    "local": 0.44305157593123207,
+    "unserved": 1,
+    "renewed": 1237,
+    "pathways": 1237,
+    "exchanged": 1.7310453250066856e-33,
+    "opportunity": 369.99872311383825,
+    "realized": 4.678517024163057e-36,
+    "pressure": [
+     0.465917,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_049",
+    "cell": 25660,
+    "sole": false,
+    "potential": 0.8873,
+    "local": 0.43302292263610315,
+    "unserved": 2,
+    "renewed": 1209,
+    "pathways": 1209,
+    "exchanged": 2.7047322647923098e-43,
+    "opportunity": 323.9745519775993,
+    "realized": 8.348594814877079e-46,
+    "pressure": [
+     0.476307,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_050",
+    "cell": 25739,
+    "sole": false,
+    "potential": 0.9049,
+    "local": 0.7317335243553008,
+    "unserved": 1,
+    "renewed": 2043,
+    "pathways": 2043,
+    "exchanged": 0.16979370004810737,
+    "opportunity": 598.7288020685049,
+    "realized": 0.0002835903324869279,
+    "pressure": [
+     0.137626,
+     0.998673,
+     0.998509,
+     0
+    ]
+   },
+   {
+    "zone": "iso_051",
+    "cell": 25868,
+    "sole": false,
+    "potential": 0.9045,
+    "local": 0.9974928366762178,
+    "unserved": 0,
+    "renewed": 2785,
+    "pathways": 2785,
+    "exchanged": 0.3466416353960432,
+    "opportunity": 486.0162464625024,
+    "realized": 0.0007132305512811446,
+    "pressure": [
+     0,
+     0.997126,
+     0.996775,
+     0
+    ]
+   },
+   {
+    "zone": "iso_052",
+    "cell": 25906,
+    "sole": false,
+    "potential": 0.887,
+    "local": 0.4903295128939828,
+    "unserved": 1,
+    "renewed": 1369,
+    "pathways": 1369,
+    "exchanged": 1.9426487308098676e-52,
+    "opportunity": 400.89676308841933,
+    "realized": 4.84575808456056e-55,
+    "pressure": [
+     0.416312,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_054",
+    "cell": 26137,
+    "sole": false,
+    "potential": 0.9024,
+    "local": 0.7947707736389685,
+    "unserved": 0,
+    "renewed": 2219,
+    "pathways": 2219,
+    "exchanged": 3.7457289205649498,
+    "opportunity": 243.91221655955954,
+    "realized": 0.015356872949618338,
+    "pressure": [
+     0.048065,
+     0.954721,
+     0.652167,
+     0
+    ]
+   },
+   {
+    "zone": "iso_055",
+    "cell": 26148,
+    "sole": false,
+    "potential": 0.8926,
+    "local": 0.5641117478510028,
+    "unserved": 1,
+    "renewed": 1575,
+    "pathways": 1575,
+    "exchanged": 5.12010245377916e-21,
+    "opportunity": 485.21166089779746,
+    "realized": 1.0552307098937658e-23,
+    "pressure": [
+     0.336507,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_056",
+    "cell": 26171,
+    "sole": false,
+    "potential": 0.8821,
+    "local": 0.4043696275071633,
+    "unserved": 2,
+    "renewed": 1129,
+    "pathways": 1129,
+    "exchanged": 3.4080329563289796e-26,
+    "opportunity": 304.6401244894743,
+    "realized": 1.1187078399604354e-28,
+    "pressure": [
+     0.505774,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_057",
+    "cell": 26174,
+    "sole": false,
+    "potential": 0.883,
+    "local": 0.39935530085959886,
+    "unserved": 2,
+    "renewed": 1115,
+    "pathways": 1115,
+    "exchanged": 1.8010786014555906e-41,
+    "opportunity": 245.25036344351167,
+    "realized": 7.343836625426375e-44,
+    "pressure": [
+     0.510927,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_059",
+    "cell": 26681,
+    "sole": false,
+    "potential": 0.8785,
+    "local": 0.38896848137535817,
+    "unserved": 2,
+    "renewed": 1086,
+    "pathways": 1086,
+    "exchanged": 0.00026498849811325726,
+    "opportunity": 266.41281949356073,
+    "realized": 9.94653705542357e-7,
+    "pressure": [
+     0.521635,
+     0.668123,
+     0.661744,
+     0
+    ]
+   },
+   {
+    "zone": "iso_060",
+    "cell": 26685,
+    "sole": false,
+    "potential": 0.8779,
+    "local": 0.3875358166189112,
+    "unserved": 2,
+    "renewed": 1082,
+    "pathways": 1082,
+    "exchanged": 3.1454123090201714e-24,
+    "opportunity": 248.36036374868323,
+    "realized": 1.2664711315220274e-26,
+    "pressure": [
+     0.523115,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_062",
+    "cell": 26938,
+    "sole": false,
+    "potential": 0.8774,
+    "local": 0.38108882521489973,
+    "unserved": 2,
+    "renewed": 1064,
+    "pathways": 1064,
+    "exchanged": 0.003820647922847299,
+    "opportunity": 217.0664134948127,
+    "realized": 0.000017601285529779124,
+    "pressure": [
+     0.529788,
+     0.668094,
+     0.661711,
+     0
+    ]
+   },
+   {
+    "zone": "iso_063",
+    "cell": 26949,
+    "sole": false,
+    "potential": 0.8759,
+    "local": 0.4262177650429799,
+    "unserved": 1,
+    "renewed": 1190,
+    "pathways": 1190,
+    "exchanged": 7.199457979239125e-60,
+    "opportunity": 158.4512828612033,
+    "realized": 4.543641332046234e-62,
+    "pressure": [
+     0.483333,
+     0.668124,
+     0.507716,
+     0
+    ]
+   },
+   {
+    "zone": "iso_064",
+    "cell": 27163,
+    "sole": false,
+    "potential": 0.8946,
+    "local": 0.998567335243553,
+    "unserved": 0,
+    "renewed": 2788,
+    "pathways": 2788,
+    "exchanged": 7.932150641750224e-20,
+    "opportunity": 490.7685579941651,
+    "realized": 1.6162711552202845e-22,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   },
+   {
+    "zone": "iso_065",
+    "cell": 27169,
+    "sole": false,
+    "potential": 0.8847,
+    "local": 0.6744269340974212,
+    "unserved": 1,
+    "renewed": 1883,
+    "pathways": 1883,
+    "exchanged": 3.9953703210343305e-51,
+    "opportunity": 652.8179595807434,
+    "realized": 6.12019057135049e-54,
+    "pressure": [
+     0.209517,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_066",
+    "cell": 27185,
+    "sole": false,
+    "potential": 0.8737,
+    "local": 0.29584527220630374,
+    "unserved": 2,
+    "renewed": 826,
+    "pathways": 826,
+    "exchanged": 6.843904318197387e-29,
+    "opportunity": 272.4191230725001,
+    "realized": 2.5122701523328772e-31,
+    "pressure": [
+     0.619876,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_068",
+    "cell": 27426,
+    "sole": false,
+    "potential": 0.8815,
+    "local": 0.6314469914040115,
+    "unserved": 1,
+    "renewed": 1763,
+    "pathways": 1763,
+    "exchanged": 7.620566866930026e-61,
+    "opportunity": 634.8120794563525,
+    "realized": 1.2004445273719764e-63,
+    "pressure": [
+     0.260373,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_070",
+    "cell": 27457,
+    "sole": false,
+    "potential": 0.8716,
+    "local": 0.4258595988538682,
+    "unserved": 1,
+    "renewed": 1189,
+    "pathways": 1189,
+    "exchanged": 3.392212365703761e-27,
+    "opportunity": 173.80402826222678,
+    "realized": 1.95174553755783e-29,
+    "pressure": [
+     0.483703,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_071",
+    "cell": 27677,
+    "sole": false,
+    "potential": 0.8811,
+    "local": 0.6844555873925502,
+    "unserved": 1,
+    "renewed": 1911,
+    "pathways": 1911,
+    "exchanged": 7.942678536125845e-33,
+    "opportunity": 798.7998784465432,
+    "realized": 9.943264577821766e-36,
+    "pressure": [
+     0.197324,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_072",
+    "cell": 27932,
+    "sole": false,
+    "potential": 0.8794,
+    "local": 0.6593839541547278,
+    "unserved": 1,
+    "renewed": 1841,
+    "pathways": 1841,
+    "exchanged": 1.0625599461881146e-22,
+    "opportunity": 800.263587255698,
+    "realized": 1.3277624561575964e-25,
+    "pressure": [
+     0.227559,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_073",
+    "cell": 27944,
+    "sole": false,
+    "potential": 0.8738,
+    "local": 0.5505014326647565,
+    "unserved": 1,
+    "renewed": 1537,
+    "pathways": 1537,
+    "exchanged": 1.8502871837980437e-57,
+    "opportunity": 448.5310277553398,
+    "realized": 4.125215579973923e-60,
+    "pressure": [
+     0.351479,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_074",
+    "cell": 27971,
+    "sole": false,
+    "potential": 0.8715,
+    "local": 0.44340974212034384,
+    "unserved": 1,
+    "renewed": 1238,
+    "pathways": 1238,
+    "exchanged": 1.5501003249554919,
+    "opportunity": 8.82711120501492,
+    "realized": 0.17560675162615355,
+    "pressure": [
+     0.465545,
+     0.379114,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_075",
+    "cell": 28194,
+    "sole": false,
+    "potential": 0.8724,
+    "local": 0.5490687679083095,
+    "unserved": 1,
+    "renewed": 1533,
+    "pathways": 1533,
+    "exchanged": 3.8820027955542146e-44,
+    "opportunity": 432.21804375009475,
+    "realized": 8.981584299147768e-47,
+    "pressure": [
+     0.353048,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_076",
+    "cell": 28207,
+    "sole": false,
+    "potential": 0.87,
+    "local": 0.31697707736389685,
+    "unserved": 2,
+    "renewed": 885,
+    "pathways": 885,
+    "exchanged": 8.383994261155868e-11,
+    "opportunity": 196.8825247511769,
+    "realized": 4.2583740084355817e-13,
+    "pressure": [
+     0.597195,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_077",
+    "cell": 28210,
+    "sole": false,
+    "potential": 0.871,
+    "local": 0.29441260744985676,
+    "unserved": 2,
+    "renewed": 822,
+    "pathways": 822,
+    "exchanged": 2.274363491996544e-11,
+    "opportunity": 126.49360363484271,
+    "realized": 1.7980067186338502e-13,
+    "pressure": [
+     0.621422,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_078",
+    "cell": 28223,
+    "sole": false,
+    "potential": 0.8766,
+    "local": 0.3613896848137536,
+    "unserved": 2,
+    "renewed": 1009,
+    "pathways": 1009,
+    "exchanged": 0.000025269794287632897,
+    "opportunity": 125.3444335324622,
+    "realized": 2.016028440631823e-7,
+    "pressure": [
+     0.550291,
+     0.668124,
+     0.661745,
+     0
+    ]
+   },
+   {
+    "zone": "iso_079",
+    "cell": 28226,
+    "sole": false,
+    "potential": 0.8742,
+    "local": 0.36031518624641834,
+    "unserved": 2,
+    "renewed": 1006,
+    "pathways": 1006,
+    "exchanged": 0.060575977860712116,
+    "opportunity": 97.88832269989385,
+    "realized": 0.0006188274166922446,
+    "pressure": [
+     0.551415,
+     0.666369,
+     0.512006,
+     0
+    ]
+   },
+   {
+    "zone": "iso_080",
+    "cell": 28472,
+    "sole": false,
+    "potential": 0.8774,
+    "local": 0.3578080229226361,
+    "unserved": 2,
+    "renewed": 999,
+    "pathways": 999,
+    "exchanged": 2.4419292076347557e-57,
+    "opportunity": 119.08384055882394,
+    "realized": 2.050596618462699e-59,
+    "pressure": [
+     0.554038,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_081",
+    "cell": 28477,
+    "sole": false,
+    "potential": 0.8764,
+    "local": 0.36103151862464183,
+    "unserved": 2,
+    "renewed": 1008,
+    "pathways": 1008,
+    "exchanged": 1.112118446044006e-7,
+    "opportunity": 158.5548513806802,
+    "realized": 7.014092828820985e-10,
+    "pressure": [
+     0.550666,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_083",
+    "cell": 28748,
+    "sole": false,
+    "potential": 0.8752,
+    "local": 0.4799426934097421,
+    "unserved": 1,
+    "renewed": 1340,
+    "pathways": 1340,
+    "exchanged": 5.464477493899831e-10,
+    "opportunity": 165.77669278680028,
+    "realized": 3.296288158509416e-12,
+    "pressure": [
+     0.427302,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_084",
+    "cell": 29006,
+    "sole": false,
+    "potential": 0.8742,
+    "local": 0.48459885386819485,
+    "unserved": 1,
+    "renewed": 1353,
+    "pathways": 1353,
+    "exchanged": 2.3487218034195447e-14,
+    "opportunity": 208.92162727209228,
+    "realized": 1.1242119038067086e-16,
+    "pressure": [
+     0.422382,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_085",
+    "cell": 29216,
+    "sole": false,
+    "potential": 0.8683,
+    "local": 0.5218481375358166,
+    "unserved": 1,
+    "renewed": 1457,
+    "pathways": 1457,
+    "exchanged": 1.2638074876529735e-32,
+    "opportunity": 395.3102451200535,
+    "realized": 3.1970016038141443e-35,
+    "pressure": [
+     0.382612,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_086",
+    "cell": 29229,
+    "sole": false,
+    "potential": 0.8783,
+    "local": 0.2335243553008596,
+    "unserved": 2,
+    "renewed": 652,
+    "pathways": 652,
+    "exchanged": 5.955034902004879e-8,
+    "opportunity": 61.408395482384584,
+    "realized": 9.697427941612839e-10,
+    "pressure": [
+     0.688376,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_087",
+    "cell": 29232,
+    "sole": false,
+    "potential": 0.8784,
+    "local": 0.17191977077363896,
+    "unserved": 2,
+    "renewed": 480,
+    "pathways": 480,
+    "exchanged": 1.4665242471062305,
+    "opportunity": 8.645266281923544,
+    "realized": 0.1696332072700407,
+    "pressure": [
+     0.759062,
+     0.61195,
+     0.123737,
+     0
+    ]
+   },
+   {
+    "zone": "iso_088",
+    "cell": 29261,
+    "sole": false,
+    "potential": 0.8683,
+    "local": 0.4810171919770774,
+    "unserved": 1,
+    "renewed": 1343,
+    "pathways": 1343,
+    "exchanged": 3.70362030684826e-30,
+    "opportunity": 249.77016250347148,
+    "realized": 1.482811345329042e-32,
+    "pressure": [
+     0.426168,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_089",
+    "cell": 29451,
+    "sole": false,
+    "potential": 0.893,
+    "local": 0.6325214899713467,
+    "unserved": 1,
+    "renewed": 1766,
+    "pathways": 1766,
+    "exchanged": 0.0472887415593234,
+    "opportunity": 304.6949537214873,
+    "realized": 0.00015520027811996077,
+    "pressure": [
+     0.259126,
+     0.998621,
+     0.85364,
+     0
+    ]
+   },
+   {
+    "zone": "iso_090",
+    "cell": 29476,
+    "sole": false,
+    "potential": 0.8665,
+    "local": 0.49606017191977075,
+    "unserved": 1,
+    "renewed": 1385,
+    "pathways": 1385,
+    "exchanged": 9.62798251365663e-26,
+    "opportunity": 285.8085895378637,
+    "realized": 3.3686820012038586e-28,
+    "pressure": [
+     0.410225,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_091",
+    "cell": 29491,
+    "sole": false,
+    "potential": 0.8743,
+    "local": 0.3545845272206304,
+    "unserved": 2,
+    "renewed": 990,
+    "pathways": 990,
+    "exchanged": 1.8393036585418734e-11,
+    "opportunity": 157.0126609028386,
+    "realized": 1.1714365249055026e-13,
+    "pressure": [
+     0.557416,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_092",
+    "cell": 29494,
+    "sole": false,
+    "potential": 0.8737,
+    "local": 0.3553008595988539,
+    "unserved": 2,
+    "renewed": 992,
+    "pathways": 992,
+    "exchanged": 6.233681764199233e-26,
+    "opportunity": 169.55396896066753,
+    "realized": 3.6765177497232743e-28,
+    "pressure": [
+     0.556665,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_093",
+    "cell": 29498,
+    "sole": false,
+    "potential": 0.8736,
+    "local": 0.34777936962750716,
+    "unserved": 2,
+    "renewed": 971,
+    "pathways": 971,
+    "exchanged": 3.477700593542754e-26,
+    "opportunity": 95.57216658288573,
+    "realized": 3.6388215501284993e-28,
+    "pressure": [
+     0.564562,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_095",
+    "cell": 29775,
+    "sole": false,
+    "potential": 0.8695,
+    "local": 0.4871060171919771,
+    "unserved": 1,
+    "renewed": 1360,
+    "pathways": 1360,
+    "exchanged": 2.488697100924799e-39,
+    "opportunity": 352.2988839883283,
+    "realized": 7.064164021045407e-42,
+    "pressure": [
+     0.419729,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_097",
+    "cell": 29992,
+    "sole": false,
+    "potential": 0.8765,
+    "local": 0.3674785100286533,
+    "unserved": 2,
+    "renewed": 1026,
+    "pathways": 1026,
+    "exchanged": 3.3475580622443934e-34,
+    "opportunity": 127.97898858648159,
+    "realized": 2.615709109141995e-36,
+    "pressure": [
+     0.543935,
+     0.668124,
+     0.657175,
+     0
+    ]
+   },
+   {
+    "zone": "iso_098",
+    "cell": 30018,
+    "sole": false,
+    "potential": 0.8735,
+    "local": 0.37320916905444124,
+    "unserved": 1,
+    "renewed": 1042,
+    "pathways": 1042,
+    "exchanged": 0.000018387172070521997,
+    "opportunity": 157.36656994343963,
+    "realized": 1.1684293606406162e-7,
+    "pressure": [
+     0.537969,
+     0.668124,
+     0.661745,
+     0
+    ]
+   },
+   {
+    "zone": "iso_099",
+    "cell": 30029,
+    "sole": false,
+    "potential": 0.8682,
+    "local": 0.48603151862464183,
+    "unserved": 1,
+    "renewed": 1357,
+    "pathways": 1357,
+    "exchanged": 5.709237218040065e-25,
+    "opportunity": 319.7888075899152,
+    "realized": 1.7853148961239977e-27,
+    "pressure": [
+     0.420866,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_100",
+    "cell": 30260,
+    "sole": false,
+    "potential": 0.8743,
+    "local": 0.2607449856733524,
+    "unserved": 2,
+    "renewed": 728,
+    "pathways": 728,
+    "exchanged": 6.363932892133041e-53,
+    "opportunity": 142.6160636010711,
+    "realized": 4.46228337218336e-55,
+    "pressure": [
+     0.658136,
+     0.668124,
+     0.610966,
+     0
+    ]
+   },
+   {
+    "zone": "iso_101",
+    "cell": 30494,
+    "sole": false,
+    "potential": 0.863,
+    "local": 0.4896131805157593,
+    "unserved": 1,
+    "renewed": 1367,
+    "pathways": 1367,
+    "exchanged": 0.03509181562124958,
+    "opportunity": 350.556053550091,
+    "realized": 0.00010010329379816374,
+    "pressure": [
+     0.417072,
+     0.668044,
+     0.661653,
+     0
+    ]
+   },
+   {
+    "zone": "iso_102",
+    "cell": 30502,
+    "sole": false,
+    "potential": 0.8791,
+    "local": 0.15938395415472778,
+    "unserved": 2,
+    "renewed": 445,
+    "pathways": 445,
+    "exchanged": 1.5137587976345543,
+    "opportunity": 18.00889230000926,
+    "realized": 0.08405618582292126,
+    "pressure": [
+     0.773908,
+     0.631028,
+     0.123737,
+     0
+    ]
+   },
+   {
+    "zone": "iso_103",
+    "cell": 30519,
+    "sole": false,
+    "potential": 0.8761,
+    "local": 0.31984240687679083,
+    "unserved": 2,
+    "renewed": 893,
+    "pathways": 893,
+    "exchanged": 1.1584235179440033e-52,
+    "opportunity": 100.62684990168614,
+    "realized": 1.1512071768874802e-54,
+    "pressure": [
+     0.594139,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_104",
+    "cell": 30530,
+    "sole": false,
+    "potential": 0.8723,
+    "local": 0.417621776504298,
+    "unserved": 1,
+    "renewed": 1166,
+    "pathways": 1166,
+    "exchanged": 1.1024487500338013e-80,
+    "opportunity": 84.44204932290444,
+    "realized": 1.3055684447188898e-82,
+    "pressure": [
+     0.492181,
+     0.668124,
+     0.411092,
+     0
+    ]
+   },
+   {
+    "zone": "iso_105",
+    "cell": 30535,
+    "sole": false,
+    "potential": 0.8715,
+    "local": 0.3939828080229226,
+    "unserved": 1,
+    "renewed": 1100,
+    "pathways": 1100,
+    "exchanged": 6.872076239052977e-65,
+    "opportunity": 113.92098807619848,
+    "realized": 6.032317973274988e-67,
+    "pressure": [
+     0.51646,
+     0.668124,
+     0.567537,
+     0
+    ]
+   },
+   {
+    "zone": "iso_106",
+    "cell": 30538,
+    "sole": false,
+    "potential": 0.8708,
+    "local": 0.4276504297994269,
+    "unserved": 1,
+    "renewed": 1194,
+    "pathways": 1194,
+    "exchanged": 0.000002333903513745256,
+    "opportunity": 131.1204539054875,
+    "realized": 1.7799690622086693e-8,
+    "pressure": [
+     0.481856,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_108",
+    "cell": 31039,
+    "sole": false,
+    "potential": 0.8741,
+    "local": 0.44269340974212035,
+    "unserved": 1,
+    "renewed": 1236,
+    "pathways": 1236,
+    "exchanged": 0.0000019772108454884375,
+    "opportunity": 139.17690644292583,
+    "realized": 1.4206457781120888e-8,
+    "pressure": [
+     0.466289,
+     0.668124,
+     0.493697,
+     0
+    ]
+   },
+   {
+    "zone": "iso_109",
+    "cell": 31266,
+    "sole": false,
+    "potential": 0.8772,
+    "local": 0.4702722063037249,
+    "unserved": 1,
+    "renewed": 1313,
+    "pathways": 1313,
+    "exchanged": 3.999976252286591e-19,
+    "opportunity": 113.15563499598929,
+    "realized": 3.534933326500591e-21,
+    "pressure": [
+     0.437487,
+     0.668124,
+     0.548223,
+     0
+    ]
+   },
+   {
+    "zone": "iso_110",
+    "cell": 31271,
+    "sole": false,
+    "potential": 0.8753,
+    "local": 0.3022922636103152,
+    "unserved": 1,
+    "renewed": 844,
+    "pathways": 844,
+    "exchanged": 0.7854948116587253,
+    "opportunity": 39.549943173820296,
+    "realized": 0.0198608328767126,
+    "pressure": [
+     0.612929,
+     0.65797,
+     0.378887,
+     0
+    ]
+   },
+   {
+    "zone": "iso_111",
+    "cell": 31279,
+    "sole": false,
+    "potential": 0.8776,
+    "local": 0.41045845272206305,
+    "unserved": 1,
+    "renewed": 1146,
+    "pathways": 1146,
+    "exchanged": 0.08691738639821504,
+    "opportunity": 77.80536902809402,
+    "realized": 0.001117112963847403,
+    "pressure": [
+     0.49953,
+     0.66663,
+     0.410603,
+     0
+    ]
+   },
+   {
+    "zone": "iso_112",
+    "cell": 31528,
+    "sole": false,
+    "potential": 0.8779,
+    "local": 0.47313753581661894,
+    "unserved": 1,
+    "renewed": 1321,
+    "pathways": 1321,
+    "exchanged": 18.187176760251752,
+    "opportunity": 30.450762946789723,
+    "realized": 0.5972650600588363,
+    "pressure": [
+     0.434474,
+     0.115473,
+     0,
+     0
+    ]
+   },
+   {
+    "zone": "iso_113",
+    "cell": 31803,
+    "sole": false,
+    "potential": 0.8726,
+    "local": 0.46131805157593125,
+    "unserved": 1,
+    "renewed": 1288,
+    "pathways": 1288,
+    "exchanged": 0.000009131226371361061,
+    "opportunity": 144.1758874334662,
+    "realized": 6.333393561093848e-8,
+    "pressure": [
+     0.446877,
+     0.668124,
+     0.661746,
+     0
+    ]
+   },
+   {
+    "zone": "iso_115",
+    "cell": 7268,
+    "sole": false,
+    "potential": 0.9023,
+    "local": 0.9287249283667621,
+    "unserved": 0,
+    "renewed": 2593,
+    "pathways": 2593,
+    "exchanged": 4.098348002919785e-21,
+    "opportunity": 875.009602912868,
+    "realized": 4.6837748857573296e-24,
+    "pressure": [
+     0,
+     1,
+     1,
+     0
+    ]
+   }
+  ],
+  "unchanged": true,
+  "foreignAccepted": true,
+  "foreignIssues": []
+ }
+]

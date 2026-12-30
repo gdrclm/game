@@ -1,5 +1,7 @@
 # transport
 
+[Изоляция и доступность](../docs/context/review/phase2-lab/ISOLATION.md) · `docs/context/review/phase2-lab/` → `supply_search.py:cover`, `supply_binding.cjs:validate`, `isolation_access.cjs:walk`, `isolation_owner.cjs:project`, `isolation_checks.cjs:load`. Проверка доступа и обмена в `isolation_probes.cjs`. [[phase2]]
+
 [Десятая коллекция](../docs/context/review/phase2-lab/ROUTE_WINDOWS.md) · `docs/context/review/phase2-lab/approach_loss.py`, `route_cells.py` → `route_metric.cjs:trace` → `route_output.cjs:build` → `route_survey.cjs:project` → `route_guard.cjs:load`. `riverBasinIds` отделены от `through`. Формат 3 только с физическим эталоном. [[phase2]]
 
 `docs/context/review/phase2-lab/DETOURS.md` · `cut_clock.py`, `cut_routes.py`, `cut_verify.py`, `cut_owner.cjs:project`, `cut_records.cjs:load`. Различать потерю пристани и полный обход, сверять SHA и `cut-*.json`. Полезность до ролей предварительная.

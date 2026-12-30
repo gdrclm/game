@@ -1,0 +1,23 @@
+{
+ "version": "lab-supply-time-1",
+ "falseUnion": 3.0,
+ "physical": 5.0,
+ "parts": 2,
+ "unreachable": 2,
+ "checks": 3790,
+ "finite": 2185,
+ "self": 720,
+ "branches": 53,
+ "rejected": [
+  "array kind",
+  "no time",
+  "no site",
+  "foreign terminal",
+  "foreign start",
+  "duplicate",
+  "no recipient",
+  "incomplete",
+  "nonboolean",
+  "impossible route"
+ ]
+}
