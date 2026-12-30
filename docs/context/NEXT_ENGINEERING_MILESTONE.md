@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Загрузить [опору архипелагов](review/phase2-lab/ARCHIPELAGO_PLAN.md) через `site_checks.cjs:load`. Проверить текущие моря, местную связность и зависимость от выбранных маршрутов до построения записей. Сопоставить [погодные аналоги](review/phase2-lab/WIND_NEIGHBOR_PLAN.md) на тех же входах. Строгие требования, B/B/B/B/B/B и проверка независимости получателей от подписи сохраняются.
+Сверить [прямые местные пути](review/phase2-lab/ARCHIPELAGO_PLAN.md) с измерениями через `site_checks.cjs:load`, включая пересадки и сезонную доступность. Отдельно выполнить [проверку ритма](review/phase2-lab/WIND_TIMING_PLAN.md). Сохранять независимые B/B/B/B/B/B и все строгие требования.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

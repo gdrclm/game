@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Прямая опора](../docs/context/review/phase2-lab/WIND_NEIGHBORS.md) · `docs/context/review/phase2-lab/wind_neighbors.py` → `Support.query`, `links`, `run`. Удалённость и выход из диапазона группы независимы. Следующий контроль `WIND_TIMING_PLAN.md`.
+
 [Общая сетка](../docs/context/review/phase2-lab/WIND_AREA.md) · `docs/context/review/phase2-lab/wind_area.py:mapping, project, differences` измеряют пересечения на шве и полюсах. `wind_area.py:run` сверяет каскадные и прямые измерения.
 
 [Приборы и перенос](../docs/context/review/phase2-lab/WIND_GAUGES.md) · `docs/context/review/phase2-lab/wind_gauges.py:gauges, stats` сравнивают широтную опору с архивом. `wind_gauge_fit.py:train, check, test` сверяют три изолированных варианта. Числа для редких событий требуют проверки.

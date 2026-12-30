@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Измерения воды](review/phase2-lab/SITE_RESOURCE.md) по 32 346 адресам доступны для 421 центра, 399 зон и 86 архипелагов. Пока 11 коллекций. Проверка [переноса погоды](review/phase2-lab/WIND_AREA.md), строгий итог, F8/F9 и Foundation Closure открыты.
+[Опора на измерения](review/phase2-lab/WIND_NEIGHBORS.md) проверена для 180 линий. Редкий хвост ветровых событий остаётся неопределённым. [Вода](review/phase2-lab/SITE_RESOURCE.md) привязана к 421 центру, 399 зонам и 86 архипелагам. Пока 11 коллекций. Строгий итог, F8/F9 и Foundation Closure открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
