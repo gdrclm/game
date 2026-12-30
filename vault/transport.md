@@ -1,5 +1,7 @@
 # transport
 
+[Вода по месту](../docs/context/review/phase2-lab/SITE_RESOURCE.md) · `docs/context/review/phase2-lab/site_resource.py:make` → `site_binding.cjs:bind` → `site_clock.cjs:measure` → `site_profile.cjs:at` → `site_checks.cjs:load(out,i)` возвращает `site`, `waterSites`, `siteReceipt`. Участки без высадки сохраняются в теле.
+
 [План измерения ресурса](../docs/context/review/phase2-lab/SITE_PLAN.md) · `docs/context/review/phase2-lab/route_state.py:load` → `water_support.py:contact` → `route_origins.py:interiors`. Длительность и количество сохранять отдельно.
 
 [Изоляция и доступность](../docs/context/review/phase2-lab/ISOLATION.md) · `docs/context/review/phase2-lab/` → `supply_search.py:cover`, `supply_binding.cjs:validate`, `isolation_access.cjs:walk`, `isolation_owner.cjs:project`, `isolation_checks.cjs:load`. Проверка доступа и обмена в `isolation_probes.cjs`. [[phase2]]

@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Изоляция](review/phase2-lab/ISOLATION.md) даёт 11 коллекций. [Измерено влияние пространственного масштаба](review/phase2-lab/WIND_AREA.md) без смены географии. Подтверждения локальной частоты редких событий нет. Строгий итог, F8/F9 и Foundation Closure открыты.
+[Измерения воды](review/phase2-lab/SITE_RESOURCE.md) по 32 346 адресам доступны для 421 центра, 399 зон и 86 архипелагов. Пока 11 коллекций. Проверка [переноса погоды](review/phase2-lab/WIND_AREA.md), строгий итог, F8/F9 и Foundation Closure открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
