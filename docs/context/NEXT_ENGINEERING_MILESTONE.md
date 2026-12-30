@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Загрузить `strategy_support.cjs:load`, `continental.inputs` и `islandSource` для [стратегического синтеза](review/phase2-lab/STRATEGY_PLAN.md). Сравнить равные веса участков и сухих адресов на [тех же материках](review/phase2-lab/MAINLAND_SUPPORT.md). Доказать участие портов, закрытий и связей в обе стороны. Параллельно [проверить перенос погоды](review/phase2-lab/WIND_BIND_PLAN.md). Далее подлинная валидация с прежними порогами, сквозной расчёт и 2D.
+Загрузить `strategy_support.cjs:load`, `continental.inputs` и `islandSource` для [синтеза](review/phase2-lab/STRATEGY_PLAN.md). Проверить веса материков, порты, положительные эффекты закрытий и двусторонние ссылки. Параллельно [оценить условные частоты](review/phase2-lab/WIND_RATE_PLAN.md) при неизменной физике. Затем полный отчёт, проверка всех владельцев и 2D.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

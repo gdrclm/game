@@ -1,0 +1,238 @@
+[
+ {
+  "i": 5,
+  "seed": 2027808484,
+  "version": "lab-wind-addresses-1",
+  "from": "727b1c5d9153c1bf096647e3d07b571185fdabc4a0aa011f5b43cd2965f67aac",
+  "fields": {
+   "rock": "d803845ddf1a4aec7fd31f75b4b86a5635413644cb4a7dbee45975b4b33e0c16",
+   "climate": "7603112eb6be904d80d7da13a3fd18b645e23a8147845e66a16b002e1611d0d2",
+   "drainage": "6dce9d47874929a24e2de22f36e268d53d3e080886e0309d4c26e185199ab975",
+   "sea": "f4a1fe3ddea247422f068413735e9d3af5f13a7ec5350a44224d05f36227c5aa"
+  },
+  "tests": [
+   "slots",
+   "width",
+   "hours",
+   "annual",
+   "coordinates",
+   "fields",
+   "law",
+   "mask",
+   "W",
+   "streams",
+   "context",
+   "clock",
+   "lost address",
+   "repeated address",
+   "borrowed W4",
+   "fictitious observations",
+   "empty cell",
+   "broken denominator",
+   "repeat without history",
+   "duplicate slot",
+   "unbound severity",
+   "unlinked water",
+   "altered bytes"
+  ],
+  "matches": [
+   {
+    "linked": 1966,
+    "adjacentOnly": 1200,
+    "anyLink": 1843,
+    "actual": 1377,
+    "shared": 886,
+    "overstated": 957,
+    "missed": 491,
+    "allInterior": 764
+   },
+   {
+    "linked": 1966,
+    "adjacentOnly": 1200,
+    "anyLink": 1705,
+    "actual": 43,
+    "shared": 34,
+    "overstated": 1671,
+    "missed": 9,
+    "allInterior": 1030
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "seed": 1168653571,
+  "version": "lab-wind-addresses-1",
+  "from": "390f77cf68287b470b837aff7db80890c90703caa24e501bf93bfc88a3ddd34d",
+  "fields": {
+   "rock": "38a02157239e4183059dea763928db04a9750de9f448551e1ee4f2274009a6a0",
+   "climate": "5bc07d2f74f354006e554f1a53bbc036c972a2e7a8b220c9dc8c3646e1f7d4f8",
+   "drainage": "6ea45b2ebde92907f8025ba418ad182051cb1ca63983ad3d2cdaea9a0978e327",
+   "sea": "8aa0f51d1fe6c4a2f733ef5cd5f5f4ad98c4a2d6388f5e75374623c3c025aa09"
+  },
+  "tests": [
+   "slots",
+   "width",
+   "hours",
+   "annual",
+   "coordinates",
+   "fields",
+   "law",
+   "mask",
+   "W",
+   "streams",
+   "context",
+   "clock",
+   "lost address",
+   "repeated address",
+   "borrowed W4",
+   "fictitious observations",
+   "empty cell",
+   "broken denominator",
+   "repeat without history",
+   "duplicate slot",
+   "unbound severity",
+   "unlinked water",
+   "altered bytes"
+  ],
+  "matches": [
+   {
+    "linked": 1506,
+    "adjacentOnly": 896,
+    "anyLink": 1486,
+    "actual": 1076,
+    "shared": 707,
+    "overstated": 779,
+    "missed": 369,
+    "allInterior": 618
+   },
+   {
+    "linked": 1506,
+    "adjacentOnly": 896,
+    "anyLink": 1486,
+    "actual": 40,
+    "shared": 31,
+    "overstated": 1455,
+    "missed": 9,
+    "allInterior": 877
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "seed": 1541067307,
+  "version": "lab-wind-addresses-1",
+  "from": "31e66c54fcf18ead310147ee04db039b2d47b1ad60c9b30063ec0e002148403d",
+  "fields": {
+   "rock": "9d81269080c22f83ee37d4432fde2d3a4e24cae135725450b4e1e8255d4ec87e",
+   "climate": "5b9a3c21c4ba2b95a2bb5a39367f9edcdf78ef8b951988f278e17e05025410b5",
+   "drainage": "235716f230c3afc32f96702d4d0e483c6f46ef985a1ebf4c7fe55c1d6b59224f",
+   "sea": "e268b016299ccdf29f020d0bc2d39b2cbc413df1a5a2dd12b7a33ab21a42c225"
+  },
+  "tests": [
+   "slots",
+   "width",
+   "hours",
+   "annual",
+   "coordinates",
+   "fields",
+   "law",
+   "mask",
+   "W",
+   "streams",
+   "context",
+   "clock",
+   "lost address",
+   "repeated address",
+   "borrowed W4",
+   "fictitious observations",
+   "empty cell",
+   "broken denominator",
+   "repeat without history",
+   "duplicate slot",
+   "unbound severity",
+   "unlinked water",
+   "altered bytes"
+  ],
+  "matches": [
+   {
+    "linked": 1351,
+    "adjacentOnly": 802,
+    "anyLink": 1351,
+    "actual": 1211,
+    "shared": 678,
+    "overstated": 673,
+    "missed": 533,
+    "allInterior": 528
+   },
+   {
+    "linked": 1351,
+    "adjacentOnly": 802,
+    "anyLink": 1351,
+    "actual": 68,
+    "shared": 33,
+    "overstated": 1318,
+    "missed": 35,
+    "allInterior": 790
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "seed": 2027109451,
+  "version": "lab-wind-addresses-1",
+  "from": "9c07181f2dd50ced9e3e7c52f9744dcde5f3430ac6d32181b5ad14665030c51d",
+  "fields": {
+   "rock": "6689f65bc7fce204d4f59a461dd9db3622e98223c4874ef4bbbe17013dcf35c8",
+   "climate": "a7fe2487687f7acaee12d0050716047c74ac884fdc196d116efa42be05f76c52",
+   "drainage": "3142aa4ad102cf3f0c1bade432f1035afbf153430dcd3214785923429c18d95f",
+   "sea": "b06036b4c11d9493c49182d837d70117fe760f9ecb724cb02f1a3b8d7ceedfba"
+  },
+  "tests": [
+   "slots",
+   "width",
+   "hours",
+   "annual",
+   "coordinates",
+   "fields",
+   "law",
+   "mask",
+   "W",
+   "streams",
+   "context",
+   "clock",
+   "lost address",
+   "repeated address",
+   "borrowed W4",
+   "fictitious observations",
+   "empty cell",
+   "broken denominator",
+   "repeat without history",
+   "duplicate slot",
+   "unbound severity",
+   "unlinked water",
+   "altered bytes"
+  ],
+  "matches": [
+   {
+    "linked": 1628,
+    "adjacentOnly": 988,
+    "anyLink": 1624,
+    "actual": 1345,
+    "shared": 778,
+    "overstated": 846,
+    "missed": 567,
+    "allInterior": 642
+   },
+   {
+    "linked": 1628,
+    "adjacentOnly": 988,
+    "anyLink": 1579,
+    "actual": 62,
+    "shared": 39,
+    "overstated": 1540,
+    "missed": 23,
+    "allInterior": 942
+   }
+  ]
+ }
+]

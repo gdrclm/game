@@ -9,6 +9,12 @@ Confined to the Phase 2 laboratory. Published generator versions retain their ex
 - For dry material, verify the support of direct marine inundation from the signed surface and its subdivisions. Distinguish that direct contact from exposure through actual adjacent wet faces. Shore wear uses the original dry-cell expression on this topology. At the landing, average dry wear and wet approach pressure on corresponding sides by physical length. Preserve all original numerical supports and all five opportunity components.
 - Keep the measured state, source digests, calendar, support gaps, diagnostic bounds and physical addresses alongside records. Reject missing or cross-state inputs. These experimental quantities do not establish author acceptance, a route, or a storm event.
 
+## Laboratory observations · lab-wind-addresses-1
+
+Only for the four sealed spheres. Keep the W4 expectation above distinct from a seeded series. The latter uses a conditional empirical speed distribution, temporal memory and an independently bound spatial innovation stream. At 1,440 six-hour samples, keep the relative wind load capped at (speed / 24.5 m/s)² = 1, its upper range rescaled between 17.2 and 24.5 m/s, and actual crossings of each speed threshold. The active duration includes both end samples. An episode already under way at the first sample contributes no onset there.
+
+The source is keyed by the atmospheric calendar, material and coordinate stamps, physical water support, law, realization, W and the fourteen streams. For each of the four physical partitions (climate, sea, drainage, relief), retain the sum over equal-area addresses of positive rises, repeated rises, rises with a full 40-sample lookback, rise-weighted change, both endpoint loads, integrated load, per-site peak and possible alternations. At speed thresholds count actual upcrossings, retaining the relative load change as their mark. Track out-of-range hours, supported adjacent pairs and full lookbacks separately. A local range flag measures extrapolation only. Preserve the certified raw series and footprint needed for path-specific time intersections independently of regional statistics.
+
 ## Назначение
 Этот документ фиксирует, какие поля существуют в Phase 1 и что они значат.
 

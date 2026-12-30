@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Материковая опора](review/phase2-lab/MAINLAND_SUPPORT.md) восстановлена на 12 материках. Разделены внутренние преграды и морская граница. Изменились 64 потенциала, 49 зон и уязвимость 32 групп. Доказано сохранение 180 путей. На четырёх сферах 12 из 13 коллекций. Открыты `strategicRegions`, `validationReport`, [ритм погоды](review/phase2-lab/WIND_BIND_PLAN.md), строгий пакет, приёмка, F8/F9 и Foundation Closure.
+[Временные измерения](review/phase2-lab/WIND_ADDRESSES.md) привязаны к 13 398 полосам, 109 морям, 10 410 водосборам и 634 областям. Частота редких событий открыта. На четырёх сферах [12 из 13 коллекций](review/phase2-lab/MAINLAND_SUPPORT.md). Нужны `strategicRegions`, подлинный отчёт, строгий пакет, проверка 2D и приёмка. F8/F9 и Foundation Closure открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

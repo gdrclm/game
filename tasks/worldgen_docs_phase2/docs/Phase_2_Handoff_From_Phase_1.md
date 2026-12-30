@@ -214,6 +214,12 @@ Missing upstream truth must never be invented locally inside Phase 2.
 
 The spherical Phase 1 owner supplies the annual storm corridor, the basin's physical domain and hazard descriptor, and the paired shore exposures. Read the resulting basin pressure through the existing 0.7 climate and 0.3 hydrography composition, preserving the original climate references, measured navigability and domain. Read actual landing profiles, including wet and dry sources on opposite sides. Preserve evidence of transfer uncertainty. Do not convert an annual expectation to a sampled storm, an opening, or historical experience. Do not complete missing fields downstream. All other mandatory records, strict validations and independent weather checks still apply. The laboratory version is separate from historical exports.
 
+## Laboratory boundary · lab-wind-addresses-1
+
+Phase 1 owns the time series and regional sums specified in [the field contract](../../worldgen_docs_phase1/docs/world_gen/03_macro_geography_fields.md). Accept only a matching source receipt, timeline, geography and mask. Divide summed onsets by observable opportunities, repeated rises by rises with complete history and marked change by positive rises. An empty denominator must remain unavailable. A verified quiet record has zero observed onsets. A longer episode may have entered from outside the observation period. Never treat missing data as quiet.
+
+Keep the continuous exposure, upper range, observed gales and observed storms distinct. A basin link cannot establish a local event. Routes require the actual positions and simultaneous open intervals. The timing interpreter does not resample weather, infer events from descriptive fields or alter the admission decision. No new fields are authorized inside the three-field storm rhythm domain. The binding is experimental. The statistical transfer of rare wind events and selection of the appropriate physical interpretation for each output remain open.
+
 ## Foundation Closure record links
 
 `seaRegions[].stormPressure` combines the actual Phase 1 storm corridor field

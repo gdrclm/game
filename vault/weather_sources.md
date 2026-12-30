@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Ветер по адресам](../docs/context/review/phase2-lab/WIND_ADDRESSES.md) · `docs/context/review/phase2-lab/wind_addresses.py:groups` → `wind_partition.py:test` → `wind_binding.cjs:load` читает источник из `weather_read.cjs:source`. `wind_record_checks.cjs` проверяет климат, рельеф, моря, водосборы и ложное совпадение по морю. → [[phase2]]
+
 [Пересечения](../docs/context/review/phase2-lab/WIND_TIMING.md) · `docs/context/review/phase2-lab/wind_pulse.py:calculate,metrics` → `wind_series_owner.py:one`. Возврат требует полного прошлого. Редкие начала отличать от нарастания фонового напора.
 
 [Прямая опора](../docs/context/review/phase2-lab/WIND_NEIGHBORS.md) · `docs/context/review/phase2-lab/wind_neighbors.py` → `Support.query`, `links`, `run`. Удалённость и выход из диапазона группы независимы. Следующий контроль `WIND_TIMING_PLAN.md`.
