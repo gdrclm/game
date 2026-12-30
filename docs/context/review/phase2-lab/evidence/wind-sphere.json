@@ -1,0 +1,1694 @@
+[
+ {
+  "version": "lab-sphere-conditioned-series-1",
+  "seed": 2027808484,
+  "i": 5,
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "mode": "coupled-2-16-1-ticks",
+  "bank": "d566d93d9061b20ec40339cafe35f3a1f5abe31bc3dc65dc56c4cf35ca091a73",
+  "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+  "stone": "8c519c663b5a811ee9038fdea454fcce82d0dfd915159b84f25a14fe6a12c3a6",
+  "weather": "50170cc69ce0bb541f173c6e9f8e173f3bf27fde939083270d88b8a5887fa556",
+  "pressure": "eb63cedffef7e7bbef941e4afb1e4add8198e00e1b3394ba2019a793f2058e51",
+  "channels": "4f34053b0efd69d4949ab838f942b8c6c274790f559f0553416a4b8c7e69cdc8",
+  "measure": "9b4df2c7c049c2e60e230609ab0970c0e4906bfb4999442f48a08363ee8df6f5",
+  "active": "a88edf144a4932cca6c685d38b2bf57e6329d270586059052713bc2c94899061",
+  "coordinates": "6007f54b8aa84bd8207e765f386080d4a23203eb1468e8f00e4a51b868ce289f",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "context": "de29b270f01b1377410e716ab01d4ffaacdc36453db98a182d958cbdcf9c959d",
+  "innovations": "257112dd3f567fca5da43aaa7e2b9a867d5b13e5bfa4acdc5ae40820bbfceeff",
+  "stream": 1690824539,
+  "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+  "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c",
+  "bands": {
+   "water": {
+    "blocks": 875304,
+    "n": 644183,
+    "low": 475,
+    "regions": 57,
+    "limits": [
+     107116,
+     182227,
+     303326,
+     0,
+     290836,
+     9558,
+     2300,
+     0,
+     127022
+    ]
+   },
+   "land": {
+    "blocks": 304344,
+    "n": 236714,
+    "low": 149,
+    "regions": 10,
+    "limits": [
+     86296,
+     126878,
+     39742,
+     0,
+     142253,
+     0,
+     0,
+     0,
+     110264
+    ]
+   }
+  },
+  "support": {
+   "blocks": 1179648,
+   "limits": [
+    0,
+    0,
+    0,
+    0,
+    576,
+    0,
+    0,
+    0,
+    288
+   ],
+   "n": 864
+  },
+  "arms": {
+   "constant": {
+    "signature": "0cbc83eb7250d1237620a5b519458a6d85b12f10221cb16f0a858c4f2ef184c0",
+    "series": "16b6cfdf941d4e909ae33a053becdaead0364a51db25ac957caf9a5375a4baaa",
+    "summary": {
+     "water": {
+      "cells": 24314,
+      "blocks": 875304,
+      "off": 644183,
+      "beyond": 576,
+      "offHits": 92754,
+      "beyondHits": 100,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 84368,
+        "left": 98,
+        "right": 120,
+        "complete": 84150,
+        "hours": 10.685561497326203,
+        "maxWind": 18.555177658942366,
+        "exceed": 150242,
+        "allHours": 901452,
+        "openUnits": 54383511,
+        "shiftedUnits": 59170531,
+        "quarterUnits": 74506498,
+        "openHours": 486290.7093889717,
+        "shiftedHours": 529095.6572280179
+       },
+       {
+        "level": 24.5,
+        "episodes": 329,
+        "left": 0,
+        "right": 0,
+        "complete": 329,
+        "hours": 8.917933130699089,
+        "maxWind": 26.134802431610943,
+        "exceed": 489,
+        "allHours": 2934,
+        "openUnits": 23849,
+        "shiftedUnits": 150809,
+        "quarterUnits": 106018,
+        "openHours": 213.2548435171386,
+        "shiftedHours": 1348.51564828614
+       }
+      ]
+     },
+     "coast": {
+      "cells": 1972,
+      "blocks": 70992,
+      "off": 66180,
+      "beyond": 0,
+      "offHits": 7877,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 4928,
+        "left": 2,
+        "right": 9,
+        "complete": 4917,
+        "hours": 10.289200732153752,
+        "maxWind": 18.552135448444176,
+        "exceed": 8446,
+        "allHours": 50676,
+        "openUnits": 3309920,
+        "shiftedUnits": 3764871,
+        "quarterUnits": 4245417,
+        "openHours": 29596.900149031295,
+        "shiftedHours": 33665.016393442624
+       },
+       {
+        "level": 24.5,
+        "episodes": 22,
+        "left": 0,
+        "right": 0,
+        "complete": 22,
+        "hours": 9.818181818181818,
+        "maxWind": 27.159090909090903,
+        "exceed": 36,
+        "allHours": 216,
+        "openUnits": 4697,
+        "shiftedUnits": 11407,
+        "quarterUnits": 18117,
+        "openHours": 42.0,
+        "shiftedHours": 102.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 1908,
+      "blocks": 68688,
+      "off": 60847,
+      "beyond": 576,
+      "offHits": 23532,
+      "beyondHits": 100,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 15372,
+        "left": 14,
+        "right": 35,
+        "complete": 15323,
+        "hours": 10.71761404424721,
+        "maxWind": 18.760415714938325,
+        "exceed": 27438,
+        "allHours": 164628,
+        "openUnits": 7492326,
+        "shiftedUnits": 8927405,
+        "quarterUnits": 13917882,
+        "openHours": 66995.46348733234,
+        "shiftedHours": 79827.76453055142
+       },
+       {
+        "level": 24.5,
+        "episodes": 129,
+        "left": 0,
+        "right": 0,
+        "complete": 129,
+        "hours": 10.13953488372093,
+        "maxWind": 26.73372093023256,
+        "exceed": 218,
+        "allHours": 1308,
+        "openUnits": 12260,
+        "shiftedUnits": 78507,
+        "quarterUnits": 91256,
+        "openHours": 109.6274217585693,
+        "shiftedHours": 702.0
+       }
+      ]
+     },
+     "land": {
+      "cells": 8454,
+      "blocks": 304344,
+      "off": 236714,
+      "beyond": 288,
+      "offHits": 3544,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2534,
+        "left": 2,
+        "right": 0,
+        "complete": 2532,
+        "hours": 9.312796208530806,
+        "maxWind": 19.555213270142183,
+        "exceed": 3932,
+        "allHours": 23592,
+        "openUnits": 2402851,
+        "shiftedUnits": 2402180,
+        "quarterUnits": 2402851,
+        "openHours": 21486.0,
+        "shiftedHours": 21480.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 45,
+        "left": 0,
+        "right": 0,
+        "complete": 45,
+        "hours": 7.466666666666667,
+        "maxWind": 24.556666666666672,
+        "exceed": 56,
+        "allHours": 336,
+        "openUnits": 36905,
+        "shiftedUnits": 36905,
+        "quarterUnits": 36905,
+        "openHours": 330.0,
+        "shiftedHours": 330.0
+       }
+      ]
+     }
+    }
+   },
+   "conditional": {
+    "signature": "bed7939ef12ef47885d4d6b993936d799f160eb1980f382d960df57afad67b75",
+    "series": "8bd7cfebc91600be5a1ac6e1095a243d3234dd1878d8e5cc462c3e4f9fd2ca22",
+    "summary": {
+     "water": {
+      "cells": 24314,
+      "blocks": 875304,
+      "off": 644183,
+      "beyond": 576,
+      "offHits": 93337,
+      "beyondHits": 120,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 91639,
+        "left": 98,
+        "right": 117,
+        "complete": 91424,
+        "hours": 9.868524676233811,
+        "maxWind": 18.58726373818691,
+        "exceed": 150688,
+        "allHours": 904128,
+        "openUnits": 54458285,
+        "shiftedUnits": 59717959,
+        "quarterUnits": 74395112,
+        "openHours": 486959.32935916545,
+        "shiftedHours": 533990.6915052161
+       },
+       {
+        "level": 24.5,
+        "episodes": 373,
+        "left": 0,
+        "right": 0,
+        "complete": 373,
+        "hours": 7.994638069705093,
+        "maxWind": 26.107104557640753,
+        "exceed": 497,
+        "allHours": 2982,
+        "openUnits": 30559,
+        "shiftedUnits": 157358,
+        "quarterUnits": 112057,
+        "openHours": 273.2548435171386,
+        "shiftedHours": 1407.076005961252
+       }
+      ]
+     },
+     "coast": {
+      "cells": 1972,
+      "blocks": 70992,
+      "off": 66180,
+      "beyond": 0,
+      "offHits": 7853,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 5001,
+        "left": 2,
+        "right": 9,
+        "complete": 4990,
+        "hours": 10.120641282565131,
+        "maxWind": 18.562525050100202,
+        "exceed": 8430,
+        "allHours": 50580,
+        "openUnits": 3288285,
+        "shiftedUnits": 3750122,
+        "quarterUnits": 4227300,
+        "openHours": 29403.44262295082,
+        "shiftedHours": 33533.13263785395
+       },
+       {
+        "level": 24.5,
+        "episodes": 23,
+        "left": 0,
+        "right": 0,
+        "complete": 23,
+        "hours": 9.391304347826088,
+        "maxWind": 27.05869565217391,
+        "exceed": 36,
+        "allHours": 216,
+        "openUnits": 5368,
+        "shiftedUnits": 12078,
+        "quarterUnits": 18117,
+        "openHours": 48.0,
+        "shiftedHours": 108.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 1908,
+      "blocks": 68688,
+      "off": 60847,
+      "beyond": 576,
+      "offHits": 24126,
+      "beyondHits": 120,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 17297,
+        "left": 14,
+        "right": 41,
+        "complete": 17242,
+        "hours": 9.695626957429532,
+        "maxWind": 18.776313652708502,
+        "exceed": 27927,
+        "allHours": 167562,
+        "openUnits": 7511622,
+        "shiftedUnits": 9193284,
+        "quarterUnits": 13991021,
+        "openHours": 67168.00596125187,
+        "shiftedHours": 82205.22205663189
+       },
+       {
+        "level": 24.5,
+        "episodes": 146,
+        "left": 0,
+        "right": 0,
+        "complete": 146,
+        "hours": 9.36986301369863,
+        "maxWind": 26.613698630136987,
+        "exceed": 228,
+        "allHours": 1368,
+        "openUnits": 18299,
+        "shiftedUnits": 80520,
+        "quarterUnits": 95953,
+        "openHours": 163.6274217585693,
+        "shiftedHours": 720.0
+       }
+      ]
+     },
+     "land": {
+      "cells": 8454,
+      "blocks": 304344,
+      "off": 236714,
+      "beyond": 288,
+      "offHits": 3413,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2473,
+        "left": 2,
+        "right": 0,
+        "complete": 2471,
+        "hours": 9.178470254957507,
+        "maxWind": 19.49152165115338,
+        "exceed": 3782,
+        "allHours": 22692,
+        "openUnits": 2320989,
+        "shiftedUnits": 2319647,
+        "quarterUnits": 2320989,
+        "openHours": 20754.0,
+        "shiftedHours": 20742.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 28,
+        "left": 0,
+        "right": 0,
+        "complete": 28,
+        "hours": 7.285714285714285,
+        "maxWind": 24.567857142857143,
+        "exceed": 34,
+        "allHours": 204,
+        "openUnits": 20801,
+        "shiftedUnits": 20801,
+        "quarterUnits": 20801,
+        "openHours": 186.0,
+        "shiftedHours": 186.0
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "version": "lab-sphere-conditioned-series-1",
+  "seed": 1168653571,
+  "i": 6,
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "mode": "coupled-2-16-1-ticks",
+  "bank": "bf54fcc0c3408c46049c8d0bad409ef914f2dde129e87b3697c4e58a55ca11ac",
+  "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+  "stone": "a31db322d49855abc1ddf1dd4511c9c059db2e5085003354bb650c49f5a83ec7",
+  "weather": "495804d652a90e1190c29ae8d79cea0d6e878462d01da889c99b59d51d6c0a65",
+  "pressure": "773fbec78ac1a4b1a8e28cacdcec49e6ae85fe3f456c4d690ef82808741b49c7",
+  "channels": "cf251b29c9406504518c6eb71e1597b9259abd3e03ae9fee8cc747ef8ac87f02",
+  "measure": "2319af0acb4727353ca5f718e6bd41eb1138619e45b5c4aa8564730ea6e21edf",
+  "active": "6823b5a7c38ffd8c4a2bd7edeee04840bdbda97117698eb97addcac848c5ae0f",
+  "coordinates": "2264463997df669801d19f689033d65ea11dca83d6e355b45258c1a389fd7738",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "context": "b4c1b496b603bbee7ecc85c6587c3338719d07ed908f6220cc58e173294728e2",
+  "innovations": "06e1458c6313a2965903f4425261277c9d834260ea040203dff549baf57c03e4",
+  "stream": 2081892875,
+  "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+  "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2",
+  "bands": {
+   "water": {
+    "blocks": 920952,
+    "n": 673103,
+    "low": 475,
+    "regions": 57,
+    "limits": [
+     121670,
+     225644,
+     300593,
+     0,
+     305482,
+     12375,
+     3118,
+     0,
+     125668
+    ]
+   },
+   "land": {
+    "blocks": 258696,
+    "n": 178792,
+    "low": 149,
+    "regions": 10,
+    "limits": [
+     71683,
+     88742,
+     29736,
+     0,
+     112626,
+     0,
+     0,
+     0,
+     90870
+    ]
+   }
+  },
+  "support": {
+   "blocks": 1179648,
+   "limits": [
+    0,
+    0,
+    0,
+    0,
+    576,
+    0,
+    0,
+    0,
+    468
+   ],
+   "n": 1044
+  },
+  "arms": {
+   "constant": {
+    "signature": "6913770ca693c01785bc4a17eb9a932ddc426d1de3d01b6c1b16f1566efee171",
+    "series": "dc2fde61a58519611bec1966aabf817ef88bb1c312e90611a4d6394082cae289",
+    "summary": {
+     "water": {
+      "cells": 25582,
+      "blocks": 920952,
+      "off": 673103,
+      "beyond": 576,
+      "offHits": 120820,
+      "beyondHits": 225,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 99003,
+        "left": 71,
+        "right": 114,
+        "complete": 98818,
+        "hours": 11.019955878483676,
+        "maxWind": 18.598096500637535,
+        "exceed": 181860,
+        "allHours": 1091160,
+        "openUnits": 73240150,
+        "shiftedUnits": 81717896,
+        "quarterUnits": 101215740,
+        "openHours": 579737.3350923483,
+        "shiftedHours": 646843.5039577837
+       },
+       {
+        "level": 24.5,
+        "episodes": 470,
+        "left": 0,
+        "right": 0,
+        "complete": 470,
+        "hours": 8.336170212765957,
+        "maxWind": 26.133617021276603,
+        "exceed": 653,
+        "allHours": 3918,
+        "openUnits": 40174,
+        "shiftedUnits": 285866,
+        "quarterUnits": 83380,
+        "openHours": 318.0,
+        "shiftedHours": 2262.791556728232
+       }
+      ]
+     },
+     "coast": {
+      "cells": 2015,
+      "blocks": 72540,
+      "off": 64471,
+      "beyond": 36,
+      "offHits": 6377,
+      "beyondHits": 3,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 4587,
+        "left": 1,
+        "right": 2,
+        "complete": 4584,
+        "hours": 10.153141361256544,
+        "maxWind": 18.51398342059337,
+        "exceed": 7760,
+        "allHours": 46560,
+        "openUnits": 3169330,
+        "shiftedUnits": 3759354,
+        "quarterUnits": 4313778,
+        "openHours": 25087.044854881267,
+        "shiftedHours": 29757.41952506596
+       },
+       {
+        "level": 24.5,
+        "episodes": 23,
+        "left": 0,
+        "right": 0,
+        "complete": 23,
+        "hours": 9.130434782608695,
+        "maxWind": 27.110869565217396,
+        "exceed": 35,
+        "allHours": 210,
+        "openUnits": 12886,
+        "shiftedUnits": 18950,
+        "quarterUnits": 18192,
+        "openHours": 102.0,
+        "shiftedHours": 150.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 2130,
+      "blocks": 76680,
+      "off": 68690,
+      "beyond": 576,
+      "offHits": 37316,
+      "beyondHits": 225,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 21449,
+        "left": 0,
+        "right": 8,
+        "complete": 21441,
+        "hours": 11.474184972715825,
+        "maxWind": 18.735523063289957,
+        "exceed": 41044,
+        "allHours": 246264,
+        "openUnits": 12213378,
+        "shiftedUnits": 13857986,
+        "quarterUnits": 23184946,
+        "openHours": 96675.81530343008,
+        "shiftedHours": 109693.82058047493
+       },
+       {
+        "level": 24.5,
+        "episodes": 170,
+        "left": 0,
+        "right": 0,
+        "complete": 170,
+        "hours": 7.411764705882353,
+        "maxWind": 26.35235294117647,
+        "exceed": 210,
+        "allHours": 1260,
+        "openUnits": 20466,
+        "shiftedUnits": 60740,
+        "quarterUnits": 53818,
+        "openHours": 162.0,
+        "shiftedHours": 480.7915567282322
+       }
+      ]
+     },
+     "land": {
+      "cells": 7186,
+      "blocks": 258696,
+      "off": 178792,
+      "beyond": 468,
+      "offHits": 3106,
+      "beyondHits": 3,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2397,
+        "left": 26,
+        "right": 0,
+        "complete": 2371,
+        "hours": 8.798819063686208,
+        "maxWind": 19.301919021509914,
+        "exceed": 3529,
+        "allHours": 21174,
+        "openUnits": 2380878,
+        "shiftedUnits": 2380878,
+        "quarterUnits": 2380878,
+        "openHours": 18846.0,
+        "shiftedHours": 18846.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 36,
+        "left": 0,
+        "right": 0,
+        "complete": 36,
+        "hours": 9.166666666666666,
+        "maxWind": 24.605555555555554,
+        "exceed": 55,
+        "allHours": 330,
+        "openUnits": 37142,
+        "shiftedUnits": 37142,
+        "quarterUnits": 37142,
+        "openHours": 294.0,
+        "shiftedHours": 294.0
+       }
+      ]
+     }
+    }
+   },
+   "conditional": {
+    "signature": "be3087b96addf3cbc1069ba7c4d2a63a392f308266f1394d2c61c2f9977e054f",
+    "series": "92732f1185a78d0eef9b14462753fd500250312ea453628bd7f2fd196f539bda",
+    "summary": {
+     "water": {
+      "cells": 25582,
+      "blocks": 920952,
+      "off": 673103,
+      "beyond": 576,
+      "offHits": 119715,
+      "beyondHits": 242,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 107701,
+        "left": 71,
+        "right": 118,
+        "complete": 107512,
+        "hours": 10.08294888012501,
+        "maxWind": 18.624881873651315,
+        "exceed": 181005,
+        "allHours": 1086030,
+        "openUnits": 73354944,
+        "shiftedUnits": 81183672,
+        "quarterUnits": 101047464,
+        "openHours": 580645.9947229552,
+        "shiftedHours": 642614.8179419525
+       },
+       {
+        "level": 24.5,
+        "episodes": 542,
+        "left": 0,
+        "right": 0,
+        "complete": 542,
+        "hours": 7.07380073800738,
+        "maxWind": 26.093173431734318,
+        "exceed": 639,
+        "allHours": 3834,
+        "openUnits": 48512,
+        "shiftedUnits": 286436,
+        "quarterUnits": 84138,
+        "openHours": 384.0,
+        "shiftedHours": 2267.3034300791555
+       }
+      ]
+     },
+     "coast": {
+      "cells": 2015,
+      "blocks": 72540,
+      "off": 64471,
+      "beyond": 36,
+      "offHits": 6341,
+      "beyondHits": 3,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 4653,
+        "left": 1,
+        "right": 1,
+        "complete": 4651,
+        "hours": 9.951408299290476,
+        "maxWind": 18.524156095463344,
+        "exceed": 7716,
+        "allHours": 46296,
+        "openUnits": 3145832,
+        "shiftedUnits": 3718654,
+        "quarterUnits": 4275878,
+        "openHours": 24901.044854881267,
+        "shiftedHours": 29435.25593667546
+       },
+       {
+        "level": 24.5,
+        "episodes": 24,
+        "left": 0,
+        "right": 0,
+        "complete": 24,
+        "hours": 8.25,
+        "maxWind": 27.1125,
+        "exceed": 33,
+        "allHours": 198,
+        "openUnits": 13644,
+        "shiftedUnits": 18192,
+        "quarterUnits": 17434,
+        "openHours": 108.0,
+        "shiftedHours": 144.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 2130,
+      "blocks": 76680,
+      "off": 68690,
+      "beyond": 576,
+      "offHits": 36720,
+      "beyondHits": 242,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 23986,
+        "left": 0,
+        "right": 6,
+        "complete": 23980,
+        "hours": 10.10767306088407,
+        "maxWind": 18.764336947456215,
+        "exceed": 40416,
+        "allHours": 242496,
+        "openUnits": 12280270,
+        "shiftedUnits": 13637414,
+        "quarterUnits": 23006816,
+        "openHours": 97205.30343007916,
+        "shiftedHours": 107947.86807387864
+       },
+       {
+        "level": 24.5,
+        "episodes": 199,
+        "left": 0,
+        "right": 0,
+        "complete": 199,
+        "hours": 6.9045226130653266,
+        "maxWind": 26.295728643216083,
+        "exceed": 229,
+        "allHours": 1374,
+        "openUnits": 24256,
+        "shiftedUnits": 82534,
+        "quarterUnits": 52302,
+        "openHours": 192.0,
+        "shiftedHours": 653.3034300791556
+       }
+      ]
+     },
+     "land": {
+      "cells": 7186,
+      "blocks": 258696,
+      "off": 178792,
+      "beyond": 468,
+      "offHits": 3079,
+      "beyondHits": 4,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2313,
+        "left": 26,
+        "right": 0,
+        "complete": 2287,
+        "hours": 9.19807608220376,
+        "maxWind": 19.259007433318757,
+        "exceed": 3539,
+        "allHours": 21234,
+        "openUnits": 2377846,
+        "shiftedUnits": 2377846,
+        "quarterUnits": 2377846,
+        "openHours": 18822.0,
+        "shiftedHours": 18822.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 34,
+        "left": 0,
+        "right": 0,
+        "complete": 34,
+        "hours": 10.588235294117647,
+        "maxWind": 24.605882352941176,
+        "exceed": 60,
+        "allHours": 360,
+        "openUnits": 40174,
+        "shiftedUnits": 40174,
+        "quarterUnits": 40174,
+        "openHours": 318.0,
+        "shiftedHours": 318.0
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "version": "lab-sphere-conditioned-series-1",
+  "seed": 1541067307,
+  "i": 10,
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "mode": "coupled-2-16-1-ticks",
+  "bank": "e20628844b65049f4698a1da86ff0fe6ff1b4bb36eeb4a439ebc6f97ba0bcbfe",
+  "clock": "27e6058b50e68c507c99e6cd16ce25d69c55c24c5f9e6d06f18fb8511191bd68",
+  "stone": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "weather": "d8c6b07e6d3cdd818f3e31c4218db640ebe50efb6de6d4592ebb61c61ff30d52",
+  "pressure": "1a0c132977557afa318cfdf6032794b8150273eaa62e0440456b032043b5f9d5",
+  "channels": "2bef167c654e710f44d2545523a209450b6f898fe3e20444eb8b4cd08336f038",
+  "measure": "5e548ce392fa32130d5b924cec8ae97664346ba263275c365784b65a7e44b846",
+  "active": "00188e10e848422e449efb8642cc2fd64c9f25ac71636ac31710b3a2cd1aab6b",
+  "coordinates": "2ad660d846eed5677d7c5276d453d086c14cc9266144f5227ea130ede3d02cec",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "context": "680ab4a74e23b8f930a05489388d4134a866f36bc2931257e7b0d1aefd6e7582",
+  "innovations": "f8a9204af681033617be758ae0142b0bcc3747823b67fee3e24cbf6e15254d95",
+  "stream": 805036950,
+  "W": "16a8bdfc9d8e125c94b72b99bdc6700c3b2429cf97eb28f8e4234282cc0539b3",
+  "streams": "300bd68282ec314b878bd88754936acd1de266c177b237f1cf569b8d096fdc98",
+  "bands": {
+   "water": {
+    "blocks": 900684,
+    "n": 683282,
+    "low": 475,
+    "regions": 57,
+    "limits": [
+     118543,
+     199371,
+     321244,
+     0,
+     309372,
+     18873,
+     6588,
+     0,
+     137343
+    ]
+   },
+   "land": {
+    "blocks": 278964,
+    "n": 216725,
+    "low": 149,
+    "regions": 10,
+    "limits": [
+     75739,
+     106823,
+     34509,
+     0,
+     135755,
+     0,
+     0,
+     0,
+     81691
+    ]
+   }
+  },
+  "support": {
+   "blocks": 1179648,
+   "limits": [
+    0,
+    0,
+    0,
+    0,
+    576,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 576
+  },
+  "arms": {
+   "constant": {
+    "signature": "b09fc156bec094e080919a6c971e52f724f872889f9fc5a9dfb58f68a92ba58d",
+    "series": "8eec0f2c82575054b7478968bf9b6670f44acfc0e63f2a5dce58c921df619689",
+    "summary": {
+     "water": {
+      "cells": 25019,
+      "blocks": 900684,
+      "off": 683282,
+      "beyond": 576,
+      "offHits": 104249,
+      "beyondHits": 34,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 85657,
+        "left": 122,
+        "right": 62,
+        "complete": 85473,
+        "hours": 10.491102453406338,
+        "maxWind": 18.533749254150436,
+        "exceed": 149780,
+        "allHours": 898680,
+        "openUnits": 54322488,
+        "shiftedUnits": 57633267,
+        "quarterUnits": 72675838,
+        "openHours": 494590.1790591806,
+        "shiftedHours": 524733.842185129
+       },
+       {
+        "level": 24.5,
+        "episodes": 311,
+        "left": 0,
+        "right": 0,
+        "complete": 311,
+        "hours": 8.37299035369775,
+        "maxWind": 26.062540192926047,
+        "exceed": 434,
+        "allHours": 2604,
+        "openUnits": 28996,
+        "shiftedUnits": 136965,
+        "quarterUnits": 67877,
+        "openHours": 264.0,
+        "shiftedHours": 1247.0257966616084
+       }
+      ]
+     },
+     "coast": {
+      "cells": 1606,
+      "blocks": 57816,
+      "off": 55090,
+      "beyond": 0,
+      "offHits": 6383,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 4169,
+        "left": 4,
+        "right": 0,
+        "complete": 4165,
+        "hours": 9.892436974789916,
+        "maxWind": 18.611584633853546,
+        "exceed": 6875,
+        "allHours": 41250,
+        "openUnits": 2752814,
+        "shiftedUnits": 2826233,
+        "quarterUnits": 3414938,
+        "openHours": 25063.556904400608,
+        "shiftedHours": 25732.01517450683
+       },
+       {
+        "level": 24.5,
+        "episodes": 28,
+        "left": 0,
+        "right": 0,
+        "complete": 28,
+        "hours": 10.285714285714285,
+        "maxWind": 26.692857142857143,
+        "exceed": 48,
+        "allHours": 288,
+        "openUnits": 5272,
+        "shiftedUnits": 13180,
+        "quarterUnits": 20429,
+        "openHours": 48.0,
+        "shiftedHours": 120.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 1960,
+      "blocks": 70560,
+      "off": 64543,
+      "beyond": 576,
+      "offHits": 31518,
+      "beyondHits": 34,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 18375,
+        "left": 5,
+        "right": 5,
+        "complete": 18365,
+        "hours": 10.859460931118976,
+        "maxWind": 18.691878573373263,
+        "exceed": 33252,
+        "allHours": 199512,
+        "openUnits": 9312743,
+        "shiftedUnits": 10755872,
+        "quarterUnits": 16190312,
+        "openHours": 84789.7693474962,
+        "shiftedHours": 97929.03186646434
+       },
+       {
+        "level": 24.5,
+        "episodes": 114,
+        "left": 0,
+        "right": 0,
+        "complete": 114,
+        "hours": 8.31578947368421,
+        "maxWind": 26.39122807017544,
+        "exceed": 158,
+        "allHours": 948,
+        "openUnits": 14498,
+        "shiftedUnits": 45471,
+        "quarterUnits": 50743,
+        "openHours": 132.0,
+        "shiftedHours": 414.0
+       }
+      ]
+     },
+     "land": {
+      "cells": 7749,
+      "blocks": 278964,
+      "off": 216725,
+      "beyond": 0,
+      "offHits": 4177,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2739,
+        "left": 0,
+        "right": 0,
+        "complete": 2739,
+        "hours": 9.693318729463307,
+        "maxWind": 19.546349032493612,
+        "exceed": 4425,
+        "allHours": 26550,
+        "openUnits": 2522652,
+        "shiftedUnits": 2522652,
+        "quarterUnits": 2522652,
+        "openHours": 22968.0,
+        "shiftedHours": 22968.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 132,
+        "left": 0,
+        "right": 0,
+        "complete": 132,
+        "hours": 10.181818181818182,
+        "maxWind": 24.59924242424243,
+        "exceed": 224,
+        "allHours": 1344,
+        "openUnits": 123892,
+        "shiftedUnits": 123892,
+        "quarterUnits": 123892,
+        "openHours": 1128.0,
+        "shiftedHours": 1128.0
+       }
+      ]
+     }
+    }
+   },
+   "conditional": {
+    "signature": "081620afa40addabeefc92c5cfcc09b67187325400525de2f06fe54b9f0eef0c",
+    "series": "e2e4c01423080dd40bfbfdee1c636c90fe98f2a302bd8919a450dd09af6cbf67",
+    "summary": {
+     "water": {
+      "cells": 25019,
+      "blocks": 900684,
+      "off": 683282,
+      "beyond": 576,
+      "offHits": 105843,
+      "beyondHits": 42,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 93235,
+        "left": 122,
+        "right": 62,
+        "complete": 93051,
+        "hours": 9.745623367830545,
+        "maxWind": 18.575295805526004,
+        "exceed": 151440,
+        "allHours": 908640,
+        "openUnits": 54334413,
+        "shiftedUnits": 57978705,
+        "quarterUnits": 72893308,
+        "openHours": 494698.7526555387,
+        "shiftedHours": 527878.9529590289
+       },
+       {
+        "level": 24.5,
+        "episodes": 377,
+        "left": 0,
+        "right": 0,
+        "complete": 377,
+        "hours": 7.496021220159152,
+        "maxWind": 26.05159151193634,
+        "exceed": 471,
+        "allHours": 2826,
+        "openUnits": 27019,
+        "shiftedUnits": 152122,
+        "quarterUnits": 65900,
+        "openHours": 246.0,
+        "shiftedHours": 1385.0257966616084
+       }
+      ]
+     },
+     "coast": {
+      "cells": 1606,
+      "blocks": 57816,
+      "off": 55090,
+      "beyond": 0,
+      "offHits": 6315,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 4202,
+        "left": 4,
+        "right": 0,
+        "complete": 4198,
+        "hours": 9.708909004287756,
+        "maxWind": 18.635373987613146,
+        "exceed": 6801,
+        "allHours": 40806,
+        "openUnits": 2706025,
+        "shiftedUnits": 2781421,
+        "quarterUnits": 3378034,
+        "openHours": 24637.556904400608,
+        "shiftedHours": 25324.01517450683
+       },
+       {
+        "level": 24.5,
+        "episodes": 32,
+        "left": 0,
+        "right": 0,
+        "complete": 32,
+        "hours": 9.5625,
+        "maxWind": 26.646875,
+        "exceed": 51,
+        "allHours": 306,
+        "openUnits": 5272,
+        "shiftedUnits": 15157,
+        "quarterUnits": 19111,
+        "openHours": 48.0,
+        "shiftedHours": 138.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 1960,
+      "blocks": 70560,
+      "off": 64543,
+      "beyond": 576,
+      "offHits": 31995,
+      "beyondHits": 42,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 20656,
+        "left": 5,
+        "right": 5,
+        "complete": 20646,
+        "hours": 9.823597791339726,
+        "maxWind": 18.73001549937034,
+        "exceed": 33816,
+        "allHours": 202896,
+        "openUnits": 9397260,
+        "shiftedUnits": 10889402,
+        "quarterUnits": 16355062,
+        "openHours": 85559.27162367223,
+        "shiftedHours": 99144.78300455236
+       },
+       {
+        "level": 24.5,
+        "episodes": 131,
+        "left": 0,
+        "right": 0,
+        "complete": 131,
+        "hours": 7.877862595419847,
+        "maxWind": 26.310305343511452,
+        "exceed": 172,
+        "allHours": 1032,
+        "openUnits": 11862,
+        "shiftedUnits": 50743,
+        "quarterUnits": 48107,
+        "openHours": 108.0,
+        "shiftedHours": 462.0
+       }
+      ]
+     },
+     "land": {
+      "cells": 7749,
+      "blocks": 278964,
+      "off": 216725,
+      "beyond": 0,
+      "offHits": 4155,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2634,
+        "left": 0,
+        "right": 0,
+        "complete": 2634,
+        "hours": 10.009111617312072,
+        "maxWind": 19.569134396355356,
+        "exceed": 4394,
+        "allHours": 26364,
+        "openUnits": 2502882,
+        "shiftedUnits": 2502882,
+        "quarterUnits": 2502882,
+        "openHours": 22788.0,
+        "shiftedHours": 22788.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 114,
+        "left": 0,
+        "right": 0,
+        "complete": 114,
+        "hours": 13.157894736842106,
+        "maxWind": 24.59122807017544,
+        "exceed": 250,
+        "allHours": 1500,
+        "openUnits": 137731,
+        "shiftedUnits": 137731,
+        "quarterUnits": 137731,
+        "openHours": 1254.0,
+        "shiftedHours": 1254.0
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "version": "lab-sphere-conditioned-series-1",
+  "seed": 2027109451,
+  "i": 11,
+  "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "mode": "coupled-2-16-1-ticks",
+  "bank": "b9407f5a0f2b23a2a18efac9e079efe0da38f06641aba0228fd83098c4eb082c",
+  "clock": "fda3580427694526a7a9c398700d8d25a9a99aa4d17fdf957a31cb01edd7c067",
+  "stone": "8f09255b282a10fd45e33ecb9241e6bd925973166d53406949b2d7a62fe6c8a9",
+  "weather": "7144e916ebdc2821300d062a8e7b07f7737a540fe087a01f4bcfa221ef747808",
+  "pressure": "1ae4f1066e1ccf20a2f1e017f4f3b5fdf0f35670c0e781ca348178da5c2756c8",
+  "channels": "fc36a32034ce40e89173ec6633dce578c6d19bafad7d3b31048c25f701ab4401",
+  "measure": "db74df34e6066d3fc733f981fcae0c20e1bf8904d4e783dc09076e63cfe4b6d6",
+  "active": "50d256a9aacfe03ca2a74a35de9099dadaa0bbf86b8ff9f00d77e48271689de9",
+  "coordinates": "94f34d69e4fd38fd56d9d9a58602cdfed909785c94b2296da032471c83996168",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "context": "dc4a596c6339a3bed09ccc21fc1615752f506873d9a5ed41cfaf2c38d5d7423c",
+  "innovations": "493442556276b72b85e72fb0c45d5a2914e0efcc5a91b68709b0cd2ce4860b2b",
+  "stream": 1288484057,
+  "W": "e7ca4dbd167ee698c58c81d06b421e8081d1be267fba4d50ea066a866da8f841",
+  "streams": "89e1a21231e00257b0e29e564f52ec5c8edf5a12dfd102b1bc7bfa9c2be0ba93",
+  "bands": {
+   "water": {
+    "blocks": 857196,
+    "n": 630176,
+    "low": 475,
+    "regions": 57,
+    "limits": [
+     98536,
+     195984,
+     288875,
+     0,
+     277373,
+     12195,
+     3696,
+     0,
+     131580
+    ]
+   },
+   "land": {
+    "blocks": 322452,
+    "n": 235447,
+    "low": 149,
+    "regions": 10,
+    "limits": [
+     86406,
+     115793,
+     30065,
+     0,
+     147220,
+     0,
+     0,
+     0,
+     102427
+    ]
+   }
+  },
+  "support": {
+   "blocks": 1179648,
+   "limits": [
+    0,
+    0,
+    0,
+    0,
+    576,
+    0,
+    0,
+    0,
+    0
+   ],
+   "n": 576
+  },
+  "arms": {
+   "constant": {
+    "signature": "9503fe8e6c0c7883e55bde54c288b652932ed41a80b7222bf2ad2e52f33cbed2",
+    "series": "ce26f90b5c0d63dffebcc3cc187e79835d0fff4c5e0136180d3fd9840b49a0a4",
+    "summary": {
+     "water": {
+      "cells": 23811,
+      "blocks": 857196,
+      "off": 630176,
+      "beyond": 576,
+      "offHits": 87436,
+      "beyondHits": 202,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 75847,
+        "left": 98,
+        "right": 79,
+        "complete": 75670,
+        "hours": 10.625003303819215,
+        "maxWind": 18.534116558741907,
+        "exceed": 134400,
+        "allHours": 806400,
+        "openUnits": 52491790,
+        "shiftedUnits": 58163684,
+        "quarterUnits": 69746952,
+        "openHours": 451218.8252148997,
+        "shiftedHours": 499974.3610315186
+       },
+       {
+        "level": 24.5,
+        "episodes": 294,
+        "left": 0,
+        "right": 0,
+        "complete": 294,
+        "hours": 8.204081632653061,
+        "maxWind": 26.373809523809523,
+        "exceed": 402,
+        "allHours": 2412,
+        "openUnits": 72592,
+        "shiftedUnits": 77324,
+        "quarterUnits": 112378,
+        "openHours": 624.0,
+        "shiftedHours": 664.676217765043
+       }
+      ]
+     },
+     "coast": {
+      "cells": 2066,
+      "blocks": 74376,
+      "off": 69621,
+      "beyond": 0,
+      "offHits": 9000,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 5892,
+        "left": 2,
+        "right": 23,
+        "complete": 5867,
+        "hours": 10.043633884438384,
+        "maxWind": 18.547767172319755,
+        "exceed": 9890,
+        "allHours": 59340,
+        "openUnits": 3947888,
+        "shiftedUnits": 4291596,
+        "quarterUnits": 5268504,
+        "openHours": 33936.0,
+        "shiftedHours": 36890.5100286533
+       },
+       {
+        "level": 24.5,
+        "episodes": 37,
+        "left": 0,
+        "right": 0,
+        "complete": 37,
+        "hours": 7.783783783783784,
+        "maxWind": 26.458108108108107,
+        "exceed": 48,
+        "allHours": 288,
+        "openUnits": 21638,
+        "shiftedUnits": 10470,
+        "quarterUnits": 26524,
+        "openHours": 186.0,
+        "shiftedHours": 90.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 1914,
+      "blocks": 68904,
+      "off": 62909,
+      "beyond": 576,
+      "offHits": 28296,
+      "beyondHits": 202,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 16164,
+        "left": 13,
+        "right": 6,
+        "complete": 16145,
+        "hours": 10.866150510994116,
+        "maxWind": 18.77749458036544,
+        "exceed": 29271,
+        "allHours": 175626,
+        "openUnits": 8441734,
+        "shiftedUnits": 9672596,
+        "quarterUnits": 15330174,
+        "openHours": 72565.04871060172,
+        "shiftedHours": 83145.52435530086
+       },
+       {
+        "level": 24.5,
+        "episodes": 174,
+        "left": 0,
+        "right": 0,
+        "complete": 174,
+        "hours": 7.793103448275863,
+        "maxWind": 26.654022988505744,
+        "exceed": 226,
+        "allHours": 1356,
+        "openUnits": 70498,
+        "shiftedUnits": 43974,
+        "quarterUnits": 101908,
+        "openHours": 606.0,
+        "shiftedHours": 378.0
+       }
+      ]
+     },
+     "land": {
+      "cells": 8957,
+      "blocks": 322452,
+      "off": 235447,
+      "beyond": 0,
+      "offHits": 4101,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2932,
+        "left": 0,
+        "right": 4,
+        "complete": 2928,
+        "hours": 9.49795081967213,
+        "maxWind": 19.371038251366123,
+        "exceed": 4639,
+        "allHours": 27834,
+        "openUnits": 2865290,
+        "shiftedUnits": 2865290,
+        "quarterUnits": 2865290,
+        "openHours": 24630.0,
+        "shiftedHours": 24630.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 85,
+        "left": 0,
+        "right": 0,
+        "complete": 85,
+        "hours": 10.094117647058823,
+        "maxWind": 24.63705882352942,
+        "exceed": 143,
+        "allHours": 858,
+        "openUnits": 90042,
+        "shiftedUnits": 90042,
+        "quarterUnits": 90042,
+        "openHours": 774.0,
+        "shiftedHours": 774.0
+       }
+      ]
+     }
+    }
+   },
+   "conditional": {
+    "signature": "e1860d7a16bfe9abda28401b4c956145ff995ac4ba548e60b9dbffc5d16287a8",
+    "series": "978dae3269aca7d9bcd1ba888ce7a7b946e68a1146d7cb802713745b6f89699a",
+    "summary": {
+     "water": {
+      "cells": 23811,
+      "blocks": 857196,
+      "off": 630176,
+      "beyond": 576,
+      "offHits": 86940,
+      "beyondHits": 198,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 81552,
+        "left": 98,
+        "right": 71,
+        "complete": 81383,
+        "hours": 9.8231817455734,
+        "maxWind": 18.563217748178367,
+        "exceed": 133588,
+        "allHours": 801528,
+        "openUnits": 51972780,
+        "shiftedUnits": 58402942,
+        "quarterUnits": 69365844,
+        "openHours": 446757.42120343837,
+        "shiftedHours": 502031.02005730657
+       },
+       {
+        "level": 24.5,
+        "episodes": 325,
+        "left": 0,
+        "right": 0,
+        "complete": 325,
+        "hours": 7.126153846153846,
+        "maxWind": 26.31369230769231,
+        "exceed": 386,
+        "allHours": 2316,
+        "openUnits": 62820,
+        "shiftedUnits": 93532,
+        "quarterUnits": 108888,
+        "openHours": 540.0,
+        "shiftedHours": 804.0
+       }
+      ]
+     },
+     "coast": {
+      "cells": 2066,
+      "blocks": 74376,
+      "off": 69621,
+      "beyond": 0,
+      "offHits": 8899,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 5994,
+        "left": 2,
+        "right": 22,
+        "complete": 5970,
+        "hours": 9.76683417085427,
+        "maxWind": 18.56715242881072,
+        "exceed": 9776,
+        "allHours": 58656,
+        "openUnits": 3876692,
+        "shiftedUnits": 4241340,
+        "quarterUnits": 5187536,
+        "openHours": 33324.0,
+        "shiftedHours": 36458.5100286533
+       },
+       {
+        "level": 24.5,
+        "episodes": 40,
+        "left": 0,
+        "right": 0,
+        "complete": 40,
+        "hours": 6.8999999999999995,
+        "maxWind": 26.307499999999997,
+        "exceed": 46,
+        "allHours": 276,
+        "openUnits": 17450,
+        "shiftedUnits": 11168,
+        "quarterUnits": 23732,
+        "openHours": 150.0,
+        "shiftedHours": 96.0
+       }
+      ]
+     },
+     "polar": {
+      "cells": 1914,
+      "blocks": 68904,
+      "off": 62909,
+      "beyond": 576,
+      "offHits": 28340,
+      "beyondHits": 198,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 17963,
+        "left": 13,
+        "right": 5,
+        "complete": 17945,
+        "hours": 9.779882975759264,
+        "maxWind": 18.81017275006966,
+        "exceed": 29280,
+        "allHours": 175680,
+        "openUnits": 8213088,
+        "shiftedUnits": 9727892,
+        "quarterUnits": 15321100,
+        "openHours": 70599.61031518625,
+        "shiftedHours": 83620.84813753581
+       },
+       {
+        "level": 24.5,
+        "episodes": 179,
+        "left": 0,
+        "right": 0,
+        "complete": 179,
+        "hours": 7.039106145251397,
+        "maxWind": 26.57737430167598,
+        "exceed": 210,
+        "allHours": 1260,
+        "openUnits": 57934,
+        "shiftedUnits": 40484,
+        "quarterUnits": 95626,
+        "openHours": 498.0,
+        "shiftedHours": 348.0
+       }
+      ]
+     },
+     "land": {
+      "cells": 8957,
+      "blocks": 322452,
+      "off": 235447,
+      "beyond": 0,
+      "offHits": 3913,
+      "beyondHits": 0,
+      "levels": [
+       {
+        "level": 17.2,
+        "episodes": 2906,
+        "left": 0,
+        "right": 3,
+        "complete": 2903,
+        "hours": 9.234584912159834,
+        "maxWind": 19.35141233207027,
+        "exceed": 4471,
+        "allHours": 26826,
+        "openUnits": 2768966,
+        "shiftedUnits": 2768966,
+        "quarterUnits": 2768966,
+        "openHours": 23802.0,
+        "shiftedHours": 23802.0
+       },
+       {
+        "level": 24.5,
+        "episodes": 81,
+        "left": 0,
+        "right": 0,
+        "complete": 81,
+        "hours": 11.925925925925926,
+        "maxWind": 24.64012345679013,
+        "exceed": 161,
+        "allHours": 966,
+        "openUnits": 102606,
+        "shiftedUnits": 102606,
+        "quarterUnits": 102606,
+        "openHours": 882.0,
+        "shiftedHours": 882.0
+       }
+      ]
+     }
+    }
+   }
+  }
+ }
+]

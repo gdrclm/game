@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Ветер на пути](../docs/context/review/phase2-lab/WIND_LINES.md) · `docs/context/review/phase2-lab/` → `wind_sphere.py:series,events`, `wind_lines.py:aggregate,measured`, `wind_overlap_tests.py`. На входе фактические часы всей линии из [[transport]]. Уточнение границ в `WIND_COMPAT_PLAN.md`.
+
 [Память ветра](../docs/context/review/phase2-lab/WIND_MEMORY.md) · `docs/context/review/phase2-lab/` → `wind_memory.py:rank_law`, `memory_events.py:path,spatial`, `wind_material.py:fit`, `surface_events.py:sample,signal`. Временные стыки, поверхность и редкие превышения проверять раздельно. [[transport]]
 
 `docs/context/review/phase2-lab/SPELLS.md` · `spell_library.py`, `spell_test.py`, `spell_events.py:episode,compare`. Длительность и соседство отдельны. Комбинация пика и фазы разрывает стык. Основа новой проверки в `MEMORY_PLAN.md`.

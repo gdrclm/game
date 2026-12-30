@@ -1,0 +1,346 @@
+[
+ {
+  "version": "lab-line-event-overlap-1",
+  "i": 5,
+  "seed": 2027808484,
+  "physical": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "calendar": "a88edf144a4932cca6c685d38b2bf57e6329d270586059052713bc2c94899061",
+  "context": "de29b270f01b1377410e716ab01d4ffaacdc36453db98a182d958cbdcf9c959d",
+  "source": "3a64241021a6041659a0fbb5968c98602f5ad9251400ea79322385c0cd67c8ab",
+  "routes": "3d430d910e66850d8c753431ef8b6f019a354aac4c478868d3e7e9c6fa7d9e98",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+  "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c",
+  "innovations": "257112dd3f567fca5da43aaa7e2b9a867d5b13e5bfa4acdc5ae40820bbfceeff",
+  "signatures": {
+   "constant": "0cbc83eb7250d1237620a5b519458a6d85b12f10221cb16f0a858c4f2ef184c0",
+   "conditional": "bed7939ef12ef47885d4d6b993936d799f160eb1980f382d960df57afad67b75"
+  },
+  "sha": "62fdd9ab2f12fe6e2d74133e4813697bdca643b76dfed88bdd19167061070e05",
+  "changed": [
+   31,
+   0
+  ],
+  "total": 45,
+  "measures": {
+   "constant": [
+    {
+     "active": 38,
+     "closed": 0,
+     "partial": 17,
+     "shifted": 17,
+     "openHours": 315469.4485842027,
+     "exposedHours": 8163.424739195231,
+     "shiftedHours": 10465.430700447094,
+     "weightedHours": 355.90846615488346,
+     "singleHours": 448.1824525213629,
+     "allHours": 822.558978248636,
+     "outsideHours": 173.07657479981148,
+     "atRisk": 5295.254843517138
+    },
+    {
+     "active": 0,
+     "closed": 1,
+     "partial": 0,
+     "shifted": 1,
+     "openHours": 315469.4485842027,
+     "exposedHours": 0.0,
+     "shiftedHours": 6.0,
+     "weightedHours": 0.0,
+     "singleHours": 0.0,
+     "allHours": 0.10778802304178516,
+     "outsideHours": 0.0,
+     "atRisk": 0.0
+    }
+   ],
+   "conditional": [
+    {
+     "active": 36,
+     "closed": 0,
+     "partial": 17,
+     "shifted": 17,
+     "openHours": 315469.4485842027,
+     "exposedHours": 8175.424739195231,
+     "shiftedHours": 10243.430700447094,
+     "weightedHours": 348.6921890105585,
+     "singleHours": 440.0227435823356,
+     "allHours": 814.0279454212655,
+     "outsideHours": 166.93790865641475,
+     "atRisk": 5301.254843517138
+    },
+    {
+     "active": 0,
+     "closed": 0,
+     "partial": 0,
+     "shifted": 0,
+     "openHours": 315469.4485842027,
+     "exposedHours": 0.0,
+     "shiftedHours": 0.0,
+     "weightedHours": 0.0,
+     "singleHours": 0.0,
+     "allHours": 0.0,
+     "outsideHours": 0.0,
+     "atRisk": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "version": "lab-line-event-overlap-1",
+  "i": 6,
+  "seed": 1168653571,
+  "physical": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "calendar": "6823b5a7c38ffd8c4a2bd7edeee04840bdbda97117698eb97addcac848c5ae0f",
+  "context": "b4c1b496b603bbee7ecc85c6587c3338719d07ed908f6220cc58e173294728e2",
+  "source": "785f61f5e6fdbd0eb9c66afe45ffc651c4ef4b89f558eb285413d5259ccfc37c",
+  "routes": "8d87b5676f6833ad9f2789a30b1d2c26ff0c3e29f5e4c039f80cfba9592a7cef",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+  "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2",
+  "innovations": "06e1458c6313a2965903f4425261277c9d834260ea040203dff549baf57c03e4",
+  "signatures": {
+   "constant": "6913770ca693c01785bc4a17eb9a932ddc426d1de3d01b6c1b16f1566efee171",
+   "conditional": "be3087b96addf3cbc1069ba7c4d2a63a392f308266f1394d2c61c2f9977e054f"
+  },
+  "sha": "dfdd82d6ccdfe0c62ad7a109836ad4309b4a99e55541bb32fa419aecfd9ed8c6",
+  "changed": [
+   26,
+   0
+  ],
+  "total": 45,
+  "measures": {
+   "constant": [
+    {
+     "active": 28,
+     "closed": 0,
+     "partial": 10,
+     "shifted": 10,
+     "openHours": 351265.01319261215,
+     "exposedHours": 8273.255936675461,
+     "shiftedHours": 10320.490765171504,
+     "weightedHours": 241.14992537076185,
+     "singleHours": 325.4824278533044,
+     "allHours": 535.3773577358531,
+     "outsideHours": 150.7486050005914,
+     "atRisk": 6216.0
+    },
+    {
+     "active": 0,
+     "closed": 5,
+     "partial": 0,
+     "shifted": 2,
+     "openHours": 351265.01319261215,
+     "exposedHours": 0.0,
+     "shiftedHours": 18.0,
+     "weightedHours": 0.0,
+     "singleHours": 0.0,
+     "allHours": 1.9560298345146654,
+     "outsideHours": 0.0,
+     "atRisk": 0.0
+    }
+   ],
+   "conditional": [
+    {
+     "active": 27,
+     "closed": 0,
+     "partial": 10,
+     "shifted": 10,
+     "openHours": 351265.01319261215,
+     "exposedHours": 8093.255936675461,
+     "shiftedHours": 10164.490765171504,
+     "weightedHours": 239.9618110871514,
+     "singleHours": 325.0743457888279,
+     "allHours": 536.0610300586492,
+     "outsideHours": 150.1430234092003,
+     "atRisk": 6059.255936675461
+    },
+    {
+     "active": 0,
+     "closed": 6,
+     "partial": 0,
+     "shifted": 2,
+     "openHours": 351265.01319261215,
+     "exposedHours": 0.0,
+     "shiftedHours": 12.0,
+     "weightedHours": 0.0,
+     "singleHours": 0.0,
+     "allHours": 1.2871739292058655,
+     "outsideHours": 0.0,
+     "atRisk": 0.0
+    }
+   ]
+  }
+ },
+ {
+  "version": "lab-line-event-overlap-1",
+  "i": 10,
+  "seed": 1541067307,
+  "physical": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "calendar": "00188e10e848422e449efb8642cc2fd64c9f25ac71636ac31710b3a2cd1aab6b",
+  "context": "680ab4a74e23b8f930a05489388d4134a866f36bc2931257e7b0d1aefd6e7582",
+  "source": "bb7a2a698424cb943cfc132d6fd234490a5a9c02cebaa898e25d3287c0f09d69",
+  "routes": "2a473c2c50efd176610cc76522595c84e37e0d60ca6ce5794348fc02f325c1c4",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "W": "16a8bdfc9d8e125c94b72b99bdc6700c3b2429cf97eb28f8e4234282cc0539b3",
+  "streams": "300bd68282ec314b878bd88754936acd1de266c177b237f1cf569b8d096fdc98",
+  "innovations": "f8a9204af681033617be758ae0142b0bcc3747823b67fee3e24cbf6e15254d95",
+  "signatures": {
+   "constant": "b09fc156bec094e080919a6c971e52f724f872889f9fc5a9dfb58f68a92ba58d",
+   "conditional": "081620afa40addabeefc92c5cfcc09b67187325400525de2f06fe54b9f0eef0c"
+  },
+  "sha": "48e04657d80282b180f52f84364d1bc191037a4614e9df2d7164ca3ac23dd9e0",
+  "changed": [
+   28,
+   0
+  ],
+  "total": 45,
+  "measures": {
+   "constant": [
+    {
+     "active": 31,
+     "closed": 0,
+     "partial": 11,
+     "shifted": 11,
+     "openHours": 342246.9195751138,
+     "exposedHours": 6393.751138088012,
+     "shiftedHours": 6628.388467374811,
+     "weightedHours": 305.94502565303117,
+     "singleHours": 361.7332272563825,
+     "allHours": 605.9260146214899,
+     "outsideHours": 150.5589019570579,
+     "atRisk": 4161.751138088012
+    },
+    {
+     "active": 2,
+     "closed": 3,
+     "partial": 0,
+     "shifted": 4,
+     "openHours": 342246.9195751138,
+     "exposedHours": 24.0,
+     "shiftedHours": 24.0,
+     "weightedHours": 0.8436154912228587,
+     "singleHours": 0.8436154912228587,
+     "allHours": 1.4801120376937424,
+     "outsideHours": 0.8436154912228587,
+     "atRisk": 24.0
+    }
+   ],
+   "conditional": [
+    {
+     "active": 28,
+     "closed": 0,
+     "partial": 11,
+     "shifted": 11,
+     "openHours": 342246.9195751138,
+     "exposedHours": 6327.751138088012,
+     "shiftedHours": 6610.388467374811,
+     "weightedHours": 306.4059146490852,
+     "singleHours": 361.4076424127504,
+     "allHours": 622.2796107685015,
+     "outsideHours": 151.51877202051,
+     "atRisk": 4173.751138088012
+    },
+    {
+     "active": 2,
+     "closed": 2,
+     "partial": 0,
+     "shifted": 3,
+     "openHours": 342246.9195751138,
+     "exposedHours": 24.0,
+     "shiftedHours": 24.0,
+     "weightedHours": 0.8436154912228587,
+     "singleHours": 0.8436154912228587,
+     "allHours": 1.4860452944252922,
+     "outsideHours": 0.8436154912228587,
+     "atRisk": 24.0
+    }
+   ]
+  }
+ },
+ {
+  "version": "lab-line-event-overlap-1",
+  "i": 11,
+  "seed": 2027109451,
+  "physical": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "calendar": "50d256a9aacfe03ca2a74a35de9099dadaa0bbf86b8ff9f00d77e48271689de9",
+  "context": "dc4a596c6339a3bed09ccc21fc1615752f506873d9a5ed41cfaf2c38d5d7423c",
+  "source": "9cfbb34c124496a763e8683176b90db5d17fd1cd5798fa6ab0e4f31a8028f3f0",
+  "routes": "61d0c6747e71c9893fdf8fdae75a4474ace20539f6838f3971b3d7e60ea41e8e",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "W": "e7ca4dbd167ee698c58c81d06b421e8081d1be267fba4d50ea066a866da8f841",
+  "streams": "89e1a21231e00257b0e29e564f52ec5c8edf5a12dfd102b1bc7bfa9c2be0ba93",
+  "innovations": "493442556276b72b85e72fb0c45d5a2914e0efcc5a91b68709b0cd2ce4860b2b",
+  "signatures": {
+   "constant": "9503fe8e6c0c7883e55bde54c288b652932ed41a80b7222bf2ad2e52f33cbed2",
+   "conditional": "e1860d7a16bfe9abda28401b4c956145ff995ac4ba548e60b9dbffc5d16287a8"
+  },
+  "sha": "c38c302dcb2e0f1235354e8df62c5e3152253e54eb157e31804295f4d55abe4a",
+  "changed": [
+   19,
+   1
+  ],
+  "total": 45,
+  "measures": {
+   "constant": [
+    {
+     "active": 24,
+     "closed": 0,
+     "partial": 6,
+     "shifted": 7,
+     "openHours": 357953.4670487106,
+     "exposedHours": 5184.0,
+     "shiftedHours": 5712.0,
+     "weightedHours": 176.92154891465455,
+     "singleHours": 223.2613181520931,
+     "allHours": 427.7190172315539,
+     "outsideHours": 134.6725908618928,
+     "atRisk": 4038.0
+    },
+    {
+     "active": 1,
+     "closed": 2,
+     "partial": 0,
+     "shifted": 2,
+     "openHours": 357953.4670487106,
+     "exposedHours": 6.0,
+     "shiftedHours": 18.0,
+     "weightedHours": 0.6190975033003198,
+     "singleHours": 0.6190975033003198,
+     "allHours": 0.913659066811553,
+     "outsideHours": 0.6190975033003198,
+     "atRisk": 6.0
+    }
+   ],
+   "conditional": [
+    {
+     "active": 23,
+     "closed": 0,
+     "partial": 6,
+     "shifted": 6,
+     "openHours": 357953.4670487106,
+     "exposedHours": 5118.0,
+     "shiftedHours": 5664.0,
+     "weightedHours": 176.74607284312305,
+     "singleHours": 220.95533522046446,
+     "allHours": 431.00397826585123,
+     "outsideHours": 135.5450325481045,
+     "atRisk": 4044.0
+    },
+    {
+     "active": 2,
+     "closed": 0,
+     "partial": 0,
+     "shifted": 2,
+     "openHours": 357953.4670487106,
+     "exposedHours": 12.0,
+     "shiftedHours": 18.0,
+     "weightedHours": 0.6669818852225109,
+     "singleHours": 0.6669818852225109,
+     "allHours": 0.9122003449778144,
+     "outsideHours": 0.6669818852225109,
+     "atRisk": 12.0
+    }
+   ]
+  }
+ }
+]

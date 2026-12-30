@@ -1,0 +1,57 @@
+{
+ "version": "lab-line-event-overlap-1",
+ "sizes": [
+  1,
+  3,
+  179,
+  359,
+  360,
+  361,
+  659,
+  671,
+  698,
+  758
+ ],
+ "unitChecks": 5830560,
+ "rejected": [
+  "nonboolean",
+  "short year",
+  "duplicate observation",
+  "unaddressed event",
+  "inconsistent maximum",
+  "wrong threshold",
+  "double counted address",
+  "invented length",
+  "inactive lane",
+  "unconfirmed passage"
+ ],
+ "example": {
+  "level": 17.2,
+  "slots": 2,
+  "stepUnits": 1036080,
+  "openHours": 8634.0,
+  "exposedHours": 6.0,
+  "shiftedHours": 12.0,
+  "weightedHours": 4.5,
+  "singleHours": 5.25,
+  "allHours": 6.0,
+  "outsideHours": 4.5,
+  "atRisk": 6.0,
+  "starts": 2,
+  "peak": 24.55,
+  "maxExtent": 0.75,
+  "quarters": [
+   2154.0,
+   2160.0,
+   2160.0,
+   2160.0
+  ],
+  "exposure": [
+   6.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "source": "8781304802ca9fe817682422b1d76526aeb1576f96e92b30eb15f0544006b0ad"
+}
