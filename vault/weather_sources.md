@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Пересечения](../docs/context/review/phase2-lab/WIND_TIMING.md) · `docs/context/review/phase2-lab/wind_pulse.py:calculate,metrics` → `wind_series_owner.py:one`. Возврат требует полного прошлого. Редкие начала отличать от нарастания фонового напора.
+
 [Прямая опора](../docs/context/review/phase2-lab/WIND_NEIGHBORS.md) · `docs/context/review/phase2-lab/wind_neighbors.py` → `Support.query`, `links`, `run`. Удалённость и выход из диапазона группы независимы. Следующий контроль `WIND_TIMING_PLAN.md`.
 
 [Общая сетка](../docs/context/review/phase2-lab/WIND_AREA.md) · `docs/context/review/phase2-lab/wind_area.py:mapping, project, differences` измеряют пересечения на шве и полюсах. `wind_area.py:run` сверяет каскадные и прямые измерения.

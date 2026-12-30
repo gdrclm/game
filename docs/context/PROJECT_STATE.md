@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Измеренные переправы](review/phase2-lab/ISLAND_LINES.md) и [вода](review/phase2-lab/SITE_RESOURCE.md) проверены для 86 групп, 322 пар, 754 разных путей. Прямой доступ, обход и пересадка разделены. 11 коллекций. [Погода](review/phase2-lab/WIND_NEIGHBORS.md), строгий итог, F8/F9 и Foundation Closure открыты.
+[Измерения времени](review/phase2-lab/WIND_TIMING.md) на пяти архивных годах и четырёх сферах различают импульсы и редкие пересечения. Редкие события и перенос местных повторов требуют проверки. [Прямые пути](review/phase2-lab/ISLAND_LINES.md) использованы для исследования значимости групп. Полный строгий вход и приёмка впереди.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
