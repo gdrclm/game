@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Загрузить [измеренные зоны](review/phase2-lab/ISOLATION.md) через `isolation_checks.cjs:load`. Проверить совместное присутствие природной опоры и объёма обмена. Параллельно выполнить [проверку измерителей](review/phase2-lab/WIND_COMPAT_PLAN.md). Далее географические архипелаги, роли, отчёт и приём потребителями. Не повторять Atlas-5.
+Проверить [локальную водную обеспеченность](review/phase2-lab/SITE_PLAN.md) с `route_state.py:load`, `water_support.py:contact` и `isolation_checks.cjs:load`. Собрать привязки географических групп. Параллельно измерить [эффект площади](review/phase2-lab/WIND_AREA_PLAN.md) через `wind_gauge_fit.py:check`. Сохраняются решения B/B/B/B/B/B, строгий вход и отдельная проверка потребителей.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

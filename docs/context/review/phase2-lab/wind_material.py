@@ -25,7 +25,9 @@ def decode_material(t,x):
     return hit,surf
 
 
-def fit(root):
+def fit(root,*,transform=None,filename='wind-material.npz',version=VERSION):
+    if (transform is None)!=(version==VERSION) or (transform is None)!=(filename=='wind-material.npz'):
+        raise ValueError('version the alternative separately')
     import sklearn
     from sklearn.tree import DecisionTreeRegressor
     baseline=read(E/'wind-law.json')
@@ -34,6 +36,11 @@ def fit(root):
     for year,stamp in zip(TRAIN,baseline['train'],strict=True):
         a=source(root,year)
         assert content(a)==stamp['hash'] and year==stamp['year']
+        if transform is not None:
+            x=transform(a['x'])
+            assert x.shape==a['x'].shape and np.isfinite(x).all()
+            assert np.array_equal(x[...,:2],a['x'][...,:2]) and np.array_equal(x[...,4:],a['x'][...,4:])
+            a['x']=x
         rows.append(split(a,0,96))
         del a
     x,y,w=[np.concatenate(v) for v in zip(*rows,strict=True)]
@@ -97,9 +104,9 @@ def fit(root):
         join.append(value)
         notes[name].update(inside=float(np.average(t['rho'][label[s]],weights=w[s])),across=value)
     t['across']=np.array(join)
-    save(str(root/'wind-material.npz'),**t)
-    assert content(t)==content(unpack(root/'wind-material.npz'))
-    return dict(version=VERSION,sklearn=sklearn.__version__,features=FEATURE_NAMES,train=baseline['train'],
+    save(str(root/filename),**t)
+    assert content(t)==content(unpack(root/filename))
+    return dict(version=version,sklearn=sklearn.__version__,features=FEATURE_NAMES,train=baseline['train'],
         n=len(x),groups=len(count),observations=notes,hash=content(t))
 
 
