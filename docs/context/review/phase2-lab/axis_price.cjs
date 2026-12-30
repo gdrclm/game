@@ -12,11 +12,7 @@ const version='lab-route-price-1';
 const straits=net.buildStraitPressureContext({carvedStraitCount:0,candidateCount:0,thinCorridorCellCount:0,straitPassages:[]});
 assert.equal(straits.pressureBias,0);
 const field=x=>({width:1,height:1,values:[metric(x,'site')]});
-function faces(a){
-    const x=a%256,y=Math.floor(a/256);
-    return [[1,0],[-1,0],[0,1],[0,-1]].map(([dx,dy])=>
-        y+dy<0||y+dy>=128||Math.floor((x+dx)/128)!==Math.floor(x/128)?256*y+255-x:a+256*dy+dx);
-}
+const {faces}=A;
 function inputs(s,omit=true){
     const {v,data}=s;
     const {body,sea}=v.w.support.mesh;
@@ -100,7 +96,7 @@ function toll(s,sites,entry,sea,reverse=false){
 const range=xs=>[Math.min(...xs),Math.max(...xs)];
 function price(out,i){
     const s=A.source(out,i),{v,g,u,item}=s;
-    const cores=A.coreInputs(s);
+    const cores=A.archivedCores(s);
     const t=A.targets(s,cores);
     const shuffled=A.targets(s,cores.slice().reverse());
     assert.deepEqual(shuffled,t);
@@ -127,7 +123,7 @@ function price(out,i){
     assert(changes.every(x=>x.move.changed>0));
     assert.equal(C.hash(g),u.pressure);
     assert.deepEqual(inputs(s).row,row);
-    assert.deepEqual(A.targets(s,A.coreInputs(s)),t);
+    assert.deepEqual(A.targets(s,A.archivedCores(s)),t);
     const spec={version,seed:u.seed,i,source:item.sha,pressure:u.pressure,reach:u.reach,
         referenceKm:u.referenceKm,limit:t.pool.limit};
     const fields={movement,transfer,choke:row.map(k=>k.choke),unique:row.map(k=>k.wet?null:k.thermal)};

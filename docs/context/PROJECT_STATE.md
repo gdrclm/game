@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Архипелаги](review/phase2-lab/ARCHIPELAGO.md) восстановлены для 86 групп, 200 привязок к стратегическим путям. На четырёх сферах подтверждены 12 из 13 коллекций. Нет `strategicRegions` и `validationReport`. [Ритм](review/phase2-lab/WIND_TIMING.md) требует проверки переноса. Приёмка, F8/F9 и Foundation Closure открыты.
+[Материковая опора](review/phase2-lab/MAINLAND_SUPPORT.md) восстановлена на 12 материках. Разделены внутренние преграды и морская граница. Изменились 64 потенциала, 49 зон и уязвимость 32 групп. Доказано сохранение 180 путей. На четырёх сферах 12 из 13 коллекций. Открыты `strategicRegions`, `validationReport`, [ритм погоды](review/phase2-lab/WIND_BIND_PLAN.md), строгий пакет, приёмка, F8/F9 и Foundation Closure.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

@@ -1,5 +1,7 @@
 # transport
 
+[Граница материка](../docs/context/review/phase2-lab/MAINLAND_SUPPORT.md) · `docs/context/review/phase2-lab/strategy_support.cjs:load(out,i)` возвращает все сухие секторы в `continental` и исходные зоны `islandSource`. `axis_endpoints.cjs:boundary` различает преграды и море, `edge_binding.cjs:project` перепроверяет выбор и пересчитывает зависимые записи. `archivedCores` только для воспроизведения старого опыта. → [[phase2]]
+
 [Значимость](../docs/context/review/phase2-lab/ARCHIPELAGO.md) · `docs/context/review/phase2-lab/archipelago_checks.cjs:load` → `archipelago_owner.cjs:evaluate`, `archipelago_links.cjs:collect`, `archipelago_window.cjs:service`. 12 коллекций. Стратегия и отчёт пока отсутствуют. [[phase2]]
 
 [Сообщение архипелагов](../docs/context/review/phase2-lab/ISLAND_LINES.md) · `docs/context/review/phase2-lab/island_lines.py:problem,pair` → `island_access.cjs:summarize` → `island_checks.cjs:load`. `communication.groups` содержит парные часы, цены и длительность без пересадки.

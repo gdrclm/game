@@ -58,7 +58,7 @@ function context(u,mesh){
     assert.equal(waterFringeCells.size,u.drainage.fringeCells);
     return {size,flowAccumulationField:{values},hydrologyLookups:{watershedByCell,riverLineCells,waterFringeCells}};
 }
-function coreInputs(b){
+function substrate(b){
     const {u,v}=b,mesh=v.w.support.mesh;
     const env=context(u,mesh);
     const work=new Map(),seen=new Set();
@@ -79,8 +79,50 @@ function coreInputs(b){
             continentPassabilitySummary:{meanHydrologySupport:all.hydrologySupport},
             leadingCorePotentialScore:0});
     }
+    return {work,regions,seen,mesh};
+}
+function faces(a){
+    const x=a%256,y=Math.floor(a/256);
+    return [[1,0],[-1,0],[0,1],[0,-1]].map(([dx,dy])=>
+        y+dy<0||y+dy>=128||Math.floor((x+dx)/128)!==Math.floor(x/128)?256*y+255-x:a+256*dy+dx);
+}
+// Access sectors stop at a flooded interior cell. Only a face outside the
+// physical body can supply the coastal-access term of the cohesion owner.
+function boundary(a,body){
+    const same=new Set(a.cells);
+    assert.equal(same.size,a.cells.length);
+    let exterior=0,barrier=0,coast=0,affected=0;
+    for(const k of a.cells){
+        assert.equal(body[k],a.body);
+        const adjacent=faces(k).filter(h=>!same.has(h));
+        const water=adjacent.filter(h=>body[h]===-1);
+        assert(adjacent.every(h=>body[h]===a.body||body[h]===-1));
+        exterior+=water.length;
+        barrier+=adjacent.length-water.length;
+        if(water.length)coast++;
+        if(water.length<adjacent.length)affected++;
+    }
+    assert.equal(exterior+barrier,a.outside);
+    assert.equal(coast/a.cells.length,a.coast);
+    assert.equal(affected,a.barriers);
+    return {exterior,barrier,coast,affected};
+}
+function segmentFor(a,index,body,exterior){
+    const n=a.cells.length;
+    return {regionalSegmentId:'access_'+a.access,segmentIndex:index,cellIndices:a.cells,cellCount:n,
+        continentBodyId:'body_'+a.body,continentId:body.isMain?'body_'+a.body:'',continentCellRatio:n/body.area,
+        meanInteriorPassability:metric(a.passability,'slope'),meanClimateStress:metric(a.stress,'stress'),
+        barrierContactCellRatio:metric(a.barriers/n,'barrier'),exteriorEdgeCount:exterior,
+        barrierSeparatedNeighborSegmentIds:a.adjacent.map(k=>'access_'+k),
+        reliefTypeMix:[{reliefType:'coast',cellRatio:metric(a.coast,'coastal fraction')}]};
+}
+const archivedCores=b=>score(b,true);
+const coreInputs=b=>score(b,false);
+function score(b,replay){
+    const {u}=b;
+    const {work,regions,seen,mesh}=substrate(b);
     const incomplete=u.cores.map((a,index)=>{
-        const c=work.get(a.body),body=u.bodies[a.body],n=a.cells.length;
+        const c=work.get(a.body),body=u.bodies[a.body];
         assert.equal(a.index,index);
         assert(a.cells.includes(a.cell)&&a.cells.includes(a.access)&&a.cells[0]===a.access);
         assert.equal(mesh.rock[a.cell],a.rock);
@@ -90,12 +132,8 @@ function coreInputs(b){
         }
         assert(a.cellTime>0&&a.cellTime<=body.area*u.steps);
         const size=a.cellTime/(body.area*u.steps);
-        const segment={regionalSegmentId:'access_'+a.access,segmentIndex:index,cellIndices:a.cells,cellCount:n,
-            continentBodyId:'body_'+a.body,continentId:body.isMain?'body_'+a.body:'',continentCellRatio:n/body.area,
-            meanInteriorPassability:metric(a.passability,'slope'),meanClimateStress:metric(a.stress,'stress'),
-            barrierContactCellRatio:metric(a.barriers/n,'barrier'),exteriorEdgeCount:a.outside,
-            barrierSeparatedNeighborSegmentIds:a.adjacent.map(k=>'access_'+k),
-            reliefTypeMix:[{reliefType:'coast',cellRatio:metric(a.coast,'coastal fraction')}]};
+        const edges=boundary(a,mesh.body);
+        const segment=segmentFor(a,index,body,replay?a.outside:edges.exterior);
         const corePotential=hyd.buildSegmentCorePotentialSummary(segment,c);
         metric(corePotential.corePotentialScore,'core');
         c.leadingCorePotentialScore=Math.max(c.leadingCorePotentialScore,corePotential.corePotentialScore);
@@ -186,4 +224,4 @@ function targets(b,cores){
         allMainland:g.continents.length,missed,island:unique.size,
         shores:coast.length,transfer:coast.filter(r=>r.pick!==null).length,limit:net.MAX_MAJOR_ROUTE_ENDPOINTS}};
 }
-module.exports={source,coreInputs,targets};
+module.exports={source,coreInputs,targets,substrate,faces,boundary,segmentFor,archivedCores};

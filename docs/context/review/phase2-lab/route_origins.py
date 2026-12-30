@@ -73,9 +73,8 @@ def drainage(s):
                 fringeCells=int(fringe[cells].sum()))
 
 
-def interiors(s):
+def surface_metrics(s):
     p,t=s.p,s.t
-    count,near=dry_components(s)
     adjacent=p.neighbors
     # Horizontal projection of a unit step along the observed slope. The same
     # elevation support is used on both sides, independently of subcell refinement.
@@ -96,6 +95,13 @@ def interiors(s):
     coast=(t.liquid[adjacent]).any(1)
     barrier=((t.body[adjacent]==t.body[:,None])&~t.clear[adjacent]).any(1)
     ext=(t.access[adjacent]!=t.access[:,None])
+    return scores,coast,barrier,ext
+
+
+def interiors(s):
+    p,t=s.p,s.t
+    count,near=dry_components(s)
+    scores,coast,barrier,ext=surface_metrics(s)
     main=set(v['anchorCell'] for v in s.kin['continents'])
     rows=[]
     bodies={}

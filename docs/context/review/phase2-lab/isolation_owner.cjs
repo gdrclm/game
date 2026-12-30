@@ -122,7 +122,7 @@ function bundle(x){
     }
     return {links,coverage,corridors,chokes,climate,wear,wind,pressure};
 }
-function project(x,h,mode='annual'){
+function project(x,h,mode='annual',observe){
     assert(['annual','instant','best','noIncidence','paired','withdrawal'].includes(mode));
     const {c,g,delivery:d}=x;
     const {links,coverage,corridors,chokes,climate,wind,wear,pressure}=h;
@@ -171,6 +171,7 @@ function project(x,h,mode='annual'){
     // The historical singleton fallback is not evidence that a spherical zone qualifies.
     if(out.output.summary.fallbackUsed||clusters.summary.fallbackUsed)
         return {rows,insufficient:true,isolatedZones:[],clusters:[],mapping:[]};
+    if(observe)observe({isolatedZones:out.output,peripheryClusters:clusters});
     const packet=packaging.buildIsolatedZonePackageLayer({intermediateOutputs:{
         isolatedZones:out.output,hybridConnectivityGraph:{nodes:hybridNodes}}});
     const byId=new Map(rows.map((q,k)=>[q.nodeId,k]));
@@ -192,9 +193,9 @@ function project(x,h,mode='annual'){
     }
     return {rows,insufficient:false,isolatedZones:packet,clusters:clusters.clusters,mapping};
 }
-function build(x){
+function build(x,observe){
     const h=bundle(x);
-    const a=project(x,h);
+    const a=project(x,h,'annual',observe);
     assert(!a.insufficient,'no measured threshold crossing');
     const g={...x.g,isolatedZones:a.isolatedZones};
     return {...x,g,isolation:a,h};

@@ -44,7 +44,7 @@ function open(out,i){
     assert.equal(verify.source,hashes.detours);
     assert.equal(verify.paths,shift.paths);
     assert.deepEqual(axes.terminals,price.ends);
-    assert.deepEqual(E.targets(source,E.coreInputs(source)).ends,price.ends);
+    assert.deepEqual(E.targets(source,E.archivedCores(source)).ends,price.ends);
     const coast=JSON.parse(v.w.blob('coast'));
     assert.equal(C.rawHash(v.w.blob('coast')),u.bank);
     assert.deepEqual(axes.routes.map(id),shift.fixed.map(id));
