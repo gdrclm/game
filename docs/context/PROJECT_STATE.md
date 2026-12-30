@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Измерения времени](review/phase2-lab/WIND_TIMING.md) на пяти архивных годах и четырёх сферах различают импульсы и редкие пересечения. Редкие события и перенос местных повторов требуют проверки. [Прямые пути](review/phase2-lab/ISLAND_LINES.md) использованы для исследования значимости групп. Полный строгий вход и приёмка впереди.
+[Архипелаги](review/phase2-lab/ARCHIPELAGO.md) восстановлены для 86 групп, 200 привязок к стратегическим путям. На четырёх сферах подтверждены 12 из 13 коллекций. Нет `strategicRegions` и `validationReport`. [Ритм](review/phase2-lab/WIND_TIMING.md) требует проверки переноса. Приёмка, F8/F9 и Foundation Closure открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

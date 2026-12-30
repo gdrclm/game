@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Завершить проверку [владельца архипелагов](review/phase2-lab/ARCHIPELAGO_PLAN.md), отделить разрыв свидетельства от закрытия пути. Проверить [адресное время](review/phase2-lab/WIND_BIND_PLAN.md) по фактическим полосам и морям. Дальше стратегические области и валидация.
+Загрузить `archipelago_checks.cjs:load` и выполнить [проверку стратегических областей](review/phase2-lab/STRATEGY_PLAN.md) с реальными источниками и прежними порогами. Параллельно [сопоставить время по адресам](review/phase2-lab/WIND_BIND_PLAN.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

@@ -1,5 +1,7 @@
 # transport
 
+[Значимость](../docs/context/review/phase2-lab/ARCHIPELAGO.md) · `docs/context/review/phase2-lab/archipelago_checks.cjs:load` → `archipelago_owner.cjs:evaluate`, `archipelago_links.cjs:collect`, `archipelago_window.cjs:service`. 12 коллекций. Стратегия и отчёт пока отсутствуют. [[phase2]]
+
 [Сообщение архипелагов](../docs/context/review/phase2-lab/ISLAND_LINES.md) · `docs/context/review/phase2-lab/island_lines.py:problem,pair` → `island_access.cjs:summarize` → `island_checks.cjs:load`. `communication.groups` содержит парные часы, цены и длительность без пересадки.
 
 [Вода по месту](../docs/context/review/phase2-lab/SITE_RESOURCE.md) · `docs/context/review/phase2-lab/site_resource.py:make` → `site_binding.cjs:bind` → `site_clock.cjs:measure` → `site_profile.cjs:at` → `site_checks.cjs:load(out,i)` возвращает `site`, `waterSites`, `siteReceipt`. Участки без высадки сохраняются в теле.

@@ -25,7 +25,7 @@ const support=compileFunction('"use strict";\n'+script+';return qualifyingEdges;
     [...Object.keys(net),'macroRoutes','hybridConnectivityGraph','routeCostSurface','islandPassages'],
     {filename:macro+'#measured-route-support'});
 
-function edges(c,scans,reverse=false){
+function edges(c,scans,reverse=false,inspect){
     const map=new Map();
     const rows=c.axes.routes.map((r,j)=>{
         const v=scans[j];
@@ -51,6 +51,7 @@ function edges(c,scans,reverse=false){
     const table=support(...Object.values(net),{candidateRoutes:input},{edges:reverse?data.reverse():data},{edgeCosts:data},[]);
     const id=C.index(table,'edgeId');
     assert.equal(id.size,data.length);
+    if(inspect)inspect(id,rows);
     const values=rows.map(({routeId,edgePathIds,meanEdgeRouteCost},j)=>{
         const row=scans[j];
         let shared=0,total=0;
