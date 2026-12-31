@@ -1,0 +1,237 @@
+{
+ "toy": {
+  "results": [
+   {
+    "stormCadence": 0,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 0
+   },
+   {
+    "stormCadence": 0,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 0
+   },
+   {
+    "stormCadence": 0.001388888888888889,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 1
+   },
+   {
+    "stormCadence": 0.002777777777777778,
+    "stormBurstClustering": 0.0014285714285714286,
+    "calmToStormTransitionSharpness": 1
+   },
+   {
+    "stormCadence": 0.002777777777777778,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 1
+   },
+   {
+    "stormCadence": 0,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 0
+   },
+   {
+    "stormCadence": 0.001388888888888889,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 0.0008161599333613712
+   },
+   {
+    "stormCadence": 0.001388888888888889,
+    "stormBurstClustering": 0,
+    "calmToStormTransitionSharpness": 1
+   }
+  ],
+  "negative": 7
+ },
+ "worlds": [
+  {
+   "seed": 1541067307,
+   "i": 10,
+   "mask": "836ab4bfdb6a3f846b66f696c3068a60951fa4f6e5310c4849703a47e31b5067",
+   "sha": "01a8cb71a40015c6fd68e95b79b8b3b2209a4b71ca0c646e8758f6d370761c75",
+   "n": 3035,
+   "active": 68,
+   "silent": 662,
+   "eligible": 68,
+   "starts": 491,
+   "repeated": 25,
+   "inSupport": 0,
+   "fields": {
+    "stormCadence": {
+     "nonzero": 68,
+     "lost": 0,
+     "mean": 0.000023
+    },
+    "stormBurstClustering": {
+     "nonzero": 10,
+     "lost": 0,
+     "mean": 0.000003
+    },
+    "calmToStormTransitionSharpness": {
+     "nonzero": 68,
+     "lost": 0,
+     "mean": 0.005925
+    }
+   },
+   "effects": {
+    "stormCadence": [
+     [
+      "band_0",
+      0.000027
+     ]
+    ],
+    "stormBurstClustering": [],
+    "calmToStormTransitionSharpness": [
+     [
+      "band_0",
+      0.349872
+     ]
+    ]
+   },
+   "renamedUnchanged": 9105,
+   "negative": 5
+  },
+  {
+   "seed": 2027808484,
+   "i": 5,
+   "mask": "35ca62ad2cb62d18c26c35c4c93fecebca80662b774f370bcccfe7b96df771a1",
+   "sha": "73d56295c2d93ad6957df85923495ae3b9963c9a3f32d24c147484f27472782a",
+   "n": 3757,
+   "active": 43,
+   "silent": 615,
+   "eligible": 42,
+   "starts": 401,
+   "repeated": 12,
+   "inSupport": 3,
+   "fields": {
+    "stormCadence": {
+     "nonzero": 43,
+     "lost": 0,
+     "mean": 0.000006
+    },
+    "stormBurstClustering": {
+     "nonzero": 5,
+     "lost": 0,
+     "mean": 0
+    },
+    "calmToStormTransitionSharpness": {
+     "nonzero": 43,
+     "lost": 0,
+     "mean": 0.003337
+    }
+   },
+   "effects": {
+    "stormCadence": [
+     [
+      "band_13",
+      0.000008
+     ]
+    ],
+    "stormBurstClustering": [],
+    "calmToStormTransitionSharpness": [
+     [
+      "band_13",
+      0.359213
+     ]
+    ]
+   },
+   "renamedUnchanged": 11271,
+   "negative": 5
+  },
+  {
+   "seed": 1168653571,
+   "i": 6,
+   "mask": "29793e90516bcf243ec8a408548a47128b8b110abf785003fb5f0155167b41d7",
+   "sha": "c24ae7e74e7b645f2f4a073ecb1a1bfa99cf459924a65eef07e00141f89f4934",
+   "n": 2969,
+   "active": 40,
+   "silent": 638,
+   "eligible": 40,
+   "starts": 576,
+   "repeated": 33,
+   "inSupport": 2,
+   "fields": {
+    "stormCadence": {
+     "nonzero": 40,
+     "lost": 0,
+     "mean": 0.000009
+    },
+    "stormBurstClustering": {
+     "nonzero": 12,
+     "lost": 0,
+     "mean": 0.000001
+    },
+    "calmToStormTransitionSharpness": {
+     "nonzero": 40,
+     "lost": 0,
+     "mean": 0.004409
+    }
+   },
+   "effects": {
+    "stormCadence": [
+     [
+      "band_26",
+      0.000106
+     ]
+    ],
+    "stormBurstClustering": [],
+    "calmToStormTransitionSharpness": [
+     [
+      "band_26",
+      0.292261
+     ]
+    ]
+   },
+   "renamedUnchanged": 8907,
+   "negative": 5
+  },
+  {
+   "seed": 2027109451,
+   "i": 11,
+   "mask": "52b072af620563e3ba6a5c82913358d069598c8aa8320226239ab8cc86f8e9c3",
+   "sha": "80ecff01749edb2e01f8d02ed16ec709b0a7c386538cbc51be5b8b8c354dc860",
+   "n": 3637,
+   "active": 62,
+   "silent": 794,
+   "eligible": 62,
+   "starts": 406,
+   "repeated": 27,
+   "inSupport": 0,
+   "fields": {
+    "stormCadence": {
+     "nonzero": 62,
+     "lost": 0,
+     "mean": 0.000018
+    },
+    "stormBurstClustering": {
+     "nonzero": 14,
+     "lost": 0,
+     "mean": 0.000004
+    },
+    "calmToStormTransitionSharpness": {
+     "nonzero": 62,
+     "lost": 0,
+     "mean": 0.005231
+    }
+   },
+   "effects": {
+    "stormCadence": [
+     [
+      "band_0",
+      0.000037
+     ]
+    ],
+    "stormBurstClustering": [],
+    "calmToStormTransitionSharpness": [
+     [
+      "band_0",
+      0.577613
+     ]
+    ]
+   },
+   "renamedUnchanged": 10911,
+   "negative": 5
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[NAV-1](review/phase2-lab/NAVIGATION.md) — восстановлены данные 46 прерывающихся путей, T2 37/37. Домен давления не изменился. Три [отказа PH-4](review/phase2-lab/REENTRY.md) требуют проверки источников.
+[WX-1](review/phase2-lab/STORM_TRANSFER.md) — передача проверена на 13 398 полосах, штатный T2 37/37. Ограничения редких событий открыты. [PH-4](review/phase2-lab/REENTRY.md) пока блокирует три входа.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [T0–T2 навигации](review/phase2-lab/NAVIGATION.md), 180 путей, 204800 календарных примеров и сохранение давления.
-- [ ] WX-1, причины PH-4, полный повтор и оставшиеся [обязательства](review/phase2-lab/DEFECTS.md).
+- [x] [WX-1](review/phase2-lab/STORM_TRANSFER.md) передача реализованных событий, ожиданий и опоры, независимый T2.
+- [ ] HAZ-1, проекция редких событий, PH-4 и [прочие обязательства](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

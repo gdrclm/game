@@ -1,5 +1,6 @@
 # Источники погоды
 
+[События года](../docs/context/review/phase2-lab/STORM_TRANSFER.md) · `storm_evidence.py:project` → `storm_owner.cjs:measured,bind,prepare` → [[phase2]].
 [Время пути](../docs/context/review/phase2-lab/NAVIGATION.md) · `navigation_support.py:write` → [[transport]].
 [Частота при заданном состоянии](../docs/context/review/phase2-lab/WIND_RATES.md) · `wind_rates.py:threshold_edges,expectation` → `wind_rate_worlds.py:test`. Нет события, нет массы и нет опоры проверять раздельно. WX-1 → [[phase2]].
 
