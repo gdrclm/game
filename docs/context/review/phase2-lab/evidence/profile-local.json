@@ -1,0 +1,183 @@
+{
+ "tests": {
+  "unequalWeights": [
+   {
+    "domainId": "climate",
+    "fieldId": "coldPressure",
+    "value": 0.625
+   },
+   {
+    "domainId": "food",
+    "fieldId": "foodStress",
+    "value": 0.75
+   }
+  ],
+  "negative": 3
+ },
+ "source": {
+  "version": "lab-measured-profile-scope-1",
+  "packet": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883",
+  "seed": 1541067307,
+  "i": 10,
+  "physical": "628865d0384b98302a0dc610dc814821bb0e829e94eacdd151f805b3fb4d3fac",
+  "masks": "6382bdd22eae7d29d2a7784f99b74167dff3d946c2c6e3e418968e6b37540913",
+  "total": 5650,
+  "derivation": "46c09caa77435461dfc0e70eadd8f6525fe94808ecba6fad32960807a1f89714"
+ },
+ "recordBinding": "271ef37aebafdccae3e817160f8ffd1af11f7b395701f5d36ff05acda58a5f10",
+ "pressure": "c9a46d6635ef0a39c0ec9347e3efd1be4a9f1db8186eab493ebdaeb5b6756a24",
+ "rhythm": "d5f4d9f0440972062bc974b99fa0eda6fcdcc1f34bb8a8de741e0318162da683",
+ "counters": [
+  {
+   "type": "Pressure",
+   "records": 5650,
+   "primary": 32744,
+   "unexposed": 2317,
+   "fields": 22600,
+   "weighted": 19295,
+   "changed": {
+    "seaRegions": {
+     "records": 1,
+     "changed": 1
+    },
+    "mountainSystems": {
+     "records": 11,
+     "changed": 11
+    },
+    "volcanicZones": {
+     "records": 54,
+     "changed": 54
+    },
+    "riverBasins": {
+     "records": 2391,
+     "changed": 2391
+    },
+    "climateBands": {
+     "records": 3035,
+     "changed": 3035
+    },
+    "reliefRegions": {
+     "records": 67,
+     "changed": 67
+    },
+    "archipelagoRegions": {
+     "records": 4,
+     "changed": 4
+    },
+    "chokepoints": {
+     "records": 2,
+     "changed": 2
+    },
+    "macroRoutes": {
+     "records": 45,
+     "changed": 45
+    },
+    "isolatedZones": {
+     "records": 40,
+     "changed": 40
+    }
+   },
+   "hash": "b7f2f38609160a36f95a006af12817f4bcc3300eaaa4a44da0d44f44ac76c12e",
+   "witness": {
+    "target": "band_80",
+    "fieldId": "coldPressure",
+    "own": {
+     "source": "band_80",
+     "before": 0.39135,
+     "after": 1,
+     "prior": 0.170599
+    },
+    "indirect": {
+     "source": "band_0",
+     "before": 0.39135,
+     "after": 0.39135,
+     "prior": 0.17108
+    },
+    "other": {
+     "source": "band_1255",
+     "before": 0.39135,
+     "after": 0.39135,
+     "prior": 0.169852
+    }
+   }
+  },
+  {
+   "type": "Rhythm",
+   "records": 5650,
+   "primary": 38167,
+   "unexposed": 1691,
+   "fields": 22600,
+   "weighted": 20445,
+   "changed": {
+    "seaRegions": {
+     "records": 1,
+     "changed": 1
+    },
+    "mountainSystems": {
+     "records": 11,
+     "changed": 11
+    },
+    "volcanicZones": {
+     "records": 54,
+     "changed": 54
+    },
+    "riverBasins": {
+     "records": 2391,
+     "changed": 2391
+    },
+    "climateBands": {
+     "records": 3035,
+     "changed": 3035
+    },
+    "reliefRegions": {
+     "records": 67,
+     "changed": 67
+    },
+    "archipelagoRegions": {
+     "records": 4,
+     "changed": 4
+    },
+    "chokepoints": {
+     "records": 2,
+     "changed": 2
+    },
+    "macroRoutes": {
+     "records": 45,
+     "changed": 45
+    },
+    "isolatedZones": {
+     "records": 40,
+     "changed": 40
+    }
+   },
+   "hash": "c488e3e8bb2dbc198a44fcc8ccbd93ed250879a7a00bbab74e3a7c91ada8cf20",
+   "witness": {
+    "target": "band_80",
+    "fieldId": "seasonalityStrength",
+    "own": {
+     "source": "band_80",
+     "before": 0.368537,
+     "after": 1,
+     "prior": 0.243746
+    },
+    "indirect": {
+     "source": "band_0",
+     "before": 0.368537,
+     "after": 0.368537,
+     "prior": 0.243748
+    },
+    "other": {
+     "source": "band_1255",
+     "before": 0.368537,
+     "after": 0.368537,
+     "prior": 0.242971
+    }
+   }
+  }
+ ],
+ "negative": [
+  "changed binding",
+  "unknown address",
+  "forged profile"
+ ]
+}

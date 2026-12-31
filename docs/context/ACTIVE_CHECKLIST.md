@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Проверить при T2](review/phase2-lab/RECOVERY_FIRST.md) раздельное влияние измеренной подпитки, защиты, водосборов и реальной привязки маршрутов.
-- [ ] Разрешить [оставшиеся блокеры](review/phase2-lab/DEFECTS.md) до T3.
+- [x] Сверить [адресные сводки](review/phase2-lab/PROFILE_LOCAL.md) с собственными источниками в T1.
+- [ ] Проверить экспозицию восстановления и сквозной вызов PH-4 и PH-1 до T3.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

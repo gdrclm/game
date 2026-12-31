@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[T2 на 1541067307](review/phase2-lab/RECOVERY_FIRST.md) — 36/37. Входы восстановления переданы, экспорт остановлен по tension_vs_relief. Решение о допуске остаётся за действующими проверками.
+[PH-1](review/phase2-lab/PROFILE_LOCAL.md) проверен на 5650 парах адресов 1541067307. Сквозная интеграция продолжается. [Последний T2](review/phase2-lab/RECOVERY_FIRST.md) — 36/37, экспорт отклонён.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

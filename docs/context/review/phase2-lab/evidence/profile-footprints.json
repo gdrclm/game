@@ -1,0 +1,22 @@
+[
+ {
+  "i": 10,
+  "seed": 1541067307,
+  "stone": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "kinship": "e3f2f45a48389528134625a2d4f282663352e804aca97f687741c45c862b2887",
+  "coordinates": "2ad660d846eed5677d7c5276d453d086c14cc9266144f5227ea130ede3d02cec",
+  "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+  "count": {
+   "mountainSystems": {
+    "records": 11,
+    "cells": 182
+   },
+   "volcanicZones": {
+    "records": 54,
+    "cells": 638
+   }
+  },
+  "sha": "628865d0384b98302a0dc610dc814821bb0e829e94eacdd151f805b3fb4d3fac"
+ }
+]

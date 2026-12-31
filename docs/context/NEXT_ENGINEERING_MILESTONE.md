@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Разобрать [PH-4](review/phase2-lab/PLAN.md) на сохранённых временах и геометрии 1541067307. Параллельно устранить PH-1 в сводках. [Статус шлюзов](review/phase2-lab/GATES.md).
+Проверить [PH-4](review/phase2-lab/PLAN.md) на реальной сухой экспозиции и временных окнах транспорта. Включить PH-1 в следующий T2. [Шлюзы](review/phase2-lab/GATES.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
