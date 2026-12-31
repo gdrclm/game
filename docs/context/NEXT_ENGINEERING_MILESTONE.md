@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Загрузить `strategy_support.cjs:load`, `continental.inputs` и `islandSource` для [синтеза](review/phase2-lab/STRATEGY_PLAN.md). Проверить веса материков, порты, положительные эффекты закрытий и двусторонние ссылки. Параллельно [оценить условные частоты](review/phase2-lab/WIND_RATE_PLAN.md) при неизменной физике. Затем полный отчёт, проверка всех владельцев и 2D.
+Загрузить [собранную географию](review/phase2-lab/STRATEGY.md) через `strategy_binding.cjs:load`, сохранить `output.validationReport` и `output.exportResult`. Проверить [адреса и время сводок](review/phase2-lab/PROFILE_PLAN.md) при неизменных порогах и отдельно [условные частоты](review/phase2-lab/WIND_RATE_PLAN.md). Восстановить подтверждённые физические зависимости до проверки пакетов и 2D.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

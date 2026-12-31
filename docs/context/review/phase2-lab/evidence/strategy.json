@@ -1,0 +1,3794 @@
+[
+ {
+  "i": 5,
+  "header": {
+   "seed": 2027808484,
+   "i": 5,
+   "version": "lab-segment-strategy-1",
+   "definition": "0157f5757fff30e7ff9cb9bc857be08071fc2f30508bd173d9af9060d6c45c2a",
+   "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+   "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+   "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c",
+   "parent": "f246c42607da622254d69238eecacab16378cdc3888edbef00587610c6561b0a",
+   "edge": "b0110d9238d52a0170735a2f5f3e77e3c2ef4246c6807c7e487acca5b08e5691",
+   "continental": "d3eae1ba9f3690fb952110eef6d67cd36e3ac65376b14d5e0020f926e2e6be12",
+   "shoreRule": "14f6f823309ac3f2f7e84b0bc46f9471ea9ac8177098966ac124158424ea4e69",
+   "input": "14bb492115bdf58f360cf6776202d31cf5b43a7f7d80ae9795c58f03367d8958",
+   "all": "b6d154ec1fb055927a5a57060967bb00c87ccc865b0b1fa4e50ff8e9e4a5ff8f",
+   "selected": "d54de490b47188caa56636c632e019f50c05b27e9486b25b9e79102344200e99",
+   "report": "e8a0b1aa40f18a5d681e932dd7c68f67d63ef2ad3a24d11225398c0c9f1f905c",
+   "counts": {
+    "plates": 8,
+    "continents": 3,
+    "reliefRegions": 192,
+    "seaRegions": 89,
+    "mountainSystems": 21,
+    "volcanicZones": 43,
+    "climateBands": 3757,
+    "riverBasins": 2768,
+    "coastalOpportunityMap": 182,
+    "chokepoints": 5,
+    "macroRoutes": 45,
+    "isolatedZones": 64,
+    "archipelagoRegions": 19,
+    "strategicRegions": 8
+   },
+   "packet": "31c91b9dafde5c381318bc64592aa8be5e3f568f45464babed1c47b943f0fb1b"
+  },
+  "sha": "774025b48cdd5fd7cc175735a2131dd6d933288c7b09827617502fa800a55318",
+  "strict": {
+   "collections": [],
+   "semantic": {
+    "contractId": "macroGeographyPackage",
+    "contractVersion": "phase1-v1",
+    "isValid": true,
+    "errors": [],
+    "requireSemanticCompleteness": true
+   },
+   "intake": {
+    "isValid": true,
+    "issues": []
+   }
+  },
+  "bank": {
+   "physical": 182,
+   "active": 101,
+   "exceptional": [
+    "coast_3713_1665_1665"
+   ],
+   "fallback": true
+  },
+  "predicates": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.7393576305906452,
+    "routeRichness": 0.7981189232328029,
+    "chokeValue": 0.3878033597395052,
+    "archipelagoSignificance": 0.5132446356275303,
+    "centerPeripheryContrast": 0.4664337898490596,
+    "historyPotential": 0.4850098194852967
+   },
+   "scores": {
+    "diversity": 0.7394,
+    "routeRichness": 0.7981,
+    "chokeValue": 0.3878,
+    "archipelagoSignificance": 0.5132,
+    "centerPeripheryContrast": 0.4664,
+    "historyPotential": 0.485
+   },
+   "meanScore": 0.5649833333333333
+  },
+  "prior": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.7393576305906452,
+    "routeRichness": 0.7981189232328029,
+    "chokeValue": 0.3878033597395052,
+    "archipelagoSignificance": 0.5132446356275303,
+    "centerPeripheryContrast": 0.4664337898490596,
+    "historyPotential": 0.4850098194852967
+   },
+   "scores": {
+    "diversity": 0.7394,
+    "routeRichness": 0.7981,
+    "chokeValue": 0.3878,
+    "archipelagoSignificance": 0.5132,
+    "centerPeripheryContrast": 0.4664,
+    "historyPotential": 0.485
+   },
+   "meanScore": 0.5649833333333333
+  },
+  "warnings": [
+   "medium:selective_partial_regeneration:marineCarving+archipelagoSignificance",
+   "medium:selective_partial_regeneration:continentalCohesion+isolationPeriphery+strategicRegionSynthesis",
+   "medium:selective_partial_regeneration:marineCarving+chokepoints+flowRoutes",
+   "medium:selective_partial_regeneration:flowRoutes+chokepoints+archipelagoSignificance+strategicRegionSynthesis"
+  ],
+  "records": 87,
+  "selected": [
+   3,
+   5,
+   0,
+   0
+  ],
+  "ledger": [
+   {
+    "regionId": "str_imperial_core_001",
+    "strategicCandidateId": "candidate_imperial_core_001",
+    "candidateScore": 0.6321,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_0"
+    ],
+    "RegionalSegment": [
+     "access_0"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_002",
+     "macro_route_010",
+     "macro_route_018",
+     "macro_route_019",
+     "macro_route_020",
+     "macro_route_021",
+     "macro_route_022",
+     "macro_route_023",
+     "macro_route_024"
+    ],
+    "Corridor": [
+     "corridor_survey_10_1153_1168",
+     "corridor_survey_10_1431_2455",
+     "corridor_survey_10_12020_17140"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_003",
+    "strategicCandidateId": "candidate_imperial_core_003",
+    "candidateScore": 0.6064,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "route_support",
+     "core_potential",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_44"
+    ],
+    "RegionalSegment": [
+     "access_44"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_010",
+     "macro_route_011",
+     "macro_route_012",
+     "macro_route_013",
+     "macro_route_014",
+     "macro_route_015",
+     "macro_route_016",
+     "macro_route_017"
+    ],
+    "Corridor": [
+     "corridor_survey_10_1153_1168",
+     "corridor_survey_10_12008_12017",
+     "corridor_survey_10_12020_17140"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_002",
+    "strategicCandidateId": "candidate_imperial_core_002",
+    "candidateScore": 0.5973,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_14175"
+    ],
+    "RegionalSegment": [
+     "access_14175"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_002",
+     "macro_route_003",
+     "macro_route_004",
+     "macro_route_005",
+     "macro_route_006",
+     "macro_route_007",
+     "macro_route_008",
+     "macro_route_009"
+    ],
+    "Corridor": [],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_trade_belt_003",
+    "strategicCandidateId": "candidate_trade_belt_003",
+    "candidateScore": 0.4893,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_44",
+     "body_0"
+    ],
+    "RegionalSegment": [
+     "access_44",
+     "access_15106",
+     "access_0",
+     "access_1665",
+     "access_2944"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_015",
+     "macro_route_022",
+     "macro_route_028",
+     "macro_route_033"
+    ],
+    "Corridor": [
+     "corridor_survey_10_12020_17140"
+    ],
+    "Chokepoint": [
+     "chk_survey_10_12020_17140"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/10/8a48a2d83d1f715afee8f5adc78a62a39f8f3f2cee9fc1a43443e0faf97556d1",
+     "geo/10/900694f905d0e14c06a69621212d39592d719b2b245ce2155877d77c8a526fc3",
+     "geo/10/b54125bf810c57c97185e53355d7b9d5e19313314afa7e7327ca904e270ca603"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_002",
+    "strategicCandidateId": "candidate_trade_belt_002",
+    "candidateScore": 0.4873,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_44"
+    ],
+    "RegionalSegment": [
+     "access_44",
+     "access_15106",
+     "access_1665",
+     "access_19451",
+     "access_2944"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_015",
+     "macro_route_026",
+     "macro_route_028",
+     "macro_route_033"
+    ],
+    "Corridor": [
+     "corridor_survey_10_12008_12017"
+    ],
+    "Chokepoint": [
+     "chk_survey_10_12008_12017"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/10/8a48a2d83d1f715afee8f5adc78a62a39f8f3f2cee9fc1a43443e0faf97556d1",
+     "geo/10/900694f905d0e14c06a69621212d39592d719b2b245ce2155877d77c8a526fc3",
+     "geo/10/b54125bf810c57c97185e53355d7b9d5e19313314afa7e7327ca904e270ca603"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_001",
+    "strategicCandidateId": "candidate_trade_belt_001",
+    "candidateScore": 0.4664,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_44",
+     "body_0"
+    ],
+    "RegionalSegment": [
+     "access_44",
+     "access_1665",
+     "access_0",
+     "access_2944",
+     "access_15106"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_011",
+     "macro_route_019",
+     "macro_route_033"
+    ],
+    "Corridor": [
+     "corridor_survey_10_1153_1168"
+    ],
+    "Chokepoint": [
+     "chk_survey_10_1153_1168"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/10/8a48a2d83d1f715afee8f5adc78a62a39f8f3f2cee9fc1a43443e0faf97556d1",
+     "geo/10/900694f905d0e14c06a69621212d39592d719b2b245ce2155877d77c8a526fc3",
+     "geo/10/b54125bf810c57c97185e53355d7b9d5e19313314afa7e7327ca904e270ca603"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_004",
+    "strategicCandidateId": "candidate_trade_belt_004",
+    "candidateScore": 0.4501,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_0"
+    ],
+    "RegionalSegment": [
+     "access_0",
+     "access_2944",
+     "access_15106"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_019",
+     "macro_route_033"
+    ],
+    "Corridor": [
+     "corridor_survey_10_1431_2455"
+    ],
+    "Chokepoint": [
+     "chk_survey_10_1431_2455"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/10/8a48a2d83d1f715afee8f5adc78a62a39f8f3f2cee9fc1a43443e0faf97556d1",
+     "geo/10/900694f905d0e14c06a69621212d39592d719b2b245ce2155877d77c8a526fc3",
+     "geo/10/b54125bf810c57c97185e53355d7b9d5e19313314afa7e7327ca904e270ca603"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_005",
+    "strategicCandidateId": "candidate_trade_belt_005",
+    "candidateScore": 0.4169,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [],
+    "RegionalSegment": [
+     "access_2944",
+     "access_19451"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_031"
+    ],
+    "Corridor": [
+     "corridor_survey_10_5157_6949"
+    ],
+    "Chokepoint": [
+     "chk_survey_10_5157_6949"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/10/78c9411b2ab4cdab1bb718816e8fc151d4e4558eac5a8e7a99ac6174a546fe85",
+     "geo/10/900694f905d0e14c06a69621212d39592d719b2b245ce2155877d77c8a526fc3",
+     "geo/10/b54125bf810c57c97185e53355d7b9d5e19313314afa7e7327ca904e270ca603"
+    ]
+   }
+  ],
+  "reverse": [
+   {
+    "islands": "geo/10/78c9411b2ab4cdab1bb718816e8fc151d4e4558eac5a8e7a99ac6174a546fe85",
+    "related": [
+     "str_trade_belt_005"
+    ]
+   },
+   {
+    "islands": "geo/10/8a48a2d83d1f715afee8f5adc78a62a39f8f3f2cee9fc1a43443e0faf97556d1",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_002",
+     "str_trade_belt_003",
+     "str_trade_belt_004"
+    ]
+   },
+   {
+    "islands": "geo/10/900694f905d0e14c06a69621212d39592d719b2b245ce2155877d77c8a526fc3",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_002",
+     "str_trade_belt_003",
+     "str_trade_belt_004",
+     "str_trade_belt_005"
+    ]
+   },
+   {
+    "islands": "geo/10/b54125bf810c57c97185e53355d7b9d5e19313314afa7e7327ca904e270ca603",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_002",
+     "str_trade_belt_003",
+     "str_trade_belt_004",
+     "str_trade_belt_005"
+    ]
+   }
+  ],
+  "comparisons": {
+   "sections": {
+    "former": 65,
+    "confirmed": 14,
+    "stale": 51,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 17,
+      "after": 3,
+      "stale": [
+       "macro_route_003",
+       "macro_route_004",
+       "macro_route_012",
+       "macro_route_018",
+       "macro_route_025",
+       "macro_route_026",
+       "macro_route_027",
+       "macro_route_028",
+       "macro_route_029",
+       "macro_route_030",
+       "macro_route_031",
+       "macro_route_032",
+       "macro_route_034",
+       "macro_route_035"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 13,
+      "after": 4,
+      "stale": [
+       "macro_route_009",
+       "macro_route_017",
+       "macro_route_024",
+       "macro_route_030",
+       "macro_route_035",
+       "macro_route_039",
+       "macro_route_042",
+       "macro_route_044",
+       "macro_route_045"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_003",
+      "before": 17,
+      "after": 4,
+      "stale": [
+       "macro_route_005",
+       "macro_route_007",
+       "macro_route_013",
+       "macro_route_020",
+       "macro_route_026",
+       "macro_route_031",
+       "macro_route_036",
+       "macro_route_037",
+       "macro_route_038",
+       "macro_route_039",
+       "macro_route_040",
+       "macro_route_043",
+       "macro_route_044"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_004",
+      "before": 17,
+      "after": 2,
+      "stale": [
+       "macro_route_003",
+       "macro_route_004",
+       "macro_route_011",
+       "macro_route_012",
+       "macro_route_018",
+       "macro_route_025",
+       "macro_route_026",
+       "macro_route_027",
+       "macro_route_028",
+       "macro_route_029",
+       "macro_route_030",
+       "macro_route_031",
+       "macro_route_032",
+       "macro_route_034",
+       "macro_route_035"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_005",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     }
+    ]
+   },
+   "corridors": {
+    "former": 7,
+    "confirmed": 5,
+    "stale": 2,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 2,
+      "after": 1,
+      "stale": [
+       "corridor_survey_10_1431_2455"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_003",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_004",
+      "before": 2,
+      "after": 1,
+      "stale": [
+       "corridor_survey_10_1153_1168"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_005",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     }
+    ]
+   },
+   "trade": {
+    "former": 20,
+    "confirmed": 5,
+    "stale": 15,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_trade_belt_001",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_10_12008_12017",
+       "chk_survey_10_1431_2455",
+       "chk_survey_10_12020_17140"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_002",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_10_1153_1168",
+       "chk_survey_10_1431_2455",
+       "chk_survey_10_12020_17140"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_003",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_10_12008_12017",
+       "chk_survey_10_1153_1168",
+       "chk_survey_10_1431_2455"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_004",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_10_12008_12017",
+       "chk_survey_10_1153_1168",
+       "chk_survey_10_12020_17140"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_005",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_10_1153_1168",
+       "chk_survey_10_1431_2455",
+       "chk_survey_10_12020_17140"
+      ],
+      "missing": []
+     }
+    ]
+   }
+  },
+  "changed": [
+   {
+    "id": "candidate_trade_belt_001",
+    "fields": [
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4664,
+     0.4664
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_002",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.487,
+     0.4873
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_003",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4897,
+     0.4893
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_004",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.45,
+     0.4501
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_005",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4166,
+     0.4169
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_001",
+    "fields": [
+     "sourceRouteIds",
+     "sourceCorridorIds"
+    ],
+    "score": [
+     0.1209,
+     0.1209
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_002",
+    "fields": [
+     "sourceRouteIds"
+    ],
+    "score": [
+     0.1569,
+     0.1569
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_003",
+    "fields": [
+     "sourceRouteIds"
+    ],
+    "score": [
+     0.427,
+     0.427
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_004",
+    "fields": [
+     "sourceRouteIds",
+     "sourceCorridorIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.1878,
+     0.1878
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "fragility": {
+   "clusters": 74,
+   "withoutGroup": 33,
+   "high": 0.3476,
+   "groupHigh": 0.44049999999999995
+  },
+  "area": {
+   "changed": [
+    {
+     "id": "candidate_imperial_core_001",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.6321,
+      0.661
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    },
+    {
+     "id": "candidate_imperial_core_002",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "dominantDriverIds",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.5973,
+      0.6612
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    },
+    {
+     "id": "candidate_imperial_core_003",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.6064,
+      0.6521
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    }
+   ],
+   "first": [
+    "body_0",
+    "body_44",
+    "body_14175"
+   ],
+   "byArea": [
+    "body_14175",
+    "body_0",
+    "body_44"
+   ],
+   "scores": {
+    "diversity": 0.7393576305906452,
+    "routeRichness": 0.7981189232328029,
+    "chokeValue": 0.3878033597395052,
+    "archipelagoSignificance": 0.5132446356275303,
+    "centerPeripheryContrast": 0.4487618009601707,
+    "historyPotential": 0.481975336726676
+   }
+  },
+  "order": 18,
+  "labels": {
+   "same": 19,
+   "fixture": {
+    "historical": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.5968,
+      true
+     ]
+    ],
+    "corrected": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.4968,
+      false
+     ]
+    ]
+   }
+  },
+  "withhold": [
+   {
+    "choke": "chk_survey_10_1153_1168",
+    "route": "macro_route_011",
+    "id": "candidate_disputed_region_001",
+    "links": 3,
+    "signal": [
+     0.3433,
+     0.23
+    ],
+    "pressure": [
+     0.3927,
+     0.3542
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_1153_1168",
+    "route": "macro_route_019",
+    "id": "candidate_disputed_region_001",
+    "links": 3,
+    "signal": [
+     0.3433,
+     0.23
+    ],
+    "pressure": [
+     0.3927,
+     0.3542
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_1153_1168",
+    "route": "macro_route_033",
+    "id": "candidate_disputed_region_001",
+    "links": 3,
+    "signal": [
+     0.3433,
+     0.23
+    ],
+    "pressure": [
+     0.3927,
+     0.3542
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12008_12017",
+    "route": "macro_route_015",
+    "id": "candidate_disputed_region_002",
+    "links": 4,
+    "signal": [
+     0.3453,
+     0.3453
+    ],
+    "pressure": [
+     0.4199,
+     0.4199
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12008_12017",
+    "route": "macro_route_026",
+    "id": "candidate_disputed_region_002",
+    "links": 4,
+    "signal": [
+     0.3453,
+     0.3453
+    ],
+    "pressure": [
+     0.4199,
+     0.4199
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12008_12017",
+    "route": "macro_route_028",
+    "id": "candidate_disputed_region_002",
+    "links": 4,
+    "signal": [
+     0.3453,
+     0.3453
+    ],
+    "pressure": [
+     0.4199,
+     0.4199
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12008_12017",
+    "route": "macro_route_033",
+    "id": "candidate_disputed_region_002",
+    "links": 4,
+    "signal": [
+     0.3453,
+     0.3453
+    ],
+    "pressure": [
+     0.4199,
+     0.4199
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12020_17140",
+    "route": "macro_route_015",
+    "id": "candidate_disputed_region_003",
+    "links": 4,
+    "signal": [
+     0.34,
+     0.34
+    ],
+    "pressure": [
+     0.56,
+     0.56
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12020_17140",
+    "route": "macro_route_022",
+    "id": "candidate_disputed_region_003",
+    "links": 4,
+    "signal": [
+     0.34,
+     0.34
+    ],
+    "pressure": [
+     0.56,
+     0.56
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12020_17140",
+    "route": "macro_route_028",
+    "id": "candidate_disputed_region_003",
+    "links": 4,
+    "signal": [
+     0.34,
+     0.34
+    ],
+    "pressure": [
+     0.56,
+     0.56
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_12020_17140",
+    "route": "macro_route_033",
+    "id": "candidate_disputed_region_003",
+    "links": 4,
+    "signal": [
+     0.34,
+     0.34
+    ],
+    "pressure": [
+     0.56,
+     0.56
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_1431_2455",
+    "route": "macro_route_019",
+    "id": "candidate_disputed_region_004",
+    "links": 2,
+    "signal": [
+     0.23,
+     0.1166
+    ],
+    "pressure": [
+     0.4331,
+     0.3945
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_1431_2455",
+    "route": "macro_route_033",
+    "id": "candidate_disputed_region_004",
+    "links": 2,
+    "signal": [
+     0.23,
+     0.1166
+    ],
+    "pressure": [
+     0.4331,
+     0.3945
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_10_5157_6949",
+    "route": "macro_route_031",
+    "id": "candidate_disputed_region_005",
+    "links": 1,
+    "signal": [
+     0.118,
+     0.0046
+    ],
+    "pressure": [
+     0.3274,
+     0.2888
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "rejected": [
+   "invented incidence",
+   "missing route",
+   "no service",
+   "zero response",
+   "broken edge",
+   "passage billed twice",
+   "wrong sea",
+   "missing choke",
+   "missing port",
+   "wrong price",
+   "unrelated islands",
+   "foreign region",
+   "missing line",
+   "swapped receipt",
+   "wrong water",
+   "wrong stream",
+   "downgrade",
+   "copied judgement",
+   "missing body",
+   "missing reverse region",
+   "self signed",
+   "omitted strategy",
+   "accepted by decree"
+  ]
+ },
+ {
+  "i": 6,
+  "header": {
+   "seed": 1168653571,
+   "i": 6,
+   "version": "lab-segment-strategy-1",
+   "definition": "0157f5757fff30e7ff9cb9bc857be08071fc2f30508bd173d9af9060d6c45c2a",
+   "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+   "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+   "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2",
+   "parent": "3160ec056e80e68fe34a47734cb1ea015a7704cefd1112d55e87e9901fba7a86",
+   "edge": "81d2923be9e17d5a8667eae3d871e3e73f39c51e23d4b0b573032af593f7423f",
+   "continental": "185cd9bf4178427ab540d13caefe14523bbc2f58489adcedfd1e46275926ed1a",
+   "shoreRule": "14f6f823309ac3f2f7e84b0bc46f9471ea9ac8177098966ac124158424ea4e69",
+   "input": "648c73309b81b78a54be00aded47fe2eb73e735cb0b20c5dc584b12e583319e1",
+   "all": "f435961b04ccf53499992c549402b91c5baafe387e8f5d8bb9970040c1e4d676",
+   "selected": "94ea47e012a7320e45df17a5c01f758af0752f9218e10b31ca39d631c174a401",
+   "report": "501b68ca1d7db4e43d4f0af9c48f9061473987668496a57f3c6a8b52eaf68060",
+   "counts": {
+    "plates": 8,
+    "continents": 2,
+    "reliefRegions": 215,
+    "seaRegions": 8,
+    "mountainSystems": 13,
+    "volcanicZones": 22,
+    "climateBands": 2969,
+    "riverBasins": 2402,
+    "coastalOpportunityMap": 189,
+    "chokepoints": 3,
+    "macroRoutes": 45,
+    "isolatedZones": 177,
+    "archipelagoRegions": 40,
+    "strategicRegions": 5
+   },
+   "packet": "1ca900947dd44cbc0316fbc906dda71dae1e81aaef3bc73f7a512dfcf8ae2c54"
+  },
+  "sha": "c56e5caf22f3960d5d48086981b6095b244ae76c02433775a6ea2061fd239ae9",
+  "strict": {
+   "collections": [],
+   "semantic": {
+    "contractId": "macroGeographyPackage",
+    "contractVersion": "phase1-v1",
+    "isValid": true,
+    "errors": [],
+    "requireSemanticCompleteness": true
+   },
+   "intake": {
+    "isValid": true,
+    "issues": []
+   }
+  },
+  "bank": {
+   "physical": 189,
+   "active": 184,
+   "exceptional": [
+    "coast_16659_16660_16660"
+   ],
+   "fallback": true
+  },
+  "predicates": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.6566005434782608,
+    "routeRichness": 0.7949551579772427,
+    "chokeValue": 0.4568220348129612,
+    "archipelagoSignificance": 0.47558706730769235,
+    "centerPeripheryContrast": 0.4796724443361582,
+    "historyPotential": 0.4651984857352027
+   },
+   "scores": {
+    "diversity": 0.6566,
+    "routeRichness": 0.795,
+    "chokeValue": 0.4568,
+    "archipelagoSignificance": 0.4756,
+    "centerPeripheryContrast": 0.4797,
+    "historyPotential": 0.4652
+   },
+   "meanScore": 0.5548166666666666
+  },
+  "prior": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.6566005434782608,
+    "routeRichness": 0.7949551579772427,
+    "chokeValue": 0.4568220348129612,
+    "archipelagoSignificance": 0.47558706730769235,
+    "centerPeripheryContrast": 0.4796724443361582,
+    "historyPotential": 0.4651984857352027
+   },
+   "scores": {
+    "diversity": 0.6566,
+    "routeRichness": 0.795,
+    "chokeValue": 0.4568,
+    "archipelagoSignificance": 0.4756,
+    "centerPeripheryContrast": 0.4797,
+    "historyPotential": 0.4652
+   },
+   "meanScore": 0.5548166666666666
+  },
+  "warnings": [
+   "medium:selective_partial_regeneration:marineCarving+archipelagoSignificance",
+   "medium:selective_partial_regeneration:continentalCohesion+isolationPeriphery+strategicRegionSynthesis",
+   "medium:selective_partial_regeneration:marineCarving+chokepoints+flowRoutes",
+   "medium:selective_partial_regeneration:flowRoutes+chokepoints+archipelagoSignificance+strategicRegionSynthesis"
+  ],
+  "records": 185,
+  "selected": [
+   2,
+   3,
+   0,
+   0
+  ],
+  "ledger": [
+   {
+    "regionId": "str_imperial_core_001",
+    "strategicCandidateId": "candidate_imperial_core_001",
+    "candidateScore": 0.7314,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "low_periphery",
+     "route_support"
+    ],
+    "Continent": [
+     "body_22263"
+    ],
+    "RegionalSegment": [
+     "access_22263"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_002",
+     "macro_route_003",
+     "macro_route_004",
+     "macro_route_005",
+     "macro_route_006",
+     "macro_route_007",
+     "macro_route_008",
+     "macro_route_009"
+    ],
+    "Corridor": [],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_002",
+    "strategicCandidateId": "candidate_imperial_core_002",
+    "candidateScore": 0.6094,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_7374"
+    ],
+    "RegionalSegment": [
+     "access_7374"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_010",
+     "macro_route_011",
+     "macro_route_012",
+     "macro_route_013",
+     "macro_route_014",
+     "macro_route_015",
+     "macro_route_016",
+     "macro_route_017"
+    ],
+    "Corridor": [
+     "corridor_survey_25_10972_15580",
+     "corridor_survey_25_16652_17164"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_trade_belt_002",
+    "strategicCandidateId": "candidate_trade_belt_002",
+    "candidateScore": 0.4261,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_7374"
+    ],
+    "RegionalSegment": [
+     "access_7374",
+     "access_16660",
+     "access_10639"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_016",
+     "macro_route_034"
+    ],
+    "Corridor": [
+     "corridor_survey_25_16652_17164"
+    ],
+    "Chokepoint": [
+     "chk_survey_25_16652_17164"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/25/8e4dcc7847dbb25de5eab5aec99b2b46974050eb25d0bc19b426d68b11fca132",
+     "geo/25/dbffd5766a1c89ddfbd2b5e442ba83e88518f312b7a88c23475393a3758cb084"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_003",
+    "strategicCandidateId": "candidate_trade_belt_003",
+    "candidateScore": 0.4186,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [],
+    "RegionalSegment": [
+     "access_24213",
+     "access_12040"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_018"
+    ],
+    "Corridor": [
+     "corridor_survey_25_24984_24992"
+    ],
+    "Chokepoint": [
+     "chk_survey_25_24984_24992"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/25/43a9a38f3c8a1700c45a33a3ceb5a5208f3addf2f1fceb1f129b1ef21828bcde",
+     "geo/25/5d1e8f47912e392863861ec5162686ddbead1b4babc39fb3f3f652cf5e6dd23b"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_001",
+    "strategicCandidateId": "candidate_trade_belt_001",
+    "candidateScore": 0.3861,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_7374"
+    ],
+    "RegionalSegment": [
+     "access_7374",
+     "access_12040"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_011"
+    ],
+    "Corridor": [
+     "corridor_survey_25_10972_15580"
+    ],
+    "Chokepoint": [
+     "chk_survey_25_10972_15580"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/25/5d1e8f47912e392863861ec5162686ddbead1b4babc39fb3f3f652cf5e6dd23b"
+    ]
+   }
+  ],
+  "reverse": [
+   {
+    "islands": "geo/25/43a9a38f3c8a1700c45a33a3ceb5a5208f3addf2f1fceb1f129b1ef21828bcde",
+    "related": [
+     "str_trade_belt_003"
+    ]
+   },
+   {
+    "islands": "geo/25/5d1e8f47912e392863861ec5162686ddbead1b4babc39fb3f3f652cf5e6dd23b",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_003"
+    ]
+   },
+   {
+    "islands": "geo/25/8e4dcc7847dbb25de5eab5aec99b2b46974050eb25d0bc19b426d68b11fca132",
+    "related": [
+     "str_trade_belt_002"
+    ]
+   },
+   {
+    "islands": "geo/25/dbffd5766a1c89ddfbd2b5e442ba83e88518f312b7a88c23475393a3758cb084",
+    "related": [
+     "str_trade_belt_002"
+    ]
+   }
+  ],
+  "comparisons": {
+   "sections": {
+    "former": 11,
+    "confirmed": 4,
+    "stale": 8,
+    "missing": 1,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 0,
+      "after": 1,
+      "stale": [],
+      "missing": [
+       "macro_route_011"
+      ]
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 2,
+      "after": 2,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_003",
+      "before": 9,
+      "after": 1,
+      "stale": [
+       "macro_route_002",
+       "macro_route_010",
+       "macro_route_019",
+       "macro_route_020",
+       "macro_route_021",
+       "macro_route_022",
+       "macro_route_023",
+       "macro_route_024"
+      ],
+      "missing": []
+     }
+    ]
+   },
+   "corridors": {
+    "former": 2,
+    "confirmed": 3,
+    "stale": 0,
+    "missing": 1,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 0,
+      "after": 1,
+      "stale": [],
+      "missing": [
+       "corridor_survey_25_10972_15580"
+      ]
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_003",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     }
+    ]
+   },
+   "trade": {
+    "former": 2,
+    "confirmed": 3,
+    "stale": 0,
+    "missing": 1,
+    "rows": [
+     {
+      "target": "candidate_trade_belt_001",
+      "before": 0,
+      "after": 1,
+      "stale": [],
+      "missing": [
+       "chk_survey_25_10972_15580"
+      ]
+     },
+     {
+      "target": "candidate_trade_belt_002",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_003",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     }
+    ]
+   }
+  },
+  "changed": [
+   {
+    "id": "candidate_trade_belt_001",
+    "fields": [
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.3861,
+     0.3861
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_001",
+    "fields": [
+     "sourceRouteIds",
+     "sourceCorridorIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4217,
+     0.4217
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_003",
+    "fields": [
+     "sourceRouteIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.1575,
+     0.1575
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "fragility": {
+   "clusters": 177,
+   "withoutGroup": 72,
+   "high": 0.3683,
+   "groupHigh": 0.47869999999999996
+  },
+  "area": {
+   "changed": [
+    {
+     "id": "candidate_imperial_core_002",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "dominantDriverIds",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.6094,
+      0.6684
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    }
+   ],
+   "first": [
+    "body_22263",
+    "body_7374"
+   ],
+   "byArea": [
+    "body_22263",
+    "body_7374"
+   ],
+   "scores": {
+    "diversity": 0.6566005434782608,
+    "routeRichness": 0.7949551579772427,
+    "chokeValue": 0.4568220348129612,
+    "archipelagoSignificance": 0.47558706730769235,
+    "centerPeripheryContrast": 0.4697113443361582,
+    "historyPotential": 0.4634743478041682
+   }
+  },
+  "order": 18,
+  "labels": {
+   "same": 40,
+   "fixture": {
+    "historical": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.5968,
+      true
+     ]
+    ],
+    "corrected": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.4968,
+      false
+     ]
+    ]
+   }
+  },
+  "withhold": [
+   {
+    "choke": "chk_survey_25_10972_15580",
+    "route": "macro_route_011",
+    "id": "candidate_disputed_region_001",
+    "links": 1,
+    "signal": [
+     0.1133,
+     0
+    ],
+    "pressure": [
+     0.2966,
+     0.258
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_25_16652_17164",
+    "route": "macro_route_016",
+    "id": "candidate_disputed_region_002",
+    "links": 2,
+    "signal": [
+     0.2273,
+     0.114
+    ],
+    "pressure": [
+     0.4368,
+     0.3983
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_25_16652_17164",
+    "route": "macro_route_034",
+    "id": "candidate_disputed_region_002",
+    "links": 2,
+    "signal": [
+     0.2273,
+     0.114
+    ],
+    "pressure": [
+     0.4368,
+     0.3983
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_25_24984_24992",
+    "route": "macro_route_018",
+    "id": "candidate_disputed_region_003",
+    "links": 1,
+    "signal": [
+     0.1133,
+     0
+    ],
+    "pressure": [
+     0.3513,
+     0.3128
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "rejected": [
+   "invented incidence",
+   "missing route",
+   "no service",
+   "zero response",
+   "broken edge",
+   "passage billed twice",
+   "wrong sea",
+   "missing choke",
+   "missing port",
+   "wrong price",
+   "unrelated islands",
+   "foreign region",
+   "missing line",
+   "swapped receipt",
+   "wrong water",
+   "wrong stream",
+   "downgrade",
+   "copied judgement",
+   "missing body",
+   "missing reverse region",
+   "self signed",
+   "omitted strategy",
+   "accepted by decree"
+  ]
+ },
+ {
+  "i": 10,
+  "header": {
+   "seed": 1541067307,
+   "i": 10,
+   "version": "lab-segment-strategy-1",
+   "definition": "0157f5757fff30e7ff9cb9bc857be08071fc2f30508bd173d9af9060d6c45c2a",
+   "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+   "W": "16a8bdfc9d8e125c94b72b99bdc6700c3b2429cf97eb28f8e4234282cc0539b3",
+   "streams": "300bd68282ec314b878bd88754936acd1de266c177b237f1cf569b8d096fdc98",
+   "parent": "833d017ccea1dd9a78b738db5f3da7ddee3fab8bb01b55699fff4f223507369b",
+   "edge": "c398ab364b00182c827859fec45ff3edd76d4252badafc6270bea3efb116b4db",
+   "continental": "44b598044c896a353af65b8c1616e404a24a084eac7c3848ab53ff4666d9f38d",
+   "shoreRule": "14f6f823309ac3f2f7e84b0bc46f9471ea9ac8177098966ac124158424ea4e69",
+   "input": "a1a96d3c6d84d137de4fb59153c01df473e40fb43703e454a9ccc55ca51db386",
+   "all": "ca4571235dd61b98e50d9679d8bdf613d8d01b5f3854d2caef398f5ca7e887d5",
+   "selected": "d3e810ecb4f74942b85b03a0f212b968c20d0cc6c1c43068e06cbadd6116b949",
+   "report": "3bf2565ce62d84e3dec3dd54031fad51110aa4f5ecd6710a0e9d729b5ea86753",
+   "counts": {
+    "plates": 8,
+    "continents": 4,
+    "reliefRegions": 67,
+    "seaRegions": 1,
+    "mountainSystems": 11,
+    "volcanicZones": 54,
+    "climateBands": 3035,
+    "riverBasins": 2391,
+    "coastalOpportunityMap": 44,
+    "chokepoints": 2,
+    "macroRoutes": 45,
+    "isolatedZones": 40,
+    "archipelagoRegions": 4,
+    "strategicRegions": 7
+   },
+   "packet": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883"
+  },
+  "sha": "488cec052543de342d96062e36600910194314bbed43b910647ce26200377a9c",
+  "strict": {
+   "collections": [],
+   "semantic": {
+    "contractId": "macroGeographyPackage",
+    "contractVersion": "phase1-v1",
+    "isValid": true,
+    "errors": [],
+    "requireSemanticCompleteness": true
+   },
+   "intake": {
+    "isValid": true,
+    "issues": []
+   }
+  },
+  "bank": {
+   "physical": 44,
+   "active": 44,
+   "exceptional": [],
+   "fallback": false
+  },
+  "predicates": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.7334733542319748,
+    "routeRichness": 0.72098249365879,
+    "chokeValue": 0.5023093016340614,
+    "archipelagoSignificance": 0.6589586538461538,
+    "centerPeripheryContrast": 0.4760732712500001,
+    "historyPotential": 0.5429596087920953
+   },
+   "scores": {
+    "diversity": 0.7335,
+    "routeRichness": 0.721,
+    "chokeValue": 0.5023,
+    "archipelagoSignificance": 0.659,
+    "centerPeripheryContrast": 0.4761,
+    "historyPotential": 0.543
+   },
+   "meanScore": 0.6058166666666668
+  },
+  "prior": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.7334733542319748,
+    "routeRichness": 0.72098249365879,
+    "chokeValue": 0.5023093016340614,
+    "archipelagoSignificance": 0.6589586538461538,
+    "centerPeripheryContrast": 0.4760732712500001,
+    "historyPotential": 0.5429596087920953
+   },
+   "scores": {
+    "diversity": 0.7335,
+    "routeRichness": 0.721,
+    "chokeValue": 0.5023,
+    "archipelagoSignificance": 0.659,
+    "centerPeripheryContrast": 0.4761,
+    "historyPotential": 0.543
+   },
+   "meanScore": 0.6058166666666668
+  },
+  "warnings": [
+   "medium:selective_partial_regeneration:continentalCohesion+isolationPeriphery+strategicRegionSynthesis",
+   "medium:selective_partial_regeneration:marineCarving+chokepoints+flowRoutes",
+   "medium:selective_partial_regeneration:flowRoutes+chokepoints+archipelagoSignificance+strategicRegionSynthesis"
+  ],
+  "records": 48,
+  "selected": [
+   4,
+   2,
+   0,
+   1
+  ],
+  "ledger": [
+   {
+    "regionId": "str_imperial_core_001",
+    "strategicCandidateId": "candidate_imperial_core_001",
+    "candidateScore": 0.7517,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "low_periphery",
+     "route_support"
+    ],
+    "Continent": [
+     "body_1785"
+    ],
+    "RegionalSegment": [
+     "access_1785"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_002",
+     "macro_route_003",
+     "macro_route_004",
+     "macro_route_005",
+     "macro_route_006",
+     "macro_route_007",
+     "macro_route_008",
+     "macro_route_009"
+    ],
+    "Corridor": [
+     "corridor_survey_0_9766_9783"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_004",
+    "strategicCandidateId": "candidate_imperial_core_004",
+    "candidateScore": 0.7273,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "low_periphery",
+     "route_support"
+    ],
+    "Continent": [
+     "body_80"
+    ],
+    "RegionalSegment": [
+     "access_80"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_010",
+     "macro_route_011",
+     "macro_route_012",
+     "macro_route_013",
+     "macro_route_014",
+     "macro_route_015",
+     "macro_route_016",
+     "macro_route_017"
+    ],
+    "Corridor": [],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_003",
+    "strategicCandidateId": "candidate_imperial_core_003",
+    "candidateScore": 0.6332,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_7330"
+    ],
+    "RegionalSegment": [
+     "access_7330"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_002",
+     "macro_route_010",
+     "macro_route_018",
+     "macro_route_019",
+     "macro_route_020",
+     "macro_route_021",
+     "macro_route_022",
+     "macro_route_023",
+     "macro_route_024"
+    ],
+    "Corridor": [
+     "corridor_survey_0_21125_21132"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_002",
+    "strategicCandidateId": "candidate_imperial_core_002",
+    "candidateScore": 0.599,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_21132"
+    ],
+    "RegionalSegment": [
+     "access_21132"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_003",
+     "macro_route_011",
+     "macro_route_018",
+     "macro_route_025",
+     "macro_route_026",
+     "macro_route_027",
+     "macro_route_028",
+     "macro_route_029",
+     "macro_route_030"
+    ],
+    "Corridor": [
+     "corridor_survey_0_21125_21132"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_trade_belt_001",
+    "strategicCandidateId": "candidate_trade_belt_001",
+    "candidateScore": 0.4723,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_7330",
+     "body_21132"
+    ],
+    "RegionalSegment": [
+     "access_7330",
+     "access_19541",
+     "access_20845",
+     "access_21132",
+     "access_8834",
+     "access_14768",
+     "access_8505"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_019",
+     "macro_route_021",
+     "macro_route_030",
+     "macro_route_034",
+     "macro_route_038",
+     "macro_route_041"
+    ],
+    "Corridor": [
+     "corridor_survey_0_21125_21132"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_21125_21132"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/0685bbfac9e24da5f4c2da5211bd4d24bacd2a55a0da4cd3ebb4d7702b94d664",
+     "geo/0/68009d12b5af48ceb14f651f1f163e68476a0b79e49c2425586845a496004edc",
+     "geo/0/d52938f750d3f74a4d57c4b075cb1e3a3363bda98d7e4fcefa4dd0af18f3b30f"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_002",
+    "strategicCandidateId": "candidate_trade_belt_002",
+    "candidateScore": 0.4025,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_1785"
+    ],
+    "RegionalSegment": [
+     "access_1785",
+     "access_8505"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_005"
+    ],
+    "Corridor": [
+     "corridor_survey_0_9766_9783"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_9766_9783"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/0685bbfac9e24da5f4c2da5211bd4d24bacd2a55a0da4cd3ebb4d7702b94d664"
+    ]
+   },
+   {
+    "regionId": "str_disputed_region_001",
+    "strategicCandidateId": "candidate_disputed_region_001",
+    "candidateScore": 0.4815,
+    "dominantDriverIds": [
+     "bypass_difficulty",
+     "control_value",
+     "archipelago_contest",
+     "collapse_sensitivity"
+    ],
+    "Continent": [],
+    "RegionalSegment": [],
+    "SeaRegion": [
+     "sea_0"
+    ],
+    "Route": [
+     "macro_route_019",
+     "macro_route_021",
+     "macro_route_030",
+     "macro_route_034",
+     "macro_route_038",
+     "macro_route_041"
+    ],
+    "Corridor": [
+     "corridor_survey_0_21125_21132"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_21125_21132"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/68009d12b5af48ceb14f651f1f163e68476a0b79e49c2425586845a496004edc"
+    ]
+   }
+  ],
+  "reverse": [
+   {
+    "islands": "geo/0/0685bbfac9e24da5f4c2da5211bd4d24bacd2a55a0da4cd3ebb4d7702b94d664",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_002"
+    ]
+   },
+   {
+    "islands": "geo/0/68009d12b5af48ceb14f651f1f163e68476a0b79e49c2425586845a496004edc",
+    "related": [
+     "str_disputed_region_001",
+     "str_trade_belt_001"
+    ]
+   },
+   {
+    "islands": "geo/0/d52938f750d3f74a4d57c4b075cb1e3a3363bda98d7e4fcefa4dd0af18f3b30f",
+    "related": [
+     "str_trade_belt_001"
+    ]
+   }
+  ],
+  "comparisons": {
+   "sections": {
+    "former": 23,
+    "confirmed": 7,
+    "stale": 16,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 14,
+      "after": 6,
+      "stale": [
+       "macro_route_009",
+       "macro_route_017",
+       "macro_route_024",
+       "macro_route_035",
+       "macro_route_039",
+       "macro_route_042",
+       "macro_route_044",
+       "macro_route_045"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 9,
+      "after": 1,
+      "stale": [
+       "macro_route_013",
+       "macro_route_020",
+       "macro_route_026",
+       "macro_route_031",
+       "macro_route_036",
+       "macro_route_037",
+       "macro_route_038",
+       "macro_route_039"
+      ],
+      "missing": []
+     }
+    ]
+   },
+   "corridors": {
+    "former": 2,
+    "confirmed": 2,
+    "stale": 0,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     }
+    ]
+   },
+   "trade": {
+    "former": 3,
+    "confirmed": 2,
+    "stale": 1,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_trade_belt_001",
+      "before": 2,
+      "after": 1,
+      "stale": [
+       "chk_survey_0_9766_9783"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_002",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     }
+    ]
+   }
+  },
+  "changed": [
+   {
+    "id": "candidate_trade_belt_001",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4715,
+     0.4723
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_001",
+    "fields": [
+     "sourceRouteIds"
+    ],
+    "score": [
+     0.4815,
+     0.4815
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_002",
+    "fields": [
+     "sourceRouteIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4184,
+     0.4184
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "fragility": {
+   "clusters": 40,
+   "withoutGroup": 27,
+   "high": 0.3414,
+   "groupHigh": 0.4501
+  },
+  "area": {
+   "changed": [
+    {
+     "id": "candidate_imperial_core_002",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.599,
+      0.6522
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    },
+    {
+     "id": "candidate_imperial_core_003",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.6332,
+      0.6722
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    }
+   ],
+   "first": [
+    "body_1785",
+    "body_80",
+    "body_7330",
+    "body_21132"
+   ],
+   "byArea": [
+    "body_1785",
+    "body_80",
+    "body_7330",
+    "body_21132"
+   ],
+   "scores": {
+    "diversity": 0.7334733542319748,
+    "routeRichness": 0.72098249365879,
+    "chokeValue": 0.5023093016340614,
+    "archipelagoSignificance": 0.6589586538461538,
+    "centerPeripheryContrast": 0.46979008791666665,
+    "historyPotential": 0.5418734018955436
+   }
+  },
+  "order": 18,
+  "labels": {
+   "same": 4,
+   "fixture": {
+    "historical": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.5968,
+      true
+     ]
+    ],
+    "corrected": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.4968,
+      false
+     ]
+    ]
+   }
+  },
+  "withhold": [
+   {
+    "choke": "chk_survey_0_21125_21132",
+    "route": "macro_route_019",
+    "id": "candidate_disputed_region_001",
+    "links": 6,
+    "signal": [
+     0.3512,
+     0.3512
+    ],
+    "pressure": [
+     0.6202,
+     0.6202
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "choke": "chk_survey_0_21125_21132",
+    "route": "macro_route_021",
+    "id": "candidate_disputed_region_001",
+    "links": 6,
+    "signal": [
+     0.3512,
+     0.3512
+    ],
+    "pressure": [
+     0.6202,
+     0.6202
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "choke": "chk_survey_0_21125_21132",
+    "route": "macro_route_030",
+    "id": "candidate_disputed_region_001",
+    "links": 6,
+    "signal": [
+     0.3512,
+     0.3512
+    ],
+    "pressure": [
+     0.6202,
+     0.6202
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "choke": "chk_survey_0_21125_21132",
+    "route": "macro_route_034",
+    "id": "candidate_disputed_region_001",
+    "links": 6,
+    "signal": [
+     0.3512,
+     0.3512
+    ],
+    "pressure": [
+     0.6202,
+     0.6202
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "choke": "chk_survey_0_21125_21132",
+    "route": "macro_route_038",
+    "id": "candidate_disputed_region_001",
+    "links": 6,
+    "signal": [
+     0.3512,
+     0.3512
+    ],
+    "pressure": [
+     0.6202,
+     0.6202
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "choke": "chk_survey_0_21125_21132",
+    "route": "macro_route_041",
+    "id": "candidate_disputed_region_001",
+    "links": 6,
+    "signal": [
+     0.3512,
+     0.3512
+    ],
+    "pressure": [
+     0.6202,
+     0.6202
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "choke": "chk_survey_0_9766_9783",
+    "route": "macro_route_005",
+    "id": "candidate_disputed_region_002",
+    "links": 1,
+    "signal": [
+     0.1147,
+     0.0013
+    ],
+    "pressure": [
+     0.4786,
+     0.4401
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "rejected": [
+   "invented incidence",
+   "missing route",
+   "no service",
+   "zero response",
+   "broken edge",
+   "passage billed twice",
+   "wrong sea",
+   "missing choke",
+   "missing port",
+   "wrong price",
+   "unrelated islands",
+   "foreign region",
+   "missing line",
+   "swapped receipt",
+   "wrong water",
+   "wrong stream",
+   "downgrade",
+   "copied judgement",
+   "missing body",
+   "missing reverse region",
+   "self signed",
+   "omitted strategy",
+   "accepted by decree"
+  ]
+ },
+ {
+  "i": 11,
+  "header": {
+   "seed": 2027109451,
+   "i": 11,
+   "version": "lab-segment-strategy-1",
+   "definition": "0157f5757fff30e7ff9cb9bc857be08071fc2f30508bd173d9af9060d6c45c2a",
+   "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+   "W": "e7ca4dbd167ee698c58c81d06b421e8081d1be267fba4d50ea066a866da8f841",
+   "streams": "89e1a21231e00257b0e29e564f52ec5c8edf5a12dfd102b1bc7bfa9c2be0ba93",
+   "parent": "08ac12600a2f9d126c5961521ead898a070526c22326616541b2c337263c2884",
+   "edge": "2a9fb0982c9d453287f4086046defdfbf4e8131f1b5c6109d9ab9d46f2390092",
+   "continental": "d59417d4d2aa62ea80b25e3107ee35c060cff6ac539d4d2838a6d3d760cf21c1",
+   "shoreRule": "14f6f823309ac3f2f7e84b0bc46f9471ea9ac8177098966ac124158424ea4e69",
+   "input": "9165f56d1264098f519fc0aec5feea66fcc52f11451cd1877b6f9a41a710bec5",
+   "all": "c68e4b29f387bb91f9975aae79374a44503245187e5f5487c5c5fe1fc2774d82",
+   "selected": "b317688d1b08895ae0466a3566a5d8e1c20c9c3b5267e24536a2f47df5eb392b",
+   "report": "4ffcf0575bf8022ec31914f8294c042ddd906440228318ebe5221e33e3886b70",
+   "counts": {
+    "plates": 8,
+    "continents": 3,
+    "reliefRegions": 160,
+    "seaRegions": 11,
+    "mountainSystems": 21,
+    "volcanicZones": 60,
+    "climateBands": 3637,
+    "riverBasins": 2849,
+    "coastalOpportunityMap": 132,
+    "chokepoints": 4,
+    "macroRoutes": 45,
+    "isolatedZones": 118,
+    "archipelagoRegions": 23,
+    "strategicRegions": 7
+   },
+   "packet": "ed34d39d62e34cf16108f536ab7cfee606c65c4a3f6812fa36d80e86a0801a1d"
+  },
+  "sha": "e49f3c7b8939ff5e42b0de516d11350f7b4898bc24f135a58eb4e0b7206298d7",
+  "strict": {
+   "collections": [],
+   "semantic": {
+    "contractId": "macroGeographyPackage",
+    "contractVersion": "phase1-v1",
+    "isValid": true,
+    "errors": [],
+    "requireSemanticCompleteness": true
+   },
+   "intake": {
+    "isValid": true,
+    "issues": []
+   }
+  },
+  "bank": {
+   "physical": 132,
+   "active": 120,
+   "exceptional": [],
+   "fallback": false
+  },
+  "predicates": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.7332297413793103,
+    "routeRichness": 0.7937472490431944,
+    "chokeValue": 0.40463289992873364,
+    "archipelagoSignificance": 0.4695410535117056,
+    "centerPeripheryContrast": 0.5004241399635633,
+    "historyPotential": 0.47997261150126697
+   },
+   "scores": {
+    "diversity": 0.7332,
+    "routeRichness": 0.7937,
+    "chokeValue": 0.4046,
+    "archipelagoSignificance": 0.4695,
+    "centerPeripheryContrast": 0.5004,
+    "historyPotential": 0.48
+   },
+   "meanScore": 0.5635666666666667
+  },
+  "prior": {
+   "failures": [],
+   "rawScores": {
+    "diversity": 0.7332297413793103,
+    "routeRichness": 0.7937472490431944,
+    "chokeValue": 0.40463289992873364,
+    "archipelagoSignificance": 0.4695410535117056,
+    "centerPeripheryContrast": 0.5004241399635633,
+    "historyPotential": 0.47997261150126697
+   },
+   "scores": {
+    "diversity": 0.7332,
+    "routeRichness": 0.7937,
+    "chokeValue": 0.4046,
+    "archipelagoSignificance": 0.4695,
+    "centerPeripheryContrast": 0.5004,
+    "historyPotential": 0.48
+   },
+   "meanScore": 0.5635666666666667
+  },
+  "warnings": [
+   "medium:selective_partial_regeneration:marineCarving+archipelagoSignificance",
+   "medium:selective_partial_regeneration:continentalCohesion+isolationPeriphery+strategicRegionSynthesis",
+   "medium:selective_partial_regeneration:marineCarving+chokepoints+flowRoutes",
+   "medium:selective_partial_regeneration:flowRoutes+chokepoints+archipelagoSignificance+strategicRegionSynthesis"
+  ],
+  "records": 129,
+  "selected": [
+   3,
+   4,
+   0,
+   0
+  ],
+  "ledger": [
+   {
+    "regionId": "str_imperial_core_003",
+    "strategicCandidateId": "candidate_imperial_core_003",
+    "candidateScore": 0.7516,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "low_periphery",
+     "route_support"
+    ],
+    "Continent": [
+     "body_3562"
+    ],
+    "RegionalSegment": [
+     "access_3562"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_002",
+     "macro_route_003",
+     "macro_route_004",
+     "macro_route_005",
+     "macro_route_006",
+     "macro_route_007",
+     "macro_route_008",
+     "macro_route_009"
+    ],
+    "Corridor": [
+     "corridor_survey_0_13322_16394",
+     "corridor_survey_0_13825_16385"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_002",
+    "strategicCandidateId": "candidate_imperial_core_002",
+    "candidateScore": 0.6123,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_18056"
+    ],
+    "RegionalSegment": [
+     "access_18056"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_002",
+     "macro_route_010",
+     "macro_route_018",
+     "macro_route_019",
+     "macro_route_020",
+     "macro_route_021",
+     "macro_route_022",
+     "macro_route_023",
+     "macro_route_024"
+    ],
+    "Corridor": [
+     "corridor_survey_0_13322_16394"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_imperial_core_001",
+    "strategicCandidateId": "candidate_imperial_core_001",
+    "candidateScore": 0.6095,
+    "dominantDriverIds": [
+     "continental_cohesion",
+     "core_potential",
+     "route_support",
+     "low_periphery"
+    ],
+    "Continent": [
+     "body_11437"
+    ],
+    "RegionalSegment": [
+     "access_11437"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_001",
+     "macro_route_010",
+     "macro_route_011",
+     "macro_route_012",
+     "macro_route_013",
+     "macro_route_014",
+     "macro_route_015",
+     "macro_route_016",
+     "macro_route_017"
+    ],
+    "Corridor": [
+     "corridor_survey_0_13058_13066",
+     "corridor_survey_0_13825_16385"
+    ],
+    "Chokepoint": [],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": []
+   },
+   {
+    "regionId": "str_trade_belt_003",
+    "strategicCandidateId": "candidate_trade_belt_003",
+    "candidateScore": 0.485,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_3562",
+     "body_18056"
+    ],
+    "RegionalSegment": [
+     "access_3562",
+     "access_20252",
+     "access_18056",
+     "access_10496",
+     "access_14574",
+     "access_11368"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_009",
+     "macro_route_023",
+     "macro_route_040",
+     "macro_route_042",
+     "macro_route_045"
+    ],
+    "Corridor": [
+     "corridor_survey_0_13322_16394"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_13322_16394"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/6b70e65a06af6f26e19ff0691d0868eec7fb4f234dbc86ff2df5e6493aacf6b9",
+     "geo/0/a9a9ac759895a259ff05d1e0891ae3090eda172cf8b8db21746afe91d37daec2",
+     "geo/0/eb7421184683406290080f19d0ad2fdf4869e9e9014dfac5fa7009e6c469d506"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_001",
+    "strategicCandidateId": "candidate_trade_belt_001",
+    "candidateScore": 0.4844,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [],
+    "RegionalSegment": [
+     "access_17013",
+     "access_8973",
+     "access_11368",
+     "access_14574",
+     "access_10496"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_026",
+     "macro_route_037",
+     "macro_route_040",
+     "macro_route_043"
+    ],
+    "Corridor": [
+     "corridor_survey_0_10844_12636"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_10844_12636"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/6b70e65a06af6f26e19ff0691d0868eec7fb4f234dbc86ff2df5e6493aacf6b9",
+     "geo/0/b52ccf0e311f73fe8a8430976aab27ec9d3625e1f132d967a4674642ab487415",
+     "geo/0/eb7421184683406290080f19d0ad2fdf4869e9e9014dfac5fa7009e6c469d506"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_004",
+    "strategicCandidateId": "candidate_trade_belt_004",
+    "candidateScore": 0.4805,
+    "dominantDriverIds": [
+     "coast_access",
+     "archipelago_connectivity",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_3562",
+     "body_11437"
+    ],
+    "RegionalSegment": [
+     "access_3562",
+     "access_20252",
+     "access_11437",
+     "access_8973",
+     "access_14574",
+     "access_11368"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_009",
+     "macro_route_013",
+     "macro_route_036",
+     "macro_route_040",
+     "macro_route_042"
+    ],
+    "Corridor": [
+     "corridor_survey_0_13825_16385"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_13825_16385"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/6b70e65a06af6f26e19ff0691d0868eec7fb4f234dbc86ff2df5e6493aacf6b9",
+     "geo/0/a9a9ac759895a259ff05d1e0891ae3090eda172cf8b8db21746afe91d37daec2",
+     "geo/0/eb7421184683406290080f19d0ad2fdf4869e9e9014dfac5fa7009e6c469d506"
+    ]
+   },
+   {
+    "regionId": "str_trade_belt_002",
+    "strategicCandidateId": "candidate_trade_belt_002",
+    "candidateScore": 0.4526,
+    "dominantDriverIds": [
+     "archipelago_connectivity",
+     "coast_access",
+     "route_intensity",
+     "corridor_support"
+    ],
+    "Continent": [
+     "body_11437"
+    ],
+    "RegionalSegment": [
+     "access_11437",
+     "access_8973",
+     "access_14574"
+    ],
+    "SeaRegion": [],
+    "Route": [
+     "macro_route_013",
+     "macro_route_036"
+    ],
+    "Corridor": [
+     "corridor_survey_0_13058_13066"
+    ],
+    "Chokepoint": [
+     "chk_survey_0_13058_13066"
+    ],
+    "IsolatedZone": [],
+    "PeripheryCluster": [],
+    "Archipelago": [
+     "geo/0/6b70e65a06af6f26e19ff0691d0868eec7fb4f234dbc86ff2df5e6493aacf6b9"
+    ]
+   }
+  ],
+  "reverse": [
+   {
+    "islands": "geo/0/6b70e65a06af6f26e19ff0691d0868eec7fb4f234dbc86ff2df5e6493aacf6b9",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_002",
+     "str_trade_belt_003",
+     "str_trade_belt_004"
+    ]
+   },
+   {
+    "islands": "geo/0/a9a9ac759895a259ff05d1e0891ae3090eda172cf8b8db21746afe91d37daec2",
+    "related": [
+     "str_trade_belt_003",
+     "str_trade_belt_004"
+    ]
+   },
+   {
+    "islands": "geo/0/b52ccf0e311f73fe8a8430976aab27ec9d3625e1f132d967a4674642ab487415",
+    "related": [
+     "str_trade_belt_001"
+    ]
+   },
+   {
+    "islands": "geo/0/eb7421184683406290080f19d0ad2fdf4869e9e9014dfac5fa7009e6c469d506",
+    "related": [
+     "str_trade_belt_001",
+     "str_trade_belt_003",
+     "str_trade_belt_004"
+    ]
+   }
+  ],
+  "comparisons": {
+   "sections": {
+    "former": 91,
+    "confirmed": 16,
+    "stale": 75,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 10,
+      "after": 4,
+      "stale": [
+       "macro_route_007",
+       "macro_route_015",
+       "macro_route_022",
+       "macro_route_028",
+       "macro_route_033",
+       "macro_route_044"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 27,
+      "after": 2,
+      "stale": [
+       "macro_route_004",
+       "macro_route_005",
+       "macro_route_008",
+       "macro_route_009",
+       "macro_route_012",
+       "macro_route_016",
+       "macro_route_019",
+       "macro_route_020",
+       "macro_route_023",
+       "macro_route_025",
+       "macro_route_026",
+       "macro_route_029",
+       "macro_route_031",
+       "macro_route_032",
+       "macro_route_033",
+       "macro_route_034",
+       "macro_route_035",
+       "macro_route_037",
+       "macro_route_038",
+       "macro_route_039",
+       "macro_route_040",
+       "macro_route_041",
+       "macro_route_042",
+       "macro_route_043",
+       "macro_route_045"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_003",
+      "before": 27,
+      "after": 5,
+      "stale": [
+       "macro_route_004",
+       "macro_route_005",
+       "macro_route_008",
+       "macro_route_012",
+       "macro_route_013",
+       "macro_route_016",
+       "macro_route_019",
+       "macro_route_020",
+       "macro_route_025",
+       "macro_route_026",
+       "macro_route_029",
+       "macro_route_031",
+       "macro_route_032",
+       "macro_route_033",
+       "macro_route_034",
+       "macro_route_035",
+       "macro_route_036",
+       "macro_route_037",
+       "macro_route_038",
+       "macro_route_039",
+       "macro_route_041",
+       "macro_route_043"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_004",
+      "before": 27,
+      "after": 5,
+      "stale": [
+       "macro_route_004",
+       "macro_route_005",
+       "macro_route_008",
+       "macro_route_012",
+       "macro_route_016",
+       "macro_route_019",
+       "macro_route_020",
+       "macro_route_023",
+       "macro_route_025",
+       "macro_route_026",
+       "macro_route_029",
+       "macro_route_031",
+       "macro_route_032",
+       "macro_route_033",
+       "macro_route_034",
+       "macro_route_035",
+       "macro_route_037",
+       "macro_route_038",
+       "macro_route_039",
+       "macro_route_041",
+       "macro_route_043",
+       "macro_route_045"
+      ],
+      "missing": []
+     }
+    ]
+   },
+   "corridors": {
+    "former": 10,
+    "confirmed": 4,
+    "stale": 6,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_disputed_region_001",
+      "before": 1,
+      "after": 1,
+      "stale": [],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_002",
+      "before": 3,
+      "after": 1,
+      "stale": [
+       "corridor_survey_0_13322_16394",
+       "corridor_survey_0_13825_16385"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_003",
+      "before": 3,
+      "after": 1,
+      "stale": [
+       "corridor_survey_0_13058_13066",
+       "corridor_survey_0_13825_16385"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_disputed_region_004",
+      "before": 3,
+      "after": 1,
+      "stale": [
+       "corridor_survey_0_13058_13066",
+       "corridor_survey_0_13322_16394"
+      ],
+      "missing": []
+     }
+    ]
+   },
+   "trade": {
+    "former": 15,
+    "confirmed": 4,
+    "stale": 11,
+    "missing": 0,
+    "rows": [
+     {
+      "target": "candidate_trade_belt_001",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_0_13058_13066",
+       "chk_survey_0_13322_16394",
+       "chk_survey_0_13825_16385"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_002",
+      "before": 3,
+      "after": 1,
+      "stale": [
+       "chk_survey_0_13322_16394",
+       "chk_survey_0_13825_16385"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_003",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_0_13058_13066",
+       "chk_survey_0_13825_16385",
+       "chk_survey_0_10844_12636"
+      ],
+      "missing": []
+     },
+     {
+      "target": "candidate_trade_belt_004",
+      "before": 4,
+      "after": 1,
+      "stale": [
+       "chk_survey_0_13058_13066",
+       "chk_survey_0_13322_16394",
+       "chk_survey_0_10844_12636"
+      ],
+      "missing": []
+     }
+    ]
+   }
+  },
+  "changed": [
+   {
+    "id": "candidate_trade_belt_001",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4847,
+     0.4844
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_002",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4533,
+     0.4526
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_003",
+    "fields": [
+     "candidateScore",
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4842,
+     0.485
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_trade_belt_004",
+    "fields": [
+     "sourceChokepointIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.4805,
+     0.4805
+    ],
+    "selected": [
+     true,
+     true
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_001",
+    "fields": [
+     "sourceRouteIds"
+    ],
+    "score": [
+     0.2269,
+     0.2269
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_002",
+    "fields": [
+     "sourceRouteIds",
+     "sourceCorridorIds",
+     "valueMix",
+     "expansionPressure",
+     "recordDraftHints"
+    ],
+    "score": [
+     0.1325,
+     0.1325
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_003",
+    "fields": [
+     "sourceRouteIds",
+     "sourceCorridorIds"
+    ],
+    "score": [
+     0.3529,
+     0.3529
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "id": "candidate_disputed_region_004",
+    "fields": [
+     "sourceRouteIds",
+     "sourceCorridorIds"
+    ],
+    "score": [
+     0.2367,
+     0.2367
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "fragility": {
+   "clusters": 118,
+   "withoutGroup": 57,
+   "high": 0.3687,
+   "groupHigh": 0.47806666666666664
+  },
+  "area": {
+   "changed": [
+    {
+     "id": "candidate_imperial_core_001",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.6095,
+      0.6649
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    },
+    {
+     "id": "candidate_imperial_core_002",
+     "fields": [
+      "candidateScore",
+      "valueMix",
+      "stabilityScore",
+      "expansionPressure",
+      "recordDraftHints"
+     ],
+     "score": [
+      0.6123,
+      0.6628
+     ],
+     "selected": [
+      true,
+      true
+     ]
+    }
+   ],
+   "first": [
+    "body_3562",
+    "body_18056",
+    "body_11437"
+   ],
+   "byArea": [
+    "body_3562",
+    "body_11437",
+    "body_18056"
+   ],
+   "scores": {
+    "diversity": 0.7332297413793103,
+    "routeRichness": 0.7937472490431944,
+    "chokeValue": 0.40463289992873364,
+    "archipelagoSignificance": 0.4695410535117056,
+    "centerPeripheryContrast": 0.4881421732968967,
+    "historyPotential": 0.4778519218460946
+   }
+  },
+  "order": 18,
+  "labels": {
+   "same": 23,
+   "fixture": {
+    "historical": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.5968,
+      true
+     ]
+    ],
+    "corrected": [
+     [
+      0.4968,
+      false
+     ],
+     [
+      0.4968,
+      false
+     ]
+    ]
+   }
+  },
+  "withhold": [
+   {
+    "choke": "chk_survey_0_10844_12636",
+    "route": "macro_route_026",
+    "id": "candidate_disputed_region_001",
+    "links": 4,
+    "signal": [
+     0.3426,
+     0.3426
+    ],
+    "pressure": [
+     0.4917,
+     0.4917
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_10844_12636",
+    "route": "macro_route_037",
+    "id": "candidate_disputed_region_001",
+    "links": 4,
+    "signal": [
+     0.3426,
+     0.3426
+    ],
+    "pressure": [
+     0.4917,
+     0.4917
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_10844_12636",
+    "route": "macro_route_040",
+    "id": "candidate_disputed_region_001",
+    "links": 4,
+    "signal": [
+     0.3426,
+     0.3426
+    ],
+    "pressure": [
+     0.4917,
+     0.4917
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_10844_12636",
+    "route": "macro_route_043",
+    "id": "candidate_disputed_region_001",
+    "links": 4,
+    "signal": [
+     0.3426,
+     0.3426
+    ],
+    "pressure": [
+     0.4917,
+     0.4917
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13058_13066",
+    "route": "macro_route_013",
+    "id": "candidate_disputed_region_002",
+    "links": 2,
+    "signal": [
+     0.2273,
+     0.114
+    ],
+    "pressure": [
+     0.3692,
+     0.3306
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13058_13066",
+    "route": "macro_route_036",
+    "id": "candidate_disputed_region_002",
+    "links": 2,
+    "signal": [
+     0.2273,
+     0.114
+    ],
+    "pressure": [
+     0.3692,
+     0.3306
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13322_16394",
+    "route": "macro_route_009",
+    "id": "candidate_disputed_region_003",
+    "links": 5,
+    "signal": [
+     0.3499,
+     0.3499
+    ],
+    "pressure": [
+     0.5497,
+     0.5497
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13322_16394",
+    "route": "macro_route_023",
+    "id": "candidate_disputed_region_003",
+    "links": 5,
+    "signal": [
+     0.3499,
+     0.3499
+    ],
+    "pressure": [
+     0.5497,
+     0.5497
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13322_16394",
+    "route": "macro_route_040",
+    "id": "candidate_disputed_region_003",
+    "links": 5,
+    "signal": [
+     0.3499,
+     0.3499
+    ],
+    "pressure": [
+     0.5497,
+     0.5497
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13322_16394",
+    "route": "macro_route_042",
+    "id": "candidate_disputed_region_003",
+    "links": 5,
+    "signal": [
+     0.3499,
+     0.3499
+    ],
+    "pressure": [
+     0.5497,
+     0.5497
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13322_16394",
+    "route": "macro_route_045",
+    "id": "candidate_disputed_region_003",
+    "links": 5,
+    "signal": [
+     0.3499,
+     0.3499
+    ],
+    "pressure": [
+     0.5497,
+     0.5497
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13825_16385",
+    "route": "macro_route_009",
+    "id": "candidate_disputed_region_004",
+    "links": 5,
+    "signal": [
+     0.3446,
+     0.3446
+    ],
+    "pressure": [
+     0.4935,
+     0.4935
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13825_16385",
+    "route": "macro_route_013",
+    "id": "candidate_disputed_region_004",
+    "links": 5,
+    "signal": [
+     0.3446,
+     0.3446
+    ],
+    "pressure": [
+     0.4935,
+     0.4935
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13825_16385",
+    "route": "macro_route_036",
+    "id": "candidate_disputed_region_004",
+    "links": 5,
+    "signal": [
+     0.3446,
+     0.3446
+    ],
+    "pressure": [
+     0.4935,
+     0.4935
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13825_16385",
+    "route": "macro_route_040",
+    "id": "candidate_disputed_region_004",
+    "links": 5,
+    "signal": [
+     0.3446,
+     0.3446
+    ],
+    "pressure": [
+     0.4935,
+     0.4935
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   },
+   {
+    "choke": "chk_survey_0_13825_16385",
+    "route": "macro_route_042",
+    "id": "candidate_disputed_region_004",
+    "links": 5,
+    "signal": [
+     0.3446,
+     0.3446
+    ],
+    "pressure": [
+     0.4935,
+     0.4935
+    ],
+    "selected": [
+     false,
+     false
+    ]
+   }
+  ],
+  "rejected": [
+   "invented incidence",
+   "missing route",
+   "no service",
+   "zero response",
+   "broken edge",
+   "passage billed twice",
+   "wrong sea",
+   "missing choke",
+   "missing port",
+   "wrong price",
+   "unrelated islands",
+   "foreign region",
+   "missing line",
+   "swapped receipt",
+   "wrong water",
+   "wrong stream",
+   "downgrade",
+   "copied judgement",
+   "missing body",
+   "missing reverse region",
+   "self signed",
+   "omitted strategy",
+   "accepted by decree"
+  ]
+ }
+]

@@ -220,6 +220,10 @@ Phase 1 owns the time series and regional sums specified in [the field contract]
 
 Keep the continuous exposure, upper range, observed gales and observed storms distinct. A basin link cannot establish a local event. Routes require the actual positions and simultaneous open intervals. The timing interpreter does not resample weather, infer events from descriptive fields or alter the admission decision. No new fields are authorized inside the three-field storm rhythm domain. The binding is experimental. The statistical transfer of rare wind events and selection of the appropriate physical interpretation for each output remain open.
 
+## Laboratory boundary · lab-segment-strategy-1
+
+Only a private spherical session resolves marine format 3. The [strategic certificate](../../../docs/context/review/phase2-lab/STRATEGY.md) accompanies the 13 required collections, measured reversals, original validation report and per-candidate provenance. Keep the physical plates as independent upstream support. A trade belt refers to its specific corridor and a disputed sea section to the routes with measured closure effects and usable endpoints. A shared geographic group alone cannot confer those effects. Preserve the reverse archipelago links. Presentation hints, candidate thresholds and mixed strategy scores have no authority over natural resource fields, historical roles or geographic admission. Strict intake, full Phase 2 validation, export and author review are separate decisions.
+
 ## Foundation Closure record links
 
 `seaRegions[].stormPressure` combines the actual Phase 1 storm corridor field
