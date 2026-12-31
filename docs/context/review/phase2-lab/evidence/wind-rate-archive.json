@@ -1,0 +1,5296 @@
+{
+ "version": "lab-conditional-crossings-1",
+ "checks": {
+  "version": "lab-conditional-crossings-1",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "maxAbsError": 5.551115123125783e-17,
+  "references": 29,
+  "negative": [
+   "change of material",
+   "wrong calendar",
+   "unsupported speed",
+   "foreign state",
+   "outside probability",
+   "missing input",
+   "unit memory",
+   "shifted edges"
+  ],
+  "states": 819,
+  "levels": {
+   "17.2": 421,
+   "24.5": 54
+  }
+ },
+ "years": [
+  {
+   "year": 2014,
+   "source": "1d031c8f9afb08bcc3fb1dd58b85bad44107891b55696a5ef3d057a5c3dfa121",
+   "levels": {
+    "17.2": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.868651846994592,
+      "withoutMass": 502,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 1451,
+      "metrics": {
+       "hours": {
+        "observed": 62.675530354310034,
+        "conditional": 64.72201168487388,
+        "independent": 64.72201168487388,
+        "absError": 28.60366110050173,
+        "independentAbsError": 28.60366110050173
+       },
+       "starts": {
+        "observed": 5.837456615182931,
+        "conditional": 6.3508614458513195,
+        "independent": 10.423210462022677,
+        "absError": 2.315756100616528,
+        "independentAbsError": 5.0371982444055945
+       },
+       "inside": {
+        "observed": 5.688620052434482,
+        "conditional": 6.212190780994382,
+        "independent": 10.168946558994536,
+        "absError": 2.2650296347842467,
+        "independentAbsError": 4.923771919264412
+       },
+       "joins": {
+        "observed": 0.1488365627484479,
+        "conditional": 0.13867066485693827,
+        "independent": 0.25426390302813967,
+        "absError": 0.19037515876691183,
+        "independentAbsError": 0.2355898372523428
+       },
+       "continued": {
+        "observed": 4.604818980034622,
+        "conditional": 4.429073039568815,
+        "independent": 0.3567240233974581,
+        "absError": 2.7007515047198667,
+        "independentAbsError": 4.2656031975463184
+       },
+       "supportedStarts": {
+        "observed": 4.572017799874151,
+        "conditional": 5.132429730128825,
+        "independent": 8.435754163947763,
+        "absError": 1.9462573393070774,
+        "independentAbsError": 4.280316127132448
+       },
+       "supportedHours": {
+        "observed": 48.17876021379683,
+        "conditional": 52.38572441656689,
+        "independent": 52.38572441656689,
+        "absError": 23.129267495822116,
+        "independentAbsError": 23.129267495822116
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7716333286562177,
+      "withoutMass": 131,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 350,
+      "metrics": {
+       "hours": {
+        "observed": 60.42108230795888,
+        "conditional": 59.97691633140419,
+        "independent": 59.97691633140419,
+        "absError": 41.4947709525536,
+        "independentAbsError": 41.4947709525536
+       },
+       "starts": {
+        "observed": 5.212953499242625,
+        "conditional": 5.893847033763643,
+        "independent": 9.68488335866387,
+        "absError": 3.2375552451016625,
+        "independentAbsError": 5.425837393354794
+       },
+       "inside": {
+        "observed": 5.089937917740658,
+        "conditional": 5.764004341748883,
+        "independent": 9.450207162111523,
+        "absError": 3.15754829230473,
+        "independentAbsError": 5.30139275813022
+       },
+       "joins": {
+        "observed": 0.12301558150196777,
+        "conditional": 0.12984269201475812,
+        "independent": 0.23467619655234503,
+        "absError": 0.18405410860381818,
+        "independentAbsError": 0.23323637514896475
+       },
+       "continued": {
+        "observed": 4.846194194250305,
+        "conditional": 4.09401366483259,
+        "independent": 0.302977339932363,
+        "absError": 3.8481559201997295,
+        "independentAbsError": 4.57752096162191
+       },
+       "supportedStarts": {
+        "observed": 3.5627633131572547,
+        "conditional": 4.210971419414319,
+        "independent": 6.956466262264984,
+        "absError": 2.3020377216262724,
+        "independentAbsError": 4.116533904581637
+       },
+       "supportedHours": {
+        "observed": 39.226740900333645,
+        "conditional": 43.08689525737485,
+        "independent": 43.08689525737485,
+        "absError": 28.24067408589288,
+        "independentAbsError": 28.24067408589288
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.856843842113066,
+      "withoutMass": 122,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 416,
+      "metrics": {
+       "hours": {
+        "observed": 37.050211852781054,
+        "conditional": 41.234441191425844,
+        "independent": 41.234441191425844,
+        "absError": 22.724759861419077,
+        "independentAbsError": 22.724759861419077
+       },
+       "starts": {
+        "observed": 3.3442145967308807,
+        "conditional": 4.0734384582165655,
+        "independent": 6.676642730893845,
+        "absError": 1.9301034354348934,
+        "independentAbsError": 3.7712549667436557
+       },
+       "inside": {
+        "observed": 3.2543290202005126,
+        "conditional": 3.9814653839596312,
+        "independent": 6.514055835869716,
+        "absError": 1.896404832534159,
+        "independentAbsError": 3.693471259477057
+       },
+       "joins": {
+        "observed": 0.08988557653036774,
+        "conditional": 0.0919730742569345,
+        "independent": 0.16258689502412957,
+        "absError": 0.13627935909661468,
+        "independentAbsError": 0.17372474553756975
+       },
+       "continued": {
+        "observed": 2.8276086915421037,
+        "conditional": 2.7941326265005735,
+        "independent": 0.19092835382329343,
+        "absError": 2.068760180623501,
+        "independentAbsError": 2.6616733119805858
+       },
+       "supportedStarts": {
+        "observed": 2.693652770531675,
+        "conditional": 3.200589938062537,
+        "independent": 5.24536477256764,
+        "absError": 1.5399731750594357,
+        "independentAbsError": 2.989477827596402
+       },
+       "supportedHours": {
+        "observed": 29.54390414155742,
+        "conditional": 32.385180849735065,
+        "independent": 32.385180849735065,
+        "absError": 18.263842391166225,
+        "independentAbsError": 18.263842391166225
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.6586091671402425,
+      "withoutMass": 2,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 346,
+      "metrics": {
+       "hours": {
+        "observed": 27.386103207086734,
+        "conditional": 38.51666668381758,
+        "independent": 38.51666668381758,
+        "absError": 21.62418735214828,
+        "independentAbsError": 21.62418735214828
+       },
+       "starts": {
+        "observed": 2.7255209510574017,
+        "conditional": 4.097772526403085,
+        "independent": 6.325636901869103,
+        "absError": 2.0515678953851504,
+        "independentAbsError": 3.8386554797332564
+       },
+       "inside": {
+        "observed": 2.633233500047918,
+        "conditional": 4.004079625825369,
+        "independent": 6.171239142836198,
+        "absError": 2.00311258994507,
+        "independentAbsError": 3.7695669550629733
+       },
+       "joins": {
+        "observed": 0.09228745100948406,
+        "conditional": 0.09369290057771576,
+        "independent": 0.15439775903290523,
+        "absError": 0.15586900303479134,
+        "independentAbsError": 0.19585683949057273
+       },
+       "continued": {
+        "observed": 1.8388295834570534,
+        "conditional": 2.3175719356426416,
+        "independent": 0.08970756017662417,
+        "absError": 1.9109628474055518,
+        "independentAbsError": 1.787334889535371
+       },
+       "supportedStarts": {
+        "observed": 2.3147105509204486,
+        "conditional": 3.0031197295879073,
+        "independent": 4.6587381251476305,
+        "absError": 1.4824228850099648,
+        "independentAbsError": 2.7089763228356616
+       },
+       "supportedHours": {
+        "observed": 23.13383927506291,
+        "conditional": 28.415546415683618,
+        "independent": 28.415546415683618,
+        "absError": 17.06894889768197,
+        "independentAbsError": 17.06894889768197
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9196082569589584,
+      "withoutMass": 1458,
+      "observedWithoutMass": 3,
+      "supportedButSilent": 1485,
+      "metrics": {
+       "hours": {
+        "observed": 10.71148929045169,
+        "conditional": 10.84720897119833,
+        "independent": 10.84720897119833,
+        "absError": 7.801983567920952,
+        "independentAbsError": 7.801983567920952
+       },
+       "starts": {
+        "observed": 0.7811370444280803,
+        "conditional": 0.9603472383312713,
+        "independent": 1.7638365693853466,
+        "absError": 0.5896491056616677,
+        "independentAbsError": 1.178851577971469
+       },
+       "inside": {
+        "observed": 0.7648622343694028,
+        "conditional": 0.9313138548030556,
+        "independent": 1.7207353847042373,
+        "absError": 0.5751136697741788,
+        "independentAbsError": 1.1529837750484047
+       },
+       "joins": {
+        "observed": 0.016274810058677508,
+        "conditional": 0.02903338352821588,
+        "independent": 0.04310118468110937,
+        "absError": 0.035040654957512324,
+        "independentAbsError": 0.04414611464293365
+       },
+       "continued": {
+        "observed": 1.0041111706472012,
+        "conditional": 0.8464228939118043,
+        "independent": 0.04293356285772914,
+        "absError": 0.7717546942764274,
+        "independentAbsError": 0.9679023367808877
+       },
+       "supportedStarts": {
+        "observed": 0.68296138325586,
+        "conditional": 0.8502576864734618,
+        "independent": 1.5697269364119955,
+        "absError": 0.5065106854234669,
+        "independentAbsError": 1.046163776694322
+       },
+       "supportedHours": {
+        "observed": 9.390210840213436,
+        "conditional": 9.665247845350173,
+        "independent": 9.665247845350173,
+        "absError": 6.633886008088274,
+        "independentAbsError": 6.633886008088274
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.8435172680749016,
+      "withoutMass": 75,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 231,
+      "metrics": {
+       "hours": {
+        "observed": 8.289796764726034,
+        "conditional": 7.713101173952512,
+        "independent": 7.713101173952512,
+        "absError": 8.100842797835087,
+        "independentAbsError": 8.100842797835087
+       },
+       "starts": {
+        "observed": 0.6120483658705992,
+        "conditional": 0.6471030609425511,
+        "independent": 1.276481701116593,
+        "absError": 0.592800229308369,
+        "independentAbsError": 0.9245918644860913
+       },
+       "inside": {
+        "observed": 0.6056027312398568,
+        "conditional": 0.6234889184411027,
+        "independent": 1.245035412718572,
+        "absError": 0.5800911964649561,
+        "independentAbsError": 0.8954716998777944
+       },
+       "joins": {
+        "observed": 0.0064456346307424275,
+        "conditional": 0.023614142501448578,
+        "independent": 0.031446288398020876,
+        "absError": 0.02809316308683576,
+        "independentAbsError": 0.035199020630788495
+       },
+       "continued": {
+        "observed": 0.7695844282504066,
+        "conditional": 0.6379061538692751,
+        "independent": 0.008527513695233102,
+        "absError": 0.828993487139123,
+        "independentAbsError": 0.7662541035947463
+       },
+       "supportedStarts": {
+        "observed": 0.39493582208549954,
+        "conditional": 0.5271731853435391,
+        "independent": 1.0393929805750854,
+        "absError": 0.4466241918106014,
+        "independentAbsError": 0.7464616088996944
+       },
+       "supportedHours": {
+        "observed": 5.460870763290686,
+        "conditional": 6.290754775151253,
+        "independent": 6.290754775151253,
+        "absError": 5.975678823583657,
+        "independentAbsError": 5.975678823583657
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.6329251896497945,
+      "withoutMass": 9,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 81,
+      "metrics": {
+       "hours": {
+        "observed": 7.718988497276652,
+        "conditional": 8.087103551615408,
+        "independent": 8.087103551615408,
+        "absError": 10.34466809125674,
+        "independentAbsError": 10.34466809125674
+       },
+       "starts": {
+        "observed": 0.6224054659032291,
+        "conditional": 0.7215768964880873,
+        "independent": 1.3416222092368884,
+        "absError": 0.8467277100100481,
+        "independentAbsError": 1.315556397830018
+       },
+       "inside": {
+        "observed": 0.6224054659032291,
+        "conditional": 0.6962643158145134,
+        "independent": 1.308839985202924,
+        "absError": 0.8341734768557775,
+        "independentAbsError": 1.2875900196060979
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.025312580673573944,
+        "independent": 0.032782224033965024,
+        "absError": 0.025312580673573944,
+        "independentAbsError": 0.032782224033965024
+       },
+       "continued": {
+        "observed": 0.6640926169762129,
+        "conditional": 0.6254692418407637,
+        "independent": 0.005423929091962444,
+        "absError": 0.9307242832630962,
+        "independentAbsError": 0.6644090089254379
+       },
+       "supportedStarts": {
+        "observed": 0.10828565992876217,
+        "conditional": 0.4681488371668306,
+        "independent": 0.8650969745181575,
+        "absError": 0.3970433482619948,
+        "independentAbsError": 0.7604172048471058
+       },
+       "supportedHours": {
+        "observed": 1.3444051462419269,
+        "conditional": 5.229025992449137,
+        "independent": 5.229025992449137,
+        "absError": 4.62730040066126,
+        "independentAbsError": 4.62730040066126
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.729464836262243,
+      "withoutMass": 37,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 102,
+      "metrics": {
+       "hours": {
+        "observed": 41.740641372610106,
+        "conditional": 50.751672100010275,
+        "independent": 50.751672100010275,
+        "absError": 41.60714008648888,
+        "independentAbsError": 41.60714008648888
+       },
+       "starts": {
+        "observed": 3.7104808662355615,
+        "conditional": 5.0314458683618675,
+        "independent": 8.248917601571158,
+        "absError": 3.4715395007434617,
+        "independentAbsError": 5.517913435399241
+       },
+       "inside": {
+        "observed": 3.6307030239934286,
+        "conditional": 4.917074189661823,
+        "independent": 8.048633350626126,
+        "absError": 3.4056402036285696,
+        "independentAbsError": 5.389620694423339
+       },
+       "joins": {
+        "observed": 0.07977784224213261,
+        "conditional": 0.11437167870004525,
+        "independent": 0.20028425094503002,
+        "absError": 0.15597363820104854,
+        "independentAbsError": 0.21061368302216718
+       },
+       "continued": {
+        "observed": 3.244301239194187,
+        "conditional": 3.420573710456966,
+        "independent": 0.20310197724767642,
+        "absError": 3.6009409354647453,
+        "independentAbsError": 3.0957987184754026
+       },
+       "supportedStarts": {
+        "observed": 2.8187624255964314,
+        "conditional": 3.4199833829650297,
+        "independent": 5.628055526278989,
+        "absError": 2.548469895392992,
+        "independentAbsError": 3.7755850007941976
+       },
+       "supportedHours": {
+        "observed": 30.944671923124783,
+        "conditional": 34.63938615969943,
+        "independent": 34.63938615969943,
+        "absError": 30.348249632973825,
+        "independentAbsError": 30.348249632973825
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.802695611787421,
+      "withoutMass": 309,
+      "observedWithoutMass": 3,
+      "supportedButSilent": 380,
+      "metrics": {
+       "hours": {
+        "observed": 10.833716636409584,
+        "conditional": 11.097532681460631,
+        "independent": 11.097532681460631,
+        "absError": 12.180985919650439,
+        "independentAbsError": 12.180985919650439
+       },
+       "starts": {
+        "observed": 0.8771934505802012,
+        "conditional": 1.0778123434216405,
+        "independent": 1.8173575271293207,
+        "absError": 0.9715417907634605,
+        "independentAbsError": 1.449554383896918
+       },
+       "inside": {
+        "observed": 0.862167056621801,
+        "conditional": 1.0470734845241887,
+        "independent": 1.7732725352410492,
+        "absError": 0.950326872146592,
+        "independentAbsError": 1.421960829775095
+       },
+       "joins": {
+        "observed": 0.015026393958400056,
+        "conditional": 0.030738858897451888,
+        "independent": 0.04408499188827169,
+        "absError": 0.038534957992225186,
+        "independentAbsError": 0.04833394323476566
+       },
+       "continued": {
+        "observed": 0.9284259888213962,
+        "conditional": 0.7703124030641084,
+        "independent": 0.03076721935642776,
+        "absError": 1.1010759303762694,
+        "independentAbsError": 0.9113764858553763
+       },
+       "supportedStarts": {
+        "observed": 0.6005362745039812,
+        "conditional": 0.7787451259719333,
+        "independent": 1.3158055618985196,
+        "absError": 0.6957844679482998,
+        "independentAbsError": 1.0678746993217454
+       },
+       "supportedHours": {
+        "observed": 7.1621577049314595,
+        "conditional": 8.05220417720151,
+        "independent": 8.05220417720151,
+        "absError": 8.453887237796684,
+        "independentAbsError": 8.453887237796684
+       }
+      }
+     }
+    },
+    "24.5": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.868651846994592,
+      "withoutMass": 3076,
+      "observedWithoutMass": 27,
+      "supportedButSilent": 1071,
+      "metrics": {
+       "hours": {
+        "observed": 0.10906579293839318,
+        "conditional": 0.0749820188858266,
+        "independent": 0.0749820188858266,
+        "absError": 0.1772174278772621,
+        "independentAbsError": 0.1772174278772621
+       },
+       "starts": {
+        "observed": 0.012867496625608472,
+        "conditional": 0.010377766663392067,
+        "independent": 0.012488020890507798,
+        "absError": 0.022294789253463992,
+        "independentAbsError": 0.024218051701465744
+       },
+       "inside": {
+        "observed": 0.012386172092337482,
+        "conditional": 0.010128514793006173,
+        "independent": 0.012178305177603379,
+        "absError": 0.02159018208219254,
+        "independentAbsError": 0.02345875203516474
+       },
+       "joins": {
+        "observed": 0.00048132453327098823,
+        "conditional": 0.00024925187038589425,
+        "independent": 0.00030971571290442154,
+        "absError": 0.0007304991454044907,
+        "independentAbsError": 0.0007909467792630221
+       },
+       "continued": {
+        "observed": 0.005310135530790394,
+        "conditional": 0.002116635741684373,
+        "independent": 6.381514568640741e-06,
+        "absError": 0.007395902528847193,
+        "independentAbsError": 0.005316467381840472
+       },
+       "supportedStarts": {
+        "observed": 0.00818585725257375,
+        "conditional": 0.007920907993615736,
+        "independent": 0.009540722189923655,
+        "absError": 0.01540486266854586,
+        "independentAbsError": 0.01687743917573892
+       },
+       "supportedHours": {
+        "observed": 0.058926733874290496,
+        "conditional": 0.057383081594689495,
+        "independent": 0.057383081594689495,
+        "absError": 0.11120868526160498,
+        "independentAbsError": 0.11120868526160498
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7716333286562177,
+      "withoutMass": 787,
+      "observedWithoutMass": 22,
+      "supportedButSilent": 255,
+      "metrics": {
+       "hours": {
+        "observed": 0.26696473977518625,
+        "conditional": 0.060543027092937664,
+        "independent": 0.060543027092937664,
+        "absError": 0.3199678297594841,
+        "independentAbsError": 0.3199678297594841
+       },
+       "starts": {
+        "observed": 0.026967399544734854,
+        "conditional": 0.008536773479038367,
+        "independent": 0.010083658548307808,
+        "absError": 0.03441687454360153,
+        "independentAbsError": 0.035795688484312534
+       },
+       "inside": {
+        "observed": 0.026967399544734854,
+        "conditional": 0.008335515144370035,
+        "independent": 0.00983520554228877,
+        "absError": 0.034240594183713995,
+        "independentAbsError": 0.03557774973081739
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00020125833466833133,
+        "independent": 0.00024845300601903704,
+        "absError": 0.00020125833466833133,
+        "independentAbsError": 0.00024845300601903704
+       },
+       "continued": {
+        "observed": 0.017526723751129524,
+        "conditional": 0.0015499703813768363,
+        "independent": 3.0853121073950014e-06,
+        "absError": 0.01906657100208821,
+        "independentAbsError": 0.017529796912910782
+       },
+       "supportedStarts": {
+        "observed": 0.008494486848160449,
+        "conditional": 0.003921904788217796,
+        "independent": 0.004659349782823325,
+        "absError": 0.012263277661602609,
+        "independentAbsError": 0.012980368213738745
+       },
+       "supportedHours": {
+        "observed": 0.06912496892176234,
+        "conditional": 0.02807439947358229,
+        "independent": 0.02807439947358229,
+        "absError": 0.09615716352232007,
+        "independentAbsError": 0.09615716352232007
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.856843842113066,
+      "withoutMass": 826,
+      "observedWithoutMass": 3,
+      "supportedButSilent": 218,
+      "metrics": {
+       "hours": {
+        "observed": 0.06258735891220658,
+        "conditional": 0.06940504055009271,
+        "independent": 0.06940504055009271,
+        "absError": 0.12801386906671508,
+        "independentAbsError": 0.12801386906671508
+       },
+       "starts": {
+        "observed": 0.007547702898530086,
+        "conditional": 0.009584181906056373,
+        "independent": 0.011561148670036981,
+        "absError": 0.016602520464462898,
+        "independentAbsError": 0.01844594373582858
+       },
+       "inside": {
+        "observed": 0.007547702898530086,
+        "conditional": 0.009358102265286617,
+        "independent": 0.011275347653373185,
+        "absError": 0.016389408980095294,
+        "independentAbsError": 0.018176716609810635
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00022607964076975598,
+        "independent": 0.00028580101666379515,
+        "absError": 0.00022607964076975598,
+        "independentAbsError": 0.00028580101666379515
+       },
+       "continued": {
+        "observed": 0.0028835235868376777,
+        "conditional": 0.0019799956086652506,
+        "independent": 3.0288446846444566e-06,
+        "absError": 0.004762789098235451,
+        "independentAbsError": 0.0028863960831830536
+       },
+       "supportedStarts": {
+        "observed": 0.007547702898530086,
+        "conditional": 0.006643253187615809,
+        "independent": 0.008042493891119773,
+        "absError": 0.013687205026868515,
+        "independentAbsError": 0.014959497682344395
+       },
+       "supportedHours": {
+        "observed": 0.06258735891220658,
+        "conditional": 0.04834754153753443,
+        "independent": 0.04834754153753443,
+        "absError": 0.10714265277429241,
+        "independentAbsError": 0.10714265277429241
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.6586091671402425,
+      "withoutMass": 535,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 115,
+      "metrics": {
+       "hours": {
+        "observed": 0.22281741524562498,
+        "conditional": 0.18893757126599897,
+        "independent": 0.18893757126599897,
+        "absError": 0.38948023599557935,
+        "independentAbsError": 0.38948023599557935
+       },
+       "starts": {
+        "observed": 0.018353339262769535,
+        "conditional": 0.02568982892808773,
+        "independent": 0.03146726239583202,
+        "absError": 0.04112533942454246,
+        "independentAbsError": 0.04610927897403355
+       },
+       "inside": {
+        "observed": 0.018353339262769535,
+        "conditional": 0.02507919769082171,
+        "independent": 0.030695138376076438,
+        "absError": 0.04058656083331996,
+        "independentAbsError": 0.04542994552370304
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.000610631237266019,
+        "independent": 0.0007721240197555889,
+        "absError": 0.000610631237266019,
+        "independentAbsError": 0.0007721240197555889
+       },
+       "continued": {
+        "observed": 0.018782896611501294,
+        "conditional": 0.005784789728785405,
+        "independent": 7.35626104110952e-06,
+        "absError": 0.023911543622648506,
+        "independentAbsError": 0.01878923443984939
+       },
+       "supportedStarts": {
+        "observed": 0.018353339262769535,
+        "conditional": 0.015313711696328444,
+        "independent": 0.018672092623319012,
+        "absError": 0.030867611106329365,
+        "independentAbsError": 0.03346848873593711
+       },
+       "supportedHours": {
+        "observed": 0.22281741524562498,
+        "conditional": 0.11239791350698898,
+        "independent": 0.11239791350698898,
+        "absError": 0.3138274439738936,
+        "independentAbsError": 0.3138274439738936
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9196082569589584,
+      "withoutMass": 3018,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 534,
+      "metrics": {
+       "hours": {
+        "observed": 0.12770062470309843,
+        "conditional": 0.10658221885215556,
+        "independent": 0.10658221885215556,
+        "absError": 0.19596153726811527,
+        "independentAbsError": 0.19596153726811527
+       },
+       "starts": {
+        "observed": 0.010578192697362284,
+        "conditional": 0.011806460222322415,
+        "independent": 0.017742526096016124,
+        "absError": 0.01821205397466843,
+        "independentAbsError": 0.021956594531099032
+       },
+       "inside": {
+        "observed": 0.010578192697362284,
+        "conditional": 0.01144394256477587,
+        "independent": 0.01730559541288746,
+        "absError": 0.017979199699894945,
+        "independentAbsError": 0.021649410948993777
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.000362517657546547,
+        "independent": 0.0004369306831286641,
+        "absError": 0.000362517657546547,
+        "independentAbsError": 0.0004369306831286641
+       },
+       "continued": {
+        "observed": 0.01070524475315412,
+        "conditional": 0.005950393578739046,
+        "independent": 1.4327705045338637e-05,
+        "absError": 0.015313299976385957,
+        "independentAbsError": 0.010716042792192371
+       },
+       "supportedStarts": {
+        "observed": 0.008712093224005362,
+        "conditional": 0.011070467247766615,
+        "independent": 0.016672857490444233,
+        "absError": 0.015886463347901583,
+        "independentAbsError": 0.0194152435486563
+       },
+       "supportedHours": {
+        "observed": 0.10053313715991208,
+        "conditional": 0.10022376281851345,
+        "independent": 0.10022376281851345,
+        "absError": 0.164779355714983,
+        "independentAbsError": 0.164779355714983
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.8435172680749016,
+      "withoutMass": 303,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 119,
+      "metrics": {
+       "hours": {
+        "observed": 0.09951879501841034,
+        "conditional": 0.04074989696582808,
+        "independent": 0.04074989696582808,
+        "absError": 0.1328507080035871,
+        "independentAbsError": 0.1328507080035871
+       },
+       "starts": {
+        "observed": 0.013201562994595947,
+        "conditional": 0.004503176758500095,
+        "independent": 0.006786979152015795,
+        "absError": 0.016893712082211274,
+        "independentAbsError": 0.018753296682647032
+       },
+       "inside": {
+        "observed": 0.013201562994595947,
+        "conditional": 0.0043554535163928924,
+        "independent": 0.006620931057286963,
+        "absError": 0.016773116404430893,
+        "independentAbsError": 0.018617261061125445
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0001477232421072033,
+        "independent": 0.00016604809472883095,
+        "absError": 0.0001477232421072033,
+        "independentAbsError": 0.00016604809472883095
+       },
+       "continued": {
+        "observed": 0.003384902841805775,
+        "conditional": 0.0022847466568832503,
+        "independent": 9.44263367551201e-07,
+        "absError": 0.0056696494986890255,
+        "independentAbsError": 0.0033858471051733258
+       },
+       "supportedStarts": {
+        "observed": 0.006431757310984397,
+        "conditional": 0.003908145102302091,
+        "independent": 0.005898259496842512,
+        "absError": 0.00979722315125134,
+        "independentAbsError": 0.01149848831159705
+       },
+       "supportedHours": {
+        "observed": 0.03859054386590638,
+        "conditional": 0.035457147650480025,
+        "independent": 0.035457147650480025,
+        "absError": 0.0690430396353009,
+        "independentAbsError": 0.0690430396353009
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.6329251896497945,
+      "withoutMass": 76,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 45,
+      "metrics": {
+       "hours": {
+        "observed": 0.25359306560974654,
+        "conditional": 0.058548207852376265,
+        "independent": 0.058548207852376265,
+        "absError": 0.30275489612209505,
+        "independentAbsError": 0.30275489612209505
+       },
+       "starts": {
+        "observed": 0.028177007289971835,
+        "conditional": 0.00644577006776318,
+        "independent": 0.009751638821508235,
+        "absError": 0.03358196979254234,
+        "independentAbsError": 0.036364463770465184
+       },
+       "inside": {
+        "observed": 0.028177007289971835,
+        "conditional": 0.006231744312845246,
+        "independent": 0.009512867592377246,
+        "absError": 0.033404688173742245,
+        "independentAbsError": 0.0361648002755235
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00021402575491793368,
+        "independent": 0.00023877122913099004,
+        "absError": 0.00021402575491793368,
+        "independentAbsError": 0.00023877122913099004
+       },
+       "continued": {
+        "observed": 0.014088503644985918,
+        "conditional": 0.0033071057681075635,
+        "independent": 1.2370143625090765e-06,
+        "absError": 0.017395609413093482,
+        "independentAbsError": 0.01408974065934843
+       },
+       "supportedStarts": {
+        "observed": 0.0,
+        "conditional": 0.004336610778455067,
+        "independent": 0.006608911022355421,
+        "absError": 0.004336610778455067,
+        "independentAbsError": 0.006608911022355421
+       },
+       "supportedHours": {
+        "observed": 0.0,
+        "conditional": 0.03977020451574032,
+        "independent": 0.03977020451574032,
+        "absError": 0.03977020451574032,
+        "independentAbsError": 0.03977020451574032
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.729464836262243,
+      "withoutMass": 238,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 82,
+      "metrics": {
+       "hours": {
+        "observed": 0.033915075629434875,
+        "conditional": 0.08268714840355966,
+        "independent": 0.08268714840355966,
+        "absError": 0.11660222403299453,
+        "independentAbsError": 0.11660222403299453
+       },
+       "starts": {
+        "observed": 0.005652512604905813,
+        "conditional": 0.01154279955927372,
+        "independent": 0.013774933046616252,
+        "absError": 0.017195312164179532,
+        "independentAbsError": 0.019427445651522067
+       },
+       "inside": {
+        "observed": 0.005652512604905813,
+        "conditional": 0.011272913411949277,
+        "independent": 0.013433416655230852,
+        "absError": 0.01692542601685509,
+        "independentAbsError": 0.019085929260136667
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0002698861473244439,
+        "independent": 0.00034151639138539977,
+        "absError": 0.0002698861473244439,
+        "independentAbsError": 0.00034151639138539977
+       },
+       "continued": {
+        "observed": 0.0,
+        "conditional": 0.0022354430214031303,
+        "independent": 3.309534060598121e-06,
+        "absError": 0.0022354430214031303,
+        "independentAbsError": 3.309534060598121e-06
+       },
+       "supportedStarts": {
+        "observed": 0.005652512604905813,
+        "conditional": 0.003544864899800175,
+        "independent": 0.004271915550878296,
+        "absError": 0.009197377504705988,
+        "independentAbsError": 0.00992442815578411
+       },
+       "supportedHours": {
+        "observed": 0.033915075629434875,
+        "conditional": 0.025739530054178103,
+        "independent": 0.025739530054178103,
+        "absError": 0.059654605683612985,
+        "independentAbsError": 0.059654605683612985
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.802695611787421,
+      "withoutMass": 719,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 151,
+      "metrics": {
+       "hours": {
+        "observed": 0.14612062749804583,
+        "conditional": 0.0633034553752244,
+        "independent": 0.0633034553752244,
+        "absError": 0.19867555788411373,
+        "independentAbsError": 0.19867555788411373
+       },
+       "starts": {
+        "observed": 0.011135836117701303,
+        "conditional": 0.007467842613900982,
+        "independent": 0.010539367908364917,
+        "absError": 0.01742067665241353,
+        "independentAbsError": 0.019886643260762032
+       },
+       "inside": {
+        "observed": 0.011135836117701303,
+        "conditional": 0.007245034003252301,
+        "independent": 0.01028091186154809,
+        "absError": 0.01723448594717924,
+        "independentAbsError": 0.019671674657179037
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00022280861064868032,
+        "independent": 0.0002584560468168262,
+        "absError": 0.00022280861064868032,
+        "independentAbsError": 0.0002584560468168262
+       },
+       "continued": {
+        "observed": 0.013217601798639664,
+        "conditional": 0.003077537176328401,
+        "independent": 6.011881864466484e-06,
+        "absError": 0.01614109802037479,
+        "independentAbsError": 0.013223287454842634
+       },
+       "supportedStarts": {
+        "observed": 0.005104588799751835,
+        "conditional": 0.005796283259369759,
+        "independent": 0.008168943907496498,
+        "absError": 0.009745652096614429,
+        "independentAbsError": 0.011526406700217812
+       },
+       "supportedHours": {
+        "observed": 0.05191594894018175,
+        "conditional": 0.04912307525144101,
+        "independent": 0.04912307525144101,
+        "absError": 0.0905156097100259,
+        "independentAbsError": 0.0905156097100259
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "year": 2017,
+   "source": "ac32ea24db65a56e9b4d9a1cc0d327acd55b78ee34834260f45c26870f407e27",
+   "levels": {
+    "17.2": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8740516607683414,
+      "withoutMass": 483,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 1450,
+      "metrics": {
+       "hours": {
+        "observed": 62.0077552575474,
+        "conditional": 65.78026942777856,
+        "independent": 65.78026942777856,
+        "absError": 24.63882166900331,
+        "independentAbsError": 24.63882166900331
+       },
+       "starts": {
+        "observed": 5.75599724230915,
+        "conditional": 6.395980825997352,
+        "independent": 10.589135353640916,
+        "absError": 2.1702203930189534,
+        "independentAbsError": 5.211298634998943
+       },
+       "inside": {
+        "observed": 5.615864301609573,
+        "conditional": 6.255742522586489,
+        "independent": 10.330621366548161,
+        "absError": 2.116883722186641,
+        "independentAbsError": 5.073736609368634
+       },
+       "joins": {
+        "observed": 0.14013294069957696,
+        "conditional": 0.14023830341086202,
+        "independent": 0.2585139870927555,
+        "absError": 0.1860885265975781,
+        "independentAbsError": 0.2392224456562356
+       },
+       "continued": {
+        "observed": 4.5769094691858525,
+        "conditional": 4.5605129481142805,
+        "independent": 0.36735842047071665,
+        "absError": 2.262354538486195,
+        "independentAbsError": 4.219753996521927
+       },
+       "supportedStarts": {
+        "observed": 4.811243895673335,
+        "conditional": 5.3949941719784,
+        "independent": 8.924860499961898,
+        "absError": 1.88226350317028,
+        "independentAbsError": 4.418660087198039
+       },
+       "supportedHours": {
+        "observed": 51.97085498689692,
+        "conditional": 55.46276848443776,
+        "independent": 55.46276848443776,
+        "absError": 21.55006135872682,
+        "independentAbsError": 21.55006135872682
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.778851642973197,
+      "withoutMass": 117,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 341,
+      "metrics": {
+       "hours": {
+        "observed": 55.59977296410855,
+        "conditional": 60.822995366570694,
+        "independent": 60.822995366570694,
+        "absError": 32.3804892910093,
+        "independentAbsError": 32.3804892910093
+       },
+       "starts": {
+        "observed": 5.113177811734093,
+        "conditional": 5.946378351014216,
+        "independent": 9.813228029635548,
+        "absError": 2.7826755897224165,
+        "independentAbsError": 5.468248004789831
+       },
+       "inside": {
+        "observed": 4.998739051772059,
+        "conditional": 5.81543708524209,
+        "independent": 9.574422565395007,
+        "absError": 2.6891540453845515,
+        "independentAbsError": 5.3120491505968
+       },
+       "joins": {
+        "observed": 0.11443875996203368,
+        "conditional": 0.13094126577212598,
+        "independent": 0.23880546424054044,
+        "absError": 0.18654901853842126,
+        "independentAbsError": 0.25383165900803134
+       },
+       "continued": {
+        "observed": 4.150313557179768,
+        "conditional": 4.183615911813716,
+        "independent": 0.31676623319238467,
+        "absError": 2.854287029851081,
+        "independentAbsError": 3.8512165420270628
+       },
+       "supportedStarts": {
+        "observed": 4.179119228049324,
+        "conditional": 4.688203164035649,
+        "independent": 7.710506702067366,
+        "absError": 2.2841932818884296,
+        "independentAbsError": 4.145693150236238
+       },
+       "supportedHours": {
+        "observed": 45.741488763748684,
+        "conditional": 47.778145815063766,
+        "independent": 47.778145815063766,
+        "absError": 27.143041764574168,
+        "independentAbsError": 27.143041764574168
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.846811755235654,
+      "withoutMass": 118,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 380,
+      "metrics": {
+       "hours": {
+        "observed": 37.07128387925149,
+        "conditional": 43.202390217058294,
+        "independent": 43.202390217058294,
+        "absError": 20.896288300747017,
+        "independentAbsError": 20.896288300747017
+       },
+       "starts": {
+        "observed": 3.410981070895472,
+        "conditional": 4.235646187158818,
+        "independent": 6.982485312658583,
+        "absError": 1.822265820267382,
+        "independentAbsError": 3.8747723902099773
+       },
+       "inside": {
+        "observed": 3.3374340124554647,
+        "conditional": 4.140225515494486,
+        "independent": 6.812352053156921,
+        "absError": 1.7815616450178409,
+        "independentAbsError": 3.7761666558499094
+       },
+       "joins": {
+        "observed": 0.07354705844000742,
+        "conditional": 0.095420671664332,
+        "independent": 0.17013325950166233,
+        "absError": 0.12579241158105223,
+        "independentAbsError": 0.17187553056895585
+       },
+       "continued": {
+        "observed": 2.7629856857717483,
+        "conditional": 2.95983804863914,
+        "independent": 0.212998923139375,
+        "absError": 1.8593664633187088,
+        "independentAbsError": 2.570291350766514
+       },
+       "supportedStarts": {
+        "observed": 2.834965597075507,
+        "conditional": 3.4162506869389326,
+        "independent": 5.619845466587977,
+        "absError": 1.4811224246277932,
+        "independentAbsError": 3.0682469776389962
+       },
+       "supportedHours": {
+        "observed": 31.151044448543402,
+        "conditional": 34.75718259147976,
+        "independent": 34.75718259147976,
+        "absError": 17.418316783315547,
+        "independentAbsError": 17.418316783315547
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.6714100232437273,
+      "withoutMass": 0,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 314,
+      "metrics": {
+       "hours": {
+        "observed": 38.09979674514536,
+        "conditional": 48.447925344169384,
+        "independent": 48.447925344169384,
+        "absError": 28.086785024560804,
+        "independentAbsError": 28.086785024560804
+       },
+       "starts": {
+        "observed": 3.6884067262796894,
+        "conditional": 5.039485870289142,
+        "independent": 7.947699572606151,
+        "absError": 2.682730576957717,
+        "independentAbsError": 4.563336823004502
+       },
+       "inside": {
+        "observed": 3.6261266353637844,
+        "conditional": 4.922417618072116,
+        "independent": 7.753970606211296,
+        "absError": 2.6273452239783044,
+        "independentAbsError": 4.44344898040438
+       },
+       "joins": {
+        "observed": 0.06228009091590465,
+        "conditional": 0.11706825221702451,
+        "independent": 0.19372896639485618,
+        "absError": 0.15672408546801897,
+        "independentAbsError": 0.21826939474217258
+       },
+       "continued": {
+        "observed": 2.6615593979112058,
+        "conditional": 3.029710577044509,
+        "independent": 0.12149687472750044,
+        "absError": 2.2910382288733238,
+        "independentAbsError": 2.5818853998077227
+       },
+       "supportedStarts": {
+        "observed": 3.07545479911519,
+        "conditional": 3.8022999436584053,
+        "independent": 6.0270614922296355,
+        "absError": 2.1305089551353995,
+        "independentAbsError": 3.4489647102946357
+       },
+       "supportedHours": {
+        "observed": 31.04356536984566,
+        "conditional": 36.832141205912095,
+        "independent": 36.832141205912095,
+        "absError": 22.189081568356023,
+        "independentAbsError": 22.189081568356023
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9171112646318179,
+      "withoutMass": 1429,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 1435,
+      "metrics": {
+       "hours": {
+        "observed": 10.48284885030276,
+        "conditional": 10.557399108460924,
+        "independent": 10.557399108460924,
+        "absError": 6.853620975072592,
+        "independentAbsError": 6.853620975072592
+       },
+       "starts": {
+        "observed": 0.8238274274308924,
+        "conditional": 0.9445769539076232,
+        "independent": 1.7185106278699875,
+        "absError": 0.5167487135289298,
+        "independentAbsError": 1.0396412546941807
+       },
+       "inside": {
+        "observed": 0.8003886436939146,
+        "conditional": 0.9162314163373557,
+        "independent": 1.6765700095424472,
+        "absError": 0.5028154877398096,
+        "independentAbsError": 1.018885001751914
+       },
+       "joins": {
+        "observed": 0.023438783736977827,
+        "conditional": 0.028345537570267667,
+        "independent": 0.041940618327540514,
+        "absError": 0.03665083853736246,
+        "independentAbsError": 0.0424765383682855
+       },
+       "continued": {
+        "observed": 0.9208884296531031,
+        "conditional": 0.8138678128725323,
+        "independent": 0.03993413891016805,
+        "absError": 0.6680253490035094,
+        "independentAbsError": 0.8858807299221498
+       },
+       "supportedStarts": {
+        "observed": 0.7413730273853707,
+        "conditional": 0.844479960753474,
+        "independent": 1.5406940209812654,
+        "absError": 0.4438364617444628,
+        "independentAbsError": 0.9190830346268415
+       },
+       "supportedHours": {
+        "observed": 9.496504446968654,
+        "conditional": 9.47771558619641,
+        "independent": 9.47771558619641,
+        "absError": 5.99873572266887,
+        "independentAbsError": 5.99873572266887
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.7774896350020486,
+      "withoutMass": 54,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 241,
+      "metrics": {
+       "hours": {
+        "observed": 8.563391663283486,
+        "conditional": 7.768195568036899,
+        "independent": 7.768195568036899,
+        "absError": 7.848695243545082,
+        "independentAbsError": 7.848695243545082
+       },
+       "starts": {
+        "observed": 0.6689303816796112,
+        "conditional": 0.6558864942188111,
+        "independent": 1.2858418343077689,
+        "absError": 0.5919965120276955,
+        "independentAbsError": 0.8800329386604375
+       },
+       "inside": {
+        "observed": 0.6495219982610978,
+        "conditional": 0.6317915337757343,
+        "independent": 1.2541064818574539,
+        "absError": 0.589368842515307,
+        "independentAbsError": 0.8698169921275323
+       },
+       "joins": {
+        "observed": 0.019408383418513378,
+        "conditional": 0.024094960443076848,
+        "independent": 0.03173535245031505,
+        "absError": 0.038470857491012686,
+        "independentAbsError": 0.044120037170852174
+       },
+       "continued": {
+        "observed": 0.7583015622009696,
+        "conditional": 0.638351670166204,
+        "independent": 0.008396330077246137,
+        "absError": 0.797139907961978,
+        "independentAbsError": 0.7542529262402882
+       },
+       "supportedStarts": {
+        "observed": 0.4615070403007292,
+        "conditional": 0.4905507447541129,
+        "independent": 0.9613447350801763,
+        "absError": 0.42213811185229416,
+        "independentAbsError": 0.6371765288028566
+       },
+       "supportedHours": {
+        "observed": 5.7754690674916285,
+        "conditional": 5.823097953963368,
+        "independent": 5.823097953963368,
+        "absError": 5.488377179754633,
+        "independentAbsError": 5.488377179754633
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.5744519464203668,
+      "withoutMass": 6,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 66,
+      "metrics": {
+       "hours": {
+        "observed": 9.116999922213726,
+        "conditional": 9.2619244008112,
+        "independent": 9.2619244008112,
+        "absError": 10.365540196767943,
+        "independentAbsError": 10.365540196767943
+       },
+       "starts": {
+        "observed": 0.8182882752047846,
+        "conditional": 0.8080271113364559,
+        "independent": 1.5351280709170187,
+        "absError": 0.8623644238929897,
+        "independentAbsError": 1.3176350655095943
+       },
+       "inside": {
+        "observed": 0.8010719986273893,
+        "conditional": 0.7791555836080444,
+        "independent": 1.4973110771854807,
+        "absError": 0.8592793385647199,
+        "independentAbsError": 1.3056148594546968
+       },
+       "joins": {
+        "observed": 0.017216276577395273,
+        "conditional": 0.028871527728411225,
+        "independent": 0.037816993731538094,
+        "absError": 0.04091058800410153,
+        "independentAbsError": 0.04761731306594853
+       },
+       "continued": {
+        "observed": 0.7012117118308362,
+        "conditional": 0.7350187912012397,
+        "independent": 0.007917831620676432,
+        "absError": 0.9525862077783178,
+        "independentAbsError": 0.6999370654581227
+       },
+       "supportedStarts": {
+        "observed": 0.403116057075524,
+        "conditional": 0.5128704037594732,
+        "independent": 0.9700291593127833,
+        "absError": 0.42369589872672253,
+        "independentAbsError": 0.7105942580285661
+       },
+       "supportedHours": {
+        "observed": 4.597578432672504,
+        "conditional": 5.867180092731416,
+        "independent": 5.867180092731416,
+        "absError": 5.434944976662318,
+        "independentAbsError": 5.434944976662318
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7128449416283315,
+      "withoutMass": 33,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 92,
+      "metrics": {
+       "hours": {
+        "observed": 46.168746640910534,
+        "conditional": 56.8466283310357,
+        "independent": 56.8466283310357,
+        "absError": 32.91902636886085,
+        "independentAbsError": 32.91902636886085
+       },
+       "starts": {
+        "observed": 4.152563992603684,
+        "conditional": 5.549616878055055,
+        "independent": 9.192294850106649,
+        "absError": 2.897365779890903,
+        "independentAbsError": 5.554938357757205
+       },
+       "inside": {
+        "observed": 4.052685780019591,
+        "conditional": 5.424479569744997,
+        "independent": 8.968277523695079,
+        "absError": 2.8029357491925535,
+        "independentAbsError": 5.425247188226219
+       },
+       "joins": {
+        "observed": 0.09987821258409413,
+        "conditional": 0.12513730831005737,
+        "independent": 0.22401732641156918,
+        "absError": 0.17851619879420905,
+        "independentAbsError": 0.2432220568565839
+       },
+       "continued": {
+        "observed": 3.5395980027624416,
+        "conditional": 3.91840031803482,
+        "independent": 0.2757223459832267,
+        "absError": 2.827689983751514,
+        "independentAbsError": 3.2964423927357696
+       },
+       "supportedStarts": {
+        "observed": 3.17788915598805,
+        "conditional": 3.9226406601191375,
+        "independent": 6.464618833667342,
+        "absError": 2.131499301930378,
+        "independentAbsError": 3.744945941498377
+       },
+       "supportedHours": {
+        "observed": 36.23116220590232,
+        "conditional": 39.911260045671455,
+        "independent": 39.911260045671455,
+        "absError": 24.88987777612315,
+        "independentAbsError": 24.88987777612315
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.8059564351013677,
+      "withoutMass": 308,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 352,
+      "metrics": {
+       "hours": {
+        "observed": 11.130274684656136,
+        "conditional": 11.855772586465662,
+        "independent": 11.855772586465662,
+        "absError": 9.986785798697237,
+        "independentAbsError": 9.986785798697237
+       },
+       "starts": {
+        "observed": 0.9472494109643416,
+        "conditional": 1.1448886630814836,
+        "independent": 1.9365967690577803,
+        "absError": 0.7993964588513212,
+        "independentAbsError": 1.3195450761280787
+       },
+       "inside": {
+        "observed": 0.9197123550680516,
+        "conditional": 1.1123632939443713,
+        "independent": 1.8893944170440067,
+        "absError": 0.7679934626612835,
+        "independentAbsError": 1.2911839651904482
+       },
+       "joins": {
+        "observed": 0.027537055896289835,
+        "conditional": 0.03252536913711233,
+        "independent": 0.04720235201377377,
+        "absError": 0.04954869193336817,
+        "independentAbsError": 0.059238358419671636
+       },
+       "continued": {
+        "observed": 0.906970966622635,
+        "conditional": 0.8297411402022008,
+        "independent": 0.038033034225903914,
+        "absError": 0.9093682023702552,
+        "independentAbsError": 0.8779356144899148
+       },
+       "supportedStarts": {
+        "observed": 0.762795657130596,
+        "conditional": 0.8992083629781653,
+        "independent": 1.526636252869442,
+        "absError": 0.5984026953852528,
+        "independentAbsError": 0.9969339703089856
+       },
+       "supportedHours": {
+        "observed": 8.91276774760475,
+        "conditional": 9.37119257400158,
+        "independent": 9.37119257400158,
+        "absError": 7.540365612315337,
+        "independentAbsError": 7.540365612315337
+       }
+      }
+     }
+    },
+    "24.5": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8740516607683414,
+      "withoutMass": 3055,
+      "observedWithoutMass": 8,
+      "supportedButSilent": 1095,
+      "metrics": {
+       "hours": {
+        "observed": 0.050347875571035164,
+        "conditional": 0.07603789735261847,
+        "independent": 0.07603789735261847,
+        "absError": 0.1201683738974795,
+        "independentAbsError": 0.1201683738974795
+       },
+       "starts": {
+        "observed": 0.006922154252700295,
+        "conditional": 0.010302323016113824,
+        "independent": 0.01266235636070461,
+        "absError": 0.016386412885753408,
+        "independentAbsError": 0.01854924269057827
+       },
+       "inside": {
+        "observed": 0.006922154252700295,
+        "conditional": 0.010055149054319245,
+        "independent": 0.012347681177316404,
+        "absError": 0.016159016405062177,
+        "independentAbsError": 0.018260126354846074
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00024717396179458045,
+        "independent": 0.0003146751833882076,
+        "absError": 0.00024717396179458045,
+        "independentAbsError": 0.0003146751833882076
+       },
+       "continued": {
+        "observed": 0.0014691583424722313,
+        "conditional": 0.0023686795610921934,
+        "independent": 8.646216501407371e-06,
+        "absError": 0.003803340638539929,
+        "independentAbsError": 0.001477763345241045
+       },
+       "supportedStarts": {
+        "observed": 0.005180743537916135,
+        "conditional": 0.00841124325629692,
+        "independent": 0.010293786242184006,
+        "absError": 0.013046590311335206,
+        "independentAbsError": 0.014810306471282517
+       },
+       "supportedHours": {
+        "observed": 0.03729886340879269,
+        "conditional": 0.06191429218581926,
+        "independent": 0.06191429218581926,
+        "absError": 0.09522196484596063,
+        "independentAbsError": 0.09522196484596063
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.778851642973197,
+      "withoutMass": 796,
+      "observedWithoutMass": 7,
+      "supportedButSilent": 254,
+      "metrics": {
+       "hours": {
+        "observed": 0.06124557365463577,
+        "conditional": 0.06179932756785703,
+        "independent": 0.06179932756785703,
+        "absError": 0.12236244784916213,
+        "independentAbsError": 0.12236244784916213
+       },
+       "starts": {
+        "observed": 0.008019960433043179,
+        "conditional": 0.00854419479393311,
+        "independent": 0.010293224526699547,
+        "absError": 0.016465711649565586,
+        "independentAbsError": 0.018199464202634647
+       },
+       "inside": {
+        "observed": 0.008019960433043179,
+        "conditional": 0.008340798904107464,
+        "independent": 0.01003744102518057,
+        "absError": 0.016264841314105574,
+        "independentAbsError": 0.017946524051607116
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00020339588982564666,
+        "independent": 0.00025578350151897504,
+        "absError": 0.00020339588982564666,
+        "independentAbsError": 0.00025578350151897504
+       },
+       "continued": {
+        "observed": 0.002187635176062781,
+        "conditional": 0.001754075333033841,
+        "independent": 5.0456002674061665e-06,
+        "absError": 0.003941710509096622,
+        "independentAbsError": 0.0021926807763301874
+       },
+       "supportedStarts": {
+        "observed": 0.005153084939420658,
+        "conditional": 0.005668192817478349,
+        "independent": 0.006692662755895954,
+        "absError": 0.010776291771295998,
+        "independentAbsError": 0.011793697574404438
+       },
+       "supportedHours": {
+        "observed": 0.04404432069290063,
+        "conditional": 0.040278227380459934,
+        "independent": 0.040278227380459934,
+        "absError": 0.08401013859328697,
+        "independentAbsError": 0.08401013859328697
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.846811755235654,
+      "withoutMass": 787,
+      "observedWithoutMass": 3,
+      "supportedButSilent": 254,
+      "metrics": {
+       "hours": {
+        "observed": 0.08883019171513405,
+        "conditional": 0.06329498256350677,
+        "independent": 0.06329498256350677,
+        "absError": 0.14699020631234377,
+        "independentAbsError": 0.14699020631234377
+       },
+       "starts": {
+        "observed": 0.01014478987624592,
+        "conditional": 0.00861969836934373,
+        "independent": 0.010541503456760713,
+        "absError": 0.018077251416123187,
+        "independentAbsError": 0.019831116770434178
+       },
+       "inside": {
+        "observed": 0.01014478987624592,
+        "conditional": 0.008413136540585654,
+        "independent": 0.01028131438282472,
+        "absError": 0.017887357600332332,
+        "independentAbsError": 0.01959184868916801
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0002065618287580754,
+        "independent": 0.0002601890739359925,
+        "absError": 0.0002065618287580754,
+        "independentAbsError": 0.0002601890739359925
+       },
+       "continued": {
+        "observed": 0.00466024207627642,
+        "conditional": 0.0019260014205585475,
+        "independent": 4.19633314156382e-06,
+        "absError": 0.00649518267257806,
+        "independentAbsError": 0.004664331821925499
+       },
+       "supportedStarts": {
+        "observed": 0.007936910302993068,
+        "conditional": 0.0064827746771314075,
+        "independent": 0.00786763267708926,
+        "absError": 0.013879759488912343,
+        "independentAbsError": 0.01513474815011659
+       },
+       "supportedHours": {
+        "observed": 0.0702115373031636,
+        "conditional": 0.047314638446244645,
+        "independent": 0.047314638446244645,
+        "absError": 0.1134997788880206,
+        "independentAbsError": 0.1134997788880206
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.6714100232437273,
+      "withoutMass": 455,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 184,
+      "metrics": {
+       "hours": {
+        "observed": 0.4883131667797427,
+        "conditional": 0.2187853154851,
+        "independent": 0.2187853154851,
+        "absError": 0.6454833680322082,
+        "independentAbsError": 0.6454833680322082
+       },
+       "starts": {
+        "observed": 0.056771222996687146,
+        "conditional": 0.02917242368904042,
+        "independent": 0.03644011871789502,
+        "absError": 0.07765806114125094,
+        "independentAbsError": 0.08295290059023373
+       },
+       "inside": {
+        "observed": 0.056771222996687146,
+        "conditional": 0.028455428877263517,
+        "independent": 0.03554024950381488,
+        "absError": 0.07713759224296905,
+        "independentAbsError": 0.08230161371153503
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0007169948117769059,
+        "independent": 0.000899869214080143,
+        "absError": 0.0007169948117769059,
+        "independentAbsError": 0.000899869214080143
+       },
+       "continued": {
+        "observed": 0.024614304799936634,
+        "conditional": 0.007280254726620644,
+        "independent": 1.2559697766041759e-05,
+        "absError": 0.03096628913035577,
+        "independentAbsError": 0.024625755497094746
+       },
+       "supportedStarts": {
+        "observed": 0.03971357996666137,
+        "conditional": 0.020916689209963615,
+        "independent": 0.026130409249440354,
+        "absError": 0.055758263258650326,
+        "independentAbsError": 0.059949909309823815
+       },
+       "supportedHours": {
+        "observed": 0.3159904103383639,
+        "conditional": 0.15725601543235343,
+        "independent": 0.15725601543235343,
+        "absError": 0.4378168093046257,
+        "independentAbsError": 0.4378168093046257
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9171112646318179,
+      "withoutMass": 3027,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 506,
+      "metrics": {
+       "hours": {
+        "observed": 0.1314822228910751,
+        "conditional": 0.10628611165315947,
+        "independent": 0.10628611165315947,
+        "absError": 0.17911317935403134,
+        "independentAbsError": 0.17911317935403134
+       },
+       "starts": {
+        "observed": 0.013787882034722828,
+        "conditional": 0.011757620813033142,
+        "independent": 0.017694257117260685,
+        "absError": 0.019215947552223108,
+        "independentAbsError": 0.02179372464917976
+       },
+       "inside": {
+        "observed": 0.012705763534124103,
+        "conditional": 0.011394308588293713,
+        "independent": 0.01725745334841115,
+        "absError": 0.017976295605172277,
+        "independentAbsError": 0.020489761810472386
+       },
+       "joins": {
+        "observed": 0.0010821185005987252,
+        "conditional": 0.00036331222473942945,
+        "independent": 0.00043680376884953155,
+        "absError": 0.001415406857789592,
+        "independentAbsError": 0.0014820386246807348
+       },
+       "continued": {
+        "observed": 0.008125821780456356,
+        "conditional": 0.005950982638690895,
+        "independent": 1.434633446335383e-05,
+        "absError": 0.012077614266611287,
+        "independentAbsError": 0.00813524136073508
+       },
+       "supportedStarts": {
+        "observed": 0.01232175092106346,
+        "conditional": 0.010904723636329924,
+        "independent": 0.01641034317538982,
+        "absError": 0.01732727212158813,
+        "independentAbsError": 0.01971350257996702
+       },
+       "supportedHours": {
+        "observed": 0.12086041682924831,
+        "conditional": 0.09863894936465155,
+        "independent": 0.09863894936465155,
+        "absError": 0.16483935667721614,
+        "independentAbsError": 0.16483935667721614
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.7774896350020486,
+      "withoutMass": 305,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 117,
+      "metrics": {
+       "hours": {
+        "observed": 0.11882780735705238,
+        "conditional": 0.04317266438211772,
+        "independent": 0.04317266438211772,
+        "absError": 0.1584665420181955,
+        "independentAbsError": 0.1584665420181955
+       },
+       "starts": {
+        "observed": 0.010594210401654945,
+        "conditional": 0.004780481255129903,
+        "independent": 0.007192598509695809,
+        "absError": 0.015007862911099821,
+        "independentAbsError": 0.017197932082690673
+       },
+       "inside": {
+        "observed": 0.009210424157853786,
+        "conditional": 0.004621265559081236,
+        "independent": 0.007014574709418986,
+        "absError": 0.013477924796186308,
+        "independentAbsError": 0.015650844691261902
+       },
+       "joins": {
+        "observed": 0.0013837862438011584,
+        "conditional": 0.00015921569604866672,
+        "independent": 0.00017802380027682295,
+        "absError": 0.001543001939849825,
+        "independentAbsError": 0.0015618100440779813
+       },
+       "continued": {
+        "observed": 0.009210424157853786,
+        "conditional": 0.0024131176364793143,
+        "independent": 1.0003819134077258e-06,
+        "absError": 0.011453537444305816,
+        "independentAbsError": 0.009211330782341839
+       },
+       "supportedStarts": {
+        "observed": 0.005756515098658616,
+        "conditional": 0.0034925226339733682,
+        "independent": 0.0052793322375429,
+        "absError": 0.00895514203339147,
+        "independentAbsError": 0.010572041044359068
+       },
+       "supportedHours": {
+        "observed": 0.06217036306551306,
+        "conditional": 0.03177746352762504,
+        "independent": 0.03177746352762504,
+        "absError": 0.09116442629753128,
+        "independentAbsError": 0.09116442629753128
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.5744519464203668,
+      "withoutMass": 78,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 42,
+      "metrics": {
+       "hours": {
+        "observed": 0.05750287396014205,
+        "conditional": 0.07033033535887584,
+        "independent": 0.07033033535887584,
+        "absError": 0.12470938655684896,
+        "independentAbsError": 0.12470938655684896
+       },
+       "starts": {
+        "observed": 0.009583812326690342,
+        "conditional": 0.007853785844067753,
+        "independent": 0.011717269633826702,
+        "absError": 0.017134039239026625,
+        "independentAbsError": 0.02078051850679748
+       },
+       "inside": {
+        "observed": 0.009583812326690342,
+        "conditional": 0.007595459892269307,
+        "independent": 0.011427174560582983,
+        "absError": 0.01688839476834067,
+        "independentAbsError": 0.020503439092419553
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00025832595179844773,
+        "independent": 0.00029009507324372015,
+        "absError": 0.00025832595179844773,
+        "independentAbsError": 0.00029009507324372015
+       },
+       "continued": {
+        "observed": 0.0,
+        "conditional": 0.0038650162709321836,
+        "independent": 1.5324811732366986e-06,
+        "absError": 0.0038650162709321836,
+        "independentAbsError": 1.5324811732366986e-06
+       },
+       "supportedStarts": {
+        "observed": 0.0,
+        "conditional": 0.0046694895557712664,
+        "independent": 0.006960237989890092,
+        "absError": 0.0046694895557712664,
+        "independentAbsError": 0.006960237989890092
+       },
+       "supportedHours": {
+        "observed": 0.0,
+        "conditional": 0.04185100121757279,
+        "independent": 0.04185100121757279,
+        "absError": 0.04185100121757279,
+        "independentAbsError": 0.04185100121757279
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7128449416283315,
+      "withoutMass": 230,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 90,
+      "metrics": {
+       "hours": {
+        "observed": 0.07887334356888903,
+        "conditional": 0.07743698599557915,
+        "independent": 0.07743698599557915,
+        "absError": 0.15631032956446814,
+        "independentAbsError": 0.15631032956446814
+       },
+       "starts": {
+        "observed": 0.005258222904592602,
+        "conditional": 0.010556315028755599,
+        "independent": 0.012897955548387357,
+        "absError": 0.015814537933348197,
+        "independentAbsError": 0.018156178452979958
+       },
+       "inside": {
+        "observed": 0.005258222904592602,
+        "conditional": 0.010302836161530477,
+        "independent": 0.012577483883231199,
+        "absError": 0.015561059066123081,
+        "independentAbsError": 0.0178357067878238
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00025347886722512143,
+        "independent": 0.0003204716651561609,
+        "absError": 0.00025347886722512143,
+        "independentAbsError": 0.0003204716651561609
+       },
+       "continued": {
+        "observed": 0.007887334356888903,
+        "conditional": 0.0023477802884247436,
+        "independent": 6.139768792984973e-06,
+        "absError": 0.010235114645313646,
+        "independentAbsError": 0.00789347412568189
+       },
+       "supportedStarts": {
+        "observed": 0.005258222904592602,
+        "conditional": 0.0053711855069175935,
+        "independent": 0.006409384442003532,
+        "absError": 0.010629408411510196,
+        "independentAbsError": 0.011667607346596134
+       },
+       "supportedHours": {
+        "observed": 0.07887334356888903,
+        "conditional": 0.03859050668481893,
+        "independent": 0.03859050668481893,
+        "absError": 0.11746385025370795,
+        "independentAbsError": 0.11746385025370795
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.8059564351013677,
+      "withoutMass": 728,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 135,
+      "metrics": {
+       "hours": {
+        "observed": 0.08808057812366266,
+        "conditional": 0.05678858387442113,
+        "independent": 0.05678858387442113,
+        "absError": 0.1225490107531142,
+        "independentAbsError": 0.1225490107531142
+       },
+       "starts": {
+        "observed": 0.010649065010743876,
+        "conditional": 0.006713355118369683,
+        "independent": 0.009456535942880763,
+        "absError": 0.014870077046005263,
+        "independentAbsError": 0.016388642974029918
+       },
+       "inside": {
+        "observed": 0.010649065010743876,
+        "conditional": 0.006509752953864393,
+        "independent": 0.009222993978732249,
+        "absError": 0.01474678786456193,
+        "independentAbsError": 0.016247896205163512
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00020360216450529005,
+        "independent": 0.000233541964148514,
+        "absError": 0.00020360216450529005,
+        "independentAbsError": 0.000233541964148514
+       },
+       "continued": {
+        "observed": 0.004031031343199902,
+        "conditional": 0.0027484165778522535,
+        "independent": 5.235753341172781e-06,
+        "absError": 0.0063698434607203785,
+        "independentAbsError": 0.004035361168860475
+       },
+       "supportedStarts": {
+        "observed": 0.008182303320150294,
+        "conditional": 0.005833196645446233,
+        "independent": 0.008246906493637263,
+        "absError": 0.01194047954744202,
+        "independentAbsError": 0.013320096070905075
+       },
+       "supportedHours": {
+        "observed": 0.0698248382573584,
+        "conditional": 0.04960414963557087,
+        "independent": 0.04960414963557087,
+        "absError": 0.10068985324565846,
+        "independentAbsError": 0.10068985324565846
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "year": 2015,
+   "source": "ea626ed22a389448bedd79b41424fbce10f396b81e3e8cc9d1a2dbaa196b431a",
+   "levels": {
+    "17.2": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8573487512163759,
+      "withoutMass": 521,
+      "observedWithoutMass": 4,
+      "supportedButSilent": 1405,
+      "metrics": {
+       "hours": {
+        "observed": 69.3863965307509,
+        "conditional": 63.32744165116321,
+        "independent": 63.32744165116321,
+        "absError": 28.478434041082576,
+        "independentAbsError": 28.478434041082576
+       },
+       "starts": {
+        "observed": 6.383384420648954,
+        "conditional": 6.192682788947388,
+        "independent": 10.203164495926021,
+        "absError": 2.351636681271275,
+        "independentAbsError": 4.470806162119642
+       },
+       "inside": {
+        "observed": 6.240921831689396,
+        "conditional": 6.056737383403987,
+        "independent": 9.953789915842743,
+        "absError": 2.3076952400033988,
+        "independentAbsError": 4.365283269561206
+       },
+       "joins": {
+        "observed": 0.14246258895955843,
+        "conditional": 0.13594540554340007,
+        "independent": 0.24937458008327715,
+        "absError": 0.17864092509821203,
+        "independentAbsError": 0.2219077861985454
+       },
+       "continued": {
+        "observed": 5.177346242026754,
+        "conditional": 4.35554525086151,
+        "independent": 0.3450635438828754,
+        "absError": 2.6887655638224004,
+        "independentAbsError": 4.841922657613166
+       },
+       "supportedStarts": {
+        "observed": 5.177815358734347,
+        "conditional": 5.059297334441221,
+        "independent": 8.329542991813184,
+        "absError": 1.9850448680798503,
+        "independentAbsError": 3.812271816967235
+       },
+       "supportedHours": {
+        "observed": 55.99042539802777,
+        "conditional": 51.755499188827066,
+        "independent": 51.755499188827066,
+        "absError": 23.623971277218647,
+        "independentAbsError": 23.623971277218647
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7680935730222032,
+      "withoutMass": 138,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 342,
+      "metrics": {
+       "hours": {
+        "observed": 67.15166477016837,
+        "conditional": 62.40914836779123,
+        "independent": 62.40914836779123,
+        "absError": 37.68519356871388,
+        "independentAbsError": 37.68519356871388
+       },
+       "starts": {
+        "observed": 6.252462687751201,
+        "conditional": 6.12830717112928,
+        "independent": 10.05396789835567,
+        "absError": 3.0851658012638157,
+        "independentAbsError": 5.073935514476044
+       },
+       "inside": {
+        "observed": 6.131357310056396,
+        "conditional": 5.99409425750083,
+        "independent": 9.809584167369616,
+        "absError": 3.0483997684226662,
+        "independentAbsError": 4.9615086107703705
+       },
+       "joins": {
+        "observed": 0.12110537769480423,
+        "conditional": 0.13421291362845028,
+        "independent": 0.24438373098605384,
+        "absError": 0.17649511987853178,
+        "independentAbsError": 0.22854304985725185
+       },
+       "continued": {
+        "observed": 4.93718444503695,
+        "conditional": 4.265436203106625,
+        "independent": 0.3397754758802357,
+        "absError": 3.4099859367454135,
+        "independentAbsError": 4.613772400059607
+       },
+       "supportedStarts": {
+        "observed": 4.800028642899698,
+        "conditional": 4.71360030278221,
+        "independent": 7.7194809187663775,
+        "absError": 2.4378862569766895,
+        "independentAbsError": 4.125016458124195
+       },
+       "supportedHours": {
+        "observed": 50.08621972442676,
+        "conditional": 47.90814595592979,
+        "independent": 47.90814595592979,
+        "absError": 28.526333073558146,
+        "independentAbsError": 28.526333073558146
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.8539355876519379,
+      "withoutMass": 124,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 372,
+      "metrics": {
+       "hours": {
+        "observed": 44.430472759609415,
+        "conditional": 41.79409973573177,
+        "independent": 41.79409973573177,
+        "absError": 22.52994122656028,
+        "independentAbsError": 22.52994122656028
+       },
+       "starts": {
+        "observed": 3.944751304655944,
+        "conditional": 4.113925230548559,
+        "independent": 6.755243436282514,
+        "absError": 1.9720174444991123,
+        "independentAbsError": 3.3729272537699426
+       },
+       "inside": {
+        "observed": 3.8676834642481577,
+        "conditional": 4.021406273074833,
+        "independent": 6.59076185869635,
+        "absError": 1.9486954439039574,
+        "independentAbsError": 3.3009639201607857
+       },
+       "joins": {
+        "observed": 0.0770678404077867,
+        "conditional": 0.09251895747372588,
+        "independent": 0.16448157758616458,
+        "absError": 0.12080364652555597,
+        "independentAbsError": 0.15868561348336024
+       },
+       "continued": {
+        "observed": 3.4586320038152545,
+        "conditional": 2.846850544148081,
+        "independent": 0.20553233841412516,
+        "absError": 2.045158054570498,
+        "independentAbsError": 3.2673355095140213
+       },
+       "supportedStarts": {
+        "observed": 3.2926875746203126,
+        "conditional": 3.3342766029206694,
+        "independent": 5.463283614041308,
+        "absError": 1.6288160834979493,
+        "independentAbsError": 2.8074592748955385
+       },
+       "supportedHours": {
+        "observed": 37.329644787453425,
+        "conditional": 33.80672119464964,
+        "independent": 33.80672119464964,
+        "absError": 18.4892176598231,
+        "independentAbsError": 18.4892176598231
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.7230293808124411,
+      "withoutMass": 0,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 338,
+      "metrics": {
+       "hours": {
+        "observed": 55.287715441170675,
+        "conditional": 43.52806947470684,
+        "independent": 43.52806947470684,
+        "absError": 31.7337986191004,
+        "independentAbsError": 31.7337986191004
+       },
+       "starts": {
+        "observed": 4.54499520169583,
+        "conditional": 4.521735058711271,
+        "independent": 7.138069705311149,
+        "absError": 2.2779780528451283,
+        "independentAbsError": 3.272493965144039
+       },
+       "inside": {
+        "observed": 4.464919418505048,
+        "conditional": 4.4184016780194435,
+        "independent": 6.9640769854929685,
+        "absError": 2.2308261605080633,
+        "independentAbsError": 3.2035514774701808
+       },
+       "joins": {
+        "observed": 0.08007578319078305,
+        "conditional": 0.10333338069182753,
+        "independent": 0.17399271981817974,
+        "absError": 0.1575066345324971,
+        "independentAbsError": 0.2095002547507985
+       },
+       "continued": {
+        "observed": 4.66218667082247,
+        "conditional": 2.7281051525445856,
+        "independent": 0.11177050594470868,
+        "absError": 3.244012892988253,
+        "independentAbsError": 4.570022726138111
+       },
+       "supportedStarts": {
+        "observed": 3.864334103686923,
+        "conditional": 3.5600835038530274,
+        "independent": 5.6369792077752185,
+        "absError": 1.8574023523851655,
+        "independentAbsError": 2.5222386044533724
+       },
+       "supportedHours": {
+        "observed": 46.9617104752369,
+        "conditional": 34.448552464893574,
+        "independent": 34.448552464893574,
+        "absError": 26.326017838366237,
+        "independentAbsError": 26.326017838366237
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9184640787485575,
+      "withoutMass": 1439,
+      "observedWithoutMass": 5,
+      "supportedButSilent": 1418,
+      "metrics": {
+       "hours": {
+        "observed": 11.58084558374435,
+        "conditional": 10.466855235095878,
+        "independent": 10.466855235095878,
+        "absError": 7.578913491099931,
+        "independentAbsError": 7.578913491099931
+       },
+       "starts": {
+        "observed": 0.9103045757133261,
+        "conditional": 0.9373306374601457,
+        "independent": 1.7041844213346495,
+        "absError": 0.5770831700521387,
+        "independentAbsError": 1.0449685698626316
+       },
+       "inside": {
+        "observed": 0.8921419203170666,
+        "conditional": 0.9091570473118032,
+        "independent": 1.6625310274345957,
+        "absError": 0.5623526740289435,
+        "independentAbsError": 1.0170289668540813
+       },
+       "joins": {
+        "observed": 0.018162655396259435,
+        "conditional": 0.028173590148342507,
+        "independent": 0.04165339390005356,
+        "absError": 0.03596538419202095,
+        "independentAbsError": 0.04445503203443409
+       },
+       "continued": {
+        "observed": 1.019125306387824,
+        "conditional": 0.8060938713550246,
+        "independent": 0.039240087480521255,
+        "absError": 0.7276840852071955,
+        "independentAbsError": 0.983900012220314
+       },
+       "supportedStarts": {
+        "observed": 0.7766899502696811,
+        "conditional": 0.825937283092756,
+        "independent": 1.5004168430105917,
+        "absError": 0.48978795663078056,
+        "independentAbsError": 0.9115715643165412
+       },
+       "supportedHours": {
+        "observed": 10.015633386003227,
+        "conditional": 9.228309372407606,
+        "independent": 9.228309372407606,
+        "absError": 6.489888758462995,
+        "independentAbsError": 6.489888758462995
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.7252171578160136,
+      "withoutMass": 53,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 265,
+      "metrics": {
+       "hours": {
+        "observed": 6.4012771285142565,
+        "conditional": 7.614067932148222,
+        "independent": 7.614067932148222,
+        "absError": 6.957162949815833,
+        "independentAbsError": 6.957162949815833
+       },
+       "starts": {
+        "observed": 0.5419374411692558,
+        "conditional": 0.6515433340881578,
+        "independent": 1.2606838591912046,
+        "absError": 0.5614829798750512,
+        "independentAbsError": 0.9388063513417755
+       },
+       "inside": {
+        "observed": 0.5312285980567849,
+        "conditional": 0.6280123147207916,
+        "independent": 1.2297692972124425,
+        "absError": 0.5427097396247558,
+        "independentAbsError": 0.9207226253689942
+       },
+       "joins": {
+        "observed": 0.010708843112470865,
+        "conditional": 0.02353101936736621,
+        "independent": 0.030914561978762158,
+        "absError": 0.031644348667300676,
+        "independentAbsError": 0.03801662655684282
+       },
+       "continued": {
+        "observed": 0.5249420802497871,
+        "conditional": 0.6168126616025917,
+        "independent": 0.007672136499544807,
+        "absError": 0.6686794357442286,
+        "independentAbsError": 0.522424542368394
+       },
+       "supportedStarts": {
+        "observed": 0.31798108554037047,
+        "conditional": 0.4675320302728031,
+        "independent": 0.8975762949391876,
+        "absError": 0.3986743351527506,
+        "independentAbsError": 0.6626045923377508
+       },
+       "supportedHours": {
+        "observed": 3.8652233279416133,
+        "conditional": 5.430213560868152,
+        "independent": 5.430213560868152,
+        "absError": 4.944582539163175,
+        "independentAbsError": 4.944582539163175
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.5095466319996026,
+      "withoutMass": 10,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 85,
+      "metrics": {
+       "hours": {
+        "observed": 5.598871919166049,
+        "conditional": 9.223807215975125,
+        "independent": 9.223807215975125,
+        "absError": 9.723380284126074,
+        "independentAbsError": 9.723380284126074
+       },
+       "starts": {
+        "observed": 0.5566742237707034,
+        "conditional": 0.807877393085774,
+        "independent": 1.5285254167492879,
+        "absError": 0.8599956778664728,
+        "independentAbsError": 1.3990511059650832
+       },
+       "inside": {
+        "observed": 0.5395409481685458,
+        "conditional": 0.779206093303592,
+        "independent": 1.4911011082766223,
+        "absError": 0.8263122563874323,
+        "independentAbsError": 1.3739952508521547
+       },
+       "joins": {
+        "observed": 0.017133275602157605,
+        "conditional": 0.028671299782182004,
+        "independent": 0.03742430847266558,
+        "absError": 0.042805868979564135,
+        "independentAbsError": 0.05042573416839009
+       },
+       "continued": {
+        "observed": 0.3764710960903049,
+        "conditional": 0.7285719980949578,
+        "independent": 0.007923974431443824,
+        "absError": 0.8357793371375027,
+        "independentAbsError": 0.3797496662944324
+       },
+       "supportedStarts": {
+        "observed": 0.09747609415818537,
+        "conditional": 0.5114498195837108,
+        "independent": 0.9621238928373685,
+        "absError": 0.43779804765539687,
+        "independentAbsError": 0.8652734180929591
+       },
+       "supportedHours": {
+        "observed": 1.1499865132990084,
+        "conditional": 5.819705951199386,
+        "independent": 5.819705951199386,
+        "absError": 5.1306559580470905,
+        "independentAbsError": 5.1306559580470905
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7111452537063836,
+      "withoutMass": 38,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 96,
+      "metrics": {
+       "hours": {
+        "observed": 52.549060175274796,
+        "conditional": 52.94171285490091,
+        "independent": 52.94171285490091,
+        "absError": 36.36995800081743,
+        "independentAbsError": 36.36995800081743
+       },
+       "starts": {
+        "observed": 4.76908361314488,
+        "conditional": 5.2277805832512305,
+        "independent": 8.567508029026717,
+        "absError": 3.0196591117869795,
+        "independentAbsError": 4.663996990245021
+       },
+       "inside": {
+        "observed": 4.6957628655184775,
+        "conditional": 5.1108575358137776,
+        "independent": 8.360395786267686,
+        "absError": 2.9822538811391404,
+        "independentAbsError": 4.577300015735552
+       },
+       "joins": {
+        "observed": 0.07332074762640232,
+        "conditional": 0.11692304743745371,
+        "independent": 0.20711224275903053,
+        "absError": 0.1468401649009313,
+        "independentAbsError": 0.20395184863548804
+       },
+       "continued": {
+        "observed": 3.986463971281956,
+        "conditional": 3.5879531349639446,
+        "independent": 0.2482256891884588,
+        "absError": 3.193726535610842,
+        "independentAbsError": 3.768558346158447
+       },
+       "supportedStarts": {
+        "observed": 3.692770373240342,
+        "conditional": 3.6549884084082906,
+        "independent": 5.959560774077596,
+        "absError": 2.2535173204535144,
+        "independentAbsError": 3.407624118646369
+       },
+       "supportedHours": {
+        "observed": 39.855775776673084,
+        "conditional": 36.772682007139004,
+        "independent": 36.772682007139004,
+        "absError": 27.015695813996448,
+        "independentAbsError": 27.015695813996448
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.7958867150327839,
+      "withoutMass": 308,
+      "observedWithoutMass": 4,
+      "supportedButSilent": 348,
+      "metrics": {
+       "hours": {
+        "observed": 12.150976506651107,
+        "conditional": 11.557132098376046,
+        "independent": 11.557132098376046,
+        "absError": 10.755539355813214,
+        "independentAbsError": 10.755539355813214
+       },
+       "starts": {
+        "observed": 1.0637584369609674,
+        "conditional": 1.113652407294333,
+        "independent": 1.8889983697838073,
+        "absError": 0.9086042765637211,
+        "independentAbsError": 1.3775902337860244
+       },
+       "inside": {
+        "observed": 1.0482885020101151,
+        "conditional": 1.081907652324009,
+        "independent": 1.8429703218155709,
+        "absError": 0.8868819773005941,
+        "independentAbsError": 1.3416089197012477
+       },
+       "joins": {
+        "observed": 0.015469934950852226,
+        "conditional": 0.03174475497032386,
+        "independent": 0.04602804796823636,
+        "absError": 0.041518325229826854,
+        "independentAbsError": 0.05335096951347587
+       },
+       "continued": {
+        "observed": 0.9614043141475503,
+        "conditional": 0.8112246439637315,
+        "independent": 0.035878681474257226,
+        "absError": 0.9250934416393338,
+        "independentAbsError": 0.9329391652236927
+       },
+       "supportedStarts": {
+        "observed": 0.762294818145521,
+        "conditional": 0.8694797833659683,
+        "independent": 1.4808885662660738,
+        "absError": 0.6579557169912986,
+        "independentAbsError": 1.068442803503475
+       },
+       "supportedHours": {
+        "observed": 8.831497592017913,
+        "conditional": 9.081249630341958,
+        "independent": 9.081249630341958,
+        "absError": 7.960207998876685,
+        "independentAbsError": 7.960207998876685
+       }
+      }
+     }
+    },
+    "24.5": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8573487512163759,
+      "withoutMass": 3089,
+      "observedWithoutMass": 25,
+      "supportedButSilent": 1049,
+      "metrics": {
+       "hours": {
+        "observed": 0.09555965134953864,
+        "conditional": 0.09756843983907752,
+        "independent": 0.09756843983907752,
+        "absError": 0.17557379676775012,
+        "independentAbsError": 0.17557379676775012
+       },
+       "starts": {
+        "observed": 0.013268069159797155,
+        "conditional": 0.013067810460694988,
+        "independent": 0.0162468237000715,
+        "absError": 0.024010836412334806,
+        "independentAbsError": 0.026592103078310447
+       },
+       "inside": {
+        "observed": 0.01311275837332868,
+        "conditional": 0.012750145970919802,
+        "independent": 0.01584218808217392,
+        "absError": 0.023609223375451165,
+        "independentAbsError": 0.026122275577487343
+       },
+       "joins": {
+        "observed": 0.00015531078646847685,
+        "conditional": 0.00031766448977518563,
+        "independent": 0.0004046356178975787,
+        "absError": 0.0004725354164378648,
+        "independentAbsError": 0.0005595065445602578
+       },
+       "continued": {
+        "observed": 0.002658539398459284,
+        "conditional": 0.003191937442370644,
+        "independent": 1.2924202994133584e-05,
+        "absError": 0.005599076678215428,
+        "independentAbsError": 0.0026703000636947955
+       },
+       "supportedStarts": {
+        "observed": 0.011236538074796687,
+        "conditional": 0.010179609446888225,
+        "independent": 0.01261450786374338,
+        "absError": 0.019408696462323467,
+        "independentAbsError": 0.02132431909313421
+       },
+       "supportedHours": {
+        "observed": 0.08337046483953582,
+        "conditional": 0.07593091436446207,
+        "independent": 0.07593091436446207,
+        "absError": 0.14408958709467662,
+        "independentAbsError": 0.14408958709467662
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7680935730222032,
+      "withoutMass": 762,
+      "observedWithoutMass": 10,
+      "supportedButSilent": 280,
+      "metrics": {
+       "hours": {
+        "observed": 0.0938124790100634,
+        "conditional": 0.07576709393176292,
+        "independent": 0.07576709393176292,
+        "absError": 0.16164200587699895,
+        "independentAbsError": 0.16164200587699895
+       },
+       "starts": {
+        "observed": 0.014470233085228356,
+        "conditional": 0.010391287369178282,
+        "independent": 0.012617149537155684,
+        "absError": 0.02374410745084816,
+        "independentAbsError": 0.02576534502464438
+       },
+       "inside": {
+        "observed": 0.013857404464597396,
+        "conditional": 0.010137468872679696,
+        "independent": 0.012305522721067745,
+        "absError": 0.0229647267998015,
+        "independentAbsError": 0.02494142170549853
+       },
+       "joins": {
+        "observed": 0.0006128286206309644,
+        "conditional": 0.0002538184964985875,
+        "independent": 0.00031162681608793927,
+        "absError": 0.000864911508906921,
+        "independentAbsError": 0.0009227198284962726
+       },
+       "continued": {
+        "observed": 0.001165180083115542,
+        "conditional": 0.002232598216175392,
+        "independent": 6.736048197991776e-06,
+        "absError": 0.003388491674408296,
+        "independentAbsError": 0.0011718921684354467
+       },
+       "supportedStarts": {
+        "observed": 0.009537897920952906,
+        "conditional": 0.008979858401814768,
+        "independent": 0.010908044951155797,
+        "absError": 0.017673632207655048,
+        "independentAbsError": 0.019445286833517057
+       },
+       "supportedHours": {
+        "observed": 0.06421846802441068,
+        "conditional": 0.06559586118599796,
+        "independent": 0.06559586118599796,
+        "absError": 0.12379451069375166,
+        "independentAbsError": 0.12379451069375166
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.8539355876519379,
+      "withoutMass": 813,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 226,
+      "metrics": {
+       "hours": {
+        "observed": 0.11015418831638356,
+        "conditional": 0.07088835359917668,
+        "independent": 0.07088835359917668,
+        "absError": 0.1640502908773405,
+        "independentAbsError": 0.1640502908773405
+       },
+       "starts": {
+        "observed": 0.013385676673354729,
+        "conditional": 0.009559571191471277,
+        "independent": 0.011805929233557558,
+        "absError": 0.020710087022497756,
+        "independentAbsError": 0.022362475318226643
+       },
+       "inside": {
+        "observed": 0.013385676673354729,
+        "conditional": 0.009326741040223099,
+        "independent": 0.011513921692496853,
+        "absError": 0.020530985058545913,
+        "independentAbsError": 0.022140782478050618
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0002328301512481771,
+        "independent": 0.00029200754106070383,
+        "absError": 0.0002328301512481771,
+        "independentAbsError": 0.00029200754106070383
+       },
+       "continued": {
+        "observed": 0.004973354712709196,
+        "conditional": 0.0022518874928901993,
+        "independent": 5.529450803917589e-06,
+        "absError": 0.007046875913775776,
+        "independentAbsError": 0.0049784571937469
+       },
+       "supportedStarts": {
+        "observed": 0.010393886135275216,
+        "conditional": 0.008425299763005817,
+        "independent": 0.010411744473646272,
+        "absError": 0.016870645121261376,
+        "independentAbsError": 0.01831346924791546
+       },
+       "supportedHours": {
+        "observed": 0.09220344508790648,
+        "conditional": 0.06258575567366328,
+        "independent": 0.06258575567366328,
+        "absError": 0.13980467837781785,
+        "independentAbsError": 0.13980467837781785
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.7230293808124411,
+      "withoutMass": 533,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 113,
+      "metrics": {
+       "hours": {
+        "observed": 0.3432046820725134,
+        "conditional": 0.23198261733493203,
+        "independent": 0.23198261733493203,
+        "absError": 0.5301483429436432,
+        "independentAbsError": 0.5301483429436432
+       },
+       "starts": {
+        "observed": 0.027952542056337574,
+        "conditional": 0.03107198594767093,
+        "independent": 0.03864570275335419,
+        "absError": 0.053033292248591005,
+        "independentAbsError": 0.05909741728043563
+       },
+       "inside": {
+        "observed": 0.027952542056337574,
+        "conditional": 0.030303532377061536,
+        "independent": 0.03768492149242149,
+        "absError": 0.052407932747063665,
+        "independentAbsError": 0.05832171835487981
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0007684535706093915,
+        "independent": 0.0009607812609326986,
+        "absError": 0.0007684535706093915,
+        "independentAbsError": 0.0009607812609326986
+       },
+       "continued": {
+        "observed": 0.02924823828908133,
+        "conditional": 0.0075861433101376925,
+        "independent": 1.2426504454435822e-05,
+        "absError": 0.03548978712368266,
+        "independentAbsError": 0.029257691156467914
+       },
+       "supportedStarts": {
+        "observed": 0.027952542056337574,
+        "conditional": 0.02523559665704336,
+        "independent": 0.031429389275134965,
+        "absError": 0.04739220937166138,
+        "independentAbsError": 0.05210677388387938
+       },
+       "supportedHours": {
+        "observed": 0.3432046820725134,
+        "conditional": 0.1888861226447164,
+        "independent": 0.1888861226447164,
+        "absError": 0.4883941802927529,
+        "independentAbsError": 0.4883941802927529
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9184640787485575,
+      "withoutMass": 3022,
+      "observedWithoutMass": 8,
+      "supportedButSilent": 529,
+      "metrics": {
+       "hours": {
+        "observed": 0.09707564085625672,
+        "conditional": 0.11672398327655475,
+        "independent": 0.11672398327655475,
+        "absError": 0.17225494882650938,
+        "independentAbsError": 0.17225494882650938
+       },
+       "starts": {
+        "observed": 0.010732570151028749,
+        "conditional": 0.012856479641782156,
+        "independent": 0.019428553061480808,
+        "absError": 0.018624378856164747,
+        "independentAbsError": 0.02351267121830861
+       },
+       "inside": {
+        "observed": 0.010312109106301336,
+        "conditional": 0.012460504635177085,
+        "independent": 0.018951837115596417,
+        "absError": 0.017980062952074577,
+        "independentAbsError": 0.022763353944281698
+       },
+       "joins": {
+        "observed": 0.0004204610447274131,
+        "conditional": 0.0003959750066050723,
+        "independent": 0.0004767159458843887,
+        "absError": 0.0008154409926849731,
+        "independentAbsError": 0.0008961819319642897
+       },
+       "continued": {
+        "observed": 0.005446703325014041,
+        "conditional": 0.006588227964463382,
+        "independent": 1.6154544764733274e-05,
+        "absError": 0.010609808069042511,
+        "independentAbsError": 0.005458729960502047
+       },
+       "supportedStarts": {
+        "observed": 0.008652770058833041,
+        "conditional": 0.011799275613984358,
+        "independent": 0.017779179103340773,
+        "absError": 0.015676439687322203,
+        "independentAbsError": 0.020023820443734523
+       },
+       "supportedHours": {
+        "observed": 0.08026793811783052,
+        "conditional": 0.10690271988924936,
+        "independent": 0.10690271988924936,
+        "absError": 0.14707427199462447,
+        "independentAbsError": 0.14707427199462447
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.7252171578160136,
+      "withoutMass": 292,
+      "observedWithoutMass": 4,
+      "supportedButSilent": 135,
+      "metrics": {
+       "hours": {
+        "observed": 0.1354590107393242,
+        "conditional": 0.053521685831926964,
+        "independent": 0.053521685831926964,
+        "absError": 0.18898069657125116,
+        "independentAbsError": 0.18898069657125116
+       },
+       "starts": {
+        "observed": 0.01755950139213462,
+        "conditional": 0.00593215656147345,
+        "independent": 0.00891535631129112,
+        "absError": 0.023491657953608074,
+        "independentAbsError": 0.026474857703425742
+       },
+       "inside": {
+        "observed": 0.01755950139213462,
+        "conditional": 0.005738027589893937,
+        "independent": 0.00869602005127697,
+        "absError": 0.023297528982028557,
+        "independentAbsError": 0.026255521443411586
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00019412897157951428,
+        "independent": 0.00021933626001415253,
+        "absError": 0.00019412897157951428,
+        "independentAbsError": 0.00021933626001415253
+       },
+       "continued": {
+        "observed": 0.005017000397752749,
+        "conditional": 0.002984477423152921,
+        "independent": 1.277673335250758e-06,
+        "absError": 0.008001477820905668,
+        "independentAbsError": 0.005018278071088
+       },
+       "supportedStarts": {
+        "observed": 0.012542500994381872,
+        "conditional": 0.003752371015137456,
+        "independent": 0.005629000892554867,
+        "absError": 0.016294872009519325,
+        "independentAbsError": 0.01817150188693674
+       },
+       "supportedHours": {
+        "observed": 0.09030600715954946,
+        "conditional": 0.033873359225090494,
+        "independent": 0.033873359225090494,
+        "absError": 0.12417936638463996,
+        "independentAbsError": 0.12417936638463996
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.5095466319996026,
+      "withoutMass": 70,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 52,
+      "metrics": {
+       "hours": {
+        "observed": 0.0,
+        "conditional": 0.07406844613950549,
+        "independent": 0.07406844613950549,
+        "absError": 0.07406844613950549,
+        "independentAbsError": 0.07406844613950549
+       },
+       "starts": {
+        "observed": 0.0,
+        "conditional": 0.008285723386131339,
+        "independent": 0.012336892627563498,
+        "absError": 0.008285723386131339,
+        "independentAbsError": 0.012336892627563498
+       },
+       "inside": {
+        "observed": 0.0,
+        "conditional": 0.008017282613828173,
+        "independent": 0.01203444619736731,
+        "absError": 0.008017282613828173,
+        "independentAbsError": 0.01203444619736731
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0002684407723031663,
+        "independent": 0.00030244643019618336,
+        "absError": 0.0002684407723031663,
+        "independentAbsError": 0.00030244643019618336
+       },
+       "continued": {
+        "observed": 0.0,
+        "conditional": 0.0040528764966326234,
+        "independent": 1.7072552004685808e-06,
+        "absError": 0.0040528764966326234,
+        "independentAbsError": 1.7072552004685808e-06
+       },
+       "supportedStarts": {
+        "observed": 0.0,
+        "conditional": 0.004703605530704084,
+        "independent": 0.007006493023349471,
+        "absError": 0.004703605530704084,
+        "independentAbsError": 0.007006493023349471
+       },
+       "supportedHours": {
+        "observed": 0.0,
+        "conditional": 0.04216263125987136,
+        "independent": 0.04216263125987136,
+        "absError": 0.04216263125987136,
+        "independentAbsError": 0.04216263125987136
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7111452537063836,
+      "withoutMass": 227,
+      "observedWithoutMass": 3,
+      "supportedButSilent": 90,
+      "metrics": {
+       "hours": {
+        "observed": 0.09237766734982975,
+        "conditional": 0.09183881800634619,
+        "independent": 0.09183881800634619,
+        "absError": 0.17048451235085574,
+        "independentAbsError": 0.17048451235085574
+       },
+       "starts": {
+        "observed": 0.013404821219702141,
+        "conditional": 0.012385502869302283,
+        "independent": 0.015291563630753976,
+        "absError": 0.02391619837313331,
+        "independentAbsError": 0.0264099767926377
+       },
+       "inside": {
+        "observed": 0.013404821219702141,
+        "conditional": 0.01207850823617277,
+        "independent": 0.014916201975859314,
+        "absError": 0.02365875141012703,
+        "independentAbsError": 0.026091287687481753
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0003069946331295127,
+        "independent": 0.000375361654894664,
+        "absError": 0.0003069946331295127,
+        "independentAbsError": 0.000375361654894664
+       },
+       "continued": {
+        "observed": 0.0019914566719361503,
+        "conditional": 0.0029137749877612648,
+        "independent": 7.714226309571382e-06,
+        "absError": 0.004905231659697414,
+        "independentAbsError": 0.001999170898245722
+       },
+       "supportedStarts": {
+        "observed": 0.005931260992919909,
+        "conditional": 0.009481197504620212,
+        "independent": 0.011722226987945599,
+        "absError": 0.014517244645647619,
+        "independentAbsError": 0.016519385860267136
+       },
+       "supportedHours": {
+        "observed": 0.04753630598913636,
+        "conditional": 0.0705228615477978,
+        "independent": 0.0705228615477978,
+        "absError": 0.11124147538491459,
+        "independentAbsError": 0.11124147538491459
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.7958867150327839,
+      "withoutMass": 718,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 148,
+      "metrics": {
+       "hours": {
+        "observed": 0.1042476188212416,
+        "conditional": 0.06516214274819301,
+        "independent": 0.06516214274819301,
+        "absError": 0.14623114378515042,
+        "independentAbsError": 0.14623114378515042
+       },
+       "starts": {
+        "observed": 0.012066344087932234,
+        "conditional": 0.007595217125969338,
+        "independent": 0.010848946488746089,
+        "absError": 0.017081390847737393,
+        "independentAbsError": 0.019058281384177225
+       },
+       "inside": {
+        "observed": 0.011161474230551029,
+        "conditional": 0.007362894111248428,
+        "independent": 0.01058219878409395,
+        "absError": 0.016131193816620495,
+        "independentAbsError": 0.0181381662035511
+       },
+       "joins": {
+        "observed": 0.0009048698573812038,
+        "conditional": 0.00023232301472091076,
+        "independent": 0.00026674770465213673,
+        "absError": 0.0011331475933844281,
+        "independentAbsError": 0.0011675722833156539
+       },
+       "continued": {
+        "observed": 0.005308259048941365,
+        "conditional": 0.0032604849051948302,
+        "independent": 6.755542418082121e-06,
+        "absError": 0.007685894351233499,
+        "independentAbsError": 0.005312614023968175
+       },
+       "supportedStarts": {
+        "observed": 0.007715971834377358,
+        "conditional": 0.006864165387629431,
+        "independent": 0.009845988322033448,
+        "absError": 0.012173955844593574,
+        "independentAbsError": 0.013919790861998295
+       },
+       "supportedHours": {
+        "observed": 0.06451101272363519,
+        "conditional": 0.05918592280007701,
+        "independent": 0.05918592280007701,
+        "absError": 0.1018077362402162,
+        "independentAbsError": 0.1018077362402162
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "year": 2018,
+   "source": "a3e615e00b073b7aaa63149b57b8a79e716b64aed2871d732f5ec39772dfb194",
+   "levels": {
+    "17.2": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8586854686214586,
+      "withoutMass": 562,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 1242,
+      "metrics": {
+       "hours": {
+        "observed": 63.10949122649821,
+        "conditional": 63.628599757344396,
+        "independent": 63.628599757344396,
+        "absError": 27.08922883821042,
+        "independentAbsError": 27.08922883821042
+       },
+       "starts": {
+        "observed": 5.807560406626714,
+        "conditional": 6.232890669386069,
+        "independent": 10.257823208003567,
+        "absError": 2.2322269125315097,
+        "independentAbsError": 5.009296960539399
+       },
+       "inside": {
+        "observed": 5.665673531212286,
+        "conditional": 6.095439579253463,
+        "independent": 10.006416876420895,
+        "absError": 2.1783336031670424,
+        "independentAbsError": 4.8901710469620285
+       },
+       "joins": {
+        "observed": 0.1418868754144293,
+        "conditional": 0.137451090132605,
+        "independent": 0.25140633158267195,
+        "absError": 0.18530526171656544,
+        "independentAbsError": 0.23264395761584128
+       },
+       "continued": {
+        "observed": 4.70493766310928,
+        "conditional": 4.366208551935088,
+        "independent": 0.3412760133175886,
+        "absError": 2.5216501620747205,
+        "independentAbsError": 4.373417991867038
+       },
+       "supportedStarts": {
+        "observed": 4.875450427777345,
+        "conditional": 5.293225565485983,
+        "independent": 8.702936315990899,
+        "absError": 1.9553719289543712,
+        "independentAbsError": 4.397353655409247
+       },
+       "supportedHours": {
+        "observed": 52.86639542588602,
+        "conditional": 54.0500436185949,
+        "independent": 54.0500436185949,
+        "absError": 23.313438405472418,
+        "independentAbsError": 23.313438405472418
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7565165208872664,
+      "withoutMass": 145,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 262,
+      "metrics": {
+       "hours": {
+        "observed": 64.25923554625223,
+        "conditional": 57.686238262040355,
+        "independent": 57.686238262040355,
+        "absError": 40.80445528273268,
+        "independentAbsError": 40.80445528273268
+       },
+       "starts": {
+        "observed": 5.803869661062115,
+        "conditional": 5.693821316969646,
+        "independent": 9.350425327719147,
+        "absError": 3.3223955191897923,
+        "independentAbsError": 5.11896117371489
+       },
+       "inside": {
+        "observed": 5.636234422808085,
+        "conditional": 5.566117040847582,
+        "independent": 9.1220310992963,
+        "absError": 3.2506780430319018,
+        "independentAbsError": 5.01400235075191
+       },
+       "joins": {
+        "observed": 0.16763523825402957,
+        "conditional": 0.12770427612206348,
+        "independent": 0.2283942284228463,
+        "absError": 0.20795282305323848,
+        "independentAbsError": 0.2462850133726775
+       },
+       "continued": {
+        "observed": 4.900462930019785,
+        "conditional": 3.9145566190810217,
+        "independent": 0.2579526083315199,
+        "absError": 3.6194337477594734,
+        "independentAbsError": 4.657337827563278
+       },
+       "supportedStarts": {
+        "observed": 4.478754718396644,
+        "conditional": 4.302992351968267,
+        "independent": 7.050250156248144,
+        "absError": 2.8098358011081235,
+        "independentAbsError": 4.157160998072941
+       },
+       "supportedHours": {
+        "observed": 49.5402565732626,
+        "conditional": 43.527625434919756,
+        "independent": 43.527625434919756,
+        "absError": 34.132629681983246,
+        "independentAbsError": 34.132629681983246
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.8328899047086592,
+      "withoutMass": 131,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 360,
+      "metrics": {
+       "hours": {
+        "observed": 37.090450536516464,
+        "conditional": 41.68544660100497,
+        "independent": 41.68544660100497,
+        "absError": 21.69176836554321,
+        "independentAbsError": 21.69176836554321
+       },
+       "starts": {
+        "observed": 3.4642435694127,
+        "conditional": 4.110353314079287,
+        "independent": 6.748664425912305,
+        "absError": 1.8538120380909608,
+        "independentAbsError": 3.7385424617178535
+       },
+       "inside": {
+        "observed": 3.382007173457672,
+        "conditional": 4.017121246790225,
+        "independent": 6.58356912184424,
+        "absError": 1.8226536860439024,
+        "independentAbsError": 3.6534329636822083
+       },
+       "joins": {
+        "observed": 0.08223639595502755,
+        "conditional": 0.09323206728906155,
+        "independent": 0.1650953040680657,
+        "absError": 0.1295262678762867,
+        "independentAbsError": 0.17104853960823588
+       },
+       "continued": {
+        "observed": 2.71609148381794,
+        "conditional": 2.833147180918091,
+        "independent": 0.1948360690850727,
+        "absError": 1.9273712712627362,
+        "independentAbsError": 2.535630321510739
+       },
+       "supportedStarts": {
+        "observed": 2.8004345553172163,
+        "conditional": 3.319115775208034,
+        "independent": 5.4431156822200455,
+        "absError": 1.5457675513210143,
+        "independentAbsError": 3.115887980009308
+       },
+       "supportedHours": {
+        "observed": 29.891184664991517,
+        "conditional": 33.6534327295224,
+        "independent": 33.6534327295224,
+        "absError": 17.837656911733788,
+        "independentAbsError": 17.837656911733788
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.7437540861674256,
+      "withoutMass": 0,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 217,
+      "metrics": {
+       "hours": {
+        "observed": 42.08759705808067,
+        "conditional": 40.86812388547823,
+        "independent": 40.86812388547823,
+        "absError": 28.650944604517782,
+        "independentAbsError": 28.650944604517782
+       },
+       "starts": {
+        "observed": 3.6979426526610846,
+        "conditional": 4.301802583157823,
+        "independent": 6.71450821340206,
+        "absError": 2.4101052212526666,
+        "independentAbsError": 3.6830122494333253
+       },
+       "inside": {
+        "observed": 3.6330240891120784,
+        "conditional": 4.200968037853088,
+        "independent": 6.549328174648466,
+        "absError": 2.3539925648096167,
+        "independentAbsError": 3.5775816308248753
+       },
+       "joins": {
+        "observed": 0.06491856354900559,
+        "conditional": 0.1008345453047343,
+        "independent": 0.16518003875359327,
+        "absError": 0.14556103175288254,
+        "independentAbsError": 0.19627970903716324
+       },
+       "continued": {
+        "observed": 3.3166568570190273,
+        "conditional": 2.506556586487651,
+        "independent": 0.09385095624341552,
+        "absError": 2.735231107973458,
+        "independentAbsError": 3.250398136275986
+       },
+       "supportedStarts": {
+        "observed": 3.0241341686003027,
+        "conditional": 3.562989496849342,
+        "independent": 5.564837456324772,
+        "absError": 1.9808616686946758,
+        "independentAbsError": 3.0947037009232155
+       },
+       "supportedHours": {
+        "observed": 34.72031310507539,
+        "conditional": 33.95523551371459,
+        "independent": 33.95523551371459,
+        "absError": 23.95081323514716,
+        "independentAbsError": 23.95081323514716
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9099570762376555,
+      "withoutMass": 1465,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 1433,
+      "metrics": {
+       "hours": {
+        "observed": 10.64760621101172,
+        "conditional": 10.745872364309157,
+        "independent": 10.745872364309157,
+        "absError": 7.503479778322366,
+        "independentAbsError": 7.503479778322366
+       },
+       "starts": {
+        "observed": 0.8218888123075396,
+        "conditional": 0.9521553681714082,
+        "independent": 1.7475495000460346,
+        "absError": 0.5464525214229529,
+        "independentAbsError": 1.0822987415859906
+       },
+       "inside": {
+        "observed": 0.8036732664302905,
+        "conditional": 0.923246330743575,
+        "independent": 1.7047441827014174,
+        "absError": 0.5338473760439744,
+        "independentAbsError": 1.058131073389883
+       },
+       "joins": {
+        "observed": 0.0182155458772492,
+        "conditional": 0.0289090374278334,
+        "independent": 0.04280531734461747,
+        "absError": 0.03561102521996984,
+        "independentAbsError": 0.043597644686138776
+       },
+       "continued": {
+        "observed": 0.9523061571047937,
+        "conditional": 0.837836679640677,
+        "independent": 0.042442547766050706,
+        "absError": 0.7475485412874631,
+        "independentAbsError": 0.9151981539526092
+       },
+       "supportedStarts": {
+        "observed": 0.7168316773475139,
+        "conditional": 0.842398771124761,
+        "independent": 1.5476713227479986,
+        "absError": 0.46358176538713863,
+        "independentAbsError": 0.9456455082394583
+       },
+       "supportedHours": {
+        "observed": 9.31099340929934,
+        "conditional": 9.52406296724148,
+        "independent": 9.52406296724148,
+        "absError": 6.461885894363655,
+        "independentAbsError": 6.461885894363655
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.7972188698766911,
+      "withoutMass": 45,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 239,
+      "metrics": {
+       "hours": {
+        "observed": 6.92908523860302,
+        "conditional": 8.472668611199673,
+        "independent": 8.472668611199673,
+        "absError": 8.047274436999535,
+        "independentAbsError": 8.047274436999535
+       },
+       "starts": {
+        "observed": 0.6059854736080653,
+        "conditional": 0.704538403463319,
+        "independent": 1.4020731390242471,
+        "absError": 0.664746963916602,
+        "independentAbsError": 1.0932972265959546
+       },
+       "inside": {
+        "observed": 0.5885288135101654,
+        "conditional": 0.6784835441924979,
+        "independent": 1.3674819260190076,
+        "absError": 0.6382351689079833,
+        "independentAbsError": 1.060354693965773
+       },
+       "joins": {
+        "observed": 0.01745666009789991,
+        "conditional": 0.026054859270821143,
+        "independent": 0.03459121300523964,
+        "absError": 0.03994091957711869,
+        "independentAbsError": 0.04695055547600134
+       },
+       "continued": {
+        "observed": 0.5488620661591045,
+        "conditional": 0.7070607583752686,
+        "independent": 0.009526022814340252,
+        "absError": 0.7512253786875914,
+        "independentAbsError": 0.5469749952725911
+       },
+       "supportedStarts": {
+        "observed": 0.38760557072495344,
+        "conditional": 0.5600697142479668,
+        "independent": 1.104141579460517,
+        "absError": 0.4856501667630515,
+        "independentAbsError": 0.8613554333179727
+       },
+       "supportedHours": {
+        "observed": 4.361726766517093,
+        "conditional": 6.683059652961749,
+        "independent": 6.683059652961749,
+        "absError": 5.781455594495207,
+        "independentAbsError": 5.781455594495207
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.556400283894218,
+      "withoutMass": 8,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 68,
+      "metrics": {
+       "hours": {
+        "observed": 10.534250807348867,
+        "conditional": 9.208860407901442,
+        "independent": 9.208860407901442,
+        "absError": 13.081324410178842,
+        "independentAbsError": 13.081324410178842
+       },
+       "starts": {
+        "observed": 0.8276489605159411,
+        "conditional": 0.805392411396476,
+        "independent": 1.526471154985031,
+        "absError": 1.0117477339946461,
+        "independentAbsError": 1.4997003980251478
+       },
+       "inside": {
+        "observed": 0.7853834495809833,
+        "conditional": 0.7767705512667761,
+        "independent": 1.4891110729221642,
+        "absError": 0.9536134727143788,
+        "independentAbsError": 1.4308788282238563
+       },
+       "joins": {
+        "observed": 0.042265510934957756,
+        "conditional": 0.028621860129700135,
+        "independent": 0.037360082062866985,
+        "absError": 0.06870868969225032,
+        "independentAbsError": 0.07690872009189151
+       },
+       "continued": {
+        "observed": 0.9280595073755364,
+        "conditional": 0.7285622847099871,
+        "independent": 0.007483541121432068,
+        "absError": 1.2204866052402012,
+        "independentAbsError": 0.9278471969189296
+       },
+       "supportedStarts": {
+        "observed": 0.26764539636089163,
+        "conditional": 0.5538793217814126,
+        "independent": 1.0541583918043151,
+        "absError": 0.4915500356349388,
+        "independentAbsError": 0.9169083076144916
+       },
+       "supportedHours": {
+        "observed": 4.289630644682085,
+        "conditional": 6.377245539496059,
+        "independent": 6.377245539496059,
+        "absError": 7.131321339426722,
+        "independentAbsError": 7.131321339426722
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7164912533962855,
+      "withoutMass": 38,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 86,
+      "metrics": {
+       "hours": {
+        "observed": 46.14019049283847,
+        "conditional": 51.7551258470153,
+        "independent": 51.7551258470153,
+        "absError": 37.674751950258525,
+        "independentAbsError": 37.674751950258525
+       },
+       "starts": {
+        "observed": 4.283396380879602,
+        "conditional": 5.131911415954757,
+        "independent": 8.416886540174154,
+        "absError": 3.2553441097581595,
+        "independentAbsError": 5.135700573058769
+       },
+       "inside": {
+        "observed": 4.19313455197724,
+        "conditional": 5.014420803864118,
+        "independent": 8.211273196871499,
+        "absError": 3.205534613827028,
+        "independentAbsError": 5.027240557295085
+       },
+       "joins": {
+        "observed": 0.09026182890236244,
+        "conditional": 0.11749061209063877,
+        "independent": 0.2056133433026536,
+        "absError": 0.16668520164852893,
+        "independentAbsError": 0.22617982629223363
+       },
+       "continued": {
+        "observed": 3.4066353679268104,
+        "conditional": 3.488530705297035,
+        "independent": 0.20355558107763874,
+        "absError": 3.1376008630796397,
+        "independentAbsError": 3.2289592854211624
+       },
+       "supportedStarts": {
+        "observed": 3.082445179317971,
+        "conditional": 3.6555794606584158,
+        "independent": 6.000587050133388,
+        "absError": 2.566652071964749,
+        "independentAbsError": 3.9438852030385076
+       },
+       "supportedHours": {
+        "observed": 33.95236540083698,
+        "conditional": 36.88945595570333,
+        "independent": 36.88945595570333,
+        "absError": 30.149013150182128,
+        "independentAbsError": 30.149013150182128
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.8049684560934348,
+      "withoutMass": 306,
+      "observedWithoutMass": 5,
+      "supportedButSilent": 364,
+      "metrics": {
+       "hours": {
+        "observed": 11.703626371816274,
+        "conditional": 11.717202978116662,
+        "independent": 11.717202978116662,
+        "absError": 11.191868178911127,
+        "independentAbsError": 11.191868178911127
+       },
+       "starts": {
+        "observed": 0.9712499105039893,
+        "conditional": 1.1413117528194248,
+        "independent": 1.916758758979873,
+        "absError": 0.9025016050893383,
+        "independentAbsError": 1.3979474948710382
+       },
+       "inside": {
+        "observed": 0.9524523122074728,
+        "conditional": 1.109012900728497,
+        "independent": 1.8701137356471418,
+        "absError": 0.8782911168155124,
+        "independentAbsError": 1.3687846786761462
+       },
+       "joins": {
+        "observed": 0.018797598296516352,
+        "conditional": 0.03229885209092765,
+        "independent": 0.04664502333273121,
+        "absError": 0.04466405749494835,
+        "independentAbsError": 0.056081917275111075
+       },
+       "continued": {
+        "observed": 0.9793544847987233,
+        "conditional": 0.8101638811918433,
+        "independent": 0.034716875031394895,
+        "absError": 1.009996439305053,
+        "independentAbsError": 0.951602238991886
+       },
+       "supportedStarts": {
+        "observed": 0.7265891771863673,
+        "conditional": 0.887492327740826,
+        "independent": 1.4935076785667036,
+        "absError": 0.6751432544587488,
+        "independentAbsError": 1.0634650748887573
+       },
+       "supportedHours": {
+        "observed": 8.884297253939199,
+        "conditional": 9.14427289970601,
+        "independent": 9.14427289970601,
+        "absError": 8.493329889066194,
+        "independentAbsError": 8.493329889066194
+       }
+      }
+     }
+    },
+    "24.5": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8586854686214586,
+      "withoutMass": 3188,
+      "observedWithoutMass": 18,
+      "supportedButSilent": 970,
+      "metrics": {
+       "hours": {
+        "observed": 0.061805778565609655,
+        "conditional": 0.07191384952175416,
+        "independent": 0.07191384952175416,
+        "absError": 0.1250190870347544,
+        "independentAbsError": 0.1250190870347544
+       },
+       "starts": {
+        "observed": 0.008832740979744914,
+        "conditional": 0.009844458929250108,
+        "independent": 0.011976567292213752,
+        "absError": 0.017516160522779538,
+        "independentAbsError": 0.019360756855458353
+       },
+       "inside": {
+        "observed": 0.008571175726124296,
+        "conditional": 0.009609483843532385,
+        "independent": 0.01167892856714693,
+        "absError": 0.017046750187049355,
+        "independentAbsError": 0.018837535047963094
+       },
+       "joins": {
+        "observed": 0.0002615652536206176,
+        "conditional": 0.00023497508571772204,
+        "independent": 0.00029763872506682133,
+        "absError": 0.0004965403393383397,
+        "independentAbsError": 0.0005592039786874389
+       },
+       "continued": {
+        "observed": 0.0014682221145233612,
+        "conditional": 0.002139317446618666,
+        "independent": 7.209083655022032e-06,
+        "absError": 0.003576344886719167,
+        "independentAbsError": 0.0014753400610607054
+       },
+       "supportedStarts": {
+        "observed": 0.006778317478176393,
+        "conditional": 0.00806556899676722,
+        "independent": 0.009774895389218795,
+        "absError": 0.014071499028720642,
+        "independentAbsError": 0.015587293182127388
+       },
+       "supportedHours": {
+        "observed": 0.04854737283738767,
+        "conditional": 0.058773309683564305,
+        "independent": 0.058773309683564305,
+        "absError": 0.10151656099301312,
+        "independentAbsError": 0.10151656099301312
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7565165208872664,
+      "withoutMass": 795,
+      "observedWithoutMass": 10,
+      "supportedButSilent": 250,
+      "metrics": {
+       "hours": {
+        "observed": 0.10760892886944415,
+        "conditional": 0.05428626030022083,
+        "independent": 0.05428626030022083,
+        "absError": 0.15174299627881177,
+        "independentAbsError": 0.15174299627881177
+       },
+       "starts": {
+        "observed": 0.015747186302177908,
+        "conditional": 0.007490330539178148,
+        "independent": 0.009040645954206263,
+        "absError": 0.02189036056964486,
+        "independentAbsError": 0.023097653509283885
+       },
+       "inside": {
+        "observed": 0.014715096534131784,
+        "conditional": 0.007308980184857031,
+        "independent": 0.008816963260433361,
+        "absError": 0.02070880207745042,
+        "independentAbsError": 0.021883968378046806
+       },
+       "joins": {
+        "observed": 0.0010320897680461249,
+        "conditional": 0.0001813503543211172,
+        "independent": 0.00022368269377290182,
+        "absError": 0.001213440122367242,
+        "independentAbsError": 0.0012557724618190266
+       },
+       "continued": {
+        "observed": 0.002187635176062781,
+        "conditional": 0.0015549479012854622,
+        "independent": 4.632486257346978e-06,
+        "absError": 0.0037345839227607425,
+        "independentAbsError": 0.0021922598897475432
+       },
+       "supportedStarts": {
+        "observed": 0.013616933430516582,
+        "conditional": 0.0037500530399717726,
+        "independent": 0.004389991748941158,
+        "absError": 0.01729327688368592,
+        "independentAbsError": 0.017922454795409635
+       },
+       "supportedHours": {
+        "observed": 0.09482741163947618,
+        "conditional": 0.026408011591349357,
+        "independent": 0.026408011591349357,
+        "absError": 0.12072805906462579,
+        "independentAbsError": 0.12072805906462579
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.8328899047086592,
+      "withoutMass": 842,
+      "observedWithoutMass": 4,
+      "supportedButSilent": 204,
+      "metrics": {
+       "hours": {
+        "observed": 0.061804051255968266,
+        "conditional": 0.05995814848808736,
+        "independent": 0.05995814848808736,
+        "absError": 0.11142176646469727,
+        "independentAbsError": 0.11142176646469727
+       },
+       "starts": {
+        "observed": 0.006973404393085967,
+        "conditional": 0.008184661261596674,
+        "independent": 0.009986726936240933,
+        "absError": 0.013806836323930545,
+        "independentAbsError": 0.015239013852848291
+       },
+       "inside": {
+        "observed": 0.006973404393085967,
+        "conditional": 0.007987826930491769,
+        "independent": 0.009739766312511696,
+        "absError": 0.013641755195726319,
+        "independentAbsError": 0.015034569211108184
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00019683433110490362,
+        "independent": 0.0002469606237292371,
+        "absError": 0.00019683433110490362,
+        "independentAbsError": 0.0002469606237292371
+       },
+       "continued": {
+        "observed": 0.003327270816242076,
+        "conditional": 0.0018055585785645453,
+        "independent": 3.4929039202860844e-06,
+        "absError": 0.0050570601538303265,
+        "independentAbsError": 0.0033304837010647913
+       },
+       "supportedStarts": {
+        "observed": 0.006331822063070565,
+        "conditional": 0.0064282972535994985,
+        "independent": 0.007816531654487337,
+        "absError": 0.011413327145255123,
+        "independentAbsError": 0.012432099816320177
+       },
+       "supportedHours": {
+        "observed": 0.054105063295783434,
+        "conditional": 0.04696804015587376,
+        "independent": 0.04696804015587376,
+        "absError": 0.09075920642553004,
+        "independentAbsError": 0.09075920642553004
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.7437540861674256,
+      "withoutMass": 530,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 121,
+      "metrics": {
+       "hours": {
+        "observed": 0.20993069478367232,
+        "conditional": 0.15339423404194114,
+        "independent": 0.15339423404194114,
+        "absError": 0.3422667563422073,
+        "independentAbsError": 0.3422667563422073
+       },
+       "starts": {
+        "observed": 0.014578520471088353,
+        "conditional": 0.020757549171229392,
+        "independent": 0.025551808242401768,
+        "absError": 0.03261492184872112,
+        "independentAbsError": 0.03662672793353722
+       },
+       "inside": {
+        "observed": 0.014578520471088353,
+        "conditional": 0.020254515469474408,
+        "independent": 0.02492093522762868,
+        "absError": 0.032179874048262384,
+        "independentAbsError": 0.0360798726919941
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0005030337017549838,
+        "independent": 0.0006308730147730866,
+        "absError": 0.0005030337017549838,
+        "independentAbsError": 0.0006308730147730866
+       },
+       "continued": {
+        "observed": 0.020409928659523693,
+        "conditional": 0.0047999876478442005,
+        "independent": 5.728576671825081e-06,
+        "absError": 0.02442506396096902,
+        "independentAbsError": 0.020413257876152932
+       },
+       "supportedStarts": {
+        "observed": 0.014578520471088353,
+        "conditional": 0.01568162979282915,
+        "independent": 0.01926835276544214,
+        "absError": 0.027597516150931596,
+        "independentAbsError": 0.030419002593611032
+       },
+       "supportedHours": {
+        "observed": 0.20993069478367232,
+        "conditional": 0.11582850321000791,
+        "independent": 0.11582850321000791,
+        "absError": 0.3051444583789362,
+        "independentAbsError": 0.3051444583789362
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9099570762376555,
+      "withoutMass": 3067,
+      "observedWithoutMass": 8,
+      "supportedButSilent": 478,
+      "metrics": {
+       "hours": {
+        "observed": 0.1315718110975159,
+        "conditional": 0.0976112058149654,
+        "independent": 0.0976112058149654,
+        "absError": 0.1801065565054328,
+        "independentAbsError": 0.1801065565054328
+       },
+       "starts": {
+        "observed": 0.013187699871041634,
+        "conditional": 0.010774891050489847,
+        "independent": 0.016248777858224178,
+        "absError": 0.018545195790694212,
+        "independentAbsError": 0.021266161233071325
+       },
+       "inside": {
+        "observed": 0.012904398706797516,
+        "conditional": 0.010442015462011834,
+        "independent": 0.01584942714042265,
+        "absError": 0.018094706470714934,
+        "independentAbsError": 0.020776129202807973
+       },
+       "joins": {
+        "observed": 0.0002833011642441188,
+        "conditional": 0.000332875588478013,
+        "independent": 0.0003993507178015303,
+        "absError": 0.0006085614180761789,
+        "independentAbsError": 0.00067352985558411
+       },
+       "continued": {
+        "observed": 0.00874093531187768,
+        "conditional": 0.005486547711269647,
+        "independent": 1.266090353531561e-05,
+        "absError": 0.012532111921231862,
+        "independentAbsError": 0.00874936890263607
+       },
+       "supportedStarts": {
+        "observed": 0.011077077536061472,
+        "conditional": 0.010066814622530569,
+        "independent": 0.01518709692864284,
+        "absError": 0.016058495260317884,
+        "independentAbsError": 0.0186055590683546
+       },
+       "supportedHours": {
+        "observed": 0.11088668443441327,
+        "conditional": 0.09128320647961703,
+        "independent": 0.09128320647961703,
+        "absError": 0.15614579404866538,
+        "independentAbsError": 0.15614579404866538
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.7972188698766911,
+      "withoutMass": 301,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 125,
+      "metrics": {
+       "hours": {
+        "observed": 0.07072083648818579,
+        "conditional": 0.04688742648335154,
+        "independent": 0.04688742648335154,
+        "absError": 0.115246679477634,
+        "independentAbsError": 0.115246679477634
+       },
+       "starts": {
+        "observed": 0.011786806081364298,
+        "conditional": 0.005166709140330852,
+        "independent": 0.0078099302838756865,
+        "absError": 0.016674400257943235,
+        "independentAbsError": 0.019203955073700048
+       },
+       "inside": {
+        "observed": 0.011786806081364298,
+        "conditional": 0.004996606893647598,
+        "independent": 0.00761810265992904,
+        "absError": 0.01651221991876359,
+        "independentAbsError": 0.019021209321225196
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00017010224668325316,
+        "independent": 0.0001918276239466475,
+        "absError": 0.00017010224668325316,
+        "independentAbsError": 0.0001918276239466475
+       },
+       "continued": {
+        "observed": 0.0,
+        "conditional": 0.0026443460382953423,
+        "independent": 1.124894750506601e-06,
+        "absError": 0.0026443460382953423,
+        "independentAbsError": 1.124894750506601e-06
+       },
+       "supportedStarts": {
+        "observed": 0.005017000397752749,
+        "conditional": 0.0044577036998606195,
+        "independent": 0.00673237878787674,
+        "absError": 0.009195589133861452,
+        "independentAbsError": 0.011356597894089552
+       },
+       "supportedHours": {
+        "observed": 0.03010200238651649,
+        "conditional": 0.04048437855953526,
+        "independent": 0.04048437855953526,
+        "absError": 0.06822479745214843,
+        "independentAbsError": 0.06822479745214843
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.556400283894218,
+      "withoutMass": 76,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 45,
+      "metrics": {
+       "hours": {
+        "observed": 0.294351362270926,
+        "conditional": 0.07119117580609716,
+        "independent": 0.07119117580609716,
+        "absError": 0.35571325221071276,
+        "independentAbsError": 0.35571325221071276
+       },
+       "starts": {
+        "observed": 0.049058560378487666,
+        "conditional": 0.007895132178593247,
+        "independent": 0.011857042021459955,
+        "absError": 0.05579197171368703,
+        "independentAbsError": 0.05928078423347094
+       },
+       "inside": {
+        "observed": 0.049058560378487666,
+        "conditional": 0.007637779654582514,
+        "independent": 0.01156705773948289,
+        "absError": 0.055567591427863286,
+        "independentAbsError": 0.0590286001440883
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00025735252401073397,
+        "independent": 0.0002899842819770647,
+        "absError": 0.00025735252401073397,
+        "independentAbsError": 0.0002899842819770647
+       },
+       "continued": {
+        "observed": 0.0,
+        "conditional": 0.003963446486270719,
+        "independent": 1.536643404011158e-06,
+        "absError": 0.003963446486270719,
+        "independentAbsError": 1.536643404011158e-06
+       },
+       "supportedStarts": {
+        "observed": 0.020881553088515834,
+        "conditional": 0.0056493342459592215,
+        "independent": 0.008509251696532789,
+        "absError": 0.025369166491081164,
+        "independentAbsError": 0.02775598661857193
+       },
+       "supportedHours": {
+        "observed": 0.12528931853109498,
+        "conditional": 0.05120510326280918,
+        "independent": 0.05120510326280918,
+        "absError": 0.16666513592759377,
+        "independentAbsError": 0.16666513592759377
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7164912533962855,
+      "withoutMass": 244,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 76,
+      "metrics": {
+       "hours": {
+        "observed": 0.042658119420312494,
+        "conditional": 0.0534495593924678,
+        "independent": 0.0534495593924678,
+        "absError": 0.09610767881278029,
+        "independentAbsError": 0.09610767881278029
+       },
+       "starts": {
+        "observed": 0.007109686570052083,
+        "conditional": 0.007386885086801727,
+        "independent": 0.008901450997768552,
+        "absError": 0.014496571656853807,
+        "independentAbsError": 0.016011137567820636
+       },
+       "inside": {
+        "observed": 0.007109686570052083,
+        "conditional": 0.00720451166319793,
+        "independent": 0.008682657600908597,
+        "absError": 0.01431419823325001,
+        "independentAbsError": 0.01579234417096068
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00018237342360379616,
+        "independent": 0.00021879339685995384,
+        "absError": 0.00018237342360379616,
+        "independentAbsError": 0.00021879339685995384
+       },
+       "continued": {
+        "observed": 0.0,
+        "conditional": 0.0015174879243636495,
+        "independent": 2.9220133968251757e-06,
+        "absError": 0.0015174879243636495,
+        "independentAbsError": 2.9220133968251757e-06
+       },
+       "supportedStarts": {
+        "observed": 0.007109686570052083,
+        "conditional": 0.00385327504212544,
+        "independent": 0.0045577432890612545,
+        "absError": 0.010962961612177522,
+        "independentAbsError": 0.011667429859113336
+       },
+       "supportedHours": {
+        "observed": 0.042658119420312494,
+        "conditional": 0.02742460292487557,
+        "independent": 0.02742460292487557,
+        "absError": 0.07008272234518806,
+        "independentAbsError": 0.07008272234518806
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.8049684560934348,
+      "withoutMass": 729,
+      "observedWithoutMass": 8,
+      "supportedButSilent": 135,
+      "metrics": {
+       "hours": {
+        "observed": 0.19938545363750834,
+        "conditional": 0.05297570574159698,
+        "independent": 0.05297570574159698,
+        "absError": 0.22872895072012706,
+        "independentAbsError": 0.22872895072012706
+       },
+       "starts": {
+        "observed": 0.017689094513069107,
+        "conditional": 0.006228733527189269,
+        "independent": 0.00881858881211043,
+        "absError": 0.02125058036295186,
+        "independentAbsError": 0.022573177671682775
+       },
+       "inside": {
+        "observed": 0.01653737127215485,
+        "conditional": 0.0060439960920531145,
+        "independent": 0.008603528442285862,
+        "absError": 0.01999603802228005,
+        "independentAbsError": 0.021303685029493053
+       },
+       "joins": {
+        "observed": 0.0011517232409142574,
+        "conditional": 0.00018473743513615563,
+        "independent": 0.00021506036982456858,
+        "absError": 0.0013055015448993465,
+        "independentAbsError": 0.001329699224206138
+       },
+       "continued": {
+        "observed": 0.015541814426515616,
+        "conditional": 0.0025949712459673855,
+        "independent": 5.115961046225718e-06,
+        "absError": 0.01709339133607379,
+        "independentAbsError": 0.015544149995048509
+       },
+       "supportedStarts": {
+        "observed": 0.010921063769413174,
+        "conditional": 0.005430484448309875,
+        "independent": 0.0077179225304309,
+        "absError": 0.013710521036041649,
+        "independentAbsError": 0.014739690342731105
+       },
+       "supportedHours": {
+        "observed": 0.13653287231724637,
+        "conditional": 0.04638730139685311,
+        "independent": 0.04638730139685311,
+        "absError": 0.15949423995350526,
+        "independentAbsError": 0.15949423995350526
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "year": 2021,
+   "source": "51a007441ef171787e92b82bbd02716d8a84c2bdb09f81fa15f9a9eb5782f967",
+   "levels": {
+    "17.2": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8645973188871577,
+      "withoutMass": 556,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 1409,
+      "metrics": {
+       "hours": {
+        "observed": 68.34715425573413,
+        "conditional": 64.791477099981,
+        "independent": 64.791477099981,
+        "absError": 29.137113869685688,
+        "independentAbsError": 29.137113869685688
+       },
+       "starts": {
+        "observed": 6.3322912503243725,
+        "conditional": 6.360571905377948,
+        "independent": 10.42778457011457,
+        "absError": 2.4209066815337086,
+        "independentAbsError": 4.639049797486187
+       },
+       "inside": {
+        "observed": 6.187873505645422,
+        "conditional": 6.221685112490486,
+        "independent": 10.17237998256509,
+        "absError": 2.3716854643844822,
+        "independentAbsError": 4.527149173285495
+       },
+       "joins": {
+        "observed": 0.14441774467894902,
+        "conditional": 0.13888679288746017,
+        "independent": 0.25540458754948125,
+        "absError": 0.18055791396494644,
+        "independentAbsError": 0.22273706147649666
+       },
+       "continued": {
+        "observed": 5.046211660724059,
+        "conditional": 4.432063179669375,
+        "independent": 0.3648505149327511,
+        "absError": 2.6570788821952798,
+        "independentAbsError": 4.695062791941852
+       },
+       "supportedStarts": {
+        "observed": 5.111352199851014,
+        "conditional": 5.17761433165568,
+        "independent": 8.482775685401407,
+        "absError": 2.0402666977297867,
+        "independentAbsError": 3.853055232002997
+       },
+       "supportedHours": {
+        "observed": 55.18750582722546,
+        "conditional": 52.74629501572638,
+        "independent": 52.74629501572638,
+        "absError": 24.53879586974474,
+        "independentAbsError": 24.53879586974474
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7813793843683084,
+      "withoutMass": 136,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 341,
+      "metrics": {
+       "hours": {
+        "observed": 53.80548678902252,
+        "conditional": 58.36923002052712,
+        "independent": 58.36923002052712,
+        "absError": 38.05201584505862,
+        "independentAbsError": 38.05201584505862
+       },
+       "starts": {
+        "observed": 4.965536637053623,
+        "conditional": 5.7379440907815855,
+        "independent": 9.42609543949617,
+        "absError": 3.2566554997809525,
+        "independentAbsError": 5.611661150726409
+       },
+       "inside": {
+        "observed": 4.886298265481448,
+        "conditional": 5.610575143808241,
+        "independent": 9.19625189319355,
+        "absError": 3.1861234793567093,
+        "independentAbsError": 5.467105039215405
+       },
+       "joins": {
+        "observed": 0.07923837157217477,
+        "conditional": 0.12736894697334464,
+        "independent": 0.22984354630262074,
+        "absError": 0.1582764641166953,
+        "independentAbsError": 0.22636535280229164
+       },
+       "continued": {
+        "observed": 3.998965924415357,
+        "conditional": 3.98379006600474,
+        "independent": 0.295638717290156,
+        "absError": 3.247635272592428,
+        "independentAbsError": 3.7342922160599974
+       },
+       "supportedStarts": {
+        "observed": 3.6190197167361378,
+        "conditional": 4.334197065973771,
+        "independent": 7.093812868531787,
+        "absError": 2.487672224094805,
+        "independentAbsError": 4.319301856051236
+       },
+       "supportedHours": {
+        "observed": 39.59464677317608,
+        "conditional": 43.9476177355716,
+        "independent": 43.9476177355716,
+        "absError": 29.46783505470654,
+        "independentAbsError": 29.46783505470654
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.8497760878312812,
+      "withoutMass": 135,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 418,
+      "metrics": {
+       "hours": {
+        "observed": 37.421196920859565,
+        "conditional": 41.7633177987657,
+        "independent": 41.7633177987657,
+        "absError": 24.209972130559336,
+        "independentAbsError": 24.209972130559336
+       },
+       "starts": {
+        "observed": 3.4156885711074416,
+        "conditional": 4.123105665987379,
+        "independent": 6.7531802078757055,
+        "absError": 1.9707132317917924,
+        "independentAbsError": 3.776563279030444
+       },
+       "inside": {
+        "observed": 3.3412386760559767,
+        "conditional": 4.030697053680452,
+        "independent": 6.5884889175158925,
+        "absError": 1.9371681633558606,
+        "independentAbsError": 3.686121969962351
+       },
+       "joins": {
+        "observed": 0.07444989505146567,
+        "conditional": 0.09240861230692754,
+        "independent": 0.16469129035981334,
+        "absError": 0.12306916214451741,
+        "independentAbsError": 0.16444108350196218
+       },
+       "continued": {
+        "observed": 2.809192717785518,
+        "conditional": 2.832857089138568,
+        "independent": 0.2027825472502415,
+        "absError": 2.21000266583645,
+        "independentAbsError": 2.630260668875363
+       },
+       "supportedStarts": {
+        "observed": 2.8600607961137006,
+        "conditional": 3.3421667772001524,
+        "independent": 5.46089351864361,
+        "absError": 1.573605028438694,
+        "independentAbsError": 2.9741179805960636
+       },
+       "supportedHours": {
+        "observed": 31.48535332860217,
+        "conditional": 33.78892263714434,
+        "independent": 33.78892263714434,
+        "absError": 19.791098199690584,
+        "independentAbsError": 19.791098199690584
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.6960730017622123,
+      "withoutMass": 0,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 361,
+      "metrics": {
+       "hours": {
+        "observed": 34.73870422838396,
+        "conditional": 41.38333129762062,
+        "independent": 41.38333129762062,
+        "absError": 31.920981922347185,
+        "independentAbsError": 31.920981922347185
+       },
+       "starts": {
+        "observed": 2.6298911291850118,
+        "conditional": 4.395281225391742,
+        "independent": 6.7928837875385675,
+        "absError": 2.747708035237317,
+        "independentAbsError": 4.676767682151713
+       },
+       "inside": {
+        "observed": 2.546930541392029,
+        "conditional": 4.294314769994885,
+        "independent": 6.626493738012991,
+        "absError": 2.7130121675071117,
+        "independentAbsError": 4.589121626925564
+       },
+       "joins": {
+        "observed": 0.08296058779298343,
+        "conditional": 0.10096645539685774,
+        "independent": 0.1663900495255754,
+        "absError": 0.16013446355262848,
+        "independentAbsError": 0.20878276433207907
+       },
+       "continued": {
+        "observed": 3.159892908878982,
+        "conditional": 2.4981518040588586,
+        "independent": 0.10054924191203463,
+        "absError": 2.819834620706242,
+        "independentAbsError": 3.090275043926183
+       },
+       "supportedStarts": {
+        "observed": 1.953847785817508,
+        "conditional": 3.563850211161509,
+        "independent": 5.535266753625872,
+        "absError": 2.281969454013353,
+        "independentAbsError": 3.88869111276222
+       },
+       "supportedHours": {
+        "observed": 27.225088991039176,
+        "conditional": 33.829433051819116,
+        "independent": 33.829433051819116,
+        "absError": 26.83940659673481,
+        "independentAbsError": 26.83940659673481
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9169314339431697,
+      "withoutMass": 1480,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 1509,
+      "metrics": {
+       "hours": {
+        "observed": 10.191012478342028,
+        "conditional": 10.616872255288902,
+        "independent": 10.616872255288902,
+        "absError": 7.4545883511818225,
+        "independentAbsError": 7.4545883511818225
+       },
+       "starts": {
+        "observed": 0.7970411661145457,
+        "conditional": 0.9383203415310871,
+        "independent": 1.7257550769208456,
+        "absError": 0.5619568758025387,
+        "independentAbsError": 1.1010906657207082
+       },
+       "inside": {
+        "observed": 0.7813667505411389,
+        "conditional": 0.9100638735170637,
+        "independent": 1.6836604568692548,
+        "absError": 0.5516380431687223,
+        "independentAbsError": 1.0775108899244896
+       },
+       "joins": {
+        "observed": 0.0156744155734067,
+        "conditional": 0.028256468014023543,
+        "independent": 0.042094620051590474,
+        "absError": 0.03421317468993298,
+        "independentAbsError": 0.04320147010681973
+       },
+       "continued": {
+        "observed": 0.8986907923899748,
+        "conditional": 0.8300053698368186,
+        "independent": 0.042570634447060385,
+        "absError": 0.7261959244840597,
+        "independentAbsError": 0.8625210160551919
+       },
+       "supportedStarts": {
+        "observed": 0.7054977158122504,
+        "conditional": 0.8295148484853236,
+        "independent": 1.5330613361954037,
+        "absError": 0.4723424577677721,
+        "independentAbsError": 0.9591662695596633
+       },
+       "supportedHours": {
+        "observed": 9.081658266208127,
+        "conditional": 9.442149454179704,
+        "independent": 9.442149454179704,
+        "absError": 6.336842062298274,
+        "independentAbsError": 6.336842062298274
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.8188530830203963,
+      "withoutMass": 55,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 287,
+      "metrics": {
+       "hours": {
+        "observed": 7.1278340858869305,
+        "conditional": 9.1020927104772,
+        "independent": 9.1020927104772,
+        "absError": 8.81038421749658,
+        "independentAbsError": 8.81038421749658
+       },
+       "starts": {
+        "observed": 0.6015781582111058,
+        "conditional": 0.7616000099272583,
+        "independent": 1.5056146828408117,
+        "absError": 0.7263511370566457,
+        "independentAbsError": 1.190479916727818
+       },
+       "inside": {
+        "observed": 0.5833123571475135,
+        "conditional": 0.7337547333436623,
+        "independent": 1.4685720694380007,
+        "absError": 0.7027326367713861,
+        "independentAbsError": 1.1772068929360857
+       },
+       "joins": {
+        "observed": 0.018265801063592373,
+        "conditional": 0.027845276583596115,
+        "independent": 0.037042613402811,
+        "absError": 0.042100964859530854,
+        "independentAbsError": 0.04994090077872048
+       },
+       "continued": {
+        "observed": 0.5751950831317197,
+        "conditional": 0.754756720999838,
+        "independent": 0.010742048086284957,
+        "absError": 0.7923447169858366,
+        "independentAbsError": 0.5737292400666837
+       },
+       "supportedStarts": {
+        "observed": 0.3694741796728561,
+        "conditional": 0.6111773120912132,
+        "independent": 1.200878780663799,
+        "absError": 0.548689050840425,
+        "independentAbsError": 0.9617044017842866
+       },
+       "supportedHours": {
+        "observed": 4.386916759999152,
+        "conditional": 7.267843721466246,
+        "independent": 7.267843721466246,
+        "absError": 6.756170263080261,
+        "independentAbsError": 6.756170263080261
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.605315277394206,
+      "withoutMass": 8,
+      "observedWithoutMass": 2,
+      "supportedButSilent": 83,
+      "metrics": {
+       "hours": {
+        "observed": 9.922918333268267,
+        "conditional": 10.289832769805589,
+        "independent": 10.289832769805589,
+        "absError": 13.073096336784271,
+        "independentAbsError": 13.073096336784271
+       },
+       "starts": {
+        "observed": 0.7756225244588775,
+        "conditional": 0.8913076284701318,
+        "independent": 1.7046374471477117,
+        "absError": 1.0346769606224984,
+        "independentAbsError": 1.5629112276858113
+       },
+       "inside": {
+        "observed": 0.7603530562649479,
+        "conditional": 0.8595196716333204,
+        "independent": 1.6627788541052912,
+        "absError": 1.0016690124354268,
+        "independentAbsError": 1.5439622046864148
+       },
+       "joins": {
+        "observed": 0.015269468193929717,
+        "conditional": 0.03178795683681109,
+        "independent": 0.041858593042420456,
+        "absError": 0.04555194633413542,
+        "independentAbsError": 0.055204279668716216
+       },
+       "continued": {
+        "observed": 0.8315847372558945,
+        "conditional": 0.8228485361366044,
+        "independent": 0.00951871745902447,
+        "absError": 1.2076837109748215,
+        "independentAbsError": 0.8325203686350655
+       },
+       "supportedStarts": {
+        "observed": 0.24108030152422089,
+        "conditional": 0.6403626940709829,
+        "independent": 1.220813473349893,
+        "absError": 0.5705689468054602,
+        "independentAbsError": 1.0662822406151582
+       },
+       "supportedHours": {
+        "observed": 3.9235461511086673,
+        "conditional": 7.385099662908998,
+        "independent": 7.385099662908998,
+        "absError": 8.006300531671554,
+        "independentAbsError": 8.006300531671554
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7249864855104375,
+      "withoutMass": 39,
+      "observedWithoutMass": 0,
+      "supportedButSilent": 118,
+      "metrics": {
+       "hours": {
+        "observed": 43.409491185890765,
+        "conditional": 52.38486034666908,
+        "independent": 52.38486034666908,
+        "absError": 39.791565651667085,
+        "independentAbsError": 39.791565651667085
+       },
+       "starts": {
+        "observed": 3.6692434804297704,
+        "conditional": 5.168349673137437,
+        "independent": 8.488902793792025,
+        "absError": 3.3270900612710803,
+        "independentAbsError": 5.635529026259312
+       },
+       "inside": {
+        "observed": 3.6144411278852013,
+        "conditional": 5.051579155677944,
+        "independent": 8.282087815782457,
+        "absError": 3.2508683224330093,
+        "independentAbsError": 5.4771083220101655
+       },
+       "joins": {
+        "observed": 0.05480235254456821,
+        "conditional": 0.11677051745949417,
+        "independent": 0.20681497800956755,
+        "absError": 0.136064996183361,
+        "independentAbsError": 0.19995356064929665
+       },
+       "continued": {
+        "observed": 3.5656717172186916,
+        "conditional": 3.55643890114886,
+        "independent": 0.23588578049427256,
+        "absError": 3.5025662560144273,
+        "independentAbsError": 3.3672433405052056
+       },
+       "supportedStarts": {
+        "observed": 2.534493677666373,
+        "conditional": 3.4639150087519015,
+        "independent": 5.65663454455936,
+        "absError": 2.229426263243885,
+        "independentAbsError": 3.715415317741685
+       },
+       "supportedHours": {
+        "observed": 31.333113909379,
+        "conditional": 34.86292650721644,
+        "independent": 34.86292650721644,
+        "absError": 28.389789484347453,
+        "independentAbsError": 28.389789484347453
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.8073360540164826,
+      "withoutMass": 315,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 362,
+      "metrics": {
+       "hours": {
+        "observed": 10.782767472917723,
+        "conditional": 11.550265846084988,
+        "independent": 11.550265846084988,
+        "absError": 11.25459427485183,
+        "independentAbsError": 11.25459427485183
+       },
+       "starts": {
+        "observed": 0.8668126408127144,
+        "conditional": 1.095850731326456,
+        "independent": 1.8842700490265625,
+        "absError": 0.8839411787213155,
+        "independentAbsError": 1.3941189521800306
+       },
+       "inside": {
+        "observed": 0.8577912419140928,
+        "conditional": 1.0644154400072212,
+        "independent": 1.83840592953609,
+        "absError": 0.8636027632935128,
+        "independentAbsError": 1.3612945238636192
+       },
+       "joins": {
+        "observed": 0.009021398898621401,
+        "conditional": 0.03143529131923499,
+        "independent": 0.04586411949047272,
+        "absError": 0.03631749420191382,
+        "independentAbsError": 0.048853976143936884
+       },
+       "continued": {
+        "observed": 0.929825636079606,
+        "conditional": 0.8278252151291516,
+        "independent": 0.039405897429045184,
+        "absError": 1.0427028008172528,
+        "independentAbsError": 0.9023949372965414
+       },
+       "supportedStarts": {
+        "observed": 0.6565129778191392,
+        "conditional": 0.8415456688118366,
+        "independent": 1.4491021485146902,
+        "absError": 0.6369232126256169,
+        "independentAbsError": 1.0265012690717226
+       },
+       "supportedHours": {
+        "observed": 8.15122362662509,
+        "conditional": 8.902894407643068,
+        "independent": 8.902894407643068,
+        "absError": 8.137545226311458,
+        "independentAbsError": 8.137545226311458
+       }
+      }
+     }
+    },
+    "24.5": {
+     "water": {
+      "cells": 4182,
+      "coverage": 0.8645973188871577,
+      "withoutMass": 3058,
+      "observedWithoutMass": 11,
+      "supportedButSilent": 1070,
+      "metrics": {
+       "hours": {
+        "observed": 0.07226249533775164,
+        "conditional": 0.07634496103216691,
+        "independent": 0.07634496103216691,
+        "absError": 0.1373418588236367,
+        "independentAbsError": 0.1373418588236367
+       },
+       "starts": {
+        "observed": 0.010900472713806952,
+        "conditional": 0.010509689719663588,
+        "independent": 0.012714805594093832,
+        "absError": 0.019863821402495874,
+        "independentAbsError": 0.02174481414098545
+       },
+       "inside": {
+        "observed": 0.010178355119845888,
+        "conditional": 0.01025585735952527,
+        "independent": 0.012398908242340854,
+        "absError": 0.019125504247492497,
+        "independentAbsError": 0.02099848122909683
+       },
+       "joins": {
+        "observed": 0.0007221175939610647,
+        "conditional": 0.0002538323601383197,
+        "independent": 0.0003158973517529796,
+        "absError": 0.000970500530886806,
+        "independentAbsError": 0.0010317252371034422
+       },
+       "continued": {
+        "observed": 0.000917648769706269,
+        "conditional": 0.002212390913808764,
+        "independent": 7.275039378521257e-06,
+        "absError": 0.0031118227506982407,
+        "independentAbsError": 0.0009249012150761852
+       },
+       "supportedStarts": {
+        "observed": 0.007982445778470473,
+        "conditional": 0.008364252451704522,
+        "independent": 0.0100901728114369,
+        "absError": 0.015338805682836893,
+        "independentAbsError": 0.0168558455569796
+       },
+       "supportedHours": {
+        "observed": 0.053460320963370556,
+        "conditional": 0.06070462811695427,
+        "independent": 0.06070462811695427,
+        "absError": 0.10680960507423017,
+        "independentAbsError": 0.10680960507423017
+       }
+      }
+     },
+     "unseen": {
+      "cells": 1053,
+      "coverage": 0.7813793843683084,
+      "withoutMass": 787,
+      "observedWithoutMass": 10,
+      "supportedButSilent": 251,
+      "metrics": {
+       "hours": {
+        "observed": 0.11144736310530053,
+        "conditional": 0.055051548063177365,
+        "independent": 0.055051548063177365,
+        "absError": 0.16258364451678306,
+        "independentAbsError": 0.16258364451678306
+       },
+       "starts": {
+        "observed": 0.01648712113462609,
+        "conditional": 0.007764366985872591,
+        "independent": 0.009169548465487365,
+        "absError": 0.023687202027219557,
+        "independentAbsError": 0.025005123013252573
+       },
+       "inside": {
+        "observed": 0.01648712113462609,
+        "conditional": 0.007578286492751272,
+        "independent": 0.008943159649653355,
+        "absError": 0.023513774196681263,
+        "independentAbsError": 0.02479413546148842
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0001860804931213181,
+        "independent": 0.0002263888158340119,
+        "absError": 0.0001860804931213181,
+        "independentAbsError": 0.0002263888158340119
+       },
+       "continued": {
+        "observed": 0.002087439382924001,
+        "conditional": 0.001407938118951527,
+        "independent": 2.756639336751882e-06,
+        "absError": 0.003482257261941511,
+        "independentAbsError": 0.0020901909271744093
+       },
+       "supportedStarts": {
+        "observed": 0.011820256357275022,
+        "conditional": 0.005808007951012252,
+        "independent": 0.006817173781565592,
+        "absError": 0.017290802507419104,
+        "independentAbsError": 0.01824503357045145
+       },
+       "supportedHours": {
+        "observed": 0.08165434000205289,
+        "conditional": 0.040994763726528466,
+        "independent": 0.040994763726528466,
+        "absError": 0.12029043048184472,
+        "independentAbsError": 0.12029043048184472
+       }
+      }
+     },
+     "coast": {
+      "cells": 1050,
+      "coverage": 0.8497760878312812,
+      "withoutMass": 821,
+      "observedWithoutMass": 4,
+      "supportedButSilent": 221,
+      "metrics": {
+       "hours": {
+        "observed": 0.060374619314607685,
+        "conditional": 0.05761817029547988,
+        "independent": 0.05761817029547988,
+        "absError": 0.1121933298543992,
+        "independentAbsError": 0.1121933298543992
+       },
+       "starts": {
+        "observed": 0.006922100479951895,
+        "conditional": 0.007883222381826678,
+        "independent": 0.009595899041334373,
+        "absError": 0.014070512059890967,
+        "independentAbsError": 0.015575653014349744
+       },
+       "inside": {
+        "observed": 0.006922100479951895,
+        "conditional": 0.0076952147078218625,
+        "independent": 0.009359961116036444,
+        "absError": 0.013900093375715307,
+        "independentAbsError": 0.015363101753691273
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00018800767400481473,
+        "independent": 0.000235937925297928,
+        "absError": 0.00018800767400481473,
+        "independentAbsError": 0.000235937925297928
+       },
+       "continued": {
+        "observed": 0.002208277365672565,
+        "conditional": 0.0017157228919152966,
+        "independent": 3.046232407603484e-06,
+        "absError": 0.0038619201368616345,
+        "independentAbsError": 0.002211249869457808
+       },
+       "supportedStarts": {
+        "observed": 0.0066094493635374205,
+        "conditional": 0.00632873884204163,
+        "independent": 0.007667560218228275,
+        "absError": 0.012207913255316545,
+        "independentAbsError": 0.01334002990855013
+       },
+       "supportedHours": {
+        "observed": 0.05662280591763401,
+        "conditional": 0.04609444003579964,
+        "independent": 0.04609444003579964,
+        "absError": 0.09694998879551167,
+        "independentAbsError": 0.09694998879551167
+       }
+      }
+     },
+     "polar": {
+      "cells": 653,
+      "coverage": 0.6960730017622123,
+      "withoutMass": 517,
+      "observedWithoutMass": 5,
+      "supportedButSilent": 127,
+      "metrics": {
+       "hours": {
+        "observed": 0.37616978527892275,
+        "conditional": 0.16946918966141886,
+        "independent": 0.16946918966141886,
+        "absError": 0.5081274059510856,
+        "independentAbsError": 0.5081274059510856
+       },
+       "starts": {
+        "observed": 0.04176915236519555,
+        "conditional": 0.02305549937385643,
+        "independent": 0.028226342803581637,
+        "absError": 0.059951708780225106,
+        "independentAbsError": 0.06374949268002919
+       },
+       "inside": {
+        "observed": 0.04176915236519555,
+        "conditional": 0.022509964015648615,
+        "independent": 0.027531939688508398,
+        "absError": 0.059523030110963604,
+        "independentAbsError": 0.0632099668521107
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.000545535358207819,
+        "independent": 0.0006944031150732414,
+        "absError": 0.000545535358207819,
+        "independentAbsError": 0.0006944031150732414
+       },
+       "continued": {
+        "observed": 0.02092581184795823,
+        "conditional": 0.005177788642895319,
+        "independent": 6.9452131701168915e-06,
+        "absError": 0.02566868661982903,
+        "independentAbsError": 0.02093226494252623
+       },
+       "supportedStarts": {
+        "observed": 0.03973258376492834,
+        "conditional": 0.016751831867274625,
+        "independent": 0.02049298765623357,
+        "absError": 0.05164141325149377,
+        "independentAbsError": 0.05401492241953768
+       },
+       "supportedHours": {
+        "observed": 0.3517309620757161,
+        "conditional": 0.1233553754312786,
+        "independent": 0.1233553754312786,
+        "absError": 0.43778453204012824,
+        "independentAbsError": 0.43778453204012824
+       }
+      }
+     },
+     "mixed": {
+      "cells": 3583,
+      "coverage": 0.9169314339431697,
+      "withoutMass": 3068,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 474,
+      "metrics": {
+       "hours": {
+        "observed": 0.19808493056092444,
+        "conditional": 0.11883540290974744,
+        "independent": 0.11883540290974744,
+        "absError": 0.2588829949409654,
+        "independentAbsError": 0.2588829949409654
+       },
+       "starts": {
+        "observed": 0.020072140763982366,
+        "conditional": 0.013062486053868679,
+        "independent": 0.019778923373078,
+        "absError": 0.026778306721551043,
+        "independentAbsError": 0.030191076489227
+       },
+       "inside": {
+        "observed": 0.01988914424032205,
+        "conditional": 0.012661300568311325,
+        "independent": 0.019294463636198765,
+        "absError": 0.026390103989392552,
+        "independentAbsError": 0.029742668848220463
+       },
+       "joins": {
+        "observed": 0.00018299652366031668,
+        "conditional": 0.00040118548555735255,
+        "independent": 0.0004844597368792369,
+        "absError": 0.0005778063840907358,
+        "independentAbsError": 0.0006595208300733449
+       },
+       "continued": {
+        "observed": 0.012942014329505038,
+        "conditional": 0.006733085068688925,
+        "independent": 1.6647749479601565e-05,
+        "absError": 0.017647834993747467,
+        "independentAbsError": 0.01295379857279973
+       },
+       "supportedStarts": {
+        "observed": 0.017961940670463243,
+        "conditional": 0.01174036714999912,
+        "independent": 0.017786470346433,
+        "absError": 0.023423606652701993,
+        "independentAbsError": 0.026206493301887825
+       },
+       "supportedHours": {
+        "observed": 0.1765196787372154,
+        "conditional": 0.10693273753578392,
+        "independent": 0.10693273753578392,
+        "absError": 0.22611100057677724,
+        "independentAbsError": 0.22611100057677724
+       }
+      }
+     },
+     "land": {
+      "cells": 427,
+      "coverage": 0.8188530830203963,
+      "withoutMass": 302,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 124,
+      "metrics": {
+       "hours": {
+        "observed": 0.06546242063060939,
+        "conditional": 0.056338545005006145,
+        "independent": 0.056338545005006145,
+        "absError": 0.11907606160418864,
+        "independentAbsError": 0.11907606160418864
+       },
+       "starts": {
+        "observed": 0.008401903239558523,
+        "conditional": 0.006136801615265661,
+        "independent": 0.009385644333988691,
+        "absError": 0.014216470157439117,
+        "independentAbsError": 0.01733422188062041
+       },
+       "inside": {
+        "observed": 0.008401903239558523,
+        "conditional": 0.005931351501279966,
+        "independent": 0.009153575409997965,
+        "absError": 0.014020339675936598,
+        "independentAbsError": 0.017112748549477863
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.00020545011398569532,
+        "independent": 0.00023206892399072713,
+        "absError": 0.00020545011398569532,
+        "independentAbsError": 0.00023206892399072713
+       },
+       "continued": {
+        "observed": 0.0025085001988763744,
+        "conditional": 0.003250308152711399,
+        "independent": 1.4654339883688077e-06,
+        "absError": 0.0056276492948548655,
+        "independentAbsError": 0.002509897571673572
+       },
+       "supportedStarts": {
+        "observed": 0.005017000397752749,
+        "conditional": 0.004629689835224704,
+        "independent": 0.00706551694940599,
+        "absError": 0.009324455535592384,
+        "independentAbsError": 0.011629191654231935
+       },
+       "supportedHours": {
+        "observed": 0.04515300357977474,
+        "conditional": 0.04249120547828037,
+        "independent": 0.04249120547828037,
+        "absError": 0.0849193050266282,
+        "independentAbsError": 0.0849193050266282
+       }
+      }
+     },
+     "unseenLand": {
+      "cells": 122,
+      "coverage": 0.605315277394206,
+      "withoutMass": 80,
+      "observedWithoutMass": 1,
+      "supportedButSilent": 41,
+      "metrics": {
+       "hours": {
+        "observed": 0.272464999666558,
+        "conditional": 0.07070216074447837,
+        "independent": 0.07070216074447837,
+        "absError": 0.3318256767191398,
+        "independentAbsError": 0.3318256767191398
+       },
+       "starts": {
+        "observed": 0.03497005673350175,
+        "conditional": 0.007869574568387275,
+        "independent": 0.01177782132053879,
+        "absError": 0.04149843927339684,
+        "independentAbsError": 0.04486106446569014
+       },
+       "inside": {
+        "observed": 0.03497005673350175,
+        "conditional": 0.007611673108513614,
+        "independent": 0.01148748921370617,
+        "absError": 0.04127932760523817,
+        "independentAbsError": 0.04461483290042069
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0002579014598736622,
+        "independent": 0.00029033210683261944,
+        "absError": 0.0002579014598736622,
+        "independentAbsError": 0.00029033210683261944
+       },
+       "continued": {
+        "observed": 0.010440776544257917,
+        "conditional": 0.003909888644251942,
+        "independent": 1.641892100425411e-06,
+        "absError": 0.01380476034715592,
+        "independentAbsError": 0.010442135154862623
+       },
+       "supportedStarts": {
+        "observed": 0.020881553088515834,
+        "conditional": 0.006167903068600814,
+        "independent": 0.009250022530364208,
+        "absError": 0.025708264128624456,
+        "independentAbsError": 0.02824476203052963
+       },
+       "supportedHours": {
+        "observed": 0.1879339777966425,
+        "conditional": 0.05565005625789574,
+        "independent": 0.05565005625789574,
+        "absError": 0.23224255036264166,
+        "independentAbsError": 0.23224255036264166
+       }
+      }
+     },
+     "unseenCoast": {
+      "cells": 320,
+      "coverage": 0.7249864855104375,
+      "withoutMass": 239,
+      "observedWithoutMass": 4,
+      "supportedButSilent": 77,
+      "metrics": {
+       "hours": {
+        "observed": 0.11799632976159845,
+        "conditional": 0.05850765749843409,
+        "independent": 0.05850765749843409,
+        "absError": 0.17467444039793031,
+        "independentAbsError": 0.17467444039793031
+       },
+       "starts": {
+        "observed": 0.015598345528941062,
+        "conditional": 0.008025249680355579,
+        "independent": 0.009744528520538693,
+        "absError": 0.023376608507253045,
+        "independentAbsError": 0.025038587745389872
+       },
+       "inside": {
+        "observed": 0.015598345528941062,
+        "conditional": 0.007833086689527279,
+        "independent": 0.009504822082071365,
+        "absError": 0.0231900479436826,
+        "independentAbsError": 0.024805887331317826
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0001921629908283003,
+        "independent": 0.00023970643846732732,
+        "absError": 0.0001921629908283003,
+        "independentAbsError": 0.00023970643846732732
+       },
+       "continued": {
+        "observed": 0.004067709431325347,
+        "conditional": 0.001721996877512234,
+        "independent": 2.7180373291213513e-06,
+        "absError": 0.005758544452395811,
+        "independentAbsError": 0.004070415369024419
+       },
+       "supportedStarts": {
+        "observed": 0.014521627505727585,
+        "conditional": 0.004893866979825748,
+        "independent": 0.0058958579977927425,
+        "absError": 0.019184128495987527,
+        "independentAbsError": 0.020131681674916913
+       },
+       "supportedHours": {
+        "observed": 0.10507571348303676,
+        "conditional": 0.03545641228828159,
+        "independent": 0.03545641228828159,
+        "absError": 0.13881347925656498,
+        "independentAbsError": 0.13881347925656498
+       }
+      }
+     },
+     "unseenMixed": {
+      "cells": 873,
+      "coverage": 0.8073360540164826,
+      "withoutMass": 738,
+      "observedWithoutMass": 6,
+      "supportedButSilent": 130,
+      "metrics": {
+       "hours": {
+        "observed": 0.2679508251228824,
+        "conditional": 0.07657901958590657,
+        "independent": 0.07657901958590657,
+        "absError": 0.3252266466449396,
+        "independentAbsError": 0.3252266466449396
+       },
+       "starts": {
+        "observed": 0.02327332604473585,
+        "conditional": 0.008865684492400057,
+        "independent": 0.012745144827201607,
+        "absError": 0.029975218233835952,
+        "independentAbsError": 0.03280892264971629
+       },
+       "inside": {
+        "observed": 0.02327332604473585,
+        "conditional": 0.008601823371940381,
+        "independent": 0.012435915918374623,
+        "absError": 0.029773980201932945,
+        "independentAbsError": 0.03257487103961035
+       },
+       "joins": {
+        "observed": 0.0,
+        "conditional": 0.0002638611204596753,
+        "independent": 0.0003092289088269846,
+        "absError": 0.0002638611204596753,
+        "independentAbsError": 0.0003092289088269846
+       },
+       "continued": {
+        "observed": 0.021385144809077886,
+        "conditional": 0.003887790670442129,
+        "independent": 8.330335640578248e-06,
+        "absError": 0.02438171559723984,
+        "independentAbsError": 0.02139128323717007
+       },
+       "supportedStarts": {
+        "observed": 0.017670380156051747,
+        "conditional": 0.007095753157133662,
+        "independent": 0.010216766908217123,
+        "absError": 0.022678958659096575,
+        "independentAbsError": 0.024794706744172678
+       },
+       "supportedHours": {
+        "observed": 0.207062289092545,
+        "conditional": 0.06148494859258711,
+        "independent": 0.06148494859258711,
+        "absError": 0.24994827910004047,
+        "independentAbsError": 0.24994827910004047
+       }
+      }
+     }
+    }
+   }
+  }
+ ]
+}

@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Загрузить [собранную географию](review/phase2-lab/STRATEGY.md) через `strategy_binding.cjs:load`, сохранить `output.validationReport` и `output.exportResult`. Проверить [адреса и время сводок](review/phase2-lab/PROFILE_PLAN.md) при неизменных порогах и отдельно [условные частоты](review/phase2-lab/WIND_RATE_PLAN.md). Восстановить подтверждённые физические зависимости до проверки пакетов и 2D.
+PH-2 на 1541067307 по [рабочему протоколу](review/phase2-lab/PLAN.md). Извлечь обе причины отказа и измерить реальные источники восстановления. Независимая проверка PH-1 на тех же пакетах. Расширение после T2.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

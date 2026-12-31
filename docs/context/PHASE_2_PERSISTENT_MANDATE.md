@@ -33,3 +33,11 @@ Prepare a fixed release candidate SHA, launch instructions, fresh and control se
 Final status PHASE_2_AUTHOR_ACCEPTED requires explicit author acceptance, resolution of blocking feedback, evidence of all mandatory requirements, and recorded closure of F8/F9 and Foundation Closure. Then stop; no Phase 3, merge or production promotion without separate permission.
 
 This mandate governs subsequent internal milestones; Atlas-4 specification remains binding for its own scope. It does not itself activate an external scheduler or agent.
+
+## 31 декабря 2026 · AUTHOR · Final Engineering Mandate и Execution Addendum §§21–28
+
+Завершается существующий объём Phase 2. Основание d57dacc, продолжение с последней проверенной ревизии. Новая работа привязывается к исходному требованию, доказанному дефекту или критерию готовности. Сохраняются B/B/B/B/B/B, все исторические версии и результаты. Основная версия worldgen-v1-causal-streams, единая кандидатная сборка выбирается отдельно. Продуктовые изменения и изменения достаточности требуют решения автора с доказательствами, вариантами A/B/C, последствиями и рекомендацией.
+
+[Шлюзы G1–G10](review/phase2-lab/GATES.md) и [классификация P0–P3](review/phase2-lab/DEFECTS.md) обязательны. До кандидата устраняются все P0 и P1. Порядок приоритета — штатная интеграция, исходные контракты, сквозная причинность, строгий экспорт и повторный импорт, региональная и локальная выдача, практичность, кандидат. Шлюзы дополняют итоговое сопоставление каждой исходной обязанности с реализацией, доказательством, валидацией, статусом, ограничениями и блокерами. Отдельная лабораторная проба не закрывает шлюз.
+
+Протокол испытаний, остановки, восстановления и границы исследований в [рабочем плане](review/phase2-lab/PLAN.md). Хранить проверенный SHA, незавершённые опыты, следующее действие и независимые задачи в [контрольной точке](review/phase2-lab/CHECKPOINT.md). Техническое прерывание не завершает работу. После испытаний доработки выпускаются новой зафиксированной версией. Не создавать отдельный игровой интерфейс. Не переходить к следующей фазе и не объединять ветки.

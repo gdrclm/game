@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Частота при заданном состоянии](../docs/context/review/phase2-lab/WIND_RATES.md) · `wind_rates.py:threshold_edges,expectation` → `wind_rate_worlds.py:test`. Нет события, нет массы и нет опоры проверять раздельно. WX-1 → [[phase2]].
+
 [Ветер по адресам](../docs/context/review/phase2-lab/WIND_ADDRESSES.md) · `docs/context/review/phase2-lab/wind_addresses.py:groups` → `wind_partition.py:test` → `wind_binding.cjs:load` читает источник из `weather_read.cjs:source`. `wind_record_checks.cjs` проверяет климат, рельеф, моря, водосборы и ложное совпадение по морю. → [[phase2]]
 
 [Пересечения](../docs/context/review/phase2-lab/WIND_TIMING.md) · `docs/context/review/phase2-lab/wind_pulse.py:calculate,metrics` → `wind_series_owner.py:one`. Возврат требует полного прошлого. Редкие начала отличать от нарастания фонового напора.

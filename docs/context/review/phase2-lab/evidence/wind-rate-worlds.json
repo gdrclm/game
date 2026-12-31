@@ -1,0 +1,918 @@
+[
+ {
+  "i": 5,
+  "seed": 2027808484,
+  "W": "312ae18913ff34e0d1711f53633cddf80dfe978fe1924d4ffeb11161b4baa093",
+  "streams": "324548f6bc867fc943335f4d02b1fa257c842e4eec6450c9087f583c19953a9c",
+  "context": "de29b270f01b1377410e716ab01d4ffaacdc36453db98a182d958cbdcf9c959d",
+  "clock": "6dd42cfe6996c2b820a757506659b39d01584a746fc853fd80f607eb3e21a86f",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "origin": "5cb15873d00179df6a4e7df3f79ac49a454117c0a2b536f7cef80821538a098e",
+  "certificate": "2ce16001974353eb7c4a2270e1519d2f876137c913f7e6c2872173ee8444b801",
+  "fields": "e23261d0bb5f27a444ee4c3977458ca32b46fb3b78487c73d7eae37dacd11c63",
+  "coordinates": "6007f54b8aa84bd8207e765f386080d4a23203eb1468e8f00e4a51b868ce289f",
+  "version": "lab-conditional-crossings-1",
+  "result": "7c1edae538fc03e3ac6ea6b0ee4689d56136483cd8e5c61399a5382403058f59",
+  "levels": {
+   "17.2": {
+    "zones": {
+     "water": {
+      "n": 24314,
+      "raw": 91541.0,
+      "expected": 91541.2749858748,
+      "shuffled": 148560.59047929416,
+      "belowMass": 4783,
+      "silent": 6691,
+      "supportedRaw": 33731.0,
+      "supportedExpected": 32040.354974100374,
+      "hours": 904128.0,
+      "expectedHours": 909786.5940770645,
+      "joins": 2114.541193333569,
+      "shuffledJoins": 3636.1041414215792,
+      "supportedPairs": 9223162,
+      "pairs": 34987846
+     },
+     "coast": {
+      "n": 1972,
+      "raw": 4999.0,
+      "expected": 5188.030911870472,
+      "shuffled": 8359.850211218425,
+      "belowMass": 345,
+      "silent": 499,
+      "supportedRaw": 348.0,
+      "supportedExpected": 422.57507512403333,
+      "hours": 50580.0,
+      "expectedHours": 50587.33581970596,
+      "joins": 124.89173470038773,
+      "shuffledJoins": 203.5645589351896,
+      "supportedPairs": 191990,
+      "pairs": 2837708
+     },
+     "land": {
+      "n": 8454,
+      "raw": 2471.0,
+      "expected": 2483.0267184503227,
+      "shuffled": 3663.639674748717,
+      "belowMass": 594,
+      "silent": 5957,
+      "supportedRaw": 297.0,
+      "supportedExpected": 311.1793577185297,
+      "hours": 22692.0,
+      "expectedHours": 22090.948793393978,
+      "joins": 64.12365136341857,
+      "shuffledJoins": 83.64226312784174,
+      "supportedPairs": 2698759,
+      "pairs": 12165306
+     },
+     "polar": {
+      "n": 1908,
+      "raw": 17283.0,
+      "expected": 17966.75344734233,
+      "shuffled": 28948.244862711348,
+      "belowMass": 0,
+      "silent": 176,
+      "supportedRaw": 2245.0,
+      "supportedExpected": 2119.8926003065076,
+      "hours": 167562.0,
+      "expectedHours": 177569.6165456144,
+      "joins": 405.41217113685536,
+      "shuffledJoins": 714.256773459244,
+      "supportedPairs": 312693,
+      "pairs": 2745612
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 3757,
+      "active": 1377,
+      "possible": 3444,
+      "possibleSupported": 895,
+      "silent": 2067,
+      "sum": 94024.30170432512,
+      "field": "4b55c3afe6913329f04ecb8aaf11ee090584bb197b16dcfc54dfcc075f6dc437"
+     },
+     "sea": {
+      "regions": 89,
+      "active": 44,
+      "possible": 60,
+      "possibleSupported": 1,
+      "silent": 16,
+      "sum": 91541.2749858748,
+      "field": "41d1ffe786e70db657480a155c4ab1c5e6888bdb3f3582a239252b45ef046298"
+     },
+     "drainage": {
+      "regions": 2768,
+      "active": 878,
+      "possible": 2581,
+      "possibleSupported": 565,
+      "silent": 1703,
+      "sum": 2483.0267184503227,
+      "field": "a74e2647d3171264e9a0cff856158b164ce6a9cd5e6e2d521f9140977dd93f34"
+     },
+     "rock": {
+      "regions": 192,
+      "active": 96,
+      "possible": 162,
+      "possibleSupported": 30,
+      "silent": 66,
+      "sum": 94024.30170432512,
+      "field": "c00ab1e845527920b22a30e9da292491ca0f3e67da36900552a693b4e27f4aa0"
+     }
+    }
+   },
+   "24.5": {
+    "zones": {
+     "water": {
+      "n": 24314,
+      "raw": 373.0,
+      "expected": 410.42378882935975,
+      "shuffled": 497.55396510466755,
+      "belowMass": 20010,
+      "silent": 3960,
+      "supportedRaw": 3.0,
+      "supportedExpected": 1.7677476938620986,
+      "hours": 2982.0,
+      "expectedHours": 2987.9588433383747,
+      "joins": 9.152304451420754,
+      "shuffledJoins": 12.161414455449105,
+      "supportedPairs": 9223162,
+      "pairs": 34987846
+     },
+     "coast": {
+      "n": 1972,
+      "raw": 23.0,
+      "expected": 41.124419978521985,
+      "shuffled": 53.848194819621085,
+      "belowMass": 1816,
+      "silent": 135,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 216.0,
+      "expectedHours": 323.2977669078117,
+      "joins": 0.9901348499072677,
+      "shuffledJoins": 1.328928219900302,
+      "supportedPairs": 191990,
+      "pairs": 2837708
+     },
+     "land": {
+      "n": 8454,
+      "raw": 28.0,
+      "expected": 43.257402554541564,
+      "shuffled": 64.64635921793122,
+      "belowMass": 6973,
+      "silent": 1453,
+      "supportedRaw": 0.0,
+      "supportedExpected": 1.6128638462729588,
+      "hours": 204.0,
+      "expectedHours": 388.55976274633525,
+      "joins": 1.300902795354224,
+      "shuffledJoins": 1.5131943763716262,
+      "supportedPairs": 2698759,
+      "pairs": 12165306
+     },
+     "polar": {
+      "n": 1908,
+      "raw": 146.0,
+      "expected": 164.67130418733376,
+      "shuffled": 206.71289416412966,
+      "belowMass": 808,
+      "silent": 966,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 1368.0,
+      "expectedHours": 1241.0949179419677,
+      "joins": 3.815953871438301,
+      "shuffledJoins": 5.0950516603507126,
+      "supportedPairs": 312693,
+      "pairs": 2745612
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 3757,
+      "active": 43,
+      "possible": 658,
+      "possibleSupported": 39,
+      "silent": 615,
+      "sum": 453.6811913839013,
+      "field": "86f84043cec528e43fbb0258201009bb90b54f9bd38283c368ed2dc5a600805e"
+     },
+     "sea": {
+      "regions": 89,
+      "active": 1,
+      "possible": 1,
+      "possibleSupported": 1,
+      "silent": 0,
+      "sum": 410.42378882935975,
+      "field": "ee3e1df8eb77e58c203934c22bff148aa9c2964bc4467c1fc24ac15e694cb50c"
+     },
+     "drainage": {
+      "regions": 2768,
+      "active": 15,
+      "possible": 553,
+      "possibleSupported": 31,
+      "silent": 538,
+      "sum": 43.257402554541564,
+      "field": "247cf4e0ced0e92cdf46f8a6ad81f4882c645f0445ee0e39172f2e6156b426e0"
+     },
+     "rock": {
+      "regions": 192,
+      "active": 12,
+      "possible": 26,
+      "possibleSupported": 6,
+      "silent": 14,
+      "sum": 453.6811913839013,
+      "field": "58520b7995299cebad0b0481af1658b067a04e3eb88ce6b77758808243336c00"
+     }
+    }
+   }
+  }
+ },
+ {
+  "i": 6,
+  "seed": 1168653571,
+  "W": "3af18c9774b7ef8ddf0f4c097be131cce37c3392b15f80ca5591657660804b11",
+  "streams": "88bc3b31d1a759c81783ef6fa037271eb4734830ee68063c26ad8af59cac38e2",
+  "context": "b4c1b496b603bbee7ecc85c6587c3338719d07ed908f6220cc58e173294728e2",
+  "clock": "9013b637c44869bfeae7f6e133521603ff77b2fb67536bb56b255c57eaee8808",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "origin": "64bb1c940c18121221f902508f4da02f155a2b6fa94c0d1d5983b0d5715abf97",
+  "certificate": "25f938d0770fcb572b259c9dd7e868361aca38c5fbb9590ac8eb648eb9f087b7",
+  "fields": "44fc81c3b0a992d9c4f84774acc9c9f48369b0874e65f47911288f5f705c1901",
+  "coordinates": "2264463997df669801d19f689033d65ea11dca83d6e355b45258c1a389fd7738",
+  "version": "lab-conditional-crossings-1",
+  "result": "c3d8cedbbd3ba198d62294686a7cac9f05fecf515f9f611195771b75f878b7e5",
+  "levels": {
+   "17.2": {
+    "zones": {
+     "water": {
+      "n": 25582,
+      "raw": 107630.0,
+      "expected": 102958.45445068518,
+      "shuffled": 167076.6086608171,
+      "belowMass": 4550,
+      "silent": 7057,
+      "supportedRaw": 35501.0,
+      "supportedExpected": 34793.11405929126,
+      "hours": 1086030.0,
+      "expectedHours": 1023488.3461915412,
+      "joins": 2367.6845467124617,
+      "shuffledJoins": 4085.44069046886,
+      "supportedPairs": 9890006,
+      "pairs": 36812498
+     },
+     "coast": {
+      "n": 2015,
+      "raw": 4652.0,
+      "expected": 4549.65295669896,
+      "shuffled": 7318.161853903436,
+      "belowMass": 563,
+      "silent": 467,
+      "supportedRaw": 861.0,
+      "supportedExpected": 861.3002836241654,
+      "hours": 46296.0,
+      "expectedHours": 44275.78039485523,
+      "joins": 109.54397966786192,
+      "shuffledJoins": 178.09869541448842,
+      "supportedPairs": 321949,
+      "pairs": 2899585
+     },
+     "land": {
+      "n": 7186,
+      "raw": 2287.0,
+      "expected": 2568.8761418818367,
+      "shuffled": 3938.923633877623,
+      "belowMass": 336,
+      "silent": 5238,
+      "supportedRaw": 370.0,
+      "supportedExpected": 497.61971079624755,
+      "hours": 21234.0,
+      "expectedHours": 23743.58396119062,
+      "joins": 70.55586996396228,
+      "shuffledJoins": 91.91605025562004,
+      "supportedPairs": 3189382,
+      "pairs": 10340654
+     },
+     "polar": {
+      "n": 2130,
+      "raw": 23986.0,
+      "expected": 21604.544950718227,
+      "shuffled": 34910.35114797899,
+      "belowMass": 0,
+      "silent": 175,
+      "supportedRaw": 2051.0,
+      "supportedExpected": 1943.4539722470606,
+      "hours": 242496.0,
+      "expectedHours": 214604.48026525625,
+      "joins": 484.79880353998607,
+      "shuffledJoins": 860.9816590947045,
+      "supportedPairs": 318650,
+      "pairs": 3065070
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 2969,
+      "active": 1068,
+      "possible": 2811,
+      "possibleSupported": 1258,
+      "silent": 1743,
+      "sum": 105527.33059256703,
+      "field": "736531a0eca81dc739d84afe30c8b29d98cb09ea1c8bf96a476adccc5d43bee9"
+     },
+     "sea": {
+      "regions": 8,
+      "active": 1,
+      "possible": 4,
+      "possibleSupported": 1,
+      "silent": 3,
+      "sum": 102958.45445068518,
+      "field": "c352b8a7034592a7293846dbfd68960736cb0537ec352ab361c3ef0e60561989"
+     },
+     "drainage": {
+      "regions": 2402,
+      "active": 736,
+      "possible": 2257,
+      "possibleSupported": 750,
+      "silent": 1521,
+      "sum": 2568.8761418818367,
+      "field": "dacfc0bb68278c4d766ef2916134956d0cbd3935e0b56c0fc727b7d91ffb94a9"
+     },
+     "rock": {
+      "regions": 215,
+      "active": 66,
+      "possible": 190,
+      "possibleSupported": 27,
+      "silent": 124,
+      "sum": 105527.33059256703,
+      "field": "c94cc13f37a1d0ad89c20cd27078eecf9b3c4d1f946d295b1fc068313cbb9d26"
+     }
+    }
+   },
+   "24.5": {
+    "zones": {
+     "water": {
+      "n": 25582,
+      "raw": 542.0,
+      "expected": 441.85451905416073,
+      "shuffled": 528.7160861939614,
+      "belowMass": 20711,
+      "silent": 4402,
+      "supportedRaw": 2.0,
+      "supportedExpected": 1.222226579892271,
+      "hours": 3834.0,
+      "expectedHours": 3175.868607294149,
+      "joins": 9.627108544225525,
+      "shuffledJoins": 12.80234840238033,
+      "supportedPairs": 9890006,
+      "pairs": 36812498
+     },
+     "coast": {
+      "n": 2015,
+      "raw": 24.0,
+      "expected": 30.857901354442657,
+      "shuffled": 40.41692381433903,
+      "belowMass": 1888,
+      "silent": 108,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 198.0,
+      "expectedHours": 242.65052937075154,
+      "joins": 0.7484921270807519,
+      "shuffledJoins": 0.9987061099131442,
+      "supportedPairs": 321949,
+      "pairs": 2899585
+     },
+     "land": {
+      "n": 7186,
+      "raw": 34.0,
+      "expected": 54.74581500603154,
+      "shuffled": 81.65546484983541,
+      "belowMass": 5431,
+      "silent": 1726,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.8797439161488865,
+      "hours": 360.0,
+      "expectedHours": 490.48652910260694,
+      "joins": 1.6953145221366674,
+      "shuffledJoins": 1.9610285952415198,
+      "supportedPairs": 3189382,
+      "pairs": 10340654
+     },
+     "polar": {
+      "n": 2130,
+      "raw": 199.0,
+      "expected": 158.54924800649314,
+      "shuffled": 193.92214484963708,
+      "belowMass": 849,
+      "silent": 1125,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 1374.0,
+      "expectedHours": 1164.5587729057142,
+      "joins": 3.5614847882952794,
+      "shuffledJoins": 4.739409128404956,
+      "supportedPairs": 318650,
+      "pairs": 3065070
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 2969,
+      "active": 40,
+      "possible": 678,
+      "possibleSupported": 50,
+      "silent": 638,
+      "sum": 496.60033406019227,
+      "field": "a61dd2d9bd09fcfa8c52408280a2a411503adebf9c14a567cb071bf111bd023e"
+     },
+     "sea": {
+      "regions": 8,
+      "active": 1,
+      "possible": 1,
+      "possibleSupported": 1,
+      "silent": 0,
+      "sum": 441.85451905416073,
+      "field": "eae277bcf9efff474a7cbe38e30960bfc47360fb4f45de608d44eee60d2b1020"
+     },
+     "drainage": {
+      "regions": 2402,
+      "active": 19,
+      "possible": 601,
+      "possibleSupported": 20,
+      "silent": 582,
+      "sum": 54.74581500603154,
+      "field": "b344ab1c39effcb8034c39fc843b05421c75fb9652572bab38f8f6eb7d801440"
+     },
+     "rock": {
+      "regions": 215,
+      "active": 10,
+      "possible": 25,
+      "possibleSupported": 7,
+      "silent": 15,
+      "sum": 496.60033406019227,
+      "field": "63f1e9fd6be21d5741d3861121ccf39cf0e098399e33d9f67cc7d52bbcdff728"
+     }
+    }
+   }
+  }
+ },
+ {
+  "i": 10,
+  "seed": 1541067307,
+  "W": "16a8bdfc9d8e125c94b72b99bdc6700c3b2429cf97eb28f8e4234282cc0539b3",
+  "streams": "300bd68282ec314b878bd88754936acd1de266c177b237f1cf569b8d096fdc98",
+  "context": "680ab4a74e23b8f930a05489388d4134a866f36bc2931257e7b0d1aefd6e7582",
+  "clock": "27e6058b50e68c507c99e6cd16ce25d69c55c24c5f9e6d06f18fb8511191bd68",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+  "certificate": "d11cadfe32e9ef0b461172cf541ce5aa69d37c72e904e9589837af827b0c4ba3",
+  "fields": "61793582d8ce4c112bed5c9b3b12231ac34e65c4e568fa445200855f30e2db03",
+  "coordinates": "2ad660d846eed5677d7c5276d453d086c14cc9266144f5227ea130ede3d02cec",
+  "version": "lab-conditional-crossings-1",
+  "result": "afd5b35d2d7171ca3d87e770a4914d188e1b5e9d3155b56ed368370303149f62",
+  "levels": {
+   "17.2": {
+    "zones": {
+     "water": {
+      "n": 25019,
+      "raw": 93113.0,
+      "expected": 95205.32131144436,
+      "shuffled": 154300.0498710283,
+      "belowMass": 5197,
+      "silent": 7020,
+      "supportedRaw": 27141.0,
+      "supportedExpected": 27415.950970522812,
+      "hours": 908640.0,
+      "expectedHours": 945060.2721387957,
+      "joins": 2180.809884109342,
+      "shuffledJoins": 3765.441658657971,
+      "supportedPairs": 8674895,
+      "pairs": 36002341
+     },
+     "coast": {
+      "n": 1606,
+      "raw": 4198.0,
+      "expected": 3989.6995440842074,
+      "shuffled": 6417.151110365065,
+      "belowMass": 332,
+      "silent": 398,
+      "supportedRaw": 302.0,
+      "supportedExpected": 271.82091148856546,
+      "hours": 40806.0,
+      "expectedHours": 38827.76526729202,
+      "joins": 96.20187371904726,
+      "shuffledJoins": 156.48761663529106,
+      "supportedPairs": 108719,
+      "pairs": 2311034
+     },
+     "land": {
+      "n": 7749,
+      "raw": 2634.0,
+      "expected": 2463.6479248566848,
+      "shuffled": 3655.028330939929,
+      "belowMass": 506,
+      "silent": 5312,
+      "supportedRaw": 209.0,
+      "supportedExpected": 297.63878207898256,
+      "hours": 26364.0,
+      "expectedHours": 22027.03614642894,
+      "joins": 65.35197317146644,
+      "shuffledJoins": 84.68344430293718,
+      "supportedPairs": 2484099,
+      "pairs": 11150811
+     },
+     "polar": {
+      "n": 1960,
+      "raw": 20651.0,
+      "expected": 20745.95454504115,
+      "shuffled": 33716.00259711147,
+      "belowMass": 0,
+      "silent": 210,
+      "supportedRaw": 1109.0,
+      "supportedExpected": 1364.1512089460116,
+      "hours": 202896.0,
+      "expectedHours": 207364.2667361684,
+      "joins": 468.7633130125127,
+      "shuffledJoins": 832.4233918511018,
+      "supportedPairs": 239919,
+      "pairs": 2820440
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 3035,
+      "active": 1211,
+      "possible": 2807,
+      "possibleSupported": 858,
+      "silent": 1596,
+      "sum": 97668.96923630104,
+      "field": "a615f8291ab85da14b72f926074006e4f7914c3f4994ca72c1d5eb12c39c5577"
+     },
+     "sea": {
+      "regions": 1,
+      "active": 1,
+      "possible": 1,
+      "possibleSupported": 1,
+      "silent": 0,
+      "sum": 95205.32131144435,
+      "field": "1ce1c3389e6192a50e49cd40b85d5b0ad3dc01bb8c71c543a30d816caebe9a24"
+     },
+     "drainage": {
+      "regions": 2391,
+      "active": 831,
+      "possible": 2236,
+      "possibleSupported": 494,
+      "silent": 1405,
+      "sum": 2463.6479248566843,
+      "field": "50a76fbefd878ec01d727e9ba13f48b41ebbb79784857c952cff70ecb6c2674f"
+     },
+     "rock": {
+      "regions": 67,
+      "active": 42,
+      "possible": 66,
+      "possibleSupported": 30,
+      "silent": 24,
+      "sum": 97668.96923630104,
+      "field": "ea310fc28893bd11810cce163df00778f932b0d48f08d7f68e6d47eb44490056"
+     }
+    }
+   },
+   "24.5": {
+    "zones": {
+     "water": {
+      "n": 25019,
+      "raw": 377.0,
+      "expected": 442.7008958469062,
+      "shuffled": 527.5839156117114,
+      "belowMass": 19999,
+      "silent": 4663,
+      "supportedRaw": 0.0,
+      "supportedExpected": 1.3776983985781477,
+      "hours": 2826.0,
+      "expectedHours": 3169.70362468461,
+      "joins": 9.51057935292128,
+      "shuffledJoins": 12.671961818031164,
+      "supportedPairs": 8674895,
+      "pairs": 36002341
+     },
+     "coast": {
+      "n": 1606,
+      "raw": 32.0,
+      "expected": 28.42807402922672,
+      "shuffled": 37.15661643023206,
+      "belowMass": 1486,
+      "silent": 93,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 306.0,
+      "expectedHours": 223.01734115511005,
+      "joins": 0.6951216954912351,
+      "shuffledJoins": 0.9276964639443782,
+      "supportedPairs": 108719,
+      "pairs": 2311034
+     },
+     "land": {
+      "n": 7749,
+      "raw": 114.0,
+      "expected": 48.43958736938657,
+      "shuffled": 72.02782851726342,
+      "belowMass": 5977,
+      "silent": 1677,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0733119930124072,
+      "hours": 1500.0,
+      "expectedHours": 432.6798456238796,
+      "joins": 1.4917550551371546,
+      "shuffledJoins": 1.7254748451571067,
+      "supportedPairs": 2484099,
+      "pairs": 11150811
+     },
+     "polar": {
+      "n": 1960,
+      "raw": 131.0,
+      "expected": 161.6127245790624,
+      "shuffled": 198.14757148107037,
+      "belowMass": 665,
+      "silent": 1171,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 1032.0,
+      "expectedHours": 1189.782616843095,
+      "joins": 3.6614340759930215,
+      "shuffledJoins": 4.867357789246029,
+      "supportedPairs": 239919,
+      "pairs": 2820440
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 3035,
+      "active": 68,
+      "possible": 730,
+      "possibleSupported": 16,
+      "silent": 662,
+      "sum": 491.1404832162927,
+      "field": "4ba7d9e79686a98bf4d90cfb4ec02d7ac4e9716ec2be4da4cc0bb58970196d98"
+     },
+     "sea": {
+      "regions": 1,
+      "active": 1,
+      "possible": 1,
+      "possibleSupported": 1,
+      "silent": 0,
+      "sum": 442.7008958469061,
+      "field": "1699b3c576dc07d65ba01790d92dfdff9bd3790cf4f01026eea780fa7ab1c31f"
+     },
+     "drainage": {
+      "regions": 2391,
+      "active": 43,
+      "possible": 560,
+      "possibleSupported": 3,
+      "silent": 517,
+      "sum": 48.43958736938657,
+      "field": "e72bdf4a5c539df9a2a0561691c262e71cde98edbb1eed53aad3bce2e35644fb"
+     },
+     "rock": {
+      "regions": 67,
+      "active": 12,
+      "possible": 21,
+      "possibleSupported": 5,
+      "silent": 9,
+      "sum": 491.1404832162927,
+      "field": "56bfba5457e3516ede36b7974cfc90d6e8ee0004f6f0a94a278b26d94353cd97"
+     }
+    }
+   }
+  }
+ },
+ {
+  "i": 11,
+  "seed": 2027109451,
+  "W": "e7ca4dbd167ee698c58c81d06b421e8081d1be267fba4d50ea066a866da8f841",
+  "streams": "89e1a21231e00257b0e29e564f52ec5c8edf5a12dfd102b1bc7bfa9c2be0ba93",
+  "context": "dc4a596c6339a3bed09ccc21fc1615752f506873d9a5ed41cfaf2c38d5d7423c",
+  "clock": "fda3580427694526a7a9c398700d8d25a9a99aa4d17fdf957a31cb01edd7c067",
+  "law": "45b98cb0a1c8772f268b240bf817a04012a599d1e9d0f5ee8a6a315385d42a97",
+  "origin": "4fd8ded4eb895d7e3418fc6f6caa99ab8db3e6625ea60b0d4257c69909bf2d08",
+  "certificate": "74a0fe3c8d5e74278e24e49662869b437cb5dfce5d0896c683d0ecd39035427f",
+  "fields": "7aa918000df2dec3f265c4aa6ffb4d46bd0a5ffbf7cd19ffac82f5274c4c32c6",
+  "coordinates": "94f34d69e4fd38fd56d9d9a58602cdfed909785c94b2296da032471c83996168",
+  "version": "lab-conditional-crossings-1",
+  "result": "0155d212692bf2c96d881b7625b3dcd453c91bc1ae8cd778cb82fc45e82afa6e",
+  "levels": {
+   "17.2": {
+    "zones": {
+     "water": {
+      "n": 23811,
+      "raw": 81454.0,
+      "expected": 84040.88893319167,
+      "shuffled": 135719.98231940134,
+      "belowMass": 4689,
+      "silent": 6486,
+      "supportedRaw": 27627.0,
+      "supportedExpected": 28739.805431394252,
+      "hours": 801528.0,
+      "expectedHours": 829560.8350243238,
+      "joins": 1928.623125903815,
+      "shuffledJoins": 3305.0971687487236,
+      "supportedPairs": 9060159,
+      "pairs": 34264029
+     },
+     "coast": {
+      "n": 2066,
+      "raw": 5992.0,
+      "expected": 5841.662860933418,
+      "shuffled": 9371.060175771348,
+      "belowMass": 432,
+      "silent": 444,
+      "supportedRaw": 505.0,
+      "supportedExpected": 508.0642065806511,
+      "hours": 58656.0,
+      "expectedHours": 56715.68948449298,
+      "joins": 140.24248906332048,
+      "shuffledJoins": 229.17765314669055,
+      "supportedPairs": 189731,
+      "pairs": 2972974
+     },
+     "land": {
+      "n": 8957,
+      "raw": 2906.0,
+      "expected": 2875.8393491281267,
+      "shuffled": 4247.690263201776,
+      "belowMass": 697,
+      "silent": 6211,
+      "supportedRaw": 460.0,
+      "supportedExpected": 512.9855239162416,
+      "hours": 26826.0,
+      "expectedHours": 25587.88859738724,
+      "joins": 77.44114130785184,
+      "shuffledJoins": 99.64517407740874,
+      "supportedPairs": 3472706,
+      "pairs": 12889123
+     },
+     "polar": {
+      "n": 1914,
+      "raw": 17950.0,
+      "expected": 18313.404714665798,
+      "shuffled": 29411.241747178647,
+      "belowMass": 0,
+      "silent": 104,
+      "supportedRaw": 632.0,
+      "supportedExpected": 712.6812903200637,
+      "hours": 175680.0,
+      "expectedHours": 180537.05297482447,
+      "joins": 409.1004410121754,
+      "shuffledJoins": 726.0306759448384,
+      "supportedPairs": 239172,
+      "pairs": 2754246
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 3637,
+      "active": 1345,
+      "possible": 3326,
+      "possibleSupported": 1194,
+      "silent": 1981,
+      "sum": 86916.72828231979,
+      "field": "18022a2c1af25cb3faf1c3247249d221d00ca3fc9006c4be991173f46fbb0d91"
+     },
+     "sea": {
+      "regions": 11,
+      "active": 10,
+      "possible": 11,
+      "possibleSupported": 2,
+      "silent": 1,
+      "sum": 84040.88893319167,
+      "field": "26f168d3b1dd5d23566adc9fbd0d2e1ff425d8cbad8f7d499cac50b36e67ae65"
+     },
+     "drainage": {
+      "regions": 2849,
+      "active": 922,
+      "possible": 2639,
+      "possibleSupported": 796,
+      "silent": 1717,
+      "sum": 2875.8393491281267,
+      "field": "b5e9b125b9a7066ceae800ebc06dedb471b4680f7e0e8917125da83827dffc56"
+     },
+     "rock": {
+      "regions": 160,
+      "active": 85,
+      "possible": 160,
+      "possibleSupported": 36,
+      "silent": 75,
+      "sum": 86916.7282823198,
+      "field": "12ebf97d708d6a80deb1117b313f64062b8d9108272a88004ed19788f22ce110"
+     }
+    }
+   },
+   "24.5": {
+    "zones": {
+     "water": {
+      "n": 23811,
+      "raw": 325.0,
+      "expected": 362.1471181816985,
+      "shuffled": 438.861575573099,
+      "belowMass": 20215,
+      "silent": 3305,
+      "supportedRaw": 0.0,
+      "supportedExpected": 2.6684677405253585,
+      "hours": 2316.0,
+      "expectedHours": 2636.336282250646,
+      "joins": 7.9410661624455035,
+      "shuffledJoins": 10.586283076628646,
+      "supportedPairs": 9060159,
+      "pairs": 34264029
+     },
+     "coast": {
+      "n": 2066,
+      "raw": 40.0,
+      "expected": 43.08130152948668,
+      "shuffled": 55.73771543737201,
+      "belowMass": 1874,
+      "silent": 161,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 276.0,
+      "expectedHours": 334.5712972499719,
+      "joins": 1.0426693474857063,
+      "shuffledJoins": 1.3863656354735099,
+      "supportedPairs": 189731,
+      "pairs": 2972974
+     },
+     "land": {
+      "n": 8957,
+      "raw": 81.0,
+      "expected": 57.17875306168335,
+      "shuffled": 84.86668224873299,
+      "belowMass": 6939,
+      "silent": 1952,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.6842452681158007,
+      "hours": 966.0,
+      "expectedHours": 509.58220125907485,
+      "joins": 1.7961155294988225,
+      "shuffledJoins": 2.0689158796777134,
+      "supportedPairs": 3472706,
+      "pairs": 12889123
+     },
+     "polar": {
+      "n": 1914,
+      "raw": 179.0,
+      "expected": 171.32694138229377,
+      "shuffled": 211.2527593377446,
+      "belowMass": 741,
+      "silent": 1024,
+      "supportedRaw": 0.0,
+      "supportedExpected": 0.0,
+      "hours": 1260.0,
+      "expectedHours": 1268.4361766212105,
+      "joins": 3.90433220399115,
+      "shuffledJoins": 5.192231208647909,
+      "supportedPairs": 239172,
+      "pairs": 2754246
+     }
+    },
+    "regions": {
+     "climate": {
+      "regions": 3637,
+      "active": 62,
+      "possible": 856,
+      "possibleSupported": 47,
+      "silent": 794,
+      "sum": 419.32587124338187,
+      "field": "0791ce01ae652eaf28c33523a8f2729a45cb39dcdad00d6fc85433b6e7ad3cbd"
+     },
+     "sea": {
+      "regions": 11,
+      "active": 2,
+      "possible": 4,
+      "possibleSupported": 1,
+      "silent": 2,
+      "sum": 362.14711818169854,
+      "field": "56e7fc66598e45aa623b557e48b6a9063f943be554be4528bdce9b1eb2ac18b3"
+     },
+     "drainage": {
+      "regions": 2849,
+      "active": 40,
+      "possible": 718,
+      "possibleSupported": 14,
+      "silent": 678,
+      "sum": 57.17875306168336,
+      "field": "9b3ab9754b3efd2fb6345f99c9640b2686fd81fa3806eb6c14796a1991ac7fef"
+     },
+     "rock": {
+      "regions": 160,
+      "active": 16,
+      "possible": 73,
+      "possibleSupported": 10,
+      "silent": 57,
+      "sum": 419.32587124338187,
+      "field": "60603d7a9a5cd4eb5aa8ff8751470dd2ce02d957f6e2af21885fa2d36e051bfb"
+     }
+    }
+   }
+  }
+ }
+]

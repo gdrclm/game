@@ -1,6 +1,6 @@
 # phase2
+[Шлюзы](../docs/context/review/phase2-lab/GATES.md) · [Блокеры](../docs/context/review/phase2-lab/DEFECTS.md) · [Восстановление](../docs/context/review/phase2-lab/PLAN.md) → 1541067307.
 [Адресное время](../docs/context/review/phase2-lab/WIND_ADDRESSES.md) · `wind_binding.cjs:load` → [[weather_sources]]. [Погода и строгий вход](../docs/context/review/phase2-lab/WEATHER_RECORDS.md) · `docs/context/review/phase2-lab/weather_read.cjs:source,probes` → `phase2/pressure/index.js:createCatastropheSusceptibilityGenerator`, `phase2/rhythm/index.js:createStormCadenceInterpreter` в `js/worldgen/`. Четыре мира 5, 6, 10, 11. Строгий вход 13 коллекций через [стратегию](../docs/context/review/phase2-lab/STRATEGY.md) и `strategy_binding.cjs:load` → [[transport]]. Зависимость от подстрок надо устранить отдельно. [[weather_sources]] · [Пути и окна](../docs/context/review/phase2-lab/ALL_SHORES.md) [[transport]]
-
 [Вмешательства в морской обмен](../docs/context/review/phase2-lab/MARINE_COLUMN.md) · `marine_environment.py:advance` → `marine_seal.py:authenticate` → `marine_receipt.cjs:assess` → `marine_contrast.py:cross`. Сопоставлять общие адреса и синхронные интервалы. Эффекты на владельцах ещё не означают строгий экспорт. [[weather_sources]]
 
 [Островные измерения](../docs/context/review/phase2-lab/ISLAND_GUARD.md) · `js/worldgen/phase2/intake/index.js:validateIslands` → `js/worldgen/macro/regional-island-environment.js:validateIslandEvidence`. Первичная карта нужна для проверки места высадки. Тест `island_guard.cjs`.
