@@ -1,0 +1,26 @@
+{
+ "version": "lab-phase2-exposed-1",
+ "unit": 8,
+ "hits": {
+  "phase1": 64,
+  "profileMask": 1262,
+  "streams": 750,
+  "water": 367,
+  "record": 2768,
+  "pressure": 14208765,
+  "rhythm": 14209223,
+  "validator": 59156403,
+  "summary": 50036801,
+  "provenance": 14208640
+ },
+ "seed": 1541067307,
+ "phase0": "9fd426da799984a9d14a2bc5ca85c1d08f3dad3c98f5393557375e3455f9b3fb",
+ "streams": "8234b2715d7876d6f87ec47e19250adb9864a1ec2acfd20a3b0b5f8e4434bd31",
+ "geometry": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883",
+ "binding": "271ef37aebafdccae3e817160f8ffd1af11f7b395701f5d36ff05acda58a5f10",
+ "checks": 37,
+ "bytes": 59156434,
+ "wire": "2448bc9e8b0983a2643abde540f945fd335e372eac3b461100850659a9f1f736",
+ "bundle": "f50c8aa5138a5a942f6fa7812b89a65ecfe401ca78f951fcb52ef84e1c44b555",
+ "export": "9bd0544a01d6934c8e6a46ac90727fe7980f2108380bd15b287306cc85eed312"
+}

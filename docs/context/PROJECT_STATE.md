@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[PH-1](review/phase2-lab/PROFILE_LOCAL.md) проверен на 5650 парах адресов 1541067307. Сквозная интеграция продолжается. [Последний T2](review/phase2-lab/RECOVERY_FIRST.md) — 36/37, экспорт отклонён.
+[Первый положительный экспорт и повтор](review/phase2-lab/REENTRY.md) — 1541067307 от сохранённой физики. У 2027808484 PH-4 воспроизведён. Ведётся проверка остальных контролей. [G1–G10](review/phase2-lab/GATES.md) открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

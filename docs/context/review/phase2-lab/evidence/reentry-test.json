@@ -1,0 +1,118 @@
+{
+ "toy": {
+  "reference": {
+   "localSupport": 0.4375,
+   "persistentSupport": 0.625,
+   "repeatedSupport": 0.34375,
+   "returnTerm": 0.125
+  },
+  "extraWet": {
+   "localSupport": 0.21875,
+   "persistentSupport": 0.3125,
+   "repeatedSupport": 0.171875,
+   "returnTerm": 0.0625
+  },
+  "half": {
+   "localSupport": 0.21875,
+   "persistentSupport": 0.3125,
+   "repeatedSupport": 0.171875,
+   "returnTerm": 0.0625
+  },
+  "none": {
+   "localSupport": 0,
+   "persistentSupport": 0,
+   "repeatedSupport": 0,
+   "returnTerm": 0
+  },
+  "invalid": 6
+ },
+ "real": {
+  "i": 10,
+  "seed": 1541067307,
+  "packet": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883",
+  "pressure": "52883cbcd49d2b9fd582c529404092bf0e97857e9e8759b131d2510a2c189927",
+  "before": "f77502ffff08427c450c9d6e1a4e97e631fda233c08cb31eb44a94fe58058f15",
+  "after": "0625a95c5e5a720531450cf9d5a7261e8d99e6abe79b9685052a454e3eb9848f",
+  "land": 7749,
+  "restricted": 32,
+  "unchanged": 24,
+  "wetTicks": 2854788,
+  "yearEquivalent": 1083,
+  "reentryBefore": 1414.3891500000002,
+  "reentryAfter": 1217.664598,
+  "loss": 196.72538199999997,
+  "stats": {
+   "land": 7749,
+   "records": 67,
+   "terrestrial": 56,
+   "access": 56,
+   "refuge": 56,
+   "supportWindow": 0.7866250567815202,
+   "accessibleTerrain": 0.9959124067621626,
+   "mobilityReentrySupport": 0.8880892899728997,
+   "runoffSupport": 0.007977210865918183,
+   "reliableRunoffSupport": 0.010805289972899727,
+   "recoveryCapacity": 0.25014906310491686,
+   "stabilizationDrag": 0.07546940237449992,
+   "scarcityDrag": 0.23275701819589625,
+   "ordinary": 0.10941359012212078,
+   "seasonal": 0.06708269286721379,
+   "repeated": 0.005853782423538521,
+   "reentry": 0.15713828855336173,
+   "persistence": 0.12916741808629337
+  },
+  "previous": {
+   "pressureStats": {
+    "count": 7,
+    "mean": 0.1712962857142857,
+    "min": 0.032024,
+    "max": 0.462981,
+    "spread": 0.430957,
+    "uniqueRoundedCount": 7
+   },
+   "resolvedRecoveryMean": 0.263471,
+   "tensionReliefDelta": -0.0921747142857143,
+   "overlyPunishing": false,
+   "overlySoft": true,
+   "limits": {
+    "highPressure": 0.55,
+    "minimumRecovery": 0.18,
+    "maximumSurplus": 0.08
+   },
+   "directRecovery": true
+  },
+  "next": {
+   "pressureStats": {
+    "count": 7,
+    "mean": 0.1712962857142857,
+    "min": 0.032024,
+    "max": 0.462981,
+    "spread": 0.430957,
+    "uniqueRoundedCount": 7
+   },
+   "resolvedRecoveryMean": 0.233495,
+   "tensionReliefDelta": -0.0621987142857143,
+   "overlyPunishing": false,
+   "overlySoft": false,
+   "limits": {
+    "highPressure": 0.55,
+    "minimumRecovery": 0.18,
+    "maximumSurplus": 0.08
+   },
+   "directRecovery": true
+  },
+  "signals": {
+   "signalFloor": 0.18,
+   "minimumCount": 3,
+   "presentCount": 4,
+   "summariesPresent": true,
+   "reliefSignals": {
+    "recoveryProfile": 0.233495,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.328476,
+    "reliefPersistence": 0.235225,
+    "environmentalForgiveness": 0.143679
+   }
+  }
+ }
+}
