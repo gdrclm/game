@@ -1,6 +1,6 @@
 # transport
 
-[Окна в сводках](../docs/context/review/phase2-lab/REENTRY.md) · `joined_axes.cjs:navigation` — сравнение прямого пути и альтернатив.
+[Окна в сводках](../docs/context/review/phase2-lab/REENTRY.md) · `joined_axes.cjs:navigation` — сравнение прямого пути и альтернатив.. [Точное время](../docs/context/review/phase2-lab/NAVIGATION.md) · `navigation_clock.cjs:observed` → `navigation_owner.cjs:prepare`.
 [Прямые связи](../docs/context/review/phase2-lab/STRATEGY.md) · `docs/context/review/phase2-lab/strategy_binding.cjs:load(out,i)` → `g`, `proof` и `x.p`. Носители и цены в `strategy_context.cjs`, связи в `strategy_links.cjs`, отбор через `strategy_owner.cjs:run`, вмешательства в `strategy_checks.cjs`. 13 коллекций → [[phase2]].
 
 [Граница материка](../docs/context/review/phase2-lab/MAINLAND_SUPPORT.md) · `docs/context/review/phase2-lab/strategy_support.cjs:load(out,i)` возвращает все сухие секторы в `continental` и исходные зоны `islandSource`. `axis_endpoints.cjs:boundary` различает преграды и море, `edge_binding.cjs:project` перепроверяет выбор и пересчитывает зависимые записи. `archivedCores` только для воспроизведения старого опыта. → [[phase2]]

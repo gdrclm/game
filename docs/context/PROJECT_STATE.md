@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[T2–T3](review/phase2-lab/REENTRY.md) завершены на текущих владельцах. Строгий экспорт у 1541067307, три отказа PH-4. Обнаружен NAV-1. [Статус](review/phase2-lab/GATES.md).
+[NAV-1](review/phase2-lab/NAVIGATION.md) — восстановлены данные 46 прерывающихся путей, T2 37/37. Домен давления не изменился. Три [отказа PH-4](review/phase2-lab/REENTRY.md) требуют проверки источников.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

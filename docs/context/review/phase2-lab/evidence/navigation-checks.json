@@ -1,0 +1,3528 @@
+{
+ "toy": {
+  "compared": 204800,
+  "clear": {
+   "navigationWindowReliability": 0.5,
+   "blockedIntervalFrequency": 0.5,
+   "safeRouteIntervalStrength": 0.5
+  },
+  "hit": {
+   "navigationWindowReliability": 0.375,
+   "blockedIntervalFrequency": 0.5,
+   "safeRouteIntervalStrength": 0.25
+  },
+  "split": {
+   "navigationWindowReliability": 0.5,
+   "blockedIntervalFrequency": 0.5,
+   "safeRouteIntervalStrength": 0.25
+  },
+  "outside": {
+   "navigationWindowReliability": 0.5,
+   "blockedIntervalFrequency": 0.5,
+   "safeRouteIntervalStrength": 0.5
+  },
+  "negative": 6
+ },
+ "worlds": [
+  {
+   "seed": 1541067307,
+   "i": 10,
+   "mask": "ee415e53a54e67f02c8c52527e6b13fda8afe44fcb0d93a24133ff76871316a0",
+   "ticks": 2636,
+   "slots": 1440,
+   "negative": 5,
+   "input": "183498910ba6a9980a016a8c66403dfb369a8683fb6b27f1e09d32f5124c0767",
+   "hash": "2f942e9b43dae24144c37a60f013afb998ef886a985635f27508f681ba06b0fd",
+   "n": 45,
+   "closed": 11,
+   "exposed": 28,
+   "fields": {
+    "navigationWindowReliability": 0.86399,
+    "blockedIntervalFrequency": 0.119735,
+    "safeRouteIntervalStrength": 0.61483
+   },
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 38881,
+     "storm": 0,
+     "longest": 78421,
+     "old": {
+      "navigationWindowReliability": 0.772914,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.860953
+     },
+     "updated": {
+      "navigationWindowReliability": 0.448785,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.082639
+     }
+    },
+    {
+     "id": "macro_route_002",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 23724,
+     "storm": 0,
+     "longest": 380243,
+     "old": {
+      "navigationWindowReliability": 0.889147,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.97849
+     },
+     "updated": {
+      "navigationWindowReliability": 0.975,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.400694
+     }
+    },
+    {
+     "id": "macro_route_003",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 63676,
+     "storm": 0,
+     "longest": 83034,
+     "old": {
+      "navigationWindowReliability": 0.790396,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.884455
+     },
+     "updated": {
+      "navigationWindowReliability": 0.422656,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.0875
+     }
+    },
+    {
+     "id": "macro_route_004",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.877965,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.974594
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_005",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 2636,
+     "storm": 0,
+     "longest": 774984,
+     "old": {
+      "navigationWindowReliability": 0.768834,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.870545
+     },
+     "updated": {
+      "navigationWindowReliability": 0.997222,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.816667
+     }
+    },
+    {
+     "id": "macro_route_006",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 19770,
+     "storm": 0,
+     "longest": 316320,
+     "old": {
+      "navigationWindowReliability": 0.881516,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.975732
+     },
+     "updated": {
+      "navigationWindowReliability": 0.979167,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.333333
+     }
+    },
+    {
+     "id": "macro_route_007",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.871909,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.953161
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_008",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 1318,
+     "storm": 0,
+     "longest": 539721,
+     "old": {
+      "navigationWindowReliability": 0.864145,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.949147
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.56875
+     }
+    },
+    {
+     "id": "macro_route_009",
+     "direct": 1313,
+     "network": 2636,
+     "closed": true,
+     "gale": 85011,
+     "storm": 0,
+     "longest": 155524,
+     "old": {
+      "navigationWindowReliability": 0.770496,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.858488
+     },
+     "updated": {
+      "navigationWindowReliability": 0.40852,
+      "blockedIntervalFrequency": 0.501897,
+      "safeRouteIntervalStrength": 0.163889
+     }
+    },
+    {
+     "id": "macro_route_010",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 38222,
+     "storm": 0,
+     "longest": 124551,
+     "old": {
+      "navigationWindowReliability": 0.775688,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.862421
+     },
+     "updated": {
+      "navigationWindowReliability": 0.449479,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.13125
+     }
+    },
+    {
+     "id": "macro_route_011",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 3954,
+     "storm": 0,
+     "longest": 504135,
+     "old": {
+      "navigationWindowReliability": 0.865301,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948848
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995833,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.53125
+     }
+    },
+    {
+     "id": "macro_route_012",
+     "direct": 1387,
+     "network": 2636,
+     "closed": true,
+     "gale": 34268,
+     "storm": 0,
+     "longest": 240535,
+     "old": {
+      "navigationWindowReliability": 0.771476,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.860527
+     },
+     "updated": {
+      "navigationWindowReliability": 0.490065,
+      "blockedIntervalFrequency": 0.473824,
+      "safeRouteIntervalStrength": 0.253472
+     }
+    },
+    {
+     "id": "macro_route_013",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 28996,
+     "storm": 0,
+     "longest": 85670,
+     "old": {
+      "navigationWindowReliability": 0.767758,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.855587
+     },
+     "updated": {
+      "navigationWindowReliability": 0.459202,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.090278
+     }
+    },
+    {
+     "id": "macro_route_014",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 29655,
+     "storm": 0,
+     "longest": 383538,
+     "old": {
+      "navigationWindowReliability": 0.760524,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.768284
+     },
+     "updated": {
+      "navigationWindowReliability": 0.96875,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.404167
+     }
+    },
+    {
+     "id": "macro_route_015",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 27678,
+     "storm": 0,
+     "longest": 65900,
+     "old": {
+      "navigationWindowReliability": 0.765884,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.853776
+     },
+     "updated": {
+      "navigationWindowReliability": 0.460591,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.069444
+     }
+    },
+    {
+     "id": "macro_route_016",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 16475,
+     "storm": 0,
+     "longest": 320274,
+     "old": {
+      "navigationWindowReliability": 0.878709,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.970171
+     },
+     "updated": {
+      "navigationWindowReliability": 0.982639,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.3375
+     }
+    },
+    {
+     "id": "macro_route_017",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 6590,
+     "storm": 0,
+     "longest": 742034,
+     "old": {
+      "navigationWindowReliability": 0.86719,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.946988
+     },
+     "updated": {
+      "navigationWindowReliability": 0.993056,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.781944
+     }
+    },
+    {
+     "id": "macro_route_018",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.890407,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.977843
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_019",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.753785,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.856094
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_020",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 52061,
+     "storm": 0,
+     "longest": 106758,
+     "old": {
+      "navigationWindowReliability": 0.768744,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.858635
+     },
+     "updated": {
+      "navigationWindowReliability": 0.434896,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.1125
+     }
+    },
+    {
+     "id": "macro_route_021",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.751661,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.85326
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_022",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 9885,
+     "storm": 0,
+     "longest": 328182,
+     "old": {
+      "navigationWindowReliability": 0.86633,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.950387
+     },
+     "updated": {
+      "navigationWindowReliability": 0.989583,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.345833
+     }
+    },
+    {
+     "id": "macro_route_023",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.869918,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.949863
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_024",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 4613,
+     "storm": 0,
+     "longest": 775643,
+     "old": {
+      "navigationWindowReliability": 0.870871,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.951418
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995139,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.817361
+     }
+    },
+    {
+     "id": "macro_route_025",
+     "direct": 1291,
+     "network": 2636,
+     "closed": true,
+     "gale": 35586,
+     "storm": 659,
+     "longest": 91601,
+     "old": {
+      "navigationWindowReliability": 0.785933,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.882758
+     },
+     "updated": {
+      "navigationWindowReliability": 0.452257,
+      "blockedIntervalFrequency": 0.510243,
+      "safeRouteIntervalStrength": 0.096528
+     }
+    },
+    {
+     "id": "macro_route_026",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 1318,
+     "storm": 0,
+     "longest": 558832,
+     "old": {
+      "navigationWindowReliability": 0.858574,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943771
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.588889
+     }
+    },
+    {
+     "id": "macro_route_027",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.866062,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.950101
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_028",
+     "direct": 1413,
+     "network": 2636,
+     "closed": true,
+     "gale": 98850,
+     "storm": 1977,
+     "longest": 59969,
+     "old": {
+      "navigationWindowReliability": 0.795712,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.88971
+     },
+     "updated": {
+      "navigationWindowReliability": 0.431873,
+      "blockedIntervalFrequency": 0.463961,
+      "safeRouteIntervalStrength": 0.063194
+     }
+    },
+    {
+     "id": "macro_route_029",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.884385,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.97361
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_030",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.765348,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.864534
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_031",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 1318,
+     "storm": 0,
+     "longest": 558832,
+     "old": {
+      "navigationWindowReliability": 0.860999,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943086
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.588889
+     }
+    },
+    {
+     "id": "macro_route_032",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.883941,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.972269
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_033",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.875893,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.968998
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_034",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.727825,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.832029
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_035",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.876464,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.9695
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_036",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 1318,
+     "storm": 0,
+     "longest": 558832,
+     "old": {
+      "navigationWindowReliability": 0.858585,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.942204
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.588889
+     }
+    },
+    {
+     "id": "macro_route_037",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 2636,
+     "storm": 0,
+     "longest": 678770,
+     "old": {
+      "navigationWindowReliability": 0.876338,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.969458
+     },
+     "updated": {
+      "navigationWindowReliability": 0.997222,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.715278
+     }
+    },
+    {
+     "id": "macro_route_038",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 1318,
+     "storm": 0,
+     "longest": 558832,
+     "old": {
+      "navigationWindowReliability": 0.652528,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.674722
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.588889
+     }
+    },
+    {
+     "id": "macro_route_039",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 3295,
+     "storm": 0,
+     "longest": 571353,
+     "old": {
+      "navigationWindowReliability": 0.881837,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.972549
+     },
+     "updated": {
+      "navigationWindowReliability": 0.996528,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.602083
+     }
+    },
+    {
+     "id": "macro_route_040",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 16475,
+     "storm": 0,
+     "longest": 242512,
+     "old": {
+      "navigationWindowReliability": 0.854645,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943175
+     },
+     "updated": {
+      "navigationWindowReliability": 0.982639,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.255556
+     }
+    },
+    {
+     "id": "macro_route_041",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.710818,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.814602
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_042",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.884969,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.974234
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_043",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.861373,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.94595
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_044",
+     "direct": 1643,
+     "network": 2636,
+     "closed": true,
+     "gale": 45471,
+     "storm": 0,
+     "longest": 237899,
+     "old": {
+      "navigationWindowReliability": 0.756164,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.818522
+     },
+     "updated": {
+      "navigationWindowReliability": 0.575376,
+      "blockedIntervalFrequency": 0.376707,
+      "safeRouteIntervalStrength": 0.250694
+     }
+    },
+    {
+     "id": "macro_route_045",
+     "direct": 2636,
+     "network": 2636,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 948960,
+     "old": {
+      "navigationWindowReliability": 0.875621,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.96963
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    }
+   ]
+  },
+  {
+   "seed": 2027808484,
+   "i": 5,
+   "mask": "f2be5eef49feeb879cc65f34b1b55fba391ef853647a4f828971483dd316102d",
+   "ticks": 2684,
+   "slots": 1440,
+   "negative": 5,
+   "input": "006ae52df18780768c91209db2839d89b109fe1a3ea45892a76b4d5531093b31",
+   "hash": "8e14d903547ba96f7fcf60e31d2114cada38aa31098e391a8647c81d1d5a3f5c",
+   "n": 45,
+   "closed": 18,
+   "exposed": 36,
+   "fields": {
+    "navigationWindowReliability": 0.790365,
+    "blockedIntervalFrequency": 0.188607,
+    "safeRouteIntervalStrength": 0.440325
+   },
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "direct": 1469,
+     "network": 1577,
+     "closed": true,
+     "gale": 22143,
+     "storm": 0,
+     "longest": 217404,
+     "old": {
+      "navigationWindowReliability": 0.806122,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.896985
+     },
+     "updated": {
+      "navigationWindowReliability": 0.524401,
+      "blockedIntervalFrequency": 0.452683,
+      "safeRouteIntervalStrength": 0.225
+     }
+    },
+    {
+     "id": "macro_route_002",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.886291,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.978828
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_003",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 10736,
+     "storm": 0,
+     "longest": 293227,
+     "old": {
+      "navigationWindowReliability": 0.890072,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.97823
+     },
+     "updated": {
+      "navigationWindowReliability": 0.988889,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.303472
+     }
+    },
+    {
+     "id": "macro_route_004",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 12078,
+     "storm": 0,
+     "longest": 293227,
+     "old": {
+      "navigationWindowReliability": 0.888925,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.976577
+     },
+     "updated": {
+      "navigationWindowReliability": 0.9875,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.303472
+     }
+    },
+    {
+     "id": "macro_route_005",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.868326,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.951832
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_006",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 5368,
+     "storm": 0,
+     "longest": 520696,
+     "old": {
+      "navigationWindowReliability": 0.886667,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.974248
+     },
+     "updated": {
+      "navigationWindowReliability": 0.994444,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.538889
+     }
+    },
+    {
+     "id": "macro_route_007",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.889505,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.976127
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_008",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.87003,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.950968
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_009",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 4697,
+     "storm": 0,
+     "longest": 283162,
+     "old": {
+      "navigationWindowReliability": 0.88591,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.975509
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995139,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.293056
+     }
+    },
+    {
+     "id": "macro_route_010",
+     "direct": 1315,
+     "network": 1577,
+     "closed": true,
+     "gale": 9902,
+     "storm": 0,
+     "longest": 221430,
+     "old": {
+      "navigationWindowReliability": 0.78859,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.881041
+     },
+     "updated": {
+      "navigationWindowReliability": 0.479692,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.229167
+     }
+    },
+    {
+     "id": "macro_route_011",
+     "direct": 1577,
+     "network": 1577,
+     "closed": true,
+     "gale": 2684,
+     "storm": 0,
+     "longest": 307345,
+     "old": {
+      "navigationWindowReliability": 0.769453,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.866616
+     },
+     "updated": {
+      "navigationWindowReliability": 0.584778,
+      "blockedIntervalFrequency": 0.412444,
+      "safeRouteIntervalStrength": 0.318083
+     }
+    },
+    {
+     "id": "macro_route_012",
+     "direct": 1575,
+     "network": 1577,
+     "closed": true,
+     "gale": 11407,
+     "storm": 0,
+     "longest": 329461,
+     "old": {
+      "navigationWindowReliability": 0.803184,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.895014
+     },
+     "updated": {
+      "navigationWindowReliability": 0.575005,
+      "blockedIntervalFrequency": 0.413189,
+      "safeRouteIntervalStrength": 0.340972
+     }
+    },
+    {
+     "id": "macro_route_013",
+     "direct": 1315,
+     "network": 1577,
+     "closed": true,
+     "gale": 51667,
+     "storm": 0,
+     "longest": 118767,
+     "old": {
+      "navigationWindowReliability": 0.758785,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.850086
+     },
+     "updated": {
+      "navigationWindowReliability": 0.436468,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.122917
+     }
+    },
+    {
+     "id": "macro_route_014",
+     "direct": 1575,
+     "network": 1577,
+     "closed": true,
+     "gale": 14762,
+     "storm": 0,
+     "longest": 317383,
+     "old": {
+      "navigationWindowReliability": 0.779239,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.865976
+     },
+     "updated": {
+      "navigationWindowReliability": 0.571533,
+      "blockedIntervalFrequency": 0.413189,
+      "safeRouteIntervalStrength": 0.328472
+     }
+    },
+    {
+     "id": "macro_route_015",
+     "direct": 1315,
+     "network": 1577,
+     "closed": true,
+     "gale": 74318,
+     "storm": 0,
+     "longest": 53009,
+     "old": {
+      "navigationWindowReliability": 0.675578,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.79046
+     },
+     "updated": {
+      "navigationWindowReliability": 0.413026,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.054861
+     }
+    },
+    {
+     "id": "macro_route_016",
+     "direct": 1575,
+     "network": 1577,
+     "closed": true,
+     "gale": 18788,
+     "storm": 0,
+     "longest": 207339,
+     "old": {
+      "navigationWindowReliability": 0.799934,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.89377
+     },
+     "updated": {
+      "navigationWindowReliability": 0.567366,
+      "blockedIntervalFrequency": 0.413189,
+      "safeRouteIntervalStrength": 0.214583
+     }
+    },
+    {
+     "id": "macro_route_017",
+     "direct": 1315,
+     "network": 1577,
+     "closed": true,
+     "gale": 36071,
+     "storm": 0,
+     "longest": 155001,
+     "old": {
+      "navigationWindowReliability": 0.782622,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.87629
+     },
+     "updated": {
+      "navigationWindowReliability": 0.452609,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.160417
+     }
+    },
+    {
+     "id": "macro_route_018",
+     "direct": 1315,
+     "network": 2684,
+     "closed": true,
+     "gale": 52175,
+     "storm": 0,
+     "longest": 106018,
+     "old": {
+      "navigationWindowReliability": 0.7877,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.881427
+     },
+     "updated": {
+      "navigationWindowReliability": 0.435942,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.109722
+     }
+    },
+    {
+     "id": "macro_route_019",
+     "direct": 1315,
+     "network": 2684,
+     "closed": true,
+     "gale": 86233,
+     "storm": 0,
+     "longest": 76494,
+     "old": {
+      "navigationWindowReliability": 0.732406,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.84758
+     },
+     "updated": {
+      "navigationWindowReliability": 0.400694,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.079167
+     }
+    },
+    {
+     "id": "macro_route_020",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.877714,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.971571
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_021",
+     "direct": 1477,
+     "network": 2684,
+     "closed": true,
+     "gale": 36234,
+     "storm": 0,
+     "longest": 203313,
+     "old": {
+      "navigationWindowReliability": 0.776546,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.863225
+     },
+     "updated": {
+      "navigationWindowReliability": 0.512798,
+      "blockedIntervalFrequency": 0.449702,
+      "safeRouteIntervalStrength": 0.210417
+     }
+    },
+    {
+     "id": "macro_route_022",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.750533,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.842542
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_023",
+     "direct": 1477,
+     "network": 2684,
+     "closed": true,
+     "gale": 36905,
+     "storm": 0,
+     "longest": 177144,
+     "old": {
+      "navigationWindowReliability": 0.777831,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.866451
+     },
+     "updated": {
+      "navigationWindowReliability": 0.512104,
+      "blockedIntervalFrequency": 0.449702,
+      "safeRouteIntervalStrength": 0.183333
+     }
+    },
+    {
+     "id": "macro_route_024",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 65758,
+     "storm": 0,
+     "longest": 246257,
+     "old": {
+      "navigationWindowReliability": 0.882839,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.972855
+     },
+     "updated": {
+      "navigationWindowReliability": 0.931944,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.254861
+     }
+    },
+    {
+     "id": "macro_route_025",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.862837,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.94332
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_026",
+     "direct": 1315,
+     "network": 2684,
+     "closed": true,
+     "gale": 57543,
+     "storm": 0,
+     "longest": 56364,
+     "old": {
+      "navigationWindowReliability": 0.760846,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.868478
+     },
+     "updated": {
+      "navigationWindowReliability": 0.430387,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.058333
+     }
+    },
+    {
+     "id": "macro_route_027",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 9394,
+     "storm": 0,
+     "longest": 318054,
+     "old": {
+      "navigationWindowReliability": 0.858278,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.940053
+     },
+     "updated": {
+      "navigationWindowReliability": 0.990278,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.329167
+     }
+    },
+    {
+     "id": "macro_route_028",
+     "direct": 1315,
+     "network": 2684,
+     "closed": true,
+     "gale": 57543,
+     "storm": 0,
+     "longest": 56364,
+     "old": {
+      "navigationWindowReliability": 0.675064,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.790241
+     },
+     "updated": {
+      "navigationWindowReliability": 0.430387,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.058333
+     }
+    },
+    {
+     "id": "macro_route_029",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 2684,
+     "storm": 0,
+     "longest": 507947,
+     "old": {
+      "navigationWindowReliability": 0.87828,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.968498
+     },
+     "updated": {
+      "navigationWindowReliability": 0.997222,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.525694
+     }
+    },
+    {
+     "id": "macro_route_030",
+     "direct": 1519,
+     "network": 2684,
+     "closed": true,
+     "gale": 16775,
+     "storm": 0,
+     "longest": 221430,
+     "old": {
+      "navigationWindowReliability": 0.776745,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.864812
+     },
+     "updated": {
+      "navigationWindowReliability": 0.548585,
+      "blockedIntervalFrequency": 0.434054,
+      "safeRouteIntervalStrength": 0.229167
+     }
+    },
+    {
+     "id": "macro_route_031",
+     "direct": 1453,
+     "network": 2684,
+     "closed": true,
+     "gale": 65087,
+     "storm": 0,
+     "longest": 69784,
+     "old": {
+      "navigationWindowReliability": 0.76869,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.877854
+     },
+     "updated": {
+      "navigationWindowReliability": 0.473995,
+      "blockedIntervalFrequency": 0.458644,
+      "safeRouteIntervalStrength": 0.072222
+     }
+    },
+    {
+     "id": "macro_route_032",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 12749,
+     "storm": 0,
+     "longest": 318054,
+     "old": {
+      "navigationWindowReliability": 0.856283,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.938896
+     },
+     "updated": {
+      "navigationWindowReliability": 0.986806,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.329167
+     }
+    },
+    {
+     "id": "macro_route_033",
+     "direct": 1315,
+     "network": 2684,
+     "closed": true,
+     "gale": 88917,
+     "storm": 0,
+     "longest": 53009,
+     "old": {
+      "navigationWindowReliability": 0.697349,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.813947
+     },
+     "updated": {
+      "navigationWindowReliability": 0.397917,
+      "blockedIntervalFrequency": 0.51006,
+      "safeRouteIntervalStrength": 0.054861
+     }
+    },
+    {
+     "id": "macro_route_034",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 10065,
+     "storm": 0,
+     "longest": 233508,
+     "old": {
+      "navigationWindowReliability": 0.876282,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.966949
+     },
+     "updated": {
+      "navigationWindowReliability": 0.989583,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.241667
+     }
+    },
+    {
+     "id": "macro_route_035",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 20130,
+     "storm": 0,
+     "longest": 318054,
+     "old": {
+      "navigationWindowReliability": 0.855268,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.940824
+     },
+     "updated": {
+      "navigationWindowReliability": 0.979167,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.329167
+     }
+    },
+    {
+     "id": "macro_route_036",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 4026,
+     "storm": 0,
+     "longest": 254980,
+     "old": {
+      "navigationWindowReliability": 0.848772,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.93653
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995833,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.263889
+     }
+    },
+    {
+     "id": "macro_route_037",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.862221,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.939714
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_038",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 1342,
+     "storm": 0,
+     "longest": 583770,
+     "old": {
+      "navigationWindowReliability": 0.763827,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.782821
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.604167
+     }
+    },
+    {
+     "id": "macro_route_039",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 3355,
+     "storm": 0,
+     "longest": 254980,
+     "old": {
+      "navigationWindowReliability": 0.870053,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.96255
+     },
+     "updated": {
+      "navigationWindowReliability": 0.996528,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.263889
+     }
+    },
+    {
+     "id": "macro_route_040",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 3355,
+     "storm": 0,
+     "longest": 675026,
+     "old": {
+      "navigationWindowReliability": 0.854766,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.941461
+     },
+     "updated": {
+      "navigationWindowReliability": 0.996528,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.698611
+     }
+    },
+    {
+     "id": "macro_route_041",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 1342,
+     "storm": 0,
+     "longest": 656238,
+     "old": {
+      "navigationWindowReliability": 0.862874,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944886
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.679167
+     }
+    },
+    {
+     "id": "macro_route_042",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 2684,
+     "storm": 0,
+     "longest": 546865,
+     "old": {
+      "navigationWindowReliability": 0.861815,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944679
+     },
+     "updated": {
+      "navigationWindowReliability": 0.997222,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.565972
+     }
+    },
+    {
+     "id": "macro_route_043",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 966240,
+     "old": {
+      "navigationWindowReliability": 0.856532,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.942651
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_044",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 1342,
+     "storm": 0,
+     "longest": 891759,
+     "old": {
+      "navigationWindowReliability": 0.875358,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.965946
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.922917
+     }
+    },
+    {
+     "id": "macro_route_045",
+     "direct": 2684,
+     "network": 2684,
+     "closed": false,
+     "gale": 4026,
+     "storm": 0,
+     "longest": 306647,
+     "old": {
+      "navigationWindowReliability": 0.860051,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943566
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995833,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.317361
+     }
+    }
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "i": 6,
+   "mask": "44c9db7f2188aabb3daed7eb7bde047213127d1c4be28f08ef4cf9fed22edd69",
+   "ticks": 3032,
+   "slots": 1440,
+   "negative": 5,
+   "input": "a3ac57caef1d0899373469e521aa15963ec6fb5ead07d049e1372a53ce7743c7",
+   "hash": "d09ebae80b375accab7cb78aa6d76e0324c20bbf615bd82816d59f7fe4e552c9",
+   "n": 45,
+   "closed": 10,
+   "exposed": 27,
+   "fields": {
+    "navigationWindowReliability": 0.882643,
+    "blockedIntervalFrequency": 0.096541,
+    "safeRouteIntervalStrength": 0.603441
+   },
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 758,
+     "storm": 0,
+     "longest": 896714,
+     "old": {
+      "navigationWindowReliability": 0.895439,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.981514
+     },
+     "updated": {
+      "navigationWindowReliability": 0.999306,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.821528
+     }
+    },
+    {
+     "id": "macro_route_002",
+     "direct": 1486,
+     "network": 3032,
+     "closed": true,
+     "gale": 35626,
+     "storm": 0,
+     "longest": 147810,
+     "old": {
+      "navigationWindowReliability": 0.791094,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.884266
+     },
+     "updated": {
+      "navigationWindowReliability": 0.457467,
+      "blockedIntervalFrequency": 0.509894,
+      "safeRouteIntervalStrength": 0.135417
+     }
+    },
+    {
+     "id": "macro_route_003",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.870289,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.952293
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_004",
+     "direct": 1486,
+     "network": 3032,
+     "closed": true,
+     "gale": 58366,
+     "storm": 0,
+     "longest": 118248,
+     "old": {
+      "navigationWindowReliability": 0.788104,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.882631
+     },
+     "updated": {
+      "navigationWindowReliability": 0.436633,
+      "blockedIntervalFrequency": 0.509894,
+      "safeRouteIntervalStrength": 0.108333
+     }
+    },
+    {
+     "id": "macro_route_005",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 91718,
+     "storm": 0,
+     "longest": 116732,
+     "old": {
+      "navigationWindowReliability": 0.860699,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.946993
+     },
+     "updated": {
+      "navigationWindowReliability": 0.915972,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.106944
+     }
+    },
+    {
+     "id": "macro_route_006",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 3790,
+     "storm": 0,
+     "longest": 706456,
+     "old": {
+      "navigationWindowReliability": 0.863809,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948061
+     },
+     "updated": {
+      "navigationWindowReliability": 0.996528,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.647222
+     }
+    },
+    {
+     "id": "macro_route_007",
+     "direct": 1486,
+     "network": 3032,
+     "closed": true,
+     "gale": 110668,
+     "storm": 0,
+     "longest": 53818,
+     "old": {
+      "navigationWindowReliability": 0.788679,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.883
+     },
+     "updated": {
+      "navigationWindowReliability": 0.388717,
+      "blockedIntervalFrequency": 0.509894,
+      "safeRouteIntervalStrength": 0.049306
+     }
+    },
+    {
+     "id": "macro_route_008",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.866966,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.949356
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_009",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.869459,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948037
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_010",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 3032,
+     "storm": 0,
+     "longest": 541970,
+     "old": {
+      "navigationWindowReliability": 0.887391,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.975478
+     },
+     "updated": {
+      "navigationWindowReliability": 0.997222,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.496528
+     }
+    },
+    {
+     "id": "macro_route_011",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.773281,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.874217
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_012",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.869104,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.951127
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_013",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 11370,
+     "storm": 0,
+     "longest": 394918,
+     "old": {
+      "navigationWindowReliability": 0.863688,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.947617
+     },
+     "updated": {
+      "navigationWindowReliability": 0.989583,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.361806
+     }
+    },
+    {
+     "id": "macro_route_014",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.889556,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.978481
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_015",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.886053,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.973787
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_016",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.86524,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.966083
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_017",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.891518,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.97908
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_018",
+     "direct": 1890,
+     "network": 3032,
+     "closed": true,
+     "gale": 51544,
+     "storm": 0,
+     "longest": 101572,
+     "old": {
+      "navigationWindowReliability": 0.773547,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.875408
+     },
+     "updated": {
+      "navigationWindowReliability": 0.576129,
+      "blockedIntervalFrequency": 0.376649,
+      "safeRouteIntervalStrength": 0.093056
+     }
+    },
+    {
+     "id": "macro_route_019",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 758,
+     "storm": 0,
+     "longest": 601094,
+     "old": {
+      "navigationWindowReliability": 0.864457,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948128
+     },
+     "updated": {
+      "navigationWindowReliability": 0.999306,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.550694
+     }
+    },
+    {
+     "id": "macro_route_020",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 4548,
+     "storm": 0,
+     "longest": 601094,
+     "old": {
+      "navigationWindowReliability": 0.858913,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944066
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995833,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.550694
+     }
+    },
+    {
+     "id": "macro_route_021",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 1516,
+     "storm": 0,
+     "longest": 954322,
+     "old": {
+      "navigationWindowReliability": 0.887047,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.97708
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.874306
+     }
+    },
+    {
+     "id": "macro_route_022",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 1516,
+     "storm": 0,
+     "longest": 954322,
+     "old": {
+      "navigationWindowReliability": 0.864487,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948474
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.874306
+     }
+    },
+    {
+     "id": "macro_route_023",
+     "direct": 1890,
+     "network": 3032,
+     "closed": true,
+     "gale": 51544,
+     "storm": 0,
+     "longest": 101572,
+     "old": {
+      "navigationWindowReliability": 0.784185,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.874523
+     },
+     "updated": {
+      "navigationWindowReliability": 0.576129,
+      "blockedIntervalFrequency": 0.376649,
+      "safeRouteIntervalStrength": 0.093056
+     }
+    },
+    {
+     "id": "macro_route_024",
+     "direct": 1890,
+     "network": 3032,
+     "closed": true,
+     "gale": 51544,
+     "storm": 0,
+     "longest": 101572,
+     "old": {
+      "navigationWindowReliability": 0.785611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.874225
+     },
+     "updated": {
+      "navigationWindowReliability": 0.576129,
+      "blockedIntervalFrequency": 0.376649,
+      "safeRouteIntervalStrength": 0.093056
+     }
+    },
+    {
+     "id": "macro_route_025",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 41690,
+     "storm": 0,
+     "longest": 297136,
+     "old": {
+      "navigationWindowReliability": 0.856291,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.942828
+     },
+     "updated": {
+      "navigationWindowReliability": 0.961806,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.272222
+     }
+    },
+    {
+     "id": "macro_route_026",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 64430,
+     "storm": 0,
+     "longest": 171308,
+     "old": {
+      "navigationWindowReliability": 0.863305,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948459
+     },
+     "updated": {
+      "navigationWindowReliability": 0.940972,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.156944
+     }
+    },
+    {
+     "id": "macro_route_027",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.8663,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.947208
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_028",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.858754,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943699
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_029",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.869686,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.949346
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_030",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.867911,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.950641
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_031",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 8338,
+     "storm": 0,
+     "longest": 311538,
+     "old": {
+      "navigationWindowReliability": 0.86136,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.94464
+     },
+     "updated": {
+      "navigationWindowReliability": 0.992361,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.285417
+     }
+    },
+    {
+     "id": "macro_route_032",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.857809,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943832
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_033",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.883309,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.972262
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_034",
+     "direct": 1822,
+     "network": 3032,
+     "closed": true,
+     "gale": 54576,
+     "storm": 0,
+     "longest": 190258,
+     "old": {
+      "navigationWindowReliability": 0.764517,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.867528
+     },
+     "updated": {
+      "navigationWindowReliability": 0.550923,
+      "blockedIntervalFrequency": 0.399077,
+      "safeRouteIntervalStrength": 0.174306
+     }
+    },
+    {
+     "id": "macro_route_035",
+     "direct": 1822,
+     "network": 3032,
+     "closed": true,
+     "gale": 54576,
+     "storm": 0,
+     "longest": 190258,
+     "old": {
+      "navigationWindowReliability": 0.779981,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.871167
+     },
+     "updated": {
+      "navigationWindowReliability": 0.550923,
+      "blockedIntervalFrequency": 0.399077,
+      "safeRouteIntervalStrength": 0.174306
+     }
+    },
+    {
+     "id": "macro_route_036",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 11370,
+     "storm": 0,
+     "longest": 360050,
+     "old": {
+      "navigationWindowReliability": 0.862264,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.945054
+     },
+     "updated": {
+      "navigationWindowReliability": 0.989583,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.329861
+     }
+    },
+    {
+     "id": "macro_route_037",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 1516,
+     "storm": 0,
+     "longest": 672346,
+     "old": {
+      "navigationWindowReliability": 0.863535,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.945799
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.615972
+     }
+    },
+    {
+     "id": "macro_route_038",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 11370,
+     "storm": 0,
+     "longest": 360050,
+     "old": {
+      "navigationWindowReliability": 0.857086,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944855
+     },
+     "updated": {
+      "navigationWindowReliability": 0.989583,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.329861
+     }
+    },
+    {
+     "id": "macro_route_039",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 91718,
+     "storm": 0,
+     "longest": 116732,
+     "old": {
+      "navigationWindowReliability": 0.856543,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.943873
+     },
+     "updated": {
+      "navigationWindowReliability": 0.915972,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.106944
+     }
+    },
+    {
+     "id": "macro_route_040",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.888222,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.9738
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_041",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.861252,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.94529
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_042",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 758,
+     "storm": 0,
+     "longest": 763306,
+     "old": {
+      "navigationWindowReliability": 0.859344,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944411
+     },
+     "updated": {
+      "navigationWindowReliability": 0.999306,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.699306
+     }
+    },
+    {
+     "id": "macro_route_043",
+     "direct": 1890,
+     "network": 3032,
+     "closed": true,
+     "gale": 68978,
+     "storm": 0,
+     "longest": 125828,
+     "old": {
+      "navigationWindowReliability": 0.78402,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.873467
+     },
+     "updated": {
+      "navigationWindowReliability": 0.560156,
+      "blockedIntervalFrequency": 0.376649,
+      "safeRouteIntervalStrength": 0.115278
+     }
+    },
+    {
+     "id": "macro_route_044",
+     "direct": 1486,
+     "network": 3032,
+     "closed": true,
+     "gale": 134830,
+     "storm": 0,
+     "longest": 41690,
+     "old": {
+      "navigationWindowReliability": 0.760494,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.851243
+     },
+     "updated": {
+      "navigationWindowReliability": 0.366581,
+      "blockedIntervalFrequency": 0.509894,
+      "safeRouteIntervalStrength": 0.038194
+     }
+    },
+    {
+     "id": "macro_route_045",
+     "direct": 3032,
+     "network": 3032,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1091520,
+     "old": {
+      "navigationWindowReliability": 0.862374,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944469
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    }
+   ]
+  },
+  {
+   "seed": 2027109451,
+   "i": 11,
+   "mask": "8d22614d3d417770d06bdebac6f3b225b5aaad9ff38858080dda7779a773450d",
+   "ticks": 2792,
+   "slots": 1440,
+   "negative": 5,
+   "input": "138354225bce06cfccf698af75ea0d58352664e27333f6e9ea69127092eeb6e7",
+   "hash": "c3ccc88ceeb6cbdf829d09c2394f79479660725cbbb9bdea4cdc03611517a106",
+   "n": 45,
+   "closed": 7,
+   "exposed": 23,
+   "fields": {
+    "navigationWindowReliability": 0.907499,
+    "blockedIntervalFrequency": 0.079338,
+    "safeRouteIntervalStrength": 0.642978
+   },
+   "rows": [
+    {
+     "id": "macro_route_001",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.89993,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.983736
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_002",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 11866,
+     "storm": 0,
+     "longest": 372034,
+     "old": {
+      "navigationWindowReliability": 0.888019,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.97782
+     },
+     "updated": {
+      "navigationWindowReliability": 0.988194,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.370139
+     }
+    },
+    {
+     "id": "macro_route_003",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 13262,
+     "storm": 0,
+     "longest": 372034,
+     "old": {
+      "navigationWindowReliability": 0.862723,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.948389
+     },
+     "updated": {
+      "navigationWindowReliability": 0.986806,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.370139
+     }
+    },
+    {
+     "id": "macro_route_004",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.88383,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.974808
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_005",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 11168,
+     "storm": 0,
+     "longest": 365054,
+     "old": {
+      "navigationWindowReliability": 0.870093,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.953325
+     },
+     "updated": {
+      "navigationWindowReliability": 0.988889,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.363194
+     }
+    },
+    {
+     "id": "macro_route_006",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.87018,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.949388
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_007",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 30014,
+     "storm": 0,
+     "longest": 194044,
+     "old": {
+      "navigationWindowReliability": 0.861851,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.947353
+     },
+     "updated": {
+      "navigationWindowReliability": 0.970139,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.193056
+     }
+    },
+    {
+     "id": "macro_route_008",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 4188,
+     "storm": 0,
+     "longest": 999536,
+     "old": {
+      "navigationWindowReliability": 0.881796,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.973962
+     },
+     "updated": {
+      "navigationWindowReliability": 0.995833,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.994444
+     }
+    },
+    {
+     "id": "macro_route_009",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.766409,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.874797
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_010",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 25826,
+     "storm": 698,
+     "longest": 191950,
+     "old": {
+      "navigationWindowReliability": 0.800467,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.890568
+     },
+     "updated": {
+      "navigationWindowReliability": 0.464277,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.190972
+     }
+    },
+    {
+     "id": "macro_route_011",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.891285,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.979607
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_012",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 11168,
+     "storm": 0,
+     "longest": 422988,
+     "old": {
+      "navigationWindowReliability": 0.896974,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.982693
+     },
+     "updated": {
+      "navigationWindowReliability": 0.988889,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.420833
+     }
+    },
+    {
+     "id": "macro_route_013",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.821653,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.929571
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_014",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.877267,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.956897
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_015",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.886105,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.978448
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_016",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.88522,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.975492
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_017",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 18148,
+     "storm": 0,
+     "longest": 240810,
+     "old": {
+      "navigationWindowReliability": 0.892469,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.978457
+     },
+     "updated": {
+      "navigationWindowReliability": 0.981944,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.239583
+     }
+    },
+    {
+     "id": "macro_route_018",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.888786,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.973406
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_019",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 53746,
+     "storm": 0,
+     "longest": 57236,
+     "old": {
+      "navigationWindowReliability": 0.769688,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.858539
+     },
+     "updated": {
+      "navigationWindowReliability": 0.436499,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.056944
+     }
+    },
+    {
+     "id": "macro_route_020",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 43276,
+     "storm": 0,
+     "longest": 57236,
+     "old": {
+      "navigationWindowReliability": 0.767475,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.856247
+     },
+     "updated": {
+      "navigationWindowReliability": 0.446916,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.056944
+     }
+    },
+    {
+     "id": "macro_route_021",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 59330,
+     "storm": 698,
+     "longest": 33504,
+     "old": {
+      "navigationWindowReliability": 0.764099,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.855056
+     },
+     "updated": {
+      "navigationWindowReliability": 0.430944,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.033333
+     }
+    },
+    {
+     "id": "macro_route_022",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 5584,
+     "storm": 0,
+     "longest": 392276,
+     "old": {
+      "navigationWindowReliability": 0.886932,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.974459
+     },
+     "updated": {
+      "navigationWindowReliability": 0.994444,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.390278
+     }
+    },
+    {
+     "id": "macro_route_023",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 49558,
+     "storm": 0,
+     "longest": 57236,
+     "old": {
+      "navigationWindowReliability": 0.707781,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.813222
+     },
+     "updated": {
+      "navigationWindowReliability": 0.440666,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.056944
+     }
+    },
+    {
+     "id": "macro_route_024",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 36296,
+     "storm": 0,
+     "longest": 58632,
+     "old": {
+      "navigationWindowReliability": 0.767559,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.856149
+     },
+     "updated": {
+      "navigationWindowReliability": 0.45386,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.058333
+     }
+    },
+    {
+     "id": "macro_route_025",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 1396,
+     "storm": 0,
+     "longest": 416706,
+     "old": {
+      "navigationWindowReliability": 0.857012,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.944319
+     },
+     "updated": {
+      "navigationWindowReliability": 0.998611,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.414583
+     }
+    },
+    {
+     "id": "macro_route_026",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 34202,
+     "storm": 0,
+     "longest": 145882,
+     "old": {
+      "navigationWindowReliability": 0.821108,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.920954
+     },
+     "updated": {
+      "navigationWindowReliability": 0.965972,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.145139
+     }
+    },
+    {
+     "id": "macro_route_027",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 14658,
+     "storm": 0,
+     "longest": 331550,
+     "old": {
+      "navigationWindowReliability": 0.851756,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.939196
+     },
+     "updated": {
+      "navigationWindowReliability": 0.985417,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.329861
+     }
+    },
+    {
+     "id": "macro_route_028",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.887999,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.975799
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_029",
+     "direct": 1368,
+     "network": 2792,
+     "closed": true,
+     "gale": 104700,
+     "storm": 0,
+     "longest": 62820,
+     "old": {
+      "navigationWindowReliability": 0.779171,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.875753
+     },
+     "updated": {
+      "navigationWindowReliability": 0.385805,
+      "blockedIntervalFrequency": 0.510029,
+      "safeRouteIntervalStrength": 0.0625
+     }
+    },
+    {
+     "id": "macro_route_030",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 698,
+     "storm": 0,
+     "longest": 612146,
+     "old": {
+      "navigationWindowReliability": 0.855908,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.942088
+     },
+     "updated": {
+      "navigationWindowReliability": 0.999306,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.609028
+     }
+    },
+    {
+     "id": "macro_route_031",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.890198,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.977265
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_032",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.873557,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.968146
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_033",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 698,
+     "storm": 0,
+     "longest": 809680,
+     "old": {
+      "navigationWindowReliability": 0.882658,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.973812
+     },
+     "updated": {
+      "navigationWindowReliability": 0.999306,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.805556
+     }
+    },
+    {
+     "id": "macro_route_034",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.875914,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.970518
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_035",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.865154,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.945584
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_036",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.806657,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.919638
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_037",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 22336,
+     "storm": 0,
+     "longest": 182876,
+     "old": {
+      "navigationWindowReliability": 0.826213,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.923546
+     },
+     "updated": {
+      "navigationWindowReliability": 0.977778,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.181944
+     }
+    },
+    {
+     "id": "macro_route_038",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.885377,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.971922
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_039",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.864245,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.9445
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_040",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 11866,
+     "storm": 0,
+     "longest": 407632,
+     "old": {
+      "navigationWindowReliability": 0.775593,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.891287
+     },
+     "updated": {
+      "navigationWindowReliability": 0.988194,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.405556
+     }
+    },
+    {
+     "id": "macro_route_041",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.868368,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.963497
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_042",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.749775,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.861954
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_043",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 31410,
+     "storm": 0,
+     "longest": 185668,
+     "old": {
+      "navigationWindowReliability": 0.837244,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.941382
+     },
+     "updated": {
+      "navigationWindowReliability": 0.96875,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.184722
+     }
+    },
+    {
+     "id": "macro_route_044",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.881573,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.971076
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    },
+    {
+     "id": "macro_route_045",
+     "direct": 2792,
+     "network": 2792,
+     "closed": false,
+     "gale": 0,
+     "storm": 0,
+     "longest": 1005120,
+     "old": {
+      "navigationWindowReliability": 0.776362,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 0.876891
+     },
+     "updated": {
+      "navigationWindowReliability": 1,
+      "blockedIntervalFrequency": 0,
+      "safeRouteIntervalStrength": 1
+     }
+    }
+   ]
+  }
+ ]
+}

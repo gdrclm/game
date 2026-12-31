@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Четыре полных ответа](review/phase2-lab/REENTRY.md) и независимая проверка обеих частей tension_vs_relief.
-- [ ] Исправить NAV-1 и WX-1. Продолжить проверку [блокеров](review/phase2-lab/DEFECTS.md).
+- [x] [T0–T2 навигации](review/phase2-lab/NAVIGATION.md), 180 путей, 204800 календарных примеров и сохранение давления.
+- [ ] WX-1, причины PH-4, полный повтор и оставшиеся [обязательства](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
