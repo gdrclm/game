@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] Сопоставить условное число начал ветровой нагрузки с архивом и календарём четырёх сфер.
-- [ ] Устранить [P0/P1](review/phase2-lab/DEFECTS.md) и подтвердить [G1–G10](review/phase2-lab/GATES.md) на едином кандидате. F8/F9 открыты.
+- [x] Сопоставить 25475 пар и фактические отказы всех семейств в [исходной сборке](review/phase2-lab/PROFILE_BASELINE.md).
+- [ ] Исправить P0 во [владельцах источников](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
