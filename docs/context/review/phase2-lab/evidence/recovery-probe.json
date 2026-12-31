@@ -1,0 +1,217 @@
+{
+ "proof": {
+  "version": "lab-exposed-recovery-1",
+  "seed": 1541067307,
+  "i": 10,
+  "geometry": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883",
+  "water": "873a52745d3601ecc3e81d46cf21fec1821aa5a7f9c12b37066a932216b68fe7",
+  "site": "d916f3807ef3af42bc62b358f3bef8ca414d80f70ff66ddce59926276f6da0ee",
+  "relief": "35430e7ea1949dff848042df92284af8d312efbc1d078a43ce2d6e780b142864",
+  "exposure": "978e640555160c77a7afc7c81c150307953eb3d72dabdbe2a4ac2396b45bad6a",
+  "pressure": "50fca4a8ffba953dbc09367da4ac2126102b5631a02396dadb5d8cb41d510e09",
+  "streams": "8234b2715d7876d6f87ec47e19250adb9864a1ec2acfd20a3b0b5f8e4434bd31",
+  "areaM2": 15565932370.29383,
+  "stepSeconds": 11799.69650986343,
+  "steps": 659,
+  "units": {
+   "input": "kg/m2 per 90 days summed over equal-area cells",
+   "distance": "km",
+   "duration": "steps"
+  },
+  "reference": 1105.5895188164186
+ },
+ "packets": {
+  "validationReport": "d28b9d1fa9bc10013b8b78568c51ff7b12be5e14fc1127d3454464e81c830aa8",
+  "pressureFieldPackage": "bbdb1d56cdbe2c96111dfabdbf6419eaf589211d88ca220b15b8a0da03f1554b",
+  "environmentalRhythmPackage": "141c2ceb63985dbd596aefc35fb741311b68c1ab7f4f8abb48f29fbdb8553191",
+  "pressureSummaryOutput": "6ef5e40fe3afba9b63675af3bd82810d3cb6d8cc37c42e80616388a285c04cd3",
+  "rhythmSummaryOutput": "31b358f179b227fd7a891be0f63d886882f365a3306184acf037685c6a906dae",
+  "phase2InputBundle": "183498910ba6a9980a016a8c66403dfb369a8683fb6b27f1e09d32f5124c0767",
+  "phase2RecordBindingLayer": "271ef37aebafdccae3e817160f8ffd1af11f7b395701f5d36ff05acda58a5f10"
+ },
+ "probes": [
+  {
+   "side": "control",
+   "statistics": {
+    "land": 7749,
+    "records": 67,
+    "terrestrial": 56,
+    "access": 0,
+    "refuge": 0,
+    "supportWindow": 0.633475258226868,
+    "accessibleTerrain": 0.9959124067621626,
+    "mobilityReentrySupport": 0.8721898657891342,
+    "runoffSupport": 0.0008006531165311648,
+    "reliableRunoffSupport": 0.0008007216415021287,
+    "recoveryCapacity": 0.1583169436056265,
+    "stabilizationDrag": 0.13593649451542134,
+    "scarcityDrag": 0.49209057762291897
+   },
+   "pressure": "1fdd7af5d6ff374abb917ba9b1877211c6a34833a9211673ce4624acdd4ecfbd",
+   "recovery": "86078992bccdebfa577eb05a4a1af3422b4eb467064f4096830fa998b9267108",
+   "frozenOtherRhythms": true,
+   "signals": {
+    "recoveryProfile": 0.098329,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.107057,
+    "reliefPersistence": 0.111959,
+    "environmentalForgiveness": 0.113061
+   }
+  },
+  {
+   "side": "input",
+   "statistics": {
+    "land": 7749,
+    "records": 67,
+    "terrestrial": 56,
+    "access": 56,
+    "refuge": 0,
+    "supportWindow": 0.633475258226868,
+    "accessibleTerrain": 0.9959124067621626,
+    "mobilityReentrySupport": 0.8721898657891342,
+    "runoffSupport": 0.0008006531165311648,
+    "reliableRunoffSupport": 0.0008007216415021287,
+    "recoveryCapacity": 0.23941835591689253,
+    "stabilizationDrag": 0.13593649451542134,
+    "scarcityDrag": 0.49209057762291897,
+    "ordinary": 0.10941359012212078,
+    "seasonal": 0.06708269286721379,
+    "repeated": 0.0005652941024648341,
+    "reentry": 0.17849203806942834
+   },
+   "pressure": "1fdd7af5d6ff374abb917ba9b1877211c6a34833a9211673ce4624acdd4ecfbd",
+   "recovery": "9bcfc0f71a899a83bb0d7894c2760da4b7d84a32ffa84f95875b103c7c557466",
+   "frozenOtherRhythms": true,
+   "signals": {
+    "recoveryProfile": 0.166381,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.297988,
+    "reliefPersistence": 0.111959,
+    "environmentalForgiveness": 0.112928
+   }
+  },
+  {
+   "side": "shelter",
+   "statistics": {
+    "land": 7749,
+    "records": 67,
+    "terrestrial": 56,
+    "access": 0,
+    "refuge": 56,
+    "supportWindow": 0.633475258226868,
+    "accessibleTerrain": 0.9959124067621626,
+    "mobilityReentrySupport": 0.8721898657891342,
+    "runoffSupport": 0.0008006531165311648,
+    "reliableRunoffSupport": 0.0008007216415021287,
+    "recoveryCapacity": 0.1583169436056265,
+    "stabilizationDrag": 0.13593649451542134,
+    "scarcityDrag": 0.49209057762291897,
+    "persistence": 0.12916741808629337
+   },
+   "pressure": "1fdd7af5d6ff374abb917ba9b1877211c6a34833a9211673ce4624acdd4ecfbd",
+   "recovery": "baabee5e60dfec6f54b12784179b86a533cd28a58e061ffc00e02fa706144f48",
+   "frozenOtherRhythms": true,
+   "signals": {
+    "recoveryProfile": 0.117894,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.107057,
+    "reliefPersistence": 0.18059,
+    "environmentalForgiveness": 0.113061
+   }
+  },
+  {
+   "side": "both",
+   "statistics": {
+    "land": 7749,
+    "records": 67,
+    "terrestrial": 56,
+    "access": 56,
+    "refuge": 56,
+    "supportWindow": 0.633475258226868,
+    "accessibleTerrain": 0.9959124067621626,
+    "mobilityReentrySupport": 0.8721898657891342,
+    "runoffSupport": 0.0008006531165311648,
+    "reliableRunoffSupport": 0.0008007216415021287,
+    "recoveryCapacity": 0.23941835591689253,
+    "stabilizationDrag": 0.13593649451542134,
+    "scarcityDrag": 0.49209057762291897,
+    "ordinary": 0.10941359012212078,
+    "seasonal": 0.06708269286721379,
+    "repeated": 0.0005652941024648341,
+    "reentry": 0.17849203806942834,
+    "persistence": 0.12916741808629337
+   },
+   "pressure": "1fdd7af5d6ff374abb917ba9b1877211c6a34833a9211673ce4624acdd4ecfbd",
+   "recovery": "4bec0521f83b2d73bb13783bb781b8396298f072b2595666d2c79a9cca00053b",
+   "frozenOtherRhythms": true,
+   "signals": {
+    "recoveryProfile": 0.185946,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.297988,
+    "reliefPersistence": 0.18059,
+    "environmentalForgiveness": 0.112928
+   }
+  },
+  {
+   "side": "replay",
+   "statistics": {
+    "land": 7749,
+    "records": 67,
+    "terrestrial": 56,
+    "access": 0,
+    "refuge": 0,
+    "supportWindow": 0.633475258226868,
+    "accessibleTerrain": 0.9959124067621626,
+    "mobilityReentrySupport": 0.8721898657891342,
+    "runoffSupport": 0.0008006531165311648,
+    "reliableRunoffSupport": 0.0008007216415021287,
+    "recoveryCapacity": 0.1583169436056265,
+    "stabilizationDrag": 0.13593649451542134,
+    "scarcityDrag": 0.49209057762291897
+   },
+   "pressure": "1fdd7af5d6ff374abb917ba9b1877211c6a34833a9211673ce4624acdd4ecfbd",
+   "recovery": "86078992bccdebfa577eb05a4a1af3422b4eb467064f4096830fa998b9267108",
+   "frozenOtherRhythms": true,
+   "signals": {
+    "recoveryProfile": 0.098329,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.107057,
+    "reliefPersistence": 0.111959,
+    "environmentalForgiveness": 0.113061
+   }
+  },
+  {
+   "side": "measured basins and recovery",
+   "statistics": {
+    "land": 7749,
+    "records": 67,
+    "terrestrial": 56,
+    "access": 56,
+    "refuge": 56,
+    "supportWindow": 0.7866250567815202,
+    "accessibleTerrain": 0.9959124067621626,
+    "mobilityReentrySupport": 0.8880892899728997,
+    "runoffSupport": 0.007977210865918183,
+    "reliableRunoffSupport": 0.010805289972899727,
+    "recoveryCapacity": 0.2775508358497872,
+    "stabilizationDrag": 0.07546940237449992,
+    "scarcityDrag": 0.23275701819589625,
+    "ordinary": 0.10941359012212078,
+    "seasonal": 0.06708269286721379,
+    "repeated": 0.005853782423538521,
+    "reentry": 0.1825253774680604,
+    "persistence": 0.12916741808629337
+   },
+   "pressure": "52883cbcd49d2b9fd582c529404092bf0e97857e9e8759b131d2510a2c189927",
+   "recovery": "f77502ffff08427c450c9d6e1a4e97e631fda233c08cb31eb44a94fe58058f15",
+   "frozenOtherRhythms": true,
+   "signals": {
+    "recoveryProfile": 0.263471,
+    "navigationRhythm": 1,
+    "recoveryTempo": 0.372434,
+    "reliefPersistence": 0.259467,
+    "environmentalForgiveness": 0.166404
+   }
+  }
+ ]
+}

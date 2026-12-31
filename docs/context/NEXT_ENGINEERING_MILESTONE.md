@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-Проверить [PH-2 и PH-1](review/phase2-lab/DEFECTS.md) на 1541067307. После локального контроля воды и укрытий сравнить полный вызов с [проверенной исходной парой](review/phase2-lab/PROFILE_BASELINE.md).
+Разобрать [PH-4](review/phase2-lab/PLAN.md) на сохранённых временах и геометрии 1541067307. Параллельно устранить PH-1 в сводках. [Статус шлюзов](review/phase2-lab/GATES.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

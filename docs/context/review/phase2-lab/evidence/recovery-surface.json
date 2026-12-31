@@ -1,0 +1,46 @@
+{
+ "tests": {
+  "negative": 5,
+  "faces": [
+   {
+    "seam": false,
+    "address": 15,
+    "source": 16,
+    "rise": 0.8999997164753493
+   },
+   {
+    "seam": true,
+    "address": 15,
+    "source": 240,
+    "rise": 0.5626559341326627
+   }
+  ],
+  "flat": true,
+  "calmUnclassified": true,
+  "seams": 512
+ },
+ "worlds": [
+  {
+   "i": 10,
+   "version": "lab-face-horizon-1",
+   "seed": 1541067307,
+   "site": "d916f3807ef3af42bc62b358f3bef8ca414d80f70ff66ddce59926276f6da0ee",
+   "origin": "bd50363b85990d700ecc5adc1ad11fe6e7ec3e834f42bc9d3c51d6eed03df429",
+   "stone": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+   "clock": "27e6058b50e68c507c99e6cd16ce25d69c55c24c5f9e6d06f18fb8511191bd68",
+   "mesh": "7261799e6c61f8a141423c8f510985cf6fc93369d0f4018341669a3a527bf99c",
+   "coordinates": "2ad660d846eed5677d7c5276d453d086c14cc9266144f5227ea130ede3d02cec",
+   "surface": "822a36105c2349962e360a5ea40aabc56c66772dcd716db28efe786443fe6edb",
+   "wind": "1b11951d8a6df7d6d918914e2a32d0c1920eff363ef6c0c44b3f8fe580676944",
+   "weights": "5633544c4ed8fdcbfb33ae88baf6a472132a9a35ad99e014bf9d7843aeede57d",
+   "land": 7749,
+   "classifiedLand": 7749,
+   "sheltered": 3460,
+   "seamLand": 370,
+   "reversalChanged": 2683,
+   "reversed": 3493,
+   "restored": true,
+   "sha": "35430e7ea1949dff848042df92284af8d312efbc1d078a43ce2d6e780b142864"
+  }
+ ]
+}

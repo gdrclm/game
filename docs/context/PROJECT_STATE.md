@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Полный исходный результат](review/phase2-lab/PROFILE_BASELINE.md) — 35/37 на каждой из четырёх сфер. Оба отказа относятся к восстановлению. Отдельно доказано смешение адресов в сводках. [Шлюзы](review/phase2-lab/GATES.md) остаются открыты.
+[T2 на 1541067307](review/phase2-lab/RECOVERY_FIRST.md) — 36/37. Входы восстановления переданы, экспорт остановлен по tension_vs_relief. Решение о допуске остаётся за действующими проверками.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
