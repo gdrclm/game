@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Первый положительный экспорт и повтор](review/phase2-lab/REENTRY.md) — 1541067307 от сохранённой физики. У 2027808484 PH-4 воспроизведён. Ведётся проверка остальных контролей. [G1–G10](review/phase2-lab/GATES.md) открыты.
+[T2–T3](review/phase2-lab/REENTRY.md) завершены на текущих владельцах. Строгий экспорт у 1541067307, три отказа PH-4. Обнаружен NAV-1. [Статус](review/phase2-lab/GATES.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

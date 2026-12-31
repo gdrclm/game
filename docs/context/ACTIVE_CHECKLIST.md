@@ -3,9 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [T2 на 1541067307](review/phase2-lab/REENTRY.md) с подлинным экспортом и побайтным повтором от измеренной физики.
-- [ ] Сверить остальные три контроля и источники временных и сводных характеристик.
-- [ ] Воспроизведение от корня и весь [реестр](review/phase2-lab/GATES.md).
+- [x] [Четыре полных ответа](review/phase2-lab/REENTRY.md) и независимая проверка обеих частей tension_vs_relief.
+- [ ] Исправить NAV-1 и WX-1. Продолжить проверку [блокеров](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
