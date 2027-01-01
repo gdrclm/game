@@ -57,27 +57,39 @@ function prepare(source){
     return {bound,control:L.configure(bound,space),nav,context,layers};
 }
 
-function execute(out){
+function execute(out,assess=false){
     const start=performance.now();
     const source=R.boundFrom(out);
     const assembled=performance.now();
     const session=prepare(source);
-    const prepared=performance.now();
     const {bound,control}=session;
+    const review=assess?require('./root_admission.cjs'):null;
+    const admission=assess?review.survey(bound,C.read(join(out,'geography.json'))):null;
+    const prepared=performance.now();
     const {result,data}=J.invoke(session);
     const y=result.output;
+    const assessment=assess?review.classify(bound,result,data,admission):null;
     const tested=performance.now();
     assert.deepEqual(y.pressureFieldPackage.domains.hydrology,source.projection.hydrology);
     assert.equal(data.packet,source.projection.proof.geometry);
     V.save(out,'root',result,data);
-    const cost={version:process.version,assembleMs:assembled-start,prepareMs:prepared-assembled,
-        pipelineCheckMs:tested-prepared,writeMs:performance.now()-tested,maxRSSKiB:process.resourceUsage().maxRSS};
-    for(const [k,v] of Object.entries({strategy:bound.proof,costEngine:cost}))
-        fs.writeFileSync(join(out,k+'.json'),JSON.stringify(v,null,1)+'\n');
-    return {header:source.bound.header,projection:source.projection.proof,profiles:control.space.receipt,
+    const report={header:source.bound.header,projection:source.projection.proof,profiles:control.space.receipt,
         used:bound.owner.used,data,report:y.validationReport,
         result:data.exported?{exported:true,bundleBytes:Buffer.byteLength(JSON.stringify(y.exportResult.bundle)),
             keys:Object.keys(y.exportResult.bundle)}:y.exportResult,exportDigest:C.hash(y.exportResult)};
+    const archived=performance.now();
+    const records={strategy:bound.proof};
+    if(assessment){
+        Object.assign(records,{admission,assessment});
+        if(!data.exported&&!assessment.verified)console.error('Unclassified refusal',assessment.decision);
+    }
+    if(data.exported)records.world=require('./root_wire.cjs').write(out,bound,report,y.exportResult);
+    records.costEngine={version:process.version,assembleMs:assembled-start,prepareMs:prepared-assembled,
+        pipelineCheckMs:tested-prepared,writeMs:archived-tested,wireMs:performance.now()-archived,
+        maxRSSKiB:process.resourceUsage().maxRSS};
+    for(const [k,v] of Object.entries(records))
+        fs.writeFileSync(join(out,k+'.json'),JSON.stringify(v,null,1)+'\n');
+    return report;
 }
-if(require.main===module)console.log(JSON.stringify(execute(process.argv[2])));
+if(require.main===module)console.log(JSON.stringify(execute(process.argv[2],process.argv[3]==='--assess')));
 module.exports={wind,prepare,execute};

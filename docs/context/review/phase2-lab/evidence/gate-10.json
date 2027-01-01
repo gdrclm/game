@@ -1,0 +1,162 @@
+{
+ "geography": {
+  "seed": 1541067307,
+  "eligible": true,
+  "source": "df7a9b19f6041f907077f854ae638067211a5b6bed2d904357e37049dfa3dd44",
+  "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+  "coverage": {
+   "detached": 37,
+   "withCoast": 37,
+   "memberBodies": 12,
+   "groupCount": 4,
+   "groupEntries": 12,
+   "multipleSeas": 0,
+   "bySea": [
+    {
+     "sea": 0,
+     "islands": [
+      1255,
+      2381,
+      3028,
+      4133,
+      4886,
+      5344,
+      6357,
+      8505,
+      8834,
+      9248,
+      12938,
+      13396,
+      14768,
+      15085,
+      17619,
+      18214,
+      18465,
+      19541,
+      19830,
+      20845,
+      21863,
+      22557,
+      22970,
+      23031,
+      23343,
+      25391,
+      25623,
+      25889,
+      25911,
+      26159,
+      26404,
+      26421,
+      26648,
+      26880,
+      27002,
+      31450,
+      31940
+     ]
+    }
+   ]
+  },
+  "required": {
+   "continents": [
+    {
+     "anchorCell": 80,
+     "landCells": 833,
+     "continentalCells": 833,
+     "largestContinentalPatchCells": 833
+    },
+    {
+     "anchorCell": 1785,
+     "landCells": 1237,
+     "continentalCells": 1235,
+     "largestContinentalPatchCells": 1235
+    },
+    {
+     "anchorCell": 7330,
+     "landCells": 961,
+     "continentalCells": 961,
+     "largestContinentalPatchCells": 961
+    },
+    {
+     "anchorCell": 21132,
+     "landCells": 1043,
+     "continentalCells": 1043,
+     "largestContinentalPatchCells": 1043
+    }
+   ],
+   "mountains": 11,
+   "passages": [
+    "chk_survey_0_21125_21132",
+    "chk_survey_0_9766_9783"
+   ],
+   "groups": 4
+  },
+  "version": "geography-admission-v2",
+  "areas": {
+   "envelopeArea": 32768,
+   "clipped": 0,
+   "detached": 37,
+   "emergent": 37,
+   "dryArea": 7749,
+   "openWaterArea": 25019,
+   "detachedArea": 3675,
+   "marineIslandArea": 3675
+  },
+  "capacities": [
+   {
+    "ids": [
+     "geo/0/0685bbfac9e24da5f4c2da5211bd4d24bacd2a55a0da4cd3ebb4d7702b94d664"
+    ],
+    "shaped": 3,
+    "landed": 3,
+    "connected": 3
+   },
+   {
+    "ids": [
+     "geo/0/68009d12b5af48ceb14f651f1f163e68476a0b79e49c2425586845a496004edc"
+    ],
+    "shaped": 2,
+    "landed": 2,
+    "connected": 2
+   },
+   {
+    "ids": [
+     "geo/0/d52938f750d3f74a4d57c4b075cb1e3a3363bda98d7e4fcefa4dd0af18f3b30f"
+    ],
+    "shaped": 2,
+    "landed": 2,
+    "connected": 2
+   },
+   {
+    "ids": [
+     "geo/0/19d8670b9462bdbff3b06f26ddda4751a75eee495536deda3b1d3ff314dff3ef"
+    ],
+    "shaped": 5,
+    "landed": 5,
+    "connected": 5
+   }
+  ],
+  "rejected": [
+   "clock",
+   "origin",
+   "support",
+   "dry",
+   "mountain",
+   "duplicate",
+   "absent",
+   "false landfall",
+   "foreign sea",
+   "detached port",
+   "shape"
+  ],
+  "refusedCounterEdits": 4,
+  "receipt": "127ba72130238d4ecc634b5905b052e6e69c5e673efadd06fca4f390e90bfab1"
+ },
+ "assessment": {
+  "phase": "phase2",
+  "strictExport": true,
+  "eligible": true,
+  "status": "accepted"
+ },
+ "report": "081a656a6b22dab66d27a9a34b840890bbce934c969a09ddbbd5e2627b45c2e8",
+ "exportDigest": "faa9d249179782da10b7f93e0f85f28f94dc38a5e9d6e8277b597a6d785ed70c"
+}

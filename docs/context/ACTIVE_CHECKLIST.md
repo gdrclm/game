@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Начальный T2 от исходного состояния](review/phase2-lab/ROOT_PIPELINE.md), точный повтор восьми выходов, отказ при изменении файлов и источников.
-- [ ] T3, классификация PH-4, импорт G5, G8 и [другие P0/P1](review/phase2-lab/DEFECTS.md).
+- [x] [G5, холодный T2](review/phase2-lab/ROOT_IMPORT.md), 21 отрицательная проба и [измерение разных причин отказа](review/phase2-lab/ROOT_ADMISSION.md).
+- [ ] Сверить остаток T3, устранить RUN-1, разобраться с PH-4 и выполнить G8. Остальные [P0/P1](review/phase2-lab/DEFECTS.md) остаются открытыми.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
