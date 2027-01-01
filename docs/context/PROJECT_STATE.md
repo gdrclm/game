@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[WX-1](review/phase2-lab/STORM_TRANSFER.md) — передача проверена на 13 398 полосах, штатный T2 37/37. Ограничения редких событий открыты. [PH-4](review/phase2-lab/REENTRY.md) пока блокирует три входа.
+[Разделение опасностей и T3](review/phase2-lab/HAZARD_CHANNELS.md) — 634 области, экспорт 1541067307, три отказа PH-4. Единая сборка от корня пока не подтверждена.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

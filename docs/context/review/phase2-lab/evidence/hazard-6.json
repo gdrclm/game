@@ -1,0 +1,1161 @@
+{
+ "mode": "hazard",
+ "projection": {
+  "version": "lab-exposed-recovery-1",
+  "seed": 1168653571,
+  "i": 6,
+  "geometry": "1ca900947dd44cbc0316fbc906dda71dae1e81aaef3bc73f7a512dfcf8ae2c54",
+  "water": "2c6771b0bac1bfed7952b06b68241fae53a2c76134f10a31e5dfa6d1cb0c0ef2",
+  "site": "3037c0302946d1d0e56a776a4a08bf9813ccabcf4ba4ac0944406d0d38f1a03e",
+  "relief": "7e6a0e0c2bd8950ddef379e393a501d1f5571865dacfdbce58585c31e13c6437",
+  "exposure": "7ab01e8d30a6d25d480c756b9c75e841b83c1ef0e451c75fb56e103a77fecbce",
+  "pressure": "b5d7929687261458a3bbb902204cb338267a3c8c980cac6465adcb0f48a49ace",
+  "streams": "ce65a2c02f64b0a5cfde4048ac1117424e11056ccccf00d54ea1748ae6ab4c26",
+  "areaM2": 15565932370.29383,
+  "stepSeconds": 10258.575197889182,
+  "steps": 758,
+  "units": {
+   "input": "kg/m2 per 90 days summed over equal-area cells",
+   "distance": "km",
+   "duration": "steps"
+  },
+  "reference": 1008.5343439049136
+ },
+ "profiles": {
+  "version": "lab-measured-profile-scope-1",
+  "packet": "1ca900947dd44cbc0316fbc906dda71dae1e81aaef3bc73f7a512dfcf8ae2c54",
+  "seed": 1168653571,
+  "i": 6,
+  "physical": "597be04c38bce799fdcd34e916f4886ef0c6b0683fa813fc37b3ad603ced1f90",
+  "masks": "e966126d2da1afea965bcaeb30d18ece7a82a0904be590dfb6abe4f942f364f7",
+  "total": 5894,
+  "derivation": "ec31d777d1cdf70c956e77156ccf0095c10da895a85a4ce8e6b136a895207587"
+ },
+ "used": {
+  "water": 6,
+  "hydrology": 25
+ },
+ "recovery": "af9529f584e3c51094c645aa151057cba16a90665b867be679736cf610569699",
+ "data": {
+  "seed": 1168653571,
+  "i": 6,
+  "packet": "1ca900947dd44cbc0316fbc906dda71dae1e81aaef3bc73f7a512dfcf8ae2c54",
+  "engine": "phase2-engine-v1",
+  "order": [
+   "intake",
+   "binding",
+   "pressure",
+   "recovery",
+   "rhythm",
+   "summaries",
+   "validation",
+   "rebalance",
+   "export"
+  ],
+  "stageResults": [
+   {
+    "stageId": "intake",
+    "status": "pass",
+    "details": {
+     "bundleId": "phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875"
+    }
+   },
+   {
+    "stageId": "binding",
+    "status": "pass",
+    "details": {
+     "recordBindingContextId": "phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1"
+    }
+   },
+   {
+    "stageId": "pressure",
+    "status": "pass",
+    "details": {
+     "synthesizedFieldCount": 7
+    }
+   },
+   {
+    "stageId": "recovery",
+    "status": "pass",
+    "details": {
+     "recoveryFieldCount": 4
+    }
+   },
+   {
+    "stageId": "rhythm",
+    "status": "pass",
+    "details": {
+     "synthesizedFieldCount": 7
+    }
+   },
+   {
+    "stageId": "summaries",
+    "status": "pass",
+    "details": {
+     "pressureProfileCount": 5894,
+     "rhythmProfileCount": 5894
+    }
+   },
+   {
+    "stageId": "validation",
+    "status": "pass",
+    "details": {
+     "initialStatus": "rebalance_required",
+     "finalStatus": "rebalance_required"
+    }
+   },
+   {
+    "stageId": "rebalance",
+    "status": "blocked",
+    "details": {
+     "triggerCount": 1,
+     "metadataCount": 1,
+     "foundPassingResponse": false
+    }
+   },
+   {
+    "stageId": "export",
+    "status": "blocked",
+    "details": {
+     "exported": false,
+     "validationStatus": "rebalance_required"
+    }
+   }
+  ],
+  "hashes": {
+   "validationReport": "ad05465e3f9086efedb7a416d730f1be26286e651d3213351a6547cd1a48f05a",
+   "pressureFieldPackage": "865265fe1e3724eb06906e6b93bc94f8701bd09646d5e327ec29d6c2e39e6f49",
+   "environmentalRhythmPackage": "63a45a45fed531950a4583fa0437f85583590c9e4a28357fcd58ac79fc963085",
+   "pressureSummaryOutput": "8739897e9c480a0f304fe55e2b05a80f956b6dae26dcb7429b9ead5205c4c11e",
+   "rhythmSummaryOutput": "849a6fd7b3136558bda31d081f6f1a5220938c55a007aaaa5cbfb3344ed78e59",
+   "phase2InputBundle": "a3ac57caef1d0899373469e521aa15963ec6fb5ead07d049e1372a53ce7743c7",
+   "phase2RecordBindingLayer": "f528725c83ec828f08c0f7126f02e34214eafc7d24627b03c0aec143aa5241f1"
+  },
+  "status": "rebalance_required",
+  "exported": false,
+  "entries": 5894,
+  "source": "c56e5caf22f3960d5d48086981b6095b244ae76c02433775a6ea2061fd239ae9",
+  "checks": {
+   "structural": {
+    "status": "pass",
+    "count": 8
+   },
+   "causal": {
+    "status": "pass",
+    "count": 9
+   },
+   "boundary": {
+    "status": "pass",
+    "count": 4
+   },
+   "distribution": {
+    "status": "pass",
+    "count": 4
+   },
+   "design": {
+    "status": "rebalance_required",
+    "count": 4
+   },
+   "gameplay": {
+    "status": "pass",
+    "count": 5
+   },
+   "summary": {
+    "status": "pass",
+    "count": 3
+   }
+  },
+  "problems": [
+   {
+    "checkId": "phase2.design.tension_vs_relief",
+    "status": "rebalance_required",
+    "message": "Pressure tension and recovery relief have drifted out of useful design balance.",
+    "details": [
+     "pressureMean=0.143",
+     "recoveryMean=0.248",
+     "tensionReliefDelta=-0.105"
+    ],
+    "affectedPaths": [
+     "pressureFieldPackage.synthesized",
+     "environmentalRhythmPackage.synthesized.recoveryProfile",
+     "environmentalRhythmPackage.domains.recovery"
+    ],
+    "meta": {
+     "designValidation": true,
+     "tensionReliefDelta": -0.105177,
+     "pressureMean": 0.14318,
+     "recoveryMean": 0.248357
+    }
+   }
+  ],
+  "total": 37,
+  "blocking": [],
+  "recommendations": [],
+  "triggers": [
+   {
+    "id": "relief_collapse",
+    "path": "recovery_relief_synthesis_only",
+    "status": "rebalance_required",
+    "problems": [
+     "phase2.design.tension_vs_relief"
+    ],
+    "revalidation": "c5a0eb8d9e48863f28361537628b39071af53392a786cadce96e7bb17db9d617",
+    "metadata": "6cce8fd9c168761afc33419d44e2d93c35a7945ca53669d38384dbdc22585cf6"
+   }
+  ],
+  "relevance": {
+   "signalFloor": 0.18,
+   "minimumCount": 3,
+   "presentCount": 4,
+   "summariesPresent": true,
+   "reliefSignals": {
+    "recoveryProfile": 0.248357,
+    "navigationRhythm": 0.932591,
+    "recoveryTempo": 0.346125,
+    "reliefPersistence": 0.247143,
+    "environmentalForgiveness": 0.15534
+   }
+  },
+  "relief": {
+   "pressureStats": {
+    "count": 7,
+    "mean": 0.14318014285714284,
+    "min": 0.039335,
+    "max": 0.231303,
+    "spread": 0.191968,
+    "uniqueRoundedCount": 7
+   },
+   "resolvedRecoveryMean": 0.248357,
+   "tensionReliefDelta": -0.10517685714285716,
+   "overlyPunishing": false,
+   "overlySoft": true,
+   "limits": {
+    "highPressure": 0.55,
+    "minimumRecovery": 0.18,
+    "maximumSurplus": 0.08
+   },
+   "directRecovery": true
+  },
+  "validationSignature": "ad05465e3f9086efedb7a416d730f1be26286e651d3213351a6547cd1a48f05a",
+  "summaryExportKeys": [
+   "exportShellId",
+   "exported",
+   "blocked",
+   "reason",
+   "validation",
+   "bundle",
+   "metadata"
+  ]
+ },
+ "report": {
+  "validationId": "Phase2ValidationOrchestrationShell:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:3128848205:3643857503",
+  "contractId": "Phase2ValidationReport",
+  "phaseId": "PHASE_2",
+  "version": "phase2-validation-report-v1",
+  "sourcePressureFieldPackageId": "pressureFieldPackage:macroGeographyPackage:lab-spherical-route-packet-1:2081892875",
+  "sourceEnvironmentalRhythmPackageId": "environmentalRhythmPackage:macroGeographyPackage:lab-spherical-route-packet-1:2081892875",
+  "sourceMacroGeographyPackageId": "macroGeographyPackage:lab-spherical-route-packet-1:2081892875",
+  "sourceMacroGeographyHandoffPackageId": null,
+  "structuralChecks": {
+   "familyId": "structural",
+   "status": "pass",
+   "checks": [
+    {
+     "checkId": "phase2.structural.pressure_package_schema",
+     "status": "pass",
+     "message": "PressureFieldPackage is structurally complete and contract-valid.",
+     "details": [
+      "PressureFieldPackage passed completeness and schema stability checks."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "issueCount": 0,
+      "contractId": "PressureFieldPackage"
+     }
+    },
+    {
+     "checkId": "phase2.structural.pressure_field_ranges",
+     "status": "pass",
+     "message": "PressureFieldPackage field range status is pass.",
+     "details": [
+      "validationMeta.fieldRangeStatus=pass"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.validationMeta.fieldRangeStatus"
+     ],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "metaKey": "fieldRangeStatus"
+     }
+    },
+    {
+     "checkId": "phase2.structural.pressure_determinism",
+     "status": "pass",
+     "message": "PressureFieldPackage determinism status is pass.",
+     "details": [
+      "validationMeta.determinismStatus=pass"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.validationMeta.determinismStatus"
+     ],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "metaKey": "determinismStatus"
+     }
+    },
+    {
+     "checkId": "phase2.structural.pressure_record_profiles",
+     "status": "pass",
+     "message": "PressureFieldPackage exposes record-bound profiles.",
+     "details": [
+      "regionalProfiles count=5894"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.regionalProfiles"
+     ],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "profileCount": 5894
+     }
+    },
+    {
+     "checkId": "phase2.structural.rhythm_package_schema",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage is structurally complete and contract-valid.",
+     "details": [
+      "EnvironmentalRhythmPackage passed completeness and schema stability checks."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "issueCount": 0,
+      "contractId": "EnvironmentalRhythmPackage"
+     }
+    },
+    {
+     "checkId": "phase2.structural.rhythm_field_ranges",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage field range status is pass.",
+     "details": [
+      "validationMeta.fieldRangeStatus=pass"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.validationMeta.fieldRangeStatus"
+     ],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "metaKey": "fieldRangeStatus"
+     }
+    },
+    {
+     "checkId": "phase2.structural.rhythm_determinism",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage determinism status is pass.",
+     "details": [
+      "validationMeta.determinismStatus=pass"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.validationMeta.determinismStatus"
+     ],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "metaKey": "determinismStatus"
+     }
+    },
+    {
+     "checkId": "phase2.structural.rhythm_record_profiles",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage exposes record-bound profiles.",
+     "details": [
+      "regionalProfiles count=5894"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.regionalProfiles"
+     ],
+     "meta": {
+      "structuralValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "profileCount": 5894
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "causalChecks": {
+   "familyId": "causal",
+   "status": "pass",
+   "checks": [
+    {
+     "checkId": "phase2.causal.root_truth_bundle_integrity",
+     "status": "pass",
+     "message": "Phase2InputBundle preserves completed Phase 1 root-package truth.",
+     "details": [
+      "Bundle support and record collections are structurally aligned with completed Phase 1 truth."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "causalValidation": true,
+      "issueCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.causal.binding_layer_integrity",
+     "status": "pass",
+     "message": "Phase2RecordBindingLayer preserves canonical binding integrity.",
+     "details": [
+      "Binding tables, target surfaces, and canonical ids are structurally aligned."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "causalValidation": true,
+      "bindingLayerId": "phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1",
+      "issueCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.causal.pressure_root_truth_correlation",
+     "status": "pass",
+     "message": "PressureFieldPackage preserves correlation with the completed Phase 1 root package id.",
+     "details": [
+      "package.sourceMacroGeographyPackageId=macroGeographyPackage:lab-spherical-route-packet-1:2081892875",
+      "bundle.sourceMacroGeographyPackageId=macroGeographyPackage:lab-spherical-route-packet-1:2081892875"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.sourceMacroGeographyPackageId",
+      "phase2InputBundle.sourceMacroGeographyPackageId"
+     ],
+     "meta": {
+      "causalValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage"
+     }
+    },
+    {
+     "checkId": "phase2.causal.rhythm_root_truth_correlation",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage preserves correlation with the completed Phase 1 root package id.",
+     "details": [
+      "package.sourceMacroGeographyPackageId=macroGeographyPackage:lab-spherical-route-packet-1:2081892875",
+      "bundle.sourceMacroGeographyPackageId=macroGeographyPackage:lab-spherical-route-packet-1:2081892875"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.sourceMacroGeographyPackageId",
+      "phase2InputBundle.sourceMacroGeographyPackageId"
+     ],
+     "meta": {
+      "causalValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage"
+     }
+    },
+    {
+     "checkId": "phase2.causal.pressure_record_binding_context",
+     "status": "pass",
+     "message": "PressureFieldPackage preserves record-binding context integrity.",
+     "details": [
+      "package.recordBindingContextId=phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1",
+      "binding.recordBindingContextId=phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.recordBindingContextId",
+      "phase2RecordBindingLayer.recordBindingContextId"
+     ],
+     "meta": {
+      "causalValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage"
+     }
+    },
+    {
+     "checkId": "phase2.causal.pressure_regional_profile_binding",
+     "status": "pass",
+     "message": "PressureFieldPackage record-bound profiles align with canonical binding targets.",
+     "details": [
+      "regionalProfiles count=5894"
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "causalValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "profileCount": 5894,
+      "failureCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.causal.rhythm_record_binding_context",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage preserves record-binding context integrity.",
+     "details": [
+      "package.recordBindingContextId=phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1",
+      "binding.recordBindingContextId=phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.recordBindingContextId",
+      "phase2RecordBindingLayer.recordBindingContextId"
+     ],
+     "meta": {
+      "causalValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage"
+     }
+    },
+    {
+     "checkId": "phase2.causal.rhythm_regional_profile_binding",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage record-bound profiles align with canonical binding targets.",
+     "details": [
+      "regionalProfiles count=5894"
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "causalValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "profileCount": 5894,
+      "failureCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.causal.pressure_rhythm_source_replay",
+     "status": "pass",
+     "message": "Pressure and rhythm agree with their respective derivations and measured record bindings.",
+     "details": [],
+     "affectedPaths": [
+      "phase2RecordBindingLayer",
+      "pressureFieldPackage.domains",
+      "environmentalRhythmPackage.domains",
+      "pressureFieldPackage.synthesized",
+      "environmentalRhythmPackage.synthesized"
+     ],
+     "meta": {
+      "causalValidation": true
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "boundaryChecks": {
+   "familyId": "boundary",
+   "status": "pass",
+   "checks": [
+    {
+     "checkId": "phase2.boundary.pressure_climate_duplication",
+     "status": "pass",
+     "message": "PressureFieldPackage preserves the anti-climate-duplication boundary.",
+     "details": [
+      "No field or synthesis surface claims to rebuild climate generation."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "boundaryValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "duplicatedClimatePathCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.boundary.rhythm_climate_duplication",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage preserves the anti-climate-duplication boundary.",
+     "details": [
+      "No field or synthesis surface claims to rebuild climate generation."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "boundaryValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "duplicatedClimatePathCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.boundary.handoff_leakage",
+     "status": "pass",
+     "message": "Phase2InputBundle preserves the anti-handoff-leakage boundary.",
+     "details": [
+      "Filtered handoff remains bounded and is not promoted to root truth."
+     ],
+     "affectedPaths": [],
+     "meta": {
+      "boundaryValidation": true,
+      "leakageIssueCount": 0
+     }
+    },
+    {
+     "checkId": "phase2.boundary.non_invention_rules",
+     "status": "pass",
+     "message": "Phase2RecordBindingLayer preserves non-invention rules.",
+     "details": [
+      "bindingMeta.inventsRecordIds=false"
+     ],
+     "affectedPaths": [
+      "phase2RecordBindingLayer.bindingMeta.inventsRecordIds"
+     ],
+     "meta": {
+      "boundaryValidation": true,
+      "bindingLayerId": "phase2-record-binding:phase2InputBundle:macroGeographyPackage:lab-spherical-route-packet-1:2081892875:phase2-record-binding-layer-v1"
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "distributionChecks": {
+   "familyId": "distribution",
+   "status": "pass",
+   "checks": [
+    {
+     "checkId": "phase2.distribution.pressure_contrast",
+     "status": "pass",
+     "message": "PressureFieldPackage synthesized contrast remains readable.",
+     "details": [
+      "spread=0.192",
+      "uniqueRoundedCount=7",
+      "leaders=chokepointStress=0.231, survivabilityPressure=0.184, remotenessBurden=0.175"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized"
+     ],
+     "meta": {
+      "distributionValidation": true,
+      "packageKey": "pressureFieldPackage",
+      "packageLabel": "PressureFieldPackage",
+      "spreadThreshold": 0.12,
+      "spread": 0.191968,
+      "uniqueRoundedCount": 7
+     }
+    },
+    {
+     "checkId": "phase2.distribution.rhythm_contrast",
+     "status": "pass",
+     "message": "EnvironmentalRhythmPackage synthesized contrast remains readable.",
+     "details": [
+      "spread=0.917",
+      "uniqueRoundedCount=6",
+      "leaders=navigationRhythm=0.933, predictabilityProfile=0.844, seasonalityProfile=0.154"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.synthesized"
+     ],
+     "meta": {
+      "distributionValidation": true,
+      "packageKey": "environmentalRhythmPackage",
+      "packageLabel": "EnvironmentalRhythmPackage",
+      "spreadThreshold": 0.1,
+      "spread": 0.91658,
+      "uniqueRoundedCount": 6
+     }
+    },
+    {
+     "checkId": "phase2.distribution.relief_presence",
+     "status": "pass",
+     "message": "Rhythm layer preserves explicit relief presence.",
+     "details": [
+      "recoveryProfileMean=0.248",
+      "recoveryFieldMax=0.346",
+      "recoveryFieldSpread=0.292"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.synthesized.recoveryProfile",
+      "environmentalRhythmPackage.domains.recovery"
+     ],
+     "meta": {
+      "distributionValidation": true,
+      "recoveryProfileMean": 0.248357,
+      "recoveryFieldMax": 0.346125
+     }
+    },
+    {
+     "checkId": "phase2.distribution.pressure_rhythm_differentiation",
+     "status": "pass",
+     "message": "Sorted pressure and rhythm profiles are recorded for diagnostic comparison.",
+     "details": [
+      "meanAbsDifference=0.214",
+      "pressureSpread=0.192",
+      "rhythmSpread=0.917",
+      "pressureMean=0.143",
+      "rhythmMean=0.340"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized",
+      "environmentalRhythmPackage.synthesized"
+     ],
+     "meta": {
+      "distributionValidation": true,
+      "diagnosticOnly": true,
+      "previousPredicatePassed": true,
+      "rankGapReference": 0.05,
+      "meanAbsDifference": 0.213571,
+      "pressureSpread": 0.191968,
+      "rhythmSpread": 0.91658
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "designChecks": {
+   "familyId": "design",
+   "status": "rebalance_required",
+   "checks": [
+    {
+     "checkId": "phase2.design.tension_vs_relief",
+     "status": "rebalance_required",
+     "message": "Pressure tension and recovery relief have drifted out of useful design balance.",
+     "details": [
+      "pressureMean=0.143",
+      "recoveryMean=0.248",
+      "tensionReliefDelta=-0.105"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized",
+      "environmentalRhythmPackage.synthesized.recoveryProfile",
+      "environmentalRhythmPackage.domains.recovery"
+     ],
+     "meta": {
+      "designValidation": true,
+      "tensionReliefDelta": -0.105177,
+      "pressureMean": 0.14318,
+      "recoveryMean": 0.248357
+     }
+    },
+    {
+     "checkId": "phase2.design.planning_differentiation",
+     "status": "pass",
+     "message": "Pressure and rhythm layers expose planning-style differentiation.",
+     "details": [
+      "pressureSpread=0.192",
+      "rhythmSpread=0.917",
+      "pressureLeaders=chokepointStress=0.231, survivabilityPressure=0.184, remotenessBurden=0.175",
+      "rhythmLeaders=navigationRhythm=0.933, predictabilityProfile=0.844, seasonalityProfile=0.154"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized",
+      "environmentalRhythmPackage.synthesized"
+     ],
+     "meta": {
+      "designValidation": true,
+      "pressureSpread": 0.191968,
+      "rhythmSpread": 0.91658
+     }
+    },
+    {
+     "checkId": "phase2.design.progression_usefulness",
+     "status": "pass",
+     "message": "Record-bound profiles expose enough distinct signals for progression and planning use.",
+     "details": [
+      "pressureSignalDensity=4.000",
+      "rhythmSignalDensity=4.000",
+      "traitDensity=3.000"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.regionalProfiles",
+      "environmentalRhythmPackage.regionalProfiles"
+     ],
+     "meta": {
+      "designValidation": true,
+      "pressureSignalDensity": 4,
+      "rhythmSignalDensity": 4,
+      "traitDensity": 3
+     }
+    },
+    {
+     "checkId": "phase2.design.profile_readability",
+     "status": "pass",
+     "message": "Synthesized profiles carry explicit readability signals.",
+     "details": [
+      "pressureReadabilityMax=0.337",
+      "rhythmReadabilityMax=0.318",
+      "pressureReadabilityLeaders=supplyPressure=0.337, catastropheSusceptibility=0.311, survivabilityPressure=0.290",
+      "rhythmReadabilityLeaders=predictabilityProfile=0.318, navigationRhythm=0.210, recoveryProfile=0.076"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized",
+      "environmentalRhythmPackage.synthesized"
+     ],
+     "meta": {
+      "designValidation": true,
+      "pressureReadabilityMax": 0.336671,
+      "rhythmReadabilityMax": 0.317549
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "gameplayChecks": {
+   "familyId": "gameplay",
+   "status": "pass",
+   "checks": [
+    {
+     "checkId": "phase2.gameplay.traversal_relevance",
+     "status": "pass",
+     "message": "Phase 2 outputs are sufficient to project traversal gameplay relevance.",
+     "details": [
+      "signalCount=4",
+      "mobilityPressure=0.039",
+      "navigationRhythm=0.933"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized.mobilityPressure",
+      "pressureFieldPackage.synthesized.chokepointStress",
+      "pressureFieldPackage.synthesized.remotenessBurden",
+      "environmentalRhythmPackage.synthesized.navigationRhythm",
+      "pressureFieldPackage.summaries.traversalSummary"
+     ],
+     "meta": {
+      "gameplayValidation": true,
+      "traversalSignalCount": 4
+     }
+    },
+    {
+     "checkId": "phase2.gameplay.survival_relevance",
+     "status": "pass",
+     "message": "Phase 2 outputs are sufficient to project survival gameplay relevance.",
+     "details": [
+      "signalCount=4",
+      "survivabilityPressure=0.184",
+      "recoveryTempo=0.346"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized.survivabilityPressure",
+      "pressureFieldPackage.synthesized.supplyPressure",
+      "environmentalRhythmPackage.domains.recovery.recoveryTempo",
+      "environmentalRhythmPackage.domains.recovery.reliefPersistence",
+      "pressureFieldPackage.summaries.survivalSummary"
+     ],
+     "meta": {
+      "gameplayValidation": true,
+      "survivalSignalCount": 4
+     }
+    },
+    {
+     "checkId": "phase2.gameplay.hazard_relevance",
+     "status": "pass",
+     "message": "Phase 2 outputs are sufficient to project hazard gameplay relevance.",
+     "details": [
+      "signalCount=3",
+      "catastropheSusceptibility=0.083",
+      "ruptureProfile=0.083"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.synthesized.catastropheSusceptibility",
+      "environmentalRhythmPackage.synthesized.ruptureProfile",
+      "environmentalRhythmPackage.synthesized.stormRhythm"
+     ],
+     "meta": {
+      "gameplayValidation": true,
+      "hazardSignalCount": 3
+     }
+    },
+    {
+     "checkId": "phase2.gameplay.relief_relevance",
+     "status": "pass",
+     "message": "Phase 2 outputs are sufficient to project explicit relief gameplay relevance.",
+     "details": [
+      "signalCount=4",
+      "recoveryProfile=0.248",
+      "reliefPersistence=0.247"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.synthesized.recoveryProfile",
+      "environmentalRhythmPackage.synthesized.navigationRhythm",
+      "environmentalRhythmPackage.domains.recovery",
+      "environmentalRhythmPackage.summaries.recoverySummary",
+      "environmentalRhythmPackage.summaries.windowSummary"
+     ],
+     "meta": {
+      "gameplayValidation": true,
+      "reliefSignalCount": 4
+     }
+    },
+    {
+     "checkId": "phase2.gameplay.runtime_adapter_sufficiency",
+     "status": "pass",
+     "message": "Phase 2 outputs are sufficient for a later runtime adapter to map gameplay meaning without inventing new environmental truth.",
+     "details": [
+      "pressureSummaryCount=4",
+      "rhythmSummaryCount=4",
+      "pressureProfileSignalDensity=4.000",
+      "rhythmProfileSignalDensity=4.000"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.summaries",
+      "environmentalRhythmPackage.summaries",
+      "pressureFieldPackage.regionalProfiles",
+      "environmentalRhythmPackage.regionalProfiles"
+     ],
+     "meta": {
+      "gameplayValidation": true,
+      "pressureSummaryCount": 4,
+      "rhythmSummaryCount": 4,
+      "pressureProfileSignalDensity": 4,
+      "rhythmProfileSignalDensity": 4
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "summaryChecks": {
+   "familyId": "summary",
+   "status": "pass",
+   "checks": [
+    {
+     "checkId": "phase2.summary.pressure_summary_correctness",
+     "status": "pass",
+     "message": "Pressure summaries are present, field-backed, and remain burden-only.",
+     "details": [
+      "missingKeys=none",
+      "fieldBacked=true",
+      "pressureOnlySemantics=true",
+      "distinctSummaryCount=4",
+      "rhythmLeakageTerms=none"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.summaries",
+      "pressureFieldPackage.summaryMetadata"
+     ],
+     "meta": {
+      "summaryValidation": true,
+      "packageSide": "pressure",
+      "fieldIds": [
+       "survivabilityPressure",
+       "mobilityPressure",
+       "supplyPressure",
+       "chokepointStress",
+       "remotenessBurden",
+       "ecologicalBurden",
+       "catastropheSusceptibility",
+       "humidityPressure",
+       "droughtBreakRisk",
+       "waterStress",
+       "climateExposurePressure",
+       "chokepointPressure",
+       "regenerationWeakness",
+       "droughtPressure",
+       "ecologicalStabilityInverse",
+       "carryingCapacityBrittleness",
+       "ecologicalFragility",
+       "fragmentationBurden",
+       "dependencyConcentration",
+       "waterReliabilityInverse",
+       "supportDelayBurden",
+       "isolationPressure",
+       "accessFragility",
+       "heatPressure",
+       "floodBreakRisk",
+       "slopeBurden",
+       "travelExposure",
+       "coldPressure",
+       "catastrophePressure",
+       "failureImpactPressure",
+       "peripheralExposure",
+       "foodStress",
+       "fertilitySupportInverse",
+       "movementUncertaintyPressure",
+       "scarcityBaseline",
+       "foodReliabilityInverse",
+       "terrainHarshness",
+       "stormBreakRisk",
+       "detourBurden",
+       "mobilityTerrainPenalty",
+       "routeReliabilityInverse",
+       "volcanicInstability",
+       "floodInstability"
+      ],
+      "uniqueSummaryCount": 4
+     }
+    },
+    {
+     "checkId": "phase2.summary.rhythm_summary_correctness",
+     "status": "pass",
+     "message": "Rhythm summaries preserve timing meaning and keep recovery explicit.",
+     "details": [
+      "missingKeys=none",
+      "fieldBacked=true",
+      "recoveryExplicit=true",
+      "distinctSummaryCount=4",
+      "pressureLeakageTerms=none"
+     ],
+     "affectedPaths": [
+      "environmentalRhythmPackage.summaries",
+      "environmentalRhythmPackage.summaryMetadata"
+     ],
+     "meta": {
+      "summaryValidation": true,
+      "packageSide": "rhythm",
+      "fieldIds": [
+       "seasonalityProfile",
+       "stormRhythm",
+       "navigationRhythm",
+       "scarcityRhythm",
+       "predictabilityProfile",
+       "ruptureProfile",
+       "recoveryProfile",
+       "navigationWindowReliability",
+       "temporalTrustworthiness",
+       "safeRouteIntervalStrength",
+       "predictability",
+       "recoveryTempo",
+       "reliefPersistence",
+       "environmentalCycleClarity",
+       "deficitPersistence",
+       "cadenceIrregularity",
+       "environmentalForgiveness",
+       "seasonalityStrength",
+       "annualSwingStrength",
+       "blockedIntervalFrequency",
+       "shortageRecurrence",
+       "scarcityCadence",
+       "stabilizationInterval",
+       "calmToStormTransitionSharpness",
+       "ruptureFrequency",
+       "stormCadence",
+       "stormBurstClustering"
+      ],
+      "uniqueSummaryCount": 4
+     }
+    },
+    {
+     "checkId": "phase2.summary.record_bound_summary_presence",
+     "status": "pass",
+     "message": "Record-bound summaries are present and carry signal-backed profile meaning.",
+     "details": [
+      "pressureProfileCount=5894",
+      "rhythmProfileCount=5894",
+      "invalidProfileCount=0",
+      "summaryBearingProfiles=11788"
+     ],
+     "affectedPaths": [
+      "pressureFieldPackage.regionalProfiles",
+      "environmentalRhythmPackage.regionalProfiles"
+     ],
+     "meta": {
+      "summaryValidation": true,
+      "invalidProfiles": []
+     }
+    }
+   ],
+   "notes": [],
+   "recommendationIds": [],
+   "blockingReasonIds": [],
+   "meta": {}
+  },
+  "rebalanceRecommendations": [],
+  "blockingReasons": [],
+  "finalStatus": "rebalance_required"
+ },
+ "result": {
+  "exportShellId": "Phase2ExportShell",
+  "exported": false,
+  "blocked": true,
+  "reason": "validation_gate_blocked",
+  "validation": {
+   "finalStatus": "rebalance_required",
+   "blockingReasonIds": [],
+   "recommendationIds": []
+  },
+  "bundle": null,
+  "metadata": {
+   "validationGated": true,
+   "invalidOutputsBlocked": true,
+   "configuredByOptions": false
+  }
+ },
+ "exportDigest": "da4b87167a159d4bd77ca680b82f9aecfff425fb60282f1f70aa46b7da4fd6ff",
+ "hazard": {
+  "used": {
+   "reads": 5375
+  },
+  "change": [
+   "catastrophe"
+  ],
+  "previous": {
+   "pressureStats": {
+    "count": 7,
+    "mean": 0.14722485714285713,
+    "min": 0.038316,
+    "max": 0.230381,
+    "spread": 0.19206499999999999,
+    "uniqueRoundedCount": 7
+   },
+   "resolvedRecoveryMean": 0.245346,
+   "tensionReliefDelta": -0.09812114285714288,
+   "overlyPunishing": false,
+   "overlySoft": true,
+   "limits": {
+    "highPressure": 0.55,
+    "minimumRecovery": 0.18,
+    "maximumSurplus": 0.08
+   },
+   "directRecovery": true
+  },
+  "areas": 215,
+  "category": "82ee4bcc49517d77c132611559b83a01b1b5a4c5b9adac5d3ee0188697d01769",
+  "participation": {
+   "calls": 24
+  },
+  "clock": {
+   "calls": 12,
+   "rows": 1620
+  },
+  "nav": {
+   "total": 45,
+   "ticks": 3032,
+   "partial": 10,
+   "missing": 0,
+   "backup": 10,
+   "aboveDirectAvailability": 0,
+   "direct": 0.9034593960715334,
+   "any": 1,
+   "blocked": 0.096541,
+   "navigation": 0.932591
+  },
+  "recovery": {
+   "land": 7186,
+   "mean": 0.2483568830494174,
+   "score": 0.248357
+  },
+  "axes": {
+   "survivabilityPressure": 0.183883,
+   "mobilityPressure": 0.039335,
+   "supplyPressure": 0.128885,
+   "chokepointStress": 0.231303,
+   "remotenessBurden": 0.175116,
+   "ecologicalBurden": 0.160641,
+   "catastropheSusceptibility": 0.083098
+  }
+ }
+}

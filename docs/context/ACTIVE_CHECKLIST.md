@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [WX-1](review/phase2-lab/STORM_TRANSFER.md) передача реализованных событий, ожиданий и опоры, независимый T2.
-- [ ] HAZ-1, проекция редких событий, PH-4 и [прочие обязательства](review/phase2-lab/DEFECTS.md).
+- [x] [Четыре опасности и повтор 180 прямых календарей](review/phase2-lab/HAZARD_CHANNELS.md) в T3.
+- [ ] PH-4, ограничения WX-1, единый проход от корня и [остальные обязательства](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

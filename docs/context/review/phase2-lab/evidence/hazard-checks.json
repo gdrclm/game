@@ -1,0 +1,236 @@
+{
+ "toy": {
+  "first": {
+   "stormBreakRisk": 0.410075,
+   "volcanicInstability": 0.345248,
+   "floodBreakRisk": 0.371214,
+   "droughtBreakRisk": 0.379019,
+   "catastrophePressure": 0.333175
+  },
+  "arms": [
+   {
+    "key": "wind",
+    "down": {
+     "stormBreakRisk": 0,
+     "volcanicInstability": 0.345248,
+     "floodBreakRisk": 0.371214,
+     "droughtBreakRisk": 0.379019,
+     "catastrophePressure": 0.23446
+    },
+    "up": {
+     "stormBreakRisk": 1,
+     "volcanicInstability": 0.345248,
+     "floodBreakRisk": 0.371214,
+     "droughtBreakRisk": 0.379019,
+     "catastrophePressure": 0.479046
+    }
+   },
+   {
+    "key": "activityBias",
+    "down": {
+     "stormBreakRisk": 0.410075,
+     "volcanicInstability": 0,
+     "floodBreakRisk": 0.371214,
+     "droughtBreakRisk": 0.379019,
+     "catastrophePressure": 0.265979
+    },
+    "up": {
+     "stormBreakRisk": 0.410075,
+     "volcanicInstability": 0.591426,
+     "floodBreakRisk": 0.371214,
+     "droughtBreakRisk": 0.379019,
+     "catastrophePressure": 0.394815
+    }
+   },
+   {
+    "key": "floodInstability",
+    "down": {
+     "stormBreakRisk": 0.410075,
+     "volcanicInstability": 0.345248,
+     "floodBreakRisk": 0.047695,
+     "droughtBreakRisk": 0.379019,
+     "catastrophePressure": 0.289435
+    },
+    "up": {
+     "stormBreakRisk": 0.410075,
+     "volcanicInstability": 0.345248,
+     "floodBreakRisk": 0.58578,
+     "droughtBreakRisk": 0.379019,
+     "catastrophePressure": 0.386425
+    }
+   },
+   {
+    "key": "droughtPressure",
+    "down": {
+     "stormBreakRisk": 0.410075,
+     "volcanicInstability": 0.345248,
+     "floodBreakRisk": 0.371214,
+     "droughtBreakRisk": 0.061722,
+     "catastrophePressure": 0.289023
+    },
+    "up": {
+     "stormBreakRisk": 0.410075,
+     "volcanicInstability": 0.345248,
+     "floodBreakRisk": 0.371214,
+     "droughtBreakRisk": 0.64204,
+     "catastrophePressure": 0.399718
+    }
+   }
+  ],
+  "negative": 3
+ },
+ "worlds": [
+  {
+   "seed": 1541067307,
+   "i": 10,
+   "mask": "31e66c54fcf18ead310147ee04db039b2d47b1ad60c9b30063ec0e002148403d",
+   "n": 67,
+   "stats": {
+    "windResponse": 40,
+    "cross_volcanicInstability": 14,
+    "volcanicActive": 13,
+    "cross_floodBreakRisk": 57,
+    "cross_droughtBreakRisk": 54,
+    "noSource": 44
+   },
+   "before": "de86e1dbab90beef384eba63c84376fd0751ec9238366b78b3b5c03ceb5dd0d5",
+   "after": "5d1d7734f0b90afc3b274103892aaecc893c6e9dffc6bb246f86394f7fe51b21",
+   "means": {
+    "stormBreakRisk": [
+     0.113767,
+     0.037423
+    ],
+    "volcanicInstability": [
+     0.014019,
+     0.012805
+    ],
+    "floodBreakRisk": [
+     0.079188,
+     0.091691
+    ],
+    "droughtBreakRisk": [
+     0.294274,
+     0.294872
+    ],
+    "catastrophePressure": [
+     0.123909,
+     0.093771
+    ]
+   }
+  },
+  {
+   "seed": 2027808484,
+   "i": 5,
+   "mask": "727b1c5d9153c1bf096647e3d07b571185fdabc4a0aa011f5b43cd2965f67aac",
+   "n": 192,
+   "stats": {
+    "cross_floodBreakRisk": 186,
+    "cross_droughtBreakRisk": 71,
+    "noSource": 167,
+    "windResponse": 118,
+    "cross_volcanicInstability": 18,
+    "volcanicActive": 14
+   },
+   "before": "87e259a7dbb0745216faa8eecb9f30661183244a4b30e3e90e61fccfe50935ae",
+   "after": "536660afd6b730e610d7d74c8bda7b149ddfddceab6c5ec0226776fc221c23ad",
+   "means": {
+    "stormBreakRisk": [
+     0.070575,
+     0.073641
+    ],
+    "volcanicInstability": [
+     0.005757,
+     0.005392
+    ],
+    "floodBreakRisk": [
+     0.104738,
+     0.104857
+    ],
+    "droughtBreakRisk": [
+     0.151622,
+     0.15207
+    ],
+    "catastrophePressure": [
+     0.073109,
+     0.056844
+    ]
+   }
+  },
+  {
+   "seed": 1168653571,
+   "i": 6,
+   "mask": "390f77cf68287b470b837aff7db80890c90703caa24e501bf93bfc88a3ddd34d",
+   "n": 215,
+   "stats": {
+    "windResponse": 79,
+    "cross_floodBreakRisk": 208,
+    "cross_droughtBreakRisk": 180,
+    "noSource": 188,
+    "cross_volcanicInstability": 17,
+    "volcanicActive": 10
+   },
+   "before": "3246e6d2fa3e0998e6d65c41a3873adc43e71953a878ef8e844cfde4c10446ed",
+   "after": "82ee4bcc49517d77c132611559b83a01b1b5a4c5b9adac5d3ee0188697d01769",
+   "means": {
+    "stormBreakRisk": [
+     0.177614,
+     0.02213
+    ],
+    "volcanicInstability": [
+     0.004192,
+     0.003953
+    ],
+    "floodBreakRisk": [
+     0.156957,
+     0.180816
+    ],
+    "droughtBreakRisk": [
+     0.437569,
+     0.4339
+    ],
+    "catastrophePressure": [
+     0.202089,
+     0.1507
+    ]
+   }
+  },
+  {
+   "seed": 2027109451,
+   "i": 11,
+   "mask": "9c07181f2dd50ced9e3e7c52f9744dcde5f3430ac6d32181b5ad14665030c51d",
+   "n": 160,
+   "stats": {
+    "windResponse": 88,
+    "cross_volcanicInstability": 25,
+    "cross_floodBreakRisk": 153,
+    "volcanicActive": 22,
+    "cross_droughtBreakRisk": 124,
+    "noSource": 126
+   },
+   "before": "a259ee290a3f1ff7db2dbffca1945b21a87605c8553832fa19e0f20754b59e99",
+   "after": "ed40077de9c5007e4f7e10a9a6156080f159b38ceabcfafb81802f553795ce8f",
+   "means": {
+    "stormBreakRisk": [
+     0.124849,
+     0.044968
+    ],
+    "volcanicInstability": [
+     0.010657,
+     0.01045
+    ],
+    "floodBreakRisk": [
+     0.122724,
+     0.142524
+    ],
+    "droughtBreakRisk": [
+     0.342727,
+     0.344435
+    ],
+    "catastrophePressure": [
+     0.152459,
+     0.117069
+    ]
+   }
+  }
+ ]
+}
