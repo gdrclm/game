@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Четыре опасности и повтор 180 прямых календарей](review/phase2-lab/HAZARD_CHANNELS.md) в T3.
-- [ ] PH-4, ограничения WX-1, единый проход от корня и [остальные обязательства](review/phase2-lab/DEFECTS.md).
+- [x] [PH-5 · Адресный расчёт](review/phase2-lab/OWNER_ADDRESSES.md) и T3. 1 870 положительных откликов на собственные маршруты, 0 на посторонние.
+- [ ] Передача от корня, классификация PH-4, ограничения WX-1 и [прочие P0/P1](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

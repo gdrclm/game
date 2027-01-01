@@ -1,0 +1,1508 @@
+{
+ "terms": [
+  "field",
+  "weight",
+  "value",
+  "weighted",
+  "records",
+  "land"
+ ],
+ "rows": [
+  {
+   "seed": 1541067307,
+   "i": 10,
+   "mode": "address",
+   "verification": "081a656a6b22dab66d27a9a34b840890bbce934c969a09ddbbd5e2627b45c2e8",
+   "axes": {
+    "survivabilityPressure": {
+     "base": 0.168848,
+     "readable": 0.176806,
+     "terms": [
+      [
+       "climateExposurePressure",
+       0.16,
+       0.349913,
+       0.055986,
+       3035,
+       7749
+      ],
+      [
+       "waterStress",
+       0.16,
+       0.396304,
+       0.063409,
+       2391,
+       7749
+      ],
+      [
+       "foodStress",
+       0.2,
+       0.067362,
+       0.013472,
+       3035,
+       7749
+      ],
+      [
+       "scarcityBaseline",
+       0.12,
+       0.044375,
+       0.005325,
+       3035,
+       7749
+      ],
+      [
+       "ecologicalFragility",
+       0.16,
+       0.121656,
+       0.019465,
+       67,
+       7749
+      ],
+      [
+       "catastrophePressure",
+       0.2,
+       0.055954,
+       0.011191,
+       67,
+       7749
+      ]
+     ]
+    },
+    "mobilityPressure": {
+     "base": 0.047585,
+     "readable": 0.028609,
+     "terms": [
+      [
+       "mobilityTerrainPenalty",
+       0.24,
+       0.00556,
+       0.001334,
+       67,
+       7749
+      ],
+      [
+       "fragmentationBurden",
+       0.14,
+       0.044345,
+       0.006208,
+       67,
+       7749
+      ],
+      [
+       "travelExposure",
+       0.24,
+       0.14537,
+       0.034889,
+       45,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.18,
+       0.008488,
+       0.001528,
+       45,
+       null
+      ],
+      [
+       "movementUncertaintyPressure",
+       0.12,
+       0.030217,
+       0.003626,
+       45,
+       null
+      ],
+      [
+       "floodInstability",
+       0.08,
+       0,
+       0,
+       2391,
+       7749
+      ]
+     ]
+    },
+    "supplyPressure": {
+     "base": 0.124287,
+     "readable": 0.114929,
+     "terms": [
+      [
+       "waterReliabilityInverse",
+       0.16,
+       0.197613,
+       0.031618,
+       2391,
+       7749
+      ],
+      [
+       "waterStress",
+       0.12,
+       0.396304,
+       0.047557,
+       2391,
+       7749
+      ],
+      [
+       "foodReliabilityInverse",
+       0.24,
+       0.031092,
+       0.007462,
+       3035,
+       7749
+      ],
+      [
+       "scarcityBaseline",
+       0.2,
+       0.044375,
+       0.008875,
+       3035,
+       7749
+      ],
+      [
+       "routeReliabilityInverse",
+       0.14,
+       0.008488,
+       0.001188,
+       45,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.14,
+       0.197049,
+       0.027587,
+       40,
+       null
+      ]
+     ]
+    },
+    "chokepointStress": {
+     "base": 0.403246,
+     "readable": 0.463984,
+     "terms": [
+      [
+       "chokepointPressure",
+       0.36,
+       0.560254,
+       0.201691,
+       2,
+       null
+      ],
+      [
+       "failureImpactPressure",
+       0.28,
+       0.376335,
+       0.105374,
+       2,
+       null
+      ],
+      [
+       "dependencyConcentration",
+       0.24,
+       0.392637,
+       0.094233,
+       2,
+       null
+      ],
+      [
+       "detourBurden",
+       0.12,
+       0.016235,
+       0.001948,
+       45,
+       null
+      ]
+     ]
+    },
+    "remotenessBurden": {
+     "base": 0.148298,
+     "readable": 0.145817,
+     "terms": [
+      [
+       "isolationPressure",
+       0.28,
+       0.17524,
+       0.049067,
+       40,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.22,
+       0.197049,
+       0.043351,
+       40,
+       null
+      ],
+      [
+       "peripheralExposure",
+       0.2,
+       0.124292,
+       0.024858,
+       40,
+       null
+      ],
+      [
+       "accessFragility",
+       0.18,
+       0.166686,
+       0.030003,
+       40,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.12,
+       0.008488,
+       0.001019,
+       45,
+       null
+      ]
+     ]
+    },
+    "ecologicalBurden": {
+     "base": 0.138593,
+     "readable": 0.134781,
+     "terms": [
+      [
+       "ecologicalFragility",
+       0.28,
+       0.121656,
+       0.034064,
+       67,
+       7749
+      ],
+      [
+       "ecologicalStabilityInverse",
+       0.22,
+       0.116981,
+       0.025736,
+       67,
+       7749
+      ],
+      [
+       "regenerationWeakness",
+       0.22,
+       0.123174,
+       0.027098,
+       67,
+       7749
+      ],
+      [
+       "carryingCapacityBrittleness",
+       0.18,
+       0.108181,
+       0.019473,
+       67,
+       7749
+      ],
+      [
+       "droughtPressure",
+       0.1,
+       0.322221,
+       0.032222,
+       2391,
+       7749
+      ]
+     ]
+    },
+    "catastropheSusceptibility": {
+     "base": 0.08892,
+     "readable": 0.075594,
+     "terms": [
+      [
+       "catastrophePressure",
+       0.28,
+       0.055954,
+       0.015667,
+       67,
+       7749
+      ],
+      [
+       "stormBreakRisk",
+       0.16,
+       0.022168,
+       0.003547,
+       67,
+       7749
+      ],
+      [
+       "volcanicInstability",
+       0.16,
+       0.016774,
+       0.002684,
+       67,
+       7749
+      ],
+      [
+       "floodBreakRisk",
+       0.16,
+       0.0177,
+       0.002832,
+       67,
+       7749
+      ],
+      [
+       "droughtBreakRisk",
+       0.16,
+       0.226232,
+       0.036197,
+       67,
+       7749
+      ],
+      [
+       "climateExposurePressure",
+       0.08,
+       0.349913,
+       0.027993,
+       3035,
+       7749
+      ]
+     ]
+    }
+   },
+   "base": 0.15996814285714286,
+   "projection": 0.16293142857142853,
+   "recovery": {
+    "land": 7749,
+    "mean": 0.24175991309358974,
+    "score": 0.24176
+   },
+   "delta": -0.07882857142857147,
+   "navigation": {
+    "total": 45,
+    "ticks": 2636,
+    "partial": 11,
+    "missing": 0,
+    "backup": 11,
+    "aboveDirectAvailability": 0,
+    "direct": 0.8802647108413422,
+    "any": 1,
+    "blocked": 0.119735,
+    "navigation": 0.915217
+   }
+  },
+  {
+   "seed": 2027808484,
+   "i": 5,
+   "mode": "address",
+   "verification": "10e614668ad7b8b340c8678106ccfc149b337532da32770c863fd0ba7036374a",
+   "axes": {
+    "survivabilityPressure": {
+     "base": 0.169612,
+     "readable": 0.176778,
+     "terms": [
+      [
+       "climateExposurePressure",
+       0.16,
+       0.3392,
+       0.054272,
+       3757,
+       8454
+      ],
+      [
+       "waterStress",
+       0.16,
+       0.402147,
+       0.064344,
+       2768,
+       8454
+      ],
+      [
+       "foodStress",
+       0.2,
+       0.067956,
+       0.013591,
+       3757,
+       8454
+      ],
+      [
+       "scarcityBaseline",
+       0.12,
+       0.04905,
+       0.005886,
+       3757,
+       8454
+      ],
+      [
+       "ecologicalFragility",
+       0.16,
+       0.118883,
+       0.019021,
+       192,
+       8454
+      ],
+      [
+       "catastrophePressure",
+       0.2,
+       0.06249,
+       0.012498,
+       192,
+       8454
+      ]
+     ]
+    },
+    "mobilityPressure": {
+     "base": 0.063781,
+     "readable": 0.050228,
+     "terms": [
+      [
+       "mobilityTerrainPenalty",
+       0.24,
+       0.014087,
+       0.003381,
+       192,
+       8454
+      ],
+      [
+       "fragmentationBurden",
+       0.14,
+       0.09196,
+       0.012874,
+       192,
+       8454
+      ],
+      [
+       "travelExposure",
+       0.24,
+       0.156409,
+       0.037538,
+       45,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.18,
+       0.02326,
+       0.004187,
+       45,
+       null
+      ],
+      [
+       "movementUncertaintyPressure",
+       0.12,
+       0.048341,
+       0.005801,
+       45,
+       null
+      ],
+      [
+       "floodInstability",
+       0.08,
+       0,
+       0,
+       2768,
+       8454
+      ]
+     ]
+    },
+    "supplyPressure": {
+     "base": 0.12737,
+     "readable": 0.125576,
+     "terms": [
+      [
+       "waterReliabilityInverse",
+       0.16,
+       0.19595,
+       0.031352,
+       2768,
+       8454
+      ],
+      [
+       "waterStress",
+       0.12,
+       0.402147,
+       0.048258,
+       2768,
+       8454
+      ],
+      [
+       "foodReliabilityInverse",
+       0.24,
+       0.030879,
+       0.007411,
+       3757,
+       8454
+      ],
+      [
+       "scarcityBaseline",
+       0.2,
+       0.04905,
+       0.00981,
+       3757,
+       8454
+      ],
+      [
+       "routeReliabilityInverse",
+       0.14,
+       0.02326,
+       0.003256,
+       45,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.14,
+       0.194875,
+       0.027283,
+       64,
+       null
+      ]
+     ]
+    },
+    "chokepointStress": {
+     "base": 0.191086,
+     "readable": 0.202303,
+     "terms": [
+      [
+       "chokepointPressure",
+       0.36,
+       0.296697,
+       0.106811,
+       5,
+       null
+      ],
+      [
+       "failureImpactPressure",
+       0.28,
+       0.106055,
+       0.029695,
+       5,
+       null
+      ],
+      [
+       "dependencyConcentration",
+       0.24,
+       0.216881,
+       0.052051,
+       5,
+       null
+      ],
+      [
+       "detourBurden",
+       0.12,
+       0.021078,
+       0.002529,
+       45,
+       null
+      ]
+     ]
+    },
+    "remotenessBurden": {
+     "base": 0.146822,
+     "readable": 0.148896,
+     "terms": [
+      [
+       "isolationPressure",
+       0.28,
+       0.17328,
+       0.048518,
+       64,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.22,
+       0.194875,
+       0.042873,
+       64,
+       null
+      ],
+      [
+       "peripheralExposure",
+       0.2,
+       0.117197,
+       0.023439,
+       64,
+       null
+      ],
+      [
+       "accessFragility",
+       0.18,
+       0.162225,
+       0.029201,
+       64,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.12,
+       0.02326,
+       0.002791,
+       45,
+       null
+      ]
+     ]
+    },
+    "ecologicalBurden": {
+     "base": 0.140023,
+     "readable": 0.141137,
+     "terms": [
+      [
+       "ecologicalFragility",
+       0.28,
+       0.118883,
+       0.033287,
+       192,
+       8454
+      ],
+      [
+       "ecologicalStabilityInverse",
+       0.22,
+       0.119404,
+       0.026269,
+       192,
+       8454
+      ],
+      [
+       "regenerationWeakness",
+       0.22,
+       0.126137,
+       0.02775,
+       192,
+       8454
+      ],
+      [
+       "carryingCapacityBrittleness",
+       0.18,
+       0.110646,
+       0.019916,
+       192,
+       8454
+      ],
+      [
+       "droughtPressure",
+       0.1,
+       0.328006,
+       0.032801,
+       2768,
+       8454
+      ]
+     ]
+    },
+    "catastropheSusceptibility": {
+     "base": 0.099797,
+     "readable": 0.093846,
+     "terms": [
+      [
+       "catastrophePressure",
+       0.28,
+       0.06249,
+       0.017497,
+       192,
+       8454
+      ],
+      [
+       "stormBreakRisk",
+       0.16,
+       0.029121,
+       0.004659,
+       192,
+       8454
+      ],
+      [
+       "volcanicInstability",
+       0.16,
+       0.005291,
+       0.000847,
+       192,
+       8454
+      ],
+      [
+       "floodBreakRisk",
+       0.16,
+       0.113917,
+       0.018227,
+       192,
+       8454
+      ],
+      [
+       "droughtBreakRisk",
+       0.16,
+       0.196443,
+       0.031431,
+       192,
+       8454
+      ],
+      [
+       "climateExposurePressure",
+       0.08,
+       0.3392,
+       0.027136,
+       3757,
+       8454
+      ]
+     ]
+    }
+   },
+   "base": 0.13407014285714286,
+   "projection": 0.13410914285714287,
+   "recovery": {
+    "land": 8454,
+    "mean": 0.25649889101386564,
+    "score": 0.256499
+   },
+   "delta": -0.1223898571428571,
+   "navigation": {
+    "total": 45,
+    "ticks": 2684,
+    "partial": 18,
+    "missing": 0,
+    "backup": 17,
+    "aboveDirectAvailability": 0,
+    "direct": 0.811392614671303,
+    "any": 0.917511177347243,
+    "blocked": 0.188607,
+    "navigation": 0.800904
+   }
+  },
+  {
+   "seed": 1168653571,
+   "i": 6,
+   "mode": "address",
+   "verification": "221f0fbdfb5bd09fb426d8e939bd71ff6b9e25a114c5b912b3fe1faf10bddf3e",
+   "axes": {
+    "survivabilityPressure": {
+     "base": 0.168989,
+     "readable": 0.175754,
+     "terms": [
+      [
+       "climateExposurePressure",
+       0.16,
+       0.349902,
+       0.055984,
+       2969,
+       7186
+      ],
+      [
+       "waterStress",
+       0.16,
+       0.389078,
+       0.062252,
+       2402,
+       7186
+      ],
+      [
+       "foodStress",
+       0.2,
+       0.068536,
+       0.013707,
+       2969,
+       7186
+      ],
+      [
+       "scarcityBaseline",
+       0.12,
+       0.047421,
+       0.005691,
+       2969,
+       7186
+      ],
+      [
+       "ecologicalFragility",
+       0.16,
+       0.126256,
+       0.020201,
+       215,
+       7186
+      ],
+      [
+       "catastrophePressure",
+       0.2,
+       0.055768,
+       0.011154,
+       215,
+       7186
+      ]
+     ]
+    },
+    "mobilityPressure": {
+     "base": 0.052655,
+     "readable": 0.036114,
+     "terms": [
+      [
+       "mobilityTerrainPenalty",
+       0.24,
+       0.005021,
+       0.001205,
+       215,
+       7186
+      ],
+      [
+       "fragmentationBurden",
+       0.14,
+       0.061927,
+       0.00867,
+       215,
+       7186
+      ],
+      [
+       "travelExposure",
+       0.24,
+       0.154415,
+       0.03706,
+       45,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.18,
+       0.003726,
+       0.000671,
+       45,
+       null
+      ],
+      [
+       "movementUncertaintyPressure",
+       0.12,
+       0.042078,
+       0.005049,
+       45,
+       null
+      ],
+      [
+       "floodInstability",
+       0.08,
+       0,
+       0,
+       2402,
+       7186
+      ]
+     ]
+    },
+    "supplyPressure": {
+     "base": 0.130624,
+     "readable": 0.127529,
+     "terms": [
+      [
+       "waterReliabilityInverse",
+       0.16,
+       0.21181,
+       0.03389,
+       2402,
+       7186
+      ],
+      [
+       "waterStress",
+       0.12,
+       0.389078,
+       0.046689,
+       2402,
+       7186
+      ],
+      [
+       "foodReliabilityInverse",
+       0.24,
+       0.032119,
+       0.007709,
+       2969,
+       7186
+      ],
+      [
+       "scarcityBaseline",
+       0.2,
+       0.047421,
+       0.009484,
+       2969,
+       7186
+      ],
+      [
+       "routeReliabilityInverse",
+       0.14,
+       0.003726,
+       0.000522,
+       45,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.14,
+       0.230931,
+       0.03233,
+       177,
+       null
+      ]
+     ]
+    },
+    "chokepointStress": {
+     "base": 0.231148,
+     "readable": 0.25038,
+     "terms": [
+      [
+       "chokepointPressure",
+       0.36,
+       0.354727,
+       0.127702,
+       3,
+       null
+      ],
+      [
+       "failureImpactPressure",
+       0.28,
+       0.143228,
+       0.040104,
+       3,
+       null
+      ],
+      [
+       "dependencyConcentration",
+       0.24,
+       0.258772,
+       0.062105,
+       3,
+       null
+      ],
+      [
+       "detourBurden",
+       0.12,
+       0.010311,
+       0.001237,
+       45,
+       null
+      ]
+     ]
+    },
+    "remotenessBurden": {
+     "base": 0.170163,
+     "readable": 0.175527,
+     "terms": [
+      [
+       "isolationPressure",
+       0.28,
+       0.204522,
+       0.057266,
+       177,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.22,
+       0.230931,
+       0.050805,
+       177,
+       null
+      ],
+      [
+       "peripheralExposure",
+       0.2,
+       0.13594,
+       0.027188,
+       177,
+       null
+      ],
+      [
+       "accessFragility",
+       0.18,
+       0.19143,
+       0.034457,
+       177,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.12,
+       0.003726,
+       0.000447,
+       45,
+       null
+      ]
+     ]
+    },
+    "ecologicalBurden": {
+     "base": 0.14368,
+     "readable": 0.144484,
+     "terms": [
+      [
+       "ecologicalFragility",
+       0.28,
+       0.126256,
+       0.035352,
+       215,
+       7186
+      ],
+      [
+       "ecologicalStabilityInverse",
+       0.22,
+       0.124842,
+       0.027465,
+       215,
+       7186
+      ],
+      [
+       "regenerationWeakness",
+       0.22,
+       0.130934,
+       0.028806,
+       215,
+       7186
+      ],
+      [
+       "carryingCapacityBrittleness",
+       0.18,
+       0.118035,
+       0.021246,
+       215,
+       7186
+      ],
+      [
+       "droughtPressure",
+       0.1,
+       0.308114,
+       0.030811,
+       2402,
+       7186
+      ]
+     ]
+    },
+    "catastropheSusceptibility": {
+     "base": 0.089818,
+     "readable": 0.080605,
+     "terms": [
+      [
+       "catastrophePressure",
+       0.28,
+       0.055768,
+       0.015615,
+       215,
+       7186
+      ],
+      [
+       "stormBreakRisk",
+       0.16,
+       0.030051,
+       0.004808,
+       215,
+       7186
+      ],
+      [
+       "volcanicInstability",
+       0.16,
+       0.004082,
+       0.000653,
+       215,
+       7186
+      ],
+      [
+       "floodBreakRisk",
+       0.16,
+       0.056168,
+       0.008987,
+       215,
+       7186
+      ],
+      [
+       "droughtBreakRisk",
+       0.16,
+       0.198517,
+       0.031763,
+       215,
+       7186
+      ],
+      [
+       "climateExposurePressure",
+       0.08,
+       0.349902,
+       0.027992,
+       2969,
+       7186
+      ]
+     ]
+    }
+   },
+   "base": 0.141011,
+   "projection": 0.1414847142857143,
+   "recovery": {
+    "land": 7186,
+    "mean": 0.2532129053211622,
+    "score": 0.253213
+   },
+   "delta": -0.11172828571428572,
+   "navigation": {
+    "total": 45,
+    "ticks": 3032,
+    "partial": 10,
+    "missing": 0,
+    "backup": 10,
+    "aboveDirectAvailability": 0,
+    "direct": 0.9034593960715334,
+    "any": 1,
+    "blocked": 0.096541,
+    "navigation": 0.931616
+   }
+  },
+  {
+   "seed": 2027109451,
+   "i": 11,
+   "mode": "address",
+   "verification": "d01b2577fa46ba9b491bfbefc7f1bbd5f4ee58174fee3a23390d2cdeb4d80e69",
+   "axes": {
+    "survivabilityPressure": {
+     "base": 0.167408,
+     "readable": 0.173002,
+     "terms": [
+      [
+       "climateExposurePressure",
+       0.16,
+       0.351353,
+       0.056216,
+       3637,
+       8957
+      ],
+      [
+       "waterStress",
+       0.16,
+       0.376581,
+       0.060253,
+       2849,
+       8957
+      ],
+      [
+       "foodStress",
+       0.2,
+       0.065641,
+       0.013128,
+       3637,
+       8957
+      ],
+      [
+       "scarcityBaseline",
+       0.12,
+       0.04357,
+       0.005228,
+       3637,
+       8957
+      ],
+      [
+       "ecologicalFragility",
+       0.16,
+       0.121165,
+       0.019386,
+       160,
+       8957
+      ],
+      [
+       "catastrophePressure",
+       0.2,
+       0.065985,
+       0.013197,
+       160,
+       8957
+      ]
+     ]
+    },
+    "mobilityPressure": {
+     "base": 0.047783,
+     "readable": 0.028836,
+     "terms": [
+      [
+       "mobilityTerrainPenalty",
+       0.24,
+       0.00431,
+       0.001034,
+       160,
+       8957
+      ],
+      [
+       "fragmentationBurden",
+       0.14,
+       0.061571,
+       0.00862,
+       160,
+       8957
+      ],
+      [
+       "travelExposure",
+       0.24,
+       0.144055,
+       0.034573,
+       45,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.18,
+       0.006706,
+       0.001207,
+       45,
+       null
+      ],
+      [
+       "movementUncertaintyPressure",
+       0.12,
+       0.019579,
+       0.002349,
+       45,
+       null
+      ],
+      [
+       "floodInstability",
+       0.08,
+       0,
+       0,
+       2849,
+       8957
+      ]
+     ]
+    },
+    "supplyPressure": {
+     "base": 0.135158,
+     "readable": 0.131837,
+     "terms": [
+      [
+       "waterReliabilityInverse",
+       0.16,
+       0.211465,
+       0.033834,
+       2849,
+       8957
+      ],
+      [
+       "waterStress",
+       0.12,
+       0.376581,
+       0.04519,
+       2849,
+       8957
+      ],
+      [
+       "foodReliabilityInverse",
+       0.24,
+       0.029437,
+       0.007065,
+       3637,
+       8957
+      ],
+      [
+       "scarcityBaseline",
+       0.2,
+       0.04357,
+       0.008714,
+       3637,
+       8957
+      ],
+      [
+       "routeReliabilityInverse",
+       0.14,
+       0.006706,
+       0.000939,
+       45,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.14,
+       0.281546,
+       0.039416,
+       118,
+       null
+      ]
+     ]
+    },
+    "chokepointStress": {
+     "base": 0.233136,
+     "readable": 0.251386,
+     "terms": [
+      [
+       "chokepointPressure",
+       0.36,
+       0.354175,
+       0.127503,
+       4,
+       null
+      ],
+      [
+       "failureImpactPressure",
+       0.28,
+       0.147701,
+       0.041356,
+       4,
+       null
+      ],
+      [
+       "dependencyConcentration",
+       0.24,
+       0.260882,
+       0.062612,
+       4,
+       null
+      ],
+      [
+       "detourBurden",
+       0.12,
+       0.013874,
+       0.001665,
+       45,
+       null
+      ]
+     ]
+    },
+    "remotenessBurden": {
+     "base": 0.2126,
+     "readable": 0.225412,
+     "terms": [
+      [
+       "isolationPressure",
+       0.28,
+       0.25434,
+       0.071215,
+       118,
+       null
+      ],
+      [
+       "supportDelayBurden",
+       0.22,
+       0.281546,
+       0.06194,
+       118,
+       null
+      ],
+      [
+       "peripheralExposure",
+       0.2,
+       0.179789,
+       0.035958,
+       118,
+       null
+      ],
+      [
+       "accessFragility",
+       0.18,
+       0.237123,
+       0.042682,
+       118,
+       null
+      ],
+      [
+       "routeReliabilityInverse",
+       0.12,
+       0.006706,
+       0.000805,
+       45,
+       null
+      ]
+     ]
+    },
+    "ecologicalBurden": {
+     "base": 0.137167,
+     "readable": 0.135538,
+     "terms": [
+      [
+       "ecologicalFragility",
+       0.28,
+       0.121165,
+       0.033926,
+       160,
+       8957
+      ],
+      [
+       "ecologicalStabilityInverse",
+       0.22,
+       0.116951,
+       0.025729,
+       160,
+       8957
+      ],
+      [
+       "regenerationWeakness",
+       0.22,
+       0.123863,
+       0.02725,
+       160,
+       8957
+      ],
+      [
+       "carryingCapacityBrittleness",
+       0.18,
+       0.112227,
+       0.020201,
+       160,
+       8957
+      ],
+      [
+       "droughtPressure",
+       0.1,
+       0.300615,
+       0.030061,
+       2849,
+       8957
+      ]
+     ]
+    },
+    "catastropheSusceptibility": {
+     "base": 0.0955,
+     "readable": 0.086322,
+     "terms": [
+      [
+       "catastrophePressure",
+       0.28,
+       0.065985,
+       0.018476,
+       160,
+       8957
+      ],
+      [
+       "stormBreakRisk",
+       0.16,
+       0.028599,
+       0.004576,
+       160,
+       8957
+      ],
+      [
+       "volcanicInstability",
+       0.16,
+       0.023243,
+       0.003719,
+       160,
+       8957
+      ],
+      [
+       "floodBreakRisk",
+       0.16,
+       0.063461,
+       0.010154,
+       160,
+       8957
+      ],
+      [
+       "droughtBreakRisk",
+       0.16,
+       0.19042,
+       0.030467,
+       160,
+       8957
+      ],
+      [
+       "climateExposurePressure",
+       0.08,
+       0.351353,
+       0.028108,
+       3637,
+       8957
+      ]
+     ]
+    }
+   },
+   "base": 0.14696457142857144,
+   "projection": 0.14747614285714286,
+   "recovery": {
+    "land": 8957,
+    "mean": 0.25381775333891704,
+    "score": 0.253818
+   },
+   "delta": -0.10634185714285713,
+   "navigation": {
+    "total": 45,
+    "ticks": 2792,
+    "partial": 7,
+    "missing": 0,
+    "backup": 7,
+    "aboveDirectAvailability": 0,
+    "direct": 0.9206622094874242,
+    "any": 1,
+    "blocked": 0.079338,
+    "navigation": 0.960856
+   }
+  }
+ ]
+}

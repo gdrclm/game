@@ -1,0 +1,350 @@
+{
+ "toy": {
+  "absent": null,
+  "observedZero": 0,
+  "split": 0.75,
+  "negative": 7
+ },
+ "worlds": [
+  {
+   "seed": 1541067307,
+   "i": 10,
+   "packet": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883",
+   "source": "46c09caa77435461dfc0e70eadd8f6525fe94808ecba6fad32960807a1f89714",
+   "changes": {
+    "Climate": {
+     "records": 3035,
+     "changed": 1612,
+     "renamed": 6070
+    },
+    "Seasonality": {
+     "records": 3035,
+     "changed": 621,
+     "renamed": 6070
+    },
+    "Food": {
+     "records": 3035,
+     "changed": 51,
+     "renamed": 3035
+    },
+    "Predictability": {
+     "records": 3035,
+     "changed": 2997,
+     "renamed": 0
+    },
+    "Terrain": {
+     "records": 67,
+     "changed": 0,
+     "renamed": 67
+    },
+    "Ecology": {
+     "records": 67,
+     "changed": 24,
+     "renamed": 67
+    },
+    "Chokepoint": {
+     "records": 2,
+     "changed": 0,
+     "renamed": 2
+    },
+    "Isolation": {
+     "records": 40,
+     "changed": 0,
+     "renamed": 40
+    },
+    "Travel": {
+     "records": 45,
+     "changed": 45,
+     "renamed": 90
+    }
+   },
+   "nav": {
+    "present": 541,
+    "own": 541,
+    "restored": 137,
+    "single": 273,
+    "foreignBefore": 1623,
+    "unsupported": 2494
+   },
+   "events": [
+    {
+     "id": "band_80",
+     "route": "macro_route_001",
+     "before": {
+      "predictability": 0.665562,
+      "ruptureFrequency": 0.072466,
+      "cadenceIrregularity": 0.10836,
+      "temporalTrustworthiness": 0.609285
+     },
+     "intervention": {
+      "predictability": 0.482926,
+      "ruptureFrequency": 0.3139,
+      "cadenceIrregularity": 0.210918,
+      "temporalTrustworthiness": 0.301697
+     },
+     "after": {
+      "predictability": 0.589052,
+      "ruptureFrequency": 0.157252,
+      "cadenceIrregularity": 0.115056,
+      "temporalTrustworthiness": 0.474091
+     }
+    }
+   ]
+  },
+  {
+   "seed": 2027808484,
+   "i": 5,
+   "packet": "31c91b9dafde5c381318bc64592aa8be5e3f568f45464babed1c47b943f0fb1b",
+   "source": "491b04b05819aff50dd2053045e4574c94038604a5ee3714f4b265eea0dc1508",
+   "changes": {
+    "Climate": {
+     "records": 3757,
+     "changed": 1984,
+     "renamed": 7514
+    },
+    "Seasonality": {
+     "records": 3757,
+     "changed": 766,
+     "renamed": 7514
+    },
+    "Food": {
+     "records": 3757,
+     "changed": 46,
+     "renamed": 3757
+    },
+    "Predictability": {
+     "records": 3757,
+     "changed": 3716,
+     "renamed": 0
+    },
+    "Terrain": {
+     "records": 192,
+     "changed": 0,
+     "renamed": 192
+    },
+    "Ecology": {
+     "records": 192,
+     "changed": 21,
+     "renamed": 192
+    },
+    "Chokepoint": {
+     "records": 5,
+     "changed": 0,
+     "renamed": 5
+    },
+    "Isolation": {
+     "records": 64,
+     "changed": 0,
+     "renamed": 64
+    },
+    "Travel": {
+     "records": 45,
+     "changed": 45,
+     "renamed": 90
+    }
+   },
+   "nav": {
+    "unsupported": 3339,
+    "foreignBefore": 1763,
+    "present": 418,
+    "single": 177,
+    "own": 418,
+    "restored": 115
+   },
+   "events": [
+    {
+     "id": "band_0",
+     "route": "macro_route_002",
+     "before": {
+      "predictability": 0.603962,
+      "ruptureFrequency": 0.031608,
+      "cadenceIrregularity": 0.183994,
+      "temporalTrustworthiness": 0.639797
+     },
+     "intervention": {
+      "predictability": 0.383674,
+      "ruptureFrequency": 0.307302,
+      "cadenceIrregularity": 0.286282,
+      "temporalTrustworthiness": 0.267407
+     },
+     "after": {
+      "predictability": 0.641607,
+      "ruptureFrequency": 0,
+      "cadenceIrregularity": 0.135838,
+      "temporalTrustworthiness": 0.705348
+     }
+    }
+   ]
+  },
+  {
+   "seed": 1168653571,
+   "i": 6,
+   "packet": "1ca900947dd44cbc0316fbc906dda71dae1e81aaef3bc73f7a512dfcf8ae2c54",
+   "source": "ec31d777d1cdf70c956e77156ccf0095c10da895a85a4ce8e6b136a895207587",
+   "changes": {
+    "Climate": {
+     "records": 2969,
+     "changed": 1508,
+     "renamed": 5938
+    },
+    "Seasonality": {
+     "records": 2969,
+     "changed": 418,
+     "renamed": 5938
+    },
+    "Food": {
+     "records": 2969,
+     "changed": 46,
+     "renamed": 2969
+    },
+    "Predictability": {
+     "records": 2969,
+     "changed": 2937,
+     "renamed": 0
+    },
+    "Terrain": {
+     "records": 215,
+     "changed": 0,
+     "renamed": 215
+    },
+    "Ecology": {
+     "records": 215,
+     "changed": 19,
+     "renamed": 215
+    },
+    "Chokepoint": {
+     "records": 3,
+     "changed": 1,
+     "renamed": 3
+    },
+    "Isolation": {
+     "records": 177,
+     "changed": 0,
+     "renamed": 177
+    },
+    "Travel": {
+     "records": 45,
+     "changed": 45,
+     "renamed": 90
+    }
+   },
+   "nav": {
+    "unsupported": 2571,
+    "present": 398,
+    "own": 398,
+    "restored": 112,
+    "foreignBefore": 1498,
+    "single": 139
+   },
+   "events": [
+    {
+     "id": "band_3183",
+     "route": "macro_route_005",
+     "before": {
+      "predictability": 0.714898,
+      "ruptureFrequency": 0,
+      "cadenceIrregularity": 0.150079,
+      "temporalTrustworthiness": 0.746237
+     },
+     "intervention": {
+      "predictability": 0.469819,
+      "ruptureFrequency": 0.277319,
+      "cadenceIrregularity": 0.233753,
+      "temporalTrustworthiness": 0.32161
+     },
+     "after": {
+      "predictability": 0.75143,
+      "ruptureFrequency": 0,
+      "cadenceIrregularity": 0.072356,
+      "temporalTrustworthiness": 0.803057
+     }
+    }
+   ]
+  },
+  {
+   "seed": 2027109451,
+   "i": 11,
+   "packet": "ed34d39d62e34cf16108f536ab7cfee606c65c4a3f6812fa36d80e86a0801a1d",
+   "source": "980006dc5bdd9eced6bf7a4add24fb459928e22bb0a44e5f3d25a495832dff4a",
+   "changes": {
+    "Climate": {
+     "records": 3637,
+     "changed": 1861,
+     "renamed": 7274
+    },
+    "Seasonality": {
+     "records": 3637,
+     "changed": 630,
+     "renamed": 7274
+    },
+    "Food": {
+     "records": 3637,
+     "changed": 60,
+     "renamed": 3637
+    },
+    "Predictability": {
+     "records": 3637,
+     "changed": 3593,
+     "renamed": 0
+    },
+    "Terrain": {
+     "records": 160,
+     "changed": 0,
+     "renamed": 160
+    },
+    "Ecology": {
+     "records": 160,
+     "changed": 21,
+     "renamed": 160
+    },
+    "Chokepoint": {
+     "records": 4,
+     "changed": 0,
+     "renamed": 4
+    },
+    "Isolation": {
+     "records": 118,
+     "changed": 0,
+     "renamed": 118
+    },
+    "Travel": {
+     "records": 45,
+     "changed": 45,
+     "renamed": 90
+    }
+   },
+   "nav": {
+    "present": 513,
+    "single": 249,
+    "own": 513,
+    "restored": 112,
+    "unsupported": 3124,
+    "foreignBefore": 1869
+   },
+   "events": [
+    {
+     "id": "band_3562",
+     "route": "macro_route_001",
+     "before": {
+      "predictability": 0.768982,
+      "ruptureFrequency": 0,
+      "cadenceIrregularity": 0.138188,
+      "temporalTrustworthiness": 0.833921
+     },
+     "intervention": {
+      "predictability": 0.464388,
+      "ruptureFrequency": 0.303995,
+      "cadenceIrregularity": 0.228148,
+      "temporalTrustworthiness": 0.299112
+     },
+     "after": {
+      "predictability": 0.744934,
+      "ruptureFrequency": 0,
+      "cadenceIrregularity": 0.053871,
+      "temporalTrustworthiness": 0.770242
+     }
+    }
+   ]
+  }
+ ]
+}

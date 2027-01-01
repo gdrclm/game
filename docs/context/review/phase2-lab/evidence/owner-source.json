@@ -1,0 +1,746 @@
+[
+ {
+  "i": 10,
+  "seed": 1541067307,
+  "auth": {
+   "version": "lab-measured-profile-scope-1",
+   "packet": "0659511088686eb051b22058292ff2169d9fd531571309c95f3c2a262fdca883",
+   "seed": 1541067307,
+   "i": 10,
+   "physical": "628865d0384b98302a0dc610dc814821bb0e829e94eacdd151f805b3fb4d3fac",
+   "masks": "6382bdd22eae7d29d2a7784f99b74167dff3d946c2c6e3e418968e6b37540913",
+   "total": 5650,
+   "derivation": "46c09caa77435461dfc0e70eadd8f6525fe94808ecba6fad32960807a1f89714"
+  },
+  "labels": {
+   "climate": {
+    "n": 3035,
+    "altered": 1612,
+    "diff": {
+     "coldPressure": 0,
+     "heatPressure": 0,
+     "humidityPressure": 1612,
+     "climateExposurePressure": 1612
+    }
+   },
+   "seasonality": {
+    "n": 3035,
+    "altered": 621,
+    "diff": {
+     "seasonalityStrength": 621,
+     "annualSwingStrength": 621,
+     "environmentalCycleClarity": 621
+    }
+   },
+   "terrain": {
+    "n": 67,
+    "altered": 18,
+    "diff": {
+     "terrainHarshness": 18,
+     "slopeBurden": 0,
+     "fragmentationBurden": 0,
+     "mobilityTerrainPenalty": 10
+    }
+   },
+   "chokepoints": {
+    "n": 2,
+    "altered": 2,
+    "diff": {
+     "chokepointPressure": 2,
+     "failureImpactPressure": 2,
+     "dependencyConcentration": 2
+    }
+   },
+   "isolation": {
+    "n": 40,
+    "altered": 0,
+    "diff": {
+     "isolationPressure": 0,
+     "supportDelayBurden": 0,
+     "peripheralExposure": 0,
+     "accessFragility": 0
+    }
+   },
+   "food": {
+    "n": 3035,
+    "altered": 0,
+    "diff": {
+     "foodStress": 0,
+     "foodReliabilityInverse": 0,
+     "fertilitySupportInverse": 0,
+     "scarcityBaseline": 0
+    }
+   },
+   "travel": {
+    "n": 45,
+    "altered": 45,
+    "diff": {
+     "travelExposure": 45,
+     "routeReliabilityInverse": 9,
+     "movementUncertaintyPressure": 25,
+     "detourBurden": 21
+    }
+   },
+   "ecology": {
+    "n": 67,
+    "altered": 0,
+    "diff": {
+     "ecologicalFragility": 0,
+     "ecologicalStabilityInverse": 0,
+     "regenerationWeakness": 0,
+     "carryingCapacityBrittleness": 0
+    }
+   },
+   "predictability": {
+    "n": 3035,
+    "altered": 0,
+    "diff": {
+     "predictability": 0,
+     "ruptureFrequency": 0,
+     "cadenceIrregularity": 0,
+     "temporalTrustworthiness": 0
+    }
+   }
+  },
+  "support": {
+   "timing": {
+    "records": 3035,
+    "nominal": 11601,
+    "actual": 1229,
+    "unrelated": 10709,
+    "missing": 337,
+    "falseSupport": 1252,
+    "distinctWeights": 136,
+    "without": 2494,
+    "example": [
+     "band_80",
+     "macro_route_001"
+    ]
+   },
+   "food": {
+    "records": 3035,
+    "nominal": 3176,
+    "actual": 3176,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 104,
+    "without": 0,
+    "example": null
+   },
+   "routeLand": {
+    "records": 45,
+    "nominal": 120,
+    "actual": 202,
+    "unrelated": 0,
+    "missing": 82,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeWater": {
+    "records": 45,
+    "nominal": 1017,
+    "actual": 1017,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeCuts": {
+    "records": 45,
+    "nominal": 7,
+    "actual": 7,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 0,
+    "without": 38,
+    "example": null
+   },
+   "isolation": {
+    "records": 67,
+    "nominal": 50,
+    "actual": 50,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 2,
+    "without": 19,
+    "example": null
+   },
+   "road": {
+    "records": 67,
+    "nominal": 120,
+    "actual": 202,
+    "unrelated": 0,
+    "missing": 82,
+    "falseSupport": 0,
+    "distinctWeights": 25,
+    "without": 36,
+    "example": null
+   }
+  }
+ },
+ {
+  "i": 5,
+  "seed": 2027808484,
+  "auth": {
+   "version": "lab-measured-profile-scope-1",
+   "packet": "31c91b9dafde5c381318bc64592aa8be5e3f568f45464babed1c47b943f0fb1b",
+   "seed": 2027808484,
+   "i": 5,
+   "physical": "1e487892fa602da16b09e2bbe7ce162a12a8d5c8501f7cc0f7b3c44c79415790",
+   "masks": "4108a54a2f5c9757d329e04eaeaf7e7a9adbded5de3f60096341861ff3bf3415",
+   "total": 7003,
+   "derivation": "491b04b05819aff50dd2053045e4574c94038604a5ee3714f4b265eea0dc1508"
+  },
+  "labels": {
+   "climate": {
+    "n": 3757,
+    "altered": 1984,
+    "diff": {
+     "coldPressure": 0,
+     "heatPressure": 0,
+     "humidityPressure": 1965,
+     "climateExposurePressure": 1984
+    }
+   },
+   "seasonality": {
+    "n": 3757,
+    "altered": 658,
+    "diff": {
+     "seasonalityStrength": 658,
+     "annualSwingStrength": 658,
+     "environmentalCycleClarity": 658
+    }
+   },
+   "terrain": {
+    "n": 192,
+    "altered": 18,
+    "diff": {
+     "terrainHarshness": 18,
+     "slopeBurden": 0,
+     "fragmentationBurden": 0,
+     "mobilityTerrainPenalty": 16
+    }
+   },
+   "chokepoints": {
+    "n": 5,
+    "altered": 5,
+    "diff": {
+     "chokepointPressure": 5,
+     "failureImpactPressure": 3,
+     "dependencyConcentration": 5
+    }
+   },
+   "isolation": {
+    "n": 64,
+    "altered": 0,
+    "diff": {
+     "isolationPressure": 0,
+     "supportDelayBurden": 0,
+     "peripheralExposure": 0,
+     "accessFragility": 0
+    }
+   },
+   "food": {
+    "n": 3757,
+    "altered": 0,
+    "diff": {
+     "foodStress": 0,
+     "foodReliabilityInverse": 0,
+     "fertilitySupportInverse": 0,
+     "scarcityBaseline": 0
+    }
+   },
+   "travel": {
+    "n": 45,
+    "altered": 45,
+    "diff": {
+     "travelExposure": 45,
+     "routeReliabilityInverse": 15,
+     "movementUncertaintyPressure": 32,
+     "detourBurden": 18
+    }
+   },
+   "ecology": {
+    "n": 192,
+    "altered": 0,
+    "diff": {
+     "ecologicalFragility": 0,
+     "ecologicalStabilityInverse": 0,
+     "regenerationWeakness": 0,
+     "carryingCapacityBrittleness": 0
+    }
+   },
+   "predictability": {
+    "n": 3757,
+    "altered": 0,
+    "diff": {
+     "predictability": 0,
+     "ruptureFrequency": 0,
+     "cadenceIrregularity": 0,
+     "temporalTrustworthiness": 0
+    }
+   }
+  },
+  "support": {
+   "timing": {
+    "records": 3757,
+    "nominal": 13240,
+    "actual": 1116,
+    "unrelated": 12530,
+    "missing": 406,
+    "falseSupport": 1517,
+    "distinctWeights": 104,
+    "without": 3339,
+    "example": [
+     "band_0",
+     "macro_route_002"
+    ]
+   },
+   "food": {
+    "records": 3757,
+    "nominal": 3900,
+    "actual": 3900,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 107,
+    "without": 0,
+    "example": null
+   },
+   "routeLand": {
+    "records": 45,
+    "nominal": 116,
+    "actual": 210,
+    "unrelated": 0,
+    "missing": 94,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeWater": {
+    "records": 45,
+    "nominal": 823,
+    "actual": 823,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeCuts": {
+    "records": 45,
+    "nominal": 14,
+    "actual": 14,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 0,
+    "without": 37,
+    "example": null
+   },
+   "isolation": {
+    "records": 192,
+    "nominal": 76,
+    "actual": 76,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 1,
+    "without": 117,
+    "example": null
+   },
+   "road": {
+    "records": 192,
+    "nominal": 116,
+    "actual": 210,
+    "unrelated": 0,
+    "missing": 94,
+    "falseSupport": 0,
+    "distinctWeights": 24,
+    "without": 163,
+    "example": null
+   }
+  }
+ },
+ {
+  "i": 6,
+  "seed": 1168653571,
+  "auth": {
+   "version": "lab-measured-profile-scope-1",
+   "packet": "1ca900947dd44cbc0316fbc906dda71dae1e81aaef3bc73f7a512dfcf8ae2c54",
+   "seed": 1168653571,
+   "i": 6,
+   "physical": "597be04c38bce799fdcd34e916f4886ef0c6b0683fa813fc37b3ad603ced1f90",
+   "masks": "e966126d2da1afea965bcaeb30d18ece7a82a0904be590dfb6abe4f942f364f7",
+   "total": 5894,
+   "derivation": "ec31d777d1cdf70c956e77156ccf0095c10da895a85a4ce8e6b136a895207587"
+  },
+  "labels": {
+   "climate": {
+    "n": 2969,
+    "altered": 1508,
+    "diff": {
+     "coldPressure": 0,
+     "heatPressure": 0,
+     "humidityPressure": 1488,
+     "climateExposurePressure": 1508
+    }
+   },
+   "seasonality": {
+    "n": 2969,
+    "altered": 404,
+    "diff": {
+     "seasonalityStrength": 404,
+     "annualSwingStrength": 404,
+     "environmentalCycleClarity": 404
+    }
+   },
+   "terrain": {
+    "n": 215,
+    "altered": 21,
+    "diff": {
+     "terrainHarshness": 21,
+     "slopeBurden": 0,
+     "fragmentationBurden": 0,
+     "mobilityTerrainPenalty": 14
+    }
+   },
+   "chokepoints": {
+    "n": 3,
+    "altered": 2,
+    "diff": {
+     "chokepointPressure": 2,
+     "failureImpactPressure": 1,
+     "dependencyConcentration": 2
+    }
+   },
+   "isolation": {
+    "n": 177,
+    "altered": 0,
+    "diff": {
+     "isolationPressure": 0,
+     "supportDelayBurden": 0,
+     "peripheralExposure": 0,
+     "accessFragility": 0
+    }
+   },
+   "food": {
+    "n": 2969,
+    "altered": 0,
+    "diff": {
+     "foodStress": 0,
+     "foodReliabilityInverse": 0,
+     "fertilitySupportInverse": 0,
+     "scarcityBaseline": 0
+    }
+   },
+   "travel": {
+    "n": 45,
+    "altered": 45,
+    "diff": {
+     "travelExposure": 45,
+     "routeReliabilityInverse": 3,
+     "movementUncertaintyPressure": 31,
+     "detourBurden": 18
+    }
+   },
+   "ecology": {
+    "n": 215,
+    "altered": 0,
+    "diff": {
+     "ecologicalFragility": 0,
+     "ecologicalStabilityInverse": 0,
+     "regenerationWeakness": 0,
+     "carryingCapacityBrittleness": 0
+    }
+   },
+   "predictability": {
+    "n": 2969,
+    "altered": 0,
+    "diff": {
+     "predictability": 0,
+     "ruptureFrequency": 0,
+     "cadenceIrregularity": 0,
+     "temporalTrustworthiness": 0
+    }
+   }
+  },
+  "support": {
+   "timing": {
+    "records": 2969,
+    "nominal": 8420,
+    "actual": 1058,
+    "unrelated": 7694,
+    "missing": 332,
+    "falseSupport": 1254,
+    "distinctWeights": 105,
+    "without": 2571,
+    "example": [
+     "band_3183",
+     "macro_route_005"
+    ]
+   },
+   "food": {
+    "records": 2969,
+    "nominal": 3119,
+    "actual": 3119,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 118,
+    "without": 0,
+    "example": null
+   },
+   "routeLand": {
+    "records": 45,
+    "nominal": 105,
+    "actual": 211,
+    "unrelated": 0,
+    "missing": 106,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeWater": {
+    "records": 45,
+    "nominal": 855,
+    "actual": 855,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeCuts": {
+    "records": 45,
+    "nominal": 4,
+    "actual": 4,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 0,
+    "without": 41,
+    "example": null
+   },
+   "isolation": {
+    "records": 215,
+    "nominal": 189,
+    "actual": 189,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 2,
+    "without": 29,
+    "example": null
+   },
+   "road": {
+    "records": 215,
+    "nominal": 105,
+    "actual": 211,
+    "unrelated": 0,
+    "missing": 106,
+    "falseSupport": 0,
+    "distinctWeights": 22,
+    "without": 189,
+    "example": null
+   }
+  }
+ },
+ {
+  "i": 11,
+  "seed": 2027109451,
+  "auth": {
+   "version": "lab-measured-profile-scope-1",
+   "packet": "ed34d39d62e34cf16108f536ab7cfee606c65c4a3f6812fa36d80e86a0801a1d",
+   "seed": 2027109451,
+   "i": 11,
+   "physical": "2206f7f7a6dc01fb3aad1b5642f667d98ae98b9dd53dc72af4d138389452dd94",
+   "masks": "014036782aee716ee54bc6251facf8e55b5639ac5501412818f676fb3441bc67",
+   "total": 6928,
+   "derivation": "980006dc5bdd9eced6bf7a4add24fb459928e22bb0a44e5f3d25a495832dff4a"
+  },
+  "labels": {
+   "climate": {
+    "n": 3637,
+    "altered": 1861,
+    "diff": {
+     "coldPressure": 0,
+     "heatPressure": 0,
+     "humidityPressure": 1854,
+     "climateExposurePressure": 1861
+    }
+   },
+   "seasonality": {
+    "n": 3637,
+    "altered": 622,
+    "diff": {
+     "seasonalityStrength": 622,
+     "annualSwingStrength": 622,
+     "environmentalCycleClarity": 622
+    }
+   },
+   "terrain": {
+    "n": 160,
+    "altered": 18,
+    "diff": {
+     "terrainHarshness": 18,
+     "slopeBurden": 0,
+     "fragmentationBurden": 0,
+     "mobilityTerrainPenalty": 8
+    }
+   },
+   "chokepoints": {
+    "n": 4,
+    "altered": 4,
+    "diff": {
+     "chokepointPressure": 4,
+     "failureImpactPressure": 3,
+     "dependencyConcentration": 4
+    }
+   },
+   "isolation": {
+    "n": 118,
+    "altered": 0,
+    "diff": {
+     "isolationPressure": 0,
+     "supportDelayBurden": 0,
+     "peripheralExposure": 0,
+     "accessFragility": 0
+    }
+   },
+   "food": {
+    "n": 3637,
+    "altered": 0,
+    "diff": {
+     "foodStress": 0,
+     "foodReliabilityInverse": 0,
+     "fertilitySupportInverse": 0,
+     "scarcityBaseline": 0
+    }
+   },
+   "travel": {
+    "n": 45,
+    "altered": 45,
+    "diff": {
+     "travelExposure": 45,
+     "routeReliabilityInverse": 6,
+     "movementUncertaintyPressure": 25,
+     "detourBurden": 19
+    }
+   },
+   "ecology": {
+    "n": 160,
+    "altered": 0,
+    "diff": {
+     "ecologicalFragility": 0,
+     "ecologicalStabilityInverse": 0,
+     "regenerationWeakness": 0,
+     "carryingCapacityBrittleness": 0
+    }
+   },
+   "predictability": {
+    "n": 3637,
+    "altered": 0,
+    "diff": {
+     "predictability": 0,
+     "ruptureFrequency": 0,
+     "cadenceIrregularity": 0,
+     "temporalTrustworthiness": 0
+    }
+   }
+  },
+  "support": {
+   "timing": {
+    "records": 3637,
+    "nominal": 13493,
+    "actual": 1231,
+    "unrelated": 12576,
+    "missing": 314,
+    "falseSupport": 1511,
+    "distinctWeights": 132,
+    "without": 3124,
+    "example": [
+     "band_3562",
+     "macro_route_001"
+    ]
+   },
+   "food": {
+    "records": 3637,
+    "nominal": 3793,
+    "actual": 3793,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 123,
+    "without": 0,
+    "example": null
+   },
+   "routeLand": {
+    "records": 45,
+    "nominal": 127,
+    "actual": 225,
+    "unrelated": 0,
+    "missing": 98,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeWater": {
+    "records": 45,
+    "nominal": 976,
+    "actual": 976,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 45,
+    "without": 0,
+    "example": null
+   },
+   "routeCuts": {
+    "records": 45,
+    "nominal": 16,
+    "actual": 16,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 0,
+    "without": 35,
+    "example": null
+   },
+   "isolation": {
+    "records": 160,
+    "nominal": 129,
+    "actual": 129,
+    "unrelated": 0,
+    "missing": 0,
+    "falseSupport": 0,
+    "distinctWeights": 2,
+    "without": 33,
+    "example": null
+   },
+   "road": {
+    "records": 160,
+    "nominal": 127,
+    "actual": 225,
+    "unrelated": 0,
+    "missing": 98,
+    "falseSupport": 0,
+    "distinctWeights": 27,
+    "without": 131,
+    "example": null
+   }
+  }
+ }
+]
