@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import sys
 import numpy as np
-from roots import ALL,CONFIRMED,fingerprint,read
+from roots import ALL,fingerprint,read
 from ledger5 import content
 from proof4 import unpack
 from approach import KEYS
@@ -21,6 +21,7 @@ def row(file,s):
 
 
 def inspect(q,out,s):
+    from roots import CONFIRMED
     src=CONFIRMED[s]
     receipts=row('approach',s)
     h=read(out/f'{s}-access.json')

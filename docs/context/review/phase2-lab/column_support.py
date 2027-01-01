@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 import json
 import numpy as np
-from roots import ALL,CONFIRMED,snapshot
+from roots import ALL,snapshot
 from sphere import Planet
 from pin import SHAPE
 from phaseclock import Thermal
@@ -61,6 +61,7 @@ def inputs(p,b,obs,mask):
 
 
 def survey(p,q,h,b,s,baseline):
+    from roots import CONFIRMED
     m,x,o,w=snapshot(p,q,s)
     sea=x['z']<=0
     low,high=inputs(p,b,o,sea)

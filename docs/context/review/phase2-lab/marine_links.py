@@ -6,7 +6,7 @@ import sys
 import json
 import numpy as np
 from approach_verify import row
-from roots import CONFIRMED,fingerprint,read
+from roots import fingerprint,read
 from ledger5 import content
 from water_support import read_geometry
 from sailing5 import candidate_path
@@ -153,6 +153,7 @@ def coverage(group,region,landing,by_member):
 
 
 def inspect(q,out,s):
+    from roots import CONFIRMED
     motion=read(out/f'{s}-motion.json')
     arrays=unpack(out/f'{s}-motion.npz')
     require(fingerprint(motion)==row('motion',s)['receipt'] and content(arrays)==motion['fields'],'access')

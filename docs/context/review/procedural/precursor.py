@@ -1,4 +1,5 @@
 """L1. Generate reservoirs before modern plate motion, water and admission."""
+from functools import cache
 import json
 import sys
 from pathlib import Path
@@ -12,11 +13,22 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent/'bodies'))
 import spatial as s
 
-KEYS = json.loads((HERE.parent/'provinces/keys.json').read_text())
+
 SIZE = 128, 256
 N = 128*256
 S = np.sqrt(4*np.pi*s.R**2/N)/s.STEP
 VERSION = 'macro.proceduralAncestry.labV1'
+
+
+# Historic controls are opened only by their explicit readers.
+@cache
+def _archive(name):
+    if name == 'KEYS':
+        return json.loads((HERE.parent/'provinces/keys.json').read_text())
+    raise AttributeError(name)
+
+
+__getattr__ = _archive
 
 
 def dump(obj):
@@ -53,6 +65,7 @@ def calibrate(folder):
 
 
 def generate(folder, i):
+    KEYS = _archive('KEYS')
     cfg = KEYS[i]['causal']
     scale, pools = calibrate(folder)
     addresses = {}
@@ -180,6 +193,7 @@ def polygons():
 
 
 def build(folder, i):
+    KEYS = _archive('KEYS')
     seed = KEYS[i]['seed']
     cfg = KEYS[i]['causal']
     state, proof = generate(folder,i)

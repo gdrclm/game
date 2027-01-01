@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import sys
 import numpy as np
-from roots import ALL,CONFIRMED,snapshot,read
+from roots import ALL,snapshot,read
 from sphere import Planet
 from material_share import source_check,shares,tests
 from crust import assemble,form,birth,inputs
@@ -47,6 +47,7 @@ def physical(p,seed,rock):
 
 
 def compare(p,d,q,out,s):
+    from roots import CONFIRMED
     m,x,obs,w=snapshot(p,q,s)
     src=inputs(s)
     start=birth(p,d,s)

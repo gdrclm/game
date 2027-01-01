@@ -8,7 +8,7 @@ import numpy as np
 from scipy.sparse.csgraph import connected_components
 from scipy.sparse import csr_matrix
 from approach_verify import row
-from roots import CONFIRMED,read,fingerprint
+from roots import read,fingerprint
 from water_support import read_geometry
 from shore_join import verify_ports
 from marine_links import parent,grouped,require
@@ -178,6 +178,7 @@ def geometry(p,wet,book,bank,mesh,rank,groups,arrivals):
 
 
 def analyze(p,q,out,s):
+    from roots import CONFIRMED
     cert=CONFIRMED[s]
     proof=read(out/f'{s}-motion.json')
     motion=unpack(out/f'{s}-motion.npz')

@@ -6,7 +6,7 @@ import numpy as np
 from scipy.sparse.csgraph import dijkstra,connected_components
 from scipy.sparse import csr_matrix
 from approach import measure,reference,KEYS
-from roots import ALL,CONFIRMED,snapshot,active,fingerprint,read
+from roots import ALL,snapshot,active,fingerprint,read
 from ledger5 import content
 from links5 import windows
 from proof4 import unpack
@@ -45,6 +45,7 @@ def contraction(t,p):
 
 
 def registered(q,out,s,t):
+    from roots import CONFIRMED
     b=next(r for r in read(Path(__file__).parent/'evidence'/'shore.json') if r['seed']==s)
     l=next(r for r in read(Path(__file__).parent/'evidence'/'locality.json') if r['seed']==s)
     src=read(out/f'{s}-contacts.json')
@@ -76,6 +77,7 @@ def labels(groups,t):
 
 
 def time_ref(q,s):
+    from roots import CONFIRMED
     actual=read(q/'sailing'/'cosine-1'/f'{s}.json')
     if not (CONFIRMED[s]['times']==fingerprint(actual) and CONFIRMED[s]['ledger']==actual['clock']):
         raise ValueError('unsynchronized contact evidence')
@@ -159,6 +161,7 @@ def at_clock(p,t,src,rank,local,main,bank,active_mask,n,dt):
 
 
 def calculate(p,q,out,s):
+    from roots import CONFIRMED
     m,x,obs,w,tick=snapshot(p,q,s,tick=True)
     t=surface(p,x,obs)
     contraction(t,p)

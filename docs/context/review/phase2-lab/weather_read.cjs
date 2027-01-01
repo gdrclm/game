@@ -5,14 +5,21 @@ const C=require('./carriers.cjs');
 const A=require('./weather_records.cjs');
 const W=require('./weather_owner.cjs');
 const F=require('./water_chain.cjs');
-const archived=require('./evidence/weather-checks.json');
-const other=require('./evidence/extended-records.json');
-const receipt=[...archived,...other.map(q=>q.result)];
-const seals=[...require('./evidence/weather-source.json'),...require('./evidence/extended-weather.json')];
-const extended=require('./evidence/extended-chain.json');
+let old;
+function archive(){
+    if(!old){
+        const archived=require('./evidence/weather-checks.json');
+        const other=require('./evidence/extended-records.json');
+        const receipt=[...archived,...other.map(q=>q.result)];
+        const seals=[...require('./evidence/weather-source.json'),...require('./evidence/extended-weather.json')];
+        old={receipt,seals,extended:require('./evidence/extended-chain.json')};
+    }
+    return old;
+}
 const trials=[5,6,10,11];
 
 function source(out,i){
+    const {seals,receipt,extended}=archive();
     const q=seals.find(x=>x.i===i),e=receipt.find(x=>x.i===i);
     const chain=extended.find(x=>x.trial===i);
     return readSource(out,q,e,chain);
@@ -91,4 +98,4 @@ if(require.main===module){
     const [out,...ids]=process.argv.slice(2);
     console.log(JSON.stringify((ids.length?ids.map(Number):trials).map(i=>probes(out,i)),null,1));
 }
-module.exports={source,readSource,probes,trials,seals,receipt};
+module.exports={source,readSource,probes,trials,get seals(){return archive().seals;},get receipt(){return archive().receipt;}};

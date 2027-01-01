@@ -1,12 +1,13 @@
 """Read the signed sea, all shores, and separately the actual landings, on the saved mixed grid."""
 import numpy as np
-from join5 import EVIDENCE,REPEATS,read,fingerprint
+from join5 import EVIDENCE,read,fingerprint
 from certified5 import frozen
 from tiles import surface,N,LIMIT,arc,digest
 from proof4 import unpack
 
 
 def measured(p,q,s):
+    from join5 import REPEATS
     cert=REPEATS.get(s) or read(EVIDENCE/f'{s}.json')[0]
     m,x,obs,_,_=frozen(p,q,cert)
     folder=q/'network'/m['mode']

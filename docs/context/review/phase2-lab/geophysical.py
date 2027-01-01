@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 import json
 import numpy as np
-from roots import ALL,CONFIRMED,snapshot
+from roots import ALL,snapshot
 from sphere import Planet,N
 from water_support import read_geometry
 from seeds import inputs
@@ -118,6 +118,7 @@ def derive(p,x,m,coord,drivers):
 
 
 def readout(p,q,out,s):
+    from roots import CONFIRMED
     m,x,obs,w=snapshot(p,q,s)
     data,coord=read_geometry(q,s)
     src=inputs(s)

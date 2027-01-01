@@ -5,7 +5,7 @@ import sys
 import numpy as np
 from sphere import Planet,N
 from tiles import surface,components
-from roots import snapshot,fingerprint,CONFIRMED
+from roots import snapshot,fingerprint
 from water_support import read_geometry
 from approach_run import contraction
 from ledger5 import content
@@ -130,6 +130,7 @@ def physical(p,x,clock,sea,n,t):
 
 
 def measure(p,q,out,s):
+    from roots import CONFIRMED
     m,x,obs,w,clock=snapshot(p,q,s,tick=True)
     data,coord=read_geometry(q,s)
     n=m['steps']

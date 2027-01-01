@@ -3,7 +3,7 @@ import json,sys
 from itertools import combinations
 from pathlib import Path
 import numpy as np
-from pin import PAIRS,digest,SHAPE
+from pin import digest,SHAPE
 from sphere import Planet,N
 from region import refine
 from strategy import coast,continents,labels,measure,paths,geometry,transport,evaluate,LIMIT
@@ -76,6 +76,7 @@ def survey(p,marine,graph,parent,ports,primary):
 
 
 def run(p,d,folder,i,prior=False):
+    from pin import PAIRS
     seed=PAIRS[i]['integrated']['seed']
     x=dict(np.load(folder/f'{seed}.npz'))
     log=json.loads((folder/f'{seed}.json').read_bytes())

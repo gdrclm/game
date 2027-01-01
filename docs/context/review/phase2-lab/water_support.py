@@ -2,15 +2,20 @@
 from pathlib import Path
 from hashlib import sha256
 import json
+from functools import cache
 import sys
 import numpy as np
-from roots import ALL,CONFIRMED,snapshot,fingerprint,read,HOME
+from roots import ALL,snapshot,fingerprint,read,HOME
 from sphere import Planet,N
 from proof4 import unpack
 from ledger5 import content
 
 VERSION='water-fields-1'
-ARCHIVE={r['seed']:r['phase2'] for r in read(HOME/'evidence'/'ten.json')}
+
+
+@cache
+def archived_phase2():
+    return {r['seed']:r['phase2'] for r in read(HOME/'evidence'/'ten.json')}
 
 
 def contact(p,land,clock,n,access):
@@ -37,9 +42,10 @@ def contact(p,land,clock,n,access):
 
 
 def read_geometry(q,s):
+    from roots import CONFIRMED
     folder=q/'projection'/'cosine-1'
     source=(folder/f'{s}-input.json').read_bytes()
-    pp=ARCHIVE[s]
+    pp=archived_phase2()[s]
     if sha256(source).hexdigest()!=pp['input']:
         raise ValueError('stale projection')
     data=json.loads(source)
@@ -55,6 +61,7 @@ def grouping(ids,prefix):
 
 
 def support(p,q,out,s):
+    from roots import CONFIRMED
     m,x,obs,w,clock=snapshot(p,q,s,tick=True)
     data,coord=read_geometry(q,s)
     land=x['z']>0
@@ -70,7 +77,7 @@ def support(p,q,out,s):
     output,summary=material(p,m,x,obs,clock,data,coord,cert,access)
     raw=json.dumps(output,separators=(',',':'),allow_nan=False).encode()
     (out/f'{s}-water.json').write_bytes(raw)
-    result=dict(seed=s,origin=cert['origin'],input=ARCHIVE[s]['input'],support=sha256(raw).hexdigest(),**summary)
+    result=dict(seed=s,origin=cert['origin'],input=archived_phase2()[s]['input'],support=sha256(raw).hexdigest(),**summary)
     print(s,result['regions'],result['noDry'],result['overlap'],file=sys.stderr,flush=True)
     return result
 

@@ -9,7 +9,6 @@ const A=require('./cadence.cjs');
 const R=C.owner('phase2/rhythm/index.js','inferScarcityCadenceSignals,createScoreMap,roundValue');
 const counts=x=>Number.isSafeInteger(x)&&x>=0;
 const names=W.names.slice(0,3);
-const support=require('./evidence/water-physical.json');
 
 function bind(table,old,n){
     const areas=new Map();
@@ -107,6 +106,7 @@ function scope(w,coverage,areas){
 }
 
 function run(q,out,receipt){
+    const support=require('./evidence/water-physical.json');
     const item=support.find(row=>row.seed===receipt.seed),w=C.source(q,out,item);
     const coverage=C.ownership(w.groups,w.support.mesh);
     const {areas,old,table}=read(w,item,out,receipt,coverage);

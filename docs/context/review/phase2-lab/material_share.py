@@ -4,7 +4,7 @@ import json
 import sys
 import numpy as np
 from scipy.sparse import csr_matrix
-from roots import ALL,CONFIRMED,snapshot
+from roots import ALL,snapshot
 from sphere import Planet
 from crust import movement,birth,inputs,address
 from pin import digest
@@ -71,6 +71,7 @@ def verify(p,d,m,x):
 
 
 def audit(p,d,q,s):
+    from roots import CONFIRMED
     m,x,obs,w=snapshot(p,q,s)
     donor,old,land,ocean=verify(p,d,m,x)
     before=x['meltDebit']>0

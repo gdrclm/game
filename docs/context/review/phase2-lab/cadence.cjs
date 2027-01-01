@@ -10,9 +10,6 @@ const R=C.owner('phase2/rhythm/index.js',
 const policy=R.SCARCITY_CADENCE_TIMING_POLICY;
 const probes=['cadence','persistence','recurrence'];
 const keys=W.names.slice(0,3);
-const support=require('./evidence/water-physical.json');
-const pairs=require('./evidence/intersections.json');
-const chain=require('./evidence/water-chain.json');
 const close=(v,x)=>Math.abs(v-x)<=2e-12*Math.max(1,v,x);
 const valid=x=>Number.isFinite(x)&&x>=0&&x<=1;
 const count=x=>Number.isSafeInteger(x)&&x>=0;
@@ -67,6 +64,7 @@ function verify(){
 }
 
 function intersections(blob,item,w,coverage){
+    const pairs=require('./evidence/intersections.json');
     const {seed}=item;
     const ref=pairs.find(r=>r.seed===seed);
     return fromSource(blob,ref,item,w,coverage);
@@ -162,6 +160,7 @@ function quarterly(w,coverage,local){
 }
 
 function run(q,out,item){
+    const chain=require('./evidence/water-chain.json');
     const w=C.source(q,out,item);
     const {seed}=item;
     const coverage=C.ownership(w.groups,w.support.mesh);
@@ -193,6 +192,7 @@ function run(q,out,item){
 }
 
 if(require.main===module){
+    const support=require('./evidence/water-physical.json');
     const [q,out,...ids]=process.argv.slice(2);
     const chosen=ids.length?ids.map(id=>support.find(v=>v.seed===+id)):support;
     console.log(JSON.stringify({version:'quarter-exposure-1',tests:verify(),probes,results:chosen.map(i=>run(q,out,i))},null,1));

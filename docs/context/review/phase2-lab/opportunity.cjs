@@ -7,8 +7,6 @@ const {join}=require('node:path');
 const C=require('./carriers.cjs');
 const R=require('./environment_records.cjs');
 const O=require('./opportunity_owner.cjs');
-const measures=require('./evidence/coast-physics.json');
-const outlets=require('./evidence/coast-outlets.json');
 const {gate}=require('../atlas5/strict5.cjs');
 const sum=a=>a.reduce((x,y)=>x+y,0);
 const ratio=(x,n)=>n?O.metric(x/n,'scaled hydrograph'):0;
@@ -17,7 +15,8 @@ const version='lab-physical-opportunity-1';
 const keys=['harborQualityScore','landingEaseScore','fishingPotentialScore','shoreDefenseScore',
     'inlandLinkBonusScore','coastalOpportunityScore','exceptionalityScore'];
 
-function source(out,i,env=R.items[i],e=measures[i],r=outlets[i],groundProof){
+function source(out,i,env=R.items[i],e=require('./evidence/coast-physics.json')[i],
+        r=require('./evidence/coast-outlets.json')[i],groundProof){
     const world=R.recordSource(out,env,groundProof),s=env.seed,mode=env.certificate.mode;
     const directory=join(out,mode,'bound');
     function read(name,q){
@@ -207,6 +206,6 @@ function trial(out,id,prepared){
 }
 if(require.main===module){
     const indices=process.argv.slice(3).map(Number);
-    console.log(JSON.stringify((indices.length?indices:measures.map((_,i)=>i)).map(j=>trial(process.argv[2],j)),null,1));
+    console.log(JSON.stringify((indices.length?indices:require('./evidence/coast-physics.json').map((_,i)=>i)).map(j=>trial(process.argv[2],j)),null,1));
 }
-module.exports={source,prepare,apply,anchor,keys,record,bind,interior,trial,measures};
+module.exports={source,prepare,apply,anchor,keys,record,bind,interior,trial,get measures(){return require('./evidence/coast-physics.json');}};

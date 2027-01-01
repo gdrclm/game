@@ -5,7 +5,7 @@ from pathlib import Path
 from types import SimpleNamespace
 import numpy as np
 
-from geology import (HERE, KEYS, RHO, BETA, REFERENCE, N, KM, DISTANCE, build, drivers,
+from geology import (HERE, RHO, BETA, REFERENCE, N, KM, DISTANCE, build, drivers,
                      origin, plates, transfer, solve, face_axes, digest)
 from sphere import Planet
 
@@ -165,6 +165,7 @@ def witness(p,field,maps,state,geo,matrix,raw,gap,shear,spans):
 
 
 def inspect(p,d,i):
+    from geology import KEYS
     geo = build(p,d,i)
     raw = drivers(i,False)
     trial = build(p,d,i,intervene=True)

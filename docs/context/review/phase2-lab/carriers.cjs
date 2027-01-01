@@ -7,10 +7,10 @@ const {createHash}=require('node:crypto');
 const {hash}=require('../atlas4/core.cjs');
 const {systems,owner}=require('../atlas4/private-owner.cjs').session();
 const {worldgenMacro:m,worldgenPhase2:p}=systems;
-const archival=new Map(require('../atlas5/evidence/ten.json').map(v=>[v.seed,v]));
 const rawHash=buffer=>createHash('sha256').update(buffer).digest('hex');
 const read=f=>JSON.parse(fs.readFileSync(f));
 function source(q,out,item) {
+    const archival=new Map(require('../atlas5/evidence/ten.json').map(v=>[v.seed,v]));
     const {seed}=item;
     const {phase2:receipt,certificate}=archival.get(seed);
     assert.equal(item.origin,certificate.origin);

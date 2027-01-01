@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Четыре полных запуска и классификация](review/phase2-lab/ROOT_ADMISSION.md), [холодный повтор G5](review/phase2-lab/ROOT_IMPORT.md).
-- [ ] Проверить источники PH-4, автономность RUN-1, выдачу G8 и оставшиеся [P0/P1](review/phase2-lab/DEFECTS.md).
+- [x] [Автономный T2](review/phase2-lab/ROOT_AUTONOMY.md), [четыре полных запуска и классификация](review/phase2-lab/ROOT_ADMISSION.md), [холодный повтор G5](review/phase2-lab/ROOT_IMPORT.md).
+- [ ] Проверить источники PH-4 и выдачу G8, затем оставшиеся [P0/P1](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

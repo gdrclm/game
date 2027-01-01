@@ -5,12 +5,11 @@ const fs=require('node:fs');
 const {join}=require('node:path');
 const C=require('./carriers.cjs');
 const P=require('./opportunity.cjs');
-const seals=require('./evidence/bearing-source.json');
-const prior=require('./evidence/opportunity.json');
-const arms=require('./evidence/marine-cascades.json');
-const limits=require('./evidence/marine-domains.json');
+const seals=()=>require('./evidence/bearing-source.json');
 
 function source(out,i){
+    const arms=require('./evidence/marine-cascades.json');
+    const prior=require('./evidence/opportunity.json');
     if(i<prior.length)return P.source(out,i);
     const x=arms[i-prior.length];
     return P.source(out,i,x.environment,x.physics,x.mouth);
@@ -61,7 +60,9 @@ function observe(x,y){
     }));
 }
 function evaluate(out,i){
-    const a=source(out,i),q=seals[i];
+    const limits=require('./evidence/marine-domains.json');
+    const prior=require('./evidence/opportunity.json');
+    const a=source(out,i),q=seals()[i];
     const {prepared,witness}=get(a,q);
     const base=JSON.parse(a.world.blob('opportunity-limits'));
     const proof=i<prior.length?prior[i]:limits[i-prior.length].ports;
@@ -110,6 +111,6 @@ function evaluate(out,i){
 }
 if(require.main===module){
     const ids=process.argv.slice(3).map(Number);
-    console.log(JSON.stringify((ids.length?ids:seals.map((v,j)=>j)).map(i=>evaluate(process.argv[2],i)),null,1));
+    console.log(JSON.stringify((ids.length?ids:seals().map((v,j)=>j)).map(i=>evaluate(process.argv[2],i)),null,1));
 }
-module.exports={source,get,observe,seals,bind};
+module.exports={source,get,observe,get seals(){return seals();},bind};

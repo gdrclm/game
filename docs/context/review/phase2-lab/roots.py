@@ -1,13 +1,25 @@
 """Immutable access to the retained physical and climatic owners. No generation or observer replay."""
+from functools import cache
 import numpy as np
-from join5 import HOME,REPEATS,EVIDENCE,ALL,read,fingerprint
+from join5 import HOME,EVIDENCE,ALL,read,fingerprint
 from certified5 import frozen
 from replay5 import receipt
 
-CONFIRMED={r['seed']:r['certificate'] for r in read(HOME/'evidence'/'ten.json')}
+
+# Historic controls are opened only by their explicit readers.
+@cache
+def _archive(name):
+    if name == 'CONFIRMED':
+        return {r['seed']:r['certificate'] for r in read(HOME/'evidence'/'ten.json')}
+    raise AttributeError(name)
+
+
+__getattr__ = _archive
 
 
 def snapshot(p,q,seed,*,tick=False):
+    from join5 import REPEATS
+    CONFIRMED = _archive('CONFIRMED')
     proof=REPEATS.get(seed) or read(EVIDENCE/f'{seed}.json')[0]
     certificate=CONFIRMED[seed]
     if proof['id']!=certificate['origin'] or proof['mode']!='cosine-1' or seed!=proof['seed']:

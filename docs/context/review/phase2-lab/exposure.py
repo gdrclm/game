@@ -5,7 +5,7 @@ import sys
 import json
 import numpy as np
 from sphere import Planet
-from roots import ALL,CONFIRMED,snapshot,read
+from roots import ALL,snapshot,read
 from water_support import read_geometry,contact
 from proof4 import fingerprint,unpack
 from ledger5 import content
@@ -14,6 +14,7 @@ E=Path(__file__).parent/'evidence'
 
 
 def measure(p,q,out,s):
+    from roots import CONFIRMED
     previous=next(t for t in read(E/'intersections.json') if t['seed']==s)
     m,x,obs,w,clock=snapshot(p,q,s,tick=True)
     inputs,coord=read_geometry(q,s)

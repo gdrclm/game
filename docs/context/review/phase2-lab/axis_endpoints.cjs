@@ -4,14 +4,14 @@ const assert=require('node:assert/strict');
 const C=require('./carriers.cjs');
 const WX=require('./weather_read.cjs');
 const {metric}=require('./opportunity_owner.cjs');
-const origins=require('./evidence/route-origins.json');
-const axes=require('./evidence/axis-reach.json');
 const hyd=C.owner('macro/continental-cohesion-analyzer.js',
     'buildSegmentCorePotentialSummary,buildSegmentFracturedPeripherySummary,summarizeSegmentHydrologyBurden');
 const net=C.owner('macro/connectivity-graph-builder.js',
     'createInlandLandNode,selectMajorRouteEndpoints,scoreMajorRouteEndpoint,MAX_MAJOR_ROUTE_ENDPOINTS');
 
 function source(out,i){
+    const axes=require('./evidence/axis-reach.json');
+    const origins=require('./evidence/route-origins.json');
     return measured(WX.source(out,i),origins.find(r=>r.i===i),axes.find(r=>r.i===i));
 }
 function measured(bundle,item,reach){

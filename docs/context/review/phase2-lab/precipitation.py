@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import sys
 import numpy as np
-from roots import ALL,CONFIRMED,snapshot
+from roots import ALL,snapshot
 from sphere import Planet
 from pin import SHAPE,KM
 
@@ -58,6 +58,7 @@ def earth(root,year):
 
 
 def world(p,q,s):
+    from roots import CONFIRMED
     m,x,o,w=snapshot(p,q,s)
     z=x['z']
     def sum3(name):

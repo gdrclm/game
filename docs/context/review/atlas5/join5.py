@@ -1,5 +1,6 @@
 """One certificate per world, no admission feedback or omission of unsupported outcomes."""
 from pathlib import Path
+from functools import cache
 import sys
 import json
 from hashlib import sha256
@@ -10,7 +11,17 @@ from verify_supply5 import compare
 
 ALL=PRIOR+BLIND
 EVIDENCE=HOME/'evidence'/'inputs'
-REPEATS={r['seed']:r for r in read(EVIDENCE/'replay-controls.json')}
+
+
+# Historic controls are opened only by their explicit readers.
+@cache
+def _archive(name):
+    if name == 'REPEATS':
+        return {r['seed']:r for r in read(EVIDENCE/'replay-controls.json')}
+    raise AttributeError(name)
+
+
+__getattr__ = _archive
 
 
 def subset(source,names):
@@ -18,6 +29,7 @@ def subset(source,names):
 
 
 def load(q,y,s):
+    REPEATS = _archive('REPEATS')
     if s in REPEATS:
         proof=REPEATS[s]
         assert proof['replay'] is True

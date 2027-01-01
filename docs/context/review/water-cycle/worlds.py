@@ -1,5 +1,6 @@
 """Read-only coupling from a completed L surface into a bounded water inventory."""
 from pathlib import Path
+from functools import cache
 import numpy as np
 from hashlib import sha256
 import json,sys,time
@@ -9,12 +10,22 @@ from transport import Flow,digest
 
 HOME=Path(__file__).parent
 EARTH=json.loads((HOME.parent/'earth/ledger.json').read_text())
-PAIRS=json.loads((HOME.parent/'procedural/results.json').read_text())['pairs']
 KM=EARTH['analogues']['volumeMean']['kmPerV']
 N=32768
 DX=1000*np.sqrt(4*np.pi*EARTH['radiusKm']**2/N)
 KGM=KM*1000*1020
 SHAPE=(128,256)
+
+
+# Historic controls are opened only by their explicit readers.
+@cache
+def _archive(name):
+    if name == 'PAIRS':
+        return json.loads((HOME.parent/'procedural/results.json').read_text())['pairs']
+    raise AttributeError(name)
+
+
+__getattr__ = _archive
 
 
 def allocate(folder,w,z):
@@ -52,6 +63,7 @@ def allocate(folder,w,z):
 
 
 def model(src,index):
+    PAIRS = _archive('PAIRS')
     pair=PAIRS[index]
     w=pair['integrated']
     seed=w['seed']

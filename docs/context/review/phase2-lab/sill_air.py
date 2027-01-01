@@ -5,7 +5,7 @@ import json
 import numpy as np
 from scipy import sparse
 from scipy.sparse.linalg import factorized
-from roots import ALL,CONFIRMED,snapshot
+from roots import ALL,snapshot
 from simulation import inputs,SHAPE,Planet
 from calendar5 import Schedule
 from sphere import transport,dot
@@ -78,6 +78,7 @@ def probe(p,air,vap,flux,left,right,dt,peak,terrain):
 
 
 def run(p,q,s):
+    from roots import CONFIRMED
     m,x,obs,w=snapshot(p,q,s)
     wind=prescribed_wind(p,m,obs)
     sched=Schedule(p,x['z'].reshape(SHAPE),inputs(s)['wind'],'cosine',1)

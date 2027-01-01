@@ -5,7 +5,7 @@ import numpy as np
 from scipy.sparse import csr_matrix,diags
 from scipy.sparse.linalg import expm_multiply
 from pin import DAY,KM,SHAPE,digest
-from geology import (LINEAGE,drivers,plates,face_axes,transfer,origin,solve,KEYS,
+from geology import (drivers,plates,face_axes,transfer,origin,solve,
                      RHO,N,REFERENCE,digest as sha)
 from geology_check import jumps
 from vertical import G
@@ -15,6 +15,7 @@ LAB='worldgen-v1-06a2m-atlas-3'
 
 
 def birth(p,d,i):
+    from geology import LINEAGE
     proof=LINEAGE[i]['checks']
     seed=proof['seed']
     # Unordered library for a paired, fixed-stock intervention.
@@ -99,6 +100,7 @@ def abrade(p,z,layers,air):
 
 
 def build(p,d,i,diagnose=False):
+    from geology import KEYS
     seed=KEYS[i]['seed']
     raw=drivers(i)
     W=raw['W']['equivalentDepth']

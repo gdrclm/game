@@ -4,7 +4,7 @@ import numpy as np
 import sys
 import json
 from sill_air import columnAbove,projected,probe
-from roots import ALL,CONFIRMED,snapshot,read
+from roots import ALL,snapshot,read
 from simulation import inputs,SHAPE,Planet
 from calendar5 import Schedule
 from thermo import specific,G
@@ -93,6 +93,7 @@ def controls():
 
 
 def test(p,q,s):
+    from roots import CONFIRMED
     m,x,obs,w=snapshot(p,q,s)
     wind=prescribed_wind(p,m,obs)
     sched=Schedule(p,x['z'].reshape(SHAPE),inputs(s)['wind'],'cosine',1)

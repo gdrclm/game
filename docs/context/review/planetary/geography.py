@@ -10,7 +10,7 @@ import numpy as np
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components, dijkstra
 
-from pin import PAIRS
+
 from worlds import N, EARTH
 
 LIMIT = max(12, round(.025*N))
@@ -212,6 +212,7 @@ def routes(planet, x, graph, anchor, footprint, wet, vectors):
 
 def measure(planet,z,down,src,index):
     """Use only the inherited M surface, q, physical regional sources and actual links."""
+    from pin import PAIRS
     w = PAIRS[index]['integrated']
     seed = w['seed']
     maps = json.loads((src/'i'/f'{seed}-maps.json').read_bytes())
@@ -290,6 +291,7 @@ def measure(planet,z,down,src,index):
 
 
 if __name__=='__main__':
+    from pin import PAIRS
     from sphere import Planet
     p=Planet()
     src=Path(sys.argv[1])/'causal-slip'

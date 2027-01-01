@@ -1,4 +1,5 @@
 """Reconstruct the archived carrier state only where the source arrays are needed."""
+from functools import cache
 import json,sys
 from pathlib import Path
 import numpy as np
@@ -6,8 +7,20 @@ HERE=Path(__file__).resolve().parent
 BASE=HERE.parent/'air-balance'
 sys.path.insert(0,str(BASE))
 from carrier import columns,project,DAY,digest
-from worlds import PAIRS,SHAPE,DX,KM,model
+from worlds import SHAPE,DX,KM,model
 from cycle import season
+
+
+# Historic controls are opened only by their explicit readers.
+@cache
+def _archive(name):
+    if name == 'PAIRS':
+        from worlds import PAIRS
+        return PAIRS
+    raise AttributeError(name)
+
+
+__getattr__ = _archive
 
 
 def setup(d,i,wrap=False):

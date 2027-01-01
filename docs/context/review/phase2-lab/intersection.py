@@ -4,7 +4,7 @@ import numpy as np
 from hashlib import sha256
 import sys
 import json
-from roots import ALL,CONFIRMED,snapshot,read
+from roots import ALL,snapshot,read
 from water_support import read_geometry
 from sphere import Planet,N
 
@@ -16,6 +16,7 @@ def unique_cell(data,offset):
 
 
 def measure(p,q,out,s):
+    from roots import CONFIRMED
     m,x,obs,w,clock=snapshot(p,q,s,tick=True)
     inputs,coord=read_geometry(q,s)
     ref=next(r for r in read(E/'water-physical.json') if r['seed']==s)

@@ -8,9 +8,9 @@ const B=require('./edge_binding.cjs');
 const E=require('./axis_endpoints.cjs');
 const C=require('./carriers.cjs');
 const {compare}=require('./archipelago_checks.cjs');
-const {controls:control}=require('./evidence/strategy-land.json');
 
 function bridges(){
+    const {controls:control}=require('./evidence/strategy-land.json');
     const profile=states=>{
         const cells=[3,4,5,6,7];
         const codes=[],map=[];

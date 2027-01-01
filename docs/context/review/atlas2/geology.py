@@ -2,7 +2,7 @@
 import json
 import os
 import subprocess
-from functools import lru_cache
+from functools import cache, lru_cache
 from hashlib import sha256
 from pathlib import Path
 
@@ -12,14 +12,26 @@ from sphere import xyz, dot, R
 from worlds import SHAPE, N, KM, EARTH
 
 HERE = Path(__file__).resolve().parent
-KEYS = json.loads((HERE.parent/'provinces/keys.json').read_bytes())
-PINS = json.loads((HERE.parent/'procedural/determinism.json').read_bytes())
-LINEAGE = json.loads((HERE.parent/'procedural/lineage.json').read_bytes())
 RHO = EARTH['mantle'][1]
 BETA = EARTH['water']/RHO
 REFERENCE = EARTH['T0']*(1-EARTH['rho0']/RHO)
 # One bounded transport interval. The legacy vectors have no time calibration.
 DISTANCE = 30000.
+
+
+# Historic controls are opened only by their explicit readers.
+@cache
+def _archive(name):
+    if name == 'KEYS':
+        return json.loads((HERE.parent/'provinces/keys.json').read_bytes())
+    elif name == 'PINS':
+        return json.loads((HERE.parent/'procedural/determinism.json').read_bytes())
+    elif name == 'LINEAGE':
+        return json.loads((HERE.parent/'procedural/lineage.json').read_bytes())
+    raise AttributeError(name)
+
+
+__getattr__ = _archive
 
 
 def digest(a):
@@ -29,6 +41,7 @@ def digest(a):
 @lru_cache(None)
 def drivers(i,intervene=False):
     # Reuse only raw draws. No planar contact, support or final surface is read.
+    KEYS = _archive('KEYS')
     script = """
     const {hook,kinematics,m}=require('../segmented/source.cjs');
     require('../procedural/axis.cjs')(hook,Number(process.argv[1]));
@@ -44,6 +57,9 @@ def drivers(i,intervene=False):
 
 
 def origin(d,i):
+    KEYS = _archive('KEYS')
+    LINEAGE = _archive('LINEAGE')
+    PINS = _archive('PINS')
     seed = KEYS[i]['seed']
     pin = PINS[i]
     proof = json.loads((d/f'causal{seed}-stocks.json').read_bytes())['proof']
@@ -135,6 +151,7 @@ def solve(free,W):
 
 
 def build(p,d,i,*,intervene=False):
+    KEYS = _archive('KEYS')
     raw = drivers(i,intervene)
     W = raw['W']['equivalentDepth']
     layers,core,proof = origin(d,i)

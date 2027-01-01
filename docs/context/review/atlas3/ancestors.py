@@ -4,7 +4,8 @@ from pathlib import Path
 from types import SimpleNamespace
 import numpy as np
 from heritage import (birth,build,drivers,origin,solve,free,KM,REFERENCE,N,
-                      face_axes,plates,transfer,abrade,digest,KEYS,jumps)
+                      face_axes,plates,transfer,abrade,digest,jumps)
+from geology import KEYS
 from sphere import Planet,arc
 from geology_check import rotation,synthetic
 from geology import build as prior

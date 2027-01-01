@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[T3 от корня](review/phase2-lab/ROOT_ADMISSION.md) завершён. G1 и G2 подтверждены в 4/4, [G5](review/phase2-lab/ROOT_IMPORT.md) на успешном экспорте. 3/4 получили воспроизводимый отказ tension_vs_relief. Идут PH-4 и RUN-1. Статус разработки — интеграция, F8/F9 открыты.
+[Автономная сборка](review/phase2-lab/ROOT_AUTONOMY.md) подтвердила строгий T2 1541067307 и ранний отказ 32621092 без архивов миров. [T3 от корня](review/phase2-lab/ROOT_ADMISSION.md) дал один экспорт и три отказа по балансу. Идут PH-4 и подготовка G8. Основная версия, F8/F9 без изменения.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

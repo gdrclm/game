@@ -10,7 +10,7 @@ from ground import read_solid
 from simulation import inputs,digest,season_signature,yearly,SHAPE,N,Planet,DAY
 from proof4 import fingerprint,mass,events,season,unpack,read
 from precipitation import weighted
-from roots import snapshot,CONFIRMED
+from roots import snapshot
 from pin import KM
 
 MODE='layer-2-16-1'
@@ -86,6 +86,7 @@ def evaluate(o,x):
 
 
 def summary(p,q,out,s,**kw):
+    from roots import CONFIRMED
     m,x,o,w,fields,atm,proof=verify(p,out,s,**kw)
     old,y,obs,_,_=snapshot(p,q,s,tick=True)
     assert m['W']==old['W'] and m['streams']==old['streams']

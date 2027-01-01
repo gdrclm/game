@@ -5,7 +5,8 @@ import sys
 import json
 import numpy as np
 from scipy.sparse.csgraph import dijkstra
-from local_water import require,read,digest,content,fingerprint,unpack,row,windows,Planet,CONFIRMED
+from local_water import require,read,digest,content,fingerprint,unpack,row,windows,Planet
+from roots import CONFIRMED
 from shore_source import measured
 from shore_join import verify
 

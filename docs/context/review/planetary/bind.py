@@ -2,7 +2,8 @@
 import json,sys,subprocess
 from pathlib import Path
 import numpy as np
-from geography import measure,PAIRS
+from geography import measure
+from pin import PAIRS
 from sphere import Planet
 from pin import SHAPE
 from transport import digest

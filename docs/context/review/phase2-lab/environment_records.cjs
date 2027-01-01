@@ -11,8 +11,6 @@ const cadence=require('./cadence.cjs');
 const dry=require('./dry.cjs');
 const gate=require('../atlas5/strict5.cjs').gate;
 const version='lab-spherical-environment-1';
-const items=require('./evidence/environments.json');
-const scopes=require('./evidence/environments-scope.json');
 const sortedHash=value=>C.hash(Object.fromEntries(Object.keys(value).sort().map(k=>[k,value[k]])));
 
 function links(s,streams,certificate){
@@ -130,4 +128,4 @@ function checkGate(w){
         accepted:available.filter(k=>!rejected.some(v=>v.collection===k)),block};
 }
 
-module.exports={recordSource,supportAt,checkGate,items,scopes,portsOfSea,links};
+module.exports={recordSource,supportAt,checkGate,get items(){return require('./evidence/environments.json');},get scopes(){return require('./evidence/environments-scope.json');},portsOfSea,links};
