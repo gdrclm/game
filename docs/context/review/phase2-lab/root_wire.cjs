@@ -75,14 +75,16 @@ function open(out,file,seed,algorithm,reference){
     const value=JSON.parse(raw);
     assert.deepEqual(value.physical.files,manifest(out,seed),'stale physical sources');
     assert.equal(C.hash(value.physical),reference.physical);
-    const {bound}=R.boundFrom(out);
+    const source=R.boundFrom(out);
+    const {bound}=source;
+    assert.deepEqual(source.projection.proof,value.projection);
     assert.deepEqual(phase0(seed,bound),value.phase0);
     S.gate(bound)(value.phase1,value.strategy);
     assert.equal(value.source,C.hash(value.strategy));
     assert.equal(value.packet,C.hash(value.phase1));
     assert.deepEqual(V.family(value.phase2.validationReport).problems,[]);
     assert.equal(value.phase2.validationReport.finalStatus,'pass');
-    return {world:value,bound};
+    return {world:value,...source};
 }
 function stored(out){
     const {bound}=R.boundFrom(out);

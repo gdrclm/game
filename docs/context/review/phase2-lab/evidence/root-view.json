@@ -1,0 +1,153 @@
+{
+ "root": "9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+ "receipt": {
+  "version": "lab-sphere-gameplay-projection-1",
+  "id": "lab-sphere-gameplay-projection-1:9b076dbc006097dcdc7bea2c211f6592db604f0aee359addfba5f970b9e021b4",
+  "root": {
+   "seed": 1541067307,
+   "algorithm": "paths-phase2-sphere-lab-1",
+   "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+   "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc"
+  },
+  "sha256": "de86bd365535495bb96c09d415e7c5e29b070f96c18c2f1dbca88c024f7f031a",
+  "stored": 616151,
+  "bytes": 6296268,
+  "addresses": 5650,
+  "direct": 5580,
+  "channels": 49
+ },
+ "layers": {
+  "traversal": [
+   "traversalPressure",
+   "terrainPenaltyExpectation",
+   "routeFragility",
+   "routeWindowReliability",
+   "chokepointTraversalStress",
+   "detourBurden"
+  ],
+  "survival": [
+   "foodReliability",
+   "waterReliability",
+   "shelterReliability",
+   "recoveryTempo",
+   "exposurePersistence",
+   "scarcityPressure"
+  ],
+  "hazard": [
+   "hazardIntensity",
+   "hazardVolatility",
+   "weatherAggression",
+   "ruptureFrequency",
+   "catastropheRisk",
+   "disruptionCadence"
+  ],
+  "relief": [
+   "safeWindowFrequency",
+   "stableZoneLikelihood",
+   "recoveryWindowStrength",
+   "resourcePocketLikelihood",
+   "temporaryCalmLikelihood",
+   "navigableIntervalStrength"
+  ]
+ },
+ "sites": {
+  "records": 67,
+  "noLand": 11,
+  "noClass": 0,
+  "landCellCount": 7749,
+  "classifiedLandCells": 6666,
+  "shelteredLandCells": 2377,
+  "wateredLandCells": 1081,
+  "reachableCellCount": 6666,
+  "sourceTicks": 12441198,
+  "renewedPathTicks": 16766358,
+  "unmeasuredExposure": 0
+ },
+ "routes": {
+  "routes": 45,
+  "seasonal": 11,
+  "detourTime": 11,
+  "affected": 28,
+  "windows": 574,
+  "stormWindows": 50,
+  "unavailable": 0,
+  "allInScope": 0,
+  "someInScope": 0,
+  "windowsWithinScope": 0
+ },
+ "wind": {
+  "records": 3035,
+  "cells": 32768,
+  "peakChanges": 1146880,
+  "scoped": 252995,
+  "unscoped": 1803,
+  "strong": {
+   "over": 155834,
+   "inside": 45836,
+   "bounded": 81136,
+   "active": 1211,
+   "noObservedSpell": 1824
+  },
+  "storm": {
+   "over": 721,
+   "inside": 0,
+   "bounded": 39,
+   "active": 68,
+   "noObservedSpell": 2967
+  }
+ },
+ "negative": [
+  "missing clock",
+  "foreign calendar",
+  "missing route",
+  "chance for observation",
+  "assumed support",
+  "lost climate band",
+  "swapped coverage",
+  "rewritten path length",
+  "absent profile",
+  "unverified source",
+  "changed route duration",
+  "changed calm",
+  "fabricated address",
+  "changed source identity",
+  "unsupported register",
+  "null shelter to number"
+ ],
+ "imported": {
+  "version": "lab-sphere-gameplay-projection-1",
+  "id": "lab-sphere-gameplay-projection-1:9b076dbc006097dcdc7bea2c211f6592db604f0aee359addfba5f970b9e021b4",
+  "root": {
+   "seed": 1541067307,
+   "algorithm": "paths-phase2-sphere-lab-1",
+   "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+   "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc"
+  },
+  "sha256": "de86bd365535495bb96c09d415e7c5e29b070f96c18c2f1dbca88c024f7f031a",
+  "stored": 616151,
+  "bytes": 6296268,
+  "addresses": 5650,
+  "direct": 5580,
+  "channels": 49
+ },
+ "opening": {
+  "version": "lab-sphere-gameplay-projection-1",
+  "id": "lab-sphere-gameplay-projection-1:9b076dbc006097dcdc7bea2c211f6592db604f0aee359addfba5f970b9e021b4",
+  "root": {
+   "seed": 1541067307,
+   "algorithm": "paths-phase2-sphere-lab-1",
+   "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+   "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc"
+  },
+  "sha256": "de86bd365535495bb96c09d415e7c5e29b070f96c18c2f1dbca88c024f7f031a",
+  "stored": 616151,
+  "bytes": 6296268,
+  "addresses": 5650,
+  "direct": 5580,
+  "channels": 49
+ },
+ "clockCases": 8192,
+ "clockNegatives": 7,
+ "peakCases": 5,
+ "peakNegatives": 4
+}

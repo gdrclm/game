@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Четыре полных запуска и классификация](review/phase2-lab/ROOT_ADMISSION.md), [автономность](review/phase2-lab/ROOT_AUTONOMY.md), [12 адресных вмешательств](review/phase2-lab/RECOVERY_ADDRESSES.md).
+- [x] [Четыре запуска](review/phase2-lab/ROOT_ADMISSION.md), [адреса](review/phase2-lab/RECOVERY_ADDRESSES.md), [24 оси после импорта](review/phase2-lab/ROOT_VIEW.md).
 - [ ] G8, проверка оставшихся [P0/P1](review/phase2-lab/DEFECTS.md), T4 и сверка требований выпуска.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)

@@ -42,7 +42,12 @@ const IDS={macroRoutes:'routeId',reliefRegions:'reliefRegionId',climateBands:'cl
     riverBasins:'riverBasinId',chokepoints:'chokepointId',isolatedZones:'zoneId'};
 const UNIT='normalized_model_index';
 const token=(kind,id)=>kind+':'+id;
-function fieldIndex(a,b){
+function fieldIndex(a,b,clocks){
+    if(clocks!==undefined){
+        assert.equal(a.marineRouteSurvey?.landWaterSource,'signed-refined-sphere-8');
+        assert.equal(clocks.size,a.macroRoutes.length);
+        assert.equal(a.marineRouteSurvey.weatherByRoute.length,clocks.size);
+    }
     const p=b.pressureFieldPackage,r=b.environmentalRhythmPackage;
     assert.equal(b.validationReport.finalStatus,'pass');
     assert.equal(b.validationReport.sourcePressureFieldPackageId,p.packageId);
@@ -62,6 +67,7 @@ function fieldIndex(a,b){
     }
     const fields={},known=new Map();
     const weather=new Map((a.marineRouteSurvey?.weatherByRoute||[]).map(row=>[row.routeId,row]));
+    if(clocks)assert.equal(weather.size,clocks.size);
     for(const [owner,pkg] of [['pressure',p],['rhythm',r]]){
         const summaries=b.summaries[owner];
         assert.deepEqual(summaries[owner].summaries,pkg.summaries);
@@ -97,11 +103,20 @@ function fieldIndex(a,b){
                     if(domain==='navigation'){
                         const measured=weather.get(row.recordId);
                         if(measured){
-                            const {value,...context}=row.pathTiming||{};
-                            assert.deepEqual(context,measured,'route weather source');
+                            const {value,...all}=row.pathTiming||{};
+                            if(clocks){
+                                const {clock,coarse,coarsePath,...context}=all;
+                                const expected=clocks.get(row.recordId);
+                                assert.deepEqual(context,measured,'route weather source');
+                                assert(expected&&Object.hasOwn(expected.scores,key),'unbound lane');
+                                assert.deepEqual(clock,expected.clock,'wrong path calendar');
+                                assert([coarse,coarsePath].every(v=>Number.isFinite(v)&&v>=0&&v<=1));
+                                assert.equal(value,row.value);
+                                assert.equal(value,Math.round(expected.scores[key]*1e6)/1e6,'window share');
+                            }else assert.deepEqual(all,measured,'route weather source');
                             assert(Number.isFinite(value)&&value>=0&&value<=1,'route timing range');
                             pathTiming.push([binding,structuredClone(row.pathTiming)]);
-                        }else assert(!row.pathTiming,'unsupported weather record');
+                        }else assert(!clocks&&!row.pathTiming,'unsupported weather record');
                     }
                     values.push([binding,row.value]);
                 }
@@ -118,6 +133,15 @@ function fieldIndex(a,b){
     return {fields,bindings:[...known.values()]};
 }
 
+function routeStructure(a,b){
+    return {owner:'measured',recordType:'macroRoutes',units:'source_indices',
+        sourcePackageId:b.validationReport.sourceMacroGeographyPackageId,sourcePath:['macroRoutes'],
+        values:a.macroRoutes.map(({routeId,fragility,redundancy,baseCost})=>{
+            assert([fragility,redundancy,baseCost].every(v=>Number.isFinite(v)&&v>=0&&v<=1),'route inputs');
+            return [token('macroRoutes',routeId),{fragility,redundancy,baseCost}];
+        })};
+}
+
 function support(a,b,fields){
     const coverage=a.environmentalCoverage;
     const refuges=coverage.reliefRefuges;
@@ -129,12 +153,7 @@ function support(a,b,fields){
     fields.localWaterAccess=physical(['environmentalCoverage','localWater','reliefRegions'],'macro_water_access');
     fields.windShelter.coverage=[];
     fields.wateredShelter.patches=[];
-    fields.routeStructure={owner:'measured',recordType:'macroRoutes',units:'source_indices',
-        sourcePackageId:b.validationReport.sourceMacroGeographyPackageId,sourcePath:['macroRoutes'],
-        values:a.macroRoutes.map(({routeId,fragility,redundancy,baseCost})=>{
-            assert([fragility,redundancy,baseCost].every(v=>Number.isFinite(v)&&v>=0&&v<=1),'route inputs');
-            return [token('macroRoutes',routeId),{fragility,redundancy,baseCost}];
-        })};
+    fields.routeStructure=routeStructure(a,b);
     for(const {reliefRegionId:id} of a.reliefRegions){
         const k=token('reliefRegions',id),ref=refuges.regions[id];
         const n=coverage.reliefRegions[id].landCellCount;
@@ -158,6 +177,9 @@ function support(a,b,fields){
 function project(a,b){
     const {fields,bindings}=fieldIndex(a,b);
     const windMethod=support(a,b,fields);
+    return assemble(a,b,fields,bindings,windMethod);
+}
+function assemble(a,b,fields,bindings,windMethod,version=VERSION){
     const layers={},selected=new Set();
     for(const [layer,axes] of Object.entries(MAPPING)){
         layers[layer]={};
@@ -177,7 +199,7 @@ function project(a,b){
     const recovery=r.summaries.recoverySummary;
     const windows=r.summaries.windowSummary;
     assert(recovery&&windows&&p.summaries.traversalSummary&&p.summaries.survivalSummary);
-    return {version:VERSION,projectionId:VERSION+':'+hash([a,b]),sourcePressureProfileId:p.packageId,
+    return {version,projectionId:version+':'+hash([a,b]),sourcePressureProfileId:p.packageId,
         sourceRhythmProfileId:r.packageId,recordBindingProfileIds:addresses,recordBindingContextId:p.recordBindingContextId,
         sourceProfiles:{pressure:p.regionalProfiles.map(v=>v.profileId),rhythm:r.regionalProfiles.map(v=>v.profileId)},
         ...layers,channels,windMethod,summaries:{pressureSummary:p.summaries.pressureSummary,rhythmSummary:r.summaries.rhythmSummary,
@@ -193,4 +215,4 @@ function checkView(view,w,expectedHash){
     if(hash(view)!==hash(fromVerified(w,expectedHash)))throw new Error('projection deviates from source');
     return true;
 }
-module.exports={VERSION,MAPPING,fromVerified,checkView,fieldIndex};
+module.exports={VERSION,MAPPING,fromVerified,checkView,fieldIndex,assemble,routeStructure};

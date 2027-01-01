@@ -45,12 +45,18 @@ function wind(c,d){
     return {ref,readings:W.bind(c,JSON.parse(raw),ref,frame)};
 }
 
-function prepare(source){
+function observations(source){
     const {bound:b,receipts:d}=source;
     const c=b.x.c,{w}=c.v;
     const space=S.space(b,d['profile-footprints']);
     const nav=N.bind(b,space,d['navigation-support'],w.blob('nav-clock'),w.blob('line-wind'));
     const context=T.bind(b,wind(c,d),d['storm-source'],w.blob('storm-expectation'));
+    return {space,nav,context};
+}
+
+function prepare(source){
+    const {bound:b}=source;
+    const {space,nav,context}=observations(source);
     const risk=H.project(context);
     const layers=[M.patch(source,space,nav),T.patch(source,context),H.patch(risk),F.patch(b,space),A.patch(b,space)];
     const bound=E.register(source,layers);
@@ -92,4 +98,4 @@ function execute(out,assess=false){
     return report;
 }
 if(require.main===module)console.log(JSON.stringify(execute(process.argv[2],process.argv[3]==='--assess')));
-module.exports={wind,prepare,execute};
+module.exports={wind,observations,prepare,execute};

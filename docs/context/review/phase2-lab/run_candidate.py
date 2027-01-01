@@ -91,7 +91,7 @@ def complete(job,assess=False):
     return result
 
 
-def execute(out,seed,*,assess=False):
+def execute(out,seed,*,assess=False,handoff=False):
     seed32(seed)
     out.mkdir(parents=True,exist_ok=False)
     started=time.monotonic()
@@ -101,8 +101,14 @@ def execute(out,seed,*,assess=False):
             wall=steps.elapsed,maxRSSKiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
             maxChildRSSKiB=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
     try:
-        job=physical(out,seed,steps,assess)
-        return steps.call('phase2',complete,job,assess)
+        job=physical(out,seed,steps,assess or handoff)
+        result=steps.call('phase2',complete,job,assess or handoff)
+        if handoff and result['exported'] and result['eligible']:
+            del job
+            answer=steps.call('projection',node,'root_open',out,out/'world.json.gz',str(seed),VERSION,sys.executable)
+            result['view']=answer['view']
+            emit(out/'view.json',answer['view'])
+        return result
     except PhysicalRefusal as error:
         stage,reasons=error.args
         status=dict(version=VERSION,seed=seed,stage=stage,status='geographic',eligible=False,
@@ -118,5 +124,6 @@ if __name__=='__main__':
     parser.add_argument('seed',type=int)
     parser.add_argument('out',type=Path)
     parser.add_argument('--assess',action='store_true',help='Measure geographic suitability on the same input')
+    parser.add_argument('--handoff',action='store_true',help='Assess and project only the verified admitted world')
     args=parser.parse_args()
-    print(json.dumps(execute(args.out.resolve(),args.seed,assess=args.assess),allow_nan=False))
+    print(json.dumps(execute(args.out.resolve(),args.seed,assess=args.assess,handoff=args.handoff),allow_nan=False))

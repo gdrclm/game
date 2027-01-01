@@ -3,6 +3,7 @@ from pathlib import Path
 import argparse
 import gzip
 import json
+import sys
 import time
 from tempfile import mkdtemp
 from run_candidate import VERSION, execute, seed32, node, emit
@@ -28,7 +29,7 @@ def compare(file,canonical):
                 return
 
 
-def restore(file,out,seed,version):
+def restore(file,out,seed,version,*,handoff=False):
     start=time.monotonic()
     if out.exists():
         raise FileExistsError('refusing to replace previous local results')
@@ -37,12 +38,16 @@ def restore(file,out,seed,version):
     parent=Path(mkdtemp(dir=out.parent,prefix='import-'))
     generated=parent/'replay'
     try:
-        status=execute(generated,seed)
+        status=execute(generated,seed,assess=handoff)
         if not status['exported']:
             raise ValueError('the requested physical root does not authorize an export')
         compare(file,generated/'world.json.gz')
         replay=time.monotonic()
-        result=node('root_open',generated,file,str(seed),version)
+        if handoff and not status['eligible']:
+            raise ValueError('geography is ineligible for handoff')
+        result=node('root_open',generated,file,str(seed),version,*([sys.executable] if handoff else []))
+        if handoff:
+            emit(generated/'view.json',result['view'])
         assert result['seed']==seed and result['algorithm']==version
         emit(generated/'import.json',result)
         emit(generated/'costImport.json',dict(replaySeconds=replay-start,
@@ -63,5 +68,6 @@ if __name__=='__main__':
     parser.add_argument('seed',type=int)
     parser.add_argument('file',type=Path)
     parser.add_argument('out',type=Path)
+    parser.add_argument('--handoff',action='store_true',help='Recheck admission and produce a projection after strict replay')
     args=parser.parse_args()
-    print(json.dumps(restore(args.file.resolve(),args.out.resolve(),args.seed,VERSION),allow_nan=False))
+    print(json.dumps(restore(args.file.resolve(),args.out.resolve(),args.seed,VERSION,handoff=args.handoff),allow_nan=False))

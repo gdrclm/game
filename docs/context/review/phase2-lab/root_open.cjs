@@ -4,15 +4,17 @@ const assert=require('node:assert/strict');
 const {join}=require('node:path');
 const C=require('./carriers.cjs');
 const W=require('./root_wire.cjs');
-function check(out,file,seed,algorithm){
+function check(out,file,seed,algorithm,python){
     const stamp=C.read(join(out,'world.json'));
-    const {world,bound}=W.open(out,file,seed,algorithm,stamp);
+    const model=W.open(out,file,seed,algorithm,stamp);
+    const {world,bound}=model;
     assert.deepEqual(world.phase2.validationReport,C.read(join(out,'engine.json')).report);
-    return {...stamp,packet:bound.header.packet,phase0:C.hash(world.phase0),
+    const view=python?require('./root_projection.cjs').write(model,out,python):undefined;
+    return {...stamp,view,packet:bound.header.packet,phase0:C.hash(world.phase0),
         phase2:C.hash(world.phase2),report:C.hash(world.phase2.validationReport)};
 }
 if(require.main===module){
-    const [out,file,id,algorithm]=process.argv.slice(2);
-    console.log(JSON.stringify(check(out,file,Number(id),algorithm)));
+    const [out,file,id,algorithm,python]=process.argv.slice(2);
+    console.log(JSON.stringify(check(out,file,Number(id),algorithm,python)));
 }
 module.exports={check};
