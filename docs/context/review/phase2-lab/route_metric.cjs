@@ -78,10 +78,14 @@ function contained(smaller,larger,n){
     assert(l.every((x,j)=>(x&r[j])===x),'calendar inconsistent');
 }
 function source(out,i){
-    const c=K.load(out,i);
+    return measured(K.load(out,i),evidence=>require('./evidence/'+evidence+'.json').find(q=>q.i===i));
+}
+function measured(c,receiptFor){
+    const i=c.u.i;
     const {v,u,axes,hashes,proof}=c;
     function open(name,evidence){
-        const row=require('./evidence/'+evidence+'.json').find(q=>q.i===i);
+        const row=receiptFor(evidence);
+        assert(row.i===i&&row.seed===u.seed);
         const bytes=v.w.blob(name);
         assert.equal(C.rawHash(bytes),row.sha);
         const q=JSON.parse(bytes);
@@ -217,4 +221,4 @@ function trace(c,r,src,dst,blocked=null,allowDry=false) {
     movement.push(sum(amounts.slice(at)));
     return {m,window,edges,tolls,mass,exits,legs,movement,flips,fold};
 }
-module.exports={source,prepare,trace,contained,readClock,clock,arc,box,point,linked,close,positive,unit,N};
+module.exports={source,measured,prepare,trace,contained,readClock,clock,arc,box,point,linked,close,positive,unit,N};

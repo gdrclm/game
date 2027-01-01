@@ -1,5 +1,6 @@
 """All dry sectors of every actual mainland, including interiors without a marine terminal."""
 from pathlib import Path
+from route_state import seal
 from itertools import combinations
 import numpy as np
 from scipy.sparse import csr_matrix
@@ -57,7 +58,7 @@ def controls():
 
 def analyze(s):
     t,p=s.t,s.p
-    record=next(v for v in read(E/'route-origins.json')if v['i']==s.meta['i'])
+    record=seal(s,'route-origins')
     ref=received(s.base,s.s,'origins',record['sha'])
     assert all(ref[k]==v for k,v in s.meta.items())
     main=np.array(sorted(v['anchorCell'] for v in s.kin['continents']),int)

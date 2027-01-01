@@ -15,7 +15,10 @@ const trials=[5,6,10,11];
 function source(out,i){
     const q=seals.find(x=>x.i===i),e=receipt.find(x=>x.i===i);
     const chain=extended.find(x=>x.trial===i);
-    const v=A.supply(out,q,chain);
+    return readSource(out,q,e,chain);
+}
+function readSource(out,q,e,chain,groundProof){
+    const v=A.supply(out,q,chain,groundProof);
     const raw=v.w.blob('weather-records');
     assert.equal(C.rawHash(raw),e.proof.sha);
     const data=JSON.parse(raw);
@@ -88,4 +91,4 @@ if(require.main===module){
     const [out,...ids]=process.argv.slice(2);
     console.log(JSON.stringify((ids.length?ids.map(Number):trials).map(i=>probes(out,i)),null,1));
 }
-module.exports={source,probes,trials,seals,receipt};
+module.exports={source,readSource,probes,trials,seals,receipt};

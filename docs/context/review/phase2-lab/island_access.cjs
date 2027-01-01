@@ -11,8 +11,7 @@ const {intervals,pairTruth}=require('./local_service.cjs');
 const {roundValue}=C.owner('macro/connectivity-graph-builder.js','roundValue');
 const version='lab-local-voyage-1';
 
-function source(c){
-    const ref=require('./evidence/island-lines.json').find(z=>z.i===c.u.i);
+function source(c,ref=require('./evidence/island-lines.json').find(z=>z.i===c.u.i)){
     const raw=c.v.w.blob('group-lines');
     assert.equal(C.rawHash(raw),ref.sha);
     const data=JSON.parse(raw);

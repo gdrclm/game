@@ -1,0 +1,17 @@
+{
+ "hash": "ddbf899a69ff2100a6cb1b8e65e02852b11c362e7361c7942f165c6a8fb3c2df",
+ "codes": [
+  "A1",
+  "D-",
+  "G1",
+  "G2",
+  "H1",
+  "I1"
+ ],
+ "source": {
+  "crust1.0.tar.gz": "0b41b46fc3e1a76debbbcb66ab407febaeee4dc3033db7a0a24d2bb7c7adfe3e",
+  "crust1.0-addon.tar.gz": "c6cdd3b9b378ca65cc5ac55fef198382bd086a0d20fec3c0586689195ea43893"
+ },
+ "method": "procedural/precursor.py:calibrate",
+ "owner": "atlas4/seeds.py:inventory"
+}

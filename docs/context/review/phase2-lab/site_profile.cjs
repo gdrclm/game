@@ -76,9 +76,8 @@ function partition(site,units){
     for(const k of ['areaM2','sumRainKg','sumThawKg','finalSnowKg','filmLossKg','lakeLossKg','outletKg'])
         close(site[k],sum(units.map(u=>u[k])));
 }
-function build(x){
+function build(x,y=B.load(x.c)){
     const {c,isolation:a}=x;
-    const y=B.load(c);
     const clock=T.decode(c,y);
     const {p,g}=y;
     const reach=T.measure(c,y,clock);

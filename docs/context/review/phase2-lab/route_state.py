@@ -25,8 +25,20 @@ def cases():
     return {q['i']:(r[q['i']],q,e['proof']) for q,e in zip(sources,regs,strict=True) if q['i']==e['i']}
 
 
-def load(out,p,index):
-    ((row,env,shore,physical),seal,wind),q,check=cases()[index]
+def seal(state,name):
+    # A running candidate can consume only its own previous stage. A missing
+    # dependency in this branch is a hard error, never a lookup in a cohort.
+    if hasattr(state,'generated'):
+        item=state.generated[name]
+        require(item['seed']==state.s and item['i']==state.meta['i'],'foreign route receipt')
+        return item
+    return next(v for v in read(E/(name+'.json')) if v['i']==state.meta['i'])
+
+
+def load(out,p,index,*,measured=None):
+    item=cases()[index] if measured is None else measured
+    ((row,env,shore,physical),seal,wind),q,check=item
+    require(q['i']==index,'mismatched physical record key')
     m,x,o,_,f,_,_=bind(p,out,row)
     s=m['seed']
     base,packet,g,bank,coord=stored_clock(out,shore,env)
@@ -74,7 +86,7 @@ def load(out,p,index):
     meta=dict(seed=s,i=index,origin=row['origin'],mode=row['mode'],bank=shore['sha'],clock=row['clock'],
         stone=row['surface'],weather=check['sha'],pressure=check['records'],channels=q['sha'],
         measure=seal['sha'],active=content(dict(active=moment)),coordinates=env['coordinates'])
-    return SimpleNamespace(p=p,t=t,kin=kin,base=base,s=s,n=m['steps'],calendar=moment,packet=packet,
+    return SimpleNamespace(p=p,t=t,kin=kin,source=item,base=base,s=s,n=m['steps'],calendar=moment,packet=packet,
         coord=coord,coast=g,bearing=bearing,profiles=before['entries'],groups=ground['groups'],slots=ids,
         z=x['z'],down=x['down'],runoff=o['runoff'][8:],humidity=clim['humidity'],temperature=clim['temperature'],
         weather=draft,storm=storm,stress=stress,decay=decay,seasonality=clim['seasonality'],meta=meta,

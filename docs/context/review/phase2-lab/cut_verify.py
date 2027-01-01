@@ -2,6 +2,7 @@
 from collections import Counter
 import numpy as np
 from pathlib import Path
+from route_state import seal
 import sys,json
 from cut_routes import E,read,load,Planet,PRIMARY,setup,bound,received,unpack,content,trace,ids,window,captured,put
 
@@ -9,7 +10,7 @@ from cut_routes import E,read,load,Planet,PRIMARY,setup,bound,received,unpack,co
 def closures(st):
     s=st.s
     base,sections,grid,ticks,receipt=bound(st)
-    track=next(a for a in read(E/'cut-routes.json') if a['i']==s.meta['i'])
+    track=seal(s,'cut-routes')
     v=received(s.base,s.s,'detours',track['sha'])
     a=unpack(s.base/f'{s.s}-detours.npz')
     assert content(a)==v['paths']==track['paths']

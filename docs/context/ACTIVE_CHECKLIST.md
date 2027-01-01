@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [PH-5 · Адресный расчёт](review/phase2-lab/OWNER_ADDRESSES.md) и T3. 1 870 положительных откликов на собственные маршруты, 0 на посторонние.
-- [ ] Передача от корня, классификация PH-4, ограничения WX-1 и [прочие P0/P1](review/phase2-lab/DEFECTS.md).
+- [x] [Начальный T2 от исходного состояния](review/phase2-lab/ROOT_PIPELINE.md), точный повтор восьми выходов, отказ при изменении файлов и источников.
+- [ ] T3, классификация PH-4, импорт G5, G8 и [другие P0/P1](review/phase2-lab/DEFECTS.md).
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

@@ -8,6 +8,7 @@ from axis_routes import ids,window,trace,received
 from axis_search import CalendarSearch
 from axis_tests import exact
 from route_origins import reach
+from route_state import seal
 
 VERSION='lab-detour-1'
 
@@ -15,7 +16,7 @@ VERSION='lab-detour-1'
 def bound(st):
     s=st.s
     actual,rr=previous(st)
-    row=next(k for k in read(E/'cut-clock.json') if k['i']==s.meta['i'])
+    row=seal(s,'cut-clock')
     gate=received(s.base,s.s,'sill-clock',row['sha'])
     grid=unpack(s.base/f'{s.s}-sill-clock.npz')
     require(rr['sha']==gate['route'] and gate['support']==s.meta['bank'] and gate['clock']==s.meta['clock']

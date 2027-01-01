@@ -4,7 +4,7 @@ import sys,json
 from itertools import combinations
 from types import SimpleNamespace
 import numpy as np
-from route_state import Planet,load,E,read,PRIMARY,N,require,received,fingerprint
+from route_state import Planet,load,E,read,seal,PRIMARY,N,require,received,fingerprint
 from axis_search import surfaces
 from axis_reach import reach
 from axis_tests import exact
@@ -163,7 +163,7 @@ def scan(st,control):
 
 def previous(st):
     s=st.s
-    q=next(k for k in read(E/'axis-routes.json') if k['i']==s.meta['i'])
+    q=seal(s,'axis-routes')
     r=received(s.base,s.s,'routes',q['sha'])
     require(r['version']==VERSION and r['source']==st.price['sha'] and r['terminals']==st.a['ends']
             and r['clock']==s.meta['clock'] and r['active']==s.meta['active'],'wrong itinerary')

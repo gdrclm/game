@@ -129,9 +129,8 @@ function negatives(x) {
 function run(out,i){
     return A.build(I.load(out,i));
 }
-function packet(x){
+function packet(x,stamp=require("./evidence/wind-sphere.json").find(q=>q.i===x.c.u.i)){
     const {c,archipelago:a}=x;
-    const stamp=require("./evidence/wind-sphere.json").find(q=>q.i===c.u.i);
     for(const k of ["W","streams","seed","origin"])assert.equal(stamp[k],c.v.w.src.certificate[k]);
     const head={version:A.version,definition:A.definition,seed:c.u.seed,i:c.u.i,
         from:x.localReceipt.sha,origins:x.isolationReceipt.sha,routes:c.hashes.routes,cuts:c.proof.sha,
@@ -139,12 +138,12 @@ function packet(x){
         maritime:a.maritime,records:C.hash(a.pack)};
     return {head,bytes:Buffer.from(JSON.stringify({...head,groups:a.evidence}))};
 }
-function verify(x,g){
+function verify(x,g,stamp){
     assert(same(g.archipelagoRegions,x.archipelago.pack),'unconfirmed island projection');
     assert(same(g.isolatedZones,x.isolation.isolatedZones));
     assert(same(g.macroRoutes,x.b.macroRoutes));
     assert(same(g.chokepoints,x.c.g.chokepoints));
-    const {bytes}=packet(x);
+    const {bytes}=packet(x,stamp);
     assert.equal(C.rawHash(x.c.v.w.blob('archipelagos')),C.rawHash(bytes));
 }
 function test(out,i){

@@ -2,7 +2,7 @@
 from pathlib import Path
 import numpy as np
 import json,sys,base64
-from route_state import load,cases,Planet,PRIMARY,bind,content,fingerprint,E,require,read,received,N
+from route_state import seal,load,cases,Planet,PRIMARY,bind,content,fingerprint,E,require,read,received,N
 from physical_access import read_access
 from water_support import contact
 from environment_join import put
@@ -57,14 +57,14 @@ def windows(s,f,ids,reference):
 
 
 def source(s,out):
-    row,env,shore,physical=cases()[s.meta['i']][0][0]
+    row,env,shore,physical=s.source[0][0]
     m,x,obs,_,f,_,proof=bind(s.p,out,row)
     rec=read(s.base/f'{s.s}-access.json')
     require(fingerprint(rec)==env['certificate']['access'] and env['origin']==s.meta['origin']
         and content(f)==s.meta['clock'] and m['steps']==s.n and m['seed']==s.s,'different site history')
     a=read_access(out,row,rec)
     water=received(s.base,s.s,'water',env['support'])
-    orig=next(v for v in read(E/'route-origins.json') if v['i']==s.meta['i'])
+    orig=seal(s,'route-origins')
     sectors=received(s.base,s.s,'origins',orig['sha'])
     require(all(sectors[k]==v for k,v in s.meta.items()) and water['activity']==fingerprint(rec)
         and water['physical']==row['origin'] and water['steps']==s.n

@@ -7,7 +7,7 @@ import ctypes as ct
 import numpy as np
 from scipy.sparse.csgraph import dijkstra
 from tiles import symmetric
-from route_state import E,read,received,require,N
+from route_state import E,read,seal as receipt,received,require,N
 from route_origins import reach
 from sphere import R
 
@@ -133,8 +133,8 @@ class CalendarSearch:
 
 def surfaces(s):
     p,t=s.p,s.t
-    row=next(k for k in read(E/'axis-price.json') if k['i']==s.meta['i'])
-    seal=next(k for k in read(E/'route-origins.json') if k['i']==s.meta['i'])
+    row=receipt(s,'axis-price')
+    seal=receipt(s,'route-origins')
     a=received(s.base,s.s,'prices',row['sha'])
     u=received(s.base,s.s,'origins',seal['sha'])
     require(a['version']=='lab-route-price-1' and a['source']==seal['sha'] and

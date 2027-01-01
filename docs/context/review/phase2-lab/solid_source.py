@@ -32,6 +32,11 @@ def generate(p,d,seed,*,steps=1,mode='observed',potential=1320.,windScale=1.,ori
 
 def prepare(p,d,seed,**kw):
     rock=generate(p,d,seed,**kw)
+    return physical(p,seed,rock)
+
+
+def physical(p,seed,rock):
+    assert rock.proof['seed']==seed
     source=inputs(seed)
     reg=refine(p,rock.grid())
     fields=dict(**rock.fields,**rock.contact,fineIds=reg['ids'],fineZ=reg['z'])

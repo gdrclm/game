@@ -104,13 +104,16 @@ function negative(c,p){
     return tested;
 }
 function trial(out,i){
-    const c=K.open(out,i);
+    return record(K.open(out,i),true);
+}
+function record(c,study=false){
+    const i=c.u.i;
     const p=K.project(c);
     const g=validate(c,p);
-    const tested=negative(c,p);
-    const blocked=gate(g,c.v.w.streams);
+    const tested=study?negative(c,p):undefined;
+    const blocked=study?gate(g,c.v.w.streams):undefined;
     const missing=C.p.getPhase2RequiredMacroRootRecordKeys().filter(k=>!Object.hasOwn(g,k));
-    assert.equal(blocked.issues,missing.length+1);
+    if(study)assert.equal(blocked.issues,missing.length+1);
     const why={};
     for(const q of p.decisions)why[q.why||'confirmed']=(why[q.why||'confirmed']||0)+1;
     const tag={version,i,seed:c.u.seed,receipts:c.hashes,origin:c.u.origin,pressure:c.u.pressure};
@@ -122,12 +125,14 @@ function trial(out,i){
         count:x.routeIds.length,blocked:p.corridors.macroCorridors[j].blockedRouteCount,
         bypass:x.bypassTravelCells!==null,meanPenalty:p.corridors.macroCorridors[j].meanAlternativeDetourPenalty}));
     console.error(i,c.u.seed,why,p.utility.score,missing.length);
-    return {...tag,sha:C.rawHash(bytes),records:C.hash(g),why,metrics,fields,tested,missing,issues:blocked.byCode};
+    return {...tag,sha:C.rawHash(bytes),records:C.hash(g),why,metrics,fields,tested,missing,issues:blocked?.byCode};
 }
 function load(out,i){
-    const c=K.open(out,i);
+    return checked(K.open(out,i),require('./evidence/cut-records.json').find(t=>t.i===i));
+}
+function checked(c,proof){
     const raw=c.v.w.blob('sills');
-    const proof=require('./evidence/cut-records.json').find(t=>t.i===i);
+    assert(proof.i===c.u.i&&proof.seed===c.u.seed);
     assert.equal(C.rawHash(raw),proof.sha);
     const p=JSON.parse(raw);
     assert.equal(p.version,version);
@@ -140,4 +145,4 @@ if(require.main===module){
     const [out,...ids]=process.argv.slice(2);
     console.log(JSON.stringify((ids.length?ids.map(Number):[5,6,10,11]).map(j=>trial(out,j)),null,1));
 }
-module.exports={load,validate,trial};
+module.exports={load,record,checked,validate,trial};

@@ -5,8 +5,6 @@ const assert=require('node:assert/strict');
 const C=require('./carriers.cjs');
 const {close,sum}=require('./site_binding.cjs');
 const {unit}=require('./route_metric.cjs');
-const partition=require('./evidence/wind-addresses.json');
-const sphere=require('./evidence/wind-series-owner.json');
 const version='lab-wind-addresses-1';
 const masks={rock:['reliefRegions','reliefRegionId','relief_'],climate:['climateBands','climateBandId','band_'],
     drainage:['riverBasins','riverBasinId','drain_'],sea:['seaRegions','seaRegionId','sea_']};
@@ -67,7 +65,7 @@ function mask(w,g,load,src,k){
         return [id,{id,cells:area,land,annual:annual/area,off,signals,trust,seas}];
     }));
 }
-function bind(x,p,ref){
+function bind(x,p,ref,sphere=require('./evidence/wind-series-owner.json')){
     const {v,g,q}=x;
     const {w,t}=v;
     const matched=sphere.worlds.find(z=>z.i===q.i);
@@ -107,7 +105,7 @@ function bind(x,p,ref){
 }
 function load(x){
     const raw=x.v.w.blob('wind-regions');
-    const ref=partition.worlds.find(z=>z.i===x.q.i);
+    const ref=require('./evidence/wind-addresses.json').worlds.find(z=>z.i===x.q.i);
     assert.equal(C.rawHash(raw),ref.sha);
     return {ref,readings:bind(x,JSON.parse(raw),ref)};
 }

@@ -73,8 +73,12 @@ def inventory(macro, scale, pools):
 
 def birth(p, directory, seed):
     """Spherical material forest. Distinct from stock sampling and plate motion."""
+    return birth_from_stock(p, seed, *calibration(directory))
+
+
+def birth_from_stock(p, seed, scale, pools):
+    """The same physical owner with an already extracted, unordered calibration."""
     macro = inputs(seed)['macroSeed']
-    scale, pools = calibration(directory)
     library = inventory(macro, scale, pools)
     def draw(k):
         return rng(macro, k).normal(size=N)

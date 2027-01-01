@@ -95,8 +95,12 @@ function toll(s,sites,entry,sea,reverse=false){
 }
 const range=xs=>[Math.min(...xs),Math.max(...xs)];
 function price(out,i){
-    const s=A.source(out,i),{v,g,u,item}=s;
-    const cores=A.archivedCores(s);
+    return measure(A.source(out,i),true);
+}
+function measure(s,historical=false){
+    const {v,g,u,item}=s,i=u.i;
+    const determine=historical?A.archivedCores:A.coreInputs;
+    const cores=determine(s);
     const t=A.targets(s,cores);
     const shuffled=A.targets(s,cores.slice().reverse());
     assert.deepEqual(shuffled,t);
@@ -114,16 +118,19 @@ function price(out,i){
         };
         return {name,move:compare(movements,movement),land:compare(transfers,transfer)};
     };
-    const changes=[probe('previous composite',inputs(s,false).row)];
-    for(const key of ['storm','choke','thermal','wear'])
-        changes.push(probe('without '+key,row.map(k=>({...k,[key]:0}))));
-    for(const [k,c] of changes.entries())for(const d of [c.move,c.land]){
-        assert(k===0?d.range[0]>=0:d.range[1]<=0);
+    const changes=[];
+    if(historical){
+        changes.push(probe('previous composite',inputs(s,false).row));
+        for(const key of ['storm','choke','thermal','wear'])
+            changes.push(probe('without '+key,row.map(k=>({...k,[key]:0}))));
+        for(const [k,c] of changes.entries())for(const d of [c.move,c.land]){
+            assert(k===0?d.range[0]>=0:d.range[1]<=0);
+        }
+        assert(changes.every(x=>x.move.changed>0));
     }
-    assert(changes.every(x=>x.move.changed>0));
     assert.equal(C.hash(g),u.pressure);
     assert.deepEqual(inputs(s).row,row);
-    assert.deepEqual(A.targets(s,A.archivedCores(s)),t);
+    assert.deepEqual(A.targets(s,determine(s)),t);
     const spec={version,seed:u.seed,i,source:item.sha,pressure:u.pressure,reach:u.reach,
         referenceKm:u.referenceKm,limit:t.pool.limit};
     const fields={movement,transfer,choke:row.map(k=>k.choke),unique:row.map(k=>k.wet?null:k.thermal)};
@@ -140,4 +147,4 @@ if(require.main===module){
     const [out,...ids]=process.argv.slice(2);
     console.log(JSON.stringify((ids.length?ids.map(Number):[5,6,10,11]).map(i=>price(out,i)),null,1));
 }
-module.exports={faces,price,inputs,toll,density,pressure,edge};
+module.exports={faces,price,measure,inputs,toll,density,pressure,edge};

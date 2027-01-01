@@ -17,8 +17,8 @@ const version='lab-physical-opportunity-1';
 const keys=['harborQualityScore','landingEaseScore','fishingPotentialScore','shoreDefenseScore',
     'inlandLinkBonusScore','coastalOpportunityScore','exceptionalityScore'];
 
-function source(out,i,env=R.items[i],e=measures[i],r=outlets[i]){
-    const world=R.recordSource(out,env),s=env.seed,mode=env.certificate.mode;
+function source(out,i,env=R.items[i],e=measures[i],r=outlets[i],groundProof){
+    const world=R.recordSource(out,env,groundProof),s=env.seed,mode=env.certificate.mode;
     const directory=join(out,mode,'bound');
     function read(name,q){
         assert(q.seed===s&&q.mode===mode&&q.origin===env.origin&&q.input===env.input);

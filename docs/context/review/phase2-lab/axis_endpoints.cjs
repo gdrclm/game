@@ -12,14 +12,16 @@ const net=C.owner('macro/connectivity-graph-builder.js',
     'createInlandLandNode,selectMajorRouteEndpoints,scoreMajorRouteEndpoint,MAX_MAJOR_ROUTE_ENDPOINTS');
 
 function source(out,i){
-    const bundle=WX.source(out,i),{v,q,e}=bundle;
-    const item=origins.find(r=>r.i===i);
+    return measured(WX.source(out,i),origins.find(r=>r.i===i),axes.find(r=>r.i===i));
+}
+function measured(bundle,item,reach){
+    const {v,q,e}=bundle;
+    assert(item.i===q.i&&reach.i===q.i&&item.seed===q.seed&&reach.seed===q.seed);
     const raw=v.w.blob('origins');
     assert.equal(C.rawHash(raw),item.sha);
     const u=JSON.parse(raw);
     for(const [name,value] of Object.entries(u))
         if(!['drainage','contacts','cores','bodies'].includes(name))assert.deepEqual(value,item[name]);
-    const reach=axes.find(r=>r.i===i);
     assert.equal(u.version,'lab-transport-support-1');
     assert.equal(u.reach,reach.proof);
     assert.equal(u.anchors,reach.summary.total);
@@ -224,4 +226,4 @@ function targets(b,cores){
         allMainland:g.continents.length,missed,island:unique.size,
         shores:coast.length,transfer:coast.filter(r=>r.pick!==null).length,limit:net.MAX_MAJOR_ROUTE_ENDPOINTS}};
 }
-module.exports={source,coreInputs,targets,substrate,faces,boundary,segmentFor,archivedCores};
+module.exports={source,measured,coreInputs,targets,substrate,faces,boundary,segmentFor,archivedCores};

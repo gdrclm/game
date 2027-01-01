@@ -36,7 +36,7 @@ function portsOfSea(row,e,n){
     assert.equal(row.navigability,e.navigability);
 }
 
-function recordSource(out,item){
+function recordSource(out,item,groundProof){
     const {certificate:stamp,seed:s}=item;
     assert.equal(item.version,version);
     const base=join(out,stamp.mode,'bound');
@@ -66,7 +66,8 @@ function recordSource(out,item){
     assert.equal(support.activity,stamp.access);
     assert.equal(g.macroSeed,streams.macroGeographySeed);
     links(s,streams,certificate);
-    const prior=require('./evidence/ground.json').find(v=>v.seed===s);
+    const prior=groundProof??require('./evidence/ground.json').find(v=>v.seed===s);
+    assert.equal(prior.seed,s);
     assert.equal(prior.origin,certificate.stone);
     assert.equal(prior.sha,certificate.ground);
     assert.equal(prior.kinship,certificate.kinship);

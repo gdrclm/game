@@ -12,11 +12,15 @@ const keys={'prices':'axis-price','routes':'axis-routes','sill-clock':'cut-clock
 const id=x=>x.id;
 const parent=t=>t<0?-1-t:Math.floor(t/64);
 function open(out,i){
-    const source=E.source(out,i);
+    return measured(E.source(out,i),name=>require('./evidence/'+name+'.json').find(k=>k.i===i),E.archivedCores);
+}
+function measured(source,receipt,determine=E.coreInputs){
+    const i=source.u.i;
     const {v,u,item}=source;
     const hashes={};
     function read(name){
-        const q=require('./evidence/'+keys[name]+'.json').find(k=>k.i===i);
+        const q=receipt(keys[name]);
+        assert.equal(q.i,i);
         const bytes=v.w.blob(name);
         const blob=JSON.parse(bytes);
         assert.equal(C.rawHash(bytes),q.sha);
@@ -44,7 +48,7 @@ function open(out,i){
     assert.equal(verify.source,hashes.detours);
     assert.equal(verify.paths,shift.paths);
     assert.deepEqual(axes.terminals,price.ends);
-    assert.deepEqual(E.targets(source,E.archivedCores(source)).ends,price.ends);
+    assert.deepEqual(E.targets(source,determine(source)).ends,price.ends);
     const coast=JSON.parse(v.w.blob('coast'));
     assert.equal(C.rawHash(v.w.blob('coast')),u.bank);
     assert.deepEqual(axes.routes.map(id),shift.fixed.map(id));
@@ -179,4 +183,4 @@ function project(c,reverse=false){
     assert.equal(quality.FAIL_THRESHOLD,.30);
     return {passages,records,corridors,decisions,utility:u};
 }
-module.exports={open,affected,dependence,project,quality,net,parent};
+module.exports={open,measured,affected,dependence,project,quality,net,parent};

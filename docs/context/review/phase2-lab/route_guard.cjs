@@ -120,9 +120,12 @@ function negative(x){
 }
 
 function report(out,i){
-    const x=S.project(out,i),{g,c,b}=x;
-    const strict=S.gate(x);
-    const checked=negative(x);
+    return record(S.project(out,i),true);
+}
+function record(x,study=false){
+    const {g,c,b}=x,i=c.u.i;
+    const strict=study?S.gate(x):undefined;
+    const checked=study?negative(x):undefined;
     const rev=L.build(c,true);
     for(const field of ['reuse','details','macroRoutes'])assert.deepEqual(rev[field],b[field]);
     const weather=g.marineRouteSurvey.weatherByRoute;
@@ -142,7 +145,7 @@ function report(out,i){
     const blob=Buffer.from(JSON.stringify({...data,geometry:g.marineRouteGeometry,survey:g.marineRouteSurvey,
         routeRecords:g.macroRoutes,details:b.details,reuse:b.reuse}));
     fs.writeFileSync(path,blob);
-    console.error(i,c.u.seed,checked.tests.length,checked.wrongThrough,b.reuse.n,b.reuse.reused);
+    if(study)console.error(i,c.u.seed,checked.tests.length,checked.wrongThrough,b.reuse.n,b.reuse.reused);
     return {...data,strict,checked,sha:C.rawHash(blob),total:b.reuse.n,reused:b.reuse.reused,rows};
 }
 function load(out,i){
@@ -158,4 +161,4 @@ if(require.main===module){
     const [out,...ids]=process.argv.slice(2);
     console.log(JSON.stringify({fold:faces(),worlds:(ids.length?ids.map(Number):[5,6,10,11]).map(k=>report(out,k))},null,1));
 }
-module.exports={load,report,faces};
+module.exports={load,record,report,faces};

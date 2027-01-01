@@ -39,14 +39,21 @@ def load(root,index):
     site=key(read(E/'site-resource.json'),index)
     verify(ref,site,frame,sky)
     s=ref['seed']
+    pulse=unpack(root/ref['mode']/'bound'/f'{s}-pulse.npz')
+    return measure(root,site,sky,ref,pulse,FIELDS)
+
+
+def measure(root,site,sky,ref,p,fields):
+    if fields not in (FIELDS,('conditional',)):
+        raise ValueError('unsupported wind series')
+    s=ref['seed']
     base=root/ref['mode']/'bound'
     water=received(base,s,'water',site['support'])
     weather=received(base,s,'weather',sky['channels'])
     assert weather['context']==ref['context'] and weather['clock']==ref['clock']
     assert water['physical']==ref['origin']==weather['origin'] and water['activity']==site['access']
     assert weather['coordinates']==ref['coordinates']==water['coordinates']
-    p=unpack(base/f'{s}-pulse.npz')
-    assert set(p)==set(FIELDS)|{'land','outside'} and content(p)==ref['fields']
+    assert set(p)==set(fields)|{'land','outside'} and content(p)==ref['fields']
     mesh={name:np.asarray(raw)for name,raw in water['mesh'].items()}
     assert mesh['body'].shape==(N,) and all((v.shape==(N,) and v.dtype.kind=='i'
         and (v>=-1).all() and (v<N).all())for v in mesh.values())
@@ -56,7 +63,7 @@ def load(root,index):
     assert p['outside'].dtype==bool and p['outside'].shape==(N,BLOCKS)
     annual=np.asarray(weather['storm'])
     assert annual.shape==(N,) and np.all((annual>=0)&(annual<=1))
-    for k in FIELDS:
+    for k in fields:
         assert p[k].shape==(N,len(INDEX),len(COLUMNS)) and np.isfinite(p[k]).all()
         assert np.all(p[k]>=0) and np.all(p[k][:,:,-1]==YEAR//2)
     meta={k:v for k,v in ref.items()if k!='stats'}
@@ -122,17 +129,20 @@ def partition(meta,mesh,k,raw,reverse=False):
     return collect(selected,raw,use)
 
 
-def groups(meta,p,mesh,annual,extra,k):
+def groups(meta,p,mesh,annual,extra,k,fields=FIELDS):
+    if fields not in (FIELDS,('conditional',)):
+        raise ValueError('unsupported wind series')
     rows=np.column_stack([p['land'],annual,p['outside'].sum(1),extra.reshape(N,-1),
-                          *(p[a].reshape(N,-1) for a in FIELDS)])
+                          *(p[a].reshape(N,-1) for a in fields)])
     ids,sizes,q=partition(meta,mesh,k,rows)
     n,m,r=partition(meta,mesh,k,rows,True)
     assert np.array_equal(n,ids) and np.array_equal(m,sizes)
     np.testing.assert_allclose(q,r,atol=1.e-8,rtol=2.e-12)
     start=3+extra.shape[1]*extra.shape[2]
-    arms=q[:,start:].reshape(len(ids),len(FIELDS),len(INDEX),len(COLUMNS))
+    arms=q[:,start:].reshape(len(ids),len(fields),len(INDEX),len(COLUMNS))
     periods=q[:,3:start].reshape(len(ids),2,len(EXTRAS))
-    np.testing.assert_allclose(arms[:,0,:,6:],arms[:,2,:,6:],rtol=1.e-12,atol=1.e-9)
+    if fields==FIELDS:
+        np.testing.assert_allclose(arms[:,0,:,6:],arms[:,2,:,6:],rtol=1.e-12,atol=1.e-9)
     for j in range(2):
         a=periods[:,j]
         assert np.all(a[:,0]==a[:,1]+a[:,5]) and np.all(a[:,0]==6*arms[:,0,j+2,6])

@@ -43,9 +43,9 @@ function bind(q,t,w,seal){
     assert.equal(t.basins.length,w.groups.seaRegions.length);
     assert.equal(t.contacts.length,q.faces);
 }
-function supply(out,q,chain){
+function supply(out,q,chain,groundProof){
     const s=q.i,seal=chain?chain.bearing:B.seals[s];
-    const a=chain?P.source(out,s,chain.environment,chain.physics,chain.mouth):B.source(out,s);
+    const a=chain?P.source(out,s,chain.environment,chain.physics,chain.mouth,groundProof):B.source(out,s);
     const {prepared}=B.get(a,seal);
     const raw=a.world.blob('weather');
     assert.equal(C.rawHash(raw),q.sha);

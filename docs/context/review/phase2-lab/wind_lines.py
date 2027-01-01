@@ -59,8 +59,12 @@ def measured(a,idx,mass,here,all_,n,l):
 def receipts(root,k):
     select=lambda file:next(v for v in read(E/(file+'.json')) if v['i']==k)
     stamp=select('wind-sphere')
-    assert stamp['version']==SKY
-    proof=select('route-cells')
+    return measured_source(root,k,stamp,select('route-cells'),
+        select('weather-source' if k in (5,6) else 'extended-weather'),read(E/'wind-material.json')['hash'])
+
+
+def measured_source(root,k,stamp,proof,weather,law):
+    assert stamp['version']==SKY and stamp['i']==k==proof['i'] and stamp['seed']==proof['seed']
     s=stamp['seed']
     base=root/stamp['mode']/'bound'
     get=lambda name,sha:received(base,s,name,sha)
@@ -71,8 +75,7 @@ def receipts(root,k):
     assert stamp['clock']==routes['clock']==lanes['clock']==packet['chronology']
     assert stamp['origin']==packet['origin']==routes['origin']==lanes['origin']
     assert stamp['coordinates']==packet['coordinates']==lanes['coordinates']
-    assert stamp['context']==select('weather-source' if k in (5,6) else 'extended-weather')['context']
-    assert stamp['law']==read(E/'wind-material.json')['hash']
+    assert stamp['context']==weather['context'] and stamp['law']==law
     ticks=packet['ticks']
     table=np.array([np.frombuffer(b64decode(a,validate=True),dtype='u1') for a in packet['pages']])
     active=np.unpackbits(table,axis=1,count=ticks,bitorder='little').astype(bool)
@@ -104,7 +107,11 @@ def receipts(root,k):
 
 
 def record(root,k):
-    base,tag,n,ids,slots,lines,full=receipts(root,k)
+    return write(*receipts(root,k))
+
+
+def write(base,tag,n,ids,slots,lines,full):
+    k=tag['i']
     data={}
     result={}
     for arm,stamp in tag['signatures'].items():
@@ -131,7 +138,7 @@ def record(root,k):
         result[arm]=stats
         print(k,arm,stats[0],file=sys.stderr,flush=True)
     total=len(lines)
-    changed=[sum(abs(a['metrics'][l]['exposedHours']-b['metrics'][l]['exposedHours'])>1e-9
+    changed=None if len(data)==1 else [sum(abs(a['metrics'][l]['exposedHours']-b['metrics'][l]['exposedHours'])>1e-9
         for a,b in zip(*data.values(),strict=True)) for l in range(len(LEVELS))]
     sha=put(base/f"{tag['seed']}-line-wind.json",dict(**tag,lines=data))
     return dict(**tag,sha=sha,changed=changed,total=total,measures=result)

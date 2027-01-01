@@ -91,9 +91,12 @@ def project(p, m, x, obs, site, seal):
 
 
 def one(out, p, k):
-    source = cases()[k][0][0][0]
+    return measured(out,p,k,cases()[k][0][0][0],next(v for v in read(E/'site-resource.json') if v['i']==k))
+
+
+def measured(out,p,k,source,seal):
     m, x, obs, _, fields, _, _ = bind(p, out, source)
-    seal = next(v for v in read(E/'site-resource.json') if v['i'] == k)
+    assert seal['i']==k and seal['seed']==m['seed']
     if source['origin'] != seal['origin'] or content(fields) != seal['clock']:
         raise ValueError('wrong physical clock')
     folder = out/source['mode']/'bound'

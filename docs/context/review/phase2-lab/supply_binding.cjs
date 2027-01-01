@@ -7,15 +7,19 @@ const A=require('./supply_keys.cjs');
 const R=require('./route_guard.cjs');
 
 function open(x){
+    const {i}=x.c.u;
+    return measured(x,require('./evidence/supply-keys.json').find(row=>row.i===i),
+        require('./evidence/route-guard.json').worlds.find(j=>j.i===i),
+        require('./evidence/supply-search.json').find(row=>row.i===i));
+}
+function measured(x,before,source,proof){
     const c=x.c,{i,seed,origin,active,reach}=c.u;
-    const before=require('./evidence/supply-keys.json').find(row=>row.i===i);
     const chosen=A.selection(x);
     const key=c.v.w.blob('supply-keys');
     assert.equal(before.keys,C.hash(A.nodes(c)));
-    assert.equal(before.source,require('./evidence/route-guard.json').worlds.find(j=>j.i===i).sha);
+    assert.equal(before.source,source.sha);
     assert.equal(before.sha,C.rawHash(key));
     assert.deepEqual(JSON.parse(key).main,chosen.main);
-    const proof=require('./evidence/supply-search.json').find(row=>row.i===i);
     const raw=c.v.w.blob('supply');
     assert.equal(C.rawHash(raw),proof.sha);
     const rows=JSON.parse(raw);
@@ -180,4 +184,4 @@ if(require.main===module){
         return {i,...d.summary,receipt:C.hash(d.results)};
     }),null,1));
 }
-module.exports={open,row,summarize,validate,load};
+module.exports={open,measured,row,summarize,validate,load};

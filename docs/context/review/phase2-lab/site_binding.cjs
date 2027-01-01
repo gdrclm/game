@@ -99,7 +99,7 @@ function geometry(c,p){
     }
     return {lookup,regions,sectors,enclosed};
 }
-function bind(c,raw,ref){
+function bind(c,raw,ref,sectors=require('./evidence/route-origins.json').find(a=>a.i===c.u.i)){
     const p=JSON.parse(raw);
     assert.equal(p.version,version);
     assert.equal(p.seed,c.u.seed);
@@ -111,7 +111,7 @@ function bind(c,raw,ref){
     assert.equal(p.dt,w.dt);
     assert.equal(p.areaM2,w.areaM2);
     assert.equal(p.steps,w.steps);
-    assert.equal(p.sectors,require('./evidence/route-origins.json').find(a=>a.i===p.i).sha);
+    assert.equal(p.sectors,sectors.sha);
     assert.equal(p.support,C.rawHash(c.v.w.blob('water')));
     assert.equal(ref.sha,C.rawHash(raw));
     assert.equal(ref.land,p.cells.length);

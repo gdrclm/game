@@ -7,7 +7,6 @@ const E=require('./axis_endpoints.cjs');
 const {live}=require('./isolation_access.cjs');
 const {sum,close}=require('./site_binding.cjs');
 const {unit}=require('./route_metric.cjs');
-const book=require('./evidence/strategy-land.json');
 
 function links(c,all,tag){
     const labels=[...new Set(all.map(k=>c.cells.codes[k]))];
@@ -107,8 +106,7 @@ function verify(x,s,ref){
         inlandCells:sum(inland.map(a=>a.cells.length))});
     return {s,ref,slopes,byId};
 }
-function load(x){
-    const ref=book.worlds.find(t=>t.i===x.c.u.i);
+function load(x,ref=require('./evidence/strategy-land.json').worlds.find(t=>t.i===x.c.u.i)){
     const raw=x.c.v.w.blob('mainland');
     assert.equal(C.rawHash(raw),ref.sha);
     return verify(x,JSON.parse(raw),ref);

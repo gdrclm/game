@@ -43,9 +43,13 @@ function selection(x){
         mainland:continental.length,total:a.length,counts:new Set(large).size};
 }
 function scan(out,i){
-    const x=R.load(out,i),{c}=x;
+    return record(R.load(out,i),require('./evidence/route-guard.json').worlds.find(j=>j.i===i));
+}
+function record(x,root){
+    const {c}=x,i=c.u.i;
+    assert.equal(root.owner,C.hash(x.b));
+    assert.equal(root.records,C.hash(x.g));
     const pick=selection(x);
-    const root=require('./evidence/route-guard.json').worlds.find(j=>j.i===i);
     const tag={version,seed:c.u.seed,i,reach:c.u.reach,calendar:c.u.active,source:root.sha,
         origin:c.u.origin,prices:c.hashes.prices,keys:C.hash(nodes(c))};
     const bytes=Buffer.from(JSON.stringify({...tag,...pick}));
@@ -58,4 +62,4 @@ if(require.main===module){
     const [out,...args]=process.argv.slice(2);
     console.log(JSON.stringify((args.length?args.map(Number):[5,6,10,11]).map(k=>scan(out,k)),null,1));
 }
-module.exports={selection,nodes};
+module.exports={record,selection,nodes};

@@ -1,5 +1,6 @@
 """Find and certify a cheapest simultaneous path to any active core at every time."""
 from pathlib import Path
+from route_state import seal
 import numpy as np
 from types import SimpleNamespace
 import sys,json
@@ -75,7 +76,7 @@ def cover(engine,states,src,goals,live):
 def setup_scenario(s):
     st=setup(s)
     r=reach(s)
-    receipt=next(q for q in read(E/'supply-keys.json') if q['i']==s.meta['i'])
+    receipt=seal(s,'supply-keys')
     ref=received(s.base,s.s,'supply-keys',receipt['sha'])
     assert ref['prices']==st.price['sha'] and ref['reach']==st.a['reach']
     assert ref['origin']==s.meta['origin'] and ref['calendar']==s.meta['active']

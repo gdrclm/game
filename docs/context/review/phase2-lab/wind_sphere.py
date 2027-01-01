@@ -51,7 +51,11 @@ def events(a):
 
 def source(root,p,index):
     s=load(root,p,index)
-    item,stamp,check=cases()[index]
+    return measured(root,p,s)
+
+
+def measured(root,p,s):
+    item,stamp,check=s.source
     ((row,*_),_,ref)=item
     m,x,obs,_,tick,atlas,_=bind(p,root,row)
     require(fingerprint(m)==s.meta['origin'] and content(tick)==s.meta['clock']

@@ -82,7 +82,9 @@ function instance(c,b){
 }
 
 function project(out,i){
-    const c=M.source(out,i);
+    return measured(M.source(out,i));
+}
+function measured(c){
     const b=L.build(c);
     return {c,b,...instance(c,b)};
 }
@@ -103,4 +105,4 @@ function gate(x){
            pressureSeed:streams.pressureSeed,rhythmSeed:streams.rhythmSeed}),/missing_required_root/);
     return {missing,issues,macro:macro.errors.slice(0,8),strict:false};
 }
-module.exports={format,version,project,gate};
+module.exports={format,version,project,measured,gate};

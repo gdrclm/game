@@ -1,6 +1,7 @@
 """A failed water approach at either landing. Compare reachable intervals and the new cheapest path."""
 import json,sys
 from pathlib import Path
+from route_state import seal
 import numpy as np
 from axis_routes import setup,load,previous,trace,window,clock,ids,Planet,PRIMARY,E,read,received,put
 from cut_clock import measure,requests,independent
@@ -81,7 +82,7 @@ def movement(st,x):
 def scan(s):
     st=setup(s)
     r,rr=previous(st)
-    q=next(x for x in read(E/'cut-records.json') if x['i']==s.meta['i'])
+    q=seal(s,'cut-records')
     check=received(s.base,s.s,'sills',q['sha'])
     assert check['receipts']['routes']==rr['sha'] and check['receipts']['prices']==st.price['sha']
     routes=r['routes']

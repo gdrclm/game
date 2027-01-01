@@ -5,6 +5,7 @@ import sys
 import json
 from air_verify import Planet,read,verify,fingerprint,content,unpack
 from background import E
+from physical_session import checked
 from reach5 import observe,decode,time_counts,SERIES
 from fresh4 import measure
 from simulation import save,emit
@@ -19,7 +20,7 @@ def states():
 
 def bind(p,out,row):
     s=row['seed']
-    m,x,o,w,fields,atlas,proof=verify(p,out,s,version=row['version'],mode=row['mode'])
+    m,x,o,w,fields,atlas,proof=checked(p,out,s,version=row['version'],mode=row['mode'])
     if (fingerprint(m)!=row['origin'] or fingerprint(proof)!=row['ledger'] or
         m['origin']!=row['surface'] or content(atlas)!=row['source'] or row['steps']!=m['steps']):
         raise ValueError('incompatible world or atmospheric receipt')

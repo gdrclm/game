@@ -24,11 +24,14 @@ def put(path,data):
     return sha256(b).hexdigest()
 
 
-def origin(out,p,row,m,x):
+def origin(out,p,row,m,x,proof=None):
     s=m['seed']
     solid,_=read_solid(out,s)
     kin=read(out/f'{s}-kinship.json')
-    proof=next(q for q in read(E/'ground.json') if q['seed']==s)
+    if proof is None:
+        proof=next(q for q in read(E/'ground.json') if q['seed']==s)
+    if proof['seed']!=s:
+        raise ValueError('mixed material source')
     packet=subset(p,solid,x,kin)
     blob=(out/f'{s}-ground.json').read_bytes()
     if not (sha256(blob).hexdigest()==proof['sha'] and json.loads(blob)==packet and
@@ -54,11 +57,11 @@ def at_sites(p,t,x,o):
     return arrays,regions,error,rock,bands
 
 
-def rebuild(p,out,row,a):
+def rebuild(p,out,row,a,*,ground_proof=None):
     m,x,o,_,ledger,_,clock=bind(p,out,row)
     n=m['steps']
     s=m['seed']
-    kin,solid,packet,g=origin(out,p,row,m,x)
+    kin,solid,packet,g=origin(out,p,row,m,x,ground_proof)
     access=read_access(out,row,a)
     t=surface(p,x,o)
     arrays,regions,error,rock,bands=at_sites(p,t,x,o)

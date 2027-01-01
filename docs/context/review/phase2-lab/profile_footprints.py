@@ -30,7 +30,11 @@ def groups(x,m,kin):
 
 
 def one(out,p,i):
-    (row,env,_,_),_,_=cases()[i][0]
+    return measured(out,p,i,cases()[i][0])
+
+
+def measured(out,p,i,source):
+    (row,env,_,_),_,_=source
     m,x,*_=bind(p,out,row)
     kin=read(out/f"{m['seed']}-kinship.json")
     assert fingerprint(kin)==env['certificate']['kinship']

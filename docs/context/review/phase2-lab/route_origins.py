@@ -5,7 +5,7 @@ import numpy as np
 import sys
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import connected_components
-from route_state import E,read,content,unpack,fingerprint,Planet,load,PRIMARY,N,require
+from route_state import E,read,seal,content,unpack,fingerprint,Planet,load,PRIMARY,N,require
 from sphere import arc,R
 from pin import KM
 from environment_join import put
@@ -14,7 +14,7 @@ VERSION='lab-transport-support-1'
 
 
 def reach(s):
-    row=next(v for v in read(E/'axis-reach.json') if v['i']==s.meta['i'])
+    row=seal(s,'axis-reach')
     v=unpack(s.base/f'{s.s}-reach.npz')
     require(all(row[k]==x for k,x in s.meta.items()) and row['proof']==content(v),'incompatible reach')
     require(np.array_equal(v['order'],s.hubs) and np.array_equal(v['rootTokens'],s.t.tokens[s.deep]) and
