@@ -222,6 +222,59 @@ class Detail:
             peakMS=(int(f['blockPeaks'][k,slot//40])+.5)*.1,
             outsideEnvelope=bool(f['outside'][k,slot//40]))
 
+    @cached_property
+    def lane_evidence(self):
+        # Sparse replay by address. Keep a hit even if no part of its line can
+        # substantiate an in-envelope *absence* for that time.
+        f=self.forecast
+        idx,bins,off=f['indices'],f['values'],f['outside']
+        if (idx.ndim!=1 or bins.shape!=idx.shape or idx.dtype.kind!='i'
+            or bins.dtype!=np.uint16 or (bins<172).any() or (idx[1:]<=idx[:-1]).any()
+            or (len(idx) and (idx[0]<0 or idx[-1]>=N*1440))
+            or off.dtype!=bool or off.shape!=(N,36)):
+            raise ValueError('malformed wind series')
+        by_route={}
+        by_band=defaultdict(set)
+        for rid,path in self.places['lanes']:
+            tag='macroRoutes:'+rid
+            cells={self.grid.decode(t)[0] for t in path}
+            for k in cells:
+                by_band['climateBands:band_'+str(self.mesh['climate'][k])].add(tag)
+            sea=[k for k in cells if self.mesh['sea'][k]>=0]
+            line=self.by_profile[tag]['laneWindows']
+            outside=off[sea].any(0)
+            if (not sea or tag in by_route or line['year']!=self.n*1440
+                or not np.array_equal(outside,np.array(line['envelope']['outsideKm'])>0)):
+                raise ValueError('wrong lane time or weather support')
+            hits=np.zeros((2,1440),np.uint8)
+            for k in sea:
+                a,b=np.searchsorted(idx,[k*1440,(k+1)*1440])
+                slots=idx[a:b]-k*1440
+                flags=np.where(off[k,slots//40],2,1).astype(np.uint8)
+                hits[0,slots]|=flags
+                hits[1,slots]|=flags*(bins[a:b]>=245)
+            support={'outsideBlocks':np.flatnonzero(outside).tolist()}
+            for name,signal in zip(('strong','storm'),hits,strict=True):
+                expected=[j for a,b in line[name]['exposure']['runs'] for j in range(a//self.n,b//self.n)]
+                if expected!=np.flatnonzero(signal).tolist():
+                    raise ValueError('wind series and route hits disagree')
+                support[name]={key:np.flatnonzero(signal==n).tolist()
+                               for key,n in (('insideOnly',1),('outsideOnly',2),('both',3))}
+            by_route[tag]=support
+        return by_route,{k:sorted(v) for k,v in by_band.items()}
+
+    def wind_scope(self,names):
+        lanes,applies=self.lane_evidence
+        # A climate address can depend on a route not crossing the displayed fragment.
+        timing={k:applies.get(k,[]) for k in names if k.startswith('climateBands:')}
+        refs={k for k in names if k in lanes}.union(*(v for v in timing.values()))
+        return deepcopy(dict(series=self.view['channels']['laneWindows']['series'],
+            use='realized model year. Local return rates and future safety are not established',
+            evidence='6h slots on the marine part, before intersection with direct openings. '
+                     'Inside and outside classify contributing cells. Both is one interruption. '
+                     'A clear slot in an outside block of 40 does not establish an in-envelope absence.',
+            predictabilityRoutes=timing,byRoute={k:lanes[k] for k in sorted(refs)}))
+
     def active(self,k):
         return self.conditions[self.codes[within(k,N)]]
 
@@ -307,6 +360,7 @@ class Detail:
         result=dict(version=REV,pin=self.pin,root=self.prefix,projectionId=self.view['projectionId'],
                     origin=[x,y],addressGrid=index,cells=cells,parents=parents,
                     areaM2=width*height*unit,displayCellM2=unit,channels=channels,
+                    windScope=self.wind_scope(names),
                     references={name:self.pointers[name] for name in names},time=dict(year=3,
                      ticksPerQuarter=self.n,stepSeconds=self.dt,step=step,slots=1440,slotHours=6,slot=slot),
                     units=dict(parentTerrain='V for z, bed, uplift, igneous, abrasion',

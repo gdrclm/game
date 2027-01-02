@@ -1,0 +1,64 @@
+{
+ "pin": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+ "seed": 1541067307,
+ "version": "lab-sphere-locations-1",
+ "grid": {
+  "display": 2097152,
+  "parents": 32768,
+  "physical": 419840,
+  "refined": 6144,
+  "arcs": 854250,
+  "mixed": 33312,
+  "folded": 1129,
+  "coast": 16208,
+  "foldedShore": 112,
+  "farSide": 521,
+  "elevationError": 2.7755575615628914e-17,
+  "xyzError": 2.220446049250313e-16,
+  "kmError": 2.000177801164682e-12,
+  "areaM2": 510064471909788.25,
+  "routeLocations": 8919,
+  "raster": "955762aeb2d690372aa8f5f6a31d161b90589e4098d57fec2972248ad402675e",
+  "geometry": "901e8a98073934e73b7016b6d339a1c2c3fc6d3c9442f332a320034528b4f86f"
+ },
+ "source": {
+  "profiles": 5650,
+  "direct": 5580,
+  "lines": 45,
+  "waterSteps": 86376448,
+  "clockChannels": 6,
+  "bankSteps": 6455112,
+  "renewedSteps": 11800302,
+  "eitherSteps": 12441198,
+  "windSlots": 155834,
+  "structuralWater": 25019,
+  "land": 7749,
+  "seasonal": 18087936,
+  "signals": 262144,
+  "contacts": 16208,
+  "coincident": 16208,
+  "minSteps": 1291,
+  "maxSteps": 2636
+ },
+ "query": {
+  "local": 26,
+  "digest": "3a05d7dc5989a1c43badb00c4bb69c3a44326813ca6aee19d1dcf842fd9b3419",
+  "checks": 3,
+  "unrefined": 0,
+  "refined": 71,
+  "sharedArea": 15565932370.29383
+ },
+ "negative": 28,
+ "unit": {
+  "rejections": 20,
+  "folds": 2,
+  "profileZero": true,
+  "years": [
+   4,
+   1440,
+   2636,
+   2880,
+   3904
+  ]
+ }
+}

@@ -1,0 +1,4112 @@
+{
+ "root": "paths-phase2-sphere-lab-1/1541067307/9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+ "pin": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+ "unitsPerYear": 948960,
+ "unitsPerSlot": 659,
+ "order": [
+  "allOutsideAtOrAbove",
+  "observed",
+  "allOutsideBelow"
+ ],
+ "checks": {
+  "negative": 6,
+  "simultaneous": true,
+  "closed": true,
+  "threshold": true,
+  "permutation": true,
+  "sameEventsDifferentScope": true
+ },
+ "totals": {
+  "strong": {
+   "hours": {
+    "insideOnly": 2154.0,
+    "both": 1356.0,
+    "outsideOnly": 2817.7511380880123,
+    "clearAllInside": 0.0,
+    "clearOutsideUnknown": 335919.1684370258
+   },
+   "inside": 23,
+   "outsideOnly": 26,
+   "both": 19,
+   "exclusivelyOutside": 5,
+   "longest": {
+    "means": [
+     0.0,
+     0.6148302469135802,
+     0.7188985368777983
+    ],
+    "upperAffected": 20,
+    "lowerAffected": 45,
+    "widest": "macro_route_022"
+   },
+   "duration": {
+    "means": [
+     0.0,
+     0.8639896307536671,
+     0.8712369330635642
+    ],
+    "upperAffected": 26,
+    "lowerAffected": 45,
+    "widest": "macro_route_003"
+   }
+  },
+  "storm": {
+   "hours": {
+    "insideOnly": 0.0,
+    "both": 0.0,
+    "outsideOnly": 24.0,
+    "clearAllInside": 0.0,
+    "clearOutsideUnknown": 342222.9195751138
+   },
+   "inside": 0,
+   "outsideOnly": 2,
+   "both": 0,
+   "exclusivelyOutside": 2,
+   "longest": {
+    "means": [
+     0.0,
+     0.8717585567357949,
+     0.8717585567357949
+    ],
+    "upperAffected": 0,
+    "lowerAffected": 45,
+    "widest": "macro_route_001"
+   },
+   "duration": {
+    "means": [
+     0.0,
+     0.8802029824462804,
+     0.8802647108413422
+    ],
+    "upperAffected": 2,
+    "lowerAffected": 45,
+    "widest": "macro_route_028"
+   }
+  }
+ },
+ "lines": {
+  "macro_route_001": {
+   "direct": 464760,
+   "addresses": 47,
+   "strong": {
+    "insideOnly": 9885,
+    "both": 8567,
+    "outsideOnly": 20429,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 425879,
+    "duration": [
+     0,
+     425879,
+     446308
+    ],
+    "longest": [
+     0,
+     78421,
+     362862
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464760,
+    "duration": [
+     0,
+     464760,
+     464760
+    ],
+    "longest": [
+     0,
+     464760,
+     464760
+    ]
+   }
+  },
+  "macro_route_002": {
+   "direct": 948960,
+   "addresses": 36,
+   "strong": {
+    "insideOnly": 16475,
+    "both": 2636,
+    "outsideOnly": 4613,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 925236,
+    "duration": [
+     0,
+     925236,
+     929849
+    ],
+    "longest": [
+     0,
+     380243,
+     380243
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_003": {
+   "direct": 464760,
+   "addresses": 145,
+   "strong": {
+    "insideOnly": 6590,
+    "both": 12521,
+    "outsideOnly": 44565,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 401084,
+    "duration": [
+     0,
+     401084,
+     445649
+    ],
+    "longest": [
+     0,
+     83034,
+     342680
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464760,
+    "duration": [
+     0,
+     464760,
+     464760
+    ],
+    "longest": [
+     0,
+     351000,
+     351000
+    ]
+   }
+  },
+  "macro_route_004": {
+   "direct": 948960,
+   "addresses": 65,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_005": {
+   "direct": 948960,
+   "addresses": 39,
+   "strong": {
+    "insideOnly": 1977,
+    "both": 0,
+    "outsideOnly": 659,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 946324,
+    "duration": [
+     0,
+     946324,
+     946983
+    ],
+    "longest": [
+     0,
+     774984,
+     774984
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_006": {
+   "direct": 948960,
+   "addresses": 110,
+   "strong": {
+    "insideOnly": 2636,
+    "both": 0,
+    "outsideOnly": 17134,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 929190,
+    "duration": [
+     0,
+     929190,
+     946324
+    ],
+    "longest": [
+     0,
+     316320,
+     666908
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_007": {
+   "direct": 948960,
+   "addresses": 23,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_008": {
+   "direct": 948960,
+   "addresses": 81,
+   "strong": {
+    "insideOnly": 659,
+    "both": 659,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 947642,
+    "duration": [
+     0,
+     947642,
+     947642
+    ],
+    "longest": [
+     0,
+     539721,
+     539721
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_009": {
+   "direct": 472680,
+   "addresses": 121,
+   "strong": {
+    "insideOnly": 23065,
+    "both": 23065,
+    "outsideOnly": 38881,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 387669,
+    "duration": [
+     0,
+     387669,
+     426550
+    ],
+    "longest": [
+     0,
+     155524,
+     194405
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 472680,
+    "duration": [
+     0,
+     472680,
+     472680
+    ],
+    "longest": [
+     0,
+     472680,
+     472680
+    ]
+   }
+  },
+  "macro_route_010": {
+   "direct": 464760,
+   "addresses": 18,
+   "strong": {
+    "insideOnly": 16475,
+    "both": 13180,
+    "outsideOnly": 8567,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 426538,
+    "duration": [
+     0,
+     426538,
+     435105
+    ],
+    "longest": [
+     0,
+     124551,
+     135095
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464760,
+    "duration": [
+     0,
+     464760,
+     464760
+    ],
+    "longest": [
+     0,
+     464760,
+     464760
+    ]
+   }
+  },
+  "macro_route_011": {
+   "direct": 948960,
+   "addresses": 59,
+   "strong": {
+    "insideOnly": 1977,
+    "both": 1318,
+    "outsideOnly": 659,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 945006,
+    "duration": [
+     0,
+     945006,
+     945665
+    ],
+    "longest": [
+     0,
+     504135,
+     676793
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_012": {
+   "direct": 499320,
+   "addresses": 108,
+   "strong": {
+    "insideOnly": 14498,
+    "both": 14498,
+    "outsideOnly": 5272,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 465052,
+    "duration": [
+     0,
+     465052,
+     470324
+    ],
+    "longest": [
+     0,
+     240535,
+     240535
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 499320,
+    "duration": [
+     0,
+     499320,
+     499320
+    ],
+    "longest": [
+     0,
+     499320,
+     499320
+    ]
+   }
+  },
+  "macro_route_013": {
+   "direct": 464760,
+   "addresses": 48,
+   "strong": {
+    "insideOnly": 11203,
+    "both": 4613,
+    "outsideOnly": 13180,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 435764,
+    "duration": [
+     0,
+     435764,
+     448944
+    ],
+    "longest": [
+     0,
+     85670,
+     101486
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464760,
+    "duration": [
+     0,
+     464760,
+     464760
+    ],
+    "longest": [
+     0,
+     464760,
+     464760
+    ]
+   }
+  },
+  "macro_route_014": {
+   "direct": 948960,
+   "addresses": 97,
+   "strong": {
+    "insideOnly": 28996,
+    "both": 0,
+    "outsideOnly": 659,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 919305,
+    "duration": [
+     0,
+     919305,
+     919964
+    ],
+    "longest": [
+     0,
+     383538,
+     383538
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_015": {
+   "direct": 464760,
+   "addresses": 89,
+   "strong": {
+    "insideOnly": 8567,
+    "both": 5272,
+    "outsideOnly": 13839,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 437082,
+    "duration": [
+     0,
+     437082,
+     450921
+    ],
+    "longest": [
+     0,
+     65900,
+     152229
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464760,
+    "duration": [
+     0,
+     464760,
+     464760
+    ],
+    "longest": [
+     0,
+     464760,
+     464760
+    ]
+   }
+  },
+  "macro_route_016": {
+   "direct": 948960,
+   "addresses": 97,
+   "strong": {
+    "insideOnly": 13839,
+    "both": 1977,
+    "outsideOnly": 659,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 932485,
+    "duration": [
+     0,
+     932485,
+     933144
+    ],
+    "longest": [
+     0,
+     320274,
+     320274
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_017": {
+   "direct": 948960,
+   "addresses": 20,
+   "strong": {
+    "insideOnly": 5272,
+    "both": 1318,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 942370,
+    "duration": [
+     0,
+     942370,
+     942370
+    ],
+    "longest": [
+     0,
+     742034,
+     742034
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_018": {
+   "direct": 948960,
+   "addresses": 8,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_019": {
+   "direct": 948960,
+   "addresses": 73,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_020": {
+   "direct": 464760,
+   "addresses": 70,
+   "strong": {
+    "insideOnly": 13180,
+    "both": 5272,
+    "outsideOnly": 33609,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 412699,
+    "duration": [
+     0,
+     412699,
+     446308
+    ],
+    "longest": [
+     0,
+     106758,
+     269531
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464760,
+    "duration": [
+     0,
+     464760,
+     464760
+    ],
+    "longest": [
+     0,
+     464760,
+     464760
+    ]
+   }
+  },
+  "macro_route_021": {
+   "direct": 948960,
+   "addresses": 46,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_022": {
+   "direct": 948960,
+   "addresses": 52,
+   "strong": {
+    "insideOnly": 0,
+    "both": 3954,
+    "outsideOnly": 5931,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 939075,
+    "duration": [
+     0,
+     939075,
+     945006
+    ],
+    "longest": [
+     0,
+     328182,
+     721605
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_023": {
+   "direct": 948960,
+   "addresses": 22,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_024": {
+   "direct": 948960,
+   "addresses": 20,
+   "strong": {
+    "insideOnly": 2636,
+    "both": 1318,
+    "outsideOnly": 659,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 944347,
+    "duration": [
+     0,
+     944347,
+     945006
+    ],
+    "longest": [
+     0,
+     775643,
+     775643
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_025": {
+   "direct": 464760,
+   "addresses": 47,
+   "strong": {
+    "insideOnly": 5272,
+    "both": 6590,
+    "outsideOnly": 23724,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 429174,
+    "duration": [
+     0,
+     429174,
+     452898
+    ],
+    "longest": [
+     0,
+     91601,
+     340044
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 659,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 464101,
+    "duration": [
+     0,
+     464101,
+     464760
+    ],
+    "longest": [
+     0,
+     351000,
+     351000
+    ]
+   }
+  },
+  "macro_route_026": {
+   "direct": 948960,
+   "addresses": 109,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 1318,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 947642,
+    "duration": [
+     0,
+     947642,
+     948960
+    ],
+    "longest": [
+     0,
+     558832,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_027": {
+   "direct": 948960,
+   "addresses": 24,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_028": {
+   "direct": 508680,
+   "addresses": 107,
+   "strong": {
+    "insideOnly": 36245,
+    "both": 30314,
+    "outsideOnly": 32291,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 409830,
+    "duration": [
+     0,
+     409830,
+     442121
+    ],
+    "longest": [
+     0,
+     59969,
+     237240
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 1977,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 506703,
+    "duration": [
+     0,
+     506703,
+     508680
+    ],
+    "longest": [
+     0,
+     372960,
+     372960
+    ]
+   }
+  },
+  "macro_route_029": {
+   "direct": 948960,
+   "addresses": 38,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_030": {
+   "direct": 948960,
+   "addresses": 6,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_031": {
+   "direct": 948960,
+   "addresses": 48,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 1318,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 947642,
+    "duration": [
+     0,
+     947642,
+     948960
+    ],
+    "longest": [
+     0,
+     558832,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_032": {
+   "direct": 948960,
+   "addresses": 21,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_033": {
+   "direct": 948960,
+   "addresses": 96,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_034": {
+   "direct": 948960,
+   "addresses": 102,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_035": {
+   "direct": 948960,
+   "addresses": 44,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_036": {
+   "direct": 948960,
+   "addresses": 77,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 1318,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 947642,
+    "duration": [
+     0,
+     947642,
+     948960
+    ],
+    "longest": [
+     0,
+     558832,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_037": {
+   "direct": 948960,
+   "addresses": 111,
+   "strong": {
+    "insideOnly": 0,
+    "both": 659,
+    "outsideOnly": 1977,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 946324,
+    "duration": [
+     0,
+     946324,
+     948301
+    ],
+    "longest": [
+     0,
+     678770,
+     680747
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_038": {
+   "direct": 948960,
+   "addresses": 155,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 1318,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 947642,
+    "duration": [
+     0,
+     947642,
+     948960
+    ],
+    "longest": [
+     0,
+     558832,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_039": {
+   "direct": 948960,
+   "addresses": 59,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 3295,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 945665,
+    "duration": [
+     0,
+     945665,
+     948960
+    ],
+    "longest": [
+     0,
+     571353,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_040": {
+   "direct": 948960,
+   "addresses": 135,
+   "strong": {
+    "insideOnly": 6590,
+    "both": 0,
+    "outsideOnly": 9885,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 932485,
+    "duration": [
+     0,
+     932485,
+     942370
+    ],
+    "longest": [
+     0,
+     242512,
+     544334
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_041": {
+   "direct": 948960,
+   "addresses": 75,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_042": {
+   "direct": 948960,
+   "addresses": 22,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_043": {
+   "direct": 948960,
+   "addresses": 55,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  },
+  "macro_route_044": {
+   "direct": 591480,
+   "addresses": 139,
+   "strong": {
+    "insideOnly": 10544,
+    "both": 11203,
+    "outsideOnly": 23724,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 546009,
+    "duration": [
+     0,
+     546009,
+     569733
+    ],
+    "longest": [
+     0,
+     237899,
+     239217
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 591480,
+    "duration": [
+     0,
+     591480,
+     591480
+    ],
+    "longest": [
+     0,
+     591480,
+     591480
+    ]
+   }
+  },
+  "macro_route_045": {
+   "direct": 948960,
+   "addresses": 67,
+   "strong": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   },
+   "storm": {
+    "insideOnly": 0,
+    "both": 0,
+    "outsideOnly": 0,
+    "clearAllInside": 0,
+    "clearOutsideUnknown": 948960,
+    "duration": [
+     0,
+     948960,
+     948960
+    ],
+    "longest": [
+     0,
+     948960,
+     948960
+    ]
+   }
+  }
+ },
+ "bands": {
+  "band_0": [
+   "macro_route_001",
+   "macro_route_009",
+   "macro_route_013",
+   "macro_route_015",
+   "macro_route_020",
+   "macro_route_044"
+  ],
+  "band_13": [
+   "macro_route_001",
+   "macro_route_009",
+   "macro_route_010",
+   "macro_route_013",
+   "macro_route_015",
+   "macro_route_020"
+  ],
+  "band_40": [
+   "macro_route_013",
+   "macro_route_020"
+  ],
+  "band_75": [
+   "macro_route_013"
+  ],
+  "band_80": [
+   "macro_route_013"
+  ],
+  "band_81": [
+   "macro_route_013"
+  ],
+  "band_82": [
+   "macro_route_013"
+  ],
+  "band_83": [
+   "macro_route_013"
+  ],
+  "band_84": [
+   "macro_route_013"
+  ],
+  "band_87": [
+   "macro_route_013"
+  ],
+  "band_88": [
+   "macro_route_013"
+  ],
+  "band_89": [
+   "macro_route_013"
+  ],
+  "band_91": [
+   "macro_route_013"
+  ],
+  "band_92": [
+   "macro_route_013"
+  ],
+  "band_93": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_013",
+   "macro_route_015",
+   "macro_route_016"
+  ],
+  "band_109": [
+   "macro_route_012"
+  ],
+  "band_111": [
+   "macro_route_012"
+  ],
+  "band_115": [
+   "macro_route_012"
+  ],
+  "band_154": [
+   "macro_route_013"
+  ],
+  "band_156": [
+   "macro_route_013"
+  ],
+  "band_173": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_175": [
+   "macro_route_013"
+  ],
+  "band_176": [
+   "macro_route_013"
+  ],
+  "band_177": [
+   "macro_route_013"
+  ],
+  "band_178": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_013",
+   "macro_route_015"
+  ],
+  "band_368": [
+   "macro_route_012"
+  ],
+  "band_395": [
+   "macro_route_014",
+   "macro_route_017"
+  ],
+  "band_648": [
+   "macro_route_014"
+  ],
+  "band_659": [
+   "macro_route_012"
+  ],
+  "band_660": [
+   "macro_route_012"
+  ],
+  "band_661": [
+   "macro_route_012"
+  ],
+  "band_700": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_900": [
+   "macro_route_014"
+  ],
+  "band_905": [
+   "macro_route_014"
+  ],
+  "band_906": [
+   "macro_route_014"
+  ],
+  "band_915": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_011",
+   "macro_route_012",
+   "macro_route_013",
+   "macro_route_014",
+   "macro_route_015",
+   "macro_route_016",
+   "macro_route_017"
+  ],
+  "band_917": [
+   "macro_route_012"
+  ],
+  "band_946": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_953": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_955": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_957": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_958": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1150": [
+   "macro_route_014",
+   "macro_route_017"
+  ],
+  "band_1155": [
+   "macro_route_014"
+  ],
+  "band_1156": [
+   "macro_route_014"
+  ],
+  "band_1162": [
+   "macro_route_014"
+  ],
+  "band_1194": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1205": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1206": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1207": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1214": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1215": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1217": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1428": [
+   "macro_route_011",
+   "macro_route_014",
+   "macro_route_016",
+   "macro_route_017"
+  ],
+  "band_1432": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_013",
+   "macro_route_015"
+  ],
+  "band_1435": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_015"
+  ],
+  "band_1472": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1660": [
+   "macro_route_012"
+  ],
+  "band_1667": [
+   "macro_route_014"
+  ],
+  "band_1678": [
+   "macro_route_017"
+  ],
+  "band_1687": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_011",
+   "macro_route_012",
+   "macro_route_013",
+   "macro_route_014",
+   "macro_route_015",
+   "macro_route_016",
+   "macro_route_017"
+  ],
+  "band_1699": [
+   "macro_route_001",
+   "macro_route_010",
+   "macro_route_015"
+  ],
+  "band_1700": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1728": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1730": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1731": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1925": [
+   "macro_route_011",
+   "macro_route_017"
+  ],
+  "band_1934": [
+   "macro_route_011",
+   "macro_route_016",
+   "macro_route_017"
+  ],
+  "band_1955": [
+   "macro_route_010"
+  ],
+  "band_1987": [
+   "macro_route_001",
+   "macro_route_015"
+  ],
+  "band_1989": [
+   "macro_route_001"
+  ],
+  "band_2038": [
+   "macro_route_001"
+  ],
+  "band_2122": [
+   "macro_route_013"
+  ],
+  "band_2196": [
+   "macro_route_016"
+  ],
+  "band_2244": [
+   "macro_route_015"
+  ],
+  "band_2245": [
+   "macro_route_015"
+  ],
+  "band_2292": [
+   "macro_route_001"
+  ],
+  "band_2293": [
+   "macro_route_001"
+  ],
+  "band_2294": [
+   "macro_route_001"
+  ],
+  "band_2297": [
+   "macro_route_001"
+  ],
+  "band_2446": [
+   "macro_route_011"
+  ],
+  "band_2469": [
+   "macro_route_010"
+  ],
+  "band_2501": [
+   "macro_route_015"
+  ],
+  "band_2547": [
+   "macro_route_001"
+  ],
+  "band_2569": [
+   "macro_route_013",
+   "macro_route_020"
+  ],
+  "band_2633": [
+   "macro_route_013",
+   "macro_route_020"
+  ],
+  "band_2702": [
+   "macro_route_011"
+  ],
+  "band_2721": [
+   "macro_route_009",
+   "macro_route_010"
+  ],
+  "band_2724": [
+   "macro_route_010"
+  ],
+  "band_2929": [
+   "macro_route_012"
+  ],
+  "band_3226": [
+   "macro_route_009",
+   "macro_route_010"
+  ],
+  "band_3312": [
+   "macro_route_009"
+  ],
+  "band_3322": [
+   "macro_route_001"
+  ],
+  "band_3469": [
+   "macro_route_011"
+  ],
+  "band_3476": [
+   "macro_route_016"
+  ],
+  "band_3576": [
+   "macro_route_001"
+  ],
+  "band_3820": [
+   "macro_route_015"
+  ],
+  "band_3897": [
+   "macro_route_020"
+  ],
+  "band_3988": [
+   "macro_route_016"
+  ],
+  "band_4077": [
+   "macro_route_009",
+   "macro_route_015",
+   "macro_route_044"
+  ],
+  "band_4164": [
+   "macro_route_013"
+  ],
+  "band_4335": [
+   "macro_route_009"
+  ],
+  "band_4478": [
+   "macro_route_009",
+   "macro_route_011",
+   "macro_route_012",
+   "macro_route_014",
+   "macro_route_016",
+   "macro_route_017",
+   "macro_route_044"
+  ],
+  "band_4490": [
+   "macro_route_017"
+  ],
+  "band_4500": [
+   "macro_route_016"
+  ],
+  "band_4760": [
+   "macro_route_009",
+   "macro_route_016"
+  ],
+  "band_4857": [
+   "macro_route_001"
+  ],
+  "band_5011": [
+   "macro_route_016"
+  ],
+  "band_5019": [
+   "macro_route_009"
+  ],
+  "band_5091": [
+   "macro_route_009"
+  ],
+  "band_5113": [
+   "macro_route_001"
+  ],
+  "band_5360": [
+   "macro_route_009"
+  ],
+  "band_5365": [
+   "macro_route_009"
+  ],
+  "band_5366": [
+   "macro_route_009"
+  ],
+  "band_5368": [
+   "macro_route_009"
+  ],
+  "band_5369": [
+   "macro_route_001",
+   "macro_route_009"
+  ],
+  "band_5495": [
+   "macro_route_012"
+  ],
+  "band_5774": [
+   "macro_route_011"
+  ],
+  "band_5779": [
+   "macro_route_009",
+   "macro_route_010",
+   "macro_route_016",
+   "macro_route_044"
+  ],
+  "band_5881": [
+   "macro_route_001",
+   "macro_route_009"
+  ],
+  "band_6128": [
+   "macro_route_002",
+   "macro_route_015",
+   "macro_route_044"
+  ],
+  "band_6423": [
+   "macro_route_005"
+  ],
+  "band_6568": [
+   "macro_route_010"
+  ],
+  "band_6616": [
+   "macro_route_044"
+  ],
+  "band_6866": [
+   "macro_route_044"
+  ],
+  "band_7010": [
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_7075": [
+   "macro_route_010",
+   "macro_route_044"
+  ],
+  "band_7085": [
+   "macro_route_044"
+  ],
+  "band_7087": [
+   "macro_route_044"
+  ],
+  "band_7117": [
+   "macro_route_044"
+  ],
+  "band_7217": [
+   "macro_route_013",
+   "macro_route_020"
+  ],
+  "band_7333": [
+   "macro_route_010"
+  ],
+  "band_7335": [
+   "macro_route_010"
+  ],
+  "band_7363": [
+   "macro_route_002"
+  ],
+  "band_7365": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_7374": [
+   "macro_route_002"
+  ],
+  "band_7420": [
+   "macro_route_001",
+   "macro_route_009"
+  ],
+  "band_7550": [
+   "macro_route_009",
+   "macro_route_011",
+   "macro_route_012",
+   "macro_route_014",
+   "macro_route_016",
+   "macro_route_017",
+   "macro_route_024",
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_038",
+   "macro_route_039",
+   "macro_route_044"
+  ],
+  "band_7598": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_7609": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_7613": [
+   "macro_route_020"
+  ],
+  "band_7623": [
+   "macro_route_002"
+  ],
+  "band_7674": [
+   "macro_route_001",
+   "macro_route_002",
+   "macro_route_009"
+  ],
+  "band_7675": [
+   "macro_route_001",
+   "macro_route_009"
+  ],
+  "band_7849": [
+   "macro_route_010"
+  ],
+  "band_7861": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_7863": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_7864": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_7936": [
+   "macro_route_001",
+   "macro_route_002",
+   "macro_route_003",
+   "macro_route_004",
+   "macro_route_005",
+   "macro_route_006",
+   "macro_route_007",
+   "macro_route_008",
+   "macro_route_009"
+  ],
+  "band_7945": [
+   "macro_route_005"
+  ],
+  "band_8111": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_8114": [
+   "macro_route_002",
+   "macro_route_020",
+   "macro_route_022"
+  ],
+  "band_8115": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_8116": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_8117": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_8123": [
+   "macro_route_002"
+  ],
+  "band_8137": [
+   "macro_route_002"
+  ],
+  "band_8139": [
+   "macro_route_002",
+   "macro_route_022"
+  ],
+  "band_8141": [
+   "macro_route_002"
+  ],
+  "band_8252": [
+   "macro_route_020"
+  ],
+  "band_8318": [
+   "macro_route_012",
+   "macro_route_014",
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_8361": [
+   "macro_route_010"
+  ],
+  "band_8400": [
+   "macro_route_002"
+  ],
+  "band_8404": [
+   "macro_route_002"
+  ],
+  "band_8406": [
+   "macro_route_002"
+  ],
+  "band_8407": [
+   "macro_route_002"
+  ],
+  "band_8426": [
+   "macro_route_002",
+   "macro_route_015",
+   "macro_route_044"
+  ],
+  "band_8439": [
+   "macro_route_002",
+   "macro_route_015",
+   "macro_route_044"
+  ],
+  "band_8444": [
+   "macro_route_001",
+   "macro_route_009"
+  ],
+  "band_8445": [
+   "macro_route_001",
+   "macro_route_009"
+  ],
+  "band_8452": [
+   "macro_route_005"
+  ],
+  "band_8508": [
+   "macro_route_020"
+  ],
+  "band_8509": [
+   "macro_route_020"
+  ],
+  "band_8562": [
+   "macro_route_012"
+  ],
+  "band_8614": [
+   "macro_route_002",
+   "macro_route_010",
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_020",
+   "macro_route_021",
+   "macro_route_022",
+   "macro_route_023",
+   "macro_route_024"
+  ],
+  "band_8618": [
+   "macro_route_002",
+   "macro_route_020",
+   "macro_route_022"
+  ],
+  "band_8621": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_8622": [
+   "macro_route_002",
+   "macro_route_020"
+  ],
+  "band_8632": [
+   "macro_route_022"
+  ],
+  "band_8696": [
+   "macro_route_002"
+  ],
+  "band_8698": [
+   "macro_route_002"
+  ],
+  "band_8701": [
+   "macro_route_001",
+   "macro_route_002",
+   "macro_route_009"
+  ],
+  "band_8702": [
+   "macro_route_001",
+   "macro_route_002",
+   "macro_route_009"
+  ],
+  "band_8704": [
+   "macro_route_001",
+   "macro_route_002",
+   "macro_route_003",
+   "macro_route_004",
+   "macro_route_006",
+   "macro_route_007",
+   "macro_route_008",
+   "macro_route_009"
+  ],
+  "band_8710": [
+   "macro_route_005"
+  ],
+  "band_8713": [
+   "macro_route_005"
+  ],
+  "band_8719": [
+   "macro_route_005"
+  ],
+  "band_8763": [
+   "macro_route_020"
+  ],
+  "band_8767": [
+   "macro_route_013"
+  ],
+  "band_8839": [
+   "macro_route_030",
+   "macro_route_035",
+   "macro_route_039",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_8871": [
+   "macro_route_002",
+   "macro_route_010",
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_020",
+   "macro_route_021",
+   "macro_route_022",
+   "macro_route_023",
+   "macro_route_024"
+  ],
+  "band_8872": [
+   "macro_route_002",
+   "macro_route_010",
+   "macro_route_020",
+   "macro_route_022"
+  ],
+  "band_8873": [
+   "macro_route_002",
+   "macro_route_010",
+   "macro_route_020",
+   "macro_route_022"
+  ],
+  "band_8875": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_022",
+   "macro_route_023",
+   "macro_route_024"
+  ],
+  "band_8882": [
+   "macro_route_022"
+  ],
+  "band_8921": [
+   "macro_route_022"
+  ],
+  "band_8938": [
+   "macro_route_015"
+  ],
+  "band_8960": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_8976": [
+   "macro_route_005"
+  ],
+  "band_8977": [
+   "macro_route_005"
+  ],
+  "band_8979": [
+   "macro_route_005"
+  ],
+  "band_8980": [
+   "macro_route_005"
+  ],
+  "band_9019": [
+   "macro_route_005",
+   "macro_route_020"
+  ],
+  "band_9021": [
+   "macro_route_020"
+  ],
+  "band_9022": [
+   "macro_route_020"
+  ],
+  "band_9117": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_024"
+  ],
+  "band_9122": [
+   "macro_route_024"
+  ],
+  "band_9123": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_024"
+  ],
+  "band_9132": [
+   "macro_route_022"
+  ],
+  "band_9135": [
+   "macro_route_022"
+  ],
+  "band_9187": [
+   "macro_route_044"
+  ],
+  "band_9271": [
+   "macro_route_005"
+  ],
+  "band_9278": [
+   "macro_route_020"
+  ],
+  "band_9291": [
+   "macro_route_013"
+  ],
+  "band_9354": [
+   "macro_route_009",
+   "macro_route_011",
+   "macro_route_016",
+   "macro_route_017",
+   "macro_route_024",
+   "macro_route_044"
+  ],
+  "band_9372": [
+   "macro_route_024"
+  ],
+  "band_9383": [
+   "macro_route_023"
+  ],
+  "band_9409": [
+   "macro_route_022"
+  ],
+  "band_9458": [
+   "macro_route_015",
+   "macro_route_022",
+   "macro_route_023",
+   "macro_route_044"
+  ],
+  "band_9475": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_9510": [
+   "macro_route_005"
+  ],
+  "band_9609": [
+   "macro_route_009",
+   "macro_route_017",
+   "macro_route_024",
+   "macro_route_030",
+   "macro_route_035",
+   "macro_route_039",
+   "macro_route_042",
+   "macro_route_044",
+   "macro_route_045"
+  ],
+  "band_9640": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_023"
+  ],
+  "band_9653": [
+   "macro_route_022"
+  ],
+  "band_9657": [
+   "macro_route_022"
+  ],
+  "band_9721": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_9768": [
+   "macro_route_005"
+  ],
+  "band_9786": [
+   "macro_route_005"
+  ],
+  "band_9852": [
+   "macro_route_014",
+   "macro_route_039"
+  ],
+  "band_9854": [
+   "macro_route_039"
+  ],
+  "band_9879": [
+   "macro_route_016",
+   "macro_route_024"
+  ],
+  "band_9931": [
+   "macro_route_022"
+  ],
+  "band_9981": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_10024": [
+   "macro_route_037"
+  ],
+  "band_10037": [
+   "macro_route_005"
+  ],
+  "band_10038": [
+   "macro_route_005"
+  ],
+  "band_10052": [
+   "macro_route_005",
+   "macro_route_020"
+  ],
+  "band_10114": [
+   "macro_route_039"
+  ],
+  "band_10183": [
+   "macro_route_022"
+  ],
+  "band_10196": [
+   "macro_route_022"
+  ],
+  "band_10197": [
+   "macro_route_022"
+  ],
+  "band_10242": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_10309": [
+   "macro_route_005",
+   "macro_route_013",
+   "macro_route_020",
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_037",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_10376": [
+   "macro_route_035"
+  ],
+  "band_10495": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_10503": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_10563": [
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_037",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_10633": [
+   "macro_route_030",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_10659": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_10665": [
+   "macro_route_023"
+  ],
+  "band_10760": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_10808": [
+   "macro_route_037"
+  ],
+  "band_10818": [
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_037",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_10876": [
+   "macro_route_014",
+   "macro_route_039"
+  ],
+  "band_10915": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_10920": [
+   "macro_route_023"
+  ],
+  "band_11008": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_11064": [
+   "macro_route_037"
+  ],
+  "band_11074": [
+   "macro_route_037"
+  ],
+  "band_11076": [
+   "macro_route_037"
+  ],
+  "band_11077": [
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_11078": [
+   "macro_route_026",
+   "macro_route_031",
+   "macro_route_036",
+   "macro_route_038",
+   "macro_route_039"
+  ],
+  "band_11133": [
+   "macro_route_014"
+  ],
+  "band_11171": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_11266": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_11319": [
+   "macro_route_037"
+  ],
+  "band_11332": [
+   "macro_route_037"
+  ],
+  "band_11385": [
+   "macro_route_003",
+   "macro_route_004",
+   "macro_route_006",
+   "macro_route_007",
+   "macro_route_008",
+   "macro_route_012",
+   "macro_route_014",
+   "macro_route_015",
+   "macro_route_016",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_022",
+   "macro_route_023",
+   "macro_route_026",
+   "macro_route_028",
+   "macro_route_029",
+   "macro_route_031",
+   "macro_route_033",
+   "macro_route_034",
+   "macro_route_035",
+   "macro_route_036",
+   "macro_route_037",
+   "macro_route_038",
+   "macro_route_040",
+   "macro_route_041",
+   "macro_route_042",
+   "macro_route_043",
+   "macro_route_044",
+   "macro_route_045"
+  ],
+  "band_11396": [
+   "macro_route_035"
+  ],
+  "band_11398": [
+   "macro_route_035"
+  ],
+  "band_11425": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_11527": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_11574": [
+   "macro_route_037"
+  ],
+  "band_11577": [
+   "macro_route_037"
+  ],
+  "band_11579": [
+   "macro_route_037"
+  ],
+  "band_11580": [
+   "macro_route_037"
+  ],
+  "band_11584": [
+   "macro_route_037"
+  ],
+  "band_11652": [
+   "macro_route_035"
+  ],
+  "band_11656": [
+   "macro_route_030",
+   "macro_route_035",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_11658": [
+   "macro_route_011",
+   "macro_route_016",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_030",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_11901": [
+   "macro_route_014"
+  ],
+  "band_11939": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_12030": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_12042": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_12182": [
+   "macro_route_016",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_045"
+  ],
+  "band_12195": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_12286": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_12451": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_12454": [
+   "macro_route_023"
+  ],
+  "band_12540": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_12541": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_12542": [
+   "macro_route_003",
+   "macro_route_007",
+   "macro_route_008"
+  ],
+  "band_12705": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_12812": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_13324": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_13397": [
+   "macro_route_031",
+   "macro_route_036"
+  ],
+  "band_13447": [
+   "macro_route_030",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_13473": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_13654": [
+   "macro_route_031",
+   "macro_route_036"
+  ],
+  "band_13730": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_14206": [
+   "macro_route_026",
+   "macro_route_038"
+  ],
+  "band_14210": [
+   "macro_route_035"
+  ],
+  "band_14215": [
+   "macro_route_030",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_14217": [
+   "macro_route_045"
+  ],
+  "band_14349": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_14350": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_14471": [
+   "macro_route_030",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_14473": [
+   "macro_route_045"
+  ],
+  "band_14496": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_14497": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_14516": [
+   "macro_route_008",
+   "macro_route_043"
+  ],
+  "band_14722": [
+   "macro_route_035"
+  ],
+  "band_14768": [
+   "macro_route_008",
+   "macro_route_016",
+   "macro_route_023",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_043",
+   "macro_route_045"
+  ],
+  "band_14769": [
+   "macro_route_008",
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_043",
+   "macro_route_045"
+  ],
+  "band_14771": [
+   "macro_route_008",
+   "macro_route_043"
+  ],
+  "band_14862": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_14863": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_14890": [
+   "macro_route_004",
+   "macro_route_006",
+   "macro_route_037"
+  ],
+  "band_14977": [
+   "macro_route_035"
+  ],
+  "band_14978": [
+   "macro_route_035"
+  ],
+  "band_15023": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_15027": [
+   "macro_route_043"
+  ],
+  "band_15028": [
+   "macro_route_043"
+  ],
+  "band_15085": [
+   "macro_route_007",
+   "macro_route_015",
+   "macro_route_022",
+   "macro_route_028",
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040",
+   "macro_route_043",
+   "macro_route_044"
+  ],
+  "band_15088": [
+   "macro_route_022",
+   "macro_route_028",
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040",
+   "macro_route_043",
+   "macro_route_044"
+  ],
+  "band_15232": [
+   "macro_route_035"
+  ],
+  "band_15233": [
+   "macro_route_035"
+  ],
+  "band_15237": [
+   "macro_route_030",
+   "macro_route_042"
+  ],
+  "band_15240": [
+   "macro_route_045"
+  ],
+  "band_15241": [
+   "macro_route_045"
+  ],
+  "band_15264": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_15279": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_15284": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_15343": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_15489": [
+   "macro_route_035"
+  ],
+  "band_15490": [
+   "macro_route_030",
+   "macro_route_042"
+  ],
+  "band_15496": [
+   "macro_route_045"
+  ],
+  "band_15519": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_15520": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_15594": [
+   "macro_route_022",
+   "macro_route_028",
+   "macro_route_043",
+   "macro_route_044"
+  ],
+  "band_15595": [
+   "macro_route_022",
+   "macro_route_028",
+   "macro_route_043",
+   "macro_route_044"
+  ],
+  "band_15600": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_15744": [
+   "macro_route_035"
+  ],
+  "band_15751": [
+   "macro_route_030",
+   "macro_route_042",
+   "macro_route_045"
+  ],
+  "band_15777": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_15846": [
+   "macro_route_022",
+   "macro_route_028",
+   "macro_route_043",
+   "macro_route_044"
+  ],
+  "band_15856": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_15998": [
+   "macro_route_026",
+   "macro_route_038"
+  ],
+  "band_16029": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_16256": [
+   "macro_route_035"
+  ],
+  "band_16257": [
+   "macro_route_030",
+   "macro_route_035",
+   "macro_route_042"
+  ],
+  "band_16363": [
+   "macro_route_028"
+  ],
+  "band_16369": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_16392": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_16399": [
+   "macro_route_004",
+   "macro_route_006"
+  ],
+  "band_16512": [
+   "macro_route_035"
+  ],
+  "band_16539": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_16552": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_16766": [
+   "macro_route_026",
+   "macro_route_038"
+  ],
+  "band_16794": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_16795": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_16873": [
+   "macro_route_028"
+  ],
+  "band_17024": [
+   "macro_route_035"
+  ],
+  "band_17068": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_17069": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_17129": [
+   "macro_route_028"
+  ],
+  "band_17385": [
+   "macro_route_028"
+  ],
+  "band_17393": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_17399": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_17536": [
+   "macro_route_035"
+  ],
+  "band_17539": [
+   "macro_route_042"
+  ],
+  "band_17654": [
+   "macro_route_033",
+   "macro_route_037",
+   "macro_route_040"
+  ],
+  "band_18075": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_18302": [
+   "macro_route_026",
+   "macro_route_038"
+  ],
+  "band_18304": [
+   "macro_route_035"
+  ],
+  "band_18560": [
+   "macro_route_035"
+  ],
+  "band_18561": [
+   "macro_route_042"
+  ],
+  "band_18586": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_18816": [
+   "macro_route_035"
+  ],
+  "band_18842": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_19071": [
+   "macro_route_026",
+   "macro_route_038",
+   "macro_route_042"
+  ],
+  "band_19078": [
+   "macro_route_030"
+  ],
+  "band_19098": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_19352": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_19420": [
+   "macro_route_028"
+  ],
+  "band_19515": [
+   "macro_route_003",
+   "macro_route_004",
+   "macro_route_006",
+   "macro_route_028",
+   "macro_route_033",
+   "macro_route_040"
+  ],
+  "band_19541": [
+   "macro_route_031"
+  ],
+  "band_19585": [
+   "macro_route_042"
+  ],
+  "band_19591": [
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_030",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041"
+  ],
+  "band_19795": [
+   "macro_route_004",
+   "macro_route_012",
+   "macro_route_019",
+   "macro_route_025",
+   "macro_route_031",
+   "macro_route_032",
+   "macro_route_033",
+   "macro_route_034",
+   "macro_route_035"
+  ],
+  "band_19799": [
+   "macro_route_031"
+  ],
+  "band_19900": [
+   "macro_route_016",
+   "macro_route_018",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_20057": [
+   "macro_route_012",
+   "macro_route_019",
+   "macro_route_034",
+   "macro_route_035"
+  ],
+  "band_20121": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_20296": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20297": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20299": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20311": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20377": [
+   "macro_route_018",
+   "macro_route_019",
+   "macro_route_021"
+  ],
+  "band_20402": [
+   "macro_route_016",
+   "macro_route_029",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041",
+   "macro_route_045"
+  ],
+  "band_20491": [
+   "macro_route_033",
+   "macro_route_037"
+  ],
+  "band_20557": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20559": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20560": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20561": [
+   "macro_route_004",
+   "macro_route_033"
+  ],
+  "band_20567": [
+   "macro_route_025",
+   "macro_route_032"
+  ],
+  "band_20569": [
+   "macro_route_006",
+   "macro_route_025",
+   "macro_route_032",
+   "macro_route_036",
+   "macro_route_040"
+  ],
+  "band_20637": [
+   "macro_route_016",
+   "macro_route_045"
+  ],
+  "band_20825": [
+   "macro_route_025",
+   "macro_route_032"
+  ],
+  "band_20842": [
+   "macro_route_006",
+   "macro_route_032",
+   "macro_route_036",
+   "macro_route_040"
+  ],
+  "band_20864": [
+   "macro_route_026",
+   "macro_route_038"
+  ],
+  "band_20874": [
+   "macro_route_011",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_034",
+   "macro_route_038",
+   "macro_route_041"
+  ],
+  "band_21050": [
+   "macro_route_006",
+   "macro_route_040"
+  ],
+  "band_21101": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_027",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21102": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_027",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21105": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21106": [
+   "macro_route_014",
+   "macro_route_019",
+   "macro_route_021",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030",
+   "macro_route_034",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21132": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_21140": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_21178": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_21310": [
+   "macro_route_006",
+   "macro_route_040"
+  ],
+  "band_21356": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_027",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21386": [
+   "macro_route_030"
+  ],
+  "band_21395": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_21438": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_21468": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_21611": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_027",
+   "macro_route_032",
+   "macro_route_036",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21615": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21649": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_21831": [
+   "macro_route_006",
+   "macro_route_025",
+   "macro_route_040"
+  ],
+  "band_21867": [
+   "macro_route_006",
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_027",
+   "macro_route_032",
+   "macro_route_036",
+   "macro_route_040",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21869": [
+   "macro_route_014",
+   "macro_route_021",
+   "macro_route_027",
+   "macro_route_041",
+   "macro_route_042"
+  ],
+  "band_21873": [
+   "macro_route_027"
+  ],
+  "band_21874": [
+   "macro_route_027"
+  ],
+  "band_21896": [
+   "macro_route_026",
+   "macro_route_027"
+  ],
+  "band_22088": [
+   "macro_route_006"
+  ],
+  "band_22123": [
+   "macro_route_040"
+  ],
+  "band_22153": [
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_22154": [
+   "macro_route_030"
+  ],
+  "band_22346": [
+   "macro_route_006",
+   "macro_route_025",
+   "macro_route_040"
+  ],
+  "band_22352": [
+   "macro_route_006"
+  ],
+  "band_22353": [
+   "macro_route_006"
+  ],
+  "band_22412": [
+   "macro_route_011"
+  ],
+  "band_22612": [
+   "macro_route_025",
+   "macro_route_040"
+  ],
+  "band_22634": [
+   "macro_route_040"
+  ],
+  "band_22921": [
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_22923": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_22926": [
+   "macro_route_011"
+  ],
+  "band_23099": [
+   "macro_route_025"
+  ],
+  "band_23227": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_23495": [
+   "macro_route_028"
+  ],
+  "band_23693": [
+   "macro_route_011"
+  ],
+  "band_23945": [
+   "macro_route_026",
+   "macro_route_027"
+  ],
+  "band_24463": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_24467": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_24713": [
+   "macro_route_026",
+   "macro_route_027"
+  ],
+  "band_24714": [
+   "macro_route_026",
+   "macro_route_027"
+  ],
+  "band_24715": [
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_24972": [
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_24973": [
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_25146": [
+   "macro_route_025"
+  ],
+  "band_25231": [
+   "macro_route_011"
+  ],
+  "band_25235": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_25274": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_25486": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_25525": [
+   "macro_route_028"
+  ],
+  "band_26255": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_26258": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_26456": [
+   "macro_route_025"
+  ],
+  "band_26600": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_26766": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_26777": [
+   "macro_route_003",
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_025",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_028",
+   "macro_route_029",
+   "macro_route_030"
+  ],
+  "band_26842": [
+   "macro_route_028"
+  ],
+  "band_27023": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_27065": [
+   "macro_route_028"
+  ],
+  "band_27282": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_029",
+   "macro_route_030"
+  ],
+  "band_27298": [
+   "macro_route_028"
+  ],
+  "band_27330": [
+   "macro_route_003"
+  ],
+  "band_27792": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_029",
+   "macro_route_030"
+  ],
+  "band_28047": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_28050": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_28057": [
+   "macro_route_028"
+  ],
+  "band_28058": [
+   "macro_route_028"
+  ],
+  "band_28061": [
+   "macro_route_028"
+  ],
+  "band_28303": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_025",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_029",
+   "macro_route_030"
+  ],
+  "band_28306": [
+   "macro_route_018",
+   "macro_route_029"
+  ],
+  "band_28505": [
+   "macro_route_025"
+  ],
+  "band_28560": [
+   "macro_route_011",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_030"
+  ],
+  "band_28563": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_029",
+   "macro_route_030"
+  ],
+  "band_28565": [
+   "macro_route_003",
+   "macro_route_028"
+  ],
+  "band_28568": [
+   "macro_route_003"
+  ],
+  "band_28762": [
+   "macro_route_025"
+  ],
+  "band_28764": [
+   "macro_route_025"
+  ],
+  "band_28820": [
+   "macro_route_011",
+   "macro_route_018",
+   "macro_route_025",
+   "macro_route_026",
+   "macro_route_027",
+   "macro_route_029",
+   "macro_route_030"
+  ],
+  "band_28831": [
+   "macro_route_003"
+  ],
+  "band_29075": [
+   "macro_route_025"
+  ],
+  "band_29083": [
+   "macro_route_003"
+  ],
+  "band_29094": [
+   "macro_route_003"
+  ],
+  "band_29279": [
+   "macro_route_025"
+  ],
+  "band_29348": [
+   "macro_route_003"
+  ],
+  "band_29590": [
+   "macro_route_025"
+  ],
+  "band_29606": [
+   "macro_route_003"
+  ],
+  "band_29607": [
+   "macro_route_003"
+  ],
+  "band_29608": [
+   "macro_route_003"
+  ],
+  "band_29843": [
+   "macro_route_025"
+  ],
+  "band_30099": [
+   "macro_route_025"
+  ],
+  "band_30121": [
+   "macro_route_003"
+  ],
+  "band_30122": [
+   "macro_route_003"
+  ],
+  "band_30195": [
+   "macro_route_003"
+  ],
+  "band_30293": [
+   "macro_route_025"
+  ],
+  "band_30358": [
+   "macro_route_025"
+  ],
+  "band_30378": [
+   "macro_route_003"
+  ],
+  "band_30612": [
+   "macro_route_025"
+  ],
+  "band_30613": [
+   "macro_route_025"
+  ],
+  "band_30615": [
+   "macro_route_025"
+  ],
+  "band_30617": [
+   "macro_route_025"
+  ],
+  "band_30636": [
+   "macro_route_003"
+  ],
+  "band_30637": [
+   "macro_route_003"
+  ],
+  "band_30893": [
+   "macro_route_003"
+  ],
+  "band_31130": [
+   "macro_route_025"
+  ],
+  "band_31149": [
+   "macro_route_003"
+  ],
+  "band_31405": [
+   "macro_route_003"
+  ],
+  "band_31408": [
+   "macro_route_003"
+  ],
+  "band_31641": [
+   "macro_route_025"
+  ],
+  "band_31642": [
+   "macro_route_025"
+  ],
+  "band_31661": [
+   "macro_route_003"
+  ],
+  "band_31667": [
+   "macro_route_003"
+  ],
+  "band_31668": [
+   "macro_route_003"
+  ],
+  "band_31679": [
+   "macro_route_003"
+  ],
+  "band_31834": [
+   "macro_route_025"
+  ],
+  "band_31837": [
+   "macro_route_025"
+  ],
+  "band_31897": [
+   "macro_route_025"
+  ],
+  "band_31924": [
+   "macro_route_003"
+  ],
+  "band_31925": [
+   "macro_route_003"
+  ],
+  "band_32092": [
+   "macro_route_025"
+  ],
+  "band_32095": [
+   "macro_route_025"
+  ],
+  "band_32153": [
+   "macro_route_025"
+  ],
+  "band_32354": [
+   "macro_route_025"
+  ],
+  "band_32355": [
+   "macro_route_025"
+  ],
+  "band_32666": [
+   "macro_route_025"
+  ],
+  "band_32667": [
+   "macro_route_025"
+  ]
+ }
+}

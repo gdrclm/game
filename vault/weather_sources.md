@@ -1,5 +1,7 @@
 # Источники погоды
 
+[Область опоры](../docs/context/review/phase2-lab/WINDOW_SCOPE.md) · `root_window_audit.py:extract` → `root_window_effects.cjs:run` сверяют календарь, длительности, профили и сводки. [[phase2_handoff]]
+
 [Четыре опасности](../docs/context/review/phase2-lab/HAZARD_CHANNELS.md) · `hazard_owner.cjs:prepare` → `hazard_engine.cjs:run`, `joined_axes.cjs:verify` · адресный напор W4, совместное сравнение только в агрегате и диагностике. [[phase2]]
 
 [События года](../docs/context/review/phase2-lab/STORM_TRANSFER.md) · `storm_evidence.py:project` → `storm_owner.cjs:measured,bind,prepare` → [[phase2]].

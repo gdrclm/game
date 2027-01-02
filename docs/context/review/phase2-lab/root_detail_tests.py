@@ -221,10 +221,32 @@ def negatives(d):
     first=record['parents'][0]['profileIds'][0]
     record['profiles'][first]['pressure']['profileId']='tampered'
     record['channels'][first].clear()
+    record['windScope']['predictabilityRoutes'].clear()
+    routes,links=d.lane_evidence
+    name=next(iter(routes))
+    saved=d.wind_scope([name])
+    test=d.wind_scope([name])
+    test['byRoute'][name]['strong']['both'].append(-1)
+    assert d.wind_scope([name])==saved
     record['units']['channels']['localWaterAccess'].clear()
     record['parents'][0]['water']['measured']['rain'][0]=-1
     assert json.dumps(d.region(x,y,records=True),allow_nan=False)==identity
-    return 23
+    # Invalid sparse addresses, speed and alignment must not be interpreted as calm.
+    before=d.forecast
+    modified=dict(before)
+    modified['outside']=before['outside'][:,:35]
+    invalid=[modified]
+    for key,bad in [('values',171),('indices',-1)]:
+        invalid.append({**before,key:np.r_[np.array([bad],dtype=before[key].dtype),before[key]]})
+        other='values' if key=='indices' else 'indices'
+        invalid[-1][other]=np.r_[np.array([172 if key=='indices' else 0],dtype=before[other].dtype),before[other]]
+    for alt in invalid:
+        d.forecast=alt
+        del d.lane_evidence
+        reject(d.wind_scope,[name])
+        d.forecast=before
+        assert d.wind_scope([name])==saved
+    return 28
 
 
 def run(folder,pin):

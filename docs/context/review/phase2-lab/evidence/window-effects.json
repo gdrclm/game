@@ -1,0 +1,166 @@
+{
+ "root": "paths-phase2-sphere-lab-1/1541067307/9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+ "trace": "39411a11f90a2addcf28d8de9641ce7725b19c6e248cc0984bb741e4998fc215",
+ "check": {
+  "bands": 3035,
+  "profiles": 5650,
+  "linked": 541,
+  "pressure": "129b5b0e2391f56b42025d1b9e16d288e96616872d2e88a8e394d869c312e80b",
+  "sky": "f85e332782a76e28bed6db316ca5cde5f44cff9cee457fa6a548d836ffbfcfb5",
+  "restored": true
+ },
+ "observed": {
+  "changedLines": 0,
+  "means": {
+   "navigationWindowReliability": 0.86399,
+   "blockedIntervalFrequency": 0.119735,
+   "safeRouteIntervalStrength": 0.61483
+  },
+  "linkedBands": 0,
+  "counts": {
+   "predictability": {
+    "count": 0,
+    "max": 0
+   },
+   "ruptureFrequency": {
+    "count": 0,
+    "max": 0
+   },
+   "cadenceIrregularity": {
+    "count": 0,
+    "max": 0
+   },
+   "temporalTrustworthiness": {
+    "count": 0,
+    "max": 0
+   }
+  },
+  "linkedProfiles": 0,
+  "changedProfiles": {},
+  "synthesis": {
+   "seasonalityProfile": 0.170391,
+   "stormRhythm": 0.001905,
+   "navigationRhythm": 0.773866,
+   "scarcityRhythm": 0.125251,
+   "predictabilityProfile": 0.751937,
+   "ruptureProfile": 0.069555,
+   "recoveryProfile": 0.24176
+  },
+  "summaries": {
+   "rhythmSummary": "Overall rhythm is shaped by predictabilityProfile (0.894) and seasonalityProfile (0.164), with field-backed timing support from temporalTrustworthiness (0.724) and predictability (0.633).",
+   "timingSummary": "Timing rhythm is shaped by predictabilityProfile (0.894) and seasonalityProfile (0.164), with field-backed cadence support from temporalTrustworthiness (0.724) and predictability (0.633).",
+   "recoverySummary": "Recovery rhythm is carried by predictabilityProfile (0.894) and recoveryProfile (0.242), with relief support from temporalTrustworthiness (0.724) and predictability (0.633).",
+   "windowSummary": "Window rhythm is shaped by navigationRhythm (0.915) and scarcityRhythm (0.108), with route-and-interval support from navigationWindowReliability (0.864) and safeRouteIntervalStrength (0.615)."
+  }
+ },
+ "allOutsideAtOrAbove": {
+  "changedLines": 45,
+  "means": {
+   "navigationWindowReliability": 0,
+   "blockedIntervalFrequency": 0.119735,
+   "safeRouteIntervalStrength": 0
+  },
+  "linkedBands": 541,
+  "counts": {
+   "predictability": {
+    "count": 541,
+    "max": 0.195998
+   },
+   "ruptureFrequency": {
+    "count": 225,
+    "max": 0.039545
+   },
+   "cadenceIrregularity": {
+    "count": 541,
+    "max": 0.174017
+   },
+   "temporalTrustworthiness": {
+    "count": 541,
+    "max": 0.49544199999999994
+   }
+  },
+  "linkedProfiles": 1791,
+  "changedProfiles": {
+   "seaRegions": 1,
+   "mountainSystems": 7,
+   "volcanicZones": 49,
+   "riverBasins": 1105,
+   "climateBands": 541,
+   "reliefRegions": 32,
+   "archipelagoRegions": 3,
+   "chokepoints": 2,
+   "macroRoutes": 45,
+   "isolatedZones": 6
+  },
+  "synthesis": {
+   "seasonalityProfile": 0.170391,
+   "stormRhythm": 0.001905,
+   "navigationRhythm": 0.246474,
+   "scarcityRhythm": 0.125251,
+   "predictabilityProfile": 0.729859,
+   "ruptureProfile": 0.064736,
+   "recoveryProfile": 0.24176
+  },
+  "summaries": {
+   "rhythmSummary": "Overall rhythm is shaped by predictabilityProfile (0.886) and seasonalityProfile (0.181), with field-backed timing support from temporalTrustworthiness (0.67) and predictability (0.613).",
+   "timingSummary": "Timing rhythm is shaped by predictabilityProfile (0.886) and seasonalityProfile (0.181), with field-backed cadence support from temporalTrustworthiness (0.67) and predictability (0.613).",
+   "recoverySummary": "Recovery rhythm is carried by predictabilityProfile (0.886) and recoveryProfile (0.242), with relief support from temporalTrustworthiness (0.67) and predictability (0.613).",
+   "windowSummary": "Window rhythm is shaped by navigationRhythm (0.432) and scarcityRhythm (0.125), with route-and-interval support from deficitPersistence (0.187) and blockedIntervalFrequency (0.12)."
+  }
+ },
+ "allOutsideBelow": {
+  "changedLines": 26,
+  "means": {
+   "navigationWindowReliability": 0.871237,
+   "blockedIntervalFrequency": 0.119735,
+   "safeRouteIntervalStrength": 0.718899
+  },
+  "linkedBands": 448,
+  "counts": {
+   "predictability": {
+    "count": 448,
+    "max": 0.059504
+   },
+   "ruptureFrequency": {
+    "count": 222,
+    "max": 0.012332999999999997
+   },
+   "cadenceIrregularity": {
+    "count": 448,
+    "max": 0.007306999999999994
+   },
+   "temporalTrustworthiness": {
+    "count": 448,
+    "max": 0.11538700000000002
+   }
+  },
+  "linkedProfiles": 1498,
+  "changedProfiles": {
+   "seaRegions": 1,
+   "mountainSystems": 3,
+   "volcanicZones": 49,
+   "riverBasins": 912,
+   "climateBands": 448,
+   "reliefRegions": 29,
+   "archipelagoRegions": 3,
+   "chokepoints": 2,
+   "macroRoutes": 45,
+   "isolatedZones": 6
+  },
+  "synthesis": {
+   "seasonalityProfile": 0.170391,
+   "stormRhythm": 0.001905,
+   "navigationRhythm": 0.815877,
+   "scarcityRhythm": 0.125251,
+   "predictabilityProfile": 0.754995,
+   "ruptureProfile": 0.069486,
+   "recoveryProfile": 0.24176
+  },
+  "summaries": {
+   "rhythmSummary": "Overall rhythm is shaped by predictabilityProfile (0.896) and seasonalityProfile (0.162), with field-backed timing support from temporalTrustworthiness (0.73) and predictability (0.636).",
+   "timingSummary": "Timing rhythm is shaped by predictabilityProfile (0.896) and seasonalityProfile (0.162), with field-backed cadence support from temporalTrustworthiness (0.73) and predictability (0.636).",
+   "recoverySummary": "Recovery rhythm is carried by predictabilityProfile (0.896) and recoveryProfile (0.242), with relief support from temporalTrustworthiness (0.73) and predictability (0.636).",
+   "windowSummary": "Window rhythm is shaped by navigationRhythm (0.947) and scarcityRhythm (0.106), with route-and-interval support from navigationWindowReliability (0.871) and safeRouteIntervalStrength (0.719)."
+  }
+ }
+}
