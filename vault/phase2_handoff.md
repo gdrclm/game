@@ -1,5 +1,7 @@
 # Передача Phase 2 в область и ячейку
 
+`root_detail.py:site_units` расшифровывает `water.measured` для родителя. Проверка `root_resource_tests.py:check` сопоставляет [28 полей](../docs/context/review/phase2-lab/ROOT_RESOURCE_READ.md) с календарём. Делить `pathKmTicks` на `paths` можно только при наличии шагов.
+
 `root_detail.py:Detail.wind_scope` даёт отсчёты и область калибровки для каждого уровня, маршруты предсказуемости для климатических записей. [Потребители и пределы](../docs/context/review/phase2-lab/WINDOW_SCOPE.md).
 
 [[phase2]] → [[phase2_cost|Затраты и снимки]] → [[weather_sources]] · [[transport]] · [[macro]]

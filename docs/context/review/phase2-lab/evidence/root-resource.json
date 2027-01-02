@@ -1,0 +1,82 @@
+{
+ "seed": 1541067307,
+ "pin": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+ "land": 7749,
+ "keys": 28,
+ "observations": 20426364,
+ "quarters": 30996,
+ "paths": {
+  "paths": {
+   "noPath": 5083,
+   "atSource": 15065,
+   "reached": 10848
+  },
+  "newPaths": {
+   "noPath": 5090,
+   "atSource": 14890,
+   "reached": 11016
+  }
+ },
+ "examples": [
+  {
+   "path": "paths",
+   "case": "noPath",
+   "cell": 80,
+   "quarter": 0,
+   "steps": 0,
+   "km": null,
+   "points": 64
+  },
+  {
+   "path": "paths",
+   "case": "atSource",
+   "cell": 80,
+   "quarter": 2,
+   "steps": 659,
+   "km": 0.0,
+   "points": 64
+  },
+  {
+   "path": "paths",
+   "case": "reached",
+   "cell": 80,
+   "quarter": 1,
+   "steps": 481,
+   "km": 2002.5314787584718,
+   "points": 64
+  },
+  {
+   "path": "newPaths",
+   "case": "noPath",
+   "cell": 80,
+   "quarter": 0,
+   "steps": 0,
+   "km": null,
+   "points": 64
+  },
+  {
+   "path": "newPaths",
+   "case": "atSource",
+   "cell": 80,
+   "quarter": 2,
+   "steps": 658,
+   "km": 0.0,
+   "points": 64
+  },
+  {
+   "path": "newPaths",
+   "case": "reached",
+   "cell": 80,
+   "quarter": 1,
+   "steps": 481,
+   "km": 2134.7580037502207,
+   "points": 64
+  }
+ ],
+ "exitSites": 1419,
+ "positiveWithoutRenewal": 22,
+ "snowEnding": 10103,
+ "coldStockWithoutMelt": 9270,
+ "seaWithoutLandRecord": 0,
+ "units": "56f95f28981dbacdcbf85025e5cbf6e67a4920753ad445ef3b89809f38d97848"
+}

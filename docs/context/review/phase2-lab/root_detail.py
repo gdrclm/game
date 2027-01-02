@@ -59,6 +59,42 @@ def overlapping(step,ticks):
             for slot in range(low//ticks,(high-1)//ticks+1)]
 
 
+def site_units():
+    """Interpret existing third-year observations on one parent footprint."""
+    steps='steps per quarter'
+    flux='kg/m2 per quarter'
+    return {
+        'dry':[steps,'exposed land'],
+        'anyLocal':[steps,'bank or flowing'],
+        'locallyBacked':[steps,'bank or renewed'],
+        'bank':[steps,'dry with an adjacent warm lake'],
+        'renewed':[steps,'flowing above the no-resupply bound for this quarter'],
+        'paths':[steps,'path over exposed land to flow or a warm lake'],
+        'newPaths':[steps,'path over exposed land to renewed flow'],
+        'flowing':[steps,'positive outflow on exposed land at or above freezing'],
+        'pathKmTicks':['km steps','distance numerator for paths, undefined mean at zero paths'],
+        'newKmTicks':['km steps','distance numerator for newPaths, undefined mean at zero newPaths'],
+        'flooded':['indicator per quarter','any lake inundation'],
+        'opportunity':[flux,'air deficit for exchange'],
+        'exchanged':[flux,'film and lake evaporation combined'],
+        'film':[flux,'film evaporation'],
+        'lake':[flux,'lake evaporation'],
+        'rain':[flux,'liquid precipitation'],
+        'snowfall':[flux,'solid precipitation'],
+        'thaw':[flux,'melt from snow storage'],
+        'sublimated':[flux,'snow sublimation'],
+        'snowEnd':['kg/m2 at quarter end','remaining snow inventory'],
+        'channel':[flux,'outflow while flowing, repeated along a path'],
+        'refill':[flux,'lower bound on the renewed part of channel'],
+        'exit':[flux,'terminal discharge leaving this land body'],
+        'exitWarm':[flux,'channel at the terminal edge'],
+        'exitRenewed':[flux,'refill at the terminal edge'],
+        'dryGap':['steps','longest exposed gap in locallyBacked within year 3'],
+        'localRun':['steps','longest locallyBacked run within year 3'],
+        'onsets':['runs','locallyBacked runs including one active at the first observation']
+    }
+
+
 def labels():
     # Keep the canonical units of the producing model, including diagnostics.
     import run_candidate
@@ -196,6 +232,8 @@ class Detail:
         if not (site['cells']==h['cells']==np.flatnonzero(self.rock['z']>0).tolist()
                 and site['steps']==self.n and site['areaM2']==self.area and site['dt']==self.dt):
             raise ValueError('misaligned water support')
+        if set(site['data'])!=set(site_units()):
+            raise ValueError('unbound site observation')
         loc={k:j for j,k in enumerate(site['cells'])}
         return site,h,loc,page_set(site['masks']['pages'],4*self.n)
 
@@ -367,8 +405,8 @@ class Detail:
                      overlap1440='1440 units per water step, zero for disjoint samples',
                      speedMS='m/s, below 17.2 the precise speed is unavailable, peak covers 40 slots',
                      indices='unit interval',pathKmTicks='sum km over reached steps',
-                     water='kg/m2 per quarter, film and lake record evaporation',
-                     siteClock='dry through flowing, dryGap and localRun in steps, flooded is an indicator',
+                     water='third year, measured per parent. See site for units and time support',
+                     site=site_units(),siteClock='warm at or above freezing, bank and renewed on exposed land',
                      season='minK and maxK in K, warmSeconds in s',
                      support='parent values occur once. Only linePositions proves actual passage at the token',
                      channels={k:deepcopy(c['units']) for k,c in self.view['channels'].items()}))

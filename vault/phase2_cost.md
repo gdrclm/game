@@ -1,5 +1,7 @@
 # Измерения сквозного Phase 2
 
+[Открытие и чтение](../docs/context/review/phase2-lab/ROOT_RESOURCE_READ.md) · `root_read_cost.py:survey(folder,pin)` отдельно измеряет загрузку, выборку и запись JSON в регионах от 1 до 128 по стороне. Для понимания единиц см. [[phase2_handoff]].
+
 [[phase2_handoff]] · [[phase2]] · [[weather_sources]]
 Пути к программам относительно `docs/context/review/phase2-lab/`.
 [Текущий шаг](../docs/context/review/phase2-lab/CHECKPOINT.md) · [Пробы G9](../docs/context/review/phase2-lab/PLAN.md)
