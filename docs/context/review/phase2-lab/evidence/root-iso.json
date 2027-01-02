@@ -1,0 +1,36 @@
+{
+ "root": "paths-phase2-sphere-lab-1/1541067307/9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+ "pin": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+ "raster": "955762aeb2d690372aa8f5f6a31d161b90589e4098d57fec2972248ad402675e",
+ "positions": 2097152,
+ "physical": 419840,
+ "sampled": 562,
+ "chunkSize": 21,
+ "checks": [
+  {
+   "zoom": 0.7,
+   "error": 1.1368683772161603e-13,
+   "negative": 1572864,
+   "border": 380348,
+   "stored": 429,
+   "digest": "a13cc2a40e042705a4a9e6dd86ccf725944a9b3f2dd23ea77d4fce91cfcace27"
+  },
+  {
+   "zoom": 1,
+   "error": 0,
+   "negative": 3071,
+   "border": 382200,
+   "stored": 431,
+   "digest": "a13cc2a40e042705a4a9e6dd86ccf725944a9b3f2dd23ea77d4fce91cfcace27"
+  },
+  {
+   "zoom": 1.4,
+   "error": 2.2737367544323206e-13,
+   "negative": 2097151,
+   "border": 382200,
+   "stored": 426,
+   "digest": "a13cc2a40e042705a4a9e6dd86ccf725944a9b3f2dd23ea77d4fce91cfcace27"
+  }
+ ],
+ "negative": 3
+}

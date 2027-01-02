@@ -187,9 +187,9 @@ function extend(view,space,w,channels){
     return view;
 }
 
-function build(model,peaks){
+function build(model,peaks,scope=E.observations(model)){
     const {world:w,projection}=model;
-    const {space,nav,context}=E.observations(model);
+    const {space,nav,context}=scope;
     const {fields,bindings}=P.fieldIndex(w.phase1,w.phase2,nav.intervals);
     support(w,projection,fields);
     const view=P.assemble(w.phase1,w.phase2,fields,bindings,'sphere_incoming_face_final_relief',version);
@@ -225,14 +225,17 @@ function verify(raw,known){
     return view;
 }
 
-function write(model,out,python){
+function write(model,out,python,root){
     const admission=require('./root_admission.cjs').survey(model.bound,C.read(join(out,'geography.json')));
     assert.deepEqual(admission,C.read(join(out,'admission.json')));
     assert.equal(admission.eligible,true,'geography not admitted');
     assert.deepEqual(C.read(join(out,'assessment.json')),{phase:'phase2',strictExport:true,eligible:true,status:'accepted'});
-    const {packed,stamp}=encode(project(model,out,python));
+    const scope=E.observations(model);
+    const view=build(model,gusts(model.world,out,python),scope);
+    const {packed,stamp}=encode(view);
     fs.writeFileSync(join(out,'view.json.gz'),packed,{flag:'wx'});
     verify(fs.readFileSync(join(out,'view.json.gz')),stamp);
-    return stamp;
+    const places=require('./root_places.cjs').write(model,view,scope.space,root,stamp,out);
+    return {view:stamp,places};
 }
 module.exports={version,project,build,weather,gusts,shifts,support,lanes,coverage,extend,encode,verify,write};

@@ -107,6 +107,7 @@ def execute(out,seed,*,assess=False,handoff=False):
             del job
             answer=steps.call('projection',node,'root_open',out,out/'world.json.gz',str(seed),VERSION,sys.executable)
             result['view']=answer['view']
+            result['places']=answer['places']
             emit(out/'view.json',answer['view'])
         return result
     except PhysicalRefusal as error:

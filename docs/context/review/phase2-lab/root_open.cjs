@@ -9,8 +9,8 @@ function check(out,file,seed,algorithm,python){
     const model=W.open(out,file,seed,algorithm,stamp);
     const {world,bound}=model;
     assert.deepEqual(world.phase2.validationReport,C.read(join(out,'engine.json')).report);
-    const view=python?require('./root_projection.cjs').write(model,out,python):undefined;
-    return {...stamp,view,packet:bound.header.packet,phase0:C.hash(world.phase0),
+    const extra=python?require('./root_projection.cjs').write(model,out,python,stamp):{};
+    return {...stamp,...extra,packet:bound.header.packet,phase0:C.hash(world.phase0),
         phase2:C.hash(world.phase2),report:C.hash(world.phase2.validationReport)};
 }
 if(require.main===module){
