@@ -1,0 +1,960 @@
+{
+ "seed": 1541067307,
+ "pin": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+ "ticksPerQuarter": 659,
+ "local": {
+  "land": 7749,
+  "openYear": 6666,
+  "matchedOrdinaryEdges": 637,
+  "matched": [
+   10503,
+   10504,
+   [
+    672199,
+    672256
+   ]
+  ],
+  "changingQuarterCounts": 3406,
+  "change": 81,
+  "shelteredArrival": 16006,
+  "landContrasts": {
+   "climateExposurePressure": 20235,
+   "ruptureFrequency": 29770,
+   "scarcityCadence": 31450
+  },
+  "sites": {
+   "81": {
+    "parent": 81,
+    "owners": [
+     "climateBands:band_81",
+     "reliefRegions:relief_80",
+     "riverBasins:drain_81"
+    ],
+    "adjacentLakeSteps": {
+     "174": [
+      0,
+      260,
+      659,
+      260
+     ]
+    },
+    "terrain": {
+     "z": 0.05683857948193685,
+     "uplift": 0.0
+    },
+    "climate": {
+     "climateExposurePressure": 0.435426,
+     "coldPressure": 0.475566,
+     "heatPressure": 0,
+     "temporalTrustworthiness": 0.454312,
+     "scarcityCadence": 0.32205,
+     "shortageRecurrence": 0.350796,
+     "foodStress": 0.16769,
+     "ruptureFrequency": 0.160596
+    },
+    "relief": {
+     "slopeBurden": 0.202846,
+     "recoveryTempo": 0.33684,
+     "reliefPersistence": 0.161911,
+     "environmentalForgiveness": 0.165913
+    },
+    "basin": {
+     "waterStress": 0.668124,
+     "droughtPressure": 0.661746,
+     "waterReliabilityInverse": 0.461535
+    },
+    "horizon": -0.017589078393052442,
+    "season": {
+     "minK": [
+      256.6946500992316,
+      256.6946897685694,
+      277.64097204245326,
+      256.6946897685694
+     ],
+     "maxK": [
+      256.6946500992316,
+      277.6409323731155,
+      277.64097204245326,
+      277.6409323731155
+     ],
+     "warmSeconds": [
+      0.0,
+      2383538.694992413,
+      7776000.0,
+      2383538.694992413
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      0.0,
+      9.237081686502702e-48,
+      7.368396118102808e-47,
+      3.6549781695288535e-46
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      6.590047971194333e-49,
+      0.0,
+      0.0,
+      7.082345493582934e-49
+     ],
+     "locallyBacked": [
+      0,
+      260,
+      659,
+      260
+     ],
+     "bank": [
+      0,
+      260,
+      659,
+      260
+     ],
+     "renewed": [
+      0,
+      201,
+      653,
+      200
+     ],
+     "paths": [
+      0,
+      481,
+      659,
+      481
+     ],
+     "newPaths": [
+      0,
+      481,
+      658,
+      480
+     ],
+     "dryGap": 1058,
+     "localRun": 1179,
+     "onsets": 1
+    }
+   },
+   "10503": {
+    "parent": 10503,
+    "owners": [
+     "climateBands:band_10503",
+     "reliefRegions:relief_2567",
+     "riverBasins:drain_9478"
+    ],
+    "adjacentLakeSteps": {},
+    "terrain": {
+     "z": 0.09543711215226303,
+     "uplift": -0.002340602828972992
+    },
+    "climate": {
+     "climateExposurePressure": 0.255475,
+     "coldPressure": 0,
+     "heatPressure": 0.019307,
+     "temporalTrustworthiness": 0.826734,
+     "scarcityCadence": 0,
+     "shortageRecurrence": 0,
+     "foodStress": 0,
+     "ruptureFrequency": 0
+    },
+    "relief": {
+     "slopeBurden": 0.193271,
+     "recoveryTempo": 0.309922,
+     "reliefPersistence": 0.285151,
+     "environmentalForgiveness": 0.13408
+    },
+    "basin": {
+     "waterStress": 0,
+     "droughtPressure": 0,
+     "waterReliabilityInverse": 0
+    },
+    "horizon": 0.001292599560171786,
+    "season": {
+     "minK": [
+      282.12557236696455,
+      282.12557511226004,
+      283.5751514421995,
+      282.12557511226004
+     ],
+     "maxK": [
+      282.12557236696455,
+      283.57514869690414,
+      283.5751514421995,
+      283.57514869690414
+     ],
+     "warmSeconds": [
+      7776000.0,
+      7776000.0,
+      7776000.0,
+      7776000.0
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      47.55860020984359,
+      62.70182797569358,
+      90.5716008846116,
+      63.68980634892636
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "locallyBacked": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "bank": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "renewed": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "paths": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "newPaths": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "dryGap": 1,
+     "localRun": 658,
+     "onsets": 4
+    }
+   },
+   "10504": {
+    "parent": 10504,
+    "owners": [
+     "climateBands:band_10503",
+     "reliefRegions:relief_2567",
+     "riverBasins:drain_9478"
+    ],
+    "adjacentLakeSteps": {},
+    "terrain": {
+     "z": 0.1015665279803474,
+     "uplift": -2.5049169814692133e-17
+    },
+    "climate": {
+     "climateExposurePressure": 0.255475,
+     "coldPressure": 0,
+     "heatPressure": 0.019307,
+     "temporalTrustworthiness": 0.826734,
+     "scarcityCadence": 0,
+     "shortageRecurrence": 0,
+     "foodStress": 0,
+     "ruptureFrequency": 0
+    },
+    "relief": {
+     "slopeBurden": 0.193271,
+     "recoveryTempo": 0.309922,
+     "reliefPersistence": 0.285151,
+     "environmentalForgiveness": 0.13408
+    },
+    "basin": {
+     "waterStress": 0,
+     "droughtPressure": 0,
+     "waterReliabilityInverse": 0
+    },
+    "horizon": -0.22784498512223225,
+    "season": {
+     "minK": [
+      280.88980392656555,
+      280.8898068589104,
+      282.43814938504295,
+      280.8898068589104
+     ],
+     "maxK": [
+      280.88980392656555,
+      282.4381464526981,
+      282.43814938504295,
+      282.4381464526981
+     ],
+     "warmSeconds": [
+      7776000.0,
+      7776000.0,
+      7776000.0,
+      7776000.0
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      848.0715470008093,
+      1166.9880106058467,
+      1872.0659085660843,
+      1192.6872485506128
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "locallyBacked": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "bank": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "renewed": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "paths": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "newPaths": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "dryGap": 1,
+     "localRun": 658,
+     "onsets": 4
+    }
+   },
+   "16006": {
+    "parent": 16006,
+    "owners": [
+     "climateBands:band_15751",
+     "reliefRegions:relief_14978",
+     "riverBasins:drain_15750"
+    ],
+    "adjacentLakeSteps": {
+     "16007": [
+      659,
+      659,
+      659,
+      659
+     ]
+    },
+    "terrain": {
+     "z": 0.03656051666703497,
+     "uplift": 0.0
+    },
+    "climate": {
+     "climateExposurePressure": 0.520098,
+     "coldPressure": 0,
+     "heatPressure": 0.562368,
+     "temporalTrustworthiness": 0.919807,
+     "scarcityCadence": 0,
+     "shortageRecurrence": 0,
+     "foodStress": 0,
+     "ruptureFrequency": 0
+    },
+    "relief": {
+     "slopeBurden": 0.228153,
+     "recoveryTempo": 0.410544,
+     "reliefPersistence": 0.405128,
+     "environmentalForgiveness": 0.160622
+    },
+    "basin": {
+     "waterStress": 0,
+     "droughtPressure": 0,
+     "waterReliabilityInverse": 0
+    },
+    "horizon": 0.014536125662149776,
+    "season": {
+     "minK": [
+      292.93958886047847,
+      292.93958886047847,
+      292.93958886047847,
+      292.93958886047847
+     ],
+     "maxK": [
+      292.93958886047847,
+      292.93958886047847,
+      292.93958886047847,
+      292.93958886047847
+     ],
+     "warmSeconds": [
+      7776000.0,
+      7776000.0,
+      7776000.0,
+      7776000.0
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      843.2786450478418,
+      843.2786450478418,
+      843.2786450478418,
+      843.2786450478418
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "locallyBacked": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "bank": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "renewed": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "paths": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "newPaths": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "dryGap": 0,
+     "localRun": 2636,
+     "onsets": 1
+    }
+   },
+   "20235": {
+    "parent": 20235,
+    "owners": [
+     "climateBands:band_20235",
+     "reliefRegions:relief_16656",
+     "riverBasins:drain_19979"
+    ],
+    "adjacentLakeSteps": {},
+    "terrain": {
+     "z": 0.00313197193670281,
+     "uplift": -1.412073878963439e-17
+    },
+    "climate": {
+     "climateExposurePressure": 0.704484,
+     "coldPressure": 0,
+     "heatPressure": 0.943052,
+     "temporalTrustworthiness": 0.74199,
+     "scarcityCadence": 0,
+     "shortageRecurrence": 0,
+     "foodStress": 0,
+     "ruptureFrequency": 0
+    },
+    "relief": {
+     "slopeBurden": 0.187912,
+     "recoveryTempo": 0.438546,
+     "reliefPersistence": 0.369348,
+     "environmentalForgiveness": 0.183159
+    },
+    "basin": {
+     "waterStress": 0,
+     "droughtPressure": 0,
+     "waterReliabilityInverse": 0
+    },
+    "horizon": -0.11434580072549094,
+    "season": {
+     "minK": [
+      299.12086655496734,
+      299.12086655496734,
+      299.12086655496734,
+      299.12086655496734
+     ],
+     "maxK": [
+      299.12086655496734,
+      299.12086655496734,
+      299.12086655496734,
+      299.12086655496734
+     ],
+     "warmSeconds": [
+      7776000.0,
+      7776000.0,
+      7776000.0,
+      7776000.0
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      61.31936846955995,
+      61.29780591110041,
+      61.22972810214781,
+      61.25033042248106
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "locallyBacked": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "bank": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "renewed": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "paths": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "newPaths": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "dryGap": 1,
+     "localRun": 658,
+     "onsets": 4
+    }
+   },
+   "29770": {
+    "parent": 29770,
+    "owners": [
+     "climateBands:band_29770",
+     "reliefRegions:relief_26417",
+     "riverBasins:drain_29514"
+    ],
+    "adjacentLakeSteps": {
+     "30026": [
+      659,
+      216,
+      0,
+      216
+     ]
+    },
+    "terrain": {
+     "z": 0.08506596208946154,
+     "uplift": 0.0
+    },
+    "climate": {
+     "climateExposurePressure": 0.480587,
+     "coldPressure": 0.636878,
+     "heatPressure": 0,
+     "temporalTrustworthiness": 0.530972,
+     "scarcityCadence": 0.280042,
+     "shortageRecurrence": 0.282875,
+     "foodStress": 0.167302,
+     "ruptureFrequency": 0.194226
+    },
+    "relief": {
+     "slopeBurden": 0.237679,
+     "recoveryTempo": 0.243401,
+     "reliefPersistence": 0.130626,
+     "environmentalForgiveness": 0.129762
+    },
+    "basin": {
+     "waterStress": 0.544673,
+     "droughtPressure": 0.450183,
+     "waterReliabilityInverse": 0.429329
+    },
+    "horizon": -0.033680219823766636,
+    "season": {
+     "minK": [
+      272.9433950852776,
+      253.91093683609756,
+      253.9109007912756,
+      253.91093683609756
+     ],
+     "maxK": [
+      272.9433950852776,
+      272.9433590404556,
+      253.9109007912756,
+      272.9433590404556
+     ],
+     "warmSeconds": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      185.3396533610056,
+      254.63754860173606,
+      252.72978739676617,
+      242.74562274193593
+     ],
+     "locallyBacked": [
+      659,
+      216,
+      0,
+      216
+     ],
+     "bank": [
+      659,
+      216,
+      0,
+      216
+     ],
+     "renewed": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "paths": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "newPaths": [
+      658,
+      658,
+      658,
+      658
+     ],
+     "dryGap": 1545,
+     "localRun": 875,
+     "onsets": 2
+    }
+   },
+   "31450": {
+    "parent": 31450,
+    "owners": [
+     "climateBands:band_31450",
+     "reliefRegions:relief_31450",
+     "riverBasins:drain_31450"
+    ],
+    "adjacentLakeSteps": {},
+    "terrain": {
+     "z": 0.009691496855043835,
+     "uplift": 0.0
+    },
+    "climate": {
+     "climateExposurePressure": 0.354048,
+     "coldPressure": 0.272305,
+     "heatPressure": 0,
+     "temporalTrustworthiness": 0.760161,
+     "scarcityCadence": 0.371891,
+     "shortageRecurrence": 0.367909,
+     "foodStress": 0.140495,
+     "ruptureFrequency": 0
+    },
+    "relief": {
+     "slopeBurden": 0.167717,
+     "recoveryTempo": 0.25723,
+     "reliefPersistence": 0.134541,
+     "environmentalForgiveness": 0.138443
+    },
+    "basin": {
+     "waterStress": 0.668124,
+     "droughtPressure": 0.411092,
+     "waterReliabilityInverse": 0.503017
+    },
+    "horizon": -0.14352165161604763,
+    "season": {
+     "minK": [
+      285.55728174824077,
+      257.76753711687263,
+      257.7674844869714,
+      257.76753711687263
+     ],
+     "maxK": [
+      285.55728174824077,
+      285.5572291183395,
+      257.7674844869714,
+      285.5572291183395
+     ],
+     "warmSeconds": [
+      7776000.0,
+      3622506.828528073,
+      0.0,
+      3622506.828528073
+     ]
+    },
+    "water": {
+     "dry": [
+      659,
+      659,
+      659,
+      659
+     ],
+     "rain": [
+      3.0705650420844464e-89,
+      21.883185027355935,
+      0.0,
+      2.615848899768201e-91
+     ],
+     "thaw": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "snowEnd": [
+      0.0,
+      15.929997893474514,
+      4.851912461719685,
+      0.0
+     ],
+     "locallyBacked": [
+      658,
+      306,
+      0,
+      109
+     ],
+     "bank": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "renewed": [
+      658,
+      306,
+      0,
+      109
+     ],
+     "paths": [
+      659,
+      307,
+      0,
+      307
+     ],
+     "newPaths": [
+      658,
+      306,
+      0,
+      109
+     ],
+     "dryGap": 1561,
+     "localRun": 658,
+     "onsets": 3
+    }
+   }
+  }
+ },
+ "navigation": {
+  "routes": 45,
+  "withAlternate": 11,
+  "withOverlap": 28,
+  "examples": {
+   "alternateOnly": "macroRoutes:macro_route_001",
+   "windDuringDirect": "macroRoutes:macro_route_028",
+   "travelExposure": "macroRoutes:macro_route_038"
+  },
+  "evidence": {
+   "macroRoutes:macro_route_001": {
+    "year": 948960,
+    "direct": 464760,
+    "network": 948960,
+    "alternateOnly": 484200,
+    "windDuringDirect": 38881,
+    "belowStrong": 425879,
+    "verifiedEnvelope": 0,
+    "starts": 30,
+    "longest": 78421,
+    "exampleUnits": {
+     "alternate": 0,
+     "wind": 363109,
+     "open": 360720
+    },
+    "travelExposure": 0.150013,
+    "movementUncertaintyPressure": 0.09407,
+    "navigationWindowReliability": 0.448785,
+    "blockedIntervalFrequency": 0.510243,
+    "safeRouteIntervalStrength": 0.082639,
+    "routeStructure": {
+     "fragility": 0.5102427921092565,
+     "redundancy": 0.9999695529638966,
+     "baseCost": 0.5899729019067137
+    }
+   },
+   "macroRoutes:macro_route_028": {
+    "year": 948960,
+    "direct": 508680,
+    "network": 948960,
+    "alternateOnly": 440280,
+    "windDuringDirect": 98850,
+    "belowStrong": 409830,
+    "verifiedEnvelope": 0,
+    "starts": 60,
+    "longest": 59969,
+    "exampleUnits": {
+     "alternate": 372960,
+     "wind": 29655,
+     "open": 0
+    },
+    "travelExposure": 0.159453,
+    "movementUncertaintyPressure": 0.115939,
+    "navigationWindowReliability": 0.431873,
+    "blockedIntervalFrequency": 0.463961,
+    "safeRouteIntervalStrength": 0.063194,
+    "routeStructure": {
+     "fragility": 0.4639605462822458,
+     "redundancy": 0.997361278977719,
+     "baseCost": 0.6078527251319547
+    }
+   },
+   "macroRoutes:macro_route_038": {
+    "year": 948960,
+    "direct": 948960,
+    "network": 948960,
+    "alternateOnly": 0,
+    "windDuringDirect": 1318,
+    "belowStrong": 947642,
+    "verifiedEnvelope": 0,
+    "starts": 3,
+    "longest": 558832,
+    "exampleUnits": {
+     "alternate": null,
+     "wind": 558832,
+     "open": 0
+    },
+    "travelExposure": 0.207217,
+    "movementUncertaintyPressure": 0.13123,
+    "navigationWindowReliability": 0.998611,
+    "blockedIntervalFrequency": 0,
+    "safeRouteIntervalStrength": 0.588889,
+    "routeStructure": {
+     "fragility": 0.003,
+     "redundancy": 0.4881958404279161,
+     "baseCost": 0.6510950380895869
+    }
+   }
+  }
+ },
+ "invalidIntervals": 7,
+ "isolation": [
+  {
+   "address": "isolatedZones:iso_006",
+   "isolation": 0.237,
+   "resupplyDifficulty": 0.2939,
+   "regionalSegmentIds": [
+    "access_15085"
+   ],
+   "accessFragility": 0.043618,
+   "peripheralExposure": 0.026155
+  },
+  {
+   "address": "isolatedZones:iso_030",
+   "isolation": 0.459,
+   "resupplyDifficulty": 0.6484,
+   "regionalSegmentIds": [
+    "access_30895"
+   ],
+   "accessFragility": 0.251096,
+   "peripheralExposure": 0.210804
+  }
+ ]
+}

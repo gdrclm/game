@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Оба режима импорта](review/phase2-lab/ROOT_DELIVERY.md) проверены на сохранённых результатах T2. IO-1 устранён в проверке состава. Физические и игровые правила прежние. [G7, G9 и G10](review/phase2-lab/GATES.md) открыты.
+[Планирование по реальным адресам](review/phase2-lab/ROOT_PLANNING.md) проверено на прямом и восстановленном экспортах. [Отложенные входы T4](review/phase2-lab/evidence/root-holdouts.json) зафиксированы до первой генерации. G7, G9 и G10 открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->

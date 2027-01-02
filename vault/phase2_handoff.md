@@ -1,5 +1,7 @@
 # Передача Phase 2 в область и ячейку
 
+`root_planning_tests.py:evaluate` сопоставляет [пути и местные интервалы](../docs/context/review/phase2-lab/ROOT_PLANNING.md), `local` проверяет пары участков с тремя общими владельцами. Эти примеры читаются после допуска.
+
 `root_import_receipt.py:delivery` проверяет [точный состав выдачи](../docs/context/review/phase2-lab/ROOT_DELIVERY.md) по ключам импорта. `root_delivery_tests.py:audit` проверяет отказы на смешанных каталогах и подменах.
 
 `root_detail.py:site_units` расшифровывает `water.measured` для родителя. Проверка `root_resource_tests.py:check` сопоставляет [28 полей](../docs/context/review/phase2-lab/ROOT_RESOURCE_READ.md) с календарём. Делить `pathKmTicks` на `paths` можно только при наличии шагов.
