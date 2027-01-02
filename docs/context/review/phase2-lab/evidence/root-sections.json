@@ -1,0 +1,146 @@
+{
+ "unit": {
+  "endpoints": 2788014,
+  "negative": 13,
+  "requiresMeasuredColumn": true
+ },
+ "physical": {
+  "seed": 1541067307,
+  "origin": "7b5ab0196a172eaf2806824f70c3757305f9ca60ee7332e9343dc4bf3bfe4409",
+  "columns": [
+   7,
+   8652
+  ],
+  "addresses": 16511,
+  "endpoints": 43522996,
+  "quarters": [
+   {
+    "source": "541c961953fe2c5b75b5b3df9eea4de7925b156fead9c209228fe89857b83688",
+    "end": "f62d8bf22b2f19c9cd68add2d473f6a7b285ff81a82f214152f372ef50b65436",
+    "worst": 3.233266535801178e-16,
+    "calls": 659,
+    "reference": 2.1797999420159613,
+    "joint": 0.34643492404575227
+   },
+   {
+    "source": "a8cb0937f3fb620e7f571c2c11e99a0803e7000c874457c07b991120ad89ec08",
+    "end": "74e0610b3437ca0a8216f93d07ce618787b640eb1b42538e94426d5bbf1ee513",
+    "worst": 3.233266535801178e-16,
+    "calls": 1318,
+    "reference": 4.5662888930492045,
+    "joint": 0.7429907760597416
+   }
+  ]
+ },
+ "paired": {
+  "files": 87,
+  "hashes": {
+   "admission.json": "a2e7cb1ae1a43ef651ca65d2eaae5c2cdbb1667960e1d9924af30b9688f9711e",
+   "assessment.json": "3d9b77eb2d50e14710c168ea7e4bfcc9636be1c918496c24c0680ff0956dfbc5",
+   "engine.json": "c2e23a11e98a4295b099c4b225a18108f609925ededa2962e22c3360628ec51b",
+   "places.json": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+   "profile-root-1541067307-environmentalRhythmPackage.gz": "1412c71b8b58f954007e81999ede223378f05f300d5b5816d79a8ef1fcc52d6a",
+   "profile-root-1541067307-exportResult.gz": "2da1e691a507388dd552a43f44883cfc0ad2baf023b06f11776ca0dd70408b62",
+   "profile-root-1541067307-phase2InputBundle.gz": "be36293848b047d5c42c045c6a0ad1f927496ec690da99499beacfae2436129e",
+   "profile-root-1541067307-phase2RecordBindingLayer.gz": "9de8184f651a2b78623d91e29b05e5799aa4ebe022cd7b230446369d109d1ce5",
+   "profile-root-1541067307-pressureFieldPackage.gz": "3259d208eef93d9d15ae801a88ba9af4b5965c9c046fb50f4c62597557e9a988",
+   "profile-root-1541067307-pressureSummaryOutput.gz": "6819ed54171e36030d5b8b3ecdc7ee95e946083e025b4eb809fd4331e8c13e04",
+   "profile-root-1541067307-rhythmSummaryOutput.gz": "e3fab34eee04d88a2ef613a0e00b3058a6b81353c1dbdb2eb15b6a0bb2d51c40",
+   "profile-root-1541067307-validationReport.gz": "515d6a50aa4b2db9155f9059c0ca31072f86ba689abfeaa63d6002b41d07cd61",
+   "profile-root-1541067307.json": "ecbe79a9f9a93a3c11db63b633a42d7ce4d3e4c09bfab9d7d88219e5bdcf8897",
+   "strategy.json": "2288247f51ef99af593693a37cf9e70f8be92a8cf079eaaf56fa226fa55bfd2f",
+   "view.json.gz": "7ebcaf9289f20e63ee1f8ea854cd47e9ae75d4047f44e06d25751010238b4891",
+   "world.json.gz": "d6aa870e79b8b4808c6eb272aeba298838003341a62c37c71a0fa173a8c9c0cf"
+  },
+  "baseline": {
+   "seconds": 453.7656918490102,
+   "peak": 1556532,
+   "child": 3810368,
+   "air": 249.4776062739984,
+   "phase2": 82.87957633000042,
+   "projection": 8.517951246001758
+  },
+  "joint": {
+   "seconds": 474.8984780199971,
+   "peak": 1555060,
+   "child": 2735884,
+   "air": 278.08151183899827,
+   "phase2": 52.33720299900233,
+   "projection": 11.169632818997343
+  }
+ },
+ "clock": [
+  {
+   "name": "reference",
+   "quarter": 0,
+   "elapsed": 12.174979678002273,
+   "cpu": 11.874869758,
+   "worst": 3.233266535801178e-16,
+   "end": "f62d8bf22b2f19c9cd68add2d473f6a7b285ff81a82f214152f372ef50b65436",
+   "source": "541c961953fe2c5b75b5b3df9eea4de7925b156fead9c209228fe89857b83688"
+  },
+  {
+   "name": "joint",
+   "quarter": 0,
+   "elapsed": 10.306016448001174,
+   "cpu": 10.287637234999998,
+   "worst": 3.233266535801178e-16,
+   "end": "f62d8bf22b2f19c9cd68add2d473f6a7b285ff81a82f214152f372ef50b65436",
+   "source": "541c961953fe2c5b75b5b3df9eea4de7925b156fead9c209228fe89857b83688"
+  },
+  {
+   "name": "joint",
+   "quarter": 1,
+   "elapsed": 49.47913476599933,
+   "cpu": 49.442829976,
+   "worst": 3.233266535801178e-16,
+   "end": "74e0610b3437ca0a8216f93d07ce618787b640eb1b42538e94426d5bbf1ee513",
+   "source": "a8cb0937f3fb620e7f571c2c11e99a0803e7000c874457c07b991120ad89ec08"
+  },
+  {
+   "name": "reference",
+   "quarter": 1,
+   "elapsed": 52.574693934002426,
+   "cpu": 52.54332077400001,
+   "worst": 3.233266535801178e-16,
+   "end": "74e0610b3437ca0a8216f93d07ce618787b640eb1b42538e94426d5bbf1ee513",
+   "source": "a8cb0937f3fb620e7f571c2c11e99a0803e7000c874457c07b991120ad89ec08"
+  },
+  {
+   "name": "reference",
+   "quarter": 2,
+   "elapsed": 13.249712576998718,
+   "cpu": 13.242474860000016,
+   "worst": 1.616633267900589e-16,
+   "end": "7d78092b6f9b66aecfd95b95c36cfa2c37a97fbd8464a248289eb89b6ded5837",
+   "source": "5626884b027a8e2d36f2face4f009cf507d809ab73d7eb6cac044275d81853e4"
+  },
+  {
+   "name": "joint",
+   "quarter": 2,
+   "elapsed": 10.764828220999334,
+   "cpu": 10.759284340999983,
+   "worst": 1.616633267900589e-16,
+   "end": "7d78092b6f9b66aecfd95b95c36cfa2c37a97fbd8464a248289eb89b6ded5837",
+   "source": "5626884b027a8e2d36f2face4f009cf507d809ab73d7eb6cac044275d81853e4"
+  },
+  {
+   "name": "joint",
+   "quarter": 3,
+   "elapsed": 23.583982426000148,
+   "cpu": 23.57155118999998,
+   "worst": 3.233266535801178e-16,
+   "end": "d6d3493abbcff8d04f6364d5704219fee4af25970ae24e563b551b904adb3948",
+   "source": "ab26cf23e5898f31c28a0fea5546bfe4a3e2ed73b91146a4ab8520d3d15b295f"
+  },
+  {
+   "name": "reference",
+   "quarter": 3,
+   "elapsed": 26.848524816999998,
+   "cpu": 26.841142784,
+   "worst": 3.233266535801178e-16,
+   "end": "d6d3493abbcff8d04f6364d5704219fee4af25970ae24e563b551b904adb3948",
+   "source": "ab26cf23e5898f31c28a0fea5546bfe4a3e2ed73b91146a4ab8520d3d15b295f"
+  }
+ ]
+}

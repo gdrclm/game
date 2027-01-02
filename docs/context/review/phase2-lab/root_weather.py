@@ -90,5 +90,5 @@ def measure(p,out,rock,steps):
 
 def run(p,out,rock,steps):
     s=seed32(rock['seed'])
-    steps.call('air',evolve,p,out,s,profile=True,ticks=True,arm='coupled')
+    steps.call('air',evolve,p,out,s,profile=True,ticks=True,arm='coupled',paired=True)
     return measure(p,out,rock,steps)

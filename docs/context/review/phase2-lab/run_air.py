@@ -50,11 +50,16 @@ def prepare(p,base,s,*,r,segments,refinement,profile=False,arm=None):
     return manifest,active,clock,g,basin,driver,fixed,witness
 
 
-def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None,profile=False,ticks=False,arm=None):
+def run(p,base,s,*,r=2,segments=16,refinement=1,destination=None,profile=False,ticks=False,arm=None,paired=False):
+    if paired and not profile:
+        raise ValueError('paired intervals require a measured column')
     if arm is not None and not ticks:
         raise ValueError('observed marine runs require the exact activity clock')
     start=time.monotonic()
     m,state,clock,g,basin,driver,x,witness=prepare(p,base,s,r=r,segments=segments,refinement=refinement,profile=profile,arm=arm)
+    if paired:
+        from root_sections import Pair
+        driver.flow.pair=Pair(driver.flow.column,driver.flow.link)
     if ticks:
         if not profile:
             raise ValueError('use the separately versioned profile experiment')

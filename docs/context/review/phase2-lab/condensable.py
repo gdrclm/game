@@ -88,6 +88,7 @@ class ProfileFlow(MoistFlow):
     def configure(self,thermal):
         ids,back=np.unique(self.i,return_inverse=True)
         self.column=Slice(thermal,ids,self.mass)
+        self.pair=None
         self.link=back.ravel()
         self.column.prepare(self.link,self.mass[self.i]-HIGH*self.minAccess[self.on_slope])
 
@@ -115,8 +116,13 @@ class ProfileFlow(MoistFlow):
             raise ValueError('lost common opening')
         knots=self.column.knots(phase)
         # Below A and below B, measured from the ground in the donor column.
-        cut=self.column.bottom(knots,self.link,mass-A)
-        tail=self.column.bottom(knots,self.link,mass-(1.-self.receiver)*A)
+        left=mass-A
+        right=mass-(1.-self.receiver)*A
+        if self.pair is None:
+            cut=self.column.bottom(knots,self.link,left)
+            tail=self.column.bottom(knots,self.link,right)
+        else:
+            cut,tail=self.pair(knots,left,right)
         limited=np.maximum(cut,low)
         hh=high+low-np.maximum(tail,low)
         hl=np.maximum(0.,tail-limited)

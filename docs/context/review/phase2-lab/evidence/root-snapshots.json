@@ -1,0 +1,136 @@
+{
+ "seed": 1541067307,
+ "source": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+ "counts": {
+  "seaRegions": 1,
+  "mountainSystems": 11,
+  "volcanicZones": 54,
+  "riverBasins": 2391,
+  "climateBands": 3035,
+  "reliefRegions": 67,
+  "archipelagoRegions": 4,
+  "chokepoints": 2,
+  "macroRoutes": 45,
+  "isolatedZones": 40
+ },
+ "summary": {
+  "pressure": {
+   "fields": 36,
+   "axes": 7,
+   "summaries": [
+    "pressureSummary",
+    "traversalSummary",
+    "survivalSummary",
+    "fragilitySummary"
+   ],
+   "validation": [
+    "fieldRangeStatus",
+    "determinismStatus",
+    "distributionStatus",
+    "correlationStatus",
+    "recordBindingStatus",
+    "summaryStatus"
+   ],
+   "profiles": 5650,
+   "rows": 35061,
+   "addresses": {
+    "coldPressure": 3035,
+    "heatPressure": 3035,
+    "humidityPressure": 3035,
+    "climateExposurePressure": 3035,
+    "terrainHarshness": 67,
+    "slopeBurden": 67,
+    "fragmentationBurden": 67,
+    "mobilityTerrainPenalty": 67,
+    "waterReliabilityInverse": 2391,
+    "waterStress": 2391,
+    "droughtPressure": 2391,
+    "floodInstability": 2391,
+    "foodStress": 3035,
+    "foodReliabilityInverse": 3035,
+    "fertilitySupportInverse": 3035,
+    "scarcityBaseline": 3035,
+    "travelExposure": 45,
+    "routeReliabilityInverse": 45,
+    "movementUncertaintyPressure": 45,
+    "detourBurden": 45,
+    "chokepointPressure": 2,
+    "failureImpactPressure": 2,
+    "dependencyConcentration": 2,
+    "isolationPressure": 40,
+    "supportDelayBurden": 40,
+    "peripheralExposure": 40,
+    "accessFragility": 40,
+    "ecologicalFragility": 67,
+    "ecologicalStabilityInverse": 67,
+    "regenerationWeakness": 67,
+    "carryingCapacityBrittleness": 67,
+    "catastrophePressure": 67,
+    "stormBreakRisk": 67,
+    "volcanicInstability": 67,
+    "floodBreakRisk": 67,
+    "droughtBreakRisk": 67
+   }
+  },
+  "rhythm": {
+   "fields": 20,
+   "axes": 7,
+   "summaries": [
+    "rhythmSummary",
+    "timingSummary",
+    "recoverySummary",
+    "windowSummary"
+   ],
+   "validation": [
+    "fieldRangeStatus",
+    "determinismStatus",
+    "distributionStatus",
+    "cadenceStatus",
+    "reliefStatus",
+    "recordBindingStatus",
+    "summaryStatus"
+   ],
+   "profiles": 5650,
+   "rows": 39858,
+   "addresses": {
+    "seasonalityStrength": 3035,
+    "annualSwingStrength": 3035,
+    "environmentalCycleClarity": 3035,
+    "stormCadence": 3035,
+    "stormBurstClustering": 3035,
+    "calmToStormTransitionSharpness": 3035,
+    "navigationWindowReliability": 45,
+    "blockedIntervalFrequency": 45,
+    "safeRouteIntervalStrength": 45,
+    "scarcityCadence": 3035,
+    "deficitPersistence": 3035,
+    "shortageRecurrence": 3035,
+    "predictability": 3035,
+    "ruptureFrequency": 3035,
+    "cadenceIrregularity": 3035,
+    "temporalTrustworthiness": 3035,
+    "recoveryTempo": 67,
+    "stabilizationInterval": 67,
+    "reliefPersistence": 67,
+    "environmentalForgiveness": 67
+   }
+  }
+ },
+ "snapshots": 11372,
+ "sha256": "9a1bf50d20a403d66e0add2403150ff120126db233e4e04cbee1461e408019c5",
+ "direct": {
+  "kind": "genericField",
+  "values": null,
+  "descriptorKeys": [],
+  "records": 3035
+ },
+ "negative": [
+  "invalid owner",
+  "missing address",
+  "cross-family",
+  "inherited property",
+  "absent channel",
+  "foreign stream"
+ ],
+ "pin": "9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74"
+}

@@ -2,7 +2,7 @@
 
 `root_detail.py:Detail.wind_scope` даёт отсчёты и область калибровки для каждого уровня, маршруты предсказуемости для климатических записей. [Потребители и пределы](../docs/context/review/phase2-lab/WINDOW_SCOPE.md).
 
-[[phase2]] → [[phase2_handoff]] → [[weather_sources]] · [[transport]] · [[macro]]
+[[phase2]] → [[phase2_cost|Затраты и снимки]] → [[weather_sources]] · [[transport]] · [[macro]]
 
 Сборка Paths только для эксперимента. Все пути ниже относительно
 `docs/context/review/phase2-lab/`.

@@ -3,8 +3,8 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-- [x] [Четыре запуска](review/phase2-lab/ROOT_ADMISSION.md), [адреса](review/phase2-lab/RECOVERY_ADDRESSES.md), [G8](review/phase2-lab/ROOT_DETAIL.md) и [WX-1](review/phase2-lab/WINDOW_SCOPE.md) на подтверждённом контроле.
-- [ ] G9, исходная матрица, ревизия [P0/P1](review/phase2-lab/DEFECTS.md), T4 и пакет автора.
+- [x] Сверить две границы переноса и восстановить снимки полей T2 с измеренными адресами.
+- [ ] Подтвердить затраты G9, исходную матрицу, итоговую регрессию и пакет автора.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
