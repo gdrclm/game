@@ -1,6 +1,5 @@
 """Compatibility and isolation checks. Only the test can open historical case tables."""
 from pathlib import Path
-import gzip
 import json
 import sys
 import subprocess
@@ -57,19 +56,9 @@ def parity(a,b):
         first,second=[read(root/(name+'.json')) for root in (a,b)]
         assert first==second,name
         summary[name]=sha256(json.dumps(first,sort_keys=True,allow_nan=False).encode()).hexdigest()
-    outputs={}
-    for path in sorted(a.glob('*.gz')):
-        h=sha256()
-        with gzip.open(path) as old,gzip.open(b/path.name) as new:
-            while True:
-                left=old.read(1<<20)
-                assert left==new.read(1<<20),path.name
-                if not left:
-                    break
-                h.update(left)
-        outputs[path.name]=h.hexdigest()
+    from root_import_receipt import pair
     stamp=read(b/'world.json')
-    assert len(outputs)==9 and stamp['sha256']==outputs['world.json.gz']
+    outputs=pair(a,b,stamp,read(b/'engine.json'),(a/'places.json').is_file())
     assert read(b/'assessment.json')['status']=='accepted'
     return dict(seed=stamp['seed'],metadata=summary,raw=outputs)
 

@@ -1,5 +1,7 @@
 # Передача Phase 2 в область и ячейку
 
+`root_import_receipt.py:delivery` проверяет [точный состав выдачи](../docs/context/review/phase2-lab/ROOT_DELIVERY.md) по ключам импорта. `root_delivery_tests.py:audit` проверяет отказы на смешанных каталогах и подменах.
+
 `root_detail.py:site_units` расшифровывает `water.measured` для родителя. Проверка `root_resource_tests.py:check` сопоставляет [28 полей](../docs/context/review/phase2-lab/ROOT_RESOURCE_READ.md) с календарём. Делить `pathKmTicks` на `paths` можно только при наличии шагов.
 
 `root_detail.py:Detail.wind_scope` даёт отсчёты и область калибровки для каждого уровня, маршруты предсказуемости для климатических записей. [Потребители и пределы](../docs/context/review/phase2-lab/WINDOW_SCOPE.md).

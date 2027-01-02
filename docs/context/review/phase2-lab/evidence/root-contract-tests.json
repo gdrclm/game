@@ -1,0 +1,188 @@
+{
+ "scope": "synthetic support only",
+ "smoke": [
+  {
+   "testId": "validation_report_populates_all_families",
+   "passed": true,
+   "observedStatus": "report_families_checked"
+  },
+  {
+   "testId": "export_blocks_invalid_validation_status",
+   "passed": true,
+   "observedStatus": "true:validation_gate_blocked"
+  },
+  {
+   "testId": "rebalance_metadata_records_local_only_responses",
+   "passed": true,
+   "observedStatus": "4"
+  },
+  {
+   "testId": "representative_snapshot_helpers_available",
+   "passed": true,
+   "observedStatus": "ready"
+  }
+ ],
+ "regression": [
+  {
+   "testId": "anti_scalar_collapse",
+   "passed": true,
+   "observedStatus": "fail"
+  },
+  {
+   "testId": "anti_recovery_loss",
+   "passed": true,
+   "observedStatus": "fail"
+  },
+  {
+   "testId": "anti_pressure_rhythm_collapse",
+   "passed": true,
+   "observedStatus": "fail|fail"
+  },
+  {
+   "testId": "anti_climate_duplication",
+   "passed": true,
+   "observedStatus": "fail"
+  },
+  {
+   "testId": "anti_handoff_leakage",
+   "passed": true,
+   "observedStatus": "fail"
+  },
+  {
+   "testId": "anti_record_binding_loss",
+   "passed": true,
+   "observedStatus": "fail"
+  }
+ ],
+ "cases": [
+  {
+   "fixtureId": "harsh_but_predictable",
+   "testSeed": 20101,
+   "planningProfile": "harsh but predictable"
+  },
+  {
+   "fixtureId": "route_volatile",
+   "testSeed": 20102,
+   "planningProfile": "route volatile"
+  },
+  {
+   "fixtureId": "scarcity_cyclic",
+   "testSeed": 20103,
+   "planningProfile": "scarcity cyclic"
+  },
+  {
+   "fixtureId": "low_relief_high_burden",
+   "testSeed": 20104,
+   "planningProfile": "low relief high burden"
+  },
+  {
+   "fixtureId": "calm_until_rupture",
+   "testSeed": 20105,
+   "planningProfile": "calm until rupture"
+  },
+  {
+   "fixtureId": "isolation_dominant",
+   "testSeed": 20106,
+   "planningProfile": "isolation dominant"
+  }
+ ],
+ "snapshots": "c448c855163712c8f250cbc7ddd7a608960116511386482640dbda5114b30259",
+ "readiness": "74a4ec4a4862e27549162d1bf352e85545afbe49d3f2a668e3f735a9a94acc3a",
+ "boundary": {
+  "primary": [
+   "reliefRegions",
+   "climateBands",
+   "riverBasins",
+   "seaRegions",
+   "mountainSystems",
+   "volcanicZones"
+  ],
+  "secondary": [
+   "chokepoints",
+   "macroRoutes",
+   "isolatedZones",
+   "archipelagoRegions",
+   "strategicRegions",
+   "continents"
+  ],
+  "support": [
+   "coastalOpportunityMap"
+  ],
+  "collapse": [
+   "routeCascadeCandidates",
+   "specialistLossSensitiveRegions",
+   "peripheryLossCandidates",
+   "archipelagoCollapseSensitivity"
+  ],
+  "contextual": [
+   "fragilePeripheries",
+   "routeBelts",
+   "chokeBelts"
+  ],
+  "excluded": [
+   "colonizationHints",
+   "strategicHintsForPolitics",
+   "archipelagoRoleSeeds",
+   "validationSummary"
+  ]
+ },
+ "normalization": {
+  "inputs": [
+   -1,
+   0,
+   0.125,
+   0.5,
+   0.75,
+   1,
+   2
+  ],
+  "expected": [
+   0,
+   0,
+   0.125,
+   0.5,
+   0.75,
+   1,
+   1
+  ],
+  "ordered": [
+   0.333333,
+   1,
+   0,
+   0.666667
+  ]
+ },
+ "seeds": {
+  "root": "phase2",
+  "branches": [
+   "phase2.intake",
+   "phase2.binding",
+   "phase2.pressure",
+   "phase2.recovery",
+   "phase2.rhythm",
+   "phase2.validation",
+   "phase2.snapshots"
+  ],
+  "descendants": 35,
+  "digest": [
+   {
+    "purpose": "pressure",
+    "parent": "pressureSeed",
+    "children": 11,
+    "sha": "38010a2994d2a99cb846e876a36862c1256584262bf8e4c99e1044f4c4f87899"
+   },
+   {
+    "purpose": "rhythm",
+    "parent": "rhythmSeed",
+    "children": 7,
+    "sha": "33a18d420644925180947469ce291506bec4e1a87364f4670250e9f3e9eddc6c"
+   },
+   {
+    "purpose": "recovery",
+    "parent": "rhythmSeed",
+    "children": 5,
+    "sha": "2badd2290ad5d725db6f928ea3e9b1c693e67231b0a6c66753fc0af5b3d58203"
+   }
+  ]
+ }
+}

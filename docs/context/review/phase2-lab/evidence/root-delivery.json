@@ -1,0 +1,164 @@
+{
+ "checks": {
+  "seed": 1541067307,
+  "version": "paths-phase2-sphere-lab-1",
+  "canonical": "9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+  "negative": [
+   "other generator",
+   "wrong seed",
+   "negative",
+   "outside uint32",
+   "existing directory",
+   "truncated",
+   "extra",
+   "status",
+   "land",
+   "role",
+   "route",
+   "profile",
+   "pressure",
+   "rhythm",
+   "bad gzip"
+  ]
+ },
+ "wire": {
+  "seed": 1541067307,
+  "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc",
+  "rejected": [
+   "wrong version",
+   "no external receipt",
+   "wrong root",
+   "wrong replay",
+   "missing ground",
+   "one byte in ground"
+  ],
+  "restored": true
+ },
+ "archives": {
+  "profile-root-1541067307-validationReport.gz": "081a656a6b22dab66d27a9a34b840890bbce934c969a09ddbbd5e2627b45c2e8",
+  "profile-root-1541067307-pressureFieldPackage.gz": "129b5b0e2391f56b42025d1b9e16d288e96616872d2e88a8e394d869c312e80b",
+  "profile-root-1541067307-environmentalRhythmPackage.gz": "a990b3e0b2c5fc9e72748caab80f8e6fdacdc9c33fd7adb963f27749efdf3b2f",
+  "profile-root-1541067307-pressureSummaryOutput.gz": "27add8ff49359a5f6d34525b49062a755e8f7e8cd6ed1e23bd7e748016cf130e",
+  "profile-root-1541067307-rhythmSummaryOutput.gz": "c775b6b29fbf61a1afc4d490b6f6ad541abb071a72bc72f7e5702901dbe6d9c0",
+  "profile-root-1541067307-phase2InputBundle.gz": "183498910ba6a9980a016a8c66403dfb369a8683fb6b27f1e09d32f5124c0767",
+  "profile-root-1541067307-phase2RecordBindingLayer.gz": "271ef37aebafdccae3e817160f8ffd1af11f7b395701f5d36ff05acda58a5f10",
+  "profile-root-1541067307-exportResult.gz": "faa9d249179782da10b7f93e0f85f28f94dc38a5e9d6e8277b597a6d785ed70c",
+  "world.json.gz": "9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+  "view.json.gz": "de86bd365535495bb96c09d415e7c5e29b070f96c18c2f1dbca88c024f7f031a"
+ },
+ "imports": [
+  {
+   "algorithm": "paths-phase2-sphere-lab-1",
+   "seed": 1541067307,
+   "file": "world.json.gz",
+   "bytes": 64124152,
+   "stored": 4740934,
+   "sha256": "9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+   "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc",
+   "members": 87,
+   "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+   "phase0": "9fd426da799984a9d14a2bc5ca85c1d08f3dad3c98f5393557375e3455f9b3fb",
+   "phase2": "dca56ed94d5c05340eb0030d4825cb03fa1529f02d875ef46d6a2796c87b5ffd",
+   "report": "081a656a6b22dab66d27a9a34b840890bbce934c969a09ddbbd5e2627b45c2e8"
+  },
+  {
+   "algorithm": "paths-phase2-sphere-lab-1",
+   "seed": 1541067307,
+   "file": "world.json.gz",
+   "bytes": 64124152,
+   "stored": 4740934,
+   "sha256": "9edabc1c2009eb956c15eba7cefea8080d845f85e15a0d0e6dde3f38ff55cf74",
+   "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc",
+   "members": 87,
+   "view": {
+    "version": "lab-sphere-gameplay-projection-1",
+    "id": "lab-sphere-gameplay-projection-1:9b076dbc006097dcdc7bea2c211f6592db604f0aee359addfba5f970b9e021b4",
+    "root": {
+     "seed": 1541067307,
+     "algorithm": "paths-phase2-sphere-lab-1",
+     "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+     "physical": "7e4373e6035c61d1164ba9b638bd38b3846f18a2d01b65995340633ce2d521fc"
+    },
+    "sha256": "de86bd365535495bb96c09d415e7c5e29b070f96c18c2f1dbca88c024f7f031a",
+    "stored": 616151,
+    "bytes": 6296268,
+    "addresses": 5650,
+    "direct": 5580,
+    "channels": 49
+   },
+   "places": {
+    "version": "lab-sphere-locations-1",
+    "sha256": "07f9131b3bf1fdb386a8b6bd88903c3a85bc0f2f0d199c64ea89e83d5e762c51",
+    "bytes": 977283
+   },
+   "packet": "433a727c9bab3a014b76a1008a4a6ff1bdc69c35292c511f36ee0c42bfccf348",
+   "phase0": "9fd426da799984a9d14a2bc5ca85c1d08f3dad3c98f5393557375e3455f9b3fb",
+   "phase2": "dca56ed94d5c05340eb0030d4825cb03fa1529f02d875ef46d6a2796c87b5ffd",
+   "report": "081a656a6b22dab66d27a9a34b840890bbce934c969a09ddbbd5e2627b45c2e8"
+  }
+ ],
+ "mixed": {
+  "baseChecks": [
+   "same folder",
+   "view receipt",
+   "places receipt",
+   "extra archive",
+   "renamed profile-root-1541067307-environmentalRhythmPackage.gz",
+   "renamed profile-root-1541067307-exportResult.gz",
+   "renamed profile-root-1541067307-phase2InputBundle.gz",
+   "renamed profile-root-1541067307-phase2RecordBindingLayer.gz",
+   "renamed profile-root-1541067307-pressureFieldPackage.gz",
+   "renamed profile-root-1541067307-pressureSummaryOutput.gz",
+   "renamed profile-root-1541067307-rhythmSummaryOutput.gz",
+   "renamed profile-root-1541067307-validationReport.gz",
+   "renamed world.json.gz"
+  ],
+  "viewChecks": [
+   "same folder",
+   "view receipt",
+   "places receipt",
+   "extra archive",
+   "renamed profile-root-1541067307-environmentalRhythmPackage.gz",
+   "renamed profile-root-1541067307-exportResult.gz",
+   "renamed profile-root-1541067307-phase2InputBundle.gz",
+   "renamed profile-root-1541067307-phase2RecordBindingLayer.gz",
+   "renamed profile-root-1541067307-pressureFieldPackage.gz",
+   "renamed profile-root-1541067307-pressureSummaryOutput.gz",
+   "renamed profile-root-1541067307-rhythmSummaryOutput.gz",
+   "renamed profile-root-1541067307-validationReport.gz",
+   "renamed view.json.gz",
+   "renamed world.json.gz",
+   "missing places.json",
+   "missing view.json",
+   "missing view.json.gz",
+   "same size place edit"
+  ]
+ },
+ "standalone": {
+  "pythonInputs": [
+   "docs/context/review/earth/ledger.json",
+   "docs/context/review/water-cycle/profiles.json"
+  ],
+  "explicitOnly": [
+   "docs/context/review/atlas5/evidence/inputs/replay-controls.json",
+   "docs/context/review/atlas5/evidence/ten.json",
+   "docs/context/review/procedural/determinism.json",
+   "docs/context/review/procedural/lineage.json",
+   "docs/context/review/procedural/results.json",
+   "docs/context/review/provinces/keys.json"
+  ],
+  "preserved": 10,
+  "node": {
+   "initial": 0,
+   "explicit": 9,
+   "sizes": [
+    5,
+    5,
+    10,
+    10,
+    5,
+    10
+   ]
+  }
+ }
+}

@@ -3,7 +3,7 @@
 <!-- phase2-active -->
 ## Сквозная проверка Phase 2
 
-[Выдача воды и затраты чтения](review/phase2-lab/ROOT_RESOURCE_READ.md) сверены с источниками 1541067307 и независимым импортом. RES-1 устранён в T2. [G7, G9 и G10](review/phase2-lab/GATES.md) открыты.
+[Оба режима импорта](review/phase2-lab/ROOT_DELIVERY.md) проверены на сохранённых результатах T2. IO-1 устранён в проверке состава. Физические и игровые правила прежние. [G7, G9 и G10](review/phase2-lab/GATES.md) открыты.
 
 [Контрольная точка](review/phase2-lab/CHECKPOINT.md) · [протокол](review/phase2-lab/PLAN.md)
 <!-- /phase2-active -->
